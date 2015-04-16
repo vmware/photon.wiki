@@ -22,7 +22,7 @@ A catalog item is a common repository for applications that can be deployed with
 3. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
 
 4. From your this page, Select “My Cloud” on the navigation bar, followed by  so that we can start creating your Project Photon vApp.
-	![image](https://cloud.githubusercontent.com/assets/49066/6956576/a82aa432-d93c-11e4-83d8-71777414d823.png)
+	![my cloud](https://cloud.githubusercontent.com/assets/7535071/7181322/28264eec-e48d-11e4-9b78-d2dd3c059864.jpg)
 
 5. Click the `Build New vApp button` 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956716/46d3dd64-d93e-11e4-823a-ca3fd5a19349.png)
