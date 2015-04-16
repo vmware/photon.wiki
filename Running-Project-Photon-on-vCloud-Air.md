@@ -70,11 +70,11 @@ _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with add
 
 16. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
  
-	![image](https://cloud.githubusercontent.com/assets/49066/6956774/d98503d6-d93e-11e4-94ea-421c39a2383b.png)
+	![add to catalog](https://cloud.githubusercontent.com/assets/7535071/7179637/60787b86-e47d-11e4-9ded-b8d4087087b5.jpg)
 
 17. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
 	
-	![image](https://cloud.githubusercontent.com/assets/49066/6956780/ec95e54e-d93e-11e4-9d1b-2a234aeaca93.png)
+	![add to catalog detail](https://cloud.githubusercontent.com/assets/7535071/7180380/85760122-e484-11e4-8f69-8f0ccbf9faa9.jpg)
 
 ## Getting Containers Running with Project Photon
 Now that you’ve created a Project Photon vApp in your catalog, you must deploy a vApp from the catalog entry to create a container host and, then, launch containers. 
