@@ -66,7 +66,7 @@ _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with add
 
 15. Follow the on-screen instruction and install Project Photon 
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956771/d036792c-d93e-11e4-880e-f7392e405a80.png)
+	![install](https://cloud.githubusercontent.com/assets/7535071/7181897/306cfc8c-e491-11e4-83f7-a82a0598ce5c.jpg)
 
 16. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
  
@@ -80,26 +80,26 @@ _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with add
 Now that you’ve created a Project Photon vApp in your catalog, you must deploy a vApp from the catalog entry to create a container host and, then, launch containers. 
 
 1. Login to vCloud Air - https://vca.vmware.com/ and select your virtual datacenter.
-	![image](https://cloud.githubusercontent.com/assets/49066/6956784/0294449e-d93f-11e4-97de-f134b8c7cb61.png)
+	![select vdc](https://cloud.githubusercontent.com/assets/7535071/7181035/9a11c48a-e48a-11e4-9306-6409acd9f543.jpg)
 
 2. To deploy your Project Photon vApp, click “Add One”.
 	
-	![image](https://cloud.githubusercontent.com/assets/49066/6956786/050a14b0-d93f-11e4-9f0b-b5960ef79a85.png)
+	![add one](https://cloud.githubusercontent.com/assets/7535071/7181508/9e60f430-e48e-11e4-879e-91f917bf6be8.jpg)
 
 3. Select Project Photon from your catalog (not the public VMware catalog).   
 	
-	![image](https://cloud.githubusercontent.com/assets/49066/6956788/0c2a179a-d93f-11e4-900b-5eeb5492987e.png)
+	![select photon](https://cloud.githubusercontent.com/assets/7535071/7181510/9eabd8a6-e48e-11e4-8e2f-ba3010bc121e.jpg)
 
 4. Enter a name for the vApp, a name for the computer and then click “Deploy This Virtual Machine”.       
-	![image](https://cloud.githubusercontent.com/assets/49066/6956792/19faf8c6-d93f-11e4-9c73-6b01bbbbfbb4.png)
+	![names](https://cloud.githubusercontent.com/assets/7535071/7181548/f41b8840-e48e-11e4-9240-0d7a40d59cee.jpg)
 
 5. After a few moments you will see a notification that your virtual machine has been successfully created. Select the Project Photon virtual machine, and then click the Power On button.
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956800/2109cd18-d93f-11e4-85dc-d18287e79c88.png)
+	![power on vapp](https://cloud.githubusercontent.com/assets/7535071/7181615/680a2fcc-e48f-11e4-94ae-615ffcb43707.jpg)
 
 6. We will need to get the IP of the VM in order to configure the NAT rule(s), so click into your VM, and then select the Networks tab. Make note of both the Virtual Machine IP and the Gateway IP.            
 	
-	![image](https://cloud.githubusercontent.com/assets/49066/6956803/26df8dfe-d93f-11e4-9b73-bba4fa118ced.png)
+	![network details](https://cloud.githubusercontent.com/assets/7535071/7182069/540529ac-e492-11e4-941c-0ef92539fc60.jpg)
 
 7. Select the appropriate gateway for your virtual datacenter.
 
@@ -111,11 +111,11 @@ Now that you’ve created a Project Photon vApp in your catalog, you must deploy
 
 9. Configure the NAT rule as follows to enable SSH access to your VM. Use the IP address details noted in step 6.  
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956811/37d69260-d93f-11e4-9872-efcc62ab3eec.png)
+	![ssh nat rule](https://cloud.githubusercontent.com/assets/7535071/7182139/cd5a9f12-e492-11e4-8d4e-1b4523fa9021.jpg)
 
 10. Create another Destination NAT rule and configure it for HTTP access to your application. Use the IP address details noted in step 6. 
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956813/3d64caee-d93f-11e4-9b23-ee9924a4087d.png)
+	![http nat](https://cloud.githubusercontent.com/assets/7535071/7182140/cda24dee-e492-11e4-8385-8a9684cc1e8c.jpg)
 
 ### Enable HTTP access to your Project Photon instance running on vCloud Air
 Configure HTTP (Port 80) access on the Edge Gateway that is responsible for the Project Photon traffic. Now, record the External IP (Home > Gateways Tab) that you’re exposing for Project Photon from the Gateway IP.
