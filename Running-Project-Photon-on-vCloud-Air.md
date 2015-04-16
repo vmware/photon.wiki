@@ -29,11 +29,11 @@ A catalog item is a common repository for applications that can be deployed with
 
 6. Define the Name, Runtime lease and storage lease values as desired.
 
-	![name and location](https://cloud.githubusercontent.com/assets/7535071/7179806/cbdb59ce-e47e-11e4-9a96-bbe3c59498ea.jpg)
+	![new vm](https://cloud.githubusercontent.com/assets/7535071/7179857/67ac90e8-e47f-11e4-9f54-7a3dc810d1a3.jpg)
 
 7. Select the “New Virtual Machine” button
 
-	![new vm](https://cloud.githubusercontent.com/assets/7535071/7179857/67ac90e8-e47f-11e4-9f54-7a3dc810d1a3.jpg)
+	![click new vm](https://cloud.githubusercontent.com/assets/7535071/7179968/6512637a-e480-11e4-9278-755ecf3fa2e2.jpg)
 
 8. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux ** and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
 
