@@ -15,7 +15,7 @@ A catalog item is a common repository for applications that can be deployed with
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956571/8edf027a-d93c-11e4-9e9e-5a7881df42f2.png)
 
-2. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_on the far right of screen.
+2. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_ on the far right of screen.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956575/9c244d32-d93c-11e4-8add-7c25628a21b4.png)
 
@@ -33,16 +33,16 @@ A catalog item is a common repository for applications that can be deployed with
 
 7. Select the “New Virtual Machine” button
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956736/8cc00ca8-d93e-11e4-8117-6916050570b7.png)
+![new vm](https://cloud.githubusercontent.com/assets/7535071/7179857/67ac90e8-e47f-11e4-9f54-7a3dc810d1a3.jpg)
 
 8. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux ** and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956741/976ea1be-d93e-11e4-9848-91bba5d042ca.png)
+	![new vm](https://cloud.githubusercontent.com/assets/7535071/7179904/d9f2d0a4-e47f-11e4-860e-4cd6594fa776.jpg)
 _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with additional memory recommended depending on the number and size of your containers. _
 
 9. Select your desired Storage Policy
 
-	![storage policy](https://cloud.githubusercontent.com/assets/7535071/7179640/609c9430-e47d-11e4-911b-1a0487a82a29.jpg)
+	![storage policy](https://cloud.githubusercontent.com/assets/7535071/7179879/a9e768c0-e47f-11e4-98d2-4d584b0f4838.jpg)
 
 10. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
 
