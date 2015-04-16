@@ -54,7 +54,7 @@ _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with add
 
 12. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
 
-	![insert media](https://cloud.githubusercontent.com/assets/7535071/7179635/6077f3aa-e47d-11e4-8585-4757553e8b8b.jpg)
+	![insert media](https://cloud.githubusercontent.com/assets/7535071/7180316/f58d95fc-e483-11e4-8513-72211c2ce9ba.jpg)
 
 13. Select the Project Photon ISO file and click `Insert`.
 
