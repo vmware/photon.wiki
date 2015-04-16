@@ -6,7 +6,7 @@ Prior to starting, it is expected that you have a vCloud Air Account. If your or
 
 ## Downloading Project Photon
 
-For the purpose of this, the quickest way is to download the ISO directly from [GitHub](https://github.com/vmware/project-photon/releases/latest)
+For the purpose of this, the quickest way is to download the ISO directly from [BinTray](https://dl.bintray.com/vmware/photon/iso/1.0/x86_64/latest/photon.iso)
 
 ## Creating a Photon vApp on vCloud Air
 A catalog item is a common repository for applications that can be deployed within your vCloud Air Organisations. It contains not only ISO’s, but also virtual machines, and collectively vApps that also encompass Network Topologies.
