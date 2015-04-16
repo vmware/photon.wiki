@@ -19,7 +19,7 @@ A catalog item is a common repository for applications that can be deployed with
 
 ![image](https://cloud.githubusercontent.com/assets/49066/6956575/9c244d32-d93c-11e4-8add-7c25628a21b4.png)
 
-1. Upload the ISO which you can obtain from the [Photon Releases Page](https://github.com/vmware/project-photon/releases)
+1. Upload the ISO which you have downloaded in the previous step.
 
 1. From your this page, Select “My Cloud” so that we can start creating your vApp
 
