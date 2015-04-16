@@ -29,7 +29,7 @@ A catalog item is a common repository for applications that can be deployed with
 
 6. Define the Name, Runtime lease and storage lease values as desired.
 
-	![new vm](https://cloud.githubusercontent.com/assets/7535071/7179857/67ac90e8-e47f-11e4-9f54-7a3dc810d1a3.jpg)
+	![name and location](https://cloud.githubusercontent.com/assets/7535071/7180035/0e4bc1de-e481-11e4-847f-d518762878b2.jpg)
 
 7. Select the “New Virtual Machine” button
 
