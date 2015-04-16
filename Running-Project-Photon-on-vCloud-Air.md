@@ -6,22 +6,22 @@ Prior to starting, it is expected that you have a vCloud Air Account. If your or
 
 ## Downloading Project Photon
 
-For the purpose of this, the quickest way is to download the ISO directly from [BinTray](https://dl.bintray.com/vmware/photon/iso/1.0/x86_64/latest/photon.iso)
+For the purpose of this, the quickest way is to download the ISO directly from [here](https://dl.bintray.com/vmware/photon/iso/1.0/x86_64/latest/photon.iso)
 
-## Creating a Photon vApp on vCloud Air
+## Creating a Project Photon vApp on vCloud Air
 A catalog item is a common repository for applications that can be deployed within your vCloud Air Organisations. It contains not only ISO’s, but also virtual machines, and collectively vApps that also encompass Network Topologies.
 
 1. Login to vCloud Air – http://vca.vmware.com/
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956571/8edf027a-d93c-11e4-9e9e-5a7881df42f2.png)
 
-1. Once inside your virtual datacenter select Manage Catalogs in vCloud Director on the far right of screen.
+1. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_on the far right of screen.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956575/9c244d32-d93c-11e4-8add-7c25628a21b4.png)
 
-1. Upload the ISO which you have downloaded in the previous step.
+1. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
 
-1. From your this page, Select “My Cloud” so that we can start creating your vApp
+1. From your this page, Select “My Cloud” on the navigation bar so that we can start creating your Project Photon vApp
 	![image](https://cloud.githubusercontent.com/assets/49066/6956576/a82aa432-d93c-11e4-83d8-71777414d823.png)
 
 1. Click the `Build New vApp button` 
@@ -35,15 +35,16 @@ A catalog item is a common repository for applications that can be deployed with
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956736/8cc00ca8-d93e-11e4-8117-6916050570b7.png)
 
-1. Name the Virtual Machine (note that the hostname will inherit this value), set the Operating System Family to Linux and the Operating System to Other Linux (64-bit). Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
+1. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux **and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956741/976ea1be-d93e-11e4-9848-91bba5d042ca.png)
+_Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with additional memory recommended depending on the number and size of your containers. _
 
 1. Select your desired Storage Policy
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956745/9ffcac4a-d93e-11e4-8ecd-c4bfd7f78091.png)
 
-1. For this example we will connect directly to the routed org network to simplify the required NAT rules to access our application, this will be unique within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This means that selecting IP Pool settings will not provide an IP to the VM. Once you have completed this step, click the Finish button. 
+1. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956750/a772e110-d93e-11e4-9341-fd30fcaea6c7.png)
 
@@ -51,11 +52,11 @@ A catalog item is a common repository for applications that can be deployed with
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956754/ae053758-d93e-11e4-840b-4636326408e3.png)
 
-1. Right click the Photon VM and select “Insert CD/DVD from Catalog…” 
+1. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956757/b48b7b6e-d93e-11e4-89f6-cf614c05aec3.png)
 
-1. Select the Photon ISO file and click `Insert`.
+1. Select the Project Photon ISO file and click `Insert`.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956759/ba0dd686-d93e-11e4-880a-129c6ab9e2bc.png)
 
@@ -63,7 +64,7 @@ A catalog item is a common repository for applications that can be deployed with
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956760/c023c7e2-d93e-11e4-865e-3a3c3f58c519.png)
 
-1. Follow the on-screen instruction within Photon to install it
+1. Follow the on-screen instruction and install Project Photon 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956771/d036792c-d93e-11e4-880e-f7392e405a80.png)
 
@@ -71,28 +72,28 @@ A catalog item is a common repository for applications that can be deployed with
  
 	![image](https://cloud.githubusercontent.com/assets/49066/6956774/d98503d6-d93e-11e4-94ea-421c39a2383b.png)
 
-1. Select the Catalog to add the Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
+1. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956780/ec95e54e-d93e-11e4-9d1b-2a234aeaca93.png)
 
-## Getting Containers Running with Photon
-Your first port of call is to deploy the vApp created in the previous section.
+## Getting Containers Running with Project Photon
+Now that you’ve created a Project Photon vApp in your catalog, you must deploy a vApp from the catalog entry to create a container host and, then, launch containers. 
 
 1. Login to vCloud Air - https://vca.vmware.com/ and select your virtual datacenter.
 	![image](https://cloud.githubusercontent.com/assets/49066/6956784/0294449e-d93f-11e4-97de-f134b8c7cb61.png)
 
-1. To deploy your Photon vApp, click “Add One”.
+1. To deploy your Project Photon vApp, click “Add One”.
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956786/050a14b0-d93f-11e4-9f0b-b5960ef79a85.png)
 
-1. Select Photon from your catalog (not the public VMware catalog).   
+1. Select Project Photon from your catalog (not the public VMware catalog).   
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956788/0c2a179a-d93f-11e4-900b-5eeb5492987e.png)
 
 1. Enter a name for the vApp, a name for the computer and then click “Deploy This Virtual Machine”.       
 	![image](https://cloud.githubusercontent.com/assets/49066/6956792/19faf8c6-d93f-11e4-9c73-6b01bbbbfbb4.png)
 
-1. After a few moments you will see a notification that your virtual machine has been successfully created. Select it, and then click the Power On button.
+1. After a few moments you will see a notification that your virtual machine has been successfully created. Select the Project Photon virtual machine, and then click the Power On button.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956800/2109cd18-d93f-11e4-85dc-d18287e79c88.png)
 
@@ -116,8 +117,8 @@ Your first port of call is to deploy the vApp created in the previous section.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956813/3d64caee-d93f-11e4-9b23-ee9924a4087d.png)
 
-### Enable HTTP access to your Photon instance running on vCloud Air
-Configure HTTP (Port 80) access on the Edge Gateway that is responsible for the Photon traffic. Now, record the External IP (Home > Gateways Tab) that you’re exposing for Photon from the Gateway IP.
+### Enable HTTP access to your Project Photon instance running on vCloud Air
+Configure HTTP (Port 80) access on the Edge Gateway that is responsible for the Project Photon traffic. Now, record the External IP (Home > Gateways Tab) that you’re exposing for Project Photon from the Gateway IP.
 
 ## Run the Docker container
 Start the Docker service so that it is enabled at boot time:
