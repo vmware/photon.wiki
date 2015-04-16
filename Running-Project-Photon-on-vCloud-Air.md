@@ -19,60 +19,60 @@ A catalog item is a common repository for applications that can be deployed with
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956575/9c244d32-d93c-11e4-8add-7c25628a21b4.png)
 
-1. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
+2. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
 
-1. From your this page, Select “My Cloud” on the navigation bar so that we can start creating your Project Photon vApp
+3. From your this page, Select “My Cloud” on the navigation bar, followed by  so that we can start creating your Project Photon vApp.
 	![image](https://cloud.githubusercontent.com/assets/49066/6956576/a82aa432-d93c-11e4-83d8-71777414d823.png)
 
-1. Click the `Build New vApp button` 
+4. Click the `Build New vApp button` 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956716/46d3dd64-d93e-11e4-823a-ca3fd5a19349.png)
 
-1. Define the Name, Runtime lease and storage lease values as desired.
+5. Define the Name, Runtime lease and storage lease values as desired.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956720/53fcc474-d93e-11e4-9b4a-1abe96fe4fcc.png)
 
-1. Select the “New Virtual Machine” button
+6. Select the “New Virtual Machine” button
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956736/8cc00ca8-d93e-11e4-8117-6916050570b7.png)
 
-1. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux **and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
+7. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux **and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956741/976ea1be-d93e-11e4-9848-91bba5d042ca.png)
 _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with additional memory recommended depending on the number and size of your containers. _
 
-1. Select your desired Storage Policy
+8. Select your desired Storage Policy
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956745/9ffcac4a-d93e-11e4-8ecd-c4bfd7f78091.png)
 
-1. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
+9. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956750/a772e110-d93e-11e4-9341-fd30fcaea6c7.png)
 
-1. Back on your My Cloud screen, double click your Photon vApp
+10. Back on your My Cloud screen, double click your Photon vApp
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956754/ae053758-d93e-11e4-840b-4636326408e3.png)
 
-1. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
+11. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956757/b48b7b6e-d93e-11e4-89f6-cf614c05aec3.png)
 
-1. Select the Project Photon ISO file and click `Insert`.
+12. Select the Project Photon ISO file and click `Insert`.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956759/ba0dd686-d93e-11e4-880a-129c6ab9e2bc.png)
 
-1. Once the CD is inserted (note that the CD icon changes to blue) click on the Start button.
+13. Once the CD is inserted (note that the CD icon changes to blue) click on the Start button.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956760/c023c7e2-d93e-11e4-865e-3a3c3f58c519.png)
 
-1. Follow the on-screen instruction and install Project Photon 
+14. Follow the on-screen instruction and install Project Photon 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956771/d036792c-d93e-11e4-880e-f7392e405a80.png)
 
-1. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
+15. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
  
 	![image](https://cloud.githubusercontent.com/assets/49066/6956774/d98503d6-d93e-11e4-94ea-421c39a2383b.png)
 
-1. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
+16. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956780/ec95e54e-d93e-11e4-9d1b-2a234aeaca93.png)
 
@@ -82,38 +82,38 @@ Now that you’ve created a Project Photon vApp in your catalog, you must deploy
 1. Login to vCloud Air - https://vca.vmware.com/ and select your virtual datacenter.
 	![image](https://cloud.githubusercontent.com/assets/49066/6956784/0294449e-d93f-11e4-97de-f134b8c7cb61.png)
 
-1. To deploy your Project Photon vApp, click “Add One”.
+2. To deploy your Project Photon vApp, click “Add One”.
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956786/050a14b0-d93f-11e4-9f0b-b5960ef79a85.png)
 
-1. Select Project Photon from your catalog (not the public VMware catalog).   
+3. Select Project Photon from your catalog (not the public VMware catalog).   
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956788/0c2a179a-d93f-11e4-900b-5eeb5492987e.png)
 
-1. Enter a name for the vApp, a name for the computer and then click “Deploy This Virtual Machine”.       
+4. Enter a name for the vApp, a name for the computer and then click “Deploy This Virtual Machine”.       
 	![image](https://cloud.githubusercontent.com/assets/49066/6956792/19faf8c6-d93f-11e4-9c73-6b01bbbbfbb4.png)
 
-1. After a few moments you will see a notification that your virtual machine has been successfully created. Select the Project Photon virtual machine, and then click the Power On button.
+5. After a few moments you will see a notification that your virtual machine has been successfully created. Select the Project Photon virtual machine, and then click the Power On button.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956800/2109cd18-d93f-11e4-85dc-d18287e79c88.png)
 
-1. We will need to get the IP of the VM in order to configure the NAT rule(s), so click into your VM, and then select the Networks tab. Make note of both the Virtual Machine IP and the Gateway IP.            
+6. We will need to get the IP of the VM in order to configure the NAT rule(s), so click into your VM, and then select the Networks tab. Make note of both the Virtual Machine IP and the Gateway IP.            
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956803/26df8dfe-d93f-11e4-9b73-bba4fa118ced.png)
 
-1. Select the appropriate gateway for your virtual datacenter.
+7. Select the appropriate gateway for your virtual datacenter.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956806/2c5105c4-d93f-11e4-8b5d-96f9852ce20c.png)
 
-1. Create a new Destination NAT rule. 
+8. Create a new Destination NAT rule. 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956808/31e5f382-d93f-11e4-91a8-0c180d846624.png)
 
-1. Configure the NAT rule as follows to enable SSH access to your VM. Use the IP address details noted in step 6.  
+9. Configure the NAT rule as follows to enable SSH access to your VM. Use the IP address details noted in step 6.  
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956811/37d69260-d93f-11e4-9872-efcc62ab3eec.png)
 
-1. Create another Destination NAT rule and configure it for HTTP access to your application. Use the IP address details noted in step 6. 
+10. Create another Destination NAT rule and configure it for HTTP access to your application. Use the IP address details noted in step 6. 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956813/3d64caee-d93f-11e4-9b23-ee9924a4087d.png)
 
