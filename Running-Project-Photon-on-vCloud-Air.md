@@ -11,13 +11,13 @@ For the purpose of this, the quickest way is to download the ISO directly from [
 ## Creating a Project Photon vApp on vCloud Air
 A catalog item is a common repository for applications that can be deployed within your vCloud Air Organisations. It contains not only ISO’s, but also virtual machines, and collectively vApps that also encompass Network Topologies.
 
-1. Login to vCloud Air – http://vca.vmware.com/
+1. Login to vCloud Air – http://vca.vmware.com/ and then select the appropriate VDC.
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956571/8edf027a-d93c-11e4-9e9e-5a7881df42f2.png)
+	![select vdc](https://cloud.githubusercontent.com/assets/7535071/7181035/9a11c48a-e48a-11e4-9306-6409acd9f543.jpg)
 
 2. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_ on the far right of screen.
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956575/9c244d32-d93c-11e4-8add-7c25628a21b4.png)
+	![manage catalogs](https://cloud.githubusercontent.com/assets/7535071/7181065/e423cfa0-e48a-11e4-8fdd-56d1a817749b.jpg)
 
 3. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
 
