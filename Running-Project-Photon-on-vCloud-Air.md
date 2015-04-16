@@ -15,64 +15,64 @@ A catalog item is a common repository for applications that can be deployed with
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956571/8edf027a-d93c-11e4-9e9e-5a7881df42f2.png)
 
-1. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_on the far right of screen.
+2. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_on the far right of screen.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956575/9c244d32-d93c-11e4-8add-7c25628a21b4.png)
 
-2. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
+3. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
 
-3. From your this page, Select “My Cloud” on the navigation bar, followed by  so that we can start creating your Project Photon vApp.
+4. From your this page, Select “My Cloud” on the navigation bar, followed by  so that we can start creating your Project Photon vApp.
 	![image](https://cloud.githubusercontent.com/assets/49066/6956576/a82aa432-d93c-11e4-83d8-71777414d823.png)
 
-4. Click the `Build New vApp button` 
+5. Click the `Build New vApp button` 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956716/46d3dd64-d93e-11e4-823a-ca3fd5a19349.png)
 
-5. Define the Name, Runtime lease and storage lease values as desired.
+6. Define the Name, Runtime lease and storage lease values as desired.
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956720/53fcc474-d93e-11e4-9b4a-1abe96fe4fcc.png)
+	![name and location](https://cloud.githubusercontent.com/assets/7535071/7179806/cbdb59ce-e47e-11e4-9a96-bbe3c59498ea.jpg)
 
-6. Select the “New Virtual Machine” button
+7. Select the “New Virtual Machine” button
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956736/8cc00ca8-d93e-11e4-8117-6916050570b7.png)
 
-7. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux ** and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
+8. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux ** and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956741/976ea1be-d93e-11e4-9848-91bba5d042ca.png)
 _Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with additional memory recommended depending on the number and size of your containers. _
 
-8. Select your desired Storage Policy
+9. Select your desired Storage Policy
 
 	![storage policy](https://cloud.githubusercontent.com/assets/7535071/7179640/609c9430-e47d-11e4-911b-1a0487a82a29.jpg)
 
-9. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
+10. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
 
 	![configure network](https://cloud.githubusercontent.com/assets/7535071/7179636/60780f84-e47d-11e4-895c-5bd846227b78.jpg)
 
-10. Back on your My Cloud screen, double click your Photon vApp
+11. Back on your My Cloud screen, double click your Photon vApp
 
 	![doubleclick](https://cloud.githubusercontent.com/assets/7535071/7179709/e8ce2af8-e47d-11e4-96ed-f9e89aaa1ae7.jpg)
 
-11. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
+12. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
 
 	![insert media](https://cloud.githubusercontent.com/assets/7535071/7179635/6077f3aa-e47d-11e4-8585-4757553e8b8b.jpg)
 
-12. Select the Project Photon ISO file and click `Insert`.
+13. Select the Project Photon ISO file and click `Insert`.
 
 	![insert cd](https://cloud.githubusercontent.com/assets/7535071/7179634/6077afee-e47d-11e4-808a-ab28c5db00a4.jpg)
 
-13. Once the CD is inserted (note that the CD icon changes to blue) click on the Start button.
+14. Once the CD is inserted (note that the CD icon changes to blue) click on the Start button.
 
 	![power on](https://cloud.githubusercontent.com/assets/7535071/7179639/607e5786-e47d-11e4-929a-626ee733b9b1.jpg)
 
-14. Follow the on-screen instruction and install Project Photon 
+15. Follow the on-screen instruction and install Project Photon 
 
 	![image](https://cloud.githubusercontent.com/assets/49066/6956771/d036792c-d93e-11e4-880e-f7392e405a80.png)
 
-15. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
+16. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
  
 	![image](https://cloud.githubusercontent.com/assets/49066/6956774/d98503d6-d93e-11e4-94ea-421c39a2383b.png)
 
-16. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
+17. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
 	
 	![image](https://cloud.githubusercontent.com/assets/49066/6956780/ec95e54e-d93e-11e4-9d1b-2a234aeaca93.png)
 
