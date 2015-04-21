@@ -3,7 +3,7 @@
 A. You can download the latest Project Photon binaries and documentation including a Getting Started Guide on this link https://vmware.github.io/photon. Project Photon has been validated on vSphere 5.5, vSphere 6.0, vCloud Air, VMware Fusion, and VMware Workstation. 
 
 ## Q. What kind of support comes with Project Photon?
-A. Project Photon is a technology preview and it is supported through community efforts and direct developer engagement in the communities. Potential users of Project Photon should start with the Photon microsite at http://vmware.com/Photon. 
+A. Project Photon is a technology preview and it is supported through community efforts and direct developer engagement in the communities. Potential users of Project Photon should start with the Photon microsite at [http://vmware.com/photon](http://www.vmware.com/photon). 
 
 Developers who might want the source code, including those interested in making contributions, should visit the [Project Photon Github repository](https://github.com/vmware/photon). 
 
