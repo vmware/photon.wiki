@@ -7,7 +7,7 @@ A. Project Photon is a technology preview and it is supported through community 
 Developers who might want the source code, including those interested in making contributions, should visit the [Project Photon Github repository](https://github.com/vmware/photon). 
 
 ## Q. How can I contribute to Project Photon?
-A.We welcome community participation in the development of Project Photon and look forward to broad ecosystem engagement around the project. Getting your idea into Project Photon is just a [GitHub](https://vmware.github.io/photon) pull request away.
+A. We welcome community participation in the development of Project Photon and look forward to broad ecosystem engagement around the project. Getting your idea into Project Photon is just a [GitHub](https://vmware.github.io/photon) pull request away.
 
 ## Q. How does Project Photon relate to VMware’s announcement of Project Lightwave?
 A. Project Lightwave is an open-sourced project that provides enterprise-grade identity and access management services, and can be used to solve key security, governance, and compliance challenges for a variety of use cases within the enterprise.
@@ -29,3 +29,47 @@ Project Photon can provide a reference implementation for optimizing containers 
 ## Q. Why is VMware open-sourcing Project Photon?
 A. Open-sourcing Project Photon encourages discussion, innovation, and collaboration with others in the container ecosystem. In particular, we want to make sure the innovations we introduce to Photon to run containers effectively on VMware are also available to any other container runtime OS. 
 Additionally, VMware is committed to supporting industry and de facto standards, as doing so also supports stronger security, interoperability, and choice for our customers. 
+
+## Q. Why can't I SSH in as root?
+A. By default Photon does not permit root login to ssh. To make yourself login as root using SSH set PermitRootLogin yes in /etc/ssh/sshd_config, and restart the sshd deamon.
+
+## Q. Why netstat is not working?
+A. netstat is deprecated, ss or ip (part of iproute2) should be used instead.
+
+# How to install new packages?
+## Q. Why yum command is not working in minimal?
+A. To install packages from cdrom, mount cdrom using following command
+
+     mount /dev/cdrom /media/cdrom
+
+Then, you can use tdnf to install new packages. For example, to install the vim editor, 
+
+     tdnf install vim
+
+## Q. How to build new package RPM?
+A. Assuming you have an Ubuntu development environment, setup and get the latest code pull into /workspace. Lets assume your package name is foo with version 1.0.
+
+    cp foo-1.0.tar.gz /workspace/photon/SOURCES
+    cp foo.spec /workspace/photon/SPECS/foo/
+    cd /workspace/photon/support/package-builder
+    sudo python ./build_package.py -i foo
+
+## Q. I just booted into freshly installed Photon, why docker ps not working?
+A. Make sure docker daemon is running, which, by design, is not started at boot time.
+
+## Q. What is the difference between Micro/Minimal/Full installation of Photon?
+A. Micro is smallest version - around 260MB, to be used as base for customization.
+Minimal is Micro plus Docker and Cloud-init packages.
+Full contains all the packages shipped with ISO.
+
+## Q. What packages are included in Micro/Minimal?
+A. See [package_list.json](https://github.com/vmware/photon/blob/master/installer/package_list.json)
+
+## Q. Why vi/vim is not working in Minimal Photon?
+A. We have nano installed by default for file editing in Minimal. Use tdnf to install vim.
+
+## Q. How do I transfer/share files between Photon and my host machine?
+A. We are working on supporting some standard options. Currently, I am using sshfs for file sharing between host and Photon.
+
+## Q. Why is the ISO over 900MB, when I hear that Photon is a minimal installation?
+A. When you mount the ISO to a machine and boot to the Photon installer, you'll be able to choose one of the installation options. Micro currently takes about 260MB; Minimal about 330MB and the Full installation option will take approximately 1.7GB. 
