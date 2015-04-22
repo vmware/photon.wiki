@@ -1,12 +1,26 @@
 #Table of Contents
 * How do I get started with Project Photon?
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* What kind of support comes with Project Photon?
+* How can I contribute to Project Photon?
+* How does Project Photon relate to VMware’s announcement of Project Lightwave?
+* Will VMware continue to support other container host runtime offerings on vSphere?
+* What is Project Photon?
+* Why is VMware creating Project Photon?
+* Why is VMware open-sourcing Project Photon?
+* Why can't I SSH in as root?
+* Why netstat is not working?
+* How to install new packages?
+* Why yum command is not working in minimal?
+* How to build new package RPM?
+* I just booted into freshly installed Photon, why docker ps not working?
+* What is the difference between Micro/Minimal/Full installation of Photon?
+* What packages are included in Micro/Minimal?
+* Why vi/vim is not working in Minimal Photon?
+* How do I transfer/share files between Photon and my host machine?
+* Why is the ISO over 900MB, when I hear that Photon is a minimal installation?
+
+***
+
 ## Q. How do I get started with Project Photon?
 A. You can download the latest Project Photon binaries and documentation including the [Getting Started Guide](https://vmware.github.io/photon). Project Photon has been validated on vSphere 5.5, vSphere 6.0, vCloud Air, VMware Fusion, and VMware Workstation. 
 
