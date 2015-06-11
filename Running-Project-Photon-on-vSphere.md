@@ -23,7 +23,9 @@ Also, follow us @VMwarePhotonfor news and updates.
 
 ## Installing Photon from an ISO Image
 Once the ISO image uploaded to a datastore attached to the host on which you’ll create the Photon VM, create a new virtual machine with the following settings:
-Select  a compatibility  level for your VM, as shown below. Photon doesn’t require any particular compatibility, but VMware recommends that you choose the newest available for your release of vSphere
+Select  a compatibility  level for your VM, as shown below. Photon doesn’t require any particular compatibility, but VMware recommends that you choose the newest available for your release of vSphere.
+
+![vSphere Compatibility](https://github.com/gregmmurray/GS_vSphere/Select_compat.JPG)
 
 For Guest OS Family choose “Linux”, for Guest OS Version choose “Other 3.x Linux (64-bit)”. 
 
