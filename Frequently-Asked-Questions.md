@@ -5,6 +5,7 @@
 * How does Project Photon relate to VMware’s announcement of Project Lightwave?
 * Will VMware continue to support other container host runtime offerings on vSphere?
 * What is Project Photon?
+* How to report a security vulnerability in Project Photon?
 * Why is VMware creating Project Photon?
 * Why is VMware open-sourcing Project Photon?
 * Why can't I SSH in as root?
@@ -44,6 +45,16 @@ Toward those goals, VMware will continue to work with our technology partners to
 # Project Photon
 ## Q. What is Project Photon?
 A. Project Photon is an open source, Linux container host runtime optimized for VMware vSphere®. Project Photon is extensible, lightweight, and supports the most common container formats including Docker, Rocket and Garden. Project Photon includes a small footprint, yum-compatible, package-based lifecycle management system, and can support an rpm-ostree image-based system versioning. When used with development tools and environments such as VMware Fusion®, VMware Workstation™, HashiCorp (Vagrant and Atlas) and a production runtime environment (vSphere, VMware vCloud® Air™), Project Photon allows seamless migration of containers-based Apps from development to production.
+
+## Q. How to report a security vulnerability in Project Photon?
+A. VMware encourages users who become aware of a security vulnerability in VMware products to contact VMware with details of the vulnerability. VMware has established an email address that should be used for reporting a vulnerability. Please send descriptions of any vulnerabilities found to security@vmware.com. Please include details on the software and hardware configuration of your system so that we can duplicate the issue being reported.
+
+Note: We encourage use of encrypted email. Our public PGP key is found at [kb.vmware.com/kb/1055](http://kb.vmware.com/kb/1055).
+
+VMware hopes that users encountering a new vulnerability will contact us privately as it is in the best interests of our customers that VMware has an opportunity to investigate and confirm a suspected vulnerability before it becomes public knowledge.
+
+In the case of vulnerabilities found in third-party software components used in VMware products, please also notify VMware as described above.
+
 
 ## Q. Why is VMware creating Project Photon?
 A. For vSphere customers, Project Photon can extend the  capabilities of the software-defined data center such as security, identity and resource management to containerized workloads. Organizations can then leverage a single infrastructure architecture for both traditional and cloud-native Apps, and leverage existing investments in tools, skills and technologies. This converged environment will simplify operation and troubleshooting, and ease the adoption of Cloud-Native Apps. 
