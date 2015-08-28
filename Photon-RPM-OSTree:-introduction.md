@@ -18,10 +18,10 @@ As drawbacks, I would mention:
 * Administrators need to be aware about the directories re-mapping specific to OSTree and plan accordingly.
 
 
-### Photon with RPM-OStree
+### Photon with RPM-OStree installation profiles:
 Photon takes advantage of RPM-OSTree and offers several installation choices:
 * RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates.
 * RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade.
-* RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed previously.
+* RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance.
 
 
