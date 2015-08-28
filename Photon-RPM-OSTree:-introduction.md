@@ -1,11 +1,24 @@
-# What is OSTree? How about RPM-OStree?
+### What is OSTree? How about RPM-OStree?
 
-OSTree is a tool to manage bootable, immutable, versioned filesystem trees. It is very good at replicating reliably and efficiently a complete filesystem tree. Unlike traditional package managers like rpm or dpkg that that know how to install, uninstall, configure packages, OSTree has no knowledge of the relationship between files. When you add rpm on top of OSTree, it becomes RPM-OSTree, meaning a filetree replication system that is also package-aware. 
+OSTree is a tool to manage bootable, immutable, versioned filesystem trees. Unlike traditional package managers like rpm or dpkg that that know how to install, uninstall, configure packages, OSTree has no knowledge of the relationship between files. But when you add rpm capabilities on top of OSTree, it becomes RPM-OSTree, meaning a filetree replication system that is also package-aware. 
 The idea behind it is to use a client / server architecture to keep your Linux installed machines (physical or VM) in sync with the latest bits, in a predictable and reliable manner. To achieve that, OSTree uses a git-like repository that records the changes to any file and replicate them to any subscriber.
 A system administrator prepares the packages and other configuration on a server box, composes a tree that the host machines will download and then upgrade whenever a new change has been committed.
 You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 
-# Photon with RPM-OStree
+### Why use RPM-OSTree in Photon?
+There are several important benefits:
+* Reliable, efficient: The filetree replication is simple, reliable and efficient. It will only transfer deltas over the network. If you have deployed two almost identical bootable images on same box (differing just by several files), it will not take twice the space. The new tree will have a set of hardlinks to the old tree and only the different files will have a separate copy stored to disk.
+* Atomic: the filetree replication is atomic. At the end of a deployment, you are either booting from one deployment, or the other. There is no "partial deployed bootable image". If anything bad happens during replication or deployment- power loss, network failure, your machine boots from the old image. There is even a tool option to cleanup old deployments - successful or not.
+* Manageable: You are provided simple tools to figure out exactly what packages have been installed, to compare files, configuration and package changes between versions.
+* Predictable, repeatable: A big headache for a system administrator is to maintain a farm of computers with different packages, files and configuration installed in different order, that will result in exponential set of test cases. With RPM-OStree, you get identical, predictable installed systems. 
+
+As drawbacks, I would mention:
+* Some applications configured by user on host may have compatibility issues if they save configuration or download into read only directories like /usr.
+* People not used with "read only" file systems will be disappointed that they could no longer use RPM, yum, tdnf to install whatever they want. Think of this as an "enterprise policy". They may circumvent this by customizing the target directory to a writable directory like /var.
+* Administrators need to be aware about the directories re-mapping specific to OSTree and plan accordingly.
+
+
+### Photon with RPM-OStree
 Photon takes advantage of RPM-OSTree and offers several installation choices:
 * RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates.
 * RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade.
