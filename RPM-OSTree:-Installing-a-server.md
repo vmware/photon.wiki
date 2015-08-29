@@ -4,4 +4,6 @@ The server is created, and you are informed that OSTree repository is exposed vi
 The Apache web server is configured to only serve http requests. If you want to also serve https, you need to take additional steps - install certificates specific to your organization.  
 You may also want to ask your network administrator for a static IP, get a pretty host name and register the Photon server with company's DNS.
 
-Now you are ready to customize the image to be downloaded by hosts. See the next page.
+Now you are ready to customize the image to be downloaded by hosts. See the next page.  
+
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]]
