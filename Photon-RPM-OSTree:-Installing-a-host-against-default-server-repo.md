@@ -5,8 +5,8 @@ This is also the fastest way, as we've included in the ISO an identical copy of 
 Assuming you've already downloaded the [[Photon ISO File|https://bintray.com/artifact/download/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the steps common to all installation profiles (license agreement, disk partitioning), select the "Photon OSTree Host" option.  
 ![PhotonChooseHost](https://cloud.githubusercontent.com/assets/13158414/9564021/f72471f0-4e4c-11e5-9324-84b3841e7f64.png)
 Now continue with setting up a host name (like **photon-host-def**) and a root password, re-confirm.   
-![PhotonSetHostName](https://cloud.githubusercontent.com/assets/13158414/9564530/16e1ea60-4e5f-11e5-90d4-e92497ce7eed.png)   
-![PhotonRootPassword](https://cloud.githubusercontent.com/assets/13158414/9564500/6325be98-4e5e-11e5-8478-ca7e99aad5cd.png)
+![PhotonSetHostName](https://cloud.githubusercontent.com/assets/13158414/9564027/3947aa20-4e4d-11e5-809e-18cbd87aab63.png)   
+![PhotonRootPassword](https://cloud.githubusercontent.com/assets/13158414/9564530/16e1ea60-4e5f-11e5-90d4-e92497ce7eed.png)  
 Then, select "Default OSTree Server" and continue.   
  
 
