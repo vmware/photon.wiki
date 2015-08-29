@@ -14,4 +14,4 @@ Contents
 ***
 
 About the author  
-[[Danut Moraru|mailto:dmoraru@vmware.com]] is a Senior QA Engineer in the Photon OS Development team.
+[Danut Moraru](mailto:dmoraru@vmware.com) is a Senior QA Engineer in the Photon OS Development team.
