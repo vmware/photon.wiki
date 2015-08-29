@@ -8,4 +8,10 @@ Contents
 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
 [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
 [[Installing a Photon RPM-OSTree server|RPM-OSTree:-Installing-a-server]]  
-[[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]  
+[[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]    
+
+
+***
+
+About the author  
+[[Danut Moraru|mailto:dmoraru@vmware.com]] is a Senior QA Engineer in the Photon OS Development team.
