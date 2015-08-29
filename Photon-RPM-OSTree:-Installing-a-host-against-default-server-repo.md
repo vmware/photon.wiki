@@ -1,8 +1,10 @@
 RPM-OSTree Host default installation option will setup a profile similar to Photon Minimal, with the added benefit of being able to self-upgrade.  
 This is the easiest way to deploy a Photon RPM-OSTree host and is targeted at the user who relies on VMware Photon OS team to keep his or her system up-to-date, configured to get its updates from the official Photon TP2 OSTree repository.   
+
 This is also the fastest way, as we've included in the ISO an identical copy of the TP2 "starter" repository that is published online in bintray. The installer pulls the repo from CD, that also reduces to zero the chances to fail due to a networking problem. After successful installation, any update is going to be pulled from the online repository (when Photon OS team makes them available).
 
-Assuming you've already downloaded the [[Photon ISO File|https://bintray.com/artifact/download/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the steps common to all installation profiles (license agreement, disk partitioning), select the "Photon OSTree Host" option.  
+I will not repeat here all the steps to set up a VM and start the ISO installation, you can see them [here].(https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Fusion)
+Assuming you've already downloaded the [[Photon ISO File|https://bintray.com/artifact/download/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the steps common to all installation profiles (license agreement, disk partitioning), select the "Photon OSTree Host" option, which is new for TP2.
 ![PhotonChooseHost](https://cloud.githubusercontent.com/assets/13158414/9564021/f72471f0-4e4c-11e5-9324-84b3841e7f64.png)
 Now continue with setting up a host name (like **photon-host-def**) and a root password, re-confirm.   
 ![PhotonSetHostName](https://cloud.githubusercontent.com/assets/13158414/9564027/3947aa20-4e4d-11e5-809e-18cbd87aab63.png)   
