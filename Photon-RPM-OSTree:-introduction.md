@@ -8,7 +8,7 @@ You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 ###Terminology
 We use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when we refer to the specific Unix command.   
 We use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We then use "rpm-ostree" (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
-Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS.
+Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). It may appear with or without the "RPM-OStree" qualifier, but it means the same thing. 
 
 ### Why use RPM-OSTree in Photon?
 There are several important benefits:
