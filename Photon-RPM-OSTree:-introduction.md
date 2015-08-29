@@ -1,13 +1,14 @@
 ### What is OSTree? How about RPM-OStree?
 
-OSTree is a tool to manage bootable, immutable, versioned filesystem trees. Unlike traditional package managers like rpm or dpkg that that know how to install, uninstall, configure packages, OSTree has no knowledge of the relationship between files. But when you add rpm capabilities on top of OSTree, it becomes RPM-OSTree, meaning a filetree replication system that is also package-aware. 
-The idea behind it is to use a client / server architecture to keep your Linux installed machines (physical or VM) in sync with the latest bits, in a predictable and reliable manner. To achieve that, OSTree uses a git-like repository that records the changes to any file and replicate them to any subscriber.
-A system administrator prepares the packages and other configuration on a server box, composes a tree that the host machines will download and then upgrade whenever a new change has been committed.
+OSTree is a tool to manage bootable, immutable, versioned filesystem trees. Unlike traditional package managers like rpm or dpkg that that know how to install, uninstall, configure packages, OSTree has no knowledge of the relationship between files. But when you add rpm capabilities on top of OSTree, it becomes RPM-OSTree, meaning a filetree replication system that is also package-aware.   
+The idea behind it is to use a client / server architecture to keep your Linux installed machines (physical or VM) in sync with the latest bits, in a predictable and reliable manner. To achieve that, OSTree uses a git-like repository that records the changes to any file and replicate them to any subscriber.  
+A system administrator or an image builder developer prepares the packages and other configuration on a server box, executes a command to compose a filetree that the host machines will download and later incrementally upgrade whenever a new change has been committed.
 You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 
 ###Terminology
-We use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and ostree (in small letters) when we refer to the specific Unix command.   
-We use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We use "Photon RPM-OSTree" when we refer to the application or implementation of RPM-OStree system into Photon OS and rpm-ostree (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.
+We use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when we refer to the specific Unix command.   
+We use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We then use "rpm-ostree" (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
+Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS.
 
 ### Why use RPM-OSTree in Photon?
 There are several important benefits:
