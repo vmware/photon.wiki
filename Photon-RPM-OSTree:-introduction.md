@@ -5,6 +5,10 @@ The idea behind it is to use a client / server architecture to keep your Linux i
 A system administrator prepares the packages and other configuration on a server box, composes a tree that the host machines will download and then upgrade whenever a new change has been committed.
 You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 
+###Terminology
+We use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and ostree (in small letters) when we refer to the specific Unix command.   
+We use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We use "Photon RPM-OSTree" when we refer to the application or implementation of RPM-OStree system into Photon OS and rpm-ostree (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.
+
 ### Why use RPM-OSTree in Photon?
 There are several important benefits:
 * Reliable, efficient: The filetree replication is simple, reliable and efficient. It will only transfer deltas over the network. If you have deployed two almost identical bootable images on same box (differing just by several files), it will not take twice the space. The new tree will have a set of hardlinks to the old tree and only the different files will have a separate copy stored to disk.
