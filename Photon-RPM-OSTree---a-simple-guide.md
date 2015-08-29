@@ -8,4 +8,4 @@ Contents
 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
 [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
 [[Installing a Photon RPM-OSTree server|Photon RPM-OSTree: Introduction#installing-photon-server]]  
-[[Installing a Photon RPM-OStree host against custom server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
+[[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]  
