@@ -24,7 +24,7 @@ The ID listed is actually the first 5 bytes of the commit hash. If you want to s
   refspec    photon:photon/tp2/x86_64/minimal
   ============================================================
 ```
-### 3.4 OSName
+### 3.4 OSname
 The OS Name identifies the operating system installed. All bootable filetrees for the same OS will share the /var directory, in other words applications installed in one booted image into this directory will be available in all other images.  
 If a new set of images are created for a different OS, they will receive a fresh copy of /var that is not shared with the previous OS images. In other words, if a machine is dual boot for different operating systems, they will not share each other's /var content, however they will still merge 3-way /etc.
 
