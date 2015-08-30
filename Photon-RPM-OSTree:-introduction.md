@@ -30,4 +30,4 @@ Photon takes advantage of RPM-OSTree and offers several installation choices:
 * RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance.
 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] [[ < Previous page|Photon-RPM-OSTree:-a-simple-guide]] [[ Next page >|Photon-RPM-OSTree%3A-Installing-a-host-against-default-server-repo]]
