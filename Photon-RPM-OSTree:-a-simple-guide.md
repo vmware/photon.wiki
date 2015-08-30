@@ -7,13 +7,20 @@ Contents
 1.3 [[Why use RPM-OSTree in Photon?|Photon RPM-OSTree: Introduction#why-use-rpm-ostree-in-photon]]  
 1.4 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
 2. [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
-3. [[Concepts in action|Photon-RPM-OStree:-Concepts-in-action]] 
+3. [[Concepts in action|Photon-RPM-OStree:-Concepts-in-action]]  
+3.1 [[Checking the deployed filetree|Photon-RPM-OStree:-Concepts-in-action#31-checking-the-deployed-filetree]]  
+3.2 [[Bootable filetree version|Photon-RPM-OStree:-Concepts-in-action#32-bootable-filetree-version]]  
+3.3 [[Commit ID|Photon-RPM-OStree:-Concepts-in-action#33-commit-id]]  
+3.4 [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]]  
+3.5 [[Bootable filetree version|Photon-RPM-OStree:-Concepts-in-action#32-bootable-filetree-version]]  
+3.6 [[Deployments|Photon-RPM-OStree:-Concepts-in-action#36-deployments]]
 4. [[Host operations|Photon-RPM-OSTree:-Host-operations]]  
-4.1 Upgrade  
-4.2 Rollback  
-4.3 File installation query    
-4.4 Package installation query    
-4.5 Switching to a different repo   
+4.1 [[Upgrade|Photon-RPM-OSTree:-Host-operations#41-upgrade]]  
+4.2 [[Rollback|Photon-RPM-OSTree:-Host-operations#42-rollback]]  
+4.3 [[Deleting a deployed filetree|Photon-RPM-OSTree:-Host-operations#43-deleting-a-deployed-filetree]]  
+4.4 [[File installation query|Photon-RPM-OSTree:-Host-operations#44-file-installation-query]]  
+4.5 [[Package installation query|Photon-RPM-OSTree:-Host-operations#45-package-installation-query]]  
+4.6 [[Switching to a different repo|Photon-RPM-OSTree:-Host-operations#46-switching-to-a-different-repo]]  
 5. [[Installing a Photon RPM-OSTree server|RPM-OSTree:-Installing-a-server]]  
 6. [[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]     
 6. Server operations  
