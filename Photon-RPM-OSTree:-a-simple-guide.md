@@ -1,6 +1,6 @@
 Contents
 
-   [[Preface!Photon OSTree: Preface]]
+   [[Preface!Photon OSTree: Preface]]  
 1. [[Introduction|Photon RPM-OSTree: Introduction]]  
 1.1 [[What is OSTree? How about RPM-OStree?|Photon RPM-OSTree: Introduction#what-is-ostree-how-about-rpm-ostree]]  
 1.2 [[Terminology|Photon RPM-OSTree: Introduction#terminology]]  
