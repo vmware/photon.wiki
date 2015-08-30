@@ -1,16 +1,16 @@
-### What is OSTree? How about RPM-OStree?
+### 1.1 What is OSTree? How about RPM-OStree?
 
 OSTree is a tool to manage bootable, immutable, versioned filesystem trees. Unlike traditional package managers like rpm or dpkg that that know how to install, uninstall, configure packages, OSTree has no knowledge of the relationship between files. But when you add rpm capabilities on top of OSTree, it becomes RPM-OSTree, meaning a filetree replication system that is also package-aware.   
 The idea behind it is to use a client / server architecture to keep your Linux installed machines (physical or VM) in sync with the latest bits, in a predictable and reliable manner. To achieve that, OSTree uses a git-like repository that records the changes to any file and replicate them to any subscriber.  
 A system administrator or an image builder developer prepares the packages and other configuration on a server box, executes a command to compose a filetree that the host machines will download and later incrementally upgrade whenever a new change has been committed.
 You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 
-###Terminology
+###1.2 Terminology
 We use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when we refer to the specific Unix command.   
 We use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We then use "rpm-ostree" (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
 Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). "Server" or "Host" may be used with or without the "Photon" and/or "RPM-OStree" qualifier, but it means the same thing. 
 
-### Why use RPM-OSTree in Photon?
+### 1.3 Why use RPM-OSTree in Photon?
 There are several important benefits:
 * Reliable, efficient: The filetree replication is simple, reliable and efficient. It will only transfer deltas over the network. If you have deployed two almost identical bootable images on same box (differing just by several files), it will not take twice the space. The new tree will have a set of hardlinks to the old tree and only the different files will have a separate copy stored to disk.
 * Atomic: the filetree replication is atomic. At the end of a deployment, you are either booting from one deployment, or the other. There is no "partial deployed bootable image". If anything bad happens during replication or deployment- power loss, network failure, your machine boots from the old image. There is even a tool option to cleanup old deployments - successful or not.
@@ -23,11 +23,11 @@ As drawbacks, I would mention:
 * Administrators need to be aware about the directories re-mapping specific to OSTree and plan accordingly.
 
 
-### Photon with RPM-OStree installation profiles:
+###1.4 Photon with RPM-OStree installation profiles:
 Photon takes advantage of RPM-OSTree and offers several installation choices:
 * RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates.
 * RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade.
 * RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance.
 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] [[ < Previous page|Photon-RPM-OSTree:-a-simple-guide]] [[ Next page >|Photon-RPM-OSTree%3A-Installing-a-host-against-default-server-repo]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[ < Previous page|Photon-RPM-OSTree:-a-simple-guide]] [[ Next page >|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
