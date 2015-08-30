@@ -12,7 +12,7 @@ Contents
 3.2 [[Bootable filetree version|Photon-RPM-OStree:-Concepts-in-action#32-bootable-filetree-version]]  
 3.3 [[Commit ID|Photon-RPM-OStree:-Concepts-in-action#33-commit-id]]  
 3.4 [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]]  
-3.5 [[Bootable filetree version|Photon-RPM-OStree:-Concepts-in-action#32-bootable-filetree-version]]  
+3.5 [[Refspec|Photon-RPM-OStree:-Concepts-in-action#32-bootable-filetree-version]]  
 3.6 [[Deployments|Photon-RPM-OStree:-Concepts-in-action#36-deployments]]
 4. [[Host operations|Photon-RPM-OSTree:-Host-operations]]  
 4.1 [[Upgrade|Photon-RPM-OSTree:-Host-operations#41-upgrade]]  
