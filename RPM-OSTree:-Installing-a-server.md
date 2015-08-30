@@ -6,4 +6,4 @@ You may also want to ask your network administrator for a static IP, get a prett
 
 Now you are ready to customize the image to be downloaded by hosts. See the next page.  
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[ < Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] | [[ Next page >|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] | [[Next page >|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]
