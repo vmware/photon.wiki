@@ -7,14 +7,15 @@ Contents
 1.3 [[Why use RPM-OSTree in Photon?|Photon RPM-OSTree: Introduction#why-use-rpm-ostree-in-photon]]  
 1.4 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
 2. [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
-3. [[Installing a Photon RPM-OSTree server|RPM-OSTree:-Installing-a-server]]  
-4. [[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]    
-5. Host operations  
-5.1 Upgrade  
-5.2 Rollback  
-5.3 File installation query    
-5.4 Package installation query    
-5.5 Switching to a different repo    
+3. [[Concepts in action|Photon-RPM-OStree:-Concepts-in-action]] 
+4. [[Host operations|Photon-RPM-OSTree:-Host-operations]]  
+4.1 Upgrade  
+4.2 Rollback  
+4.3 File installation query    
+4.4 Package installation query    
+4.5 Switching to a different repo   
+5. [[Installing a Photon RPM-OSTree server|RPM-OSTree:-Installing-a-server]]  
+6. [[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]     
 6. Server operations  
 6.1 Starting a fresh repo  
 6.2 Branching  
