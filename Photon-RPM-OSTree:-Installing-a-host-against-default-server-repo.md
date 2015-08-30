@@ -17,4 +17,4 @@ When installation is over, the VM will reboot and will show in grub 1.0_tp2_mini
 ![PhotonHostFirstRebootGrub](https://cloud.githubusercontent.com/assets/13158414/9563860/d1d1ee82-4e47-11e5-9585-b7257db7fa96.png)  
 Boot, login and you are ready to use it!  
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[ < Previous page|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]] | [[ Next page >|RPM-OSTree:-Installing-a-server]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]] | [[ Next page >|RPM-OSTree:-Installing-a-server]]
