@@ -1,6 +1,6 @@
-Contents
+Contents  
+    * [[Preface|RPM-OSTree:-Preface]]  
 
-   [[Preface!Photon OSTree: Preface]]  
 1. [[Introduction|Photon RPM-OSTree: Introduction]]  
 1.1 [[What is OSTree? How about RPM-OStree?|Photon RPM-OSTree: Introduction#what-is-ostree-how-about-rpm-ostree]]  
 1.2 [[Terminology|Photon RPM-OSTree: Introduction#terminology]]  
@@ -23,15 +23,15 @@ Contents
 4.6 [[Switching to a different repo|Photon-RPM-OSTree:-Host-operations#46-switching-to-a-different-repo]]  
 5. [[Installing a Photon RPM-OSTree server|RPM-OSTree:-Installing-a-server]]  
 6. [[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]     
-6. Server operations  
-6.1 Starting a fresh repo  
-6.2 Branching  
-6.3 Versionning  
-6.4 Package addition, removal, upgrade  
-6.5 Composing trees  
-6.6 Filetree checkout  
-7. Rebasing  
-8. Remotes
+7. Server operations  
+7.1 Starting a fresh repo  
+7.2 Branching  
+7.3 Versionning  
+7.4 Package addition, removal, upgrade  
+7.5 Composing trees  
+7.6 Filetree checkout  
+8. Remotes  
+9. Rebasing
 
 ***
 
