@@ -3,9 +3,9 @@ Now that we have a fresh installed host (either as [[default|Photon-RPM-OSTree:-
 ###3.1 Checking the deployment
 The first thing to do is to run a command that tells us what is installed on the machine and when. Since it's a fresh install from the CD, there is only one bootable filetree image deployed.
 ``` 
-    root@photon-host-def [ ~ ]# rpm-ostree status
-      TIMESTAMP (UTC)         VERSION             ID             OSNAME     REFSPEC                           
-    * 2015-08-20 22:27:43     1.0_tp2_minimal     2940e10c4d     photon     photon:photon/tp2/x86_64/minimal 
+root@photon-host-def [ ~ ]# rpm-ostree status
+  TIMESTAMP (UTC)         VERSION             ID             OSNAME     REFSPEC                           
+* 2015-08-20 22:27:43     1.0_tp2_minimal     2940e10c4d     photon     photon:photon/tp2/x86_64/minimal 
 ```  
 ###3.2 Bootable filetree version
 **1.0_tp2_minimal** is not the Linux Photon OS release version, nor daily build, but rather a human readable, self-incrementing version associated with every commit that brings file/package updates. Think of this as version 0. The following versions are going to be 1.0_tp2_minimal.1, 1.0_tp2_minimal.2, 1.0_tp2_minimal.3 and so on.
@@ -65,7 +65,12 @@ drwxr-xr-x  2 root root 4096 Jan  1  1970 sysroot
 lrwxrwxrwx  1 root root   11 Aug 28 20:21 tmp -> sysroot/tmp
 drwxr-xr-x 10 root root 4096 Jan  1  1970 usr
 drwxr-xr-x  7 root root 4096 Aug 28 20:21 var
+```  
+Fast forwarding a bit, if there is a new deployment due to an upgrade or rebase, this new filetree will be added: 
 ```
+
+```
+The **photon** directory in the path is the actual OSName.
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
 
 
