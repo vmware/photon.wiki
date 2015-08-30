@@ -1,5 +1,7 @@
 Contents  
-    * [[Preface|RPM-OSTree:-Preface]]  
+***
+
+   [[Preface|Photon RPM-OSTree:-Preface]]  
 
 1. [[Introduction|Photon RPM-OSTree: Introduction]]  
 1.1 [[What is OSTree? How about RPM-OStree?|Photon RPM-OSTree: Introduction#what-is-ostree-how-about-rpm-ostree]]  
@@ -38,4 +40,4 @@ Contents
 About the author  
 [Danut Moraru](mailto:dmoraru@vmware.com) is a Senior QA Engineer in the Photon OS Development team.  
 
-[[Next page >|Photon RPM-OSTree: Introduction]] 
+[[Next page >|Photon RPM-OSTree:-Preface]]] 
