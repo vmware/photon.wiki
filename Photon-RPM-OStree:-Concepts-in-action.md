@@ -1,7 +1,7 @@
 
 Now that we have a fresh installed host (either as [[default|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] or [[custom|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]), I can explain better the OStree concepts and see them in action.  
-###3.1 Checking the OSTree installation
-The first thing to do is to run a command that tells us what is installed on the machine and when. Since it's a fresh install from the CD, there is only one bootable filetree image.
+###3.1 Checking the deployment
+The first thing to do is to run a command that tells us what is installed on the machine and when. Since it's a fresh install from the CD, there is only one bootable filetree image deployed.
 ``` 
     root@photon-host-def [ ~ ]# rpm-ostree status
       TIMESTAMP (UTC)         VERSION             ID             OSNAME     REFSPEC                           
@@ -11,7 +11,7 @@ The first thing to do is to run a command that tells us what is installed on the
 **1.0_tp2_minimal** is not the Linux Photon OS release version, nor daily build, but rather a human readable, self-incrementing version associated with every commit that brings file/package updates. Think of this as version 0. The following versions are going to be 1.0_tp2_minimal.1, 1.0_tp2_minimal.2, 1.0_tp2_minimal.3 and so on.
 
 ###3.3 Commit ID
-The ID listed is actually the first 5 bytes of the commit hash. If you want to see the entire 32 bytes hex number, just add the 'pretty' formatting option:   
+The ID listed is actually the first 5 bytes of the commit hash. If you want to see the entire 32 bytes hex number, just add the 'pretty' formatting option. The .0 at the end means that this is the default bootable deployment. This will change to 1 when another deployment will take its place as the default.
 ```
     root@photon-host-def [ ~ ]# rpm-ostree status -p 
     ============================================================  
@@ -40,7 +40,32 @@ All we've seen so far are OSTree concepts that are the same, regardless of RPM a
         Version: 1.0_tp2_minimal
         origin refspec: photon:photon/tp2/x86_64/minimal
 ```
-
+Now it all makes sense. The actual filetree is deployed right here:
+```
+root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
+total 36
+lrwxrwxrwx  1 root root    7 Aug 28 20:21 bin -> usr/bin
+drwxr-xr-x  4 root root 4096 Jan  1  1970 boot
+drwxr-xr-x  2 root root 4096 Jan  1  1970 dev
+drwxr-xr-x 34 root root 4096 Aug 28 20:28 etc
+lrwxrwxrwx  1 root root    8 Aug 28 20:21 home -> var/home
+lrwxrwxrwx  1 root root    7 Aug 28 20:21 lib -> usr/lib
+lrwxrwxrwx  1 root root    7 Aug 28 20:21 lib64 -> usr/lib
+lrwxrwxrwx  1 root root    9 Aug 28 20:21 media -> run/media
+lrwxrwxrwx  1 root root    7 Aug 28 20:21 mnt -> var/mnt
+lrwxrwxrwx  1 root root    7 Aug 28 20:21 opt -> var/opt
+lrwxrwxrwx  1 root root   14 Aug 28 20:21 ostree -> sysroot/ostree
+drwxr-xr-x  2 root root 4096 Jan  1  1970 proc
+lrwxrwxrwx  1 root root   12 Aug 28 20:21 root -> var/roothome
+drwxr-xr-x  2 root root 4096 Jan  1  1970 run
+lrwxrwxrwx  1 root root    8 Aug 28 20:21 sbin -> usr/sbin
+lrwxrwxrwx  1 root root    7 Aug 28 20:21 srv -> var/srv
+drwxr-xr-x  2 root root 4096 Jan  1  1970 sys
+drwxr-xr-x  2 root root 4096 Jan  1  1970 sysroot
+lrwxrwxrwx  1 root root   11 Aug 28 20:21 tmp -> sysroot/tmp
+drwxr-xr-x 10 root root 4096 Jan  1  1970 usr
+drwxr-xr-x  7 root root 4096 Aug 28 20:21 var
+```
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
 
 
