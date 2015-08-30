@@ -30,9 +30,14 @@ If a new set of images are created for a different OS, they will receive a fresh
 
 ### 3.5 Refspec
 The **Refspec** is a branch inside the repo, expressed in a hierarchical way. In this case, it's the default branch that will receive package updates for the Photon OS 1.0 TP2 Minimal installation profile on Intel platforms. There could be other branches in the future, for example photon/tp2/x86_64/full that will match the Full installation profile (full set of packages installed).  
-Think of Refspec as the head of the minimal branch (just like in git), in fact **minimal** is a file inside the repo that contains the latest commit ID for that branch.  
-The **photon:** prefix in the Refspec is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  
+Think of Refspec as the head of the minimal branch (just like in git) at the origin repo, in fact **minimal** is a file inside the repo that contains the latest commit ID for that branch.  The local repo keeps track of it.
+```
+root@photon-host-def [ ~ ]# cat /ostree/repo/refs/remotes/photon/photon/tp2/x86_64/minimal 
+2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
+```
+The **photon:** prefix in the Refspec listed by `rpm-ostree status` corresponds to the first **photon** directory in the local remotes path and is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  The second **photon** is part of the Refspec path itself.
 
+### 3.6 Deployments
 All we've seen so far are OSTree concepts that are the same, regardless of RPM added or not on top of it. The same information can be obtained running:
 ```
   root@photon-host-def [ ~ ]# ostree admin status
@@ -40,8 +45,12 @@ All we've seen so far are OSTree concepts that are the same, regardless of RPM a
       Version: 1.0_tp2_minimal
       origin refspec: photon:photon/tp2/x86_64/minimal
 ```
-### 3.6 Deployments
-Now it all makes sense. The actual filetree is deployed right here:
+But where is this information stored? As you may have guessed, the local repo stores the heads of the deployments just like in Git:  
+```
+root@photon-host-def [ ~ ]# cat /ostree/repo/refs/heads/ostree/0/1/0 
+2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
+```
+Based on that, it could find the root of the deployment. The actual filetree is deployed right here:
 ```
 root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d
 90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
