@@ -32,7 +32,8 @@ If a new set of images are created for a different OS, they will receive a fresh
 The **Refspec** is a branch inside the repo, expressed in a hierarchical way. In this case, it's the default branch that will receive package updates for the Photon OS 1.0 TP2 Minimal installation profile on Intel platforms. There could be other branches in the future, for example photon/tp2/x86_64/full that will match the Full installation profile (full set of packages installed).  
 Think of Refspec as the head of the minimal branch (just like in git) at the origin repo, in fact **minimal** is a file inside the repo that contains the latest commit ID for that branch.  The local repo keeps track of it.
 ```
-root@photon-host-def [ ~ ]# cat /ostree/repo/refs/remotes/photon/photon/tp2/x86_64/minimal 
+root@photon-host-def [ ~ ]# cat /ostree/repo/refs/remotes/photon/
+photon/tp2/x86_64/minimal 
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 ```
 The **photon:** prefix in the Refspec listed by `rpm-ostree status` corresponds to the first **photon** directory in the local remotes path and is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  The second **photon** is part of the Refspec path itself.
@@ -102,6 +103,6 @@ drwxrwxrwt  2 root root 4096 Aug 28 20:21 tmp
 drwxr-xr-x 11 root root 4096 Aug 28 20:28 usrlocal
 ```
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] | [[Next page >|Photon-RPM-OSTree:-Host-operations]] 
 
 
