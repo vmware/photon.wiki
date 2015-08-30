@@ -16,9 +16,9 @@ Contents
 5.4 Package installation query    
 5.5 Switching to a different repo    
 6. Server operations  
-6.1 Starting a fresh repo 
-6.2 Branching
-6.3 Versionning 
+6.1 Starting a fresh repo  
+6.2 Branching  
+6.3 Versionning  
 6.4 Package addition, removal, upgrade  
 6.5 Composing trees  
 6.6 Filetree checkout  
