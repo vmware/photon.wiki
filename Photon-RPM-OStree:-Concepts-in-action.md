@@ -43,7 +43,8 @@ All we've seen so far are OSTree concepts that are the same, regardless of RPM a
 ### 3.6 Deployments
 Now it all makes sense. The actual filetree is deployed right here:
 ```
-root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
+root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d
+90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
 total 36
 lrwxrwxrwx  1 root root    7 Aug 28 20:21 bin -> usr/bin
 drwxr-xr-x  4 root root 4096 Jan  1  1970 boot
