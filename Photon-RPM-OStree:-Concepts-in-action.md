@@ -1,6 +1,6 @@
 
 Now that we have a fresh installed host (either as [[default|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] or [[custom|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]), I can explain better the OStree concepts and see them in action.  
-###3.1 Checking the deployment
+###3.1 Checking the deployed filetree
 The first thing to do is to run a command that tells us what is installed on the machine and when. Since it's a fresh install from the CD, there is only one bootable filetree image deployed.
 ``` 
 root@photon-host-def [ ~ ]# rpm-ostree status
@@ -40,6 +40,7 @@ All we've seen so far are OSTree concepts that are the same, regardless of RPM a
         Version: 1.0_tp2_minimal
         origin refspec: photon:photon/tp2/x86_64/minimal
 ```
+### 3.6 Deployments
 Now it all makes sense. The actual filetree is deployed right here:
 ```
 root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
@@ -70,7 +71,27 @@ Fast forwarding a bit, if there is a new deployment due to an upgrade or rebase,
 ```
 
 ```
-The **photon** directory in the path is the actual OSName.
+The **photon** directory in the path is the actual OSName. Multiple deployments of same OS will share a writable /var folder.  
+```
+root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/var
+total 52
+drwxr-xr-x  5 root root 4096 Aug 28 20:28 cache
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 home
+drwxr-xr-x 12 root root 4096 Aug 28 20:28 lib
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 local
+lrwxrwxrwx  1 root root   11 Aug 28 20:21 lock -> ../run/lock
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 log
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 mail
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 mnt
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 opt
+drwx------  2 root root 4096 Aug 29 18:16 roothome
+lrwxrwxrwx  1 root root    6 Aug 28 20:21 run -> ../run
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 spool
+drwxr-xr-x  2 root root 4096 Aug 28 20:28 srv
+drwxrwxrwt  2 root root 4096 Aug 28 20:21 tmp
+drwxr-xr-x 11 root root 4096 Aug 28 20:28 usrlocal
+```
+
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
 
 
