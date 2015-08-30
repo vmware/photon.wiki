@@ -80,9 +80,9 @@ drwxr-xr-x  7 root root 4096 Aug 28 20:21 var
 ```  
 Fast forwarding a bit, if there is a new deployment due to an upgrade or rebase, this new filetree will be added: 
 ```
-
+(todo: add content)
 ```
-The **photon** directory in the path is the actual OSName. Multiple deployments of same OS will share a writable /var folder.  
+The **photon** directory in the path is the actual OSname. Multiple deployments of same OS will share a writable /var folder.  
 ```
 root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/var
 total 52
