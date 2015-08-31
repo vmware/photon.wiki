@@ -1,130 +1,57 @@
-## Introduction
-Project Photon is a secure, fully-customizable container host optimized for the VMware platform. By following this guide, you will be able to deploy it within your organization’s vCloud Air Application Catalog.
+# What is Photon OS?
+Photon OS is a tech preview of an open source, Linux container host runtime optimized for vSphere. Photon OS is extensible, lightweight, and supports the most common container formats including Docker, Rocket (rkt) and Garden.
+Photon OS includes a small footprint, yum-compatible, package-based lifecycle management system – called “tdnf”- and, alternatively, supports an rpm-ostree image-based system versioning.
 
-## Prerequisites
-Prior to starting, it is expected that you have a vCloud Air Account. If your organization doesn’t already have one, you may register for an On Demand Account [here](http://vcloud.vmware.com/service-offering/virtual-private-cloud-ondemand).
+When used with development tools and environments such as VMware Fusion, VMware Workstation, HashiCorp (Vagrant and Atlas) and production runtime environment (vSphere, vCloud Air), Photon OS allows seamless migration of container based apps from development to production.  
 
-## Downloading Project Photon
+# Introduction
+This document explains how to get started using Photon OS as a runtime environment for Linux containers by running Photon OS as a VM instance on vCloud Air.  This guide will provide instructions on deploying Photon OS from the vCloud Air public catalog. 
 
-For the purpose of this, the quickest way is to download the ISO directly from [here](https://dl.bintray.com/vmware/photon/iso/1.0/x86_64/latest/photon.iso)
+Once Photon OS is installed, this guide will also provide instructions on how to demonstrate how simple it can be to deploy a containerized application with Docker and will highlight the installation of a web server simply by running one command!
 
-## Creating a Project Photon vApp on vCloud Air
-A catalog item is a common repository for applications that can be deployed within your vCloud Air Organisations. It contains not only ISO’s, but also virtual machines, and collectively vApps that also encompass Network Topologies.
+# Photon OS on vCloud Air Prerequisites
+The following items are required for preparing and launching Photon OS on Google Compute Engine:
 
-1. Login to vCloud Air – http://vca.vmware.com/ and then select the appropriate VDC.
+* An account on vCloud Air
 
-	![select vdc](https://cloud.githubusercontent.com/assets/7535071/7181035/9a11c48a-e48a-11e4-9306-6409acd9f543.jpg)
+With the TP2 release, Photon OS is published in the vCloud Air catalog. Therefore, it is no longer to download a Photon OS image before getting started. 
 
-2. Once inside your vCloud Air virtual datacenter select _**Manage Catalogs in vCloud Director **_ on the far right of screen.
-
-	![manage catalogs](https://cloud.githubusercontent.com/assets/7535071/7181065/e423cfa0-e48a-11e4-8fdd-56d1a817749b.jpg)
-
-3. Select the **_Media & Other**_ tab and _**_**upload the Project Photon ISO which you have downloaded in the previous step, by clicking on the upload icon.
-
-4. From your this page, Select “My Cloud” on the navigation bar, followed by  so that we can start creating your Project Photon vApp.
-	![my cloud](https://cloud.githubusercontent.com/assets/7535071/7181322/28264eec-e48d-11e4-9b78-d2dd3c059864.jpg)
-
-5. Click the `Build New vApp button` 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956716/46d3dd64-d93e-11e4-823a-ca3fd5a19349.png)
-
-6. Define the Name, Runtime lease and storage lease values as desired.
-
-	![name and location](https://cloud.githubusercontent.com/assets/7535071/7180035/0e4bc1de-e481-11e4-847f-d518762878b2.jpg)
-
-7. Select the “New Virtual Machine” button
-
-	![click new vm](https://cloud.githubusercontent.com/assets/7535071/7179968/6512637a-e480-11e4-9278-755ecf3fa2e2.jpg)
-
-8. Name the Virtual Machine (note that the hostname will inherit this value), set the _Operating System Family _to **Linux ** and the _Operating System_ to **Other Linux (64-bit)**. Set the desired CPU configuration, amount of memory and disk space needed as needed. When the dialog box closes, be sure to hit the Next button to proceed.
-
-	![new vm](https://cloud.githubusercontent.com/assets/7535071/7179904/d9f2d0a4-e47f-11e4-860e-4cd6594fa776.jpg)
-_Note: VMware recommends at least 2CPU cores & 384MB of RAM for Photon, with additional memory recommended depending on the number and size of your containers. _
-
-9. Select your desired Storage Policy
-
-	![storage policy](https://cloud.githubusercontent.com/assets/7535071/7179879/a9e768c0-e47f-11e4-98d2-4d584b0f4838.jpg)
-
-10. For this example we will connect the Project Photon VM directly to the routed org network to simplify the required NAT rules to access our application. In your environment, configure the networking as appropriate for the desired connectivity within your vCloud Air environment. Be sure to change the IP Assignment to DHCP, as the currently shipping version of VMware Tools in Photon does not support guest customisation. This limitation means that selecting IP Pool settings will not provide an IP address to the VM. Once you have completed this step, click the Finish button. 
-
-	![configure network](https://cloud.githubusercontent.com/assets/7535071/7179636/60780f84-e47d-11e4-895c-5bd846227b78.jpg)
-
-11. Back on your My Cloud screen, double click your Photon vApp
-
-	![doubleclick](https://cloud.githubusercontent.com/assets/7535071/7179709/e8ce2af8-e47d-11e4-96ed-f9e89aaa1ae7.jpg)
-
-12. Right click the Project Photon VM and select “Insert CD/DVD from Catalog…” 
-
-	![insert media](https://cloud.githubusercontent.com/assets/7535071/7180316/f58d95fc-e483-11e4-8513-72211c2ce9ba.jpg)
-
-13. Select the Project Photon ISO file and click `Insert`.
-
-	![insert cd](https://cloud.githubusercontent.com/assets/7535071/7179634/6077afee-e47d-11e4-808a-ab28c5db00a4.jpg)
-
-14. Once the CD is inserted (note that the CD icon changes to blue) click on the Start button.
-
-	![power on](https://cloud.githubusercontent.com/assets/7535071/7179639/607e5786-e47d-11e4-929a-626ee733b9b1.jpg)
-
-15. Follow the on-screen instruction and install Project Photon 
-
-	![install](https://cloud.githubusercontent.com/assets/7535071/7181897/306cfc8c-e491-11e4-83f7-a82a0598ce5c.jpg)
-
-16. Once the installation is complete, eject the media and return to your My Cloud page. Right click your vApp and select `“Add to Catalog…”`
+# Creating a Photon OS Instance
+Begin by logging into your vCloud Air account and selecting the Service into which you'd like to deploy your Photon OS instance. In this example, we'll use the Virtual Private Cloud OnDemand Service. 
  
-	![add to catalog](https://cloud.githubusercontent.com/assets/7535071/7179637/60787b86-e47d-11e4-9ded-b8d4087087b5.jpg)
+Once you've selected the Service for your instance, you'll need to specify the Location for your virtual datacenter from the list of vCloud Air locations. Clicking "Continue" will start the process of creating your virtual datacenter, an associated gateway and a routed network. 
 
-17. Select the Catalog to add the Project Photon vApp to, ensure that “Make identical copy” is selected and then click OK.    
-	
-	![add to catalog detail](https://cloud.githubusercontent.com/assets/7535071/7180380/85760122-e484-11e4-8f69-8f0ccbf9faa9.jpg)
+Once your virtual datacenter is created, you're ready to click the "Create your first virtual machine" button to create your Photon OS instance. 
+ 
+After you click the "Create your first virtual machine" button, you'll be presented the list of templates available in vCloud Air. Select the "64 Bit" option of VMware Photon OS - Tech Preview 2 and click the "Cotninue" button
+ 
+Before vCloud Air can create your Photon OS VM, you need to confirm the hardware configuration. The defaults presented are the recommended values; adjust as necessary to accommodate the container workloads that you expect to run in this Photon OS instance. Once you're satisfied with the hardware configuration, click "Create Virtual Machine" Once complete, you should see your powered-on Photon OS instance ready to start the Docker engine and run a container workload.
+ 
+# Installing a Containerized Application to Help Demonstrate Capability
+Now that you have your container runtime environment up and running, you may be wondering, “what can I do now?” A command prompt is not the most exciting!  To help to demonstrate the ease in which you can deploy a containerized application, we will showcase how you can quickly get a Web Server up and running.
+For this example, we will use the popular open source Web Server Nginx. The Nginx application has a customized VMware package and published as a dockerfile and can be downloaded, directly, through the Docker module from the Docker Hub.
 
-## Getting Containers Running with Project Photon
-Now that you’ve created a Project Photon vApp in your catalog, you must deploy a vApp from the catalog entry to create a container host and, then, launch containers. 
+To run Docker from the command prompt, enter the command below to initialize the Docker engine:
 
-1. Login to vCloud Air - https://vca.vmware.com/ and select your virtual datacenter.
-	![select vdc](https://cloud.githubusercontent.com/assets/7535071/7181035/9a11c48a-e48a-11e4-9306-6409acd9f543.jpg)
+'systemctl start docker'
 
-2. To deploy your Project Photon vApp, click “Add One”.
-	
-	![add one](https://cloud.githubusercontent.com/assets/7535071/7181508/9e60f430-e48e-11e4-879e-91f917bf6be8.jpg)
+To ensure Docker daemon service runs on every subsequent VM reboot, enter:
 
-3. Select Project Photon from your catalog (not the public VMware catalog).   
-	
-	![select photon](https://cloud.githubusercontent.com/assets/7535071/7181510/9eabd8a6-e48e-11e4-8e2f-ba3010bc121e.jpg)
+'systemctl enable docker'
 
-4. Enter a name for the vApp, a name for the computer and then click “Deploy This Virtual Machine”.       
-	![names](https://cloud.githubusercontent.com/assets/7535071/7181548/f41b8840-e48e-11e4-9240-0d7a40d59cee.jpg)
+Now the Docker daemon service is running, you're almost ready to “pull” and start the Nginx Web Server container from Docker Hub.  First, you'll need to ensure that you've configured your vCloud Air VM to be connected to the Internet by following the instructions found, [here](http://vcloud.vmware.com/using-vcloud-air/tutorials/connecting-a-virtual-machine-to-recieve-data-from-the-internet).  Once your Photon OS VM is connected to the Internet, the Docker engine can pull images from the Docker hub; to pull down the VMware-modified nginx container, type the following command:
 
-5. After a few moments you will see a notification that your virtual machine has been successfully created. Select the Project Photon virtual machine, and then click the Power On button.
+'docker run -d -p 80:80 vmwarecna/nginx'
 
-	![power on vapp](https://cloud.githubusercontent.com/assets/7535071/7181615/680a2fcc-e48f-11e4-94ae-615ffcb43707.jpg)
+This will then pull the Nginx Web Server files and appropriate dependent containers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run:
+ 
+Once “docker run” process is completed, you will be returned to the command prompt.  You now have a fully active website up and running through typing just a single command within Photon OS using containers.
 
-6. We will need to get the IP of the VM in order to configure the NAT rule(s), so click into your VM, and then select the Networks tab. Make note of both the Virtual Machine IP and the Gateway IP.            
-	
-	![network details](https://cloud.githubusercontent.com/assets/7535071/7182069/540529ac-e492-11e4-941c-0ef92539fc60.jpg)
+To test that your Web Server is active, we need to get the IP address of the Photon OS Virtual Machine. To get the IP address, enter the following command 'ifconfig'. This command will display a list of network adapters connected to the virtual machine.  Typically, the web server daemon will be bound on “eth0;” record the IP address associated with eth0. Alternatively, visit the network tab of the status page of your Photon OS instance where the IP address is listed under “Virtual Machine IP."
+ 
+Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen should appear and that will show that your web server is active:
+ 
+You can now run any other containerized application from Docker Hub or your own containerized application within Photon OS.
 
-7. Select the appropriate gateway for your virtual datacenter.
+We hope you enjoy using Photon OS as much as we enjoy creating it!
 
-	![image](https://cloud.githubusercontent.com/assets/49066/6956806/2c5105c4-d93f-11e4-8b5d-96f9852ce20c.png)
-
-8. Create a new Destination NAT rule. 
-
-	![image](https://cloud.githubusercontent.com/assets/49066/6956808/31e5f382-d93f-11e4-91a8-0c180d846624.png)
-
-9. Configure the NAT rule as follows to enable SSH access to your VM. Use the IP address details noted in step 6.  
-
-	![ssh nat rule](https://cloud.githubusercontent.com/assets/7535071/7182139/cd5a9f12-e492-11e4-8d4e-1b4523fa9021.jpg)
-
-10. Create another Destination NAT rule and configure it for HTTP access to your application. Use the IP address details noted in step 6. 
-
-	![http nat](https://cloud.githubusercontent.com/assets/7535071/7182140/cda24dee-e492-11e4-8385-8a9684cc1e8c.jpg)
-
-### Enable HTTP access to your Project Photon instance running on vCloud Air
-Configure HTTP (Port 80) access on the Edge Gateway that is responsible for the Project Photon traffic. Now, record the External IP (Home > Gateways Tab) that you’re exposing for Project Photon from the Gateway IP.
-
-## Run the Docker container
-Start the Docker service so that it is enabled at boot time:
-`$ systemctl enable docker && systemctl start docker`
-Now to bring up a Docker container with Nginx simply run:
-`$ docker run -p 80:80 vmwarecna/nginx`
-Then navigate your browser to the recorded IP from the previous step, and you should see a fresh Nginx installation and welcome screen.
-
-![image](https://cloud.githubusercontent.com/assets/49066/7112367/52982e80-e20c-11e4-8eee-0ea176435bdc.png)
