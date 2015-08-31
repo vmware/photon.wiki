@@ -40,15 +40,15 @@ For this example, we will use the popular open source Web Server Nginx. The Ngin
 
 To run Docker from the command prompt, enter the command below to initialize the Docker engine:
 
-'systemctl start docker'
+`systemctl start docker`
 
 To ensure Docker daemon service runs on every subsequent VM reboot, enter:
 
-'systemctl enable docker'
+`systemctl enable docker`
 
 Now the Docker daemon service is running, you're almost ready to “pull” and start the Nginx Web Server container from Docker Hub.  First, you'll need to ensure that you've configured your vCloud Air VM to be connected to the Internet by following the instructions found, [here](http://vcloud.vmware.com/using-vcloud-air/tutorials/connecting-a-virtual-machine-to-recieve-data-from-the-internet).  Once your Photon OS VM is connected to the Internet, the Docker engine can pull images from the Docker hub; to pull down the VMware-modified nginx container, type the following command:
 
-'docker run -d -p 80:80 vmwarecna/nginx'
+`docker run -d -p 80:80 vmwarecna/nginx`
 
 This will then pull the Nginx Web Server files and appropriate dependent containers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run:
  
