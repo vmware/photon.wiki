@@ -39,7 +39,7 @@ photon/tp2/x86_64/minimal
 The **photon:** prefix in the Refspec listed by `rpm-ostree status` corresponds to the first **photon** directory in the local remotes path and is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  The second **photon** is part of the Refspec path itself.
 
 ### 3.6 Deployments
-All we've seen so far are OSTree concepts that are the same, regardless of RPM added or not on top of it. The same information can be obtained running:
+We've used so far rpm-ostree, but the same information can be obtained running an ostree command:
 ```
   root@photon-host-def [ ~ ]# ostree admin status
   * photon 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
@@ -77,6 +77,13 @@ drwxr-xr-x  2 root root 4096 Jan  1  1970 sysroot
 lrwxrwxrwx  1 root root   11 Aug 28 20:21 tmp -> sysroot/tmp
 drwxr-xr-x 10 root root 4096 Jan  1  1970 usr
 drwxr-xr-x  7 root root 4096 Aug 28 20:21 var
+```  
+So how is a deployment linked to a specific branch, originating from a remote repo? Well, there is a file next to the deployed filetree root directory with the same name and **.origin** suffix, that contains exactly this info:
+```
+root@photon-host-def [ ~ ]# cat /ostree/deploy/photon/deploy  
+/2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0.origin 
+[origin]
+refspec=photon:photon/tp2/x86_64/minimal
 ```  
 Fast forwarding a bit, if there is a new deployment due to an upgrade or rebase, this new filetree will be added: 
 ```
