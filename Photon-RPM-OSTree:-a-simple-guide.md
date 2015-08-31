@@ -8,6 +8,7 @@ Contents
 1.2 [[Terminology|Photon RPM-OSTree: Introduction#terminology]]  
 1.3 [[Why use RPM-OSTree in Photon?|Photon RPM-OSTree: Introduction#why-use-rpm-ostree-in-photon]]  
 1.4 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
+1.5 [[How to read this book|Photon-RPM-OSTree:-introduction#15-how-to-read-this-book]]
 2. [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
 3. [[Concepts in action|Photon-RPM-OStree:-Concepts-in-action]]  
 3.1 [[Checking the deployed filetree|Photon-RPM-OStree:-Concepts-in-action#31-checking-the-deployed-filetree]]  
