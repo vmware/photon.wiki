@@ -46,12 +46,12 @@ We've used so far `rpm-ostree`, but the same information can be obtained running
       Version: 1.0_tp2_minimal
       origin refspec: photon:photon/tp2/x86_64/minimal
 ```
-But where is this information stored? As you may have guessed, the local repo stores the heads of the deployments just like in Git:  
+But where is this information stored? As you may have guessed, the local repo stores the heads of the deployed trees - the most recent commitment ID, just like Git does:  
 ```
 root@photon-host-def [ ~ ]# cat /ostree/repo/refs/heads/ostree/0/1/0 
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 ```
-Based on that, it could find the root of the deployment. The actual filetree is deployed right here:
+Based on that, it could find the root of the deployment when it boots. The actual filetree is deployed right here:
 ```
 root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d
 90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
@@ -80,8 +80,8 @@ drwxr-xr-x  7 root root 4096 Aug 28 20:21 var
 ```  
 So how is a deployment linked to a specific branch, originating from a remote repo? Well, there is a file next to the deployed filetree root directory with the same name and **.origin** suffix, that contains exactly this info:
 ```
-root@photon-host-def [ ~ ]# cat /ostree/deploy/photon/deploy  
-/2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0.origin 
+root@photon-host-def [ ~ ]# cat /ostree/deploy/photon/deploy/2940e10c4d
+90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0.origin 
 [origin]
 refspec=photon:photon/tp2/x86_64/minimal
 ```  
