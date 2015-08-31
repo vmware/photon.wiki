@@ -65,8 +65,7 @@ gpgcheck=1
 enabled=1
 skip_if_unavailable=True
 ```
-In this case, `rpm-ostree` is instructed to download its RPMS from the bintray URL, that is the location of an online RPMS repo maintained by the WMware Photon OS team.  
-
+In this case, `rpm-ostree` is instructed to download its RPMS from the bintray URL, that is the location of an online RPMS repo maintained by the WMware Photon OS team. To make sure those packages are genuine, signed by VMware, the signature is checked using the official public key.
 
 
 ### 7.3 Starting a fresh repo  
