@@ -50,7 +50,7 @@ There are some mandatory settings, some optional. I'm only going to explain the 
 * **packages** is the list of packages that are to be included, in this case, in the Minimal installation profile. But where are these packages located?
 * **repos** is a multi-value setting that tells RPM-OSTree in what RPMS repositories to look for packages. In this case, it looks in the current directory for a "photon" repo configuration file, that is a .repo file starting with a [photon] section. There is such a file: **photon-ostree.repo**, that is in fact a link to **photon.repo** in /etc/yum.repos.d directory.
  
-### 7.1 RPMS repo
+### 7.2 RPMS repo
 RPM-OStree uses the same standard RPMS repositories, that yum installs from.
 ``` 
 root [ /srv/rpm-ostree ]# ls /etc/yum.repos.d/
@@ -72,13 +72,13 @@ So what's in an RPM repository? If we point the browser to https://dl.bintray.co
 * x86_64 - platform dependent packages for Intel 32 and 64 bits CPUs.
 * repodata - internal repo management data, like a catalog of all packages, and for every package its name, id, version, architecture and full path file/directory list. There is also a compressed XML file containing the history of changelogs extracted from github, as packages in RPM format were built by Photon OS team members from sources.
 
-Fortunately, you don't need to download the packages from the online repository, unless there are some new ones or updated versions of them, added by the Photon team after shipping Technology Preview 2. A copy of the starter RPMS repository (as of the TP2 shipping date) has been included on the CD-ROM and you can access it.
+Fortunately, to compose a tree, you don't need to download the packages from the online repository, unless there are some new ones or updated versions of them, added by the Photon team after shipping Technology Preview 2. A copy of the starter RPMS repository (as of the TP2 shipping date) has been included on the CD-ROM and you can access it.
 ```
 root [ /srv/rpm-ostree ]# mount /dev/cdrom
 root [ /srv/rpm-ostree ]# ls /mnt/cdrom/RPMS
 noarch  repodata  x86_64
 ```
-All you have to do now is to replace the "repos": ["photon"] entry by "repos": ["photon-iso"], which will point to the RPMS repo on CD-ROM, rather than the online repo. In fact, that's precisely what the server installer does, to save time, bandwith and reduce to zero the risk of failure because of a networking issue. (This comes at the expense of increased size for the ISO).
+All you have to do now is to replace the `"repos": ["photon"]` entry by `"repos": ["photon-iso"]`, which will point to the RPMS repo on CD-ROM, rather than the online repo. In fact, that's precisely what the server installer does, to save time, bandwith and reduce to zero the risk of failure because of a networking issue. (This comes at the expense of increased size for the ISO).
 ```
 root [ /srv/rpm-ostree ]# cat /etc/yum.repos.d/photon-iso.repo 
 [photon-iso]
@@ -90,7 +90,13 @@ enabled=0
 skip_if_unavailable=True
 ```
 
-### 7.3 Starting a fresh repo  
+### 7.3 Automatic version prefix
+If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
+It's a good idea to start a versionning scheme of your own, so that your customized Photon builds that may get different packages of your choice don't get the same version numbers as the official Photon team builds, coming from VMware's bintray OSTree repository. There is no conflict, it's just confusing to have same name for different commits coming from different repos!  
+So if you work for a company named Big Data Inc., you may want to switch to a new versionning scheme `"automatic_version_prefix": "1.0_tp2_bigdata"`.
+
+### 7.4 Starting a fresh repo  
+
 
 ### 7.4 Branching  
 
@@ -102,4 +108,4 @@ skip_if_unavailable=True
 
 ### 7.6 Filetree checkout  
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] 
