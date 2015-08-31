@@ -1,5 +1,5 @@
 
-Now that we have a fresh installed host (either as [[default|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] or [[custom|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]), I can explain better the OStree concepts and see them in action.  
+Now that we have a fresh installed host (either as [[default|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] or [[custom|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]), I can explain better the OStree concepts and see them in action.  
 ###3.1 Checking the deployed filetree
 The first thing to do is to run a command that tells us what is installed on the machine and when. Since it's a fresh install from the CD, there is only one bootable filetree image deployed.
 ``` 
