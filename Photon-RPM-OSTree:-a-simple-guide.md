@@ -1,5 +1,3 @@
-[[Next page >|Photon-RPM-OSTree:-Preface]]
-***
 Contents  
 ***
 
