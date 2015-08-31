@@ -24,8 +24,8 @@ Contents
 4.4 [[File installation query|Photon-RPM-OSTree:-Host-operations#44-file-installation-query]]  
 4.5 [[Package installation query|Photon-RPM-OSTree:-Host-operations#45-package-installation-query]]  
 4.6 [[Switching to a different repo|Photon-RPM-OSTree:-Host-operations#46-switching-to-a-different-repo]]  
-5. [[Installing a Photon RPM-OSTree server|RPM-OSTree:-Installing-a-server]]  
-6. [[Installing a Photon RPM-OStree host against custom server repo|RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]     
+5. [[Installing a Photon RPM-OSTree server|Photon-RPM-OSTree:-Installing-a-server]]  
+6. [[Installing a Photon RPM-OStree host against custom server repo|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]     
 7. [[Server operations|Photon-RPM-OSTree:-Server-operations]]  
 7.1 Starting a fresh repo  
 7.2 Branching  
