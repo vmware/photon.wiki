@@ -14,6 +14,7 @@ In order to install and start using Photon OS with VMware Fusion the following p
 * Recommended 2GB of free RAM
 * Recommended at least 300MB of free disk space
 * Photon OS ISO or OVA
+
 This guide is based on the version 7.1.2 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised. Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
 
 ![](https://cloud.githubusercontent.com/assets/11306358/9568018/0429361c-4f04-11e5-9e50-8f6ec29bcdf0.jpg)
