@@ -6,8 +6,8 @@ A system administrator or an image builder developer prepares the packages and o
 You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 
 ###1.2 Terminology
-We use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when we refer to the specific Unix command.   
-We use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We then use "rpm-ostree" (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
+I use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. We preffer "OSTree" when we refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when we refer to the specific Unix command.   
+I use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. We then use "rpm-ostree" (small letters) when we refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
 Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). "Server" or "Host" may be used with or without the "Photon" and/or "RPM-OStree" qualifier, but it means the same thing. 
 
 ### 1.3 Why use RPM-OSTree in Photon?
@@ -29,5 +29,10 @@ Photon takes advantage of RPM-OSTree and offers several installation choices:
 * RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade.
 * RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance.
 
+###1.5 How to read this book
+I've tried to structure this book to be used both as a sequential read and as a reference documentation.   
+If you are just interested in deploying a host system and keeping it up to date, then read chapters 2 and 4.   
+If you want to install your own server and experiment with customizing packages for your Photon hosts, then read chapters 5, 6 and 7. There are references to the concepts discussed if you need to understand them better.  
+However, if you want to read page by page, you may find at times that some concepts are presented first in great detail that may be hard to follow, but I promise they will make sense in the later pages. 
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[ < Previous page|Photon-RPM-OSTree:-a-simple-guide]] [[ Next page >|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
