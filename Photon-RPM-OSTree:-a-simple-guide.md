@@ -34,10 +34,11 @@ Contents
 7.6 Filetree checkout  
 8. Remotes  
 9. Rebasing
+10. Running container applications
 
 ***
 
 About the author  
 [Danut Moraru](mailto:dmoraru@vmware.com) is a Senior QA Engineer in the Photon OS Development team.  
 
-[[Next page >|Photon-RPM-OSTree:-Preface]]] 
+[[Next page >|Photon-RPM-OSTree:-Preface]]
