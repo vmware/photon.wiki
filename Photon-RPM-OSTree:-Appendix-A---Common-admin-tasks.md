@@ -7,4 +7,4 @@ By the fault, as a security measure, Photon OS comes with ssh turned off. To tur
 Now you could login remotely: ssh root@<your_IP_address> and also use scp (secure copy).   
 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-running-container- applications-bewteen-bootable-images]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Running-container-applications-bewteen-bootable-images]]
