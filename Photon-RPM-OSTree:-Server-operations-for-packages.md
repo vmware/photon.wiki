@@ -223,10 +223,4 @@ repo_version=1
 mode=archive-z2
 ```
 
-### 7.7 Branching  
-
- 
-
-### 7.7 Filetree checkout  
-
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] 
