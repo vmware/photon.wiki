@@ -37,7 +37,7 @@ This may create confusion and it's one of the reasons I insisted on creating you
 If the old and new repo have nothing in common (no common ancestor commit), this will undo even the original commit, so all commits from the new tree will be applied.  
 A better solution would be to add a new remote that will identify where the commits come from.
 
-### 8.3 Adding and removing remotes
+### 9.3 Adding and removing remotes
 
 
   
