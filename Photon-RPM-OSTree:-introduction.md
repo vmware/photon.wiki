@@ -29,7 +29,7 @@ Photon takes advantage of RPM-OSTree and offers several installation choices:
 * Photon RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance. I will call it for short 'custom host'.
 
 ### 1.5 Sample code
-Codes samples used throughout the book are small commands that can be typed at command line and do not require downloading files. As an alternative, one can remote via ssh, so cut & paste works. See Appendix A on how to enable ssh. 
+Codes samples used throughout the book are small commands that can be typed at command line and do not require downloading files. As an alternative, one can remote via ssh, so cut & paste will work. See Appendix A on [[how to enable ssh|Photon-RPM-OSTree%3A-Appendix-A---Common-admin-tasks#how-to-enable-ssh]]. 
 The samples assume that the following VMs have been installed - see the steps in the next chapters:
 * A default host VM named **photon-host-def**.
 * Two server VMs named **photon-srv1** and **photon-srv2**.
