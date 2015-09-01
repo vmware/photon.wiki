@@ -27,7 +27,7 @@ Contents
 4.6 [[Switching to a different repo|Photon-RPM-OSTree:-Host-operations#46-switching-to-a-different-repo]]  
 5. [[Installing a Photon RPM-OSTree server|Photon-RPM-OSTree:-Installing-a-server]]  
 6. [[Installing a Photon RPM-OStree host against custom server repo|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]  
-7. [[File oriented server operations|Photon-RPM-OStree:-File-oriented-server-operations]]
+7. [[File oriented server operations|Photon-RPM-OStree:-File-oriented-server-operations]]  
 7.1 [[Checking out a filetree|Photon-RPM-OStree:-File-oriented-server-operations#71-checking-out-a-filetree]]  
 7.2 [[Committing changes to a filetree|Photon-RPM-OStree:-File-oriented-server-operations#72-committing-changes-to-a-filetree]]  
 7.3 [[Downloading the changes at the host|Photon-RPM-OStree:-File-oriented-server-operations#73-downloading-the-changes-at-the-host]]  
