@@ -54,7 +54,7 @@ Let's add to the list three new packages: gawk, sudo and wget using `vim photon-
 
 **!!!Warning: do not remove any packages from the default list, even an "innocent" one, as it may bring the system to an unstable condition.  During my testing, I've removed "which"; it turns out it was used to figure out the grub booting roots: on reboot, the system was left hanging at grub prompt.**
 
-### 8.3 RPMS repo
+### 8.3 RPMS repository
 But where are these packages located? RPM-OStree uses the same standard RPMS repositories, that yum installs from.
 ``` 
 root [ /srv/rpm-ostree ]# ls /etc/yum.repos.d/
