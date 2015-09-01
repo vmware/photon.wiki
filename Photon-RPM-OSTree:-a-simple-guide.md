@@ -4,7 +4,7 @@ Contents
    [[Preface|Photon-RPM-OSTree:-Preface]]  
 
 1. [[Introduction|Photon RPM-OSTree: Introduction]]  
-1.1 [[What is OSTree? How about RPM-OStree?|Photon RPM-OSTree: Introduction#what-is-ostree-how-about-rpm-ostree]]  
+1.1 [[What is OSTree? How about RPM-OSTree?|Photon RPM-OSTree: Introduction#what-is-ostree-how-about-rpm-ostree]]  
 1.2 [[Why use RPM-OSTree in Photon?|Photon RPM-OSTree: Introduction#why-use-rpm-ostree-in-photon]]  
 1.3 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
 1.4 [[Terminology|Photon RPM-OSTree: Introduction#terminology]]  
@@ -28,6 +28,9 @@ Contents
 5. [[Installing a Photon RPM-OSTree server|Photon-RPM-OSTree:-Installing-a-server]]  
 6. [[Installing a Photon RPM-OStree host against custom server repo|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]  
 7. [[File oriented server operations|Photon-RPM-OStree:-File-oriented-server-operations]]
+7.1 [[Checking out a filetree|Photon-RPM-OStree:-File-oriented-server-operations#71-checking-out-a-filetree]]  
+7.2 [[Committing changes to a filetree|Photon-RPM-OStree:-File-oriented-server-operations#72-committing-changes-to-a-filetree]]  
+7.3 [[Downloading the changes at the host|Photon-RPM-OStree:-File-oriented-server-operations#73-downloading-the-changes-at-the-host]]  
 8. [[Package oriented server operations|Photon-RPM-OSTree:-Package-oriented-server-operations]]  
 8.1 [[JSON configuration file|Photon-RPM-OSTree:-Package-oriented-server-operations#71-json-configuration-file]]  
 8.2 [[Package addition, removal, upgrade|Photon-RPM-OSTree:-Package-oriented-server-operations#72-package-addition-removal-upgrade]]  
