@@ -9,7 +9,7 @@ total 16
 lrwxrwxrwx 1 root root   28 Aug 28 19:06 photon-ostree.repo -> /etc/yum.repos.d/photon.repo
 drwxr-xr-x 7 root root 4096 Aug 20 22:27 repo
 ```
-### 7.1 JSON configuration file
+### 8.1 JSON configuration file
 How can we tell rpm-ostree what packages we want to include, where to get them from and how to compose the filetree? There is JSON file for that. Let's take a look at photon-base.json used by the Photon OS team.  
 ```
 root [ /srv/rpm-ostree ]# cat photon-base.json 
@@ -48,13 +48,13 @@ root [ /srv/rpm-ostree ]# cat photon-base.json
 There are some mandatory settings, some optional. I'm only going to explain the most important ones for our use case.  
 **osname** and **ref** should be familiar, they have been explained in previous sections [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]] and [[Refspec|Photon-RPM-OStree:-Concepts-in-action#35-refspec]]. Basicaly, we are asking `rpm-ostree` to compose a tree for photon OS and photon/tp2/x86_64/minimal branch.
 
-### 7.2 Package addition, removal, upgrade 
+### 8.2 Package addition, removal, upgrade 
 **packages** is the list of packages that are to be included, in this case, in the Minimal installation profile. 
 Let's add to the list three new packages: gawk, sudo and wget using `vim photon-base.json`.
 
 **!!!Warning: do not remove any packages from the default list, even an "innocent" one, as it may bring the system to an unstable condition.  During my testing, I've removed "which"; it turns out it was used to figure out the grub booting roots: on reboot, the system was left hanging at grub prompt.**
 
-### 7.3 RPMS repo
+### 8.3 RPMS repo
 But where are these packages located? RPM-OStree uses the same standard RPMS repositories, that yum installs from.
 ``` 
 root [ /srv/rpm-ostree ]# ls /etc/yum.repos.d/
@@ -107,7 +107,7 @@ lrwxrwxrwx 1 root root   28 Aug 28 19:06 photon-ostree.repo -> /etc/yum.repos.d/
 drwxr-xr-x 7 root root 4096 Aug 20 22:27 repo
 ```
 
-### 7.4 Composing a tree
+### 8.4 Composing a tree
 After so much preparation, it's time to execute a tree compose. We've only added 3 new packages and changed the RPMS repo source. Assuming you've already edited the JSON file, let's do it.
 ```
 root [ /srv/rpm-ostree ]# rpm-ostree compose tree --repo=repo photon-base.json
@@ -221,12 +221,12 @@ Downloading metadata [==========================================================
 No apparent changes since previous commit; use --force-nocache to override
 ```
 
-### 7.5 Automatic version prefix
+### 8.5 Automatic version prefix
 If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
 It's a good idea to start a versionning scheme of your own, so that your customized Photon builds that may get different packages of your choice don't get the same version numbers as the official Photon team builds, coming from VMware's bintray OSTree repository. There is no conflict, it's just confusing to have same name for different commits coming from different repos!  
 So if you work for a company named Big Data Inc., you may want to switch to a new versionning scheme `"automatic_version_prefix": "1.0_tp2_bigdata"`.
 
-### 7.6 Starting a fresh repo  
+### 8.6 Starting a fresh repo  
 If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official TP2 release. There's nothing wrong with that.  
 But it you want to start fresh with your own branch and/or versionning scheme, you can delete the OSTree repo created during the server install and re-create it empty.
 ```
@@ -240,4 +240,4 @@ repo_version=1
 mode=archive-z2
 ```
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-File-oriented-server-operations]]  | [[Next page >|Photon RPM-OSTree:-Remotes]]
