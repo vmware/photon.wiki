@@ -2,14 +2,15 @@ To my knowledge, this is the first online documentation that exposes the secrets
 
 While it started as a set of Wiki pages on this topic, it ended up in some sort of a mini online book, taking the reader from theoretical concepts to practical samples, from simple to complex, in a progressive way. I've tried as much as I can not to duplicate information that is already available at other sites, limiting to only how much is needed to understand the practical examples.
 
-I wrote this mini-book from my own notes, based on my own experiments with this technology and working with my counter-part developer for the feature. It was necessary to understand how RPM-OSTree works in order to prepare test cases for its Photon implementation, even though public documentation is very sparse and sample code was almost non-existent. We've set the ambitious goal to make it work in Photon OS Technology Preview 2, which will be unveiled at VMWorld 2015 in San Francisco.  
+I wrote this mini-book from my own notes, based on my own experiments with this technology and working with my counter-part developer for the feature. It was necessary to understand how RPM-OSTree works in order to prepare test cases for its Photon application, even though public documentation is very sparse and sample code was almost non-existent. We've set the ambitious goal to make it work in Photon OS Technology Preview 2, which has been unveiled at VMWorld 2015 in San Francisco, along with a suite of other products in the same family.  
 
-Many thanks to Touseef Liaqat, the main developer who wrote the Photon / RPM-OSTree integration code. Also, many thanks to the people (whom I never met) who designed this technology.
+Many thanks to Touseef Liaqat, the main developer who wrote the Photon / RPM-OSTree integration code. Also, many thanks to the people (whom I never met) who designed this cool technology. 
 
-Should you have any question, comments, suggestions, corrections (well, my first language is not English), please write to me at [dmoraru@vmware.com](mailto:dmoraru@vmware.com) or [danutm@msn.com](mailto:danutm@msn.com).  
+Except for some school project and my short stint at Amazon, I have not developed much in Linux. I've worked for Microsoft for over 13 years, where in the old days just pronouncing "Linux" or "open source" was sure to make some people uncomfortable. Now things have changed even there.  
 
-I have not much Linux experience, even less kernel knowledge. (I've worked for Microsoft for over 13 years, where pronouncing "Linux" or "open source" was sure to make some people uncomfortable. Now things have changed even there.)
-But now I just turned two months ... of employment with WMware.  It's been awesome so far!
+I just turned two months ... of employment with WMware and I'm part of a team that puts together a Linux distribution built from scratch.  It's been awesome so far!
+
+Should you have any question, comments, suggestions, corrections (well, my first language is not English), please write to me at [dmoraru@vmware.com](mailto:dmoraru@vmware.com) or [danutm@msn.com](mailto:danutm@msn.com). 
 
 Danut Moraru - August 30th, 2015  
 Bellevue, WA  
