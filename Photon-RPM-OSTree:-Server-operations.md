@@ -45,7 +45,7 @@ root [ /srv/rpm-ostree ]# cat photon-base.json
                 "dracut", "dracut-tools", "rpm-ostree", "nss-altfiles", "which"]
 }
 ``` 
-There are some mandatory settings, some optional. I'm only going to explain the most important ones.  
+There are some mandatory settings, some optional. I'm only going to explain the most important ones for our use case.  
 **osname** and **ref** should be familiar, they have been explained in previous sections [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]] and [[Refspec|Photon-RPM-OStree:-Concepts-in-action#35-refspec]]. Basicaly, we are asking `rpm-ostree` to compose a tree for photon OS and photon/tp2/x86_64/minimal branch.
 
 ### 7.2 Package addition, removal, upgrade 
