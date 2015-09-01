@@ -17,7 +17,7 @@ As drawbacks, I would mention:
 * People not used with "read only" file systems will be disappointed that they could no longer use RPM, yum, tdnf to install whatever they want. Think of this as an "enterprise policy". They may circumvent this by customizing the target directory to a writable directory like /var.
 * Administrators need to be aware about the directories re-mapping specific to OSTree and plan accordingly.
 
-### 1.3 Photon with RPM-OSTree installation profiles:
+### 1.3 Photon with RPM-OSTree installation profiles
 Photon takes advantage of RPM-OSTree and offers several installation choices:
 * Photon RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates. I will call it for short 'server'
 * Photon RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade. I will call it for short 'default host'.
