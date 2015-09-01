@@ -50,7 +50,7 @@ There are some mandatory settings, some optional. I'm only going to explain the 
 
 ### 7.2 Package addition, removal, upgrade 
 **packages** is the list of packages that are to be included, in this case, in the Minimal installation profile. 
-Let's assume we add to the list three new packages: sudo, gawk, git.
+Let's add to the list three new packages: gawk, sudo and wget using `vim photon-base.json`.
 
 **!!!Warning: do not remove any packages from the default list, even an "innocent" one, as it may bring the system to an unstable condition.  During my testing, I've removed "which"; it turns out it was used to figure out the grub booting roots: on reboot, the system was left hanging at grub prompt.**
 
@@ -107,12 +107,109 @@ lrwxrwxrwx 1 root root   28 Aug 28 19:06 photon-ostree.repo -> /etc/yum.repos.d/
 drwxr-xr-x 7 root root 4096 Aug 20 22:27 repo
 ```
 
-### 7.3 Automatic version prefix
+### 7.4 Composing a tree
+After so much preparation, it's time to execute a tree compose. We've only added 3 new packages and changed the RPMS repo source. Assuming you've already edited the JSON file, let's do it.
+```
+root [ /srv/rpm-ostree ]# rpm-ostree compose tree --repo=repo photon-base.json
+Previous commit: 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
+
+Downloading metadata [=========================================================================] 100%
+
+Transaction: 117 packages
+  Linux-PAM-1.1.8-2.ph1tp2.x86_64
+  attr-2.4.47-1.ph1tp2.x86_64
+  ...
+  gawk-4.1.0-2.ph1tp2.x86_64
+  ...
+  sudo-1.8.11p1-4.ph1tp2.x86_64
+  ...
+  wget-1.15-1.ph1tp2.x86_64
+  which-2.20-1.ph1tp2.x86_64
+  xz-5.0.5-2.ph1tp2.x86_64
+  zlib-1.2.8-2.ph1tp2.x86_64
+Installing packages [==========================================================================] 100%
+Writing '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/usr/share/rpm-ostree/treefile.json'
+Preparing kernel
+Creating empty machine-id
+Executing: /usr/bin/dracut -v --tmpdir=/tmp -f /var/tmp/initramfs.img 4.0.9 --no-hostonly
+...
+*** Including module: bash ***
+*** Including module: kernel-modules ***
+*** Including module: resume ***
+*** Including module: rootfs-block ***
+*** Including module: terminfo ***
+*** Including module: udev-rules ***
+Skipping udev rule: 91-permissions.rules
+Skipping udev rule: 80-drivers-modprobe.rules
+*** Including module: ostree ***
+*** Including module: systemd ***
+*** Including module: usrmount ***
+*** Including module: base ***
+/etc/os-release: line 1: Photon: command not found
+*** Including module: fs-lib ***
+*** Including module: shutdown ***
+*** Including modules done ***
+*** Installing kernel module dependencies and firmware ***
+*** Installing kernel module dependencies and firmware done ***
+*** Resolving executable dependencies ***
+*** Resolving executable dependencies done***
+*** Stripping files ***
+*** Stripping files done ***
+*** Store current command line parameters ***
+*** Creating image file ***
+*** Creating image file done ***
+Image: /var/tmp/initramfs.img: 11M
+========================================================================
+Version: dracut-041-1.ph1tp2
+
+Arguments: -v --tmpdir '/tmp' -f --no-hostonly
+
+dracut modules:
+bash
+kernel-modules
+resume
+rootfs-block
+terminfo
+udev-rules
+ostree
+systemd
+usrmount
+base
+fs-lib
+shutdown
+========================================================================
+drwxr-xr-x  12 root     root            0 Sep  1 00:52 .
+crw-r--r--   1 root     root       5,   1 Sep  1 00:52 dev/console
+crw-r--r--   1 root     root       1,  11 Sep  1 00:52 dev/kmsg
+...   (long list of files removed)
+========================================================================
+Initializing rootfs
+Migrating /etc/passwd to /usr/lib/
+Migrating /etc/group to /usr/lib/
+Moving /usr to target
+Linking /usr/local -> ../var/usrlocal
+Moving /etc to /usr/etc
+Placing RPM db in /usr/share/rpm
+Ignoring non-directory/non-symlink '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/var/lib/nss_db/Makefile'
+Ignoring non-directory/non-symlink '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/var/cache/ldconfig/aux-cache'
+Ignoring non-directory/non-symlink '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/var/log/btmp'
+Ignoring non-directory/non-symlink '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/var/log/lastlog'
+Ignoring non-directory/non-symlink '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/var/log/wtmp'
+Moving /boot
+Using boot location: both
+Copying toplevel compat symlinks
+Adding tmpfiles-ostree-integration.conf
+Committing '/var/tmp/rpm-ostree.TVO089/rootfs.tmp' ...
+photon/tp2/x86_64/minimal => c505f4bddb4381e8b5213682465f1e5bb150a18228aa207d763cea45c6a81bbe
+```
+I've cut a big part of logging, but as you can see, the new filetree adds to the top of the previous (initial) commit 2940e10c4d and produces a new commit c505f4bddb. Our packages gawk-4.1.0-2.ph1tp2.x86_64, sudo-1.8.11p1-4.ph1tp2.x86_64 and wget-1.15-1.ph1tp2.x86_64 have been added.
+
+### 7.5 Automatic version prefix
 If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
 It's a good idea to start a versionning scheme of your own, so that your customized Photon builds that may get different packages of your choice don't get the same version numbers as the official Photon team builds, coming from VMware's bintray OSTree repository. There is no conflict, it's just confusing to have same name for different commits coming from different repos!  
 So if you work for a company named Big Data Inc., you may want to switch to a new versionning scheme `"automatic_version_prefix": "1.0_tp2_bigdata"`.
 
-### 7.4 Starting a fresh repo  
+### 7.6 Starting a fresh repo  
 If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official TP2 release. There's nothing wrong with that.  
 But it you want to start fresh with your own branch and/or versionning scheme, you can delete the OSTree repo created during the server install and re-create it empty.
 ```
@@ -126,12 +223,10 @@ repo_version=1
 mode=archive-z2
 ```
 
-### 7.4 Branching  
+### 7.7 Branching  
 
  
 
-### 7.5 Composing trees  
-
-### 7.6 Filetree checkout  
+### 7.7 Filetree checkout  
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] 
