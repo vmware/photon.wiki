@@ -40,7 +40,8 @@ Contents
 9. [[Branching|Photon-RPM-OSTree:-Branching]]
 10. Running container applications between bootable images
 
-[[Appendix A: How to enable ssh|Photon-RPM-OSTree:-Appendix-A---How-to-enable-ssh]
+[[Appendix A: Common admin tasks|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks]]  
+* [[How to enable ssh|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks#a1-how-to-enable-ssh]]
 
 ***
 
