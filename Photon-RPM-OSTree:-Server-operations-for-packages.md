@@ -204,9 +204,9 @@ photon/tp2/x86_64/minimal => c505f4bddb4381e8b5213682465f1e5bb150a18228aa207d763
 ```
 I've cut a big part of logging, but as you can see, the new filetree adds to the top of the previous (initial) commit 2940e10c4d and produces a new commit c505f4bddb. Our packages gawk-4.1.0-2.ph1tp2.x86_64, sudo-1.8.11p1-4.ph1tp2.x86_64 and wget-1.15-1.ph1tp2.x86_64 have been added.  
 
-During compose, `rpm-ostree` checks out the file tree into its uncompressed form, applies the package changes and calls `ostree` to commit its changes back into the OSTree repo. If we were to look at the temp directory during this time:
+During compose, `rpm-ostree` checks out the file tree into its uncompressed form, applies the package changes, places the updated RPM repo into /usr/share/rpm  and calls `ostree` to commit its changes back into the OSTree repo. If we were to look at the temp directory during this time:
 ```
-root [ /var/tmp/rpm-ostree.TVO089/rootfs.tmp ]# ls
+root [ /srv/rpm-ostree ]# ls /var/tmp/rpm-ostree.TVO089/rootfs.tmp
 bin   dev   lib    media  opt     proc  run   srv  sysroot  usr
 boot  home  lib64  mnt    ostree  root  sbin  sys  tmp      var
 ```
