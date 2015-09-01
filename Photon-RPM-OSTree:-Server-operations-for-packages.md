@@ -202,7 +202,24 @@ Adding tmpfiles-ostree-integration.conf
 Committing '/var/tmp/rpm-ostree.TVO089/rootfs.tmp' ...
 photon/tp2/x86_64/minimal => c505f4bddb4381e8b5213682465f1e5bb150a18228aa207d763cea45c6a81bbe
 ```
-I've cut a big part of logging, but as you can see, the new filetree adds to the top of the previous (initial) commit 2940e10c4d and produces a new commit c505f4bddb. Our packages gawk-4.1.0-2.ph1tp2.x86_64, sudo-1.8.11p1-4.ph1tp2.x86_64 and wget-1.15-1.ph1tp2.x86_64 have been added.
+I've cut a big part of logging, but as you can see, the new filetree adds to the top of the previous (initial) commit 2940e10c4d and produces a new commit c505f4bddb. Our packages gawk-4.1.0-2.ph1tp2.x86_64, sudo-1.8.11p1-4.ph1tp2.x86_64 and wget-1.15-1.ph1tp2.x86_64 have been added.  
+
+During compose, `rpm-ostree` checks out the file tree into its uncompressed form, applies the package changes and calls `ostree` to commit its changes back into the OSTree repo. If we were to look at the temp directory during this time:
+```
+root [ /var/tmp/rpm-ostree.TVO089/rootfs.tmp ]# ls
+bin   dev   lib    media  opt     proc  run   srv  sysroot  usr
+boot  home  lib64  mnt    ostree  root  sbin  sys  tmp      var
+```
+If we repeat the command, and there is no change in the JSON file settings and no change in metadata, rpm-ostree will figure out that nothing has changed and stop. You can force however to redo the whole composition.
+```
+root [ /srv/rpm-ostree ]# rpm-ostree compose tree --repo=repo photon-base.json
+Previous commit: c505f4bddb4381e8b5213682465f1e5bb150a18228aa207d763cea45c6a81bbe
+
+Downloading metadata [=========================================================================] 100%
+
+
+No apparent changes since previous commit; use --force-nocache to override
+```
 
 ### 7.5 Automatic version prefix
 If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
