@@ -1,3 +1,4 @@
+### A.1 How to enable ssh
 By the fault, as a security measure, Photon OS comes with ssh turned off. To turn it on:
 * Execute at prompt: `vim /etc/ssh/sshd_config`
 * Towards the end of the file, find PermitRootLogin no. Change it to yes, save and exit (:wq).
