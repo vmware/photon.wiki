@@ -41,4 +41,4 @@ It is possible however to delete a deployed tree. The only supported index is 1.
 ### 4.5 Package installation query    
 ### 4.6 Switching to a different repo 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-Concepts-in-action]] | [[ Next page >|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-Concepts-in-action]] | [[ Next page >|Photon-RPM-OSTree:-Installing-a-server]]
