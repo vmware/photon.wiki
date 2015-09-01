@@ -6,7 +6,7 @@ I wrote this mini-book from my own notes, based on my own experiments with this 
 
 Many thanks to Touseef Liaqat, the main developer who wrote the Photon / RPM-OSTree integration code. Also, many thanks to the people (whom I never met) who designed this cool technology. 
 
-Except for some school project and my short stint at Amazon, I have not developed much in Linux. I've worked for Microsoft for over 13 years, where in the old days just pronouncing "Linux" or "open source" was sure to make some people uncomfortable. Now things have changed even there.  
+Except for some school project and my short stint at Amazon, I have not developed much in Linux. I've worked for Microsoft for over 13 years, where in the old days just pronouncing "Linux" or "open source" was sure to [make some people uncomfortable](http://www.theregister.co.uk/2001/06/02/ballmer_linux_is_a_cancer/). Now things have changed even over there.  
 
 I just turned two months ... of employment with WMware and I'm part of a team that puts together a Linux distribution built from scratch.  It's been awesome so far!
 
