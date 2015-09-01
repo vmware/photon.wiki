@@ -5,10 +5,11 @@ Contents
 
 1. [[Introduction|Photon RPM-OSTree: Introduction]]  
 1.1 [[What is OSTree? How about RPM-OStree?|Photon RPM-OSTree: Introduction#what-is-ostree-how-about-rpm-ostree]]  
-1.2 [[Terminology|Photon RPM-OSTree: Introduction#terminology]]  
-1.3 [[Why use RPM-OSTree in Photon?|Photon RPM-OSTree: Introduction#why-use-rpm-ostree-in-photon]]  
-1.4 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
-1.5 [[How to read this book|Photon-RPM-OSTree:-introduction#15-how-to-read-this-book]]
+1.2 [[Why use RPM-OSTree in Photon?|Photon RPM-OSTree: Introduction#why-use-rpm-ostree-in-photon]]  
+1.3 [[Photon with RPM-OSTree installation profiles|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]]  
+1.4 [[Terminology|Photon RPM-OSTree: Introduction#terminology]]  
+1.5 [[Sample code|Photon RPM-OSTree: Introduction#sample-code]]  
+1.6 [[How to read this book|Photon-RPM-OSTree:-introduction#15-how-to-read-this-book]]
 2. [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
 3. [[Concepts in action|Photon-RPM-OStree:-Concepts-in-action]]  
 3.1 [[Checking the deployed filetree|Photon-RPM-OStree:-Concepts-in-action#31-checking-the-deployed-filetree]]  
@@ -33,9 +34,13 @@ Contents
 7.4 [[Composing a tree|Photon-RPM-OSTree:-Server-operations-for-packages#74-composing-a-tree]]  
 7.5 [[Automatic version prefix|Photon-RPM-OSTree:-Server-operations-for-packages#75-automatic-version-prefix]]  
 7.6 [[Starting a fresh repo|Photon-RPM-OSTree:-Server-operations-for-packages#76-starting-a-fresh-repo]]   
-8. Remotes  
+8. [[Remotes|Photon RPM-OSTree:-Remotes]]   
+8.1 [[Listing remotes|Photon-RPM-OSTree:-Remotes#81-listing-remotes]]  
+8.2 [[Switching repositories|Photon-RPM-OSTree:-Remotes#81-switching-repositories]]
 9. [[Branching|Photon-RPM-OSTree:-Branching]]
-10. Running container applications
+10. Running container applications between bootable images
+
+[[Appendix A: How to enable ssh|Photon-RPM-OSTree:-Appendix-A---How-to-enable-ssh]
 
 ***
 
