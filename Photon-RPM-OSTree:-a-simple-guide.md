@@ -34,7 +34,7 @@ Contents
 8. [[Package oriented server operations|Photon-RPM-OSTree:-Package-oriented-server-operations]]  
 8.1 [[JSON configuration file|Photon-RPM-OSTree:-Package-oriented-server-operations#71-json-configuration-file]]  
 8.2 [[Package addition, removal, upgrade|Photon-RPM-OSTree:-Package-oriented-server-operations#72-package-addition-removal-upgrade]]  
-8.3 [[RPMS repo|Photon-RPM-OSTree:-Package-oriented-server-operations#73-rpms-repo]]  
+8.3 [[RPMS repository|Photon-RPM-OSTree:-Package-oriented-server-operations#73-rpms-repository]]  
 8.4 [[Composing a tree|Photon-RPM-OSTree:-Package-oriented-server-operations#74-composing-a-tree]]  
 8.5 [[Automatic version prefix|Photon-RPM-OSTree:-Package-oriented-server-operations#75-automatic-version-prefix]]  
 8.6 [[Starting a fresh repo|Photon-RPM-OSTree:-Package-oriented-server-operations#76-starting-a-fresh-repo]]   
