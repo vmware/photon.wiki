@@ -8,4 +8,4 @@ You will do that when you want for all your hosts to get an application or confi
 
 ### 7.3 Downloading the changes at the host
 
-[[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] | [[Next page >|Photon-RPM-OSTree:-Package-oriented-server-operations]] 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]] | [[Next page >|Photon-RPM-OSTree:-Package-oriented-server-operations]] 
