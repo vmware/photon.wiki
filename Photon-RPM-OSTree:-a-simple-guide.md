@@ -40,7 +40,8 @@ Contents
 8.6 [[Starting a fresh repo|Photon-RPM-OSTree:-Package-oriented-server-operations#76-starting-a-fresh-repo]]   
 9. [[Remotes|Photon RPM-OSTree:-Remotes]]   
 9.1 [[Listing remotes|Photon-RPM-OSTree:-Remotes#81-listing-remotes]]  
-9.2 [[Switching repositories|Photon-RPM-OSTree:-Remotes#81-switching-repositories]]
+9.2 [[Switching repositories|Photon-RPM-OSTree:-Remotes#81-switching-repositories]]  
+9.3 [[Adding and removing remotes|Photon-RPM-OSTree:-Remotes#93-adding-and-removing-remotes]]
 10. [[Running container applications between bootable images|Photon-RPM-OSTree:-Running-container-applications-bewteen-bootable-images]]
 
 [[Appendix A: Common admin tasks|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks]]  
