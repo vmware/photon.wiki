@@ -37,7 +37,7 @@ Contents
 8. [[Remotes|Photon RPM-OSTree:-Remotes]]   
 8.1 [[Listing remotes|Photon-RPM-OSTree:-Remotes#81-listing-remotes]]  
 8.2 [[Switching repositories|Photon-RPM-OSTree:-Remotes#81-switching-repositories]]
-9. Running container applications between bootable images
+9. [[Running container applications between bootable images|Photon-RPM-OSTree:-Running-container-applications-bewteen-bootable-images]]
 
 [[Appendix A: Common admin tasks|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks]]  
 * [[How to enable ssh|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks#a1-how-to-enable-ssh]]
