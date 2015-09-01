@@ -12,7 +12,7 @@ Contents
 1.6 [[How to read this book|Photon-RPM-OSTree:-introduction#15-how-to-read-this-book]]
 2. [[Installing a Photon RPM-OSTree host against default server repo|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]  
 3. [[Concepts in action|Photon-RPM-OStree:-Concepts-in-action]]  
-3.1 [[Checking the deployed filetree|Photon-RPM-OStree:-Concepts-in-action#31-checking-the-deployed-filetree]]  
+3.1 [[Querying the deployed filetrees|Photon-RPM-OStree:-Concepts-in-action#31-querying-the-deployed-filetrees]]  
 3.2 [[Bootable filetree version|Photon-RPM-OStree:-Concepts-in-action#32-bootable-filetree-version]]  
 3.3 [[Commit ID|Photon-RPM-OStree:-Concepts-in-action#33-commit-id]]  
 3.4 [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]]  
