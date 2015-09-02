@@ -18,7 +18,7 @@ Version: 1.0_tp2_minimal
 ```
 root@photon-host-def [ ~ ]# ostree log 2940 --raw
 commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
-({'version': <'1.0_tp2_minimal'>, 'rpmostree.inputhash':   <'6c9049036212831780b60c8e23e2d17237621872d8f3a6987721173732c770c4'>}, 
+({'version': <'1.0_tp2_minimal'>, 'rpmostree.inputhash': <'6c9049036212831780b60c8e23e2d17237621872d8f3a6987721173732c770c4'>}, 
 @ay [], @a(say) [], '', '', uint64 1440109663, [byte 0x6e, 0xdb, 0x60,
  0xcd, 0x7b, 0x92, 0xdf, 0x92, 0x45, 0xec, 0x23, 0x69, 0x15, 0xe5, 0x74,
  0xb9, 0x28, 0xb4, 0x71, 0xd3, 0x3c, 0x5b, 0x74, 0xd9, 0x32, 0x6c, 0xda,
