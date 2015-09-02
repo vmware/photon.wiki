@@ -8,7 +8,7 @@ This is also the fastest way to install (14 seconds on my Mac with SSD after all
 ### 2.2 Installing the ISO, step by step
 For the Photon RPM-OSTree host, there is a choice of downloading either the [[Photon 1.0 TP2 Full ISO File|https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso]] (917 MB) that would setup any of the installation profiles, or the much smaller [[Photon 1.0 TP2 OSTree Host ISO File|https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-ostree-host-1.0TP2.iso]] (257 MB) that is designed specifically for the Photon host.  
 
-There are some common steps to all Photon installation profiles, starting with setting up a VM in WMware Fusion, Workstation or ESXi box, selecting disk size, CPU, memory amount, loading the ISO, followed by disk auto-partitioning and accepting the license agreement. These steps are described here, so I won't repeat them, just that instead of setting up a Photon Minimal profile, we will install a Photon OSTree host:   
+There are some common steps to all Photon installation profiles, starting with setting up a VM in WMware Fusion, Workstation or ESXi box, selecting disk size, CPU, memory amount, loading the ISO, followed by disk auto-partitioning and accepting the license agreement. These steps are described at the page linked below, so I won't repeat them, just that instead of setting up a Photon Minimal profile, we will install a Photon OSTree host:   
 
 [[Running Project Photon on Fusion|Running-Project-Photon-on-Fusion]].  
 
