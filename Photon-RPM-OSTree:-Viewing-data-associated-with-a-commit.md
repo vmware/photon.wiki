@@ -1,4 +1,4 @@
-There are several ostree and rpm-ostree commands that list file or package data based on either the Commit ID, or Refspec. If Refspec is passed as a parameter, it's the same as passing the most recent commit (head) for that branch.
+There are several ostree and rpm-ostree commands that list file or package data based on either the Commit ID, or Refspec. If Refspec is passed as a parameter, it's the same as passing the most recent commit ID (head) for that branch.
 
 ### 4.1 Commit history
 For a host that is freshly installed, there is only one commit in the history for the only branch.
