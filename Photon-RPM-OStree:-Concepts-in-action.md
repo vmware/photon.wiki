@@ -109,6 +109,32 @@ drwxr-xr-x  2 root root 4096 Aug 28 20:28 srv
 drwxrwxrwt  2 root root 4096 Aug 28 20:21 tmp
 drwxr-xr-x 11 root root 4096 Aug 28 20:28 usrlocal
 ```
+To diff the current /etc configuration versus default /etc, this command will show the **M**odified, **A**dded and **D**eleted files:
+```
+root@photon-host-def [ ~ ]# ostree admin config-diff
+M    mtab
+M    ssh/sshd_config
+M    fstab
+M    hosts
+M    shadow
+A    ssh/ssh_host_key
+A    ssh/ssh_host_key.pub
+A    ssh/ssh_host_rsa_key
+A    ssh/ssh_host_rsa_key.pub
+A    ssh/ssh_host_dsa_key
+A    ssh/ssh_host_dsa_key.pub
+A    ssh/ssh_host_ecdsa_key
+A    ssh/ssh_host_ecdsa_key.pub
+A    ssh/ssh_host_ed25519_key
+A    ssh/ssh_host_ed25519_key.pub
+A    ssh/sshd.pid
+A    udev/hwdb.bin
+A    resolv.conf
+A    hostname
+A    localtime
+A    .updated
+```
+
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]] | [[Next page >|Photon-RPM-OSTree:-Host-operations]] 
 
