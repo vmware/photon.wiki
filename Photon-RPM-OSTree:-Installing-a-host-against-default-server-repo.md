@@ -3,7 +3,7 @@ This is the easiest way to deploy a Photon RPM-OSTree host and is targeted at th
 
 This is also the fastest way, as we've included in the ISO an identical copy of the TP2 "starter" repository that is published online in bintray. So rather than pulling from the online repository, the installer pulls the repo from CD, that also reduces to zero the chances of failing due to a networking problem. After successful installation, any updates are going to be pulled from the online repository, when Photon OS team will make them available.
 
-I will not repeat here all the steps to set up a VM and start the ISO installation, you can see them for TP1 [here](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Fusion).
+I will not repeat here all the steps to set up a VM and start the ISO installation, you can see them [here](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Fusion).
 Assuming you've already downloaded the [[Photon ISO File|https://bintray.com/artifact/download/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the steps common to all installation profiles (license agreement, disk partitioning), select the **Photon OSTree Host** option, which is new for TP2.
 ![PhotonChooseHost](https://cloud.githubusercontent.com/assets/13158414/9564021/f72471f0-4e4c-11e5-9324-84b3841e7f64.png)
 Now continue with setting up a host name (like **photon-host-def**) and a root password, re-confirm.   
