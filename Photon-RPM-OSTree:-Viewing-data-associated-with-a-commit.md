@@ -100,7 +100,7 @@ d00755 0 0      0 /usr/lib/python2.7/site-packages/rpm
 ... (list shortened)
 ```
 
-### 4.3 Package list
+### 4.3 Listing packages
 As expected, there is an rpm-ostree command that lists the packages for a commit or a branch, extracted from RPM database:  
 ```
 root@photon-host-def [ ~ ]# rpm-ostree db list photon/tp2/x86_64/minimal
