@@ -39,7 +39,7 @@ photon/tp2/x86_64/minimal
 The **photon:** prefix in the Refspec listed by `rpm-ostree status` corresponds to the first **photon** directory in the local remotes path and is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  The second **photon** is part of the Refspec path itself.
 
 ### 3.6 Deployments
-We've used so far `rpm-ostree`, but the same information can be obtained running an `ostree` command:
+We've used so far `rpm-ostree`. The same information can be obtained running an `ostree` command:
 ```
   root@photon-host-def [ ~ ]# ostree admin status
   * photon 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
