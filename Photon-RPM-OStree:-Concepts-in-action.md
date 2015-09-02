@@ -51,7 +51,13 @@ But where is this information stored? As you may have guessed, the local repo st
 root@photon-host-def [ ~ ]# cat /ostree/repo/refs/heads/ostree/0/1/0 
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 ```
-Based on that, it could find the root of the deployment when it boots. The actual filetree is deployed right here:
+This also where this command that lists the references (local heads and remotes) takes its data:
+```
+root@photon-host-def [ ~ ]# ostree refs   
+ostree/0/1/0
+photon:photon/tp2/x86_64/minimal
+```
+Based on that, it could find the root of the deployment that it boots from. The actual filetree is deployed right here:
 ```
 root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/deploy/2940e10c4d
 90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
