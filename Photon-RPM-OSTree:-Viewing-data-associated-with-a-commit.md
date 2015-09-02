@@ -8,7 +8,7 @@ commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 Date:  2015-08-20 22:27:43 +0000
 Version: 1.0_tp2_minimal
 ```
-To double check, we can inquire if there is any parent for the specific commit; output either formatted or raw variant data. Just the first several hex digits will suffice to identify the commit ID.
+This commit has no parent; if there was an older commit, it would have been listed too. We can get the same listing (either nicely formatted or raw variant data) by passing the Commit ID. Just the first several hex digits will suffice to identify the commit ID.
 ```
 root@photon-host-def [ ~ ]# ostree log 2940
 commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
@@ -221,4 +221,5 @@ ostree commit: photon/tp2/x86_64/minimal (2940e10c4d90ce6da572cbaeeff7b511cab4a6
  zlib-1.2.8-2.ph1tp2.x86_64
 ```
 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-Concepts-in-action]]  | [[Next page >|Photon-RPM-OSTree:-Host-operations]] 
 
