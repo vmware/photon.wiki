@@ -10,7 +10,7 @@ Except for some school project and my short stint at Amazon, I have not develope
 
 I just turned two months ... of employment with WMware and I'm part of a team that puts together a Linux distribution built from scratch.  It's been awesome so far!
 
-Should you have any question, comments, suggestions, corrections (well, my first language is not English), please write to me at [dmoraru@vmware.com](mailto:dmoraru@vmware.com) or [danutm@msn.com](mailto:danutm@msn.com). 
+Should you have any question, comments, suggestions, technical and language corrections (well, my first language is not English), please write to me at [dmoraru@vmware.com](mailto:dmoraru@vmware.com) or [danutm@msn.com](mailto:danutm@msn.com). 
 
 Danut Moraru - August 30th, 2015  
 Bellevue, WA  
