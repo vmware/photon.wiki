@@ -1,4 +1,4 @@
-### 4.1 Upgrade
+### 5.1 Upgrade
 To check if there are any updates available, one would execute:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade
@@ -26,19 +26,23 @@ Once booted, this will be obvious. The star marks the default bootable image.
 
 A repeated upgrade will delete the older image and bring a new one, that will become the new default image.
 
-### 4.2 Rollback
+### 5.2 Rollback
 If we want to go back to the previous image, we can rollback. The order of the images will be changed, so the old filetree is now the default bootable image. 
 In fact, I can repeat the rollback operation as many times as I want. On each execution, it's going to change the order. It will not delete any image. 
 However, an upgrade will keep the current default image and will eliminate the other image, whichever that is. So if Photon installation rolled back to an older build, an upgrade will keep that, eliminate the newer version and will replace it with an even newer version. 
 
-### 4.3 Deleting a deployed filetree
+
+```
+
+```
+
+### 5.3 Querying for file differences   
+
+### 5.4 Querying for package differences
+
+### 5.5 Deleting a deployed filetree
 It is possible however to delete a deployed tree. The only supported index is 1. You cannot delete the default bootable filetree, so passing 0 will result in an error.
-```
 
-```
-
-### 4.4 File installation query    
-### 4.5 Package installation query    
-### 4.6 Switching to a different repo 
+### 5.6 Switching to a different repo 
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-Concepts-in-action]] | [[ Next page >|Photon-RPM-OSTree:-Installing-a-server]]
