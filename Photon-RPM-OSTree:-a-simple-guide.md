@@ -46,6 +46,7 @@ Contents
 
 [[Appendix A: Common admin tasks|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks]]  
 * [[How to enable ssh|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks#a1-how-to-enable-ssh]]
+* [[How to change hostname|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks#how-to-change-hostname]]
 
 ***
 
