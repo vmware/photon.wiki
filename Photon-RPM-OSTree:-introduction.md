@@ -29,7 +29,7 @@ I use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibi
 Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). "Server" or "Host" may be used with or without the "Photon" and/or "RPM-OStree" qualifier, but it means the same thing. 
 
 ### 1.5 Sample code
-Codes samples used throughout the book are small commands that can be typed at command line and do not require downloading files. As an alternative, one can remote via ssh, so cut & paste will work. See Appendix A to learn [[how to enable ssh|Photon-RPM-OSTree:-Appendix-A---Common-admin-tasks#how-to-enable-ssh]] . 
+Codes samples used throughout the book are small commands that can be typed at command line and do not require downloading files. As an alternative, one can remote via ssh, so cut & paste will work. See Appendix A to learn [[how to enable ssh|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks#how-to-enable-ssh]] . 
 The samples assume that the following VMs have been installed - see the steps in the next chapters:
 * A default host VM named **photon-host-def**.
 * Two server VMs named **photon-srv1** and **photon-srv2**.
