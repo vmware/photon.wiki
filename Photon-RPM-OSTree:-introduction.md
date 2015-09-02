@@ -8,13 +8,13 @@ You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 ### 1.2 Why use RPM-OSTree in Photon?
 There are several important benefits:
 * Reliable, efficient: The filetree replication is simple, reliable and efficient. It will only transfer deltas over the network. If you have deployed two almost identical bootable images on same box (differing just by several files), it will not take twice the space. The new tree will have a set of hardlinks to the old tree and only the different files will have a separate copy stored to disk.
-* Atomic: the filetree replication is atomic. At the end of a deployment, you are either booting from one deployment, or the other. There is no "partial deployed bootable image". If anything bad happens during replication or deployment- power loss, network failure, your machine boots from the old image. There is even a tool option to cleanup old deployments - successful or not.
+* Atomic: the filetree replication is atomic. At the end of a deployment, you are either booting from one deployment, or the other. There is no "partial deployed bootable image". If anything bad happens during replication or deployment- power loss, network failure, your machine boots from the old image. There is even a tool option to cleanup old deployed (successfully or not) image.
 * Manageable: You are provided simple tools to figure out exactly what packages have been installed, to compare files, configuration and package changes between versions.
 * Predictable, repeatable: A big headache for a system administrator is to maintain a farm of computers with different packages, files and configuration installed in different order, that will result in exponential set of test cases. With RPM-OStree, you get identical, predictable installed systems. 
 
 As drawbacks, I would mention:
 * Some applications configured by user on host may have compatibility issues if they save configuration or download into read only directories like /usr.
-* People not used with "read only" file systems will be disappointed that they could no longer use RPM, yum, tdnf to install whatever they want. Think of this as an "enterprise policy". They may circumvent this by customizing the target directory to a writable directory like /var.
+* People not used with "read only" file systems will be disappointed that they could no longer use RPM, yum, tdnf to install whatever they want. Think of this as an "enterprise policy". They may circumvent this by customizing the target directory to a writable directory like /var or using rpm to install packages and record them using a new RPM repository in a writable place.
 * Administrators need to be aware about the directories re-mapping specific to OSTree and plan accordingly.
 
 ### 1.3 Photon with RPM-OSTree installation profiles
@@ -25,7 +25,7 @@ Photon takes advantage of RPM-OSTree and offers several installation choices:
 
 ### 1.4 Terminology
 I use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. I preffer "OSTree" when I refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when I show the usage of the specific Unix command.   
-I use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. I then use "rpm-ostree" (small letters) when I refer to the Unix command that is used in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
+I use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. I then use "rpm-ostree" (small letters) when I refer to the Unix command that is invoked in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
 Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). "Server" or "Host" may be used with or without the "Photon" and/or "RPM-OStree" qualifier, but it means the same thing. 
 
 ### 1.5 Sample code
