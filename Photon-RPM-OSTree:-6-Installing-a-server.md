@@ -6,4 +6,4 @@ You may also want to ask your network administrator for a static IP, get a prett
 
 Now you are ready to customize the filetree image to be downloaded by hosts, but before that, go to next page to [[install your own host connected to this server|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]], as it's more natural to test the server and host in parallel.
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Host-operations]] | [[Next page >|Photon-RPM-OSTree:-Installing-a-host-against-a-custom-server-repo]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-5-Host-updating-operations]] | [[Next page >|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repo]]
