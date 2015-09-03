@@ -221,5 +221,5 @@ ostree commit: photon/tp2/x86_64/minimal (2940e10c4d90ce6da572cbaeeff7b511cab4a6
  zlib-1.2.8-2.ph1tp2.x86_64
 ```
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-Concepts-in-action]]  | [[Next page >|Photon-RPM-OSTree:-Host-updating-operations]] 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-3-Concepts-in-action]]  | [[Next page >|Photon-RPM-OSTree:-5-Host-updating-operations]] 
 
