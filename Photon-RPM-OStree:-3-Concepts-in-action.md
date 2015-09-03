@@ -142,6 +142,6 @@ A    .updated
 ```
 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repo]] | [[Next page >|Photon-RPM-OSTree:-4-Viewing-data-associated-with-a-commit]] 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repo]] | [[Next page >|Photon-RPM-OSTree:-4-Querying-for-commit-data]] 
 
 
