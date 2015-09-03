@@ -316,7 +316,7 @@ A    /usr/share/awk/zerofile.awk
 ```
  
 ### 5.4 Querying for package differences
-We can also look at package differences, as you expect, using the right tool for the job 
+We can also look at package differences, as you expect, using the right tool for the job.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree db diff 2940 82bc    
 ostree diff commit old: 2940 (2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8)
@@ -326,8 +326,6 @@ Added:
  sudo-1.8.11p1-4.ph1tp2.x86_64
  wget-1.15-1.ph1tp2.x86_64
 ```
-
-
 
 ### 5.2 Rollback
 If we want to go back to the previous image, we can rollback. The order of the images will be changed, so the old filetree is now the default bootable image. If -r option is passed, the rollback will continue with a reboot.
@@ -343,7 +341,7 @@ Successfully reset deployment order; run "systemctl reboot" to start a reboot
 root@photon-host-def [ ~ ]# reboot
 ```
 In fact, we can repeat the rollback operation as many times as we want before reboot. On each execution, it's going to change the order. It will not delete any image. 
-However, an upgrade will keep the current default image and will eliminate the other image, whichever that is. So if Photon installation rolled back to an older build, an upgrade will keep that, eliminate the newer version and will replace it with an even newer version.  
+However, an upgrade will keep the current default image and will eliminate the other image, whichever that is. So if Photon installation rolled back to an older build, an upgrade will keep that, eliminate the newer version and will replace it with an even newer version at the next upgrade.  
 The boot order moved back to original:
 ```
 root@photon-host-cus1 [ ~ ]# rpm-ostree status
