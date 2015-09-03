@@ -50,7 +50,7 @@ There are some mandatory settings, some optional. I'm only going to explain the 
 
 ### 8.2 Package addition, removal, upgrade 
 **packages** is the list of packages that are to be included, in this case, in the Minimal installation profile. 
-Let's add to the list three new packages: gawk, sudo and wget using `vim photon-base.json`.
+Let's add to the list three new packages: gawk, sudo and wget using `vim photon-base.json`
 
 **!!!Warning: do not remove any packages from the default list, even an "innocent" one, as it may bring the system to an unstable condition.  During my testing, I've removed "which"; it turns out it was used to figure out the grub booting roots: on reboot, the system was left hanging at grub prompt.**
 
@@ -119,11 +119,11 @@ Transaction: 117 packages
   Linux-PAM-1.1.8-2.ph1tp2.x86_64
   attr-2.4.47-1.ph1tp2.x86_64
   ...
-  gawk-4.1.0-2.ph1tp2.x86_64
+  **gawk-4.1.0-2.ph1tp2.x86_64**
   ...
-  sudo-1.8.11p1-4.ph1tp2.x86_64
+  **sudo-1.8.11p1-4.ph1tp2.x86_64**
   ...
-  wget-1.15-1.ph1tp2.x86_64
+  **wget-1.15-1.ph1tp2.x86_64**
   which-2.20-1.ph1tp2.x86_64
   xz-5.0.5-2.ph1tp2.x86_64
   zlib-1.2.8-2.ph1tp2.x86_64
