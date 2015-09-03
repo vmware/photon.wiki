@@ -41,4 +41,4 @@ If you are just interested in deploying a host system and keeping it up to date,
 If you want to install your own server and experiment with customizing packages for your Photon hosts, then read chapters 5, 6 and 7. There are references to the concepts discussed throughout the book, if you need to understand them better.  
 However, if you want to read page by page, information is presented from simple to complex, although as with any technical book, we run into the chicken and egg problem. Some concepts are introduced and presented in great detail that may be seem hard to follow at first, but I promise they will make sense in the later pages when you get to use them.
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Preface]] | [[ Next page >|Photon-RPM-OSTree:-Installing-a-host-against-default-server-repo]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Preface]] | [[ Next page >|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repo]]
