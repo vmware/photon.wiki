@@ -39,5 +39,5 @@ A better solution would be to add a new remote that will identify where the comm
 
 ### 9.3 Adding and removing remotes
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Package-oriented-server-operations]] | [[Next page >|Photon-RPM-OSTree:-Running-container-applications-bewteen-bootable-images]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-9-Package-oriented-server-operations]] | [[Next page >|Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images]]
   
