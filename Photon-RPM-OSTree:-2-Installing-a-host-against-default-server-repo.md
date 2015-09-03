@@ -27,4 +27,4 @@ When installation is over, the VM will reboot and will show in grub 1.0_tp2_mini
 
 Boot, login and you are ready to use it!  The next chapters are about experimenting first hand and understanding in detail how everything works. If you want to do that later and just want just to update your host, skip to Chapter 5.
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon RPM-OSTree: Introduction#photon-with-rpm-ostree-installation-profiles]] | [[ Next page >|Photon-RPM-OStree:-Concepts-in-action]] 
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-1-Introduction#photon-with-rpm-ostree-installation-profiles]] | [[ Next page >|Photon-RPM-OStree:-3-Concepts-in-action]] 
