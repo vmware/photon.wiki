@@ -11,4 +11,4 @@ Now you could login remotely: ssh root@<your_IP_address> and also use scp (secur
 * `vim /etc/hosts` and replace old name by new name, save and exit (:wq).
 * `reboot`
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Running-container-applications-bewteen-bootable-images]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images]]
