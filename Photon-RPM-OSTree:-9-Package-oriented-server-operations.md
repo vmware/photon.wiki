@@ -240,4 +240,4 @@ repo_version=1
 mode=archive-z2
 ```
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-File-oriented-server-operations]]  | [[Next page >|Photon RPM-OSTree:-Remotes]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-8-File-oriented-server-operations]]  | [[Next page >|Photon RPM-OSTree:-9-Remotes]]
