@@ -394,4 +394,4 @@ error: Found 1 deployments, at least 2 required for rollback
 
 ### 5.6 Switching to a different repo 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-Concepts-in-action]] | [[ Next page >|Photon-RPM-OSTree:-Installing-a-server]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-4-Querying-data-associated-with-commits]] | [[ Next page >|Photon-RPM-OSTree:-6-Installing-a-server]]
