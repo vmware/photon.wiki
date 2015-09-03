@@ -67,7 +67,7 @@ root@photon-host-cus1 [ ~ ]# ostree admin config-diff --print-current-dir
 A fresh upgrade for a new version will delete the older image and bring a new one, that will become the new default image.
 
 
-### 5.2 Querying for file differences   
+### 5.2 Listing file differences   
 Now we can look at what files have been Added, Modified, Deleted due to the addition of those three packages and switching of the boot directories, by comparing the two commits.
 ```
 root@photon-host-def [ ~ ]# ostree diff 2940 82bc
@@ -315,7 +315,7 @@ A    /usr/share/awk/walkarray.awk
 A    /usr/share/awk/zerofile.awk
 ```
  
-### 5.3 Querying for package differences
+### 5.3 Listing package differences
 We can also look at package differences, as you expect, using the right tool for the job.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree db diff 2940 82bc    
