@@ -67,7 +67,7 @@ root@photon-host-cus1 [ ~ ]# ostree admin config-diff --print-current-dir
 A fresh upgrade for a new version will delete the older image and bring a new one, that will become the new default image.
 
 
-### 5.3 Querying for file differences   
+### 5.2 Querying for file differences   
 Now we can look at what files have been Added, Modified, Deleted due to the addition of those three packages and switching of the boot directories, by comparing the two commits.
 ```
 root@photon-host-def [ ~ ]# ostree diff 2940 82bc
@@ -315,7 +315,7 @@ A    /usr/share/awk/walkarray.awk
 A    /usr/share/awk/zerofile.awk
 ```
  
-### 5.4 Querying for package differences
+### 5.3 Querying for package differences
 We can also look at package differences, as you expect, using the right tool for the job.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree db diff 2940 82bc    
@@ -327,7 +327,7 @@ Added:
  wget-1.15-1.ph1tp2.x86_64
 ```
 
-### 5.2 Rollback
+### 5.4 Rollback
 If we want to go back to the previous image, we can rollback. The order of the images will be changed, so the old filetree is now the default bootable image. If -r option is passed, the rollback will continue with a reboot.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree rollback
