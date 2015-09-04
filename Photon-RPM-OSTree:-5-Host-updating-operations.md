@@ -1,4 +1,4 @@
-### 5.1 Upgrade
+### 5.1 Incremental upgrade
 To check if there are any updates available, one would execute:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade
