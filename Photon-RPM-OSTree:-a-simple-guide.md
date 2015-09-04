@@ -20,7 +20,7 @@ Contents
 3.4 [[OSname|Photon-RPM-OStree:-3-Concepts-in-action#34-osname]]  
 3.5 [[Refspec|Photon-RPM-OStree:-3-Concepts-in-action#35-refspec]]  
 3.6 [[Deployments|Photon-RPM-OStree:-3-Concepts-in-action#36-deployments]]
-4. [[Querying for commit data|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata]]  
+4. [[Querying for commit, file and package metadata|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata]]  
 4.1 [[Commit history|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata#41-commit-history]]  
 4.2 [[Listing file mappings|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata#42-listing-file-mappings]]  
 4.3 [[Listing packages|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata#43-listing-packages]]  
