@@ -458,7 +458,7 @@ error: Refspec '82bc' not found
 ```
 Interesting fact: The metadata for commit 82bc has been removed from the local repo!  
 
-### 5.8 Tracking parent commits
+### 5.7 Tracking parent commits
 OSTree will display limited commit history - maximum 2 levels, so if you want to traverse the history even though it may not find a commitment by its ID, you can refer to its parent using '^' suffix, grandfather via '^^' and so on. We know that 82bc is the parent of 092e:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree db diff  092e^ 092e
@@ -469,7 +469,7 @@ error: No such metadata object 82bca728eadb7292d568404484ad6889c3f6303600ca8c743
 ````
 So commit 092e knows who its parent is, but its metadata is no longer in the local repo, so it cannot traverse further to its parent to find an existing grandfather.
 
-### 5.7 Resetting a branch to a previous commit
+### 5.8 Resetting a branch to a previous commit
 We can reset the head of a branch in a local repo to a previous commit, for example corresponding to version 0 (1.0_tp2_minimal).
 ```
 root@photon-host-def [ ~ ]# ostree reset photon:photon/tp2/x86_64/minimal 2940
@@ -483,6 +483,6 @@ Version: 1.0_tp2_minimal
 ```
 
 
-### 5.6 Switching to a different repo 
+### 5.9 Switching to a different repo 
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-4-Querying-for-commit-data]] | [[ Next page >|Photon-RPM-OSTree:-6-Installing-a-server]]
