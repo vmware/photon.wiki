@@ -78,26 +78,12 @@ d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa0
 d00755 0 0      0 3046f73f9f60b6c2339e34aebec72a77f8a0c1bd313579e2259105331953e7f3 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /usr
 d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /var
 ```
-By default only the top folders are listed, but -R will list recursively.
+By default only the top folders are listed, but -R will list recursively. Let's list all **which** related files.
 ```
-root@photon-host-def [ ~ ]# ostree ls photon/tp2/x86_64/minimal -R | grep python
-l00777 0 0      0 /usr/bin/python -> python2
-l00777 0 0      0 /usr/bin/python-config -> python2-config
-l00777 0 0      0 /usr/bin/python2 -> python2.7
-l00777 0 0      0 /usr/bin/python2-config -> python2.7-config
--00755 0 0   6024 /usr/bin/python2.7
--00755 0 0   1681 /usr/bin/python2.7-config
--00755 0 0 1782584 /usr/lib/libpython2.7.so.1.0
--00644 0 0    248 /usr/lib/pkgconfig/python-2.7.pc
-l00777 0 0      0 /usr/lib/pkgconfig/python.pc -> python2.pc
-l00777 0 0      0 /usr/lib/pkgconfig/python2.pc -> python-2.7.pc
-d00755 0 0      0 /usr/lib/python2.7
-d00755 0 0      0 /usr/lib/python2.7/site-packages
-d00755 0 0      0 /usr/lib/python2.7/site-packages/rpm
--00644 0 0   2018 /usr/lib/python2.7/site-packages/rpm/__init__.py
--00755 0 0  15480 /usr/lib/python2.7/site-packages/rpm/_rpmbmodule.so
--00755 0 0 107136 /usr/lib/python2.7/site-packages/rpm/_rpmmodule.so
-... (list shortened)
+root@photon-host-cus1 [ /ostree/repo ]# ostree ls photon/tp2/x86_64/minimal -R | grep which
+-00755 0 0  27104 /usr/bin/which
+-00644 0 0   2409 /usr/share/info/which.info.gz
+-00644 0 0   1515 /usr/share/man/man1/which.1.gz
 ```
 
 ### 4.3 Listing packages
@@ -220,6 +206,41 @@ ostree commit: photon/tp2/x86_64/minimal (2940e10c4d90ce6da572cbaeeff7b511cab4a6
  xz-5.0.5-2.ph1tp2.x86_64
  zlib-1.2.8-2.ph1tp2.x86_64
 ```
+
+### 4.4 Querying for package details
+We are able to use the query option of rpm to make sure the newly added packages have been installed properly. The files list should match the previous file mappings. Let's check package **which**.
+```
+root@photon-host-def [ ~ ]# rpm -q which                     
+which-2.20-1.ph1tp2.x86_64
+
+root@photon-host-def [ ~ ]# rpm -qi which
+Name        : which
+Version     : 2.20
+Release     : 1.ph1tp2
+Architecture: x86_64
+Install Date: Fri Sep  4 00:35:04 2015
+Group       : Development/Tools
+Size        : 31652
+License     : GPLv3+
+Signature   : RSA/SHA1, Fri Aug 21 02:31:26 2015, Key ID c0b5e0ab66fd4949
+Source RPM  : which-2.20-1.ph1tp2.src.rpm
+Build Date  : Thu Aug 20 19:05:45 2015
+Build Host  : discus-test
+Relocations : (not relocatable)
+Vendor      : VMware, Inc.
+URL         : http://savannah.gnu.org/projects/which
+Summary     : Program shows full path of (shell) commands
+Description :
+Program for showing the full the path of (shell) commands.
+
+root@photon-host-def [ ~ ]# rpm -q --filesbypkg which  
+which                     /usr/bin/which
+which                     /usr/share/info/dir
+which                     /usr/share/info/which.info.gz
+which                     /usr/share/man/man1/which.1.gz
+```
+The RPM database however is not writable any longer. The idea is that installing packages should be done via server tree composition and pull via rpm-ostree commit and deploy at host.
+
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-3-Concepts-in-action]]  | [[Next page >|Photon-RPM-OSTree:-5-Host-updating-operations]] 
 
