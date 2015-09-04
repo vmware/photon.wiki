@@ -456,26 +456,27 @@ Added:
 root@photon-host-cus1 [ ~ ]# rpm-ostree db diff  82bc 092e
 error: Refspec '82bc' not found
 ```
-Interesting fact: The metadata for commit 82bc has been removed from the local repo!
+Interesting fact: The metadata for commit 82bc has been removed from the local repo!  
 
 ### 5.8 Tracking parent commits
 OSTree will display limited commit history - maximum 2 levels, so if you want to traverse the history even though it may not find a commitment by its ID, you can refer to its parent using '^' suffix, grandfather via '^^' and so on. We know that 82bc is the parent of 092e:
 ```
-root@photon-host-cus1 [ /ostree ]# rpm-ostree db diff  092e^ 092e
+root@photon-host-def [ ~ ]# rpm-ostree db diff  092e^ 092e
+error: No such metadata object 82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817.commit
+error: Refspec '82cb' not found
+root@photon-host-def [ ~ ]# rpm-ostree db diff  092e^^ 092e
 error: No such metadata object 82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817.commit
 ````
-So commit 092e knows who its parent is, but its metadata is no longer in the local repo. 
-
- 
+So commit 092e knows who its parent is, but its metadata is no longer in the local repo, so it cannot traverse further to its parent to find an existing grandfather.
 
 ### 5.7 Resetting a branch to a previous commit
 We can reset the head of a branch in a local repo to a previous commit, for example corresponding to version 0 (1.0_tp2_minimal).
 ```
 root@photon-host-def [ ~ ]# ostree reset photon:photon/tp2/x86_64/minimal 2940
 ```
-Now if wee look again at the branch commit history, the two newer commits for versions 1 (82bc) and 2 (092e) are no longer listed.
+Now if wee look again at the branch commit history, the head is at version 0.  
 ```
-root@photon-host-cus1 [ /ostree ]# ostree log photon/tp2/x86_64/minimal
+root@photon-host-def [ ~ ]# ostree log photon/tp2/x86_64/minimal
 commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 Date:  2015-08-20 22:27:43 +0000
 Version: 1.0_tp2_minimal
