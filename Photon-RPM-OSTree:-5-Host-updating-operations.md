@@ -485,4 +485,4 @@ Version: 1.0_tp2_minimal
 
 ### 5.9 Switching to a different repo 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-4-Querying-for-commit-data]] | [[ Next page >|Photon-RPM-OSTree:-6-Installing-a-server]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata]] | [[ Next page >|Photon-RPM-OSTree:-6-Installing-a-server]]
