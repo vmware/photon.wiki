@@ -239,8 +239,17 @@ which                     /usr/share/info/dir
 which                     /usr/share/info/which.info.gz
 which                     /usr/share/man/man1/which.1.gz
 ```
-The RPM database however is not writable any longer. The idea is that installing packages should be done via server tree composition and pull via rpm-ostree commit and deploy at host.
-
+The RPM database however is not writable any longer. The idea is that installing packages should be done via server tree composition and pull via rpm-ostree commit and deploy at host. Installing with tdnf will return an error.
+```
+root@photon-host-def [ ~ ]# tdnf install --nogpgcheck openjdk
+Installing:
+ openjdk	x86_64	1.8.0.51-1.ph1tp2
+Is this ok [y/N]:y
+Downloading 75351077.00 of 75351077.00
+Testing transaction
+Running transaction
+Error(-1) : Unknown error -1601
+```
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-3-Concepts-in-action]]  | [[Next page >|Photon-RPM-OSTree:-5-Host-updating-operations]] 
 
