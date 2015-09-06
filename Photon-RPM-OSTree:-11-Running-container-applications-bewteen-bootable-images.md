@@ -153,8 +153,8 @@ Hint: Some lines were ellipsized, use -l to show in full.
 Next, is the Ubuntu OS container still there?
 ```
 root@photon-host-cus1 [ ~ ]# docker ps -a 
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                       PORTS               NAMES
-57dcac5d0490        ubuntu              "/bin/bash"         25 minutes ago      Exited (137) 5 minutes ago                       sad_banach
+CONTAINER ID    IMAGE     COMMAND      CREATED          STATUS                     PORTS   NAMES
+57dcac5d0490    ubuntu    "/bin/bash"  25 minutes ago   Exited (137) 5 minutes ago         sad_banach
 ```
 It is, so let's start it, attach and verify that our file is persisted, then add another line to it and save, exit.
 ```
@@ -165,5 +165,52 @@ root@57dcac5d0490:/# echo "booted into existing image" >> /home/myfile
 root@57dcac5d0490:/# exit
 ```
 ### 11.3 Reboot into a newly created image
+Let's upgrade and replace the .0 image by a .3 build that contains git and perl_YAML (because is a dependency of git).
+```
+root@photon-host-cus1 [ ~ ]# rpm-ostree status
+  TIMESTAMP (UTC)         VERSION               ID             OSNAME     REFSPEC                              
+* 2015-09-04 00:36:37     1.0_tp2_minimal.2     092e21d292     photon     photon:photon/tp2/x86_64/minimal     
+  2015-08-20 22:27:43     1.0_tp2_minimal       2940e10c4d     photon     photon:photon/tp2/x86_64/minimal     
+
+root@photon-host-cus1 [ ~ ]# rpm-ostree upgrade
+Updating from: photon:photon/tp2/x86_64/minimal
+
+43 metadata, 209 content objects fetched; 19992 KiB transferred in 0 seconds
+Copying /etc changes: 5 modified, 0 removed, 19 added
+Transaction complete; bootconfig swap: yes deployment count change: 0
+Freed objects: 16.2 MB
+Added:
+  git-2.1.2-1.ph1tp2.x86_64
+  perl-YAML-1.14-1.ph1tp2.noarch
+Upgrade prepared for next boot; run "systemctl reboot" to start a reboot
+
+root@photon-host-cus1 [ ~ ]# rpm-ostree status
+  TIMESTAMP (UTC)         VERSION               ID             OSNAME     REFSPEC                              
+  2015-09-06 18:12:08     1.0_tp2_minimal.3     d16aebd803     photon     photon:photon/tp2/x86_64/minimal     
+* 2015-09-04 00:36:37     1.0_tp2_minimal.2     092e21d292     photon     photon:photon/tp2/x86_64/minimal  
+```
+After reboot from 1.0_tp2_minimal.3 build, let's revisit the ubuntu container.
+```
+root@photon-host-cus1 [ ~ ]# systemctl status docker
+* docker.service - Docker Daemon
+   Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled)
+   Active: active (running) since Sun 2015-09-06 12:56:33 UTC; 1min 27s ago
+ Main PID: 292 (docker)
+   CGroup: /system.slice/docker.service
+           `-292 /bin/docker -d -s overlay
+
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33Z" level=warning msg="please use 'docker dae...ead."
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.311095718Z" level=info msg="Listening for H...ock)"
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.312648560Z" level=info msg="Option DefaultD...idge"
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.312840217Z" level=info msg="Option DefaultN...idge"
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.326393302Z" level=info msg="Firewalld runni...alse"
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.438410361Z" level=info msg="Loading contain...art."
+Sep 06 12:56:33 photon-host-cus1 docker[292]: ..
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.440747576Z" level=info msg="Loading contain...one."
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.440872183Z" level=info msg="Daemon has comp...tion"
+Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.441002122Z" level=info msg="Docker daemon" ...1.8.1
+Hint: Some lines were ellipsized, use -l to show in full.
+```
+
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon RPM-OSTree:-10-Remotes]] | [[ Next page >|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks]]
