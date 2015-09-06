@@ -1,5 +1,6 @@
 In this chapter, we want to test a docker application and make sure that all the settings and downloads done in one bootable filetree are going to be saved into writable folders and be available in the other image, in other words after reboot from the other image, everything is available exactly the same way.  
 
+### 11.1 Downloading a docker container appliance
 Photon OS comes with docker package installed and configured, but we expect that the docker daemon is inactive (not started). Configuration file /usr/lib/systemd/system/docker.service is read-only (remember /usr is bound as read-only). 
 ```
 root@sample-host-def [ ~ ]# systemctl status docker
@@ -103,7 +104,13 @@ SUPPORT_URL="http://help.ubuntu.com/"
 BUG_REPORT_URL="http://bugs.launchpad.net/ubuntu/"
 root@d07ebca78051:/#
 ```
-We'll exit back to the Photon prompt and verify that the Ubuntu container with this ID is still running in the background.
+Now let's write a file into Ubuntu home directory
+```
+echo "Ubuntu file" > /home/myfile
+root@d07ebca78051:/home# cat /home/myfile
+Ubuntu file
+```
+We'll exit back to the Photon prompt and if it's stopped, we will re-start it.
 ```
 root@d07ebca78051:/# exit
 exit
@@ -111,7 +118,52 @@ exit
 root@sample-host-def [ ~ ]# docker ps -a
 CONTAINER ID    IMAGE   COMMAND       CREATED         STATUS                      PORTS   NAMES
 d07ebca78051    ubuntu  "/bin/bash"   3 minutes ago   Exited (0) 13 seconds ago           kickass_hodgkin
+
+root@photon-host-cus1 [ ~ ]# docker start  d07ebca78051
+d07ebca78051
+
+root@photon-host-cus1 [ ~ ]# docker ps -a
+CONTAINER ID    IMAGE   COMMAND       CREATED         STATUS                      PORTS   NAMES
+d07ebca78051    ubuntu  "/bin/bash"   16 minutes ago  Up 5 seconds                        kickass_hodgkin
 ```
 
+### 11.2 Rebooting into an existing image
+Now let's reboot the machine and select the other image. First, we'll verify that the docker daemon is automaically started.
+```
+root@photon-host-cus1 [ ~ ]# systemctl status docker
+* docker.service - Docker Daemon
+   Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled)
+   Active: active (running) since Sun 2015-09-06 11:19:05 UTC; 2min 9s ago
+ Main PID: 292 (docker)
+   CGroup: /system.slice/docker.service
+           `-292 /bin/docker -d -s overlay
+
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05Z" level=warning msg="please ...d."
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.400430502Z" level=info msg="...ge"
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.400667155Z" level=info msg="...ge"
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.412968318Z" level=info msg="...k)"
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.415150058Z" level=info msg="...se"
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.525996576Z" level=info msg="...t."
+Sep 06 11:19:05 photon-host-cus1 docker[292]: ..
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.528433577Z" level=info msg="...e."
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.528553443Z" level=info msg="...on"
+Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.528698152Z" level=info msg="...8.1
+Hint: Some lines were ellipsized, use -l to show in full.
+```
+Next, is the Ubuntu OS container still there?
+```
+root@photon-host-cus1 [ ~ ]# docker ps -a 
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                       PORTS               NAMES
+57dcac5d0490        ubuntu              "/bin/bash"         25 minutes ago      Exited (137) 5 minutes ago                       sad_banach
+```
+It is, so let's start it, attach and verify that our file is persisted, then add another line to it and save, exit.
+```
+root@photon-host-cus1 [ ~ ]# docker start -i  57dcac5d0490
+root@57dcac5d0490:/# cat /home/myfile 
+Ubuntu file
+root@57dcac5d0490:/# echo "booted into existing image" >> /home/myfile
+root@57dcac5d0490:/# exit
+```
+### 11.3 Reboot into a newly created image
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon RPM-OSTree:-10-Remotes]] | [[ Next page >|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks]]
