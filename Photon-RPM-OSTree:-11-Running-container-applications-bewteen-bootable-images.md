@@ -1,4 +1,5 @@
-In this chapter, we want to test a docker application and make sure that all the settings and downloads done in one bootable filetree are going to be saved into writable folders and be available in the other image, in other words after reboot from the other image, everything is available exactly the same way.  
+In this chapter, we want to test a docker application and make sure that all the settings and downloads done in one bootable filetree are going to be saved into writable folders and be available in the other image, in other words after reboot from the other image, everything is available exactly the same way.   
+We are going to do this twice: first, verify an existing bootable image installed in parallel and then create a new one.
 
 ### 11.1 Downloading a docker container appliance
 Photon OS comes with docker package installed and configured, but we expect that the docker daemon is inactive (not started). Configuration file /usr/lib/systemd/system/docker.service is read-only (remember /usr is bound as read-only). 
@@ -137,18 +138,7 @@ root@photon-host-cus1 [ ~ ]# systemctl status docker
  Main PID: 292 (docker)
    CGroup: /system.slice/docker.service
            `-292 /bin/docker -d -s overlay
-
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05Z" level=warning msg="please ...d."
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.400430502Z" level=info msg="...ge"
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.400667155Z" level=info msg="...ge"
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.412968318Z" level=info msg="...k)"
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.415150058Z" level=info msg="...se"
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.525996576Z" level=info msg="...t."
-Sep 06 11:19:05 photon-host-cus1 docker[292]: ..
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.528433577Z" level=info msg="...e."
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.528553443Z" level=info msg="...on"
-Sep 06 11:19:05 photon-host-cus1 docker[292]: time="2015-09-06T11:19:05.528698152Z" level=info msg="...8.1
-Hint: Some lines were ellipsized, use -l to show in full.
+   ...
 ```
 Next, is the Ubuntu OS container still there?
 ```
@@ -189,8 +179,11 @@ root@photon-host-cus1 [ ~ ]# rpm-ostree status
   2015-09-06 18:12:08     1.0_tp2_minimal.3     d16aebd803     photon     photon:photon/tp2/x86_64/minimal     
 * 2015-09-04 00:36:37     1.0_tp2_minimal.2     092e21d292     photon     photon:photon/tp2/x86_64/minimal  
 ```
-After reboot from 1.0_tp2_minimal.3 build, let's revisit the ubuntu container.
+After reboot from 1.0_tp2_minimal.3 build, let's check that the 3-way /etc merge succeeded as expected. The docker.service slink is still there, and docker demon restarted at boot.
 ```
+root@photon-host-cus1 [ ~ ]# ls -l /etc/systemd/system/multi-user.target.wants/docker.service 
+lrwxrwxrwx 1 root root 38 Sep  6 12:50 /etc/systemd/system/multi-user.target.wants/docker.service -> /usr/lib/systemd/system/docker.service
+
 root@photon-host-cus1 [ ~ ]# systemctl status docker
 * docker.service - Docker Daemon
    Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled)
@@ -199,18 +192,20 @@ root@photon-host-cus1 [ ~ ]# systemctl status docker
    CGroup: /system.slice/docker.service
            `-292 /bin/docker -d -s overlay
 
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33Z" level=warning msg="please use 'docker dae...ead."
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.311095718Z" level=info msg="Listening for H...ock)"
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.312648560Z" level=info msg="Option DefaultD...idge"
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.312840217Z" level=info msg="Option DefaultN...idge"
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.326393302Z" level=info msg="Firewalld runni...alse"
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.438410361Z" level=info msg="Loading contain...art."
-Sep 06 12:56:33 photon-host-cus1 docker[292]: ..
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.440747576Z" level=info msg="Loading contain...one."
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.440872183Z" level=info msg="Daemon has comp...tion"
-Sep 06 12:56:33 photon-host-cus1 docker[292]: time="2015-09-06T12:56:33.441002122Z" level=info msg="Docker daemon" ...1.8.1
-Hint: Some lines were ellipsized, use -l to show in full.
+   ...   
+```  
+Let's revisit the Ubuntu container. Is the container still there? is myfile persisted?
 ```
+root@photon-host-cus1 [ ~ ]# docker ps -a
+CONTAINER ID   IMAGE       COMMAND      CREATED       STATUS                        PORTS   NAMES
+57dcac5d0490   ubuntu      "/bin/bash"  2 hours ago   Exited (0) About an hour ago          sad_banach
 
+root@photon-host-cus1 [ ~ ]# docker start 57dcac5d0490
+
+root@57dcac5d0490:/# cat /home/myfile
+Ubuntu file
+booted into existing image
+root@57dcac5d0490:/# echo "booted into new image" >> /home/myfile
+```
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon RPM-OSTree:-10-Remotes]] | [[ Next page >|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks]]
