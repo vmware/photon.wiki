@@ -1,4 +1,3 @@
-#Table of Contents
 * How do I get started with Project Photon?
 * What kind of support comes with Project Photon?
 * How can I contribute to Project Photon?
