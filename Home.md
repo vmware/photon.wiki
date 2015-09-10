@@ -4,7 +4,7 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
 
 # Table of Contents
 
-1. [https://github.com/vmware/photon/wiki/Frequently-Asked-Questions Frequently Asked Questions]
+1. [Frequently Asked Questions](https://github.com/vmware/photon/wiki/Frequently-Asked-Questions)
 2. Getting Started Guides
     * Running Photon OS on Google Compute Engine
     * Running Project Photon on Fusion
