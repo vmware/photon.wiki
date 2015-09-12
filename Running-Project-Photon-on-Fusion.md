@@ -15,7 +15,7 @@ In order to install and start using Photon OS with VMware Fusion the following p
 * Recommended at least 300MB of free disk space
 * Photon OS ISO or OVA
 
-This guide is based on the version 7.1.2 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised. Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
+This guide is based on the version 7.1.2 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised.  Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
 
 ![](https://cloud.githubusercontent.com/assets/11306358/9568018/0429361c-4f04-11e5-9e50-8f6ec29bcdf0.jpg)
 
@@ -75,6 +75,8 @@ Select the “photon-1.0TP2.iso” file, by clicking on it and ensuring that it 
 First, select “Linux,” in the left panel, then, select “Other Linux 3.x kernel 64bit,” in the right-hand column as shown below: 
 
 ![fusion8](https://cloud.githubusercontent.com/assets/11306358/9568055/b291b12a-4f04-11e5-9056-4d7a6810b11f.jpg)
+
+Note that starting with Photon OS Tech Preview 2, the VM's memory must be set to at least 500 MBs for a successful  install from an ISO image
 
 Click Continue.  Before finishing the Photon Virtual Machine Creation, we strongly recommend that you customize the virtual machine and remove any unwanted devices that are not needed for a container runtime environment.  
  
