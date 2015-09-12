@@ -76,8 +76,6 @@ First, select “Linux,” in the left panel, then, select “Other Linux 3.x ke
 
 ![fusion8](https://cloud.githubusercontent.com/assets/11306358/9568055/b291b12a-4f04-11e5-9056-4d7a6810b11f.jpg)
 
-Note that starting with Photon OS Tech Preview 2, the VM's memory must be set to at least 500 MBs for a successful  install from an ISO image
-
 Click Continue.  Before finishing the Photon Virtual Machine Creation, we strongly recommend that you customize the virtual machine and remove any unwanted devices that are not needed for a container runtime environment.  
  
 To remove un-necessary devices, from the screen shown below, select “Customize Settings”
@@ -101,6 +99,8 @@ It is our recommendation that the following components are removed, since they�
 * Select “Advanced” and tick the “Pass Power Status to VM” option and then select “Show All”
 
 Now that we have removed the un-necessary components we can now optimize the compute resources available to the Photon Virtual Machine.  Container Runtime resources should be adjusted to align with the size of containers running inside them. For the purpose of testing and education we recommend the following settings as a minimum: 
+
+Please Note: Starting with Photon OS Tech Preview 2, the VM's memory must be set to at least 500 MBs for a successful install from an ISO image
 
 ![fusion12](https://cloud.githubusercontent.com/assets/11306358/9568058/b2cefaa8-4f04-11e5-96c6-1e65eacf888a.jpg)
 
