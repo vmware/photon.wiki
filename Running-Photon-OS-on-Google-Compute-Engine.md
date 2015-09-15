@@ -20,7 +20,7 @@ VMware recommends that administrators use the Photon OS image for Google Compute
 
 While it’s possible to create an unmodified Photon OS instance by installing from the ISO and modifying the image to make the system compatible, these steps and their associated detailed documentation were rendered obsolete with the release of the Photon OS image for GCE. 
 
-You can download the Photon OS for GCE from [here](https://dl.bintray.com/vmware/photon/gce/1.0TP2/x86_64/photon-gce.tar.gz).
+You can download the Photon OS for GCE from [here](https://bintray.com/artifact/download/vmware/photon/gce/1.0TP2/x86_64/photon-1.0TP2.tar.gz).
 
 #Installing Photon OS on Google Compute Engine
 After you’ve downloaded the Photon OS image for GCE, begin by creating a new bucket to store your Photon OS image for GCE.
