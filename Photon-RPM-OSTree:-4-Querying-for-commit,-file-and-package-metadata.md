@@ -86,7 +86,35 @@ root@photon-host-cus1 [ /ostree/repo ]# ostree ls photon/tp2/x86_64/minimal -R |
 -00644 0 0   1515 /usr/share/man/man1/which.1.gz
 ```
 
-### 4.3 Listing packages
+### 4.3 Listing configuration changes
+
+To diff the current /etc configuration versus default /etc (from the base image), this command will show the **M**odified, **A**dded and **D**eleted files:
+```
+root@photon-host-def [ ~ ]# ostree admin config-diff
+M    mtab
+M    ssh/sshd_config
+M    fstab
+M    hosts
+M    shadow
+A    ssh/ssh_host_key
+A    ssh/ssh_host_key.pub
+A    ssh/ssh_host_rsa_key
+A    ssh/ssh_host_rsa_key.pub
+A    ssh/ssh_host_dsa_key
+A    ssh/ssh_host_dsa_key.pub
+A    ssh/ssh_host_ecdsa_key
+A    ssh/ssh_host_ecdsa_key.pub
+A    ssh/ssh_host_ed25519_key
+A    ssh/ssh_host_ed25519_key.pub
+A    ssh/sshd.pid
+A    udev/hwdb.bin
+A    resolv.conf
+A    hostname
+A    localtime
+A    .updated
+```
+
+### 4.4 Listing packages
 As expected, there is an rpm-ostree command that lists the packages for a commit or a branch, extracted from RPM database:  
 ```
 root@photon-host-def [ ~ ]# rpm-ostree db list photon/tp2/x86_64/minimal
@@ -207,7 +235,7 @@ ostree commit: photon/tp2/x86_64/minimal (2940e10c4d90ce6da572cbaeeff7b511cab4a6
  zlib-1.2.8-2.ph1tp2.x86_64
 ```
 
-### 4.4 Querying for package details
+### 4.5 Querying for package details
 We are able to use the query option of rpm to make sure the newly added packages have been installed properly. The files list should match the previous file mappings. Let's check package **which**.
 ```
 root@photon-host-def [ ~ ]# rpm -q which                     
