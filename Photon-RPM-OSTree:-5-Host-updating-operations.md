@@ -374,6 +374,7 @@ root@photon-host-def [ ~ ]# ostree admin undeploy -v 1
 OT: Using bootloader: OstreeBootloaderGrub2
 Transaction complete; bootconfig swap: yes deployment count change: -1
 Deleted deployment 82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817.0
+
 root@photon-host-cus1 [ ~ ]# ostree admin undeploy -v 0
 error: Cannot undeploy currently booted deployment 0
 ```
