@@ -239,7 +239,8 @@ which                     /usr/share/info/dir
 which                     /usr/share/info/which.info.gz
 which                     /usr/share/man/man1/which.1.gz
 ```
-The RPM database however is not writable any longer. The idea is that installing packages should be done via server tree composition and pull via rpm-ostree commit and deploy at host. Installing with tdnf will return an error.
+The RPM database is not writable any longer. The idea is that preparing the packages should be done via server tree composition and deployment at host should bring them installed and recorded into the read-only RPM database.  
+Installing with tdnf will return an error.
 ```
 root@photon-host-def [ ~ ]# tdnf install --nogpgcheck openjdk
 Installing:
