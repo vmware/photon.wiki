@@ -36,7 +36,7 @@ root@photon-host-def [ ~ ]# cat /ostree/repo/refs/remotes/photon/
 photon/tp2/x86_64/minimal 
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 ```
-The **photon:** prefix in the Refspec listed by `rpm-ostree status` corresponds to the first **photon** directory in the local remotes path and is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  The second **photon** is part of the Refspec path itself.
+Why are there two 'photon' directory levels in the remotes path? The **photon:** prefix in the Refspec listed by `rpm-ostree status` corresponds to the first **photon** directory in the remotes path and is actually the name given to the remote that the host is connected to, which points to an http or https URL. We'll talk about remotes later, but for now think of it as a namespace qualifier.  The second **photon** is part of the Refspec path itself.
 
 ### 3.6 Deployments
 We've used so far `rpm-ostree`. The same information can be obtained running an `ostree` command:
@@ -51,7 +51,7 @@ But where is this information stored? As you may have guessed, the local repo st
 root@photon-host-def [ ~ ]# cat /ostree/repo/refs/heads/ostree/0/1/0 
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 ```
-This also where this command that lists the references (local heads and remotes) takes its data:
+This also where this command that lists the references (local heads and remotes) takes its data from:
 ```
 root@photon-host-def [ ~ ]# ostree refs   
 ostree/0/1/0
@@ -91,10 +91,8 @@ root@photon-host-def [ ~ ]# cat /ostree/deploy/photon/deploy/2940e10c4d
 [origin]
 refspec=photon:photon/tp2/x86_64/minimal
 ```  
-Fast forwarding a bit, if there is a new deployment due to an upgrade or rebase, this new filetree will be added: 
-```
-(todo: add content)
-```
+Fast forwarding a bit, if there is a new deployment due to an upgrade or rebase, a new filetree will be added at the same level, and a new .origin file will tie it to the remote branch it originated from.  
+
 The **photon** directory in the path is the actual OSname. Multiple deployments of same OS will share a writable /var folder.  
 ```
 root@photon-host-def [ ~ ]# ls -l /ostree/deploy/photon/var
@@ -115,7 +113,7 @@ drwxr-xr-x  2 root root 4096 Aug 28 20:28 srv
 drwxrwxrwt  2 root root 4096 Aug 28 20:21 tmp
 drwxr-xr-x 11 root root 4096 Aug 28 20:28 usrlocal
 ```
-To diff the current /etc configuration versus default /etc, this command will show the **M**odified, **A**dded and **D**eleted files:
+To diff the current /etc configuration versus default /etc (from the base image), this command will show the **M**odified, **A**dded and **D**eleted files:
 ```
 root@photon-host-def [ ~ ]# ostree admin config-diff
 M    mtab
