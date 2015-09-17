@@ -48,7 +48,7 @@ Date:  2015-08-20 22:27:43 +0000
 Version: 1.0_tp2_minimal
 
 ```
-Notice that now we have a new reference, that corresponds to the new deployed image.
+Notice that now we have a new reference, that corresponds to the newly deployed image.
 ```
 root@photon-host-def [ ~ ]# ostree refs
 ostree/0/1/0
@@ -63,9 +63,9 @@ Once booted, this will be obvious. The star marks the default bootable image.
 Let's look again at the status:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree status
-  TIMESTAMP (UTC)         VERSION               ID             OSNAME     REFSPEC                              
-* 2015-09-03 00:34:41     1.0_tp2_minimal.1     82bca728ea     photon     photon:photon/tp2/x86_64/minimal     
-  2015-08-20 22:27:43     1.0_tp2_minimal       2940e10c4d     photon     photon:photon/tp2/x86_64/minimal     
+  TIMESTAMP (UTC)       VERSION             ID           OSNAME   REFSPEC                              
+* 2015-09-03 00:34:41   1.0_tp2_minimal.1   82bca728ea   photon   photon:photon/tp2/x86_64/minimal     
+  2015-08-20 22:27:43   1.0_tp2_minimal     2940e10c4d   photon   photon:photon/tp2/x86_64/minimal     
      
 ```
 
@@ -74,11 +74,10 @@ Let's print the current deployment directory:
 root@photon-host-def [ ~ ]# ostree admin config-diff --print-current-dir
 /ostree/deploy/photon/deploy/82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817.0
 ```
-A fresh upgrade for a new version will delete the older image and bring a new one, that will become the new default image.
-
+A fresh upgrade for a new version will delete the older image and bring a new one, that will become the new default image.  
 
 ### 5.2 Listing file differences   
-Now we can look at what files have been Added, Modified, Deleted due to the addition of those three packages and switching of the boot directories, by comparing the two commits.
+Now we can look at what files have been **A**dded, **M**odified, **D**eleted due to the addition of those three packages and switching of the boot directories, by comparing the two commits.
 ```
 root@photon-host-def [ ~ ]# ostree diff 2940 82bc
 M    /usr/etc/group-
@@ -338,7 +337,7 @@ Added:
 ```
 
 ### 5.4 Rollback
-If we want to go back to the previous image, we can rollback. The order of the images will be changed, so the old filetree is now the default bootable image. If -r option is passed, the rollback will continue with a reboot.
+If we want to go back to the previous image, we can rollback. The order of the images will be changed, so the old filetree will become the default bootable image. If -r option is passed, the rollback will continue with a reboot.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree rollback
 Moving '2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0' to be first deployment
@@ -349,16 +348,16 @@ Removed:
   wget-1.15-1.ph1tp2.x86_64
 Successfully reset deployment order; run "systemctl reboot" to start a reboot
 ```
-In fact, we can repeat the rollback operation as many times as we want before reboot. On each execution, it's going to change the order. It will not delete any image. 
+In fact, we can repeat the rollback operation as many times as we want before reboot. On each execution, it's going to change the order. It will not delete any image.  
 However, an upgrade will keep the current default image and will eliminate the other image, whichever that is. So if Photon installation rolled back to an older build, an upgrade will keep that, eliminate the newer version and will replace it with an even newer version at the next upgrade.  
 
 ![grub-boot-0-1](https://cloud.githubusercontent.com/assets/13158414/9673725/3d33162a-525c-11e5-8292-5b79c48e0c6b.png)  
 The boot order moved back to original:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree status
-  TIMESTAMP (UTC)         VERSION               ID             OSNAME     REFSPEC                              
-* 2015-08-20 22:27:43     1.0_tp2_minimal       2940e10c4d     photon     photon:photon/tp2/x86_64/minimal     
-  2015-09-03 00:34:41     1.0_tp2_minimal.1     82bca728ea     photon     photon:photon/tp2/x86_64/minimal   
+  TIMESTAMP (UTC)       VERSION             ID           OSNAME   REFSPEC                              
+* 2015-08-20 22:27:43   1.0_tp2_minimal     2940e10c4d   photon   photon:photon/tp2/x86_64/minimal     
+  2015-09-03 00:34:41   1.0_tp2_minimal.1   82bca728ea   photon   photon:photon/tp2/x86_64/minimal   
 ```
 The current bootable image path moved also back to the original value:
 ```
@@ -367,7 +366,8 @@ root@photon-host-def [ ~ ]# ostree admin config-diff --print-current-dir
 ```
 
 ### 5.5 Deleting a deployed filetree
-It is possible however to delete a deployed tree. The only supported index is 1. You cannot delete the default bootable filetree, so passing 0 will result in an error.  
+It is possible however to delete a deployed tree. The only supported index is 1. (If multiple bootable images will be supported in the future, a larger than one, zero-based index of the image to delete will be supported).  
+You cannot delete the default bootable filetree, so passing 0 will result in an error.  
 ```
 root@photon-host-def [ ~ ]# ostree admin undeploy -v 1
 OT: Using bootloader: OstreeBootloaderGrub2
