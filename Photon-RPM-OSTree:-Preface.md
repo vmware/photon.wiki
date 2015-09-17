@@ -15,4 +15,4 @@ Should you have any question, comments, suggestions, technical and language corr
 Danut Moraru - August 31th, 2015  
 Bellevue, WA  
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-a-simple-guide]] | [[ Next page >|Photon-RPM-OSTree%3A-1-Introduction#11-what-is-ostree-how-about-rpm-ostree]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-a-simple-guide]] | [[ Next page >|Photon-RPM-OSTree:-1-Introduction]]
