@@ -366,7 +366,8 @@ root@photon-host-def [ ~ ]# ostree admin config-diff --print-current-dir
 ```
 
 ### 5.5 Deleting a deployed filetree
-It is possible however to delete a deployed tree. The only supported index is 1. (If multiple bootable images will be supported in the future, a larger than one, zero-based index of the image to delete will be supported).  
+It is possible to delete a deployed tree. You won't need to do that normally, as upgrading to a new image will delete the old one, but if for some reason deploying failed (loss of power, networking issues), you'll want to delete the partially deployed image.  
+The only supported index is 1. (If multiple bootable images will be supported in the future, a larger than one, zero-based index of the image to delete will be supported).  
 You cannot delete the default bootable filetree, so passing 0 will result in an error.  
 ```
 root@photon-host-def [ ~ ]# ostree admin undeploy -v 1
