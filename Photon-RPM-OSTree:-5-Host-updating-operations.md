@@ -8,7 +8,7 @@ Updating from: photon:photon/tp2/x86_64/minimal
 No upgrade available.
 ```  
 It's good idea to check periodically for updates. Let's assume that Photon OS releases later a version 1 for this branch that contains new packages: **gawk**, **sudo** and **wget**.
-To check if there are any new updates without actually applying them, we will pass the --check-diff flag, that would list the different packages as added, modified or deleted.
+To check if there are any new updates without actually applying them, we will pass the --check-diff flag, that would list the different packages as added, modified or deleted.  
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade --check-diff
 Updating from: photon:photon/tp2/x86_64/minimal
@@ -19,7 +19,7 @@ Updating from: photon:photon/tp2/x86_64/minimal
 +wget-1.15-1.ph1tp2.x86_64
 ```
 
-We like what we see and now let's upgrade. This command will apply the commit and deploy a new bootable filetree.
+We like what we see and now let's upgrade. This command will deploy a new bootable filetree. It's showing 'transferred in 0 seconds' because the actual commit has been downloaded (pulled) in the previous --check-diff command.
 ```
 root@photon-host-def [ ~ ] rpm-ostree upgrade
 Updating from: photon:photon/tp2/x86_64/minimal
