@@ -19,7 +19,7 @@ As drawbacks, I would mention:
 
 ### 1.3 Photon with RPM-OSTree installation profiles
 Photon takes advantage of RPM-OSTree and offers several installation choices:
-* Photon RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates. I will call it for short 'server'
+* Photon RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates. I will call it for short 'server'.
 * Photon RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade. I will call it for short 'default host'.
 * Photon RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance. I will call it for short 'custom host'.
 
@@ -37,8 +37,8 @@ The samples assume that the following VMs have been installed - see the steps in
 
 ### 1.6 How to read this book
 I've tried to structure this book to be used both as a sequential read and as a reference documentation.   
-If you are just interested in deploying a host system and keeping it up to date, then read chapters 2 and 4.   
-If you want to install your own server and experiment with customizing packages for your Photon hosts, then read chapters 5, 6 and 7. There are references to the concepts discussed throughout the book, if you need to understand them better.  
-However, if you want to read page by page, information is presented from simple to complex, although as with any technical book, we run into the chicken and egg problem. Some concepts are introduced and presented in great detail that may be seem hard to follow at first, but I promise they will make sense in the later pages when you get to use them.
+If you are just interested in deploying a host system and keeping it up to date, then read chapters 2 and 5.   
+If you want to install your own server and experiment with customizing packages for your Photon hosts, then read chapters 6 to 9. There are references to the concepts discussed throughout the book, if you need to understand them better.  
+However, if you want to read page by page, information is presented from simple to complex, although as with any technical book, we occasionally run into the chicken and egg problem - forward references to concepts that have yet to be explained later. In other cases, concepts are introduced and presented in great detail that may be seem hard to follow at first, but I promise they will make sense in the later pages when you get to use them.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Preface]] | [[ Next page >|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository]]
