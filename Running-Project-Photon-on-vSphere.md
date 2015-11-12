@@ -43,6 +43,8 @@ After validating the image, vSphere will present a summary of the details of the
 Click “Finish”
 
 At this point, you’ve got a Photon OS instance ready to go; but, before you power on that Photon OS instance, consider first converting this VM into a template. By converting this imported VM to a template, you have a master Photon OS instance that can be combined with vSphere Guest Customization to enable rapid provisioning of Photon OS instances. 
+
+The OVA contains a default password of "changeme" for the root account that must be changed upon initial login. 
  
 ## Installing Photon OS on VMware vSphere from an ISO Image	
 Once the ISO image has been uploaded to a datastore that is attached to the host on which you’ll create the Photon OS virtual machine, start the installation process by creating a new virtual machine.
