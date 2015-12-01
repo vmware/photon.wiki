@@ -15,7 +15,6 @@
 * I just booted into freshly installed Photon, why docker ps not working?
 * What is the difference between Micro/Minimal/Full installation of Photon?
 * What packages are included in Micro/Minimal?
-* Why vi/vim is not working in Minimal Photon?
 * How do I transfer/share files between Photon and my host machine?
 * Why is the ISO over 900MB, when I hear that Photon is a minimal installation?
 
@@ -95,11 +94,8 @@ A. Micro is smallest version - around 260MB, to be used as base for customizatio
 Minimal is Micro plus Docker and Cloud-init packages.
 Full contains all the packages shipped with ISO.
 
-## Q. What packages are included in Micro/Minimal?
-A. See [package_list.json](https://github.com/vmware/photon/blob/master/installer/package_list.json)
-
-## Q. Why vi/vim is not working in Minimal Photon?
-A. We have nano installed by default for file editing in Minimal. Use tdnf to install vim.
+## Q. What packages are included in Micro/Minimal/Full?
+A. See [packages_minimal.json](https://github.com/vmware/photon/blob/dev/common/data/packages_minimal.json) as an example
 
 ## Q. How do I transfer/share files between Photon and my host machine?
 A. We are working on supporting some standard options. Currently, I am using sshfs for file sharing between host and Photon.
