@@ -12,7 +12,9 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
     * [Running Project Photon on vCloud Air](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-vCloud-Air)
     * [Running Photon OS on Google Compute Engine](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Google-Compute-Engine)
 
-3. RPM OSTree Documentation
+3. How-To Guides
+
+4. RPM OSTree Documentation
     * [Photon RPM OSTree: Preface](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-Preface)
     * [Photon RPM OSTree: 1 Introduction](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-1-Introduction)
     * [Photon RPM OSTree: 2 Installing a host against default server repository](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository)
