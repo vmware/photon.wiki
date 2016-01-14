@@ -1,4 +1,4 @@
-<sub>Posted on January 13, 2016 by '''Kiril Nesenko'''</sub>
+<sub>Posted on January 13, 2016 by [**Kiril Nesenko**](https://il.linkedin.com/in/knesenko)</sub>
 == Overview ==<br />
 For this setup I will use 3 Mesos masters and 3 slaves. On each Mesos master I will run a Zookeeper, meaning that we will have 3 Zookeepers as well. The Mesos cluster will be configured with a quorum of 2. For networking Mesos use Mesos-DNS. I tried to run Mesos-DNS as container, but got into some resolving issues, so in my next How-To I will explain how to configure Mesos-DNS and run it through Marathon. Photon hosts will be used for masters and slaves.<br />
 <br />
