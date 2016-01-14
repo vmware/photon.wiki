@@ -1,4 +1,4 @@
-<sub>Posted on January 13, 2016 by '''Kiril Nesenko'''</sub><br />
+<sub>Posted on January 13, 2016 by [Kiril Nesenko](https://il.linkedin.com/in/knesenko)</sub><br />
 <br />
 In my previous How-To [[Install and Configure a Production Ready Mesos Cluster on PhotonOS]]. In this How-To I am going to explain how to install and configure Marathon for Mesos cluster. All the following steps should be done on each Mesos master.
 First, download Marathon:
