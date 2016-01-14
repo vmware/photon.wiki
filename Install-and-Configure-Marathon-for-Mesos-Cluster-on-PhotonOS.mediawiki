@@ -1,6 +1,6 @@
 <sub>Posted on January 13, 2016 by '''Kiril Nesenko'''</sub><br />
 <br />
-In my previous How-To I described how to install and configure Mesos cluster on Photon hosts. In this How-To I am going to explain how to install and configure Marathon for Mesos cluster. All the following steps should be done on each Mesos master.
+In my previous How-To [[Install and Configure a Production Ready Mesos Cluster on PhotonOS]]. In this How-To I am going to explain how to install and configure Marathon for Mesos cluster. All the following steps should be done on each Mesos master.
 First, download Marathon:
 <source lang="bash" enclose="div">
 root@pt-mesos-master2 [ ~ ]# mkdir -p  /opt/mesosphere/marathon/ && cd /opt/mesosphere/marathon/
@@ -48,3 +48,5 @@ root@pt-mesos-master2 [ /opt/mesosphere/marathon ]# ps -ef | grep marathon
 root     15821     1 99 17:14 ?        00:00:08 /opt/OpenJDK-1.8.0.51-bin/bin/java -jar /opt/mesosphere/marathon/bin/../target/scala-2.11/marathon-assembly-0.13.0.jar --master zk://192.168.0.2:2181,192.168.0.1:2181,192.168.0.3:2181/mesos --zk zk://192.168.0.2:2181,192.168.0.1:2181,192.168.0.3:2181/marathon
 root     15854 14692  0 17:14 pts/0    00:00:00 grep --color=auto marathon
 </source><br />
+<br /><br />
+Next - [[Install and Configure DCOS CLI for Mesos]]
