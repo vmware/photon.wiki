@@ -13,6 +13,11 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
     * [Running Photon OS on Google Compute Engine](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Google-Compute-Engine)
 
 3. How-To Guides
+    * [Install and Configure a Swarm Cluster with DNS Service on PhotonOS](https://github.com/vmware/photon/wiki/Install-and-Configure-a-Swarm-Cluster-with-DNS-Service-on-PhotonOS)
+    * [Install and Configure a Production Ready Mesos Cluster on PhotonOS](https://github.com/vmware/photon/wiki/Install-and-Configure-a-Production-Ready-Mesos-Cluster-on-PhotonOS)
+    * [Install and Configure Marathon for Mesos Cluster on PhotonOS](https://github.com/vmware/photon/wiki/Install-and-Configure-Marathon-for-Mesos-Cluster-on-PhotonOS)
+    * [Install and Configure DCOS CLI for Mesos](https://github.com/vmware/photon/wiki/Install-and-Configure-DCOS-CLI-for-Mesos)
+    * [Install and Configure Mesos DNS on a Mesos Cluster](https://github.com/vmware/photon/wiki/Install-and-Configure-Mesos-DNS-on-a-Mesos-Cluster)
 
 4. RPM OSTree Documentation
     * [Photon RPM OSTree: Preface](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-Preface)
@@ -28,4 +33,3 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
     * [Photon RPM OSTree: 10 Remotes](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-10-Remotes)
     * [Photon RPM OSTree: 11 Running container applications bewteen bootable images](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images)
     * [Photon RPM OSTree: Appendix A: Common administrative tasks](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks)
-
