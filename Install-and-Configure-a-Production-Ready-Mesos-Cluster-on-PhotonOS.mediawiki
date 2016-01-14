@@ -168,3 +168,5 @@ root@pt-mesos-node1 [ ~ ]# systemctl daemon-reload && systemctl restart docker
 root@pt-mesos-node1 [ ~ ]# ps -ef | grep cse-artifactory
 root      5286     1  0 08:39 ?        00:00:00 /bin/docker -d --insecure-registry <your_privet_registry> -s overlay
 </source><br />
+<br /><br />
+Next - [[Install and Configure Marathon for Mesos Cluster on PhotonOS]]
