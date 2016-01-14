@@ -30,3 +30,5 @@ Since DCOS CLI is used for DCOS cluster, reconfigure Marathon and Mesos masters 
 dcos config set core.mesos_master_url http://<mesos-master-host>:5050
 dcos config set marathon.url http://<marathon-host>:8080
 </source><br />
+<br /><br />
+Next - [[Install and Configure Mesos DNS on a Mesos Cluster]]
