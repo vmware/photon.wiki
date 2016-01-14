@@ -1,4 +1,5 @@
-= Overview =
+<sub>Posted on January 13, 2016 by '''Tal Gabay'''</sub>
+= Overview =<br />
 In this How-To, the steps for installing and configuring a Docker Swarm cluster, alongside DNS and Zookeeper, will be presented.
 The cluster that will be set up will be on VMware Photon hosts. <br />
 <br />
@@ -97,7 +98,7 @@ zookeeper.service - Apache ZooKeeper
 On the Manager you elected to be the Swarm Leader (primary), execute the following (if you do not have a specific leader in mind, choose one of the Managers randomly):
 <source lang="bash" enclose="div">
 root@pt-swarm-master1 [ ~ ]# docker run -d --name=manager1 -p 8888:2375 swarm manage --replication --advertise 192.168.0.1:8888 zk://192.168.0.1,192.168.0.2/swarm
-</source><br />
+</source>
 * '' docker run -d ''- run the container in the background.
 * '' --name=manager1 ''- give the container a name instead of the auto-generated one.
 * '' -p 8888:2375 ''- publish a container's port(s) to the host. In this case, when you connect to the host in port 8888, it connects to the container in port 2375.
