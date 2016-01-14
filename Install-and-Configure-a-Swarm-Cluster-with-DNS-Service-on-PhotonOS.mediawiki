@@ -35,6 +35,7 @@ The cluster will have 2 Swarm Managers and 3 Swarm Agents:
 |}
 = Docker Swarm Installation and Configuration = <br />
 == Setting up the Managers ==<br />
+The following steps should be done on both managers.<br />
 Docker Swarm supports multiple methods of using service discovery, but in order to use failover, Consul, etcd or Zookeeper must be used. In this guide, Zookeeper will be used.<br />
 Download the latest stable version of Zookeeper and create the '' zoo.cfg '' file under the '' conf '' directory:
 <br />
@@ -95,7 +96,7 @@ zookeeper.service - Apache ZooKeeper
    CGroup: /system.slice/zookeeper.service
            `-4310 /opt/OpenJDK-1.8.0.51-bin/bin/java -Dzookeeper.log.dir=. -Dzookeeper.root.logger=INFO,CONSOLE -cp /opt/swarm/zookeeper/bin/../build/classes:/opt/swarm/zookeeper/bin/../build/lib/*.jar:/opt/s...
 </source><br />
-On the Manager you elected to be the Swarm Leader (primary), execute the following (if you do not have a specific leader in mind, choose one of the Managers randomly):
+On the Manager you elected to be the Swarm Leader (primary), execute the following (if you do not have a specific leader in mind, choose one of the managers randomly):
 <source lang="bash" enclose="div">
 root@pt-swarm-master1 [ ~ ]# docker run -d --name=manager1 -p 8888:2375 swarm manage --replication --advertise 192.168.0.1:8888 zk://192.168.0.1,192.168.0.2/swarm
 </source>
@@ -149,7 +150,7 @@ CPUs: 0
 Total Memory: 0 B
 Name: ac06f826e507
 </source>
-Notice that the only differences between both managers is:
+Notice that the only differences between both managers are:
 Role: as expected, this is the replicated manager.
 Primary: contains the primary manager.<br />
 <br />
