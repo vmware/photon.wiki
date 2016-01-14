@@ -1,4 +1,4 @@
-<sub>Posted on January 13, 2016 by '''Tal Gabay'''</sub>
+<sub>Posted on January 13, 2016 by [https://il.linkedin.com/in/tgabay'''Tal Gabay''']</sub>
 = Overview =<br />
 In this How-To, the steps for installing and configuring a Docker Swarm cluster, alongside DNS and Zookeeper, will be presented.
 The cluster that will be set up will be on VMware Photon hosts. <br />
