@@ -1,7 +1,7 @@
 * [How do I get started with Project Photon?](#q-how-do-i-get-started-with-project-photon)
 * [What kind of support comes with Project Photon?](#q-what-kind-of-support-comes-with-project-photon)
 * [How can I contribute to Project Photon?](#q-how-can-i-contribute-to-project-photon)
-* [How does Project Photon relate to VMware’s announcement of Project Lightwave?](#q-How-does-Project-Photon-relate-to-VMware’s-announcement-of-Project-Lightwave?)
+* [How does Project Photon relate to VMware’s announcement of Project Lightwave?](#q-How-does-Project-Photon-relate-to-VMwares-announcement-of-Project-Lightwave?)
 * [Will VMware continue to support other container host runtime offerings on vSphere?](#q-Will-VMware-continue-to-support-other-container-host-runtime-offerings-on-vSphere?)
 * [What is Project Photon?](#q-what-is-project-photon)
 * [How to report a security vulnerability in Project Photon?](#q-how-to-reporot-a-security-vulnerability)
