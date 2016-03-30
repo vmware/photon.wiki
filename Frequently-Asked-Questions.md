@@ -1,22 +1,22 @@
-* How do I get started with Project Photon?
-* What kind of support comes with Project Photon?
-* How can I contribute to Project Photon?
-* How does Project Photon relate to VMware’s announcement of Project Lightwave?
-* Will VMware continue to support other container host runtime offerings on vSphere?
-* What is Project Photon?
-* How to report a security vulnerability in Project Photon?
-* Why is VMware creating Project Photon?
-* Why is VMware open-sourcing Project Photon?
-* Why can't I SSH in as root?
-* Why netstat is not working?
-* How to install new packages?
-* Why yum command is not working in minimal?
-* How to build new package RPM?
-* I just booted into freshly installed Photon, why docker ps not working?
-* What is the difference between Micro/Minimal/Full installation of Photon?
-* What packages are included in Micro/Minimal?
-* How do I transfer/share files between Photon and my host machine?
-* Why is the ISO over 900MB, when I hear that Photon is a minimal installation?
+* [How do I get started with Project Photon?](#q-how-do-i-get-started-with-project-photon)
+* [What kind of support comes with Project Photon?](#q-what-kind-of-support-comes-with-project-photon)
+* [How can I contribute to Project Photon?](#q-how-can-i-contribute-to-project-photon)
+* [How does Project Photon relate to VMware’s announcement of Project Lightwave?](#q-How-does-Project-Photon-relate-to-VMware’s-announcement-of-Project-Lightwave?)
+* [Will VMware continue to support other container host runtime offerings on vSphere?](#q-Will-VMware-continue-to-support-other-container-host-runtime-offerings-on-vSphere?)
+* [What is Project Photon?](#q-what-is-project-photon)
+* [How to report a security vulnerability in Project Photon?](#q-how-to-reporot-a-security-vulnerability)
+* [Why is VMware creating Project Photon?](#q-why-is-vmware-creating-project-photon)
+* [Why is VMware open-sourcing Project Photon?](#q-why-is-vmware-open-sourcing-project-photon)
+* [Why can't I SSH in as root?](#q-why-cant-i-ssh-in-as-root)
+* [Why netstat is not working?](#q-why-netstat-is-not-working)
+* [How to install new packages?](#q-how-to-install-new-packages)
+* [Why yum command is not working in minimal?](#q-why-yum-command-is-not-working-in-minimal)
+* [How to build new package RPM?](#q-how-to-build-new-package-rpm)
+* [I just booted into freshly installed Photon, why docker ps not working?](#q-i-just-booted-into-freshly-installed-photon-why-docker-ps-not-working)
+* [What is the difference between Micro/Minimal/Full installation of Photon?](#q-what-is-the-differencee-between-micro-minimal-full-installation-of-photon)
+* [What packages are included in Micro/Minimal?](#q-what-packages-are-included-in-micro-minimal)
+* [How do I transfer/share files between Photon and my host machine?](#q-how-do-i-transfer-share-files-between-photon-and-my-host-machine)
+* [Why is the ISO over 900MB, when I hear that Photon is a minimal installation?](#q-why-is-the-iso-over-900mb-when-i-hear-that-photon-is-a-minimal-installation)
 
 ***
 
