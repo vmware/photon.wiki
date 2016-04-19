@@ -93,16 +93,18 @@ A. Assuming you have an Ubuntu development environment, setup and get the latest
 
 ## Q. I just booted into freshly installed Photon OS instance, why isn't "docker ps" not working?
 A. Make sure docker daemon is running. By design and default in Photon OS, the docker daemon/engine is not started at boot time. To start the docker daemon for the current session, use the command:
+
     systemctl start docker
+
 To start the docker daemon, on boot, use the command:
+
     systemctl enable docker
 
 ## Q. What is the difference between Minimal & Full installation of Photon?
-A. Micro is smallest version - around 260MB, to be used as base for customization.
-Minimal is Micro plus Docker and Cloud-init packages.
+A. Minimal is the minimal set of packages for a container runtime, plus cloud-init.
 Full contains all the packages shipped with ISO.
 
-## Q. What packages are included in Micro/Minimal/Full?
+## Q. What packages are included in Minimal & Full?
 A. See [packages_minimal.json](https://github.com/vmware/photon/blob/dev/common/data/packages_minimal.json) as an example
 
 ## Q. How do I transfer/share files between Photon and my host machine?
