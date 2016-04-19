@@ -15,26 +15,25 @@ In order to install and start using Photon OS with VMware Fusion the following p
 * Recommended at least 300MB of free disk space
 * Photon OS ISO or OVA
 
-This guide is based on the version 7.1.2 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised.  Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
+This guide is based on the version 8.1.0 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised.  Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
 
-![](https://cloud.githubusercontent.com/assets/11306358/9568018/0429361c-4f04-11e5-9e50-8f6ec29bcdf0.jpg)
+![](https://cloud.githubusercontent.com/assets/11306358/14651814/26935ecc-0637-11e6-8a86-f73a447cab6a.png)
 
 # Downloading Photon OS
 This document covers two options for creating Photon OS virtual machines, when using Photon OS with VMware Workstation or VMware Fusion – either install the OS from an ISO or create a new virtual machine by importing the OVA.
 
 The ISO provides the most flexible option, allowing administrators to create Photon OS instances through the installer. With the ISO, administrators can select one of the predefined installation profiles to simplify deployment. 
 
-The OVA, which is new for Tech Preview 2, on the other hand, trades flexibility for some agility. The OVA can be imported or opened directly from Fusion or Workstation, which makes it quicker to get a Photon OS instance up and running. Also, because the OVA format allows for some specification of the hardware and limits the potential deployment scenarios, the OVA contains some optimizations that make the Photon OS instance boot more quickly and provide more efficient operation. Over time, we’ll incorporate these enhancements into the ISO; but, for now, it’s an easy way to take advantage of some of our platform optimizations. 
+The OVA, on the other hand, trades flexibility for some agility. The OVA can be imported or opened directly from Fusion or Workstation, which makes it quicker to get a Photon OS instance up and running. Also, because the OVA format allows for some specification of the hardware and limits the potential deployment scenarios, the OVA contains some optimizations that make the Photon OS instance boot more quickly and provide more efficient operation. Over time, we’ll incorporate these enhancements into the ISO; but, for now, it’s an easy way to take advantage of some of our platform optimizations. 
 
-We’ve made some changes to the way we package Photon OS. In the initial release, we had only a single ISO – a “one size fits all” approach. We responded to customer feedback and have added a “Minimal ISO” and an OVA. The full ISO contains everything needed to install all flavors of the Photon OS – if you don’t know where to start, grab the Full ISO. The Minimal ISO is much smaller and will create only the “Minimal” installation profile; Minimal has everything you need to run Linux containers in a Photon OS environment and nothing you don’t. The other packaging footprint for Tech Preview 2 is the OVA. The OVA is a pre-installed Photon OS instance ready to be imported into vSphere, Workstation or Fusion. The OVA format allows us to make fixed certain properties of the Photon OS environment and, because of that, optimize the hardware that’s initialized by the kernel and presented within the virtual machine. 
+We’ve made some changes to the way we package Photon OS. In this RC release, we're providing only the "Full" ISO (for the GA release, we'll provide all the binary artifacts). The full ISO contains everything needed to install all profiles of Photon OS – Full, Minimal and OStree. The Full installation profile will install a complete set of Photon OS packages, suitable for just about any use-case. But, if you're running containers and want a minimalist host, the Minimal profile has only the packages needed to run Linux containers in a Photon OS environment and none you don’t. The other packaging footprint for Release Candidate is the OVA. The OVA is a pre-installed Photon OS instance ready to be imported into vSphere, Workstation or Fusion. The OVA format allows us to make fixed certain properties of the Photon OS environment and, because of that, optimize the hardware that’s initialized by the kernel and presented within the virtual machine. 
 
 Choose the download that’s right for you and click one of the links below:
 
-* Photon OS, Tech Preview 2 – [Full ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso)
-* Photon OS, Tech Preview 2 – [Minimal ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-minimal-1.0TP2.iso)
-* Photon OS, Tech Preview 2 - [OVA](https://dl.bintray.com/vmware/photon/ova/1.0TP2/x86_64/photon-1.0TP2.ova)
+* Photon OS 1.0, Release Candidate – [ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso)
+* Photon OS 1.0, Release Candidate – [OVA](https://dl.bintray.com/vmware/photon/ova/1.0TP2/x86_64/photon-1.0TP2.ova)
 
-Technically, there are additional ways that you could create a Photon OS instance on Workstation or Fusion – either making the ISO from source that’s been cloned from the GitHub [Photon OS repository](https://github.com/vmware/photon), using the [instructions](https://github.com/vmware/photon/blob/master/docs/build-photon.md) found on the GitHub repo, using the [scripted installation](https://github.com/vmware/photon/blob/master/docs/kickstart.md) feature added in Tech Preview 2, or [boot Photon OS over a network](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md), using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
+Technically, there are additional ways that you could create a Photon OS instance on Workstation or Fusion – either making the ISO from source that’s been cloned from the GitHub [Photon OS repository](https://github.com/vmware/photon), using the [instructions](https://github.com/vmware/photon/blob/master/docs/build-photon.md) found on the GitHub repo, using the [scripted installation](https://github.com/vmware/photon/blob/master/docs/kickstart.md) feature (added in Tech Preview 2), or [boot Photon OS over a network](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md), using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
 
 ## Installing Photon OS on VMware Fusion or VMware Workstation
 This document will cover both installation by importing the Photon OS OVA and installation from the Photon OS ISO. 
@@ -64,31 +63,29 @@ As soon as you enter these credentials, you will be forced to create a new passw
 ## Installing Photon OS on VMware Fusion from an ISO Image	
 With the latest Photon OS ISO image downloaded into a folder of your choice, Open VMware Fusion and Select “File->New.” The following screen will appear: 
 
-![fusion6](https://cloud.githubusercontent.com/assets/11306358/9568021/044d4458-4f04-11e5-973a-2237f9c796ce.jpg)
+![fusion6](https://cloud.githubusercontent.com/assets/11306358/14651747/df593c52-0636-11e6-9cbe-bfd0db9bfa89.png)
 
-Double click on the “Install From disk or image” option from the left hand side of the screen. Either drag the “photon-1.0TP2.iso” file from the folder where you’ve saved it onto the “Create New Virtual Machine” window or click the “Use another disc or disc image …” button and navigate to where you’ve saved the Photon OS ISO. The screen should look similar to the following:- 
+Select "Create a custom virtual machine" from the "Select the Installation Method" dialog, then, click continue. On the "Choose Operating System" dialog, select, "Linux" in the left-hand column and "VMware Photon 64-bit" in the right-hand column. 
 
-![fusion7](https://cloud.githubusercontent.com/assets/11306358/9568022/0478527e-4f04-11e5-86c3-262140357838.jpg)
+![fusion7](https://cloud.githubusercontent.com/assets/11306358/14651749/df6fbd74-0636-11e6-8070-a584bddf39f5.png)
 
-Select the “photon-1.0TP2.iso” file, by clicking on it and ensuring that it is highlighted; then, click “Continue.”  You will now be prompted for the selection of the Operating System to be used to create the Virtual Machine.  
+Unless you're installing into an existing machine, select, "Create a new virtual disk" from the "Choose a Virtual Disk dialog, then click "Continue."
 
-First, select “Linux,” in the left panel, then, select “Other Linux 3.x kernel 64bit,” in the right-hand column as shown below: 
+![fusion7b](https://cloud.githubusercontent.com/assets/11306358/14651751/df7428a0-0636-11e6-85b2-64e2dff9be84.png)
 
-![fusion8](https://cloud.githubusercontent.com/assets/11306358/9568055/b291b12a-4f04-11e5-9056-4d7a6810b11f.jpg)
+You're almost finished; but, before finishing the Photon OS Virtual Machine Creation, we strongly recommend that you customize the virtual machine and remove any unwanted devices that are not needed for a container runtime environment.  
 
-Click Continue.  Before finishing the Photon Virtual Machine Creation, we strongly recommend that you customize the virtual machine and remove any unwanted devices that are not needed for a container runtime environment.  
- 
-To remove un-necessary devices, from the screen shown below, select “Customize Settings”
+![fusion9](https://cloud.githubusercontent.com/assets/11306358/14651750/df7385f8-0636-11e6-9310-0d7f375dd7b5.png) 
 
-![fusion9](https://cloud.githubusercontent.com/assets/11306358/9568059/b2ebcdf4-4f04-11e5-98fa-7c969ce1f512.jpg)
+To remove un-necessary devices, from the screen shown below, select “Customize Settings."
 
-First, choose a name for your Virtual Machine and the folder into which you would like to create the Virtual Machine.  If the default folder of “Virtual Machines” is acceptable, click – “Save”.  
+First, choose a name for your Virtual Machine and the folder into which you would like to create the Virtual Machine.  If the default folder of “Virtual Machines” is acceptable, click “Save”.  
 
-![fusion10](https://cloud.githubusercontent.com/assets/11306358/9568057/b2b346a0-4f04-11e5-9a73-1a142d69fdc9.jpg)
+![fusion10](https://cloud.githubusercontent.com/assets/11306358/14651754/df757354-0636-11e6-83e3-0ca8f8089a4e.png)
 
 The virtual machine will be created and a new screen will appear, as shown below, that will allow virtual hardware customization to the new virtual machine: 
 
-![fusion11](https://cloud.githubusercontent.com/assets/11306358/9568056/b2ae65f4-4f04-11e5-8422-522f61a9f765.jpg)
+![fusion11](https://cloud.githubusercontent.com/assets/11306358/14653053/cd434ffc-063c-11e6-9861-924489b26d75.png)
 
 It is our recommendation that the following components are removed, since they’re not used by Photon OS:
 * Select “Sound Card” and un-tick the “Connect Sound Card” Option and then select “Show All”
@@ -98,30 +95,29 @@ It is our recommendation that the following components are removed, since they�
 * Select “Display” and un-tick the “Accelerate 3D Graphics” option and then select “Show All”
 * Select “Advanced” and tick the “Pass Power Status to VM” option and then select “Show All”
 
-Now that we have removed the un-necessary components we can now optimize the compute resources available to the Photon Virtual Machine.  Container Runtime resources should be adjusted to align with the size of containers running inside them. For the purpose of testing and education we recommend the following settings as a minimum: 
+Now that we have removed the un-necessary components we can now optimize the compute resources available to the Photon Virtual Machine.  Container Runtime resources should be adjusted to align with the size of containers running inside them. For the purpose of testing and education we recommend the default settings as a minimum.
 
-Please Note: Starting with Photon OS Tech Preview 2, the VM's memory must be set to at least 500 MBs for a successful install from an ISO image
+At this stage we have now made all the necessary customizations and we are ready to select the Photon OS RC image and begin the installation process. 
 
-![fusion12](https://cloud.githubusercontent.com/assets/11306358/9568058/b2cefaa8-4f04-11e5-96c6-1e65eacf888a.jpg)
+From the Virtual Machine Settings menu in Fusion, select "CD/DVD (IDE)" and, as shown below, point to the downloaded Photon OS RC ISO and ensure that there is a check in the "Connect CD/DVD Drive" box.
 
-Please Note:  Ensure that “Enable Hypervisor Applications in this Virtual Machine” under the “Advanced” Dropdown is de-selected, as this is not supported in a Container Runtime Environment.
+![fusion12](https://cloud.githubusercontent.com/assets/11306358/14651983/d481148e-0637-11e6-9c1f-b2c5651ba6bb.png)
 
-At this stage we have now made all the necessary customizations and we are ready to begin the installation process. Return to the Fusion main menu, select the Photon OS Virtual Machine and press the “Play” button to power on the host and start the installation.
+Return to the Fusion main menu, select the Photon OS Virtual Machine and press the “Play” button to power on the host and start the installation.
 Within a few seconds the Photon OS Installer Boot Menu will appear.
 
-![fusion13](https://cloud.githubusercontent.com/assets/11306358/9568060/b2f5dd12-4f04-11e5-89e4-26d69c1b563c.jpg)
+![fusion13](https://cloud.githubusercontent.com/assets/11306358/14651748/df6538e0-0636-11e6-9494-90efaec1da0e.png)
 
 Select – “Install” to proceed. 
 
-![fusion14](https://cloud.githubusercontent.com/assets/11306358/9568061/b3191138-4f04-11e5-9ffd-f3d6ad55dab7.jpg)
+![fusion14](https://cloud.githubusercontent.com/assets/11306358/14651753/df74a21c-0636-11e6-9ebd-d82c6a3a78e2.png)
 
 After you accept the EULA, the Installer will detect one disk, which should be the 8GB volume configured as part of the virtual machine creation. Select the disk and press enter.  You will be prompted to confirm it is okay to erase the entire disk, select “Yes” to accept and proceed with the installation.
-You will now be presented with five installation options:
+You will now be presented with four installation options:
 
-![fusion15](https://cloud.githubusercontent.com/assets/11306358/9568062/b33600cc-4f04-11e5-9cac-b1164765af95.jpg)
+![fusion15](https://cloud.githubusercontent.com/assets/11306358/14651982/d464f31c-0637-11e6-938d-5d6132ccd63f.png)
 
 Each install option provides a different runtime environment, depending on your requirements:
-* Photon Micro: Photon Micro is a completely stripped down version of Photon that can serve as an application container, but doesn’t have sufficient packages for hosting containers. This version is only suited for running an application as a container. Due to the extremely limited set of packages installed, this might be considered the most secure version. 
 
 * Photon Minimal: Photon Minimum is a very lightweight version of the container host runtime that is best suited for container management and hosting. There is sufficient packaging and functionality to allow most common operations around modifying existing containers, as well as being a highly performant and full-featured runtime. 
 
@@ -131,11 +127,11 @@ Each install option provides a different runtime environment, depending on your 
 
 * Photon OSTree Server: This installation profile will create the server instance that will host the filesystem tree and managed definitions for rpm-ostree managed hosts created with the “Photon OSTree Host” installation profile. Most environments should need only one Photon OSTree Server instance to manage the state of the Photon OSTree Hosts. Use Photon OSTree Server when you are establishing a new repository and management node for Photon OS hosts.  
 
-For the purposes of this how-to guide, select option 2, “Photon Minimal.”  Once this selection is highlighted, press the Enter key on your keyboard.
+For the purposes of this how-to guide, select option 1, “Photon Minimal.”  Once this selection is highlighted, press the Enter key on your keyboard.
 
 You will now be prompted for a hostname. Photon OS will prepopulate a randomly generated, unique hostname; you can either use this suggestion or enter your own hostname, as shown in the screenshot below:
 
-![fusion16](https://cloud.githubusercontent.com/assets/11306358/9568063/b33b61f2-4f04-11e5-9458-8b161645c723.jpg)
+![fusion16](https://cloud.githubusercontent.com/assets/11306358/14651756/df7f41a4-0636-11e6-8cb6-32698189c44c.png)
 
 After selecting a hostname and pressing “Enter,” you will be prompted to first enter and, then, confirm the system root password
 
@@ -144,11 +140,11 @@ After selecting a hostname and pressing “Enter,” you will be prompted to fir
 After confirming the password, the installation process should begin.
 Installation times will vary based on system hardware and installation options, but most installations complete in less than one minute. Once the install is complete you will get a confirmation prompt on the screen stating “Congratulations, Photon has been installed in xx secs, Press any key to continue to boot…”  - Press any key and the virtual machine will reboot into Photon OS.
 
-![fusion17](https://cloud.githubusercontent.com/assets/11306358/9568064/b34e66a8-4f04-11e5-99ad-6a50e7415a87.jpg)
+![fusion17](https://cloud.githubusercontent.com/assets/11306358/14651761/df85526a-0636-11e6-90f2-9eb1b8e72225.png)
 
 As the initial boot process begins, you will see the Photon splash screen before you are taken to a login prompt.
 
-![fusion18](https://cloud.githubusercontent.com/assets/11306358/9568065/b36cc1a2-4f04-11e5-83c3-f2b47aab5637.jpg)
+![fusion18](https://cloud.githubusercontent.com/assets/11306358/14653466/b000b900-063e-11e6-86f7-28021568c2f9.png)
 
 At the login prompt, enter “root” as the username and provide the password chosen during the installation. 
 
@@ -170,11 +166,12 @@ Now the Docker daemon service is running, it is a simple task to “pull” and 
 
 `docker run -d -p 80:80 vmwarecna/nginx`
 
-This will then pull the Nginx Web Server files and appropriate dependent containers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run:
+This will then pull the Nginx Web Server files and appropriate dependent container filesystem layers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run:
 
 ![fusion19](https://cloud.githubusercontent.com/assets/11306358/9568066/b3950dd8-4f04-11e5-9333-ac0551a22ace.jpg)
 
-Once “docker run” process is completed, you will be returned to the command prompt.  You now have a fully active website up and running through typing just a single command within Photon OS using containers.
+Once “docker run” process is completed, you will be returned to the command prompt.  You now have a fully active website up and running in a container!
+
 To test that your Web Server is active, we need to get the IP address of the Photon OS Virtual Machine. To get the IP address, enter the following command ifconfig. This will now display a list of adapters connected to the virtual machine.  Typically, the web server daemon will be bound on “eth0.”  
  
 Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen will appear and that will show that your web server is active: -
