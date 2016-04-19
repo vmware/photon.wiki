@@ -30,8 +30,8 @@ We’ve made some changes to the way we package Photon OS. In this RC release, w
 
 Choose the download that’s right for you and click one of the links below:
 
-* Photon OS 1.0, Release Candidate – [ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso)
-* Photon OS 1.0, Release Candidate – [OVA](https://dl.bintray.com/vmware/photon/ova/1.0TP2/x86_64/photon-1.0TP2.ova)
+* Photon OS 1.0, Release Candidate – [ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-37d64ad.iso)
+* Photon OS 1.0, Release Candidate – [OVA](https://bintray.com/artifact/download/vmware/photon/photon-custom-1.0-37d64ad-RC1.ova)
 
 Technically, there are additional ways that you could create a Photon OS instance on Workstation or Fusion – either making the ISO from source that’s been cloned from the GitHub [Photon OS repository](https://github.com/vmware/photon), using the [instructions](https://github.com/vmware/photon/blob/master/docs/build-photon.md) found on the GitHub repo, using the [scripted installation](https://github.com/vmware/photon/blob/master/docs/kickstart.md) feature (added in Tech Preview 2), or [boot Photon OS over a network](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md), using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
 
