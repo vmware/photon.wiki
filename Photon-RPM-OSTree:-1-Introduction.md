@@ -2,7 +2,7 @@
 
 OSTree is a tool to manage bootable, immutable, versioned filesystem trees. Unlike traditional package managers like rpm or dpkg that that know how to install, uninstall, configure packages, OSTree has no knowledge of the relationship between files. But when you add rpm capabilities on top of OSTree, it becomes RPM-OSTree, meaning a filetree replication system that is also package-aware.   
 The idea behind it is to use a client / server architecture to keep your Linux installed machines (physical or VM) in sync with the latest bits, in a predictable and reliable manner. To achieve that, OSTree uses a git-like repository that records the changes to any file and replicate them to any subscriber.  
-A system administrator or an image builder developer takes a base Linux image, prepares the packages and other configuration on a server box, executes a command to compose a filetree that the host machines will download and later incrementally upgrade whenever a new change has been committed.
+A system administrator or an image builder developer takes a base Linux image, prepares the packages and other configuration on a server box, executes a command to compose a filetree that the host machines will download and then incrementally upgrade whenever a new change has been committed.
 You may read more about OSTree [here](https://wiki.gnome.org/Projects/OSTree).
 
 ### 1.2 Why use RPM-OSTree in Photon?
@@ -18,18 +18,18 @@ As drawbacks, I would mention:
 * Administrators need to be aware about the directories re-mapping specific to OSTree and plan accordingly.
 
 ### 1.3 Photon with RPM-OSTree installation profiles
-Photon takes advantage of RPM-OSTree and offers several installation choices:
+Photon takes advantage of RPM-OSTree and ofers several installation choices:
 * Photon RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates. I will call it for short 'server'.
 * Photon RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade. I will call it for short 'default host'.
 * Photon RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance. I will call it for short 'custom host'.
 
 ### 1.4 Terminology
-I use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. I preffer "OSTree" when I refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when I show the usage of the specific Unix command.   
+I use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. I prefer "OSTree" when I refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when I show the usage of the specific Unix command.   
 I use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. I then use "rpm-ostree" (small letters) when I refer to the Unix command that is invoked in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
 Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). "Server" or "Host" may be used with or without the "Photon" and/or "RPM-OStree" qualifier, but it means the same thing. 
 
 ### 1.5 Sample code
-Codes samples used throughout the book are small commands that can be typed at command line and do not require downloading files. As an alternative, one can remote via ssh, so cut & paste sample code from outside sources or copy files via scp will work. See Appendix A to learn [[how to enable ssh|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks#how-to-enable-ssh]] . 
+Codes samples used throughout the book are small commands that can be typed at shell command prompt and do not require downloading additional files. As an alternative, one can remote via ssh, so cut & paste sample code from outside sources or copy files via scp will work. See Appendix A to learn [[how to enable ssh|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks#how-to-enable-ssh]] . 
 The samples assume that the following VMs have been installed - see the steps in the next chapters:
 * A default host VM named **photon-host-def**.
 * Two server VMs named **photon-srv1** and **photon-srv2**.
