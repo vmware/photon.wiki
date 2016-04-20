@@ -13,7 +13,7 @@
 * [How to install new packages?](#how-to-install-new-packages)
 * [Why isn't the yum command working in a minimal installation?](#q-why-isn't-the-yum-command-working-in-a-minimal-installation)
 * [How to build new package for Photon OS?](#q-how-to-build-new-package-for-photon-os)
-* [I just booted into freshly installed Photon OS instance, why isn't "docker ps" not working?](#q-i-just-booted-into-freshly-installed-photon-os-instance-why-isnt-docker-ps-not-working)
+* [I just booted into freshly installed Photon OS instance, why isn't "docker ps" working?](#q-i-just-booted-into-freshly-installed-photon-os-instance-why-isnt-docker-ps-working)
 * [What is the difference between Minimal & Full installation of Photon?](#q-what-is-the-difference-between-minimal-&-full-installation-of-photon)
 * [What packages are included in Minimal & Full installations?](#q-what-packages-are-included-in-microminimalfull)
 * [How do I transfer/share files between Photon OS and my host machine?](#q-how-do-i-transfershare-files-between-photon-and-my-host-machine)
@@ -91,7 +91,7 @@ A. Assuming you have an Ubuntu development environment, setup and get the latest
     cd /workspace/photon/support/package-builder
     sudo python ./build_package.py -i foo
 
-## Q. I just booted into freshly installed Photon OS instance, why isn't "docker ps" not working?
+## Q. I just booted into freshly installed Photon OS instance, why isn't "docker ps" working?
 A. Make sure docker daemon is running. By design and default in Photon OS, the docker daemon/engine is not started at boot time. To start the docker daemon for the current session, use the command:
 
     systemctl start docker
