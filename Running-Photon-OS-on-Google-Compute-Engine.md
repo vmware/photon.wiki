@@ -1,4 +1,4 @@
-#_This page needs to be updated for our Release Candidate release_
+#_This page won't be updated for the Release Candidate - check back when we achieve our GA milestone_
 Most of the contents are generally applicable, but some items have changed slightly. We're working through the catalog of changes. If you see something that's terribly out of sorts or incorrect, kindly either make the edit or raise an issue. Thanks - the Photon OS Team
 
 #What is Photon OS?
