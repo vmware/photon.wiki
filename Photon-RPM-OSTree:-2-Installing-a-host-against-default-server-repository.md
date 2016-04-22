@@ -3,12 +3,12 @@ RPM-OSTree Host default installation option will setup a profile similar to Phot
 ### 2.1 Who is this for?  
 The RPM-OSTree 'default host' is the easiest way to deploy a Photon RPM-OSTree host from ISO/cdrom, without the need to deploy and maintain an RPM-OSTree server. It is targeted at the user who relies on VMware Photon OS team to keep his or her system up-to-date, configured to get its updates from the official Photon 1.0 OSTree repository.
 
-This is also the fastest way to install a host (18 seconds on my Mac with SSD after all UI choices have been entered by user), as we've included in the ISO/cdrom an identical copy of the Photon 1.0 "starter" repository that is published online in bintray. So rather than pulling from the online repository, the installer pulls the repo from cdrom, which saves bandwidth and also reduces to zero the chances of failing due to a networking problem. After successful installation, any updates are going to be pulled from the official online repository, when Photon OS team will make them available.
+This is also the fastest way to install a host (18 seconds on my Mac with SSD after all UI choices have been entered by user), as we've included in the ISO/cdrom an identical copy of the Photon 1.0 "starter" repository that is published online by VMware Photon OS team. So rather than pulling from the online repository, the installer pulls the repo from cdrom, which saves bandwidth and also reduces to zero the chances of failing due to a networking problem. After successful installation, any updates are going to be pulled from the official online repository, when Photon OS team will make them available.
 
 Note: It is also possible to install an RPM-OSTree host against the official online repo via PXE boot, without the benefit of fast, local pull from cdrom. This will be covered in the PXE boot/kickstart chapter, as it requires additional configuration.
 
 ### 2.2 Installing the ISO, step by step
-User will first download [[Photon 1.0 RC1 Full ISO File|https://bintray.com/artifact/download/vmware/photon/photon-1.0-37d64ad.iso]] (917 MB) that contains the installer, which is able to deploy any of the supported Photon installation profiles.
+User will first download [[Photon 1.0 RC1 Full ISO File|https://bintray.com/artifact/download/vmware/photon/photon-1.0-37d64ad.iso]] that contains the installer, which is able to deploy any of the supported Photon installation profiles.
 
 There are some steps common to all Photon installation profiles, starting with adding a VM in WMware Fusion, Workstation or ESXi, selecting the OS family, then customizing for disk size, CPU, memory size, network interface etc. (or leaving the defaults) and selecting the ISO image as cdrom. The installer will launch, that will go through disk auto-partitioning and accepting the license agreement screens, followed by selecting an installation profile.
 These steps are described at the page linked below, so I won't repeat them, just that instead of setting up a Photon Minimal profile, we will install a Photon OSTree host:   
@@ -28,6 +28,6 @@ When installation is over, the VM will reboot and will show in grub VMWare Photo
 
 ![PhotonHostFirstRebootGrub](https://cloud.githubusercontent.com/assets/13158414/9563860/d1d1ee82-4e47-11e5-9585-b7257db7fa96.png)  
 
-Boot, login and you are ready to use it!  The next chapters are about experimenting first hand and understanding in detail how everything works. If you want to do that later and just want just to upgrade your host when new updates are available, skip to Chapter 5.
+Boot, login and you are ready to use it!  The next chapters are about experimenting first hand and understanding in detail how everything works. If you just want to learn how to upgrade your host when new updates are available, skip to Chapter 5.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-1-Introduction#photon-with-rpm-ostree-installation-profiles]] | [[ Next page >|Photon-RPM-OStree:-3-Concepts-in-action]] 
