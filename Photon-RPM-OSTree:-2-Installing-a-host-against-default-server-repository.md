@@ -17,16 +17,18 @@ These steps are described at the page linked below, so I won't repeat them, just
 
 Select the **Photon OSTree Host** option.
 
-![PhotonChooseHost](https://cloud.githubusercontent.com/assets/13158414/9564021/f72471f0-4e4c-11e5-9324-84b3841e7f64.png)  
+![PhotonChooseHost](https://cloud.githubusercontent.com/assets/13158414/14757883/15742dce-08ad-11e6-9486-4fe08b4bf7f2.png)  
 
 Continue with setting up a host name like **photon1-def** and a root password, re-confirm.   
 Then, select "Default OSTree Server" and continue.  
 
-![PhotonHostFinish](https://cloud.githubusercontent.com/assets/13158414/9563978/62cafe12-4e4b-11e5-98eb-58d939b3c3fc.png)  
+![PhotonChooseHostDefault](https://cloud.githubusercontent.com/assets/13158414/14757878/1557500a-08ad-11e6-9cb7-f917cb0fdaca.png)
+
+![PhotonHostDefaultFinish](https://cloud.githubusercontent.com/assets/13158414/14757882/1571cde0-08ad-11e6-8e07-47258ca4e8d9.png)  
 
 When installation is over, the VM will reboot and will show in grub VMWare Photon/Linux 1.0_minimal (ostree), which will reassure that it's booting from an OSTree image!  
 
-![PhotonHostFirstRebootGrub](https://cloud.githubusercontent.com/assets/13158414/9563860/d1d1ee82-4e47-11e5-9585-b7257db7fa96.png)  
+![PhotonHostFirstRebootGrub](https://cloud.githubusercontent.com/assets/13158414/14757877/155614ec-08ad-11e6-9e36-b43f77b6fb69.png)  
 
 Boot, login and you are ready to use it!  The next chapters are about experimenting first hand and understanding in detail how everything works. If you just want to learn how to upgrade your host when new updates are available, skip to Chapter 5.
 
