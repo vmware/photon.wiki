@@ -20,12 +20,13 @@ As drawbacks, I would mention:
 ### 1.3 Photon with RPM-OSTree installation profiles
 Photon takes advantage of RPM-OSTree and ofers several installation choices:
 * Photon RPM-OSTree server - used to compose customized Photon OS installations and to prepare updates. I will call it for short 'server'.
-* Photon RPM-OSTree host connected to a default online server repository exposed via http on bintray, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade. I will call it for short 'default host'.
+* Photon RPM-OSTree host connected to a default online server repository via http or https, maintained by VMware Photon OS team, where future updates will be published. This will create a minimal installation profile, but with the option to self-upgrade. I will call it for short 'default host'.
 * Photon RPM-OSTree host connected to a custom server repository. It requires a Photon RPM-OSTree Server installed in advance. I will call it for short 'custom host'.
 
 ### 1.4 Terminology
-I use the terms "OSTree" and "RPM-OSTree" interchangeably throughout this document. I prefer "OSTree" when I refer to the general use of this technology, the format of the repository or replication protocol and "ostree" (in small letters) when I show the usage of the specific Unix command.   
-I use "RPM-OSTree" to emphasize the addition of RedHat Package Manager compatibility on both ends - at server and at host. I then use "rpm-ostree" (small letters) when I refer to the Unix command that is invoked in addition (or on top of) ostree tool to achieve RPM compatibility - like installing a list of packages to a tree before composing and installing updates or logging the package differences at host.  
+I use the term "OSTree" (starting with capitals) throughout this document, when I refer to the general use of this technology, the format of the repository or replication protocol. I use "RPM-OSTree" to emphasize the layer that adds RedHat Package Manager compatibility on both ends - at server and at host. However, since Photon OS is an RPM-based Linux, there are places in the documentation and even in the installer menus where "OSTree" may be used instead of "RPM-OSTree" when the distinction is not obvious or doesn't matter in that context.
+When "ostree" and "rpm-ostree" (in small letters) are encountered, they refer to the usage of the specific Unix commands.   
+
 Finally, "Photon RPM-OSTree" is the application or implementation of RPM-OStree system into Photon OS, materialized into two options: Photon Server and Photon Host (or client). "Server" or "Host" may be used with or without the "Photon" and/or "RPM-OStree" qualifier, but it means the same thing. 
 
 ### 1.5 Sample code
