@@ -1,5 +1,3 @@
-This document covers installing the Photon OS from an ISO when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
-
 For the 1.0 Release Candidate, the Full ISO and OVA packages are available for download. The full ISO contains everything needed to install all flavors of Photon OS and, with that, you can install either the minimal or full installation. 
 
 Installing Minimal gives you everything needed to run Linux containers in a Photon OS environment and very little that you don’t need; installing Full gives more packages for more general Linux usage.
