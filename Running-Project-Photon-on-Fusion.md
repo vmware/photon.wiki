@@ -20,20 +20,9 @@ This guide is based on the version 8.1.0 of VMware Fusion Professional as per th
 ![](https://cloud.githubusercontent.com/assets/11306358/14651814/26935ecc-0637-11e6-8a86-f73a447cab6a.png)
 
 # Downloading Photon OS
-This document covers two options for creating Photon OS virtual machines, when using Photon OS with VMware Workstation or VMware Fusion – either install the OS from an ISO or create a new virtual machine by importing the OVA.
+This document covers installing the Photon OS from an ISO when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
 
-The ISO provides the most flexible option, allowing administrators to create Photon OS instances through the installer. With the ISO, administrators can select one of the predefined installation profiles to simplify deployment. 
-
-The OVA, on the other hand, trades flexibility for some agility. The OVA can be imported or opened directly from Fusion or Workstation, which makes it quicker to get a Photon OS instance up and running. Also, because the OVA format allows for some specification of the hardware and limits the potential deployment scenarios, the OVA contains some optimizations that make the Photon OS instance boot more quickly and provide more efficient operation. Over time, we’ll incorporate these enhancements into the ISO; but, for now, it’s an easy way to take advantage of some of our platform optimizations. 
-
-We’ve made some changes to the way we package Photon OS. In this RC release, we're providing only the "Full" ISO (for the GA release, we'll provide all the binary artifacts). The full ISO contains everything needed to install all profiles of Photon OS – Full, Minimal and OStree. The Full installation profile will install a complete set of Photon OS packages, suitable for just about any use-case. But, if you're running containers and want a minimalist host, the Minimal profile has only the packages needed to run Linux containers in a Photon OS environment and none you don’t. The other packaging footprint for Release Candidate is the OVA. The OVA is a pre-installed Photon OS instance ready to be imported into vSphere, Workstation or Fusion. The OVA format allows us to make fixed certain properties of the Photon OS environment and, because of that, optimize the hardware that’s initialized by the kernel and presented within the virtual machine. 
-
-Choose the download that’s right for you and click one of the links below:
-
-* Photon OS 1.0, Release Candidate – [ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-37d64ad.iso)
-* Photon OS 1.0, Release Candidate – [OVA](https://bintray.com/artifact/download/vmware/photon/photon-custom-1.0-37d64ad-RC1.ova)
-
-Technically, there are additional ways that you could create a Photon OS instance on Workstation or Fusion – either making the ISO from source that’s been cloned from the GitHub [Photon OS repository](https://github.com/vmware/photon), using the [instructions](https://github.com/vmware/photon/blob/master/docs/build-photon.md) found on the GitHub repo, using the [scripted installation](https://github.com/vmware/photon/blob/master/docs/kickstart.md) feature (added in Tech Preview 2), or [boot Photon OS over a network](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md), using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
+First, [download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
 ## Installing Photon OS on VMware Fusion or VMware Workstation
 This document will cover both installation by importing the Photon OS OVA and installation from the Photon OS ISO. 
