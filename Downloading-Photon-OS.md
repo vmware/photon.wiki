@@ -4,7 +4,6 @@ For the 1.0 Release Candidate, the Full ISO and OVA packages are available for d
 
 Choose the download that’s right for you and click one of the links below.
 
-| Photon OS 1.0, Release Candidate |
 | Download | sha1 checksum | md5 checksum |
 | --- | --- | --- |
 | [Full ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-a6f0f63.iso) | aff58f10855db6f9f5fae62641816044dd459ffa | b735e1c6074a38944261d44208228961 |
