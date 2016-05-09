@@ -7,6 +7,7 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
 
 1. [Frequently Asked Questions](https://github.com/vmware/photon/wiki/Frequently-Asked-Questions)
 2. Getting Started Guides
+    * [Downloading Photon OS 1.0 - Release Candidate](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)
     * [Running Photon OS on vSphere](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-vSphere)
     * [Running Photon OS on Fusion](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Fusion)
     * [Running Photon OS on vCloud Air](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-vCloud-Air)
