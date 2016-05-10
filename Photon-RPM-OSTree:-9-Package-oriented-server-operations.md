@@ -18,9 +18,9 @@ root [ /srv/rpm-ostree ]# cat photon-base.json
 
     "osname": "photon",
 
-    "ref": "photon/tp2/x86_64/minimal",
+    "ref": "photon/1.0/x86_64/minimal",
 
-    "automatic_version_prefix": "1.0_tp2_minimal",
+    "automatic_version_prefix": "1.0_minimal",
 
     "repos": ["photon"],
 
@@ -46,7 +46,7 @@ root [ /srv/rpm-ostree ]# cat photon-base.json
 }
 ``` 
 There are some mandatory settings, some optional. I'm only going to explain the most important ones for our use case.  
-**osname** and **ref** should be familiar, they have been explained in previous sections [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]] and [[Refspec|Photon-RPM-OStree:-Concepts-in-action#35-refspec]]. Basicaly, we are asking `rpm-ostree` to compose a tree for photon OS and photon/tp2/x86_64/minimal branch.
+**osname** and **ref** should be familiar, they have been explained in previous sections [[OSname|Photon-RPM-OStree:-Concepts-in-action#34-osname]] and [[Refspec|Photon-RPM-OStree:-Concepts-in-action#35-refspec]]. Basicaly, we are asking `rpm-ostree` to compose a tree for photon OS and photon/1.0/x86_64/minimal branch.
 
 ### 9.2 Package addition, removal, upgrade 
 **packages** is the list of packages that are to be included, in this case, in the Minimal installation profile. 
@@ -65,7 +65,7 @@ Going back to our JSON file, **repos** is a multi-value setting that tells RPM-O
 root [ /srv/rpm-ostree ]# cat /etc/yum.repos.d/photon.repo 
 [photon]
 name=VMware Photon Linux 1.0(x86_64)
-baseurl=https://dl.bintray.com/vmware/photon_release_1.0_TP2_x86_64
+baseurl=https://dl.bintray.com/vmware/photon_release_1.0_x86_64
 gpgkey=file:///etc/pki/rpm-gpg/VMWARE-RPM-GPG-KEY
 gpgcheck=1
 enabled=1
@@ -73,12 +73,12 @@ skip_if_unavailable=True
 ```
 In this case, `rpm-ostree` is instructed to download its packages in RPM format from the bintray URL, that is the location of an online RPMS repo maintained by the WMware Photon OS team. To make sure those packages are genuine, signed by VMware, the signature is checked against the official VMware public key.
 
-So what's in an RPMS repository? If we point the browser to https://dl.bintray.com/vmware/photon_release_1.0_TP2_x86_64, we can see there are three top directories:
+So what's in an RPMS repository? If we point the browser to https://dl.bintray.com/vmware/photon_release_1.0_x86_64, we can see there are three top directories:
 * noarch - where all packages that don't depend on the architecture reside. Those may contain scripts, platform neutral source files, configuration.
 * x86_64 - platform dependent packages for Intel 32 and 64 bits CPUs.
 * repodata - internal repo management data, like a catalog of all packages, and for every package its name, id, version, architecture and full path file/directory list. There is also a compressed XML file containing the history of changelogs extracted from github, as packages in RPM format were built by Photon OS team members from sources.
 
-Fortunately, in order to compose a tree, you don't need to download the packages from the online repository (which is time consuming - in the order of minutes), unless there are some new ones or updated versions of them, added by the Photon team after shipping Technology Preview 2. A copy of the starter RPMS repository (as of the TP2 shipping date) has been included on the CD-ROM and you can access it.
+Fortunately, in order to compose a tree, you don't need to download the packages from the online repository (which is time consuming - in the order of minutes), unless there are some new ones or updated versions of them, added by the Photon team after shipping Technology Preview 2. A copy of the starter RPMS repository (as of 1.0 shipping date) has been included on the CD-ROM and you can access it.
 ```
 root [ /srv/rpm-ostree ]# mount /dev/cdrom
 root [ /srv/rpm-ostree ]# ls /mnt/cdrom/RPMS
@@ -116,17 +116,17 @@ Previous commit: 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa
 Downloading metadata [=========================================================================] 100%
 
 Transaction: 117 packages
-  Linux-PAM-1.1.8-2.ph1tp2.x86_64
-  attr-2.4.47-1.ph1tp2.x86_64
+  Linux-PAM-1.1.8-2.ph1.x86_64
+  attr-2.4.47-1.ph1.x86_64
   ...
-  gawk-4.1.0-2.ph1tp2.x86_64
+  gawk-4.1.0-2.ph1.x86_64
   ...
-  sudo-1.8.11p1-4.ph1tp2.x86_64
+  sudo-1.8.11p1-4.ph1.x86_64
   ...
-  wget-1.15-1.ph1tp2.x86_64
-  which-2.20-1.ph1tp2.x86_64
-  xz-5.0.5-2.ph1tp2.x86_64
-  zlib-1.2.8-2.ph1tp2.x86_64
+  wget-1.15-1.ph1.x86_64
+  which-2.20-1.ph1.x86_64
+  xz-5.0.5-2.ph1.x86_64
+  zlib-1.2.8-2.ph1.x86_64
 Installing packages [==========================================================================] 100%
 Writing '/var/tmp/rpm-ostree.TVO089/rootfs.tmp/usr/share/rpm-ostree/treefile.json'
 Preparing kernel
@@ -160,7 +160,7 @@ Skipping udev rule: 80-drivers-modprobe.rules
 *** Creating image file done ***
 Image: /var/tmp/initramfs.img: 11M
 ========================================================================
-Version: dracut-041-1.ph1tp2
+Version: dracut-041-1.ph1
 
 Arguments: -v --tmpdir '/tmp' -f --no-hostonly
 
@@ -200,9 +200,9 @@ Using boot location: both
 Copying toplevel compat symlinks
 Adding tmpfiles-ostree-integration.conf
 Committing '/var/tmp/rpm-ostree.TVO089/rootfs.tmp' ...
-photon/tp2/x86_64/minimal => c505f4bddb4381e8b5213682465f1e5bb150a18228aa207d763cea45c6a81bbe
+photon/1.0/x86_64/minimal => c505f4bddb4381e8b5213682465f1e5bb150a18228aa207d763cea45c6a81bbe
 ```
-I've cut a big part of logging, but as you can see, the new filetree adds to the top of the previous (initial) commit 2940e10c4d and produces a new commit c505f4bddb. Our packages gawk-4.1.0-2.ph1tp2.x86_64, sudo-1.8.11p1-4.ph1tp2.x86_64 and wget-1.15-1.ph1tp2.x86_64 have been added.  
+I've cut a big part of logging, but as you can see, the new filetree adds to the top of the previous (initial) commit 2940e10c4d and produces a new commit c505f4bddb. Our packages gawk-4.1.0-2.ph1.x86_64, sudo-1.8.11p1-4.ph1.x86_64 and wget-1.15-1.ph1.x86_64 have been added.  
 
 During compose, `rpm-ostree` checks out the file tree into its uncompressed form, applies the package changes, places the updated RPM repo into /usr/share/rpm  and calls `ostree` to commit its changes back into the OSTree repo. If we were to look at the temp directory during this time:
 ```
@@ -224,11 +224,11 @@ No apparent changes since previous commit; use --force-nocache to override
 ### 9.5 Automatic version prefix
 If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
 It's a good idea to start a versionning scheme of your own, so that your customized Photon builds that may get different packages of your choice don't get the same version numbers as the official Photon team builds, coming from VMware's bintray OSTree repository. There is no conflict, it's just confusing to have same name for different commits coming from different repos!  
-So if you work for a company named Big Data Inc., you may want to switch to a new versionning scheme `"automatic_version_prefix": "1.0_tp2_bigdata"`.
+So if you work for a company named Big Data Inc., you may want to switch to a new versionning scheme `"automatic_version_prefix": "1.0_bigdata"`.
 
 ### 9.6 Starting a fresh OSTree repo  
-If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official TP2 release. There's nothing wrong with that.  
-But it you want to start fresh with your own branch and/or versionning scheme, you can delete the OSTree repo created during the server install and re-create it empty.
+If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official 1.0 release. There's nothing wrong with that.  
+But it you want to start fresh with your own branch and/or versioning scheme, you can delete the OSTree repo created during the server install and re-create it empty.
 ```
 root [ /srv/rpm-ostree ]# rm -rf repo
 root [ /srv/rpm-ostree ]# ostree --repo=repo init --mode=archive-z2
