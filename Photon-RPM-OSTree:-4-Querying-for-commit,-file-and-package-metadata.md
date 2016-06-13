@@ -73,13 +73,14 @@ d00755 0 0      0 b072f4b3e995a491c04d88636401ca156e80f103b002d724ae76c07174ee4c
 d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /var
 ```
 
-By default, only the top folders are listed, but -R will list recursively. Instead of listing over 10,000 files, let's filter to just all files that contain 'rpm-ostree' or 'rpmostree', that must belong to **rpm-ostree** package itself.
+By default, only the top folders are listed, but -R will list recursively. Instead of listing over 10,000 files, let's filter to just all files that contain 'rpm-ostree', 'rpmostree' or 'RpmOstree', that must belong to **rpm-ostree** package itself.
 ```
-root@photon-host [ /usr/share/man/man1 ]# ostree ls photon/1.0/x86_64/minimal -R | grep -e 'rpm\-\?ostree'
+root@photon-host [ /usr/share/rpm-ostree ]# ostree ls photon/1.0/x86_64/minimal -R | grep -e '[Rr]pm-\?[Oo]stree'
 l00777 0 0      0 /usr/bin/atomic -> rpm-ostree
 -00755 0 0 131104 /usr/bin/rpm-ostree
 l00777 0 0      0 /usr/lib/librpmostree-1.so.1 -> librpmostree-1.so.1.0.0
 -00755 0 0 104272 /usr/lib/librpmostree-1.so.1.0.0
+-00644 0 0   1296 /usr/lib/girepository-1.0/RpmOstree-1.0.typelib
 d00755 0 0      0 /usr/lib/rpm-ostree
 -00644 0 0    622 /usr/lib/rpm-ostree/tmpfiles-ostree-integration.conf
 -00644 0 0    717 /usr/lib/tmpfiles.d/rpm-ostree-autovar.conf
