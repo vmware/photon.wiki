@@ -88,7 +88,12 @@ d00755 0 0      0 /usr/share/rpm-ostree
 -00644 0 0   1132 /usr/share/rpm-ostree/treefile.json
 ```
 
-**atomic** is really an alias for rpm-ostree command itself.
+**atomic** is really an alias for rpm-ostree command. The last file **treefile.json** is not installed by the rpm-ostree package, it's actually downloaded from the server, as we will see in the next chapter. For now, let's notice **"osname" : "photon",  "ref" : "photon/1.0/x86_64/minimal",  "automatic_version_prefix" : "1.0_minimal"**, that matches what we've known so far, and also the **"documentation" : false** setting, that explains why there are no manual files installed for rpm-ostree, and in fact for any package.
+```
+root@photon-host [ /usr/share/rpm-ostree ]# ls -l /usr/share/man/man1 
+total 0
+```
+
 
 ### 4.3 Listing configuration changes
 
@@ -227,7 +232,7 @@ ostree commit: photon/1.0/x86_64/minimal (56ef687f1319604b7900a232715718d26ca407
 ```
 
 ### 4.5 Querying for package details
-We are able to use the query option of rpm to make sure any package have been installed properly. The files list should match the previous file mappings in 4.2, so let's check package **rpm-ostree**. As you may notice, manual files listed here are missing, they are not installed.
+We are able to use the query option of rpm to make sure any package have been installed properly. The files list should match the previous file mappings in 4.2, so let's check package **rpm-ostree**. As we've seen, manual files listed here are actually missing, they were not installed.
 ```
 root@photon-host [ /usr/share/man/man1 ]# rpm -ql  rpm-ostree
 /usr/bin/atomic
@@ -245,7 +250,7 @@ root@photon-host [ /usr/share/man/man1 ]# rpm -ql  rpm-ostree
 All the commands executed so far operated in read-only mode. But what if you want to erase or install a package using our old friend rpm?
 The RPM database is not writable any longer and the file system itself is read-only (except for /var and /etc directories). The idea is that preparing the packages should be done via server tree composition and deployment at host should bring them installed into a new bootable tree that is read-only, recorded into the read-only RPM database. This will insure that all systems deployed are brought into a predictable state and no one could mess with them.
 In fact, tdnf and yum commands are not even available to install new packages at the host. Even if you bring them over, adding a new package via **tdnf install** will return an error.
-But don't get sad. Installing, updating and deleting packages the RPM-OSTree way - from the server - that's exactly the topic of next chapter.
+But don't get sad. Installing, updating and deleting files & packages the RPM-OSTree way - from the server - that's exactly the topic of next chapters.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OStree:-3-Concepts-in-action]]  | [[Next page >|Photon-RPM-OSTree:-5-Host-updating-operations]] 
 
