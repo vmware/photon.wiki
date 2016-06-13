@@ -8,7 +8,7 @@ commit 56ef687f1319604b7900a232715718d26ca407de7e1dc89251b206f8e255dcb4
 Date:  2016-06-07 14:06:17 +0000
 Version: 1.0_minimal
 ```
-This commit has no parent; if there was an older commit, it would have been listed too. We can get the same listing (either nicely formatted or raw variant data) by passing the Commit ID. Just the first several hex digits will suffice to identify the commit ID.
+This commit has no parent; if there was an older commit, it would have been listed too. We can get the same listing (either nicely formatted or raw variant data) by passing the Commit ID. Just the first several hex digits will suffice to identify the commit ID. We can either request to be displayed in a pretty format, or raw - the actual C struct.
 ```
 root@photon-host [ ~ ]# ostree log 56ef
 commit 56ef687f1319604b7900a232715718d26ca407de7e1dc89251b206f8e255dcb4
@@ -49,35 +49,45 @@ d00755 0 0      0 /var
 ```
 Extra columns can be added like checksum (-C) and extended attributes (-X). 
 ```
-root@photon-host [ ~ ]# ostree ls photon/1.0/x86_64/minimal -X -C
-d00755 0 0      0 3c6b714407d05ed59dfc4a1c3374961d50a353d5f120b440d06035f2f829cf5f 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /
-l00777 0 0      0 389846c2702216e1367c8dfb68326a6b93ccf5703c89c93979052a9bf359608e { @a(ayay) [] } /bin -> usr/bin
-l00777 0 0      0 4344c10bf4931483f918496534f12ed9b50dc6a2cead35e3cd9dd898d6ac9414 { @a(ayay) [] } /home -> var/home
-l00777 0 0      0 f11902ca9d69a80df33918534a3e443251fd0aa7f94b76301e1f55e52aed29dd { @a(ayay) [] } /lib -> usr/lib
-l00777 0 0      0 f11902ca9d69a80df33918534a3e443251fd0aa7f94b76301e1f55e52aed29dd { @a(ayay) [] } /lib64 -> usr/lib
-l00777 0 0      0 75317a3df11447c470ffdd63dde045450ca97dfb2a97a0f3f6a21a5da66f737c { @a(ayay) [] } /media -> run/media
-l00777 0 0      0 97c55dbe24e8f3aecfd3f3e5b3f44646fccbb39799807d37a217e9c871da108b { @a(ayay) [] } /mnt -> var/mnt
-l00777 0 0      0 46b1abbd27a846a9257a8d8c9fc4b384ac0888bdb8ac0d6a2d5de72715bd5092 { @a(ayay) [] } /opt -> var/opt
-l00777 0 0      0 d37269e3f46023fd0275212473e07011894cdf4148cbf3fb5758a7e9471dad8e { @a(ayay) [] } /ostree -> sysroot/ostree
-l00777 0 0      0 6f800e74eed172661278d1e1f09e389a6504dcd3358618e1c1618f91f9d33601 { @a(ayay) [] } /root -> var/roothome
-l00777 0 0      0 e0bead7be9323b06bea05cb9b66eb151839989e3a4e5d1a93e09a36919e91818 { @a(ayay) [] } /sbin -> usr/sbin
-l00777 0 0      0 5d4250bba1ed300f793fa9769474351ee5cebd71e8339078af7ebfbe6256d9b5 { @a(ayay) [] } /srv -> var/srv
-l00777 0 0      0 364fbd62f91ca1e06eb7dbd50c93de8976f2cea633658e2dbe803ce6f7490c09 { @a(ayay) [] } /tmp -> sysroot/tmp
-d00755 0 0      0 1e4f98d92b35c453d8f61e668aea9fae7ca1863f6609db787374b4ad5caf3b2f 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /boot
-d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /dev
-d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /proc
-d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /run
-d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /sys
-d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /sysroot
-d00755 0 0      0 b072f4b3e995a491c04d88636401ca156e80f103b002d724ae76c07174ee4c74 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /usr
-d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 { @a(ayay) [] } /var
+root@photon-host [ /usr/share/man/man1 ]# ostree ls photon/1.0/x86_64/minimal -C
+d00755 0 0      0 3c6b714407d05ed59dfc4a1c3374961d50a353d5f120b440d06035f2f829cf5f 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /
+l00777 0 0      0 389846c2702216e1367c8dfb68326a6b93ccf5703c89c93979052a9bf359608e /bin -> usr/bin
+l00777 0 0      0 4344c10bf4931483f918496534f12ed9b50dc6a2cead35e3cd9dd898d6ac9414 /home -> var/home
+l00777 0 0      0 f11902ca9d69a80df33918534a3e443251fd0aa7f94b76301e1f55e52aed29dd /lib -> usr/lib
+l00777 0 0      0 f11902ca9d69a80df33918534a3e443251fd0aa7f94b76301e1f55e52aed29dd /lib64 -> usr/lib
+l00777 0 0      0 75317a3df11447c470ffdd63dde045450ca97dfb2a97a0f3f6a21a5da66f737c /media -> run/media
+l00777 0 0      0 97c55dbe24e8f3aecfd3f3e5b3f44646fccbb39799807d37a217e9c871da108b /mnt -> var/mnt
+l00777 0 0      0 46b1abbd27a846a9257a8d8c9fc4b384ac0888bdb8ac0d6a2d5de72715bd5092 /opt -> var/opt
+l00777 0 0      0 d37269e3f46023fd0275212473e07011894cdf4148cbf3fb5758a7e9471dad8e /ostree -> sysroot/ostree
+l00777 0 0      0 6f800e74eed172661278d1e1f09e389a6504dcd3358618e1c1618f91f9d33601 /root -> var/roothome
+l00777 0 0      0 e0bead7be9323b06bea05cb9b66eb151839989e3a4e5d1a93e09a36919e91818 /sbin -> usr/sbin
+l00777 0 0      0 5d4250bba1ed300f793fa9769474351ee5cebd71e8339078af7ebfbe6256d9b5 /srv -> var/srv
+l00777 0 0      0 364fbd62f91ca1e06eb7dbd50c93de8976f2cea633658e2dbe803ce6f7490c09 /tmp -> sysroot/tmp
+d00755 0 0      0 1e4f98d92b35c453d8f61e668aea9fae7ca1863f6609db787374b4ad5caf3b2f 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /boot
+d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /dev
+d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /proc
+d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /run
+d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /sys
+d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /sysroot
+d00755 0 0      0 b072f4b3e995a491c04d88636401ca156e80f103b002d724ae76c07174ee4c74 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /usr
+d00755 0 0      0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d 446a0ef11b7cc167f3b603e585c7eeeeb675faa412d5ec73f62988eb0b6c5488 /var
 ```
-By default only the top folders are listed, but -R will list recursively. Let's list all **which** related files.
+
+By default, only the top folders are listed, but -R will list recursively. Instead of listing over 10,000 files, let's filter to just all files that contain 'rpm-ostree' or 'rpmostree', that must belong to **rpm-ostree** package itself.
 ```
-root@photon-host [ ~ ]# ostree ls photon/1.0/x86_64/minimal -R | grep which
--00755 0 0  27096 /usr/bin/which
--00644 0 0   3379 /usr/lib/python2.7/whichdb.py
+root@photon-host [ /usr/share/man/man1 ]# ostree ls photon/1.0/x86_64/minimal -R | grep -e 'rpm\-\?ostree'
+l00777 0 0      0 /usr/bin/atomic -> rpm-ostree
+-00755 0 0 131104 /usr/bin/rpm-ostree
+l00777 0 0      0 /usr/lib/librpmostree-1.so.1 -> librpmostree-1.so.1.0.0
+-00755 0 0 104272 /usr/lib/librpmostree-1.so.1.0.0
+d00755 0 0      0 /usr/lib/rpm-ostree
+-00644 0 0    622 /usr/lib/rpm-ostree/tmpfiles-ostree-integration.conf
+-00644 0 0    717 /usr/lib/tmpfiles.d/rpm-ostree-autovar.conf
+d00755 0 0      0 /usr/share/rpm-ostree
+-00644 0 0   1132 /usr/share/rpm-ostree/treefile.json
 ```
+
+**atomic** is really an alias for rpm-ostree command itself.
 
 ### 4.3 Listing configuration changes
 
@@ -216,36 +226,18 @@ ostree commit: photon/1.0/x86_64/minimal (56ef687f1319604b7900a232715718d26ca407
 ```
 
 ### 4.5 Querying for package details
-We are able to use the query option of rpm to make sure the newly added packages have been installed properly. The files list should match the previous file mappings. Let's check package **which**.
+We are able to use the query option of rpm to make sure any package have been installed properly. The files list should match the previous file mappings in 4.2, so let's check package **rpm-ostree**. As you may notice, manual files listed here are missing, they are not installed.
 ```
-root@photon-host-def [ ~ ]# rpm -q which                     
-which-2.20-1.ph1tp2.x86_64
-
-root@photon-host-def [ ~ ]# rpm -qi which
-Name        : which
-Version     : 2.20
-Release     : 1.ph1tp2
-Architecture: x86_64
-Install Date: Fri Sep  4 00:35:04 2015
-Group       : Development/Tools
-Size        : 31652
-License     : GPLv3+
-Signature   : RSA/SHA1, Fri Aug 21 02:31:26 2015, Key ID c0b5e0ab66fd4949
-Source RPM  : which-2.20-1.ph1tp2.src.rpm
-Build Date  : Thu Aug 20 19:05:45 2015
-Build Host  : discus-test
-Relocations : (not relocatable)
-Vendor      : VMware, Inc.
-URL         : http://savannah.gnu.org/projects/which
-Summary     : Program shows full path of (shell) commands
-Description :
-Program for showing the full the path of (shell) commands.
-
-root@photon-host-def [ ~ ]# rpm -q --filesbypkg which  
-which                     /usr/bin/which
-which                     /usr/share/info/dir
-which                     /usr/share/info/which.info.gz
-which                     /usr/share/man/man1/which.1.gz
+root@photon-host [ /usr/share/man/man1 ]# rpm -ql  rpm-ostree
+/usr/bin/atomic
+/usr/bin/rpm-ostree
+/usr/lib/girepository-1.0/RpmOstree-1.0.typelib
+/usr/lib/librpmostree-1.so.1
+/usr/lib/librpmostree-1.so.1.0.0
+/usr/lib/rpm-ostree
+/usr/lib/rpm-ostree/tmpfiles-ostree-integration.conf
+/usr/share/man/man1/atomic.1.gz
+/usr/share/man/man1/rpm-ostree.1.gz
 ```
 ### 4.5 Why am I unable to install, update or delete packages at the host?
 
