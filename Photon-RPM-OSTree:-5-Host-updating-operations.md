@@ -20,59 +20,65 @@ Updating from: photon:photon/tp2/x86_64/minimal
 No upgrade available.
 ```  
 It's good idea to check periodically for updates. Let's assume that Photon OS releases later a version 1 for this branch that contains new packages: **gawk**, **sudo** and **wget**.
-To check if there are any new updates without actually applying them, we will pass the --check-diff flag, that would list the different packages as added, modified or deleted.  
+To check if there are any new updates without actually applying them, we will pass the --check-diff flag, that would list the different packages as added, modified or deleted - if such operations were to happen.
 ```
-root@photon-host-def [ ~ ]# rpm-ostree upgrade --check-diff
-Updating from: photon:photon/tp2/x86_64/minimal
+root@photon-host [ ~ ]# rpm-ostree upgrade --check-diff
+Updating from: photon:photon/1.0/x86_64/minimal
 
-
-+gawk-4.1.0-2.ph1tp2.x86_64
-+sudo-1.8.11p1-4.ph1tp2.x86_64
-+wget-1.15-1.ph1tp2.x86_64
+8 metadata, 13 content objects fetched; 1026 KiB transferred in 0 seconds
++gawk-4.1.3-2.ph1.x86_64
++sudo-1.8.15-3.ph1.x86_64
++wget-1.17.1-2.ph1.x86_64
 ```
 
-We like what we see and now let's upgrade. This command will deploy a new bootable filetree. It's showing 'transferred in 0 seconds' because the actual commit has been downloaded (pulled) in the previous --check-diff command.
+We like what we see and now let's upgrade for real. This command will deploy a new bootable filetree. 
 ```
-root@photon-host-def [ ~ ] rpm-ostree upgrade
-Updating from: photon:photon/tp2/x86_64/minimal
+root@photon-host [ ~ ]# rpm-ostree upgrade             
+Updating from: photon:photon/1.0/x86_64/minimal
 
-110 metadata, 224 content objects fetched; 15285 KiB transferred in 0 seconds
-Copying /etc changes: 5 modified, 0 removed, 16 added
-[ 4704.138337] device-mapper: uevent: version 1.0.3
-[ 4704.139276] device-mapper: ioctl: 4.30.0-ioctl (2014-12-22) initialised: dm-devel@redhat.com
+98 metadata, 189 content objects fetched; 14418 KiB transferred in 0 seconds
+Copying /etc changes: 6 modified, 0 removed, 16 added
 Transaction complete; bootconfig swap: yes deployment count change: 1
 Added:
-  gawk-4.1.0-2.ph1tp2.x86_64
-  sudo-1.8.11p1-4.ph1tp2.x86_64
-  wget-1.15-1.ph1tp2.x86_64
+  gawk-4.1.3-2.ph1.x86_64
+  sudo-1.8.15-3.ph1.x86_64
+  wget-1.17.1-2.ph1.x86_64
 Upgrade prepared for next boot; run "systemctl reboot" to start a reboot
 ```
-We can look at the commit history, notice that the new commit has the original commit as parent. 
-```   
-root@photon-host-def [ ~ ]# ostree log photon/tp2/x86_64/minimal
-commit 82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817
-Date:  2015-09-03 00:34:41 +0000
-Version: 1.0_tp2_minimal.1
-
-
-commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
-Date:  2015-08-20 22:27:43 +0000
-Version: 1.0_tp2_minimal
-
+By looking at the commit history, notice that the new commit has the original commit as parent. 
 ```
+root@photon-host [ ~ ]# ostree log photon/1.0/x86_64/minimal
+commit 184d9bbcecd4e8401d4a5073a248082f7a8888d232ef9678b6942002547a14e3
+Date:  2016-06-13 22:23:25 +0000
+Version: 1.0_minimal.1
+
+
+commit 56ef687f1319604b7900a232715718d26ca407de7e1dc89251b206f8e255dcb4
+Date:  2016-06-07 14:06:17 +0000
+Version: 1.0_minimal 
+```
+
 Notice that now we have a new reference, that corresponds to the newly deployed image.
 ```
-root@photon-host-def [ ~ ]# ostree refs
-ostree/0/1/0
-ostree/0/1/1
-photon:photon/tp2/x86_64/minimal 
+root@photon-host [ ~ ]# ostree refs
+ostree/1/1/0
+ostree/1/1/1
+photon:photon/1.0/x86_64/minimal
 ```
-Now let's reboot. Grub will list the new filetree as the first (default), bootable image.  
+
+Let's look at the status. The new filetree version .1 has the expected Commit ID and a newer timestamp, that is actually the server date/time when the image has been generated, not the time/date when it was downloaded or installed at the host. The old image has a start next to it, showing that's the image the system is booted currently into. 
+```
+root@photon-host [ ~ ]# rpm-ostree status
+  TIMESTAMP (UTC)        VERSION          ID            OSNAME    REFSPEC                              
+  2016-06-13 22:23:25    1.0_minimal.1    184d9bbcec    photon    photon:photon/1.0/x86_64/minimal     
+* 2016-06-07 14:06:17    1.0_minimal      56ef687f13    photon    photon:photon/1.0/x86_64/minimal     
+```
+
+Now let's type 'reboot'. Grub will list the new filetree as the first image, marked with a star, as the default bootable image. If the keyboard is not touched and order is not changed, grub will timeout and will boot into that image.
 
 ![Grub-boot-1-0](https://cloud.githubusercontent.com/assets/13158414/9673866/d7b70304-525d-11e5-8fdd-838738989760.png)
 
-Once booted, this will be obvious. The star marks the default bootable image.
-Let's look again at the status:
+Let's look again at the status. It's identical, just that the star is next to the newer image, to show it's the current image it has booted from.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree status
   TIMESTAMP (UTC)       VERSION             ID           OSNAME   REFSPEC                              
@@ -81,12 +87,12 @@ root@photon-host-def [ ~ ]# rpm-ostree status
      
 ```
 
-Let's print the current deployment directory:
+Also, the current deployment directory is based on the new 82bca commit:
 ```
 root@photon-host-def [ ~ ]# ostree admin config-diff --print-current-dir
 /ostree/deploy/photon/deploy/82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817.0
 ```
-A fresh upgrade for a new version will delete the older image and bring a new one, that will become the new default image.  
+A fresh upgrade for a new version will delete the older, original image and bring a new one, that will become the new default image. The previous 'default' image will move down one position as the backup image.
 
 ### 5.3 Listing file differences   
 Now we can look at what files have been **A**dded, **M**odified, **D**eleted due to the addition of those three packages and switching of the boot directories, by comparing the two commits.
