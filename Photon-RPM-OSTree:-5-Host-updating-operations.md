@@ -76,15 +76,14 @@ root@photon-host [ ~ ]# rpm-ostree status
 
 Now let's type 'reboot'. Grub will list the new filetree as the first image, marked with a star, as the default bootable image. If the keyboard is not touched and order is not changed, grub will timeout and will boot into that image.
 
-![Grub-boot-1-0](https://cloud.githubusercontent.com/assets/13158414/9673866/d7b70304-525d-11e5-8fdd-838738989760.png)
+![Grub-dual-boot-1-0](https://cloud.githubusercontent.com/assets/13158414/16056451/68275a40-322a-11e6-8289-b1c82d617a9c.png)
 
 Let's look again at the status. It's identical, just that the star is next to the newer image, to show it's the current image it has booted from.
 ```
-root@photon-host-def [ ~ ]# rpm-ostree status
-  TIMESTAMP (UTC)       VERSION             ID           OSNAME   REFSPEC                              
-* 2015-09-03 00:34:41   1.0_tp2_minimal.1   82bca728ea   photon   photon:photon/tp2/x86_64/minimal     
-  2015-08-20 22:27:43   1.0_tp2_minimal     2940e10c4d   photon   photon:photon/tp2/x86_64/minimal     
-     
+root@photon-host [ ~ ]# rpm-ostree status
+  TIMESTAMP (UTC)        VERSION          ID            OSNAME    REFSPEC                              
+* 2016-06-13 22:23:25    1.0_minimal.1    184d9bbcec    photon    photon:photon/1.0/x86_64/minimal     
+  2016-06-07 14:06:17    1.0_minimal      56ef687f13    photon    photon:photon/1.0/x86_64/minimal         
 ```
 
 Also, the current deployment directory is based on the new 82bca commit:
