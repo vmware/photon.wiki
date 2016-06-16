@@ -1,6 +1,6 @@
 ## What Is Photon OS? 
 
-Photon OS is an open source, Linux container host runtime optimized for vSphere. Extensible and lightweight, Photon OS supports the most common container formats, including Docker, Rocket (rkt) and Garden.
+Photon OS is an open source, Linux container host runtime optimized for VMware vSphere. Extensible and lightweight, Photon OS supports the most common container formats, including Docker, Rocket (rkt) and Garden.
 
 Photon OS includes a small footprint, yum-compatible, package-based lifecycle management system--called tdnf. Photon OS alternatively supports image-based system versioning with RPM-OSTree.
 
@@ -55,7 +55,7 @@ The recommended virtual hardware settings for your Photon VM are heavily depende
 
 ![vsphere4](https://cloud.githubusercontent.com/assets/11306358/9568107/2089147e-4f06-11e5-9549-908b8ab21a86.jpg)
 
-To summarize, these are the settings we recommend as a starting point for your Photon OS container runtime host: Thin provisioned, hardware compatibility: ESXi 6.0 and later (VM version 11)
+To summarize, these are the settings we recommend as a starting point for your Photon OS container runtime host: Thin provisioned, hardware compatibility: ESXi 6.0 and later (VM version 11).
 
 Power on the Photon OS virtual machine and, within a few seconds, the Photon Installer Boot Menu will appear.  Download and install the Remote Console if you do not have it already; otherwise, click `Launch Remote Console` to interact with the installer.
 
@@ -97,11 +97,7 @@ After confirming the password, the installation process should begin.
 
 Installation times will vary based on system hardware and installation options, but most installations complete in less than a minute. Once the installation completes, press any key and the virtual machine will reboot into Photon OS.
 
-![vsphere10](https://cloud.githubusercontent.com/assets/11306358/9568109/20c1ea88-4f06-11e5-94f1-e62f5544ddcf.jpg)
-
 As the initial boot process begins, you will see the Photon splash screen before you are taken to a login prompt.
-
-![vsphere11](https://cloud.githubusercontent.com/assets/11306358/9568110/20d90fba-4f06-11e5-9314-26aab8b13750.jpg)
 
 At the login prompt, enter `root` as the username and provide the password chosen during the installation. 
 
