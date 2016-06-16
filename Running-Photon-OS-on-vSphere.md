@@ -63,7 +63,7 @@ Power on the Photon OS virtual machine and, within a few seconds, the Photon Ins
 
 Once connected to the remote console, select `Install` to proceed.
 
-![vsphere6](https://cloud.githubusercontent.com/assets/11306358/9568102/20033584-4f06-11e5-8e58-cc75d9bb5e89.jpg)
+![vsphere6](https://cloud.githubusercontent.com/assets/11306358/16130444/b781bcac-33ce-11e6-8cbf-2dea3c0e3e40.png)
 
 After you accept the EULA, the installer will detect one disk, which should be the 20GB volume configured as part of the virtual machine creation. Select the disk and press enter.  When you are prompted to confirm that it is okay to erase the entire disk, select `Yes` to accept and proceed with the installation.
 
@@ -71,7 +71,7 @@ After you accept the EULA, the installer will detect one disk, which should be t
 
 You will now be presented with several installation options:
 
-![vsphere8](https://cloud.githubusercontent.com/assets/11306358/9568106/207e4fc6-4f06-11e5-9e4a-3d113c7b5049.jpg)
+![vsphere8](https://cloud.githubusercontent.com/assets/11306358/16130445/b787f3e2-33ce-11e6-874b-ebdf97b568b5.png)
 
 Each install option provides a different runtime environment:
 
