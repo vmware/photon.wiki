@@ -81,40 +81,38 @@ You're almost finished; but, before finishing the Photon OS Virtual Machine Crea
 
 ![fusion9](https://cloud.githubusercontent.com/assets/11306358/14651750/df7385f8-0636-11e6-9310-0d7f375dd7b5.png) 
 
-To remove un-necessary devices, from the screen shown below, select “Customize Settings."
+To remove unnecessary devices, from the screen shown below, select “Customize Settings."
 
 First, choose a name for your Virtual Machine and the folder into which you would like to create the Virtual Machine.  If the default folder of “Virtual Machines” is acceptable, click “Save”.  
 
-![fusion10](https://cloud.githubusercontent.com/assets/11306358/14651754/df757354-0636-11e6-83e3-0ca8f8089a4e.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16105478/724ea650-3350-11e6-8e69-272f6a1f6097.png)
 
-The virtual machine will be created and a new screen will appear, as shown below, that will allow virtual hardware customization to the new virtual machine: 
+The virtual machine will be created and a new screen will appear, as shown below, that will allow virtual hardware customization to the new virtual machine. If it does not automatically appear, open "Settings" from the Virtual Machine menu bar. 
 
 ![fusion11](https://cloud.githubusercontent.com/assets/11306358/14653053/cd434ffc-063c-11e6-9861-924489b26d75.png)
 
 It is our recommendation that the following components are removed, since they’re not used by Photon OS:
-* Select “Sound Card” and un-tick the “Connect Sound Card” Option and then select “Show All”
-* Select “Camera” and press the “Remove Camera” button in the bottom left hand corner and then select “Show All”
-* Select “Printer” and press the “Remove Printer Port” button in the bottom left hand corner and then select “Show All”
-* Select “USB & Bluetooth” and un-tick the “Share Bluetooth devices with Linux” setting and then select “Show All”
-* Select “Display” and un-tick the “Accelerate 3D Graphics” option and then select “Show All”
-* Select “Advanced” and tick the “Pass Power Status to VM” option and then select “Show All”
+* Select “Sound Card” and un-tick the “Connect Sound Card” Option and click "Remove Sound Card." Confirm your action and return to the VM Settings by clicking “Show All.”
+* Select “Camera” and press the “Remove Camera” button in the bottom left hand corner, confirm your action and then select “Show All” to return to the VM Settings.
+* Select “Printer” and press the “Remove Printer Port” button in the bottom left hand corner, confirm your action and then select “Show All” to return to the VM Settings.
+* Select “USB & Bluetooth” and uncheck the “Share Bluetooth devices with Linux” setting and then select “Show All”
+* Select “Display” and ensure that the “Accelerate 3D Graphics” option is unchecked (it should be unchecked, by default) and, then, return to the VM Settings by selecting “Show All.”
+* Select “Advanced” and ensure that the “Pass Power Status to VM” option is unchecked. Select “Show All," but do not close the VM Settings window.
 
-Now that we have removed the un-necessary components we can now optimize the compute resources available to the Photon Virtual Machine.  Container Runtime resources should be adjusted to align with the size of containers running inside them. For the purpose of testing and education we recommend the default settings as a minimum.
+At this stage we have now made all the necessary customizations and we are ready to select the Photon OS ISO image to boot and begin the installation process. 
 
-At this stage we have now made all the necessary customizations and we are ready to select the Photon OS RC image and begin the installation process. 
+From the Virtual Machine Settings menu in Fusion, select "CD/DVD (IDE)" and, as shown below, point to the downloaded Photon OS ISO and ensure that there is a check in the "Connect CD/DVD Drive" box.
 
-From the Virtual Machine Settings menu in Fusion, select "CD/DVD (IDE)" and, as shown below, point to the downloaded Photon OS RC ISO and ensure that there is a check in the "Connect CD/DVD Drive" box.
-
-![fusion12](https://cloud.githubusercontent.com/assets/11306358/14651983/d481148e-0637-11e6-9c1f-b2c5651ba6bb.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16105475/72391e0c-3350-11e6-94a2-64587a06e838.png)
 
 Return to the Fusion main menu, select the Photon OS Virtual Machine and press the “Play” button to power on the host and start the installation.
 Within a few seconds the Photon OS Installer Boot Menu will appear.
 
-![fusion13](https://cloud.githubusercontent.com/assets/11306358/14651748/df6538e0-0636-11e6-9494-90efaec1da0e.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16105477/724e902a-3350-11e6-8482-7544d2a6c3fb.png)
 
 Select – “Install” to proceed. 
 
-![fusion14](https://cloud.githubusercontent.com/assets/11306358/14651753/df74a21c-0636-11e6-9ebd-d82c6a3a78e2.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16105480/7251abca-3350-11e6-8f8e-d26244fd75ff.png)
 
 After you accept the EULA, the Installer will detect one disk, which should be the 8GB volume configured as part of the virtual machine creation. Select the disk and press enter.  You will be prompted to confirm it is okay to erase the entire disk, select “Yes” to accept and proceed with the installation.
 You will now be presented with four installation options:
@@ -133,22 +131,18 @@ Each install option provides a different runtime environment, depending on your 
 
 For the purposes of this how-to guide, select option 1, “Photon Minimal.”  Once this selection is highlighted, press the Enter key on your keyboard.
 
-You will now be prompted for a hostname. Photon OS will prepopulate a randomly generated, unique hostname; you can either use this suggestion or enter your own hostname, as shown in the screenshot below:
-
-![fusion16](https://cloud.githubusercontent.com/assets/11306358/14651756/df7f41a4-0636-11e6-8cb6-32698189c44c.png)
-
-After selecting a hostname and pressing “Enter,” you will be prompted to first enter and, then, confirm the system root password
+You will now be prompted for a hostname. Photon OS will prepopulate a randomly generated, unique hostname; you can either use this suggestion or enter your own hostname. After selecting a hostname and pressing “Enter,” you will be prompted to first enter and, then, confirm the system root password.
 
 *Note: Photon OS will not permit commonly used dictionary words to be set as a root password.*
 
 After confirming the password, the installation process should begin.
 Installation times will vary based on system hardware and installation options, but most installations complete in less than one minute. Once the install is complete you will get a confirmation prompt on the screen stating “Congratulations, Photon has been installed in xx secs, Press any key to continue to boot…”  - Press any key and the virtual machine will reboot into Photon OS.
 
-![fusion17](https://cloud.githubusercontent.com/assets/11306358/14651761/df85526a-0636-11e6-90f2-9eb1b8e72225.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16105476/724e70c2-3350-11e6-84af-0c487266108d.png)
 
 As the initial boot process begins, you will see the Photon splash screen before you are taken to a login prompt.
 
-![fusion18](https://cloud.githubusercontent.com/assets/11306358/14653466/b000b900-063e-11e6-86f7-28021568c2f9.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16094764/4acf69dc-3307-11e6-9d62-7dd37546a233.png)
 
 At the login prompt, enter “root” as the username and provide the password chosen during the installation. 
 
