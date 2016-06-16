@@ -19,8 +19,10 @@ This guide is based on the version 8.1.1 of VMware Fusion Professional as per th
 
 ![](https://cloud.githubusercontent.com/assets/11306358/16094880/c7da2cbe-3307-11e6-9fe9-936cd64a4817.png)
 
+# Before You Begin
+This document covers [installing the Photon OS from an ISO](###Importing-the-Photon-OS-OVA) when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
+
 # Downloading Photon OS
-This document covers installing the Photon OS from an ISO when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
 
 First, [download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
