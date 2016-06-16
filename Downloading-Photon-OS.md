@@ -5,11 +5,13 @@ For Version 1.0, Photon OS is available in a few different pre-packaged, binary 
 * Google GCE Image
 
 The full ISO contains everything needed to install either the minimal or full installation of Photon OS. The bootable ISO has a manual installer or can be used with PXE/kickstart environments for automated installations.
+
 The OVA is a pre-installed minimal environment, customized for VMware hypervisor environments. These customizations include a highly sanitized and optimized kernel to give improved boot and runtime performance for containers and Linux applications. Since an OVA is a complete virtual machine definition, we've made available a Photon OS OVA that has virtual hardware version 10 and another OVA that has virtual hardware version 11; this will allow for compatibility with several versions of VMware platforms or allow for the latest and greatest virtual hardware enhancements. 
+
 The Amazon AMI is a pre-packaged and tested version of Photon OS made ready to deploy in your Amazon EC2 cloud environment. Previously, we'd published documentation on how to create an Amazon compatible instance, but, now we've done the work for you. 
+
 Simililarly, the Google GCE image is ready to deploy in your Google Compute Engine Environment, with all modifications and package requirements for running Photon OS in GCE.
 The Photon OS image for the Microsoft Azure cloud will be published shortly. 
-
 
 Choose the download that’s right for you and click one of the links below.
 
