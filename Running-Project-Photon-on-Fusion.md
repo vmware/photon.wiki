@@ -33,7 +33,7 @@ Once you've decided which way to install, you'll need to download the correct bi
 First, [download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
 #Importing the Photon OS OVA 
-Creating a Photon OS VM by Importing the OVA
+
 Using the OVA is the easiest way to create a Photon OS VM. Once you’ve downloaded the OVA, open VMware Fusion and select, “Import …” from the File menu. This will open the “Choose an Existing Virtual Machine” wizard. Use the “Choose File …” button to locate and select the Photon OS OVA.
 Note: The “Import” operation is specific to Fusion. For Workstation users, simply double-clicking on the OVA will start the import. 
 
