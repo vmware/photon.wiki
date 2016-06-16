@@ -15,9 +15,9 @@ In order to install and start using Photon OS with VMware Fusion the following p
 * Recommended at least 300MB of free disk space
 * Photon OS ISO or OVA
 
-This guide is based on the version 8.1.0 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised.  Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
+This guide is based on the version 8.1.1 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised.  Should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
 
-![](https://cloud.githubusercontent.com/assets/11306358/14651814/26935ecc-0637-11e6-8a86-f73a447cab6a.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16094880/c7da2cbe-3307-11e6-9fe9-936cd64a4817.png)
 
 # Downloading Photon OS
 This document covers installing the Photon OS from an ISO when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
@@ -26,19 +26,29 @@ First, [download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Ph
 
 ## Installing Photon OS on VMware Fusion or VMware Workstation
 This document will cover both installation by importing the Photon OS OVA and installation from the Photon OS ISO. 
+
+### Importing the Photon OS OVA 
 Creating a Photon OS VM by Importing the OVA
 Using the OVA is the easiest way to create a Photon OS VM. Once you’ve downloaded the OVA, open VMware Fusion and select, “Import …” from the File menu. This will open the “Choose an Existing Virtual Machine” wizard. Use the “Choose File …” button to locate and select the Photon OS OVA.
 Note: The “Import” operation is specific to Fusion. For Workstation users, simply double-clicking on the OVA will start the import. 
 
-![](https://cloud.githubusercontent.com/assets/11306358/9568017/03fc4706-4f04-11e5-811e-261e42c5cad7.jpg)
+![](https://cloud.githubusercontent.com/assets/11306358/16094763/4ac80e12-3307-11e6-8e7b-10ea353ddbfc.png)
 
-Click “Continue” and provide the name and storage location for your Photon OS VM. Clicking “Save” will immediately start the import process. 
+Click “Continue” and provide the name and storage location for your Photon OS VM. Then, click "Save."
 
-![](https://cloud.githubusercontent.com/assets/11306358/9568287/b0a2c4a2-4f0a-11e5-9541-2ef88744dc6f.jpg)
+![](https://cloud.githubusercontent.com/assets/11306358/16094759/4ac50000-3307-11e6-8a34-538f36b95f64.png)
 
-Once the import is complete, you should get confirmation that the import was Finished and a summary of the settings for your Photon OS VM. As shown on the Finish screen, either click “Customize Settings” to change attributes of the VM or click “Finish.” 
+Clicking “Save” will immediately present the Photon OS EULA. In order to start the import process, you'll need to click "Accept" to accept the EULA. 
 
-![fusion4](https://cloud.githubusercontent.com/assets/11306358/9568016/03eca292-4f04-11e5-98ef-8e00c5c4b481.jpg)
+![] (https://cloud.githubusercontent.com/assets/11306358/16094758/4ac50668-3307-11e6-86ce-943afa12946f.png)
+
+Once the import is complete, you should get confirmation that the import was Finished and a summary of the settings for your Photon OS VM. Click “Customize Settings” to change the operating system, as recognized by the hypervisor. Within the "General" System Settings for the newly imported VM, click the selection box next to "OS" and select, "VMware Photon 64-bit," as shown below.
+
+![] (https://cloud.githubusercontent.com/assets/11306358/16095187/24abc4f6-3309-11e6-9faa-c4e7b15ba63a.png) 
+
+Close the settings window and your Photon OS VM is ready to power on.
+
+![](https://cloud.githubusercontent.com/assets/11306358/16094764/4acf69dc-3307-11e6-9d62-7dd37546a233.png)
 
 Clicking “Finish” will immediately power on your Photon OS VM. Once the VM is booted, you will be presented with a login prompt. Because of limitations within OVA support on Fusion and Workstation, it was necessary to specify a default password for the OVA option. However, all Photon OS instances that are created by importing the OVA will require an immediate password change upon login. The default account credentials are:
 
@@ -47,9 +57,9 @@ Clicking “Finish” will immediately power on your Photon OS VM. Once the VM i
 
 As soon as you enter these credentials, you will be forced to create a new password by entering the new password twice before you can access the shell prompt.
 
-![fusion5](https://cloud.githubusercontent.com/assets/11306358/9568020/04478130-4f04-11e5-9dbb-fbf1ff1c9601.jpg)
+![](https://cloud.githubusercontent.com/assets/11306358/16094765/4ad06ce2-3307-11e6-827f-e61107185f42.png)
  
-## Installing Photon OS on VMware Fusion from an ISO Image	
+### Installing Photon OS on VMware Fusion from an ISO Image	
 With the latest Photon OS ISO image downloaded into a folder of your choice, Open VMware Fusion and Select “File->New.” The following screen will appear: 
 
 ![fusion6](https://cloud.githubusercontent.com/assets/11306358/14651747/df593c52-0636-11e6-9cbe-bfd0db9bfa89.png)
