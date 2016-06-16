@@ -20,16 +20,19 @@ This guide is based on the version 8.1.1 of VMware Fusion Professional as per th
 ![](https://cloud.githubusercontent.com/assets/11306358/16094880/c7da2cbe-3307-11e6-9fe9-936cd64a4817.png)
 
 # Before You Begin
-This document covers [installing the Photon OS from an ISO](###Importing-the-Photon-OS-OVA) when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
+This document covers both [installing the Photon OS from an ISO](#Installing-Photon-OS-on-VMware-Fusion-from-an-ISO-Image) and creating a Photon OS environment by [importing the Photon OS OVA](#Importing-the-Photon-OS-OVA) on VMware Fusion. The steps shown should be nearly identical for VMware Workstation users, as well. 
 
-# Downloading Photon OS
+The first step is decide whether to use the ISO or the OVA. Because of the nature of an OVA, if you go that route, you're getting a pre-installed version of Photon OS. The OVA benefits from a simple import process and some kernel tuning for VMware environments; however, since it's a pre-installed version, the set of packages that are installed are predetermined. Any additional packages that you need can be installed using tdnf. The ISO, on the other hand, allows for a more complete installation or automated installation via kickstart. 
+
+If you're just looking for the fastest way to get up and running, start with the OVA. 
+
+Once you've decided which way to install, you'll need to download the correct binaries.
+
+##Downloading Photon OS
 
 First, [download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
-## Installing Photon OS on VMware Fusion or VMware Workstation
-This document will cover both installation by importing the Photon OS OVA and installation from the Photon OS ISO. 
-
-### Importing the Photon OS OVA 
+#Importing the Photon OS OVA 
 Creating a Photon OS VM by Importing the OVA
 Using the OVA is the easiest way to create a Photon OS VM. Once you’ve downloaded the OVA, open VMware Fusion and select, “Import …” from the File menu. This will open the “Choose an Existing Virtual Machine” wizard. Use the “Choose File …” button to locate and select the Photon OS OVA.
 Note: The “Import” operation is specific to Fusion. For Workstation users, simply double-clicking on the OVA will start the import. 
@@ -61,10 +64,10 @@ As soon as you enter these credentials, you will be forced to create a new passw
 
 ![](https://cloud.githubusercontent.com/assets/11306358/16094765/4ad06ce2-3307-11e6-827f-e61107185f42.png)
  
-### Installing Photon OS on VMware Fusion from an ISO Image	
+#Installing Photon OS on VMware Fusion from an ISO Image	
 With the latest Photon OS ISO image downloaded into a folder of your choice, Open VMware Fusion and Select “File->New.” The following screen will appear: 
 
-![fusion6](https://cloud.githubusercontent.com/assets/11306358/14651747/df593c52-0636-11e6-9cbe-bfd0db9bfa89.png)
+![](https://cloud.githubusercontent.com/assets/11306358/14651747/df593c52-0636-11e6-9cbe-bfd0db9bfa89.png)
 
 Select "Create a custom virtual machine" from the "Select the Installation Method" dialog, then, click continue. On the "Choose Operating System" dialog, select, "Linux" in the left-hand column and "VMware Photon 64-bit" in the right-hand column. 
 
