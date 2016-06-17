@@ -56,9 +56,7 @@ Contents
 10.3 [[Adding and removing remotes|Photon-RPM-OSTree:-10-Remotes#103-adding-and-removing-remotes]]
 11. [[Running container applications between bootable images|Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images]]
 
-[[Appendix A: Common admin tasks|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks]]  
-* [[How to enable ssh|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks#how-to-enable-ssh]]
-* [[How to change hostname|Photon-RPM-OSTree:-Appendix-A:-Common-admin-tasks#how-to-change-hostname]]
+[[Appendix A: Known issues|Photon-RPM-OSTree:-Appendix-A:-Known-issues]]  
 
 ***
 
