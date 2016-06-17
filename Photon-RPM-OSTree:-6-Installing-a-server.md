@@ -1,4 +1,4 @@
-This is the server that is going to be used by a system administrator or a package installer developer to compose filesystem trees. Assuming you've already downloaded the [[Photon 1.0RC ISO File|https://bintray.com/artifact/download/vmware/photon/photon-1.0-a6f0f63.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the [[steps common to all installation profiles|Running-Project-Photon-on-Fusion]], select the "Photon OSTree Server" option.
+This is the server that is going to be used by a system administrator or a package installer developer to compose filesystem trees. Assuming you've already downloaded the [[Photon 1.0 ISO File|https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the [[steps common to all installation profiles|Running-Project-Photon-on-Fusion]], select the "Photon OSTree Server" option.
 
 ![PhotonChooseServer](https://cloud.githubusercontent.com/assets/13158414/14802949/1c5f92b8-0b0a-11e6-8d69-96e62218dfcb.png)
 
