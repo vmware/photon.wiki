@@ -36,17 +36,15 @@ As the image below shows, when the upload finishes, you should see your Photon O
 
 Next, you need to create a new image. Click on `Images` in the `Compute` category in the left panel; then, click on the `New Image` button. 
 
-Enter a name for the image in the Name field and change the `Source Type` to `Cloud Storage Object` using the pull-down menu. Then, in the `Cloud Storage object path` field, enter the bucket name and filename as the path to the Photon OS image for GCE. 
-
-In this example, where the bucket was named `photon_storage,` we entered:
+Enter a name for the image in the `Name` field and change the `Source` to `Cloud Storage file` using the pull-down menu. Then, in the `Cloud Storage file` field, enter the bucket name and filename as the path to the Photon OS image for GCE. In this example, where the bucket was named `photon_storage,` the path is as follows:
  
-`gs:// photon_storage/photon-gce.tar.gz`
+	photon_storage/photon-gce.tar.gz
 
-*Note: The new image form will autopopulate the gs:// file path prefix.*
+*Note: The new image form will autopopulate the `gs://` file path prefix.*
 
-![gce3](https://cloud.githubusercontent.com/assets/11306358/9568171/a6f6467a-4f07-11e5-8fff-016cf8ab5615.jpg)
+After you’re finished completing the name and Cloud Storage object path, click the `Create` button to create your image. You should be returned to your Images catalog and your Photon OS image should be at the top of the list. 
 
-After you’re finished completing the name and Cloud Storage object path, click the `Create` button to create your image. You should be returned to your Images catalog and your Photon OS image should be at the top of the list. To create an instance, check the box next to the Photon OS image and click the `Create Instance` button. 
+To create an instance, check the box next to the Photon OS image and click the `Create Instance` button. 
 
 On the `Create a new instance` form, provide a name for this instance, confirm the zone into which this instance is to be deployed and, before clicking `Create,` place a check in the boxes for `Allow HTTP traffic` and `Allow HTTPS traffic.` 
 
