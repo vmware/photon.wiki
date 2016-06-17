@@ -14,7 +14,7 @@ As we'll see in a future chapter, a jump to a different Refspec (branch) is also
 To check if there are any updates available, one would execute:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade
-Updating from: photon:photon/tp2/x86_64/minimal
+Updating from: photon:photon/1.0/x86_64/minimal
 
 
 No upgrade available.
@@ -348,9 +348,9 @@ root@photon-host-def [ ~ ]# rpm-ostree db diff 2940 82bc
 ostree diff commit old: 2940 (2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8)
 ostree diff commit new: 82bc (82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817)
 Added:
- gawk-4.1.0-2.ph1tp2.x86_64
- sudo-1.8.11p1-4.ph1tp2.x86_64
- wget-1.15-1.ph1tp2.x86_64
+ gawk-4.1.0-2.ph1.x86_64
+ sudo-1.8.11p1-4.ph1.x86_64
+ wget-1.15-1.ph1.x86_64
 ```
 
 ### 5.5 Rollback
@@ -360,9 +360,9 @@ root@photon-host-def [ ~ ]# rpm-ostree rollback
 Moving '2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0' to be first deployment
 Transaction complete; bootconfig swap: yes deployment count change: 0
 Removed:
-  gawk-4.1.0-2.ph1tp2.x86_64
-  sudo-1.8.11p1-4.ph1tp2.x86_64
-  wget-1.15-1.ph1tp2.x86_64
+  gawk-4.1.0-2.ph1.x86_64
+  sudo-1.8.11p1-4.ph1.x86_64
+  wget-1.15-1.ph1.x86_64
 Successfully reset deployment order; run "systemctl reboot" to start a reboot
 ```
 In fact, we can repeat the rollback operation as many times as we want before reboot. On each execution, it's going to change the order. It will not delete any image.  
@@ -373,8 +373,8 @@ The boot order moved back to original:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree status
   TIMESTAMP (UTC)       VERSION             ID           OSNAME   REFSPEC                              
-* 2015-08-20 22:27:43   1.0_tp2_minimal     2940e10c4d   photon   photon:photon/tp2/x86_64/minimal     
-  2015-09-03 00:34:41   1.0_tp2_minimal.1   82bca728ea   photon   photon:photon/tp2/x86_64/minimal   
+* 2015-08-20 22:27:43   1.0_minimal     2940e10c4d   photon   photon:photon/1.0/x86_64/minimal     
+  2015-09-03 00:34:41   1.0_minimal.1   82bca728ea   photon   photon:photon/1.0/x86_64/minimal   
 ```
 The current bootable image path moved also back to the original value:
 ```
@@ -398,8 +398,8 @@ error: Cannot undeploy currently booted deployment 0
 Now, we can see that the newer image is gone, the deployment directory for commit 82bc has been removed.  
 ```
 root@photon-host-def [ ~ ]# rpm-ostree status
-  TIMESTAMP (UTC)         VERSION             ID             OSNAME     REFSPEC                              
-* 2015-08-20 22:27:43     1.0_tp2_minimal     2940e10c4d     photon     photon:photon/tp2/x86_64/minimal 
+  TIMESTAMP (UTC)        VERSION        ID            OSNAME    REFSPEC                              
+* 2015-08-20 22:27:43    1.0_minimal    2940e10c4d    photon    photon:photon/1.0/x86_64/minimal 
 root@photon-host-cus1 [ ~ ]# ls /ostree/deploy/photon/deploy/                                        
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0
 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8.0.origin   
@@ -409,12 +409,12 @@ However the commit is still there in the OSTree repo.
 root@photon-host-def [ ~ ]# ostree log 82bc                 
 commit 82bca728eadb7292d568404484ad6889c3f6303600ca8c743a4336e0a10b3817
 Date:  2015-09-03 00:34:41 +0000
-Version: 1.0_tp2_minimal.1
+Version: 1.0_minimal.1
 
 
 commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 Date:  2015-08-20 22:27:43 +0000
-Version: 1.0_tp2_minimal
+Version: 1.0_minimal
 ```
 But there is nothing to rollback to.
 ```
@@ -424,12 +424,12 @@ error: Found 1 deployments, at least 2 required for rollback
 If we were to upgrade again, it would bring these packages back, but let's just check the differeneces.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade --check-diff
-Updating from: photon:photon/tp2/x86_64/minimal
+Updating from: photon:photon/1.0/x86_64/minimal
 
 
-+gawk-4.1.0-2.ph1tp2.x86_64
-+sudo-1.8.11p1-4.ph1tp2.x86_64
-+wget-1.15-1.ph1tp2.x86_64
++gawk-4.1.0-2.ph1.x86_64
++sudo-1.8.11p1-4.ph1.x86_64
++wget-1.15-1.ph1.x86_64
 ```
 
 ### 5.7 Version skipping upgrade
@@ -437,16 +437,16 @@ Updating from: photon:photon/tp2/x86_64/minimal
 Let's assume that after a while, WMware releases version 2 that removes **sudo** and adds **bison** and **tar**. Now, an upgrade will skip version 1 and go directly to 2. Let's first look at what packages are pulled (notice sudo missing, as expected), then upgrade with reboot option.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade --check-diff
-Updating from: photon:photon/tp2/x86_64/minimal
+Updating from: photon:photon/1.0/x86_64/minimal
 
 7 metadata, 13 content objects fetched; 1287 KiB transferred in 0 seconds
-+bison-3.0.2-2.ph1tp2.x86_64
-+gawk-4.1.0-2.ph1tp2.x86_64
-+tar-1.27.1-1.ph1tp2.x86_64
-+wget-1.15-1.ph1tp2.x86_64
++bison-3.0.2-2.ph1.x86_64
++gawk-4.1.0-2.ph1.x86_64
++tar-1.27.1-1.ph1.x86_64
++wget-1.15-1.ph1.x86_64
 
 root@photon-host-def [ ~ ]# rpm-ostree upgrade -r          
-Updating from: photon:photon/tp2/x86_64/minimal
+Updating from: photon:photon/1.0/x86_64/minimal
 
 107 metadata, 512 content objects fetched; 13064 KiB transferred in 1 seconds
 Copying /etc changes: 5 modified, 0 removed, 16 added
@@ -456,9 +456,9 @@ Freed objects: 19.3 MB
 After reboot, let's check the booting filetrees, the current dir for the current filetree and look at commit differences:
 ```
 root@photon-host-def [ ~ ]# rpm-ostree status 
-  TIMESTAMP (UTC)         VERSION               ID             OSNAME     REFSPEC                              
-* 2015-09-04 00:36:37     1.0_tp2_minimal.2     092e21d292     photon     photon:photon/tp2/x86_64/minimal
-  2015-08-20 22:27:43     1.0_tp2_minimal       2940e10c4d     photon     photon:photon/tp2/x86_64/minimal
+  TIMESTAMP (UTC)        VERSION          ID            OSNAME    REFSPEC                              
+* 2015-09-04 00:36:37    1.0_minimal.2    092e21d292    photon    photon:photon/1.0/x86_64/minimal
+  2015-08-20 22:27:43    1.0_minimal      2940e10c4d    photon    photon:photon/1.0/x86_64/minimal
 
 root@photon-host-cus1 [ ~ ]# ostree admin config-diff --print-current-dir
 /ostree/deploy/photon/deploy/092e21d2928090d507ce711d482e4402e310b5a7f46532c5e24e0789590d0373.0
@@ -467,10 +467,10 @@ root@photon-host-cus1 [ ~ ]# rpm-ostree db diff  2940 092e
 ostree diff commit old: 2940 (2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8)
 ostree diff commit new: 092e (092e21d2928090d507ce711d482e4402e310b5a7f46532c5e24e0789590d0373)
 Added:
- bison-3.0.2-2.ph1tp2.x86_64
- gawk-4.1.0-2.ph1tp2.x86_64
- tar-1.27.1-1.ph1tp2.x86_64
- wget-1.15-1.ph1tp2.x86_64
+ bison-3.0.2-2.ph1.x86_64
+ gawk-4.1.0-2.ph1.x86_64
+ tar-1.27.1-1.ph1.x86_64
+ wget-1.15-1.ph1.x86_64
 
 root@photon-host-cus1 [ ~ ]# rpm-ostree db diff  82bc 092e
 error: Refspec '82bc' not found
@@ -491,14 +491,14 @@ So commit 092e knows who its parent is, but its metadata is no longer in the loc
 ### 5.9 Resetting a branch to a previous commit
 We can reset the head of a branch in a local repo to a previous commit, for example corresponding to version 0 (1.0_minimal).
 ```
-root@photon-host-def [ ~ ]# ostree reset photon:photon/tp2/x86_64/minimal 2940
+root@photon-host-def [ ~ ]# ostree reset photon:photon/1.0/x86_64/minimal 2940
 ```
 Now if wee look again at the branch commit history, the head is at version 0.  
 ```
-root@photon-host-def [ ~ ]# ostree log photon/tp2/x86_64/minimal
+root@photon-host-def [ ~ ]# ostree log photon/1.0/x86_64/minimal
 commit 2940e10c4d90ce6da572cbaeeff7b511cab4a64c280bd5969333dd2fca57cfa8
 Date:  2015-08-20 22:27:43 +0000
-Version: 1.0_tp2_minimal
+Version: 1.0_minimal
 ```
 
 
