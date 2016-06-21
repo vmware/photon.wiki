@@ -104,7 +104,7 @@ At the login prompt, enter `root` as the username and provide the password chose
 You have now successfully setup Photon OS and are ready to use your container runtime environment.
  
 ## Installing a Containerized Application to Help Demonstrate Capability
-Now that you have your container runtime environment up and running, you may be wondering, “what can I do now?” A command prompt is not the most exciting thing. To help to demonstrate the ease with which you can deploy a containerized application, this section shocases how you can quickly get a web server up and running.
+Now that you have your container runtime environment up and running, you may be wondering, “what can I do now?” A command prompt is not the most exciting thing. To help demonstrate the ease with which you can deploy a containerized application, this section showcases how you can quickly get a web server up and running.
 
 For this example, we will use the popular open source web server Nginx. The Nginx application has a customized VMware package  published as a dockerfile that can be downloaded directly in Docker from the Docker Hub.
 
