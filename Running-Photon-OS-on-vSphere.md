@@ -132,10 +132,18 @@ To test that your web server is active, we need to get the IP address of the Pho
 
 This will now display a list of adapters connected to the virtual machine.  Typically, the web server daemon will be bound to `eth0.`  
 
-Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen will appear and that will show that your web server is active:
+Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen will appear showing that your web server is active:
 
 ![vsphere13](https://cloud.githubusercontent.com/assets/11306358/9568113/21b1990c-4f06-11e5-9136-afe1e45bd105.jpg)
 
 You can now run any other containerized application from Docker Hub or your own containerized application within Photon OS.
+
+If you are having trouble viewing the screen that shows the web server is active, you might have to add an iptables rule to your container VM to allow httpd traffic: 
+
+`iptables -I INPUT 1 -p tcp --dport 80 -j ACCEPT`
+
+In addition, you might have to modify /etc/httpd/httpd.conf to listen on Port 80 by adding the following line:  
+
+`Listen 0.0.0.0:80`
 
 **We hope you enjoy using Photon OS as much as we enjoy creating it.**
