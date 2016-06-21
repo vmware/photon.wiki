@@ -138,7 +138,7 @@ Start a browser on your host machine and enter the IP address of your Photon OS 
 
 You can now run any other containerized application from Docker Hub or your own containerized application within Photon OS.
 
-If you are having trouble viewing the screen that shows the web server is active, you might have to add an iptables rule to your container VM to allow httpd traffic: 
+If you are having trouble viewing the screen that shows the web server is active, you might have to add an iptables rule to your container VM to allow traffic on Port 80:
 
 `iptables -I INPUT 1 -p tcp --dport 80 -j ACCEPT`
 
