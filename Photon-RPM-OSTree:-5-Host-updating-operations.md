@@ -434,7 +434,7 @@ Updating from: photon:photon/1.0/x86_64/minimal
 
 ### 5.7 Version skipping upgrade
 
-Let's assume that after a while, WMware releases version 2 that removes **sudo** and adds **bison** and **tar**. Now, an upgrade will skip version 1 and go directly to 2. Let's first look at what packages are pulled (notice sudo missing, as expected), then upgrade with reboot option.
+Let's assume that after a while, VMware releases version 2 that removes **sudo** and adds **bison** and **tar**. Now, an upgrade will skip version 1 and go directly to 2. Let's first look at what packages are pulled (notice sudo missing, as expected), then upgrade with reboot option.
 ```
 root@photon-host-def [ ~ ]# rpm-ostree upgrade --check-diff
 Updating from: photon:photon/1.0/x86_64/minimal
