@@ -1,5 +1,5 @@
 #What is Photon OS?
-Photon OS is a tech preview of an open source, Linux container host runtime environment optimized for VMware vSphere. Photon OS is extensible, lightweight operating system that supports the most common container formats, including Docker, Rocket (rkt) and Garden.
+Photon OS is an open source, Linux container host runtime environment optimized for VMware vSphere. Photon OS is an extensible, lightweight operating system that supports the most common container formats, including Docker, Rocket (rkt), and Garden.
 
 Photon OS includes a small footprint, yum-compatible, package-based lifecycle management system -- called tdnf -- and, alternatively, supports an rpm-ostree image-based system versioning.
 
