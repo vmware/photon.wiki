@@ -18,8 +18,8 @@ Choose the download that’s right for you and click one of the links below.
 | Download | Size | sha1 checksum | sha256 checksum | md5 checksum |
 | --- | --- | --- | --- | --- |
 | [Full ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso) | 2.1GB | a3acb6922c93e2b0cdc186abd5352bb0e61b986b | a3af07afc94c1f640d118edb6ddbdfc9a22edd1b55d37bae12141db64c937762 | 60225fb97e6a702864795743db197335 |
-| [OVA with virtual hardware v10](https://bintray.com/artifact/download/vmware/photon/photon-custom-hw10-1.0-13c08b6-GA.ova) | 199.8MB | 91760496427b277942fb9492fd48938cfc374edd | 9399b9b333ec230cf05d011e0050ce0f1993ca93b5ed5893cf08bc2431f368a7 | d8d02667a869c973ef7aa5c25d207748 |
-| [OVA with virtual hardware v11](https://bintray.com/artifact/download/vmware/photon/photon-custom-hw11-1.0-13c08b6-GA.ova) | 199.8MB | 2cd6e4ff31f901f1b97aca279404d7ddaf42f44d | 1d4dbb7b9cd79a6c31c09068a3411c5cf481d1256fa4f2d06c53da12a479521b | d30309abb4bec167d8c79daee6045dd4 |
+| [OVA with virtual hardware v10](https://bintray.com/artifact/download/vmware/photon/photon-custom-hw10-1.0-13c08b6-GA.ova) | 199.8MB | 8669842446b6aac12bd3c8158009305d46b95eac | 9399b9b333ec230cf05d011e0050ce0f1993ca93b5ed5893cf08bc2431f368a7 | d8d02667a869c973ef7aa5c25d207748 |
+| [OVA with virtual hardware v11](https://bintray.com/artifact/download/vmware/photon/photon-custom-hw11-1.0-13c08b6-GA.ova) | 199.8MB | 2ee56c5ce355fe6c59888f2f3731fd9d51ff0b4d | 1d4dbb7b9cd79a6c31c09068a3411c5cf481d1256fa4f2d06c53da12a479521b | d30309abb4bec167d8c79daee6045dd4 |
 | [Amazon AMI] (https://bintray.com/artifact/download/vmware/photon/photon-ami-1.0-13c08b6.tar.gz) | 148.5MB | e111281baabe82beaafcb6a3e17e6aec86c4acf6 | 818f624076526f16c4c6c5b0af3a70daa97710aa9fb47ec99c589f037a23f0b8 | 0d2b86deca6d29323dc4877cf05c6bcc |
 | [Google GCE] (https://bintray.com/artifact/download/vmware/photon/photon-gce-1.0-13c08b6.tar.gz) | 411.7MB | 6d0e6f52379fedeb22b744aabaf681e8cc5e4fbe | 29c4484df0b49659066fdd0e834eb87fdeffc9cc92c4998d1bfe879dd14335d6 | af9d0e8e44c4d0a031b694885acde540 |
 
