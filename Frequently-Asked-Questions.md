@@ -1,7 +1,7 @@
 * [How do I get started with Photon OS?](#q-how-do-i-get-started-with-photon-os)
 * [What kind of support comes with Photon OS?](#q-what-kind-of-support-comes-with-photon-os)
 * [How can I contribute to Photon OS?](#q-how-can-i-contribute-to-photon-os)
-* [What is the Release Candidate release?](#q-what-is-the-release-candidate-release)
+* [How is Photon OS patched?](#q-how-is-Photon-OS-patched?)
 * [How does Photon OS relate to the VMware announcement of Project Lightwave?](#q-how-does-photon-os-relate-to-vmwares-announcement-of-project-lightwave)
 * [Will VMware continue to support other container host runtime offerings on vSphere?](#q-will-vmware-continue-to-support-other-container-host-runtime-offerings-on-vsphere)
 * [What is Photon OS?](#q-what-is-photon-os)
@@ -33,8 +33,11 @@ Developers who might want the source code, including those interested in making 
 ## Q. How can I contribute to Photon OS?
 A. We welcome community participation in the development of Photon OS and look forward to broad ecosystem engagement around the project. Getting your idea into Photon OS is just a [GitHub](https://vmware.github.io/photon) pull request away. When you submit a pull request, you'll asked to accept the Contributor License Agreement (CLA). 
 
-## Q. What is the Release Candidate release?
-A. Previous releases of Photon OS have been "Technology Previews." These releases allowed us to actively engage with customers, partners and community members with the expectation that we were very early in the project. With the Release Candidate release, we're well on our way to a 1.0 that has passed some very, very stringent testing and validation by the VMware guest operating system teams, several product teams and some early adopters. The [ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-37d64ad.iso) and [OVA](https://bintray.com/artifact/download/vmware/photon/photon-custom-1.0-37d64ad-RC1.ova) should give us all the feedback we need to solidify that 1.0 release. 
+## Q. How is Photon OS patched?
+A. Within a major release, updates will be delivered as package updates. Security updates will be delivered on an as-needed basis. Non-security related updates will happen quarterly, but may not include every, single package update. The focus is on delivering a valid, functional updated stack every quarter.
+
+Photon OS isn't "patched," as a whole - instead, individual packages are updated (potentially, with patches applied to that individual package). For instance, if a package releases a fix for a critical vulnerability, we'll update the package in the Photon OS repository, for critical issues probably within a day or two. At that point, customers get that updated package by running, "tdnf update <package>"
+ 
 
 ## Q. How does Photon OS relate to VMware’s announcement of Project Lightwave?
 A. Project Lightwave is an open-sourced project that provides enterprise-grade identity and access management services, and can be used to solve key security, governance, and compliance challenges for a variety of use cases within the enterprise.
