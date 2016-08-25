@@ -2,6 +2,7 @@
 * [What kind of support comes with Photon OS?](#q-what-kind-of-support-comes-with-photon-os)
 * [How can I contribute to Photon OS?](#q-how-can-i-contribute-to-photon-os)
 * [How is Photon OS patched?](#q-how-is-Photon-OS-patched?)
+* [Where can I get the latest version of a package?](#q-where-can-i-get-the-latest-version-of-a-package)
 * [How does Photon OS relate to the VMware announcement of Project Lightwave?](#q-how-does-photon-os-relate-to-vmwares-announcement-of-project-lightwave)
 * [Will VMware continue to support other container host runtime offerings on vSphere?](#q-will-vmware-continue-to-support-other-container-host-runtime-offerings-on-vsphere)
 * [What is Photon OS?](#q-what-is-photon-os)
@@ -38,6 +39,24 @@ A. Within a major release, updates will be delivered as package updates. Securit
 
 Photon OS isn't "patched," as a whole - instead, individual packages are updated (potentially, with patches applied to that individual package). For instance, if a package releases a fix for a critical vulnerability, we'll update the package in the Photon OS repository, for critical issues probably within a day or two. At that point, customers get that updated package by running, "tdnf update <package>"
  
+## Q. Where can I get the latest version of a package?
+A. By default, the Photon OS package manager, tdnf, is configured to look in our release repositories. We aim to update the release repositories quarterly with a set of packages that are tested and known to be inter-operable. In the meantime, we will often publish "the latest" version of a package in our development repository. You can configure tdnf to look into this repository, as well, by adding a repo file in /etc/yum.repos.d/
+
+First, create a file with a .repo extension that will define the development repo and how tdnf should connect. For example, "photon-dev.repo."
+
+Edit the file to include the following:
+
+    [photon-dev]
+    name=VMware Photon Linux Dev(x86_64)
+    baseurl=https://dl.bintray.com/vmware/photon_dev_$basearch
+    gpgkey=file:///etc/pki/rpm-gpg/VMWARE-RPM-GPG-KEY
+    gpgcheck=1
+    enabled=1
+    skip_if_unavailable=True
+
+Now, when you do "tdnf update," tdnf will look, also, in this development repository. 
+
+Note: Using packages and package versions from the development repo might cause some incompatibility or instability from time to time. For instance, update to a package might change behavior or APIs which could affect interoperability or dependencies from other packages. Don't add the development repo to your repolist if you're not ready to tackle those events.
 
 ## Q. How does Photon OS relate to VMware’s announcement of Project Lightwave?
 A. Project Lightwave is an open-sourced project that provides enterprise-grade identity and access management services, and can be used to solve key security, governance, and compliance challenges for a variety of use cases within the enterprise.
