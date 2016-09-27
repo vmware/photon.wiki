@@ -1,14 +1,18 @@
 <sub>Posted on January 13, 2016 by [https://il.linkedin.com/in/tgabay '''Tal Gabay''']</sub>
-= Overview =<br />
+
+= Overview =
+
 In this How-To, the steps for installing and configuring a Docker Swarm cluster, alongside DNS and Zookeeper, will be presented.
 The cluster that will be set up will be on VMware Photon hosts. <br />
 <br />
 A prerequisite to using this guide is to be familiar with Docker Swarm - information can be found [https://docs.docker.com/swarm/ here].
 
-''' Cluster description ''' <br />
+== Cluster description ==
+
 The cluster will have 2 Swarm Managers and 3 Swarm Agents:
 
-''' Masters: '''<br />
+=== Masters ===
+
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Hostname
 ! style="font-weight: bold;" | IP Address
@@ -19,7 +23,9 @@ The cluster will have 2 Swarm Managers and 3 Swarm Agents:
 | pt-swarm-master2.example.com
 | 192.168.0.2
 |}
-''' Agents: '''<br />
+
+=== Agents ===
+
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold; font-size: 0.100em;" | Hostname
 ! style="font-weight: bold;" | IP Address
@@ -32,15 +38,20 @@ The cluster will have 2 Swarm Managers and 3 Swarm Agents:
 |-
 | pt-swarm-agent3.example.com
 | 192.168.0.5
-|}
-= Docker Swarm Installation and Configuration = <br />
-== Setting up the Managers ==<br />
+|}<br />
+
+= Docker Swarm Installation and Configuration =
+
+== Setting up the Managers ==
+
 The following steps should be done on both managers.<br />
 Docker Swarm supports multiple methods of using service discovery, but in order to use failover, Consul, etcd or Zookeeper must be used. In this guide, Zookeeper will be used.<br />
 Download the latest stable version of Zookeeper and create the '' zoo.cfg '' file under the '' conf '' directory:
 <br />
 <br />
-'''Zookeeper installation'''
+
+=== Zookeeper installation ===
+
 <source lang="bash" enclose="div">
 root@pt-swarm-master1 [ ~ ]# mkdir -p /opt/swarm && cd /opt/swarm && wget http://apache.mivzakim.net/zookeeper/stable/zookeeper-3.4.6.tar.gz
 root@pt-swarm-master1 [ /opt/swarm ]# tar -xf zookeeper-3.4.6.tar.gz && mv zookeeper-3.4.6 zookeeper
@@ -154,7 +165,9 @@ Notice that the only differences between both managers are:
 Role: as expected, this is the replicated manager.
 Primary: contains the primary manager.<br />
 <br />
-== Setting up the Agents ==<br />
+
+== Setting up the Agents ==
+
 In Swarm, in order for a node to become a part of the cluster, it should "join" that said cluster - do the following for each of the agents.
 Edit the '' /usr/lib/systemd/system/docker.service '' file so that each agent will be able to join the cluster:
 <source lang="bash" enclose="div">
@@ -230,8 +243,10 @@ Nodes: 3
 CPUs: 3
 Total Memory: 6.166 GiB
 Name: 82b8516efb7c
-</source><br />
-== Setting up DNS ==<br />
+</source>
+
+== Setting up DNS ==
+
 Docker does not have its own self-provided DNS so we use a [https://github.com/ahmetalpbalkan/wagl wagl] DNS.
 Setting it up is very simple. In this case, one of the masters will also be the DNS. Simply execute:
 <source lang="bash" enclose="div">
@@ -240,8 +255,11 @@ docker-client:~$ docker run -d --restart=always --name=dns -p 53:53/udp --link m
 * '' --restart=always ''- Always restart the container regardless of the exit status. When you specify always, the Docker daemon will try to restart the container continuously. The container will also always start on daemon startup, regardless of the current state of the container.
 * '' --link manager1:swarm ''- link the manager1 container (by name) and give it the alias swarm.
 That's it, DNS is up and running.
-= Test Your Cluster =<br />
-== Running Nginx ==<br />
+
+= Test Your Cluster =
+
+== Running Nginx ==
+
 Execute the following commands from any docker client:
 <source lang="bash" enclose="div">
 docker-client:~$ docker -H tcp://192.168.0.1:8888 run -d -l dns.service=api -l dns.domain=example -p 80:80 vmwarecna/nginx
