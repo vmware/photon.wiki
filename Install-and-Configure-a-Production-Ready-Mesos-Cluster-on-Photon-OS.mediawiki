@@ -138,7 +138,7 @@ WantedBy=multi-user.target
 </source>
 Please make sure to replace the NIC name under '''''–ip''''' setting. Start the mesos-slave service on each node.
 <br />
-Now you should have ready Mesus cluster with 3 masters, 3 Zookeepers and 3 slaves.
+Now you should have ready Mesos cluster with 3 masters, 3 Zookeepers and 3 slaves.
 [[https://www.devops-experts.com/wp-content/uploads/2015/12/Screen-Shot-2015-12-24-at-2.22.27-PM.png]]
 <br />
 If you want to use private docker registry, you will need to edit docker systemd file. In my example I am using cse-artifactory.eng.vmware.com registry:
