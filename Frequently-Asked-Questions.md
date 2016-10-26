@@ -106,7 +106,9 @@ A. netstat is deprecated, ss or ip (part of iproute2) should be used instead.
 
 ## Q. Why do all of my cloned Photon OS instances have the same IP address when using DHCP?
 A. Photon OS uses the contents of /etc/machine-id to determine the duid that is used for DHCP requests. If you're going to use a Photon OS instance as the base system for cloning to create additional Photon OS instances, you should clear the machine-id with:
+
     echo -n > /etc/machine-id
+
 With this value cleared, systemd will regenerate the machine-id and, as a result, all DHCP requests will contain a unique duid. 
 
 # How to install new packages?
