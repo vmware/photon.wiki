@@ -12,6 +12,7 @@
 * [In what way is Photon OS "optimized for VMware?"](#q-in-what-way-is-photon-os-optimized-for-vmware)
 * [Why can't I SSH in as root?](#q-why-cant-i-ssh-in-as-root)
 * [Why isn't netstat working?](#q-why-netstat-is-not-working)
+* [Why do all of my cloned Photon OS instances have the same IP address when using DHCP?] (#q-why-do-all-of-my-cloned-photon-os-instances-have-the-same-ip-address-when-using-dhcp)
 * [How to install new packages?](#how-to-install-new-packages)
 * [Why isn't the yum command working in a minimal installation?](#q-why-isn't-the-yum-command-working-in-a-minimal-installation)
 * [How to build new package for Photon OS?](#q-how-to-build-new-package-for-photon-os)
@@ -102,6 +103,11 @@ A. By default Photon does not permit root login to ssh. To make yourself login a
 
 ## Q. Why isn't netstat working?
 A. netstat is deprecated, ss or ip (part of iproute2) should be used instead.
+
+## Q. Why do all of my cloned Photon OS instances have the same IP address when using DHCP?
+A. Photon OS uses the contents of /etc/machine-id to determine the duid that is used for DHCP requests. If you're going to use a Photon OS instance as the base system for cloning to create additional Photon OS instances, you should clear the machine-id with:
+    echo -n > /etc/machine-id
+With this value cleared, systemd will regenerate the machine-id and, as a result, all DHCP requests will contain a unique duid. 
 
 # How to install new packages?
 ## Q. Why isn't the yum command working in a minimal installation?
