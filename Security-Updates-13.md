@@ -1,11 +1,11 @@
 # [Moderate] Photon OS Security Update
 
 ## Summary
-Advisory ID: PHSA-2016-0013
-Type : Security
-Severity : [ Moderate ]
-Issued on : 2016-Dec-07
-Affected versions : PhotonOS 1.0
+Advisory ID: PHSA-2016-0013    
+Type : Security  
+Severity : [ Moderate ]  
+Issued on : 2016-Dec-07   
+Affected versions : PhotonOS 1.0  
 
 ## Details
 An update of [ subversion, libtasn1, unzip, dhcp ] packages for PhotonOS has been released.
