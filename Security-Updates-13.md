@@ -19,7 +19,7 @@ unzip - [CVE-2015-7696](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-201
 dhcp - [CVE-2015-8605](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-8605) [CVE-2016-2774](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2774)   
 
 ## Solution 
-Install the update packages ( tdnf update _package_name_ )
+Install the updated packages ( tdnf update _package_name_ )
 
 ## Updated packages
 subversion-1.9.4-1.ph1.x86_64.rpm , sha256 : bdf294fea2709d2328abb1d4e690985cc730539e31662d0d56a3f7290fad809a , size : 2.7M , date : 2016-12-07   
