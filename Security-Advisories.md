@@ -1,4 +1,4 @@
-# # # # # # Security Advisories
+## Security Advisories
 
 Advisory ID | Severity | Publish Date
 --- | --- | ---
