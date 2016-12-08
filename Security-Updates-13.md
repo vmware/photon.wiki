@@ -1,16 +1,16 @@
-## [Moderate] Photon OS Security Update
+# [Moderate] Photon OS Security Update
 
-# Summary
+Summary
 Advisory ID: PHSA-2016-0013
 Type : Security
 Severity : [ Moderate ]
 Issued on : 2016-Dec-07
 Affected versions : PhotonOS 1.0
 
-# Details
+Details
 An update of [ subversion, libtasn1, unzip, dhcp ] packages for PhotonOS has been released.
 
-# Affected Packages:
+Affected Packages:
 
 [Moderate] 
 subversion - [CVE-2016-2167](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2167) [CVE-2016-2168] (https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2168)
@@ -18,10 +18,10 @@ libtasn1 - [CVE-2016-4008](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-
 unzip - [CVE-2015-7696](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-7696) [CVE-2015-7697](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-7697)
 dhcp - [CVE-2015-8605](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-8605) [CVE-2016-2774](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2774)
 
-# Solution 
+Solution 
 Install the update packages ( tdnf update <package_name> )
 
-# Updated packages
+Updated packages
 subversion-1.9.4-1.ph1.x86_64.rpm , sha256 : bdf294fea2709d2328abb1d4e690985cc730539e31662d0d56a3f7290fad809a , size : 2.7M , date : 2016-12-07
 subversion-debuginfo-1.9.4-1.ph1.x86_64.rpm , sha256 : 60e1ddfbc7f983d7f8be8fb31419e177c54f9af04df1d209a714b995264ae794 , size : 7.4M , date : 2016-12-07
 subversion-devel-1.9.4-1.ph1.x86_64.rpm , sha256 : 1dabfd01d986e4e58daa5961aea12e4f38c88837ac91125b60114c632acfbb4f , size : 347K , date : 2016-12-07
