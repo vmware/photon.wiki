@@ -10,7 +10,7 @@
     -   [Running Photon OS on Amazon Elastic Cloud Compute](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Amazon-Elastic-Cloud-Compute)
 -   Guides
     -   [Installation and Administration Guide](https://github.com/vmware/photon/blob/master/docs/photon-admin-guide.md)
-    -   [Troubleshooting Guide](https://github.com/vmware/photon/wiki/Photon-OS-Troubleshooting-Guide)
+    -   [Troubleshooting Guide](https://github.com/vmware/photon/blob/master/docs/photon-os-troubleshooting-guide.md)
     -   [Photon RPM OSTree](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-a-simple-guide)
 -   How-To Articles and Operations
     -   [Setting Up a Swarm Cluster with DNS](https://github.com/vmware/photon/wiki/Install-and-Configure-a-Swarm-Cluster-with-DNS-Service-on-PhotonOS)
