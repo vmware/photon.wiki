@@ -1,7 +1,7 @@
-## [Critical] Photon OS Security Update
+# [Critical] Photon OS Security Update
 
 
-### Summary
+## Summary
 
 
 Advisory ID: PHSA-2016-0012    
@@ -10,10 +10,10 @@ Severity : [ Critical , Moderate ]
 Issued on : 2016-Dec-06    
 Affected versions : PhotonOS 1.0    
 
-### Details
+## Details
 An update of [ linux , wget , vim , grub2 , zookeeper , nginx , dnsmasq , haproxy  ] packages for PhotonOS has been released.
 
-### Affected Packages:
+## Affected Packages:
 
 [Critical]     
 linux - [CVE-2016-9555](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-9555)   
@@ -28,12 +28,12 @@ nginx - [CVE-2016-4450](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-201
 dnsmasq - [CVE-2015-8899](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-8899)    
 haproxy - [CVE-2016-5360](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-5360)    
 
-### Solution
+## Solution
 Install the update packages ( tdnf update _package_name_ )    
 
 Note: For package [ linux ] after updating, a reboot is required for taking effect.    
 
-### Updated Packages Information
+## Updated Packages Information
 linux-api-headers-4.4.35-1.ph1.noarch.rpm , sha256 : a9f5313e01dfa9d8c01de553ccc935390a6aa610afedd649e9d78ab84035da10 , size : 1.1M , date : 2016-12-06    
 linux-4.4.35-1.ph1.x86_64.rpm , sha256 : d9b60dfa09d786e0762d7e419bb70dcbdaf7687018380818162c7a7fd5279677 , size : 19M , date : 2016-12-06     
 linux-debuginfo-4.4.35-1.ph1.x86_64.rpm , sha256 : b0d5c4a0053bc535789ca3cdf7f83f3131b2d4102748b7dbb1b94635b3639f05 , size : 347M , date : 2016-12-06      
