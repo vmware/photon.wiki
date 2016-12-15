@@ -12,10 +12,10 @@ An update of [ openssh , linux  ] packages for PhotonOS has been released.
 
 ## Affected Packages:   
 
-[Critical]
+[Critical]   
 openssh - [CVE-2016-8858](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-8858)    
 
-[Moderate]
+[Moderate]    
 linux - [CVE-2016-8655](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-8655)    
 
 
