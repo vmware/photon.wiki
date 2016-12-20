@@ -121,6 +121,12 @@ Then, you can use tdnf to install new packages. For example, to install the vim 
 
      tdnf install vim
 
+## Q. How to install all build essentials?
+A. Following command can be used to install all build essentials.
+```
+curl -L https://git.io/v1boE | xargs -I {} tdnf install -y {}
+```
+
 ## Q. How to build new package for Photon OS??
 A. Assuming you have an Ubuntu development environment, setup and get the latest code pull into /workspace. Lets assume your package name is foo with version 1.0.
 
