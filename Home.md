@@ -23,6 +23,7 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
 4. [Photon OS Administration Guide](https://github.com/vmware/photon/blob/master/docs/photon-admin-guide.md)
 
 5. RPM OSTree Documentation
+    * [Photon RPM OSTree: A Simple Guide](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-a-simple-guide)
     * [Photon RPM OSTree: Preface](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-Preface)
     * [Photon RPM OSTree: 1 Introduction](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-1-Introduction)
     * [Photon RPM OSTree: 2 Installing a host against default server repository](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository)
