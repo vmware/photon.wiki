@@ -50,7 +50,7 @@ Contents
 9.4 [[Composing a tree|Photon-RPM-OSTree:-9-Package-oriented-server-operations#94-composing-a-tree]]  
 9.5 [[Automatic version prefix|Photon-RPM-OSTree:-9-Package-oriented-server-operations#95-automatic-version-prefix]]  
 9.6 [[Installing package updates|Photon-RPM-OSTree:-9-Package-oriented-server-operations#96-installing-package-updates]]  
-9.7 [[Starting a fresh repo|Photon-RPM-OSTree:-9-Package-oriented-server-operations#97-starting-a-fresh-repo]]   
+9.7 [[Starting a fresh OSTree repo|Photon-RPM-OSTree:-9-Package-oriented-server-operations#97-starting-a-fresh-ostree-repo]]   
 10. [[Remotes|Photon RPM-OSTree:-10-Remotes]]   
 10.1 [[Listing remotes|Photon-RPM-OSTree:-10-Remotes#101-listing-remotes]]  
 10.2 [[Switching repositories|Photon-RPM-OSTree:-10-Remotes#102-switching-repositories]]  
