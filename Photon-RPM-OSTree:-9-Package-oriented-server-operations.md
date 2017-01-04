@@ -4,9 +4,13 @@ The simplest way to explain is to take a look at the files installed by the Phot
 root [ ~ ]# cd /srv/rpm-ostree/
 root [ /srv/rpm-ostree ]# ls -l
 total 16
+lrwxrwxrwx 1 root root   31 Aug 28 19:06 lightwave-ostree.repo -> /etc/yum.repos.d/lightwave.repo
 -rw-r--r-- 1 root root 7356 Aug 28 19:06 ostree-httpd.conf
 -rw-r--r-- 1 root root 1085 Aug 28 19:06 photon-base.json
+lrwxrwxrwx 1 root root   35 Aug 28 19:06 photon-extras-ostree.repo -> /etc/yum.repos.d/photon-extras.repo
+lrwxrwxrwx 1 root root   32 Aug 28 19:06 photon-iso-ostree.repo -> /etc/yum.repos.d/photon-iso.repo
 lrwxrwxrwx 1 root root   28 Aug 28 19:06 photon-ostree.repo -> /etc/yum.repos.d/photon.repo
+lrwxrwxrwx 1 root root   36 Aug 28 19:06 photon-updates-ostree.repo -> /etc/yum.repos.d/photon-updates.repo
 drwxr-xr-x 7 root root 4096 Aug 20 22:27 repo
 ```
 ### 9.1 JSON configuration file
@@ -78,14 +82,15 @@ So what's in an RPMS repository? If we point the browser to https://dl.bintray.c
 * x86_64 - platform dependent packages for Intel 32 and 64 bits CPUs.
 * repodata - internal repo management data, like a catalog of all packages, and for every package its name, id, version, architecture and full path file/directory list. There is also a compressed XML file containing the history of changelogs extracted from github, as packages in RPM format were built by Photon OS team members from sources.
 
-Fortunately, in order to compose a tree, you don't need to download the packages from the online repository (which is time consuming - in the order of minutes), unless there are some new ones or updated versions of them, added by the Photon team after shipping Technology Preview 2. A copy of the starter RPMS repository (as of 1.0 shipping date) has been included on the CD-ROM and you can access it.
+Fortunately, in order to compose a tree, you don't need to download the packages from the online repository (which is time consuming - in the order of minutes), unless there are some new ones or updated versions of them, added by the Photon team after shipping 1.0 version or the 1.0 Refresh. A copy of the starter RPMS repository (as of 1.0 shipping date) has been included on the CD-ROM and you can access it.
 ```
 root [ /srv/rpm-ostree ]# mount /dev/cdrom
 root [ /srv/rpm-ostree ]# ls /mnt/cdrom/RPMS
 noarch  repodata  x86_64
 ```
-All you have to do now is to replace the `"repos": ["photon"]` entry by `"repos": ["photon-iso"]`, which will point to the RPMS repo on CD-ROM, rather than the online repo. In fact, that's precisely what the server installer does, to save time, bandwith and reduce to zero the risk of failure because of a networking issue. (This comes at the expense of increased size for the ISO).
-Note: Check from time to time if the [[known issue|Photon-RPM-OSTree:-Appendix-A:-Known-issues#error-composing-when-photon-iso-repo-is-selected]] has been fixed.
+All you have to do now is to replace the `"repos": ["photon"]` entry by `"repos": ["photon-iso"]`, which will point to the RPMS repo on CD-ROM, rather than the online repo. This way, composing saves time, bandwidth and reduces to zero the risk of failure because of a networking issue. (This comes at the expense of increased size for the ISO).
+
+_**Note**_: Check from time to time if the [[known issue|Photon-RPM-OSTree:-Appendix-A:-Known-issues#error-composing-when-photon-iso-repo-is-selected]] has been fixed.
 ```
 root [ /srv/rpm-ostree ]# cat /etc/yum.repos.d/photon-iso.repo 
 [photon-iso]
@@ -96,19 +101,9 @@ gpgcheck=1
 enabled=0
 skip_if_unavailable=True
 ```
-There are already links created to all repositories in the current directory, so they are found when tree compose command is invoked.
-```
-root [ /srv/rpm-ostree ]# ls -l
-total 16
-lrwxrwxrwx 1 root root   31 Aug 28 19:06 lightwave-ostree.repo -> /etc/yum.repos.d/lightwave.repo
--rw-r--r-- 1 root root 7356 Aug 28 19:06 ostree-httpd.conf
--rw-r--r-- 1 root root 1085 Aug 28 19:06 photon-base.json
-lrwxrwxrwx 1 root root   35 Aug 28 19:06 photon-extras-ostree.repo -> /etc/yum.repos.d/photon-extras.repo
-lrwxrwxrwx 1 root root   32 Aug 28 19:06 photon-iso-ostree.repo -> /etc/yum.repos.d/photon-iso.repo
-lrwxrwxrwx 1 root root   28 Aug 28 19:06 photon-ostree.repo -> /etc/yum.repos.d/photon.repo
-lrwxrwxrwx 1 root root   36 Aug 28 19:06 photon-updates-ostree.repo -> /etc/yum.repos.d/photon-updates.repo
-drwxr-xr-x 7 root root 4096 Aug 20 22:27 repo
-```
+
+There are already in current directory links created to all repositories in /etc/yum.repos.d, so they are found when tree compose command is invoked.
+
 
 ### 9.4 Composing a tree
 After so much preparation, it's time to execute a tree compose. We've only added 3 new packages and changed the RPMS repo source. Assuming you've already edited the JSON file, let's do it.
@@ -253,6 +248,22 @@ Updating from: photon:photon/1.0/x86_64/minimal
 ...
 +libssh2-1.8.0-1.ph1.x86_64
 ...
+
+root@ph10-hosts [ ~ ]# rpm-ostree upgrade             
+Updating from: photon:photon/1.0/x86_64/minimal
+
+258 metadata, 1165 content objects fetched; 76893 KiB transferred in 8 seconds
+Copying /etc changes: 6 modified, 0 removed, 14 added
+Transaction complete; bootconfig swap: yes deployment count change: 1
+Changed:
+  bridge-utils 1.5-2.ph1 -> 1.5-3.ph1
+  bzip2 1.0.6-5.ph1 -> 1.0.6-6.ph1
+  curl 7.47.1-2.ph1 -> 7.51.0-2.ph1
+  docker 1.11.0-5.ph1 -> 1.12.1-1.ph1
+  ...
+Added:
+  libssh2-1.8.0-1.ph1.x86_64
+Upgrade prepared for next boot; run "systemctl reboot" to start a reboot
 ```
 
 ### 9.7 Starting a fresh OSTree repo  
