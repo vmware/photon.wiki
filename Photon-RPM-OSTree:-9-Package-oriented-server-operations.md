@@ -85,6 +85,7 @@ root [ /srv/rpm-ostree ]# ls /mnt/cdrom/RPMS
 noarch  repodata  x86_64
 ```
 All you have to do now is to replace the `"repos": ["photon"]` entry by `"repos": ["photon-iso"]`, which will point to the RPMS repo on CD-ROM, rather than the online repo. In fact, that's precisely what the server installer does, to save time, bandwith and reduce to zero the risk of failure because of a networking issue. (This comes at the expense of increased size for the ISO).
+Note: Check from time to time if the [[known issue|Photon-RPM-OSTree:-Appendix-A:-Known-issues#error-composing-when-photon-iso-repo-is-selected]] has been fixed.
 ```
 root [ /srv/rpm-ostree ]# cat /etc/yum.repos.d/photon-iso.repo 
 [photon-iso]
@@ -95,15 +96,17 @@ gpgcheck=1
 enabled=0
 skip_if_unavailable=True
 ```
-Let's either copy or create a symbolic link so it's found in the directory we'll launch the tree compose command from.
+There are already links created to all repositories in the current directory, so they are found when tree compose command is invoked.
 ```
-root [ /srv/rpm-ostree ]# ln -s /etc/yum.repos.d/photon-iso.repo photon-iso-ostree.repo
 root [ /srv/rpm-ostree ]# ls -l
 total 16
+lrwxrwxrwx 1 root root   31 Aug 28 19:06 lightwave-ostree.repo -> /etc/yum.repos.d/lightwave.repo
 -rw-r--r-- 1 root root 7356 Aug 28 19:06 ostree-httpd.conf
 -rw-r--r-- 1 root root 1085 Aug 28 19:06 photon-base.json
-lrwxrwxrwx 1 root root   28 Sep  1 00:01 photon-iso-ostree.repo -> /etc/yum.repos.d/photon.repo
+lrwxrwxrwx 1 root root   35 Aug 28 19:06 photon-extras-ostree.repo -> /etc/yum.repos.d/photon-extras.repo
+lrwxrwxrwx 1 root root   32 Aug 28 19:06 photon-iso-ostree.repo -> /etc/yum.repos.d/photon-iso.repo
 lrwxrwxrwx 1 root root   28 Aug 28 19:06 photon-ostree.repo -> /etc/yum.repos.d/photon.repo
+lrwxrwxrwx 1 root root   36 Aug 28 19:06 photon-updates-ostree.repo -> /etc/yum.repos.d/photon-updates.repo
 drwxr-xr-x 7 root root 4096 Aug 20 22:27 repo
 ```
 
@@ -224,9 +227,35 @@ No apparent changes since previous commit; use --force-nocache to override
 ### 9.5 Automatic version prefix
 If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
 It's a good idea to start a versionning scheme of your own, so that your customized Photon builds that may get different packages of your choice don't get the same version numbers as the official Photon team builds, coming from VMware's bintray OSTree repository. There is no conflict, it's just confusing to have same name for different commits coming from different repos!  
-So if you work for a company named Big Data Inc., you may want to switch to a new versionning scheme `"automatic_version_prefix": "1.0_bigdata"`.
+So if you work for a company named Big Data Inc., you may want to switch to a new versioning scheme `"automatic_version_prefix": "1.0_bigdata"`.
 
-### 9.6 Starting a fresh OSTree repo  
+
+### 9.6 Installing package updates
+If you want to provide hosts with the package updates that VMware periodically releases, all that you need to do is to add the photon-updates.repo to the list of repos in photon-base.json and then re-compose the usual way. 
+```
+"repos": ["photon", "photon-updates"],
+```
+
+Even though you may have not modified the "packages" section in the json file, the newer versions of existing packages will be included in the new image and then downloaded by the host he usual way. Note that upgrading a package shows differently than adding (+) or removing (-). You may see packages added or removed though because they are new dependencies or no longer dependencies for the newer versions of other packages.
+```
+root [ ~ ]# rpm-ostree upgrade --check-diff
+Updating from: photon:photon/1.0/x86_64/minimal
+
+8 metadata, 13 content objects fetched; 1002 KiB transferred in 0 seconds
+!bridge-utils-1.5-2.ph1.x86_64
+=bridge-utils-1.5-3.ph1.x86_64
+!bzip2-1.0.6-5.ph1.x86_64
+=bzip2-1.0.6-6.ph1.x86_64
+!curl-7.47.1-2.ph1.x86_64
+=curl-7.51.0-2.ph1.x86_64
+!docker-1.11.0-5.ph1.x86_64
+=docker-1.12.1-1.ph1.x86_64
+...
++libssh2-1.8.0-1.ph1.x86_64
+...
+```
+
+### 9.7 Starting a fresh OSTree repo  
 If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official 1.0 release. There's nothing wrong with that.  
 But it you want to start fresh with your own branch and/or versioning scheme, you can delete the OSTree repo created during the server install and re-create it empty.
 ```
