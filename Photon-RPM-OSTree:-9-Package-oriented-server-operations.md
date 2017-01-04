@@ -53,7 +53,7 @@ There are some mandatory settings, some optional. I'm only going to explain the 
 **osname** and **ref** should be familiar, they have been explained in previous sections [[OSname|Photon-RPM-OStree:-3-Concepts-in-action#34-osname]] and [[Refspec|Photon-RPM-OStree:-3-Concepts-in-action#35-refspec]]. Basicaly, we are asking `rpm-ostree` to compose a tree for photon OS and photon/1.0/x86_64/minimal branch.
 
 ### 9.2 Package addition, removal, upgrade 
-**packages** is the list of packages that are to be included, in this case, in the Minimal installation profile. 
+**packages** is the list of packages that are to be added, in this case, in the "minimal" installation profile, on top of the packages already included by default. This is not quite the identical set of RPMS you get when you select the minimal profile in the ISO installer, but it's pretty close and that's why it's been named the same. 
 Let's add to the list three new packages: gawk, sudo and wget using `vim photon-base.json`
 
 **!!!Warning: do not remove any packages from the default list, even an "innocent" one, as it may bring the system to an unstable condition.  During my testing, I've removed "which"; it turns out it was used to figure out the grub booting roots: on reboot, the system was left hanging at grub prompt.**
@@ -88,7 +88,7 @@ root [ /srv/rpm-ostree ]# mount /dev/cdrom
 root [ /srv/rpm-ostree ]# ls /mnt/cdrom/RPMS
 noarch  repodata  x86_64
 ```
-All you have to do now is to replace the `"repos": ["photon"]` entry by `"repos": ["photon-iso"]`, which will point to the RPMS repo on CD-ROM, rather than the online repo. This way, composing saves time, bandwidth and reduces to zero the risk of failure because of a networking issue. (This comes at the expense of increased size for the ISO).
+All you have to do now is to replace the `"repos": ["photon"]` entry by `"repos": ["photon-iso"]`, which will point to the RPMS repo on CD-ROM, rather than the online repo. This way, composing saves time, bandwidth and reduces to zero the risk of failure because of a networking issue. 
 
 _**Note**_: Check from time to time if the [[known issue|Photon-RPM-OSTree:-Appendix-A:-Known-issues#error-composing-when-photon-iso-repo-is-selected]] has been fixed.
 ```
@@ -102,7 +102,7 @@ enabled=0
 skip_if_unavailable=True
 ```
 
-There are already in current directory links created to all repositories in /etc/yum.repos.d, so they are found when tree compose command is invoked.
+There are already in current directory links created to all repositories in /etc/yum.repos.d, so they are found when tree compose command is invoked. You may add any other repo to the list and include packages found in that repo to be part of the image. 
 
 
 ### 9.4 Composing a tree
@@ -218,6 +218,9 @@ Downloading metadata [==========================================================
 
 No apparent changes since previous commit; use --force-nocache to override
 ```
+
+This takes several minutes. Then why is the RPM-OSTree server installing so fast, in 45 seconds on my SSD? The server doesn't compose the tree, it uses a pre-created OSTree repo that is stored on the CD-ROM. It comes of course at the expense of larger CD-ROM size. This OSTree repo is created from the same set of RPMS on the CD-ROM, so if you compose fresh, you will get the same exact tree, with same commit ID for the "minimal" ref. 
+
 
 ### 9.5 Automatic version prefix
 If you recall the filetree version explained earlier, this is where it comes into play. When a tree is composed from scratch, the first version (0) associated to the initial commit is going to get that human readable value. Any subsequent compose operation will auto-increment to .1, .2, .3 and so on.  
