@@ -234,7 +234,7 @@ If you want to provide hosts with the package updates that VMware periodically r
 "repos": ["photon", "photon-updates"],
 ```
 
-Even though you may have not modified the "packages" section in the json file, the newer versions of existing packages will be included in the new image and then downloaded by the host he usual way. Note that upgrading a package shows differently than adding (+) or removing (-). You may see packages added or removed though because they are new dependencies or no longer dependencies for the newer versions of other packages.
+Even though you may have not modified the "packages" section in the json file, the newer versions of existing packages will be included in the new image and then downloaded by the host the usual way. Note that upgrading a package shows differently than adding (+) or removing (-). You may still see packages added (or removed) though because they are new dependencies (or no longer dependencies) for the newer versions of other packages, as libssh2 in the example below.
 ```
 root [ ~ ]# rpm-ostree upgrade --check-diff
 Updating from: photon:photon/1.0/x86_64/minimal
@@ -252,7 +252,7 @@ Updating from: photon:photon/1.0/x86_64/minimal
 +libssh2-1.8.0-1.ph1.x86_64
 ...
 
-root@ph10-hosts [ ~ ]# rpm-ostree upgrade             
+root [ ~ ]# rpm-ostree upgrade             
 Updating from: photon:photon/1.0/x86_64/minimal
 
 258 metadata, 1165 content objects fetched; 76893 KiB transferred in 8 seconds
@@ -268,6 +268,52 @@ Added:
   libssh2-1.8.0-1.ph1.x86_64
 Upgrade prepared for next boot; run "systemctl reboot" to start a reboot
 ```
+
+Now if we want to see what packages have been updated and what issues have been fixed, just run at the host the command that we learned about in chapter 5.4.
+
+```
+root [ ~ ]# rpm-ostree db diff 56ef 396e
+ostree diff commit old: 56e (56ef687f1319604b7900a232715718d26ca407de7e1dc89251b206f8e255dcb4)
+ostree diff commit new: 396 (396e1116ad94692b8c105edaee4fa12447ec3d8f73c7b3ade4e955163d517497)
+Upgraded:
+ bridge-utils-1.5-3.ph1.x86_64
+* Mon Sep 12 2016 Alexey Makhalov <amakhalov@vmware.com> 1.5-3
+-	Update patch to fix-2.
+
+ bzip2-1.0.6-6.ph1.x86_64
+* Fri Oct 21 2016 Kumar Kaushik <kaushikk@vmware.com> 1.0.6-6
+-       Fixing security bug CVE-2016-3189.
+
+ curl-7.51.0-2.ph1.x86_64
+* Wed Nov 30 2016 Xiaolin Li <xiaolinl@vmware.com> 7.51.0-2
+-   Enable sftp support.
+
+* Wed Nov 02 2016 Anish Swaminathan <anishs@vmware.com> 7.51.0-1
+-   	Upgrade curl to 7.51.0
+
+* Thu Oct 27 2016 Anish Swaminathan <anishs@vmware.com> 7.47.1-4
+-   	Patch for CVE-2016-5421
+
+* Mon Sep 19 2016 Xiaolin Li <xiaolinl@vmware.com> 7.47.1-3
+-   	Applied CVE-2016-7167.patch.
+
+ docker-1.12.1-1.ph1.x86_64
+* Wed Sep 21 2016 Xiaolin Li <xiaolinl@vmware.com> 1.12.1-1
+-   Upgraded to version 1.12.1
+
+* Mon Aug 22 2016 Alexey Makhalov <amakhalov@vmware.com> 1.12.0-2
+-   Added bash completion file
+
+* Tue Aug 09 2016 Anish Swaminathan <anishs@vmware.com> 1.12.0-1
+-   Upgraded to version 1.12.0
+
+* Tue Jun 28 2016 Anish Swaminathan <anishs@vmware.com> 1.11.2-1
+-   Upgraded to version 1.11.2
+...
+Added:
+ libssh2-1.8.0-1.ph1.x86_64
+``` 
+
 
 ### 9.7 Starting a fresh OSTree repo  
 If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official 1.0 release. There's nothing wrong with that.  
