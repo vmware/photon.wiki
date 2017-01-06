@@ -1,9 +1,13 @@
 ### systemd-networkd and systemd-resolved not starting in the updated image, on reboot
-If you compose a custom image on the server, download at the RPM-OSTree host the updated image and reboot, systemd-networkd may report an access denied error, in which case your host will not have an IP address. This is a bug that was discovered very late and we didn't have time to address it for Photon v1.0 GA. The easy workaround is to execute at server command prompt **umask 022** before executing **rpm-ostree compose tree** command.  
-If you've already composed and hosts upgraded, got into the bad state, here are the steps to recover:  
-1. At server: execute **umask 022**.  
-2. At server: execute **rpm-ostree compose tree --force-nocache ...** to create a new, good image.  
-3. Reboot hosts and select the previously installed image, then execute **rpm-ostree upgrade** again to pick up the good new image from server. It's going to skip the bad image version.  
+If you compose a custom image at the server, download at the RPM-OSTree host the updated image and reboot, systemd-networkd may report an access denied error, in which case your host will not have an IP address. This is a bug that was discovered very late and we didn't have time to address it for Photon 1.0. The easy workaround is to relax temporary the server permissions before executing **rpm-ostree compose tree** command and revert back to the secure umask after that. Here are the steps to recover, that work even after you've already composed a "bad" image and some hosts have downloaded and booted into it:  
+At server:  
+  1. Execute **umask 022**.  
+  2. Execute **rpm-ostree compose tree --force-nocache ...** to create a new, good image with right permissions.  
+  3. Execute **umask 027** to tighten back the server permissions as good security practice.  
+At every host that booted into the bad image, from console (as you won't be able to do it from ssh session):  
+  1. Execute **rpm-ostree rollback**, then reboot into the older good image.  
+  2. Login after reboot, then execute **rpm-ostree upgrade** again to pick up the good new image from server. It's going to skip the bad image version.  
+  3. Reboot into new good image and execute ifconfig, notice you now have an IP address. Your host will have the recommended secure umask 0027 set.
  
 ### OSTree repo is no longer accessible via http after RPM-OSTree server has updated httpd package
 If server itself is updated via tdnf that brings a newer version of httpd package, httpd.service file will be overwritten to a default value (not valid for OSTree repo), and hosts trying to install or upgrade will report an "invalid or missing config".  To fix the problem:  
