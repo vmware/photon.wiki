@@ -12,7 +12,8 @@ At every host that booted into the bad image, from console:
  
 ### OSTree repo is no longer accessible via http after RPM-OSTree server has updated httpd package
 If server itself is updated via tdnf that brings a newer version of httpd package, httpd.service file will be overwritten to a default value (not valid for OSTree repo), and hosts trying to install or upgrade will report an "invalid or missing config".  To fix the problem:  
-1. Replace the content of /usr/lib/systemd/system/httpd.service with:
+
+1. Replace the content of /usr/lib/systemd/system/httpd.service with:  
 ```
 [Unit]
 Description=The Apache HTTP Server
