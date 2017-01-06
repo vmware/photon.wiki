@@ -1,8 +1,12 @@
 ### systemd-networkd and systemd-resolved not starting in the updated image, on reboot
-If you compose a custom image on the server, download at the RPM-OSTree host the updated image and reboot, systemd-networkd may report an access denied error. This is a bug that was discovered very late and we didn't have time to address it for Photon v1.0 GA. The easy workaround is to execute at server command prompt **umask 022** before executing **rpm-ostree compose tree** command.
-
+If you compose a custom image on the server, download at the RPM-OSTree host the updated image and reboot, systemd-networkd may report an access denied error, in which case your host will not have an IP address. This is a bug that was discovered very late and we didn't have time to address it for Photon v1.0 GA. The easy workaround is to execute at server command prompt **umask 022** before executing **rpm-ostree compose tree** command.
+If you've already composed and hosts upgraded, got into the bad state, here are the steps to recover:
+1. At server: execute **umask 022**.
+2. At server: execute **rpm-ostree compose tree --force-nocache ...** to create a new, good image.
+3. Reboot hosts and select the previously installed image, then execute **rpm-ostree upgrade** again to pick up the good new image from server. It's going to skip the bad image version.
+ 
 ### OSTree repo is no longer accessible via http after RPM-OSTree server has updated httpd package
-If server itself is updated via tdnf that brings a newer version of httpd package, httpd.service file will be overwritten to a default value (not valid for OSTree repo), and hosts trying to install or upgrade will report an "invalid or missing config".  To fix the problem:
+If server itself is updated via tdnf that brings a newer version of httpd package, httpd.service file will be overwritten to a default value (not valid for OSTree repo), and hosts trying to install or upgrade will report an "invalid or missing config".  To fix the problem:  
 1. Replace the content of /usr/lib/systemd/system/httpd.service with:
 ```
 [Unit]
