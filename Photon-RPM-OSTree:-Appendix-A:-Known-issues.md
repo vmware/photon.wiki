@@ -28,7 +28,7 @@ Restart=always
 
 [Install]
 WantedBy=multi-user.target
-```
+```  
 2. systemctl daemon-reload
 3. systemctl restart httpd
 
