@@ -13,7 +13,7 @@ At every host that booted into the bad image, from console:
 ### OSTree repo is no longer accessible via http after RPM-OSTree server has updated httpd package
 If server itself is updated via tdnf that brings a newer version of httpd package, httpd.service file will be overwritten to a default value (not valid for OSTree repo), and hosts trying to install or upgrade will report an "invalid or missing config".  To fix the problem:  
 
-1. Replace the content of /usr/lib/systemd/system/httpd.service with:
+* Replace the content of /usr/lib/systemd/system/httpd.service with:
 ```
 [Unit]
 Description=The Apache HTTP Server
@@ -30,8 +30,8 @@ Restart=always
 [Install]
 WantedBy=multi-user.target
 ```
-2. systemctl daemon-reload
-3. systemctl restart httpd
+* systemctl daemon-reload
+* systemctl restart httpd
 
 ### Error composing when photon-iso repo is selected
 If you are doing the trick explained in 9.3 to speed up composing by getting the RPMS from cdrom instead of the online repo, you may encounter an **error: cache too old:**. We are investigating - it could be an rpm-ostree bug or some incompatibility between the caching in tdnf vs. libhif used by ostree, but meanwhile just leave **"repos": ["photon"],** in photon-base.json.  
