@@ -4,6 +4,7 @@ At server:
   1. Execute **umask 022**.  
   2. Execute **rpm-ostree compose tree --force-nocache ...** to create a new, good image with right permissions.  
   3. Execute **umask 027** to tighten back the server permissions as good security practice.  
+
 At every host that booted into the bad image, from console (as you won't be able to do it from ssh session):  
   1. Execute **rpm-ostree rollback**, then reboot into the older good image.  
   2. Login after reboot, then execute **rpm-ostree upgrade** again to pick up the good new image from server. It's going to skip the bad image version.  
