@@ -24,7 +24,7 @@ This document uses VMware vSphere 6. VMware recommends that you use the latest v
 ## Downloading Photon OS
 This document covers installing Photon OS in vSphere from an OVA and from an ISO. Go to the following Bintray URL and download both the OVA and ISO for the latest release of Photon OS:
 
-[https://bintray.com/vmware/photon/iso/view](https://bintray.com/vmware/photon/iso/view)
+[https://bintray.com/vmware/photon/](https://bintray.com/vmware/photon/)
 
 ## Creating a Photon OS VM by Importing the OVA
 Using the OVA is a fast and easy way to create a Photon OS VM. Once you’ve downloaded the OVA, log in to your vSphere environment and, from the `Actions` pull-down menu, select, `Deploy OVF Template …` On the popup window, point vSphere to the OVA file that you’ve downloaded. 
