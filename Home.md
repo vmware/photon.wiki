@@ -35,5 +35,5 @@ This wiki serves as an unofficial supplement to the documentation that we'll pub
     * [Photon RPM OSTree: 8 File oriented server operations](https://github.com/vmware/photon/wiki/Photon-RPM-OStree:-8-File-oriented-server-operations)
     * [Photon RPM OSTree: 9 Package oriented server operations](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-9-Package-oriented-server-operations)
     * [Photon RPM OSTree: 10 Remotes](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-10-Remotes)
-    * [Photon RPM OSTree: 11 Running container applications bewteen bootable images](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images)
+    * [Photon RPM OSTree: 11 Running container applications between bootable images](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images)
     * [Photon RPM OSTree: Appendix A: Known issues](https://github.com/vmware/photon/wiki/Photon-RPM-OSTree:-Appendix-A:-Known-issues)
