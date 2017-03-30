@@ -12,7 +12,7 @@
 * [In what way is Photon OS "optimized for VMware?"](#q-in-what-way-is-photon-os-optimized-for-vmware)
 * [Why can't I SSH in as root?](#q-why-cant-i-ssh-in-as-root)
 * [Why isn't netstat working?](#q-why-netstat-is-not-working)
-* [Why do all of my cloned Photon OS instances have the same IP address when using DHCP?] (#q-why-do-all-of-my-cloned-photon-os-instances-have-the-same-ip-address-when-using-dhcp)
+* [Why do all of my cloned Photon OS instances have the same IP address when using DHCP?](#q-why-do-all-of-my-cloned-photon-os-instances-have-the-same-ip-address-when-using-dhcp)
 * [How to install new packages?](#how-to-install-new-packages)
 * [Why isn't the yum command working in a minimal installation?](#q-why-isn't-the-yum-command-working-in-a-minimal-installation)
 * [How to build new package for Photon OS?](#q-how-to-build-new-package-for-photon-os)
