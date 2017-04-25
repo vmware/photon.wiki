@@ -20,6 +20,7 @@ libevent - [CVE-2016-10195](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE
 cracklib - [CVE-2016-6318](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-6318)   
 libgcrypt - [CVE-2016-6313](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-6313)   
 httpd - [CVE-2016-1546](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-1546)   
+libevent - [CVE-2016-10196](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10196) [CVE-2016-10197](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10197)
 
 ## Solution
 Install the update packages ( _tdnf update package_name_ )
