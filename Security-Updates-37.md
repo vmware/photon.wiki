@@ -9,7 +9,7 @@ Issued on : 2017-Apr-24
 Affected versions : PhotonOS 1.0   
 
 ## Details
-An update of [cracklib,libevent,libgcrypt,httpd] packages for PhotonOS has been released.
+An update of [cracklib,libevent,libgcrypt,httpd,glibc] packages for PhotonOS has been released.
 
 ## Affected Packages:
 
@@ -20,8 +20,8 @@ libevent - [CVE-2016-10195](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE
 cracklib - [CVE-2016-6318](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-6318)   
 libgcrypt - [CVE-2016-6313](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-6313)   
 httpd - [CVE-2016-1546](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-1546)   
-libevent - [CVE-2016-10196](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10196) [CVE-2016-10197](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10197)
-
+libevent - [CVE-2016-10196](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10196) [CVE-2016-10197](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10197)     
+glibc - [CVE-2016-3706](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-3706) [CVE-2016-4429](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-4429) [CVE-2016-3075](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-3075) [CVE-2016-1234](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-1234)
 ## Solution
 Install the update packages ( _tdnf update package_name_ )
 
@@ -43,3 +43,7 @@ httpd-debuginfo-2.4.25-2.ph1.x86_64.rpm , sha256 : 66b9967cef7f3dd467cef177dec32
 httpd-devel-2.4.25-2.ph1.x86_64.rpm , sha256 : aee332a584ac8fd24f72a6e594d86fc5d7cdb8471e66c54c84d79389966d0ae8 , size : 183K , date : 2017-04-24    
 httpd-docs-2.4.25-2.ph1.x86_64.rpm , sha256 : 078abba9345fd95b99be7bb20d59499af7d977e399ebc66c3c650822a98ac2eb , size : 5.1M , date : 2017-04-24    
 httpd-tools-2.4.25-2.ph1.x86_64.rpm , sha256 : c13fd9091d2fa0244864dde1f8d1982c7f326b14a5ca8da6943cbc15d62f4302 , size : 14K , date : 2017-04-24   
+glibc-2.22-10.ph1.x86_64.rpm , sha256 : 667f2bf128182c10e9091181775f9df8240934c8798ecf89ef801a4d149989c2 , size : 19M , date : 2017-04-24   
+glibc-devel-2.22-10.ph1.x86_64.rpm , sha256 : 7a3ed971de2f94a34061c7307d8e940eed6581ac7cd1d3a6225fca116a75e052 , size : 9.8M , date : 2017-04-24   
+glibc-lang-2.22-10.ph1.x86_64.rpm , sha256 : 6a13dd59c43f06e07e2bb743ebb2c2ea38fe80eca4243a22e02504cbc26aa935 , size : 1.4M , date : 2017-04-24    
+   
