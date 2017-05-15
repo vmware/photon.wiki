@@ -18,7 +18,7 @@ freetype2 - [CVE-2017-7857](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE
 
 ### [Moderate]
 tar - [CVE-2016-6321](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-6321)   
-gnutls - [CVE-2016-7444](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-7444) [CVE-2017-7869](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-7869)   
+gnutls - [CVE-2016-7444](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-7444)      
 linux - [CVE-2017-7889](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-7889)  
 
 
