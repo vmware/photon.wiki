@@ -1,5 +1,5 @@
 ![Photon](https://cloud.githubusercontent.com/assets/11306358/9800286/cb4c9eb6-57d1-11e5-916c-6eba8e40fa99.png)
-# Welcome to the Photon OS wiki!
+# Welcome to the Photon OS Wiki
 
 This wiki serves as an unofficial supplement to the documentation that we'll publish in the project .md files. 
 
