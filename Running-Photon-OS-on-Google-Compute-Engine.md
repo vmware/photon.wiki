@@ -6,7 +6,8 @@ Photon OS includes a small footprint, yum-compatible, package-based lifecycle ma
 
 When used with development tools and environments such as VMware Fusion, VMware Workstation, Vagrant and Atlas from HashiCorp, and production runtime environments like vSphere and vCloud Air, Photon OS empowers you to seamlessly migrate container-based applications from development to production.  
 
-#Introduction
+# Introduction
+
 This document explains how to get started using Photon OS as a runtime environment for Linux containers by running Photon OS as a VM instance on Google Compute Engine (GCE). Once Photon OS is installed as an image on GCE, this guide highlights how simple it is to deploy a containerized application with Docker by installing a web server with a single command.
 
 # Prerequisites for Photon OS on GCE
