@@ -13,7 +13,7 @@ An update of [ subversion, libtasn1, unzip, dhcp ] packages for PhotonOS has bee
 ## Affected Packages:
 
 [Moderate]    
-subversion - [CVE-2016-2167](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2167) [CVE-2016-2168] (https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2168)  
+subversion - [CVE-2016-2167](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2167) [CVE-2016-2168](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2168)  
 libtasn1 - [CVE-2016-4008](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-4008)   
 unzip - [CVE-2015-7696](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-7696) [CVE-2015-7697](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-7697)   
 dhcp - [CVE-2015-8605](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-8605) [CVE-2016-2774](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-2774)   
