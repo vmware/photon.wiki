@@ -11,6 +11,8 @@ Affected versions : PhotonOS 1.0
 ## Details
 An update of [linux,libxlt] packages for PhotonOS has been released. 
 
+## Solution
+Install the update packages ( _tdnf update package_name_ )   
 Note: For package [ linux ] after updating, a reboot is required for taking effect.
 
 ## Affected Packages:
