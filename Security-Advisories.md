@@ -2,6 +2,7 @@
 
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2017-0022](https://github.com/vmware/photon/wiki/Security-Updates-52) | Critical | 2017-Jun-30
 [PHSA-2017-0021](https://github.com/vmware/photon/wiki/Security-Updates-51) | Critical | 2017-Jun-22
 [PHSA-2017-0020](https://github.com/vmware/photon/wiki/Security-Updates-49) | Critical | 2017-Jun-15
 [PHSA-2017-0019](https://github.com/vmware/photon/wiki/Security-Updates-48) | Critical | 2017-Jun-14
