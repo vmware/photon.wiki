@@ -9,7 +9,7 @@ Issued on : 2017-Jun-22
 Affected versions : PhotonOS 1.0   
 
 ## Details
-An update of [zlib,bindutils,ruby,krb5] packages for PhotonOS has been released.
+An update of [zlib,bindutils,ruby,krb5,sudo] packages for PhotonOS has been released.
 
 ## Affected Packages:
 
