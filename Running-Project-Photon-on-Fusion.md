@@ -64,7 +64,7 @@ As soon as you enter these credentials, you will be forced to create a new passw
 
 ![](https://cloud.githubusercontent.com/assets/11306358/16094765/4ad06ce2-3307-11e6-827f-e61107185f42.png)
  
-#Installing Photon OS on VMware Fusion from an ISO Image	
+# Installing Photon OS on VMware Fusion from an ISO Image	
 With the latest Photon OS ISO image downloaded into a folder of your choice, Open VMware Fusion and Select “File->New.” The following screen will appear: 
 
 ![](https://cloud.githubusercontent.com/assets/11306358/14651747/df593c52-0636-11e6-9cbe-bfd0db9bfa89.png)
