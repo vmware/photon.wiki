@@ -28,11 +28,11 @@ If you're just looking for the fastest way to get up and running, start with the
 
 Once you've decided which way to install, you'll need to download the correct binaries.
 
-##Downloading Photon OS
+## Downloading Photon OS
 
 First, [download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
-#Importing the Photon OS OVA 
+# Importing the Photon OS OVA 
 
 Using the OVA is the easiest way to create a Photon OS VM. Once you’ve downloaded the OVA, open VMware Fusion and select, “Import …” from the File menu. This will open the “Choose an Existing Virtual Machine” wizard. Use the “Choose File …” button to locate and select the Photon OS OVA.
 Note: The “Import” operation is specific to Fusion. For Workstation users, simply double-clicking on the OVA will start the import. 
@@ -45,11 +45,11 @@ Click “Continue” and provide the name and storage location for your Photon O
 
 Clicking “Save” will immediately present the Photon OS EULA. In order to start the import process, you'll need to click "Accept" to accept the EULA. 
 
-![] (https://cloud.githubusercontent.com/assets/11306358/16094758/4ac50668-3307-11e6-86ce-943afa12946f.png)
+![](https://cloud.githubusercontent.com/assets/11306358/16094758/4ac50668-3307-11e6-86ce-943afa12946f.png)
 
 Once the import is complete, you should get confirmation that the import was Finished and a summary of the settings for your Photon OS VM. Click “Customize Settings” to change the operating system, as recognized by the hypervisor. Within the "General" System Settings for the newly imported VM, click the selection box next to "OS" and select, "VMware Photon 64-bit," as shown below.
 
-![] (https://cloud.githubusercontent.com/assets/11306358/16095187/24abc4f6-3309-11e6-9faa-c4e7b15ba63a.png) 
+![](https://cloud.githubusercontent.com/assets/11306358/16095187/24abc4f6-3309-11e6-9faa-c4e7b15ba63a.png) 
 
 Close the settings window and your Photon OS VM is ready to power on.
 
