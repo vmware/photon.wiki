@@ -22,7 +22,7 @@ libxslt - [CVE-2015-9019](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2
 
 
 ## Solution
-Install the update packages ( tdnf update package_name )
+Install the update packages ( tdnf update package_name )   
 Note: For package [ linux ] after updating, a reboot is required for taking effect.
 
 
