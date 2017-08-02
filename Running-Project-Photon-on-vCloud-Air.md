@@ -1,4 +1,3 @@
-#_This page needs to be updated for our Release Candidate release_
 Most of the contents are generally applicable, but some items have changed slightly. We're working through the catalog of changes. If you see something that's terribly out of sorts or incorrect, kindly either make the edit or raise an issue. Thanks - the Photon OS Team
 
 # What is Photon OS?
