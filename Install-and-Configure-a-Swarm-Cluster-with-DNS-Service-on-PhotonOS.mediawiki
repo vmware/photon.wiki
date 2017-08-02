@@ -42,7 +42,7 @@ The cluster will have 2 Swarm Managers and 3 Swarm Agents:
 
 = Docker Swarm Installation and Configuration =
 
-== Setting up the Managers ==
+== Setting Up the Managers ==
 
 The following steps should be done on both managers.<br />
 Docker Swarm supports multiple methods of using service discovery, but in order to use failover, Consul, etcd or Zookeeper must be used. In this guide, Zookeeper will be used.<br />
@@ -166,7 +166,7 @@ Role: as expected, this is the replicated manager.
 Primary: contains the primary manager.<br />
 <br />
 
-== Setting up the Agents ==
+== Setting Up the Agents ==
 
 In Swarm, in order for a node to become a part of the cluster, it should "join" that said cluster - do the following for each of the agents.
 Edit the '' /usr/lib/systemd/system/docker.service '' file so that each agent will be able to join the cluster:
@@ -245,7 +245,7 @@ Total Memory: 6.166 GiB
 Name: 82b8516efb7c
 </source>
 
-== Setting up DNS ==
+== Setting Up DNS ==
 
 Docker does not have its own self-provided DNS so we use a [https://github.com/ahmetalpbalkan/wagl wagl] DNS.
 Setting it up is very simple. In this case, one of the masters will also be the DNS. Simply execute:
