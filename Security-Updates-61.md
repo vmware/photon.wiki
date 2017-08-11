@@ -12,7 +12,7 @@ An update of [linux] packages for PhotonOS has been released.
 
 ## Affected Packages:
 ### [Moderate]
-linux - CVE-2017-7541
+linux - [CVE-2017-7541](https://nvd.nist.gov/vuln/detail?vulnId=CVE-2017-7541)
 
 ## Solution
 Install the update packages ( tdnf update package_name )    
