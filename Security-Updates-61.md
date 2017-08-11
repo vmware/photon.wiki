@@ -1,9 +1,9 @@
-# [Moderate] Photon OS Security Update
+# [Important] Photon OS Security Update
 
 ## Summary
-Advisory ID: PHSA-2017-0027   
+Advisory ID: PHSA-2017-0028   
 Type : Security   
-Severity : [Moderate]   
+Severity : [Important]   
 Issued on : 2017-Aug-10   
 Affected versions : PhotonOS 1.0  
 
@@ -11,7 +11,7 @@ Affected versions : PhotonOS 1.0
 An update of [linux] packages for PhotonOS has been released.   
 
 ## Affected Packages:
-### [Moderate]
+### [Important]
 linux - [CVE-2017-7541](https://nvd.nist.gov/vuln/detail?vulnId=CVE-2017-7541) [CVE-2017-11473](https://nvd.nist.gov/vuln/detail?vulnId=CVE-2017-11473)
 
 ## Solution
