@@ -13,6 +13,7 @@ An update of [ruby,cassandra,linux,libxml2] packages for PhotonOS has been relea
 
 ## Affected Packages:
 ### [Important]
+linux - [CVE-2017-1000112](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-1000112)  
 ruby - [CVE-2017-9228](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-9228)   
 cassandra - [CVE-2017-3162](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-3162)  
 
