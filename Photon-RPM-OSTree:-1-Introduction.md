@@ -42,4 +42,8 @@ If you are just interested in deploying a host system and keeping it up to date,
 If you want to install your own server and experiment with customizing packages for your Photon hosts, then read chapters 6 to 9. There are references to the concepts discussed throughout the book, if you need to understand them better.  
 However, if you want to read page by page, information is presented from simple to complex, although as with any technical book, we occasionally run into the chicken and egg problem - forward references to concepts that have yet to be explained later. In other cases, concepts are introduced and presented in great detail that may be seem hard to follow at first, but I promise they will make sense in the later pages when you get to use them.
 
+### 1.7 RPM-OSTree in Photon OS 2.0
+This book has been written when Photon OS 1.0 was released, so all the information presented apply directly to Photon OS 1.0 or Photon OS 1.0 Revision 2.
+Photon OS 2.0 has a different focus and while it provides full RPM-OSTree functionality (updated to 2017), it lets the user drive it, rather than offer a pre-defined solution as part of the installation. Please see chapter 12.
+
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Preface]] | [[ Next page >|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository]]
