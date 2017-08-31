@@ -44,6 +44,6 @@ However, if you want to read page by page, information is presented from simple 
 
 ### 1.7 RPM-OSTree in Photon OS 2.0
 This book has been written when Photon OS 1.0 was released, so all the information presented apply directly to Photon OS 1.0 or Photon OS 1.0 Revision 2.
-Photon OS 2.0 has a different focus and while it provides full RPM-OSTree functionality (updated to 2017), it lets the user drive it, rather than offer a pre-defined solution as part of the installation. Please see chapter 12.
+Photon OS 2.0 release has a different focus and while it provides full RPM-OSTree functionality (updated to 2017), it lets the user drive it, rather than provide a pre-defined solution as part of the installation. Please see [[Chapter 12|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0]] for details.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Preface]] | [[ Next page >|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository]]
