@@ -55,7 +55,7 @@ Contents
 10.1 [[Listing remotes|Photon-RPM-OSTree:-10-Remotes#101-listing-remotes]]  
 10.2 [[Switching repositories|Photon-RPM-OSTree:-10-Remotes#102-switching-repositories]]  
 10.3 [[Adding and removing remotes|Photon-RPM-OSTree:-10-Remotes#103-adding-and-removing-remotes]]
-11. [[Running container applications between bootable images|Photon-RPM-OSTree:-11-Running-container-applications-bewteen-bootable-images]]
+11. [[Running container applications between bootable images|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images]]
 
 [[Appendix A: Known issues|Photon-RPM-OSTree:-Appendix-A:-Known-issues]]  
 
