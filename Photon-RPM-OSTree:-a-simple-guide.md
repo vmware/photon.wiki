@@ -62,6 +62,7 @@ Contents
 12. [[Install or upgrade to Photon OS 2.0|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0]]   
 12.1 [[Installing an RPM-OSTree server|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0#121-installing-an-rpm-ostree-server]]   
 12.2 [[Installing/upgrading an RPM-OSTree host|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0#122-installingupgrading-an-rpm-ostree-host]]   
+
 [[Appendix A: Known issues|Photon-RPM-OSTree:-Appendix-A:-Known-issues]]  
 
 ***
