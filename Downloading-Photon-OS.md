@@ -2,9 +2,11 @@ Download the Photon OS version that’s right for you. Click one of the links be
 
 **Selecting a Download Format**
 ----------------
+
 Photon OS is available in the following pre-packaged, binary formats:
-## Download Formats ##
+#### Download Formats ####
 | Format | Description |
+| --- | --- |
 | ISO Image | Contains everything needed to install either the minimal or full installation of Photon OS. The bootable ISO has a manual installer or can be used with PXE/kickstart environments for automated installations. |
 | OVA | Pre-installed minimal environment, customized for VMware hypervisor environments. These customizations include a highly sanitized and optimized kernel to give improved boot and runtime performance for containers and Linux applications. Since an OVA is a complete virtual machine definition, we've made available a Photon OS OVA that has virtual hardware version 11; this will allow for compatibility with several versions of VMware platforms or allow for the latest and greatest virtual hardware enhancements. |
 | Amazon AMI | Pre-packaged and tested version of Photon OS made ready to deploy in your Amazon EC2 cloud environment. Previously, we'd published documentation on how to create an Amazon compatible instance, but, now we've done the work for you. |
@@ -14,7 +16,7 @@ Photon OS is available in the following pre-packaged, binary formats:
 **Downloading Photon OS 2.0 Beta**
 ------------------------------
 Photon OS 2.0 Beta is here! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
-## Photon OS 2.0 Beta Binaries ##
+#### Photon OS 2.0 Beta Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
 | [Full ISO](https://bintray.com/vmware/photon/download_file?file_path=2.0%2FBeta%2Fiso%2Fphoton-2.0-8553d58.iso) | 2.1GB | 7a0e837061805b7aa2649f9ba6652afb2d4591fc | a52c50240726cb3c4219c5c608f9acf3 |
@@ -31,7 +33,7 @@ Photon OS 2.0 Beta is here! Choose the download that’s right for you and click
 We've been busy updating RPMs in our repository for months, now, to address both functional and security issues. However, our binaries have remained fixed since their release back in September 2015. In order to make it faster and easier to get a up-to-date Photon OS system, we've repackaged all of our binaries to include all of these RPM updates. For clarity, we'll call these updated binaries, which are still backed by the 1.0 repos - **1.0, Revision 2**.
 
 Choose the download that’s right for you and click one of the links below.
-## Photon OS 1.0, Revision 2 Binaries ##
+#### Photon OS 1.0, Revision 2 Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
 | [Full ISO](https://bintray.com/vmware/photon/download_file?file_path=photon-1.0-62c543d.iso) | 2.4GB | c4c6cb94c261b162e7dac60fdffa96ddb5836d66| 69500c07d25ce9caa9b211a8b6eefd61|
@@ -44,7 +46,9 @@ There are a few other ways that you could create a Photon OS instance – either
 
 ***Photon OS 1.0, Original Binaries***
 --------------------------------
+
 If you're looking for the original Photon OS, version 1.0 binaries, they can still be found here:
+#### Photon OS 1.0, Original Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
 | [Full ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso) | 2.1GB | ebd4ae77f2671ef098cf1e9f16224a4d4163bad1 | 15aea2cf5535057ecb019f3ee3cc9d34 |
