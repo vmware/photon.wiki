@@ -55,12 +55,13 @@ Contents
 10.1 [[Listing remotes|Photon-RPM-OSTree:-10-Remotes#101-listing-remotes]]  
 10.2 [[Switching repositories|Photon-RPM-OSTree:-10-Remotes#102-switching-repositories]]  
 10.3 [[Adding and removing remotes|Photon-RPM-OSTree:-10-Remotes#103-adding-and-removing-remotes]]
-11. [[Running container applications between bootable images|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images]]
-11.1 [[Downloading a docker container appliance|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#111-downloading-a-docker-container-appliance]]
-11.2 [[Rebooting into an existing image|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#112-rebooting-into-an-existing-image]]
-11.3 [[Reboot into a newly created image|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#113-reboot-into-a-newly-created-image]]
-
-
+11. [[Running container applications between bootable images|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images]]   
+11.1 [[Downloading a docker container appliance|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#111-downloading-a-docker-container-appliance]]   
+11.2 [[Rebooting into an existing image|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#112-rebooting-into-an-existing-image]]   
+11.3 [[Reboot into a newly created image|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#113-reboot-into-a-newly-created-image]]   
+12. [[Install or upgrade to Photon OS 2.0|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0]]   
+12.1 [[Installing an RPM-OSTree server|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0#121-installing-an-rpm-ostree-server]]   
+12.2 [[Installing/upgrading an RPM-OSTree host|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0#122-installingupgrading-an-rpm-ostree-host]]   
 [[Appendix A: Known issues|Photon-RPM-OSTree:-Appendix-A:-Known-issues]]  
 
 ***
