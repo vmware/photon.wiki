@@ -56,12 +56,16 @@ Contents
 10.2 [[Switching repositories|Photon-RPM-OSTree:-10-Remotes#102-switching-repositories]]  
 10.3 [[Adding and removing remotes|Photon-RPM-OSTree:-10-Remotes#103-adding-and-removing-remotes]]
 11. [[Running container applications between bootable images|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images]]
+11.1 [[Downloading a docker container appliance|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#111-downloading-a-docker-container-appliance]]
+11.2 [[Rebooting into an existing image|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#112-rebooting-into-an-existing-image]]
+11.3 [[Reboot into a newly created image|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images#113-reboot-into-a-newly-created-image]]
+
 
 [[Appendix A: Known issues|Photon-RPM-OSTree:-Appendix-A:-Known-issues]]  
 
 ***
 
 About the author  
-[Danut Moraru](mailto:dmoraru@vmware.com) is a Senior QA Engineer in the Photon OS Development team.  
+[Danut Moraru](mailto:dmoraru@vmware.com) is a Senior Software Design Engineer in the Photon OS Development team.  
 
 [[Next page >|Photon-RPM-OSTree:-Preface]]
