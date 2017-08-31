@@ -1,8 +1,9 @@
 Download the Photon OS version that’s right for you. Click one of the links below.
 
-**Download Formats**
+**Selecting a Download Format**
 ----------------
 Photon OS is available in the following pre-packaged, binary formats:
+## Download Formats ##
 | Format | Description |
 | ISO Image | Contains everything needed to install either the minimal or full installation of Photon OS. The bootable ISO has a manual installer or can be used with PXE/kickstart environments for automated installations. |
 | OVA | Pre-installed minimal environment, customized for VMware hypervisor environments. These customizations include a highly sanitized and optimized kernel to give improved boot and runtime performance for containers and Linux applications. Since an OVA is a complete virtual machine definition, we've made available a Photon OS OVA that has virtual hardware version 11; this will allow for compatibility with several versions of VMware platforms or allow for the latest and greatest virtual hardware enhancements. |
