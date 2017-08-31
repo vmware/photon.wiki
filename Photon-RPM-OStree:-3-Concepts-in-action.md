@@ -1,16 +1,16 @@
 
 Now that we have a fresh installed host (either as [[default|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository]] or [[custom|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repository]]), I can explain better the OStree concepts and see them in action.  
-###3.1 Querying the deployed filetrees
+### 3.1 Querying the deployed filetrees
 The first thing to do is to run a command that tells us what is installed on the machine and when. Since it's a fresh install from the CD, there is only one bootable filetree image deployed.
 ``` 
 root@photon-host [ ~ ]# rpm-ostree status
   TIMESTAMP (UTC)       VERSION       ID           OSNAME  REFSPEC               
 * 2016-06-07 14:06:17   1.0_minimal   56ef687f13   photon  photon:photon/1.0/x86_64/minimal
 ```  
-###3.2 Bootable filetree version
+### 3.2 Bootable filetree version
 **1.0_minimal** is not the Linux Photon OS release version, nor daily build, but rather a human readable, self-incrementing version associated with every commit that brings file/package updates. Think of this as version 0. The following versions are going to be 1.0_minimal.1, 1.0_minimal.2, 1.0_minimal.3 and so on.
 
-###3.3 Commit ID
+### 3.3 Commit ID
 The ID listed is actually the first 5 bytes (10 hex digits) of the commit hash. If you want to see the entire 32 bytes hex number, just add the 'pretty' formatting option. The .0 at the end means that this is the default bootable deployment. This will change to 1 when another deployment will take its place as the default.
 ```
 root@photon-host [ ~ ]# rpm-ostree status -p
