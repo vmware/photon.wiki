@@ -501,7 +501,4 @@ Date:  2015-08-20 22:27:43 +0000
 Version: 1.0_minimal
 ```
 
-
-### 5.10 Switching to a different repo 
-
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-4-Querying-for-commit,-file-and-package-metadata]] | [[ Next page >|Photon-RPM-OSTree:-6-Installing-a-server]]
