@@ -245,7 +245,7 @@ root@photon-host [ /usr/share/man/man1 ]# rpm -ql  rpm-ostree
 /usr/share/man/man1/atomic.1.gz
 /usr/share/man/man1/rpm-ostree.1.gz
 ```
-### 4.5 Why am I unable to install, update or delete packages at the host?
+### 4.6 Why am I unable to install, update or delete packages at the host?
 
 All the commands executed so far operated in read-only mode. But what if you want to erase or install a package using our old friend rpm?
 The RPM database is not writable any longer and the file system itself is read-only (except for /var and /etc directories). The idea is that preparing the packages should be done via server tree composition and deployment at host should bring them installed into a new bootable tree that is read-only, recorded into the read-only RPM database. This will insure that all systems deployed are brought into a predictable state and no one could mess with them.
