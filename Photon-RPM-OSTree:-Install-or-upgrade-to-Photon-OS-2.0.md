@@ -12,7 +12,8 @@ Photon 2.0 installer no longer includes an option to deploy a host - either agai
 Fortunately, we can use a Photon 1.0 or Photon 1.0 Revision 2 installer to deploy a fresh Photon OS 2.0 host by going through an extra step.  Also, if you have an already deployed 1.0 host that has content which you want to carry to 2.0, this can be easily done.  
 
 1. To install fresh, deploy a Photon 1.0 Revision 2 host default, as described in [[Chapter 2|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository]]. Of course, if you already have an existing Photon OS 1.0 host that you want to upgrade to 2.0, skip this step.
-2. Edit /ostree/repo/config and substitute the url, providing the IP address for the Photon OS 2.0 RPM-OSTree server installed above. ostree should confirm that is the server IP for the remote.
+2. Edit /ostree/repo/config and substitute the url, providing the IP address for the Photon OS 2.0 RPM-OSTree server installed above. This was explained in [[Chapter 10|Photon-RPM-OSTree:-10-Remotes#102-switching-repositories]].  
+ostree should confirm that is the updated server IP for the "photon" remote.
 ```
 root@ostree-host [ ~ ]# ostree remote show-url photon
 http://10.118.101.180
