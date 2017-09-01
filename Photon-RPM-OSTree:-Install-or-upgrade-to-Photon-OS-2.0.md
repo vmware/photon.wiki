@@ -8,7 +8,9 @@ root [ /srv/rpm-ostree ]# rpm-ostree compose tree --repo=repo photon-base.json
 Now if you point a browser to http://<server_IP_address>, you should see the familiar directory structure of an OSTree repo.
 
 ### 12.2 Installing/upgrading an RPM-OSTree host
-Photon 2.0 installer no longer includes an option to deploy a host, but we can use a Photon 1.0 or Photon 1.0 Revision 2 installer to achieve the same.
+Photon 2.0 installer no longer includes an option to deploy a host - either against a default or a custom server repo, and also there is no official online Photon OS 2.0 OSTree repo published. This is now completely customer driven.  
+Fortunately, we can use a Photon 1.0 or Photon 1.0 Revision 2 installer to deploy a fresh Photon OS 2.0 host by going through an extra step.  Also, if you have an already deployed 1.0 host that has content which you want to carry to 2.0, this can be easily done.  
+
 1. To install fresh, deploy a Photon 1.0 Revision 2 host default, as described in [[Chapter 2|Photon-RPM-OSTree:-2-Installing-a-host-against-default-server-repository]]. Of course, if you already have an existing Photon OS 1.0 host that you want to upgrade to 2.0, skip this step.
 2. Edit /ostree/repo/config and substitute the url, providing the IP address for the Photon OS 2.0 RPM-OSTree server installed above.
 3. Rebase your host to the new 2.0 server and Refspec.
