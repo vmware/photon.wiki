@@ -1,3 +1,5 @@
+The number of packages included in the RPMS repo in Photon OS 2.0 increased significantly, compared to 1.0. To keep the ISO at reasonable size, Photon OS 2.0 no longer includes the compressed ostree.repo file, that helped optimize both the server and host install in 1.0. That decision affected the OSTree features we ship out of the box. Customer could achieve the same results by several additional simple steps, that will be explained in this chapter.
+
 ### 12.1 Installing an RPM-OSTree server
 Photon OS 2.0 installer contains an option to install an OSTree server, just like Photon 1.0 OS does. It will not run, however, the server repo compose as part of installation, as most users will want to start from scratch to create their own image anyway, using different package set and customized settings.
 We still provide a starter photon-base.json updated with a 2.0 Refspec and fire up an Apache web server that will point to an empty site initially. Assuming you customized the configuration photon-base.json to you liking, all you need to do is to run the commands you are already familiar with from [[Chapter 9|Photon-RPM-OSTree:-9-Package-oriented-server-operations]].
