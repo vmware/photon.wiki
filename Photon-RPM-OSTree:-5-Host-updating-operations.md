@@ -68,7 +68,7 @@ ostree/1/1/1
 photon:photon/1.0/x86_64/minimal
 ```
 
-Let's look at the status. The new filetree version .1 has the expected Commit ID and a newer timestamp, that is actually the server date/time when the image has been generated, not the time/date when it was downloaded or installed at the host. The old image has a start next to it, showing that's the image the system is booted currently into. 
+Let's look at the status. The new filetree version .1 has the expected Commit ID and a newer timestamp, that is actually the server date/time when the image has been generated, not the time/date when it was downloaded or installed at the host. The old image has a star next to it, showing that's the image the system is booted currently into. 
 ```
 root@photon-host [ ~ ]# rpm-ostree status
   TIMESTAMP (UTC)        VERSION          ID            OSNAME    REFSPEC                              
