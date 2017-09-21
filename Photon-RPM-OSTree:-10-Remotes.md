@@ -39,16 +39,15 @@ A better solution would be to add a new remote that will identify where the comm
 
 ### 10.3 Adding and removing remotes
 
-A cleaner way to switch repositories is to add remotes that point to different servers. Let's add another server that we will refer to as photon2, along with the branches that it provides. The 'minimal' branch ref suggests this may be a Photon OS 2.0 rpm-ostree server. 
+A cleaner way to switch repositories is to add remotes that point to different servers. Let's add another server that we will refer to as photon2, along with (optional) the branches that it provides. The 'minimal' and 'full' branch ref names containing '2.0' suggest this may be a Photon OS 2.0 rpm-ostree server. 
 ```
-root@photon-host-cus [ ~ ]# ostree remote add --repo=/ostree/repo -v --no-gpg-verify photon2 http://10.118.101.86 photon/2.0/x86_64/minimal  photon/2.0/x86_64/full
+root@photon-host-cus [ ~ ]# ostree remote add --repo=/ostree/repo -v --no-gpg-verify photon2 http://10.118.101.86 photon/2.0/x86_64/minimal photon/2.0/x86_64/full
 root@photon-host-cus [ ~ ]# ostree remote list
 photon
 photon2
 root@photon-host-cus [ ~ ]# ostree remote show-url photon2
 http://10.118.101.86
 ```
-By default, packages will be verified for GPG signature, to make sure they are genuine and come from the trusted publisher. In this case, packages are signed by VMware, if they are downloaded from the official VMware site, either from RPMS repository, or included in the ISO file. If packages are built locally and not signed, add the option to disable gpg verification, otherwise future host update operations will fail the gpg check and abort.
 Where is this information stored? There is an extra config file created per each remote:
 ```
 root@photon-host-cus [ ~ ]# cat /etc/ostree/remotes.d/photon2.conf 
@@ -59,10 +58,11 @@ gpg-verify=false
 ```
 Obviously, remotes could also be deleted
 ```
-root@photon-host-cus [ ~ ]# ostree remote delete photon3
+root@photon-host-cus [ ~ ]# ostree remote delete photon2
 root@photon-host-cus [ ~ ]# ostree remote list
 photon
 ```
+You may wonder what is the purpose of --no-gpg-verify option. This will skip the signing verification for the updates that come from server, resulted from tree composed locally at the server and not signed. Without this, host updating will fail. There is a whole chapter about signing, importing keys and so on that I will not get into, but the idea is that signing adds an extra layer of security, by validating that everything you download comes from the trusted publisher. We've seen this with the artifacts downloaded from VMware official site. All OVAs and packages, either from the online RPMS repositories or included in the ISO file - are signed by VMware. We've seen a similar setting gpgcheck=1 in the repo configuration file that tdnf will use to validate or not the signature.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-9-Package-oriented-server-operations]] | [[Next page >|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images]]
   
