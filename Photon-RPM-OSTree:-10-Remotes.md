@@ -39,5 +39,30 @@ A better solution would be to add a new remote that will identify where the comm
 
 ### 10.3 Adding and removing remotes
 
+A cleaner way to switch repositories is to add remotes that point to different servers. Let's add another server that we will refer to as photon2, along with the branches that it provides. The 'minimal' branch ref suggests this may be a Photon OS 2.0 rpm-ostree server. 
+```
+root@photon-host-cus [ ~ ]# ostree remote add --repo=/ostree/repo -v --no-gpg-verify photon2 http://10.118.101.86 photon/2.0/x86_64/minimal  photon/2.0/x86_64/full
+root@photon-host-cus [ ~ ]# ostree remote list
+photon
+photon2
+root@photon-host-cus [ ~ ]# ostree remote show-url photon2
+http://10.118.101.86
+```
+By default, packages will be verified for GPG signature, to make sure they are genuine and come from the trusted publisher. In this case, packages are signed by VMware, if they are downloaded from the official VMware site, either from RPMS repository, or included in the ISO file. If packages are built locally and not signed, add the option to disable gpg verification, otherwise future host update operations will fail the gpg check and abort.
+Where is this information stored? There is an extra config file created per each remote:
+```
+root@photon-host-cus [ ~ ]# cat /etc/ostree/remotes.d/photon2.conf 
+[remote "photon2"]
+url=http://10.118.101.86
+branches=photon/2.0/x86_64/minimal;photon/2.0/x86_64/full;
+gpg-verify=false
+```
+Obviously, remotes could also be deleted
+```
+root@photon-host-cus [ ~ ]# ostree remote delete photon3
+root@photon-host-cus [ ~ ]# ostree remote list
+photon
+```
+
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-9-Package-oriented-server-operations]] | [[Next page >|Photon-RPM-OSTree:-11-Running-container-applications-between-bootable-images]]
   
