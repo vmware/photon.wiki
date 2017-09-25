@@ -6,9 +6,12 @@ When would you want to do that? When you want for all your hosts to get an appli
 If you want to start fresh with your own branch and/or versioning scheme, you can delete the OSTree repo created during the Photon 1.0 RPM-OSTree server install and re-create it empty. For Photon OS 2.0 RPM-OSTree, this is a required step, as the installer will not create an OSTree repo for you, as you can see in 12.1.  
 ```
 root [ /srv/rpm-ostree ]# rm -rf repo
+
 root [ /srv/rpm-ostree ]# ostree --repo=repo init --mode=archive-z2
+
 root [ /srv/rpm-ostree ]# ls repo                                  
 config  objects  refs  state  tmp  uncompressed-objects-cache
+
 root [ /srv/rpm-ostree ]# cat repo/config
 [core]
 repo_version=1
@@ -16,10 +19,13 @@ mode=archive-z2
 ```
 
 ### 8.2 Checking out a filetree
- 
+[content to be added]
+
 ### 8.3 Committing changes to a filetree
+[content to be added]
 
 ### 8.4 Downloading the changes at the host
+[content to be added]
 
 ### 8.5 Creating summary metadata
 A newer ostree feature, available in Photon OS 2.0 and higher, allows the OSTree server admin to create server summary metadata, that includes among other things the list of available branches and the list of static deltas, so they could be discovered by hosts. To create a summary, run this command after you committed for your branches:
