@@ -314,19 +314,9 @@ Added:
  libssh2-1.8.0-1.ph1.x86_64
 ``` 
 
+### 9.7 Composing for a different branch
+RPM-OSTree makes it very easy to create and update new branches, by composing using json config files that include the Refspec as the new branch name, the list of packages and the other settings we are now familiar with.  Photon OS 2.0 RPM-OSTRee Server installer adds two extra files photon-minimal.json and photon-full.json in addition to photon-base.json, that correspond almost identically to the minimal and full profiles installed via tdnf. It also makes 'photon-base' a smaller set of starter branch.  
+Of course, you can create your own config files for your branches with desired lists of packages. You may compose on top of the existing tree, or you can [[start fresh your own OSTRee repo|Photon-RPM-OSTree:-8-File-oriented-server-operations#81-starting-a-fresh-ostree-repo]], using your own customized versioning.
 
-### 9.7 Starting a fresh OSTree repo  
-If you make a package change and re-compose the tree, the new commit will add on top of the existing tree, in other words it's going to inherit from the official 1.0 release. There's nothing wrong with that.  
-But it you want to start fresh with your own branch and/or versioning scheme, you can delete the OSTree repo created during the server install and re-create it empty.
-```
-root [ /srv/rpm-ostree ]# rm -rf repo
-root [ /srv/rpm-ostree ]# ostree --repo=repo init --mode=archive-z2
-root [ /srv/rpm-ostree ]# ls repo                                  
-config  objects  refs  state  tmp  uncompressed-objects-cache
-root [ /srv/rpm-ostree ]# cat repo/config
-[core]
-repo_version=1
-mode=archive-z2
-```
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-8-File-oriented-server-operations]]  | [[Next page >|Photon RPM-OSTree:-10-Remotes]]
