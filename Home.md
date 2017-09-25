@@ -24,5 +24,5 @@ Photon OS 2.0 introduces new security and OS management capabilities, along with
     * [Install and Configure Marathon for Mesos Cluster on Photon OS](https://github.com/vmware/photon/wiki/Install-and-Configure-Marathon-for-Mesos-Cluster-on-PhotonOS)
     * [Install and Configure DCOS CLI for Mesos](https://github.com/vmware/photon/wiki/Install-and-Configure-DCOS-CLI-for-Mesos)
     * [Install and Configure Mesos DNS on a Mesos Cluster](https://github.com/vmware/photon/wiki/Install-and-Configure-Mesos-DNS-on-a-Mesos-Cluster)
-
+ 
 4. [Photon OS Administration Guide](https://github.com/vmware/photon/blob/master/docs/photon-admin-guide.md)
