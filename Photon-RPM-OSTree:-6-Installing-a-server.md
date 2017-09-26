@@ -7,22 +7,23 @@ The first step is to download the ISO for the desired release, if you have not d
 
 Installation steps are the same to all Photon OS versions, except that under the hood:
 * Photon 1.0 sets up a 'minimal' sample file tree, so it's ready to accept host requests right away.
-* Photon 2.0 does not set up a file tree, there are several steps needed post-install to have a completely functional server that host can deploy from; they will be explained later.  
+* Photon 2.0 does not set up a file tree, so there are several steps needed post-install to have a completely functional server that host can deploy from; they will be explained later in Chapter 8 and 9.  
 
 ### 6.1 Manual install of a server
 Create a new VM in Fusion, Workstation or ESXi box, and go through the [[steps common to all installation profiles|Running-Project-Photon-on-Fusion]], then select the "Photon OSTree Server" option.
 
 ![PhotonChooseServer](https://cloud.githubusercontent.com/assets/13158414/14802949/1c5f92b8-0b0a-11e6-8d69-96e62218dfcb.png)
 
-Continue with setting up a host name (like photon-srv) and a root password and that's all you need. Installation took about 40 seconds for Fusion running on my Mac with SSD, but it should take longer time for spin hard drives. 
+Continue with setting up a host name (like photon-srv) and a root password and that's all you need. Installation took about 40 seconds for Fusion running on my Mac with SSD, but it should take longer time for spin hard drives.  
+
+For Photon 1.0, once the server boots, the RPM-OSTree repository is ready to accept pull request from hosts, because setting up a 'minimal' tree is part of installation. This ostree 'minimal' configuration is almost identical, as far as packages list, to the Minimal installation profile selected from installer menu. 
 
 ![PhotonServerLogin](https://cloud.githubusercontent.com/assets/13158414/14802957/2f5ed7e8-0b0a-11e6-960d-04c6202b0c4e.png)
 
-For Photon 1.0, once the server boots, the RPM-OSTree repository is ready to accept pull request from hosts, because setting up a 'minimal' tree is part of installation. This ostree 'minimal' configuration is almost identical, as far as packages list, to the Minimal installation profile selected from installer menu.  
- 
-Also part of installation, an Apache web server is configured to expose the server's OSTree repo to http clients. If you want to also serve https, you need to take additional steps - install certificates specific to your organization, that I won't cover here.  
 
-You may now login to get the machine's IP address, as you will need to pass it to the Photon RPM-OSTree hosts that want to connect to this server. 
+In order for hosts (clients) to access server's OSTree repo via http, an Apache web server is configured as part of installation. If you want to also serve https, you need to take additional steps - open port 443, install certificates specific to your organization, that I won't cover here.  
+
+You may now login to get the machine's IP address, as you will need to pass it to the Photon RPM-OSTree hosts that want to connect to this server.  
 You may ask your network administrator for a static IP, registered to your company's DNS, so your users who install Photon RPM-OSTree hosts will enter a pretty name like http://photon-srv.yourcompany.com, rather than remember a numeric IP address.
 
 Having the server configured, you may advance to next chapter to [[install your own host from this server's repository|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repository]]. That's a way to verify right away that all components (server, network) are running correctly and test the 'minimal' server filetree image by downloading and installing it at the host.
