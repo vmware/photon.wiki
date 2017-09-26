@@ -1,4 +1,12 @@
-This is the server that is going to be used by a system administrator or a package installer developer to compose filesystem trees. Assuming you've already downloaded the [[Photon 1.0 ISO File|https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso]], created a new VM in Fusion, Workstation or ESXi box, and went through the [[steps common to all installation profiles|Running-Project-Photon-on-Fusion]], select the "Photon OSTree Server" option.
+This is the server that is going to be used by a system administrator or a package installer developer to compose filesystem trees. The first step is to download the ISO for the desired release, if you have not done that already:
+[[Photon 1.0 GA ISO file|https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso]]  
+[[Photon 1.0 Rev2 ISO file|https://bintray.com/artifact/download/vmware/photon/photon-1.0-62c543d.iso]]  
+[[Photon OS 2.0 Beta ISO file|https://bintray.com/artifact/download/vmware/photon/photon-2.0-8553d58.iso]]  
+
+Installation steps are the same to all Photon OS versions, except that for Photon 2.0, there are several steps needed post-install; they will be explained later.  
+
+### 6.1 Manual install of a server
+Create a new VM in Fusion, Workstation or ESXi box, and go through the [[steps common to all installation profiles|Running-Project-Photon-on-Fusion]], then select the "Photon OSTree Server" option.
 
 ![PhotonChooseServer](https://cloud.githubusercontent.com/assets/13158414/14802949/1c5f92b8-0b0a-11e6-8d69-96e62218dfcb.png)
 
@@ -6,13 +14,20 @@ Continue with setting up a host name (like photon-srv) and a root password and t
 
 ![PhotonServerLogin](https://cloud.githubusercontent.com/assets/13158414/14802957/2f5ed7e8-0b0a-11e6-960d-04c6202b0c4e.png)
 
-Once the server boots, the RPM-OSTree repository is ready to accept pull request from hosts. 
-The Apache web server is configured to only serve http requests. If you want to also serve https, you need to take additional steps - install certificates specific to your organization.  
+For Photon 1.0, once the server boots, the RPM-OSTree repository is ready to accept pull request from hosts, because setting up a 'minimal' tree is part of installation. This ostree 'minimal' configuration is almost identical, as far as packages list, to the Minimal installation profile selected from installer menu.  
+ 
+Also part of installation, an Apache web server is configured to expose the server's OSTree repo to http clients. If you want to also serve https, you need to take additional steps - install certificates specific to your organization, that I won't cover here.  
 
-You may now login and get the machine's IP address, as you will need to pass it to the Photon RPM-OSTree hosts that want to connect to this server.
-You may also ask your network administrator for a static IP, registered to your company's DNS, so your users who install Photon RPM-OSTree hosts will enter a pretty name like http://photon-srv.yourcompany.com, rather than remember a numeric IP address.
+You may now login and get the machine's IP address, as you will need to pass it to the Photon RPM-OSTree hosts that want to connect to this server, that will be covered in the next chapter.  
+You may ask your network administrator for a static IP, registered to your company's DNS, so your users who install Photon RPM-OSTree hosts will enter a pretty name like http://photon-srv.yourcompany.com, rather than remember a numeric IP address.
 
-You are ready now to customize the filetree image to be downloaded by hosts, and that's what we are about to learn in [[Chapter 8: File oriented server operations|Photon-RPM-OStree:-8-File-oriented-server-operations]] and in [[Chapter 9: Package oriented server operations|Photon-RPM-OSTree:-9-Package-oriented-server-operations]].  
-But before that, let's go to next page to [[install your own host connected to this server|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repository]], so we have a way to verify right away that all components (server, network) are running correctly and we can test the new server filetree images by downloading and installing them at the host.
+If you've installed Photon 1.0 OSTree server that comes with a pre-installed 'minimal' tree, you may advance go to next page to [[install your own host from this server's repository|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repository]]. That's a way to verify right away that all components (server, network) are running correctly and test the 'minimal' server filetree image by downloading and installing it at the host.
+
+If you've installed Photon 2.0 OSTree server, skip to [[Chapter 8: File oriented server operations|Photon-RPM-OStree:-8-File-oriented-server-operations]] and [[Chapter 9: Package oriented server operations|Photon-RPM-OSTree:-9-Package-oriented-server-operations]] to learn how to initialize and create your own customized file tree, then come back to Chapter 7 for installing a host from it.  
+
+### 6.2 Automated install of a server via kickstart
+All Photon OS versions support automated install that will not interact with the user, in other words installer will display its progress, but will not prompt for any keys to be clicked, and will boot at the end of installation.  
+
+If not familiar with the way kickstart works, visit [[Kickstart Support in Photon OS|https://github.com/vmware/photon/blob/master/docs/kickstart.md]]. The kickstart json config for OSTree is similar to minimal or full, except for ```"type": "ostree_server"``` setting.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-5-Host-updating-operations]] | [[Next page >|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repository]]
