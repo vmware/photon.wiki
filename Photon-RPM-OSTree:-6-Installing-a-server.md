@@ -1,9 +1,13 @@
-This is the server that is going to be used by a system administrator or a package installer developer to compose filesystem trees. The first step is to download the ISO for the desired release, if you have not done that already:  
+This is the server that is going to be used by a system administrator or a package installer developer to compose filesystem trees and make them available to hosts (or clients) to pull (download) and deploy.  
+
+The first step is to download the ISO for the desired release, if you have not done that already:  
 [[Photon 1.0 GA ISO file|https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso]]  
 [[Photon 1.0 Rev2 ISO file|https://bintray.com/artifact/download/vmware/photon/photon-1.0-62c543d.iso]]  
-[[Photon OS 2.0 Beta ISO file|https://bintray.com/artifact/download/vmware/photon/photon-2.0-8553d58.iso]]  
+[[Photon OS 2.0 Beta ISO file|https://bintray.com/vmware/photon/download_file?file_path=2.0%2FBeta%2Fiso%2Fphoton-2.0-8553d58.iso]]  
 
-Installation steps are the same to all Photon OS versions, except that for Photon 2.0, there are several steps needed post-install; they will be explained later.  
+Installation steps are the same to all Photon OS versions, except that under the hood:
+* Photon 1.0 sets up a 'minimal' sample file tree, so it's ready to accept host requests right away.
+* Photon 2.0 does not set up a file tree, there are several steps needed post-install to have a completely functional server that host can deploy from; they will be explained later.  
 
 ### 6.1 Manual install of a server
 Create a new VM in Fusion, Workstation or ESXi box, and go through the [[steps common to all installation profiles|Running-Project-Photon-on-Fusion]], then select the "Photon OSTree Server" option.
@@ -28,6 +32,9 @@ If you've installed Photon 2.0 OSTree server, the server did not setup a tree as
 ### 6.2 Automated install of a server via kickstart
 All Photon OS versions support automated install that will not interact with the user, in other words installer will display its progress, but will not prompt for any keys to be clicked, and will boot at the end of installation. This will create an identical server as installing via UI.
 
-If not familiar with the way kickstart works, visit [[Kickstart Support in Photon OS|https://github.com/vmware/photon/blob/master/docs/kickstart.md]]. The kickstart json config for OSTree is similar to minimal or full, except for ```"type": "ostree_server"``` setting.
+If not familiar with the way kickstart works, visit [[Kickstart Support in Photon OS|https://github.com/vmware/photon/blob/master/docs/kickstart.md]]. The kickstart json config for OSTree is similar to minimal or full, except for this setting:  
+```
+"type": "ostree_server"
+``` setting.
 
 [[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-5-Host-updating-operations]] | [[Next page >|Photon-RPM-OSTree:-7-Installing-a-host-against-a-custom-server-repository]]
