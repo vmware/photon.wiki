@@ -1,6 +1,3 @@
-### Photon 2.0 Beta: Error installing OSTree host.
-This has been fixed in future release, will be for sure in 2.0 GA.
-
 ### Photon 1.0 GA: systemd-networkd and systemd-resolved not starting in the updated image, on reboot
 This issue has been fixed in 1.0 Revision 2 and above.
 If you compose a custom image at the server, download at the RPM-OSTree host the updated image and reboot, systemd-networkd may report an access denied error, in which case your network interface is not properly configured, and ifconfig will not list an external IP address. This is a bug that was discovered very late and we didn't have time to address it for Photon 1.0. The easy workaround is to temporary relax the server permissions before  composing the tree (image) and revert back to the secure umask after that. Here are the steps to recover, that work even after you've already composed a "bad" image and some hosts have downloaded and booted into it:  
@@ -51,4 +48,4 @@ That's easy to overcome - just add the wanted package names in the photon-base.j
 The packages in photon-base.json don't have their manual pages installed. This is for the same reason - keep the cdrom included ostree repo size small. If the manual pages are desired, just change to true the **documentation** setting in photon-base.json and re-compose.
 
 
-[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Install-or-upgrade-to-Photon-OS-2.0]]
+[[Back to main page|Photon-RPM-OSTree:-a-simple-guide]] | [[Previous page|Photon-RPM-OSTree:-Install-or-rebase-to-Photon-OS-2.0]]
