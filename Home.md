@@ -4,7 +4,7 @@
 This wiki serves as an unofficial supplement to the documentation that is published in the project .md files. 
 
 
-### Photon OS 2.0 BETA Available!
+### Photon OS 2.0 RC Available!
 
 Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for cloud-native applications and VMware appliances. To download the beta files, go to [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
