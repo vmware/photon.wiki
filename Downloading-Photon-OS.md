@@ -41,6 +41,16 @@ Photon OS 2.0 Beta is here! Choose the download that’s right for you and click
 **Downloading Photon OS 1.0**
 -------------------------
 
+
+***Photon OS 1.0 AMI ID***
+-------------------------
+| Region | AMI ID|
+| --- | --- |
+| N Virginia | ami-18758762 |  
+| Ohio | ami-96200df3 | 
+| N.California | ami-37360657 |
+| Oregon | ami-66b74f1e |
+
 ***Photon OS 1.0, Revision 2 Binaries (Update: January 19th, 2017)***
 -------------------------------------------------------------
 We've been busy updating RPMs in our repository for months, now, to address both functional and security issues. However, our binaries have remained fixed since their release back in September 2015. In order to make it faster and easier to get a up-to-date Photon OS system, we've repackaged all of our binaries to include all of these RPM updates. For clarity, we'll call these updated binaries, which are still backed by the 1.0 repos - **1.0, Revision 2**.
