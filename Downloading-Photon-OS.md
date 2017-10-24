@@ -38,8 +38,18 @@ Photon OS 2.0 Beta is here! Choose the download that’s right for you and click
 | [Google GCE](https://bintray.com/vmware/photon/download_file?file_path=2.0%2FBeta%2Fgce%2Fphoton-gce-2.0-8553d58.tar.gz) | 705MB | c042d46971fa3b642e599b7761c18f4005fc70a7 | 03b873bbd2f0dd1401a334681c59bbf6 |
 | [Azure VHD](https://bintray.com/vmware/photon/download_file?file_path=2.0%2FBeta%2Fazure%2Fphoton-azure-2.0-8553d58.vhd) | 17GB | 20cfc506a2425510e68a9d12ea48218676008ffe | 6a531eab9e1f8cba89b1f150d344ecab |
 
-**Downloading Photon OS 1.0**
+**Downloading Photon OS 1.0 (Update: September 28th, 2017)**
 -------------------------
+
+
+***Photon OS 1.0 AMI ID***
+-------------------------
+| Region | AMI ID|
+| --- | --- |
+| N Virginia | ami-18758762 |
+| Ohio | ami-96200df3 |
+| N.California | ami-37360657 |
+| Oregon | ami-66b74f1e |
 
 ***Photon OS 1.0, Revision 2 Binaries (Update: January 19th, 2017)***
 -------------------------------------------------------------
