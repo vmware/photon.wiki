@@ -1,5 +1,5 @@
 -   [Home](/vmware/photon/wiki)
--   [Download Photon OS 1.0](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)
+-   [Download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)
 -   [FAQ](https://github.com/vmware/photon/wiki/Frequently-Asked-Questions)
 -   Getting Started Guides
     -   [Quick Start](https://github.com/vmware/photon/blob/master/docs/photon-admin-guide.md#quick-start)
