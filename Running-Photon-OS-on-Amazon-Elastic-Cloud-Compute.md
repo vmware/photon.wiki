@@ -1,24 +1,25 @@
-Photon OS can serve as a runtime environment for Linux containers on Amazon Elastic Cloud Compute (EC2). After you install the cloud-ready version of Photon OS as an instance of a virtual machine in EC2, Docker can run a containerized application on Photon OS in the Amazon cloud.
-
-This articles demonstrates how to get Photon OS up and running on EC2, customize Photon with cloud-init, connect to it with SSH, and  run a containerized application. 
+This guide describes how to get Photon OS up and running on Amazon Web Services Elastic Cloud Compute (EC2), customize Photon with cloud-init, connect to it with SSH, and run a containerized application.
+ 
+## About Photon OS?
+Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see [https://vmware.github.io/photon/](#https://vmware.github.io/photon/).
 
 ## Prerequisites
 
-Working with EC2 requires an Amazon account for AWS with valid payment information. Keep in mind that if you try the examples in this document, you will be charged by Amazon. See [Setting Up with Amazon EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html).
+Using Photon OS within AWS EC2 requires the following resources:
 
-The following examples also assume that you have installed and configured the Amazon AWS CLI and the EC2 CLI and AMI tools, including `ec2-ami-tools`. Yes, there's at least three of them; sorry, Amazon's requirement. See [Installing the AWS Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/installing.html), [Setting Up the Amazon EC2 Command Line Interface Tools on Linux](http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/set-up-ec2-cli-linux.html), and [Configuring AWS Command-Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html). Also see [Setting Up the AMI Tools](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-up-ami-tools.html).
+- **AWS account**. Working with EC2 requires an Amazon account for AWS with valid payment information. Keep in mind that, if you try the examples in this document, you will be charged by Amazon. See [Setting Up with Amazon EC2](#http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html).
+- **Amazon tools**. The following examples also assume that you have installed and configured the Amazon AWS CLI and the EC2 CLI and AMI tools, including ec2-ami-tools.
 
-This article uses an Ubuntu 14.04 workstation to generate the keys and certificates that AWS requires. 
+See [Installing the AWS Command Line Interface](#http://docs.aws.amazon.com/cli/latest/userguide/installing.html), [Setting Up the Amazon EC2 Command Line Interface Tools on Linux](#http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/set-up-ec2-cli-linux.html), and [Configuring AWS Command-Line Interface](#http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html). Also see [Setting Up the AMI Tools](#http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-up-ami-tools.html).
+This article uses an Ubuntu 14.04 workstation to generate the keys and certificates that AWS requires.
 
 ## Downloading the Photon OS Image for Amazon
 
 VMware packages Photon OS as a cloud-ready Amazon machine image (AMI) that you can download for free from [Bintray](https://bintray.com/vmware/photon).
 
-Download the Photon OS AMI now and save it on your workstation. 
+Download the Photon OS AMI now and save it on your workstation. For instructions, see [Downloading Photon OS](#https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 
-The AMI version of Photon is a virtual appliance with the information and packages that Amazon needs to launch an instance of Photon in the cloud. To build the AMI version, VMware starts with the minimal version of Photon OS and adds the sudo and tar packages to it. 
-
-This article shows you how to upload the Photon OS AMI to EC2, uncompress it, and register it so that you can launch as many new instances as you want. 
+**Note**: The AMI version of Photon is a virtual appliance with the information and packages that Amazon needs to launch an instance of Photon in the cloud. To build the AMI version, VMware starts with the minimal version of Photon OS and adds the sudo and tar packages to it. 
 
 ## Getting Photon OS Up and Running on EC2
 
@@ -26,7 +27,7 @@ To run Photon OS on EC2, you must use cloud-init with an EC2 data source. The cl
 
 The examples in this article show how to generate SSH and RSA keys for your Photon instance, upload the Photon OS `.ami` image to the Amazon cloud, and configure it with cloud-init. In many of the examples, you must replace information with your own paths, account details, or other information from Amazon. 
 
-### Creating a Key Pair
+### Step 1: Create a Key Pair
 
 The first step is to generate SSH keys on, for instance, an Ubuntu workstation: 
 
@@ -44,9 +45,9 @@ Change the mode bits on your private key pair file so that only you can view it:
 
 To import your public key pair file (but not your private key pair file), connect to the EC2 console at https://console.aws.amazon.com/ec2/ and select the region for the key pair. A key pair works in only one region, and the instance of Photon that will be uploaded later must be in the same region as the key pair. Select `key pairs` under `Network & Security`, and then import the public key pair file that you generated earlier. 
 
-For more information, see [Importing Your Own Key Pair to Amazon EC2](See http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#how-to-generate-your-own-key-and-import-it-to-aws).
+For more information, see [Importing Your Own Key Pair to Amazon EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#how-to-generate-your-own-key-and-import-it-to-aws).
 
-### Generating a Certificate
+### Step 2: Generate a Certificate
 
 When you bundle up an image for EC2, Amazon requires an RSA user signing certificate. You create the certificate by using openssl to first generate a private RSA key and then to generate the RSA certificate that references the private RSA key. Amazon uses the pairing of the private key and the user signing certificate for  handshake verification. 
 
@@ -60,13 +61,13 @@ Second, run the following command to generate the certificate. The command promp
 
 	openssl req -new -x509 -nodes -sha256 -days 365 -key myprivatersakey.pem -outform PEM -out certificate.pem
 
-For more information, see the Create a Private Key and the Create the User Signing Certificate sections of [Setting Up the AMI Tools]( http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-up-ami-tools.html#ami-upload-bundle).
+For more information, see the Create a Private Key and the Create the User Signing Certificate sections of [Setting Up the AMI Tools](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-up-ami-tools.html#ami-upload-bundle).
 
 Third, upload to AWS the certificate value from the `certificate.pem` file that you created in the previous command. Go to the Identity and Access Management console at https://console.aws.amazon.com/iam/, navigate to the name of your user, open the `Security Credentials` section, click `Manage Signing Certificates`, and then click `Upload Signing Certificate`. Open `certificate.pem` in a text editor, copy and paste the contents of the file into the `Certificate Body` field, and then click `Upload Signing Certificate`.
 
-For more information, see the Upload the User Signing Certificate section of [Setting Up the AMI Tools]( http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-up-ami-tools.html#ami-upload-bundle).
+For more information, see the Upload the User Signing Certificate section of [Setting Up the AMI Tools](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-up-ami-tools.html#ami-upload-bundle).
 
-### Creating a Security Group
+### Step 3: Create a Security Group
 
 The next prerequisite is to create a security group and set it to allow SSH, HTTP, and HTTPS connections over ports 22, 80, and 443, respectively. Connect to the EC2 command-line interface and run the following commands: 
 
@@ -90,14 +91,14 @@ Check your work:
 
 	aws ec2 describe-security-groups --group-names photon-sg
 
-### Extracting the Tarball 
+### Step 4: Extract the Tarball 
 
 Next, make a directory to store the image, and then extract the Photon OS image from its archive by running the following `tar` command. (You might have to change the file name to match the version you have.)    
 
 	mkdir bundled
 	tar -zxvf ./photon-ami.tar.gz
 
-### Bundling the Image
+### Step 5: Bundle the Image
 
 The next step is to run the `ec2-bundle-image` command to create an instance store-backed Linux AMI from the Photon OS image that you extracted in the previous step. The result of the `ec2-bundle-image` command is a manifest that describes the machine in an XML file. 
 
@@ -107,7 +108,7 @@ You must replace the values of the certificate path, the private key, and the us
 
 	$ ec2-bundle-image --cert certificate.pem --privatekey myprivatersakey.pem --user <EC2 account id>  --arch x86_64 --image photon-ami.raw --destination ./bundled/
 
-### Putting the Bundle in a Bucket
+### Step 6: Put the Bundle in a Bucket
 
 Next, make an S3 bucket, replacing `<bucket-name>` with the name that you want. The command creates the bucket in the region specified in your Amazon configuration file, which should be the same region in which you are using your key pair file: 
 
@@ -119,13 +120,15 @@ The command also includes the name of the Amazon S3 bucket in which the bundle i
 
 	$ ec2-upload-bundle --manifest ./bundled/photon-ami.manifest.xml --bucket <bucket-name> --access-key <Account Access Key> --secret-key <Account Secret key>
 
-### Registering the Image
+### Step 7: Register the Image
 
 The final step in creating an AMI before you can launch it is to register it. The following command includes a name for the AMI, its architecture, and its virtualization type. The virtualization type for Photon OS is `hvm`.
 
 	$ ec2-register <bucket-name>/photon-ami.manifest.xml --name photon-ami --architecture x86_64 --virtualization-type hvm
 
-### Running an Instance of the Image with Clout-Init
+Once registered, you can launch as many new instances as you want.
+
+### Step 8: Run an Instance of the Image with Cloud-Init
 
 Now things get a little tricky. In the following command, the `user-data-file` option instructs cloud-init to import the cloud-config data in `user-data.txt`.  
 
@@ -158,7 +161,7 @@ Here are the contents of the `user-data.txt` file that cloud-init applies to the
 	packages:
 	- vim
 
-### Getting the IP Address of Your Image
+### Step 9: Get the IP Address of Your Image
 
 Now run the following command to check on the state of the instance that you launched: 
 
@@ -172,11 +175,11 @@ If need be, check the cloud-init output log file on EC2 at `/var/log/cloud-init-
 
 For more information on using cloud-init user data on EC2, see [Running Commands on Your Linux Instance at Launch](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html).
 
-## Running a Containerized Web Server
+## Deploy a Containerized Application in Photon OS
 
 This section shows you how to connect to the Photon instance by using SSH and to launch a web server by running it in Docker.
 
-### Connecting with SSH
+### Step 1: Connect with SSH
 
 Connect to the instance over SSH by specifying the private key (.pem) file and the user name for the Photon machine, which is `root`:
 
@@ -184,11 +187,15 @@ Connect to the instance over SSH by specifying the private key (.pem) file and t
 
 For complete instructions, see [Connecting to Your Linux Instance Using SSH](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html). 
 
-### Running Docker
+### Step 2: Run Docker
 
 On the minimal version of Photon OS, the docker engine is enabled and running by default, which you can see by running the following command: 
 
 	systemctl status docker
+
+### Step 3: Start the Web Server
+
+**Note**: Please make sure that the proper security policies have been enabled on the Amazon AWS side to enable traffic to port 80 on the VM. 
 
 Since Docker is running, you can run an application in a container--for example, the Nginx Web Server. This example uses the popular open source web server Nginx. The Nginx application has a customized VMware package that the Docker engine can download directly from the Docker Hub.
 
@@ -197,6 +204,8 @@ To pull Nginx from its Docker Hub and start it, run the following command:
 	docker run -p 80:80 vmwarecna/nginx
 
 The Nginx web server should be bound to the public DNS value for  the instance of Photon OS--that is, the same address with which you connected over SSH. 
+
+### Step 4: Test the Web Server
 
 On your local workstation, open a web browser and go to the the public address of the Photon OS instance running Docker. The following screen should appear, showing that the web server is active:
 
@@ -246,11 +255,6 @@ First, get the ID of the AMI so you can terminate it:
 Finally, terminate the Photon OS instance by running the following command, replacing the placeholder with the ID that the `ec2-describe-images` command returned. If you ran a second instance of Photon OS with the cloud-init file that runs docker, terminate that instance, too. 
 
 	$ ec2-terminate-instances <instance-id>
-
-**Using Cloud-Init with Google Compute Engine**
-
-VMware also makes a version of Photon OS that is ready for Google's cloud computing platform. For an example of how to use cloud-init with Google Compute Engine, see the [Photon OS Administration Guide](https://github.com/vmware/photon/blob/master/docs/photon-admin-guide.md).
-
 
 
 
