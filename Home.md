@@ -6,7 +6,7 @@ This wiki serves as an unofficial supplement to the documentation that is publis
 
 ### Photon OS 2.0 GA Available!
 
-Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for cloud-native applications and VMware appliances. To download the distribution images, go to [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS). To learn more, see [What is New in Photon OS 2.0](#what-is-new-in-photon-os-2.0).
+Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for cloud-native applications and VMware appliances. To download the distribution images, go to [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS). To learn more, see [What is New in Photon OS 2.0](#https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-2.0).
 
 # Table of Contents
 
