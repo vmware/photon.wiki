@@ -1,40 +1,40 @@
 * [What is Photon OS?](#q-what-is-photon-os)
-* [How do I get started with Photon OS?](#q.-how-do-i-get-started-with-photon-os?)
+* [How do I get started with Photon OS?](#q-how-do-i-get-started-with-photon-os?)
 * [What kind of support comes with Photon OS?](#q-what-kind-of-support-comes-with-photon-os)
 * [How can I contribute to Photon OS?](#q-how-can-i-contribute-to-photon-os)
 * [How is Photon OS patched?](#q-how-is-Photon-OS-patched?)
 * [How does Photon OS relate to Project Lightwave?](#q-how-does-photon-os-relate-to-project-lightwave)
 * [Will VMware continue to support other container host runtime offerings on vSphere?](#q-will-vmware-continue-to-support-other-container-host-runtime-offerings-on-vsphere)
 * [How to report a security vulnerability in Photon OS?](#q-how-to-report-a-security-vulnerability-in-photon-os)
-* [What are the Docker improvements in Photon OS 2.0?](#q-what-are-the-docker-improvements-in-Photon-OS-2.0?)
+* [What are the Docker improvements in Photon OS 2.0?](#q-what-are-the-docker-improvements-in-Photon-OS-2.0)
 * [Why is VMware creating Photon OS?](#q-why-is-vmware-creating-photon-os)
 * [Why is VMware open-sourcing Photon OS?](#q-why-is-vmware-open-sourcing-photon-os)
 * [In what way is Photon OS "optimized for VMware?"](#q-in-what-way-is-photon-os-optimized-for-vmware)
 * [Why can't I SSH in as root?](#q-why-cant-i-ssh-in-as-root)
-* [Why isn't netstat working?](#q-why-netstat-is-not-working)
+* [Why isn't netstat working?](#q-why-is-netstat-not-working)
 * [Why do all of my cloned Photon OS instances have the same IP address when using DHCP?](#q-why-do-all-of-my-cloned-photon-os-instances-have-the-same-ip-address-when-using-dhcp)
 * [How to install new packages?](#how-to-install-new-packages)
-* [Why isn't the yum command working in a minimal installation?](#q-why-isn't-the-yum-command-working-in-a-minimal-installation)
+* [Why is the yum command not working in a minimal installation?](#q-why-the-yum-command-not-working-in-a-minimal-installation)
 * [How to install all build essentials?](#q-how-to-install-all-build-essentials)
 * [How to build new package for Photon OS?](#q-how-to-build-new-package-for-photon-os)
 * [I just booted into freshly installed Photon OS instance, why isn't "docker ps" working?](#q-i-just-booted-into-freshly-installed-photon-os-instance-why-isnt-docker-ps-working)
-* [What is the difference between Minimal & Full installation of Photon?](#q-what-is-the-difference-between-minimal-&-full-installation-of-photon)
-* [What packages are included in Minimal & Full installations?](#q-what-packages-are-included-in-microminimalfull)
-* [How do I transfer/share files between Photon OS and my host machine?](#q-how-do-i-transfershare-files-between-photon-and-my-host-machine)
-* [Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?](#q-why-is-the-iso-over-1gb-when-i-hear-that-photon-os-is-a-minimal-container-runtime)
+* [What is the difference between Minimal and Full installation?](#q-what-is-the-difference-between-minimal-and-full-installation)
+* [What packages are included in Minimal and Full?](#q-what-packages-are-included-in-minimal-and-full)
+* [How do I transfer or share files between Photon OS and my host machine?](#q-how-do-i-transfer-or-share-files-between-photon-and-my-host-machine)
+* [Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?](#q-why-is-the-iso-over-2gb-when-i-hear-that-photon-os-is-a-minimal-container-runtime)
 
 ***
 
 # Getting Started
 
 ## Q. What is Photon OS?
-A. Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see [https://vmware.github.io/photon/](#https://vmware.github.io/photon/).
+A. Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see [https://vmware.github.io/photon/](https://vmware.github.io/photon/).
 
 ## Q. How do I get started with Photon OS?
 
 A. Start by deciding your target platform. Photon OS 2.0 has been certified in public cloud environments - Microsoft Azure (new), Google Compute Engine (GCE), Amazon Elastic Compute Cloud (EC2) - as well as on VMware vSphere, VMware Fusion, and VMware Workstation.
-Next, download the latest binary distributions for your target platform. The binaries are hosted on [https://bintray.com/vmware/photon/](#https://bintray.com/vmware/photon/). For download instructions, see [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
-Finally, go to the installation instructions for your target platform, which are listed here: [https://github.com/vmware/photon/wiki](#https://github.com/vmware/photon/wiki).
+Next, download the latest binary distributions for your target platform. The binaries are hosted on [https://bintray.com/vmware/photon/](https://bintray.com/vmware/photon/). For download instructions, see [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
+Finally, go to the installation instructions for your target platform, which are listed here: [https://github.com/vmware/photon/wiki](https://github.com/vmware/photon/wiki).
 
 ## Q. What kind of support comes with Photon OS?
 A. Photon OS is supported through community efforts and direct developer engagement in the communities. Potential users of Photon OS should start with the [Photon microsite](http://vmware.com/photon).
@@ -52,7 +52,7 @@ Photon OS isn't "patched," as a whole - instead, individual packages are updated
 ## Q. How does Photon OS relate to Project Lightwave?
 A. Project Lightwave is an open-sourced project that provides enterprise-grade identity and access management services, and can be used to solve key security, governance, and compliance challenges for a variety of use cases within the enterprise.
 Through integration between Photon OS and Project Lightwave, organizations can enforce security and 
-governance on container workloads, for example, by ensuring only authorized containers are run on authorized hosts, by authorized users. For details about Lightwave, see [https://github.com/vmware/lightwave](#https://github.com/vmware/lightwave).
+governance on container workloads, for example, by ensuring only authorized containers are run on authorized hosts, by authorized users. For details about Lightwave, see [https://github.com/vmware/lightwave](https://github.com/vmware/lightwave).
 
 ## Q. Will VMware continue to support other container host runtime offerings on vSphere?
 A. YES, VMware is committed to delivering an infrastructure for all workloads, and for vSphere to have the largest guest OS support in the industry and support customer choice. 
@@ -87,12 +87,12 @@ Additionally, VMware is committed to supporting industry and de facto standards,
 
 ## Q. In what way is Photon OS "optimized for VMware?"
 
-Photon OS 1.0 introduced extensive optimizations for VMware environments, which are described in detail in the following VMware white paper: [Deploying Cloud-Native Applications with Photon OS](#https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/whitepaper/vmware-deploying-cloud-native-apps-with-photon-os.pdf). Photon OS 2.0 enhances VMware optimization. The kernel message dumper (new in Photon OS 2.0) is a paravirt feature that extends debugging support. In case of a guest panic, the kernel (through the paravirt channel) dumps the entire kernel log buffer (including the panic message) into the VMware log file (vmware.log) for easy, consolidated access. Previously, this information was stored in a huge vmss (VM suspend state) file.
+Photon OS 1.0 introduced extensive optimizations for VMware environments, which are described in detail in the following VMware white paper: [Deploying Cloud-Native Applications with Photon OS](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/whitepaper/vmware-deploying-cloud-native-apps-with-photon-os.pdf). Photon OS 2.0 enhances VMware optimization. The kernel message dumper (new in Photon OS 2.0) is a paravirt feature that extends debugging support. In case of a guest panic, the kernel (through the paravirt channel) dumps the entire kernel log buffer (including the panic message) into the VMware log file (vmware.log) for easy, consolidated access. Previously, this information was stored in a huge vmss (VM suspend state) file.
 
 ## Q. Why can't I SSH in as root?
 A. By default Photon does not permit root login to ssh. To make yourself login as root using SSH set PermitRootLogin yes in /etc/ssh/sshd_config, and restart the sshd deamon.
 
-## Q. Why isn't netstat working?
+## Q. Why is netstat not working?
 A. netstat is deprecated, ss or ip (part of iproute2) should be used instead.
 
 ## Q. Why do all of my cloned Photon OS instances have the same IP address when using DHCP?
@@ -103,7 +103,7 @@ A. Photon OS uses the contents of /etc/machine-id to determine the duid that is 
 With this value cleared, systemd will regenerate the machine-id and, as a result, all DHCP requests will contain a unique duid. 
 
 # How to install new packages?
-## Q. Why isn't the yum command working in a minimal installation?
+## Q. Why is the yum command not working in a minimal installation?
 A. yum has package dependencies that make the system larger than it needs to be. Photon OS includes [tdnf](https://github.com/vmware/tdnf) - 'tiny' dandified yum - to provide package management and yum-functionality in a much, much smaller footprint. To install packages from cdrom, mount cdrom using following command
 ~~~~
      mount /dev/cdrom /media/cdrom
@@ -134,14 +134,14 @@ To start the docker daemon, on boot, use the command:
 ~~~~
     systemctl enable docker
 ~~~~
-## Q. What is the difference between Minimal & Full installation of Photon?
+## Q. What is the difference between Minimal and Full installation?
 A. Minimal is the minimal set of packages for a container runtime, plus cloud-init.
 Full contains all the packages shipped with ISO.
 
-## Q. What packages are included in Minimal & Full?
+## Q. What packages are included in Minimal and Full?
 A. See [packages_minimal.json](https://github.com/vmware/photon/blob/dev/common/data/packages_minimal.json) as an example
 
-## Q. How do I transfer/share files between Photon and my host machine?
+## Q. How do I transfer or share files between Photon and my host machine?
 A. Use vmhgfs-fuse to transfer files between Photon and your host machine:
 1. Enable Shared folders in the Workstation or Fusion UI (edit the VM settings and choose Options->Enabled shared folders).
 2. Make sure open-vm-tools is installed (it is installed by default in the Minimal installation and OVA import).

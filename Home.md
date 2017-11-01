@@ -3,7 +3,6 @@
 
 This wiki serves as an unofficial supplement to the documentation that is published in the project .md files. 
 
-
 ### Photon OS 2.0 GA Available!
 
 Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for cloud-native applications and VMware appliances. To download the distribution images, go to [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS). To learn more, see [What is New in Photon OS 2.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-2.0).
@@ -15,7 +14,9 @@ Photon OS 2.0 introduces new security and OS management capabilities, along with
     * [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)
     * [Running Photon OS on vSphere](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-vSphere)
     * [Running Photon OS on Fusion](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Fusion)
-    * [Running Photon OS on vCloud Air](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-vCloud-Air)
+    * [Running Photon OS on Workstation](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Workstation)
+    * [Running Photon OS on AWS EC2](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Amazon-Elastic-Cloud-Compute)
+    * [Running Photon OS on Microsoft Azure](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Microsoft-Azure)
     * [Running Photon OS on Google Compute Engine](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Google-Compute-Engine)
 
 3. How-To Guides
