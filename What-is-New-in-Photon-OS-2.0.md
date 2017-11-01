@@ -1,5 +1,3 @@
-# What is New in Photon OS 2.0?
-
 Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for Cloud native applications and VMware appliances. This topic summarizes what&#39;s new and different in Photon OS 2.0.
 
 ## Security Enhancements
