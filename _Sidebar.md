@@ -5,7 +5,7 @@
     -   [Quick Start](https://github.com/vmware/photon/blob/master/docs/photon-admin-guide.md#quick-start)
     -   [Running Photon OS on vSphere](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-vSphere)
     -   [Running Photon OS on Fusion](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Fusion)
-    -   [Running Photon OS on Workstation](https://github.com/vmware/photon/wiki/Running-Project-Photon-on-Workstation)
+    -   [Running Photon OS on Workstation](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Workstation)
     -   [Running Photon OS on AWS EC2](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Amazon-Elastic-Cloud-Compute)
     -   [Running Photon OS on Microsoft Azure](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Microsoft-Azure)
     -   [Running Photon OS on Google Compute Engine](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Google-Compute-Engine)
@@ -28,5 +28,4 @@
 -   Security
     -   [Security Advisories](https://github.com/vmware/photon/wiki/Security-Advisories)
 -   Related
-    -   [Photon Controller](https://github.com/vmware/photon-controller)
     -   [Lightwave](https://github.com/vmware/lightwave)

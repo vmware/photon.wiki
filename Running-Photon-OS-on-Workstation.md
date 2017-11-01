@@ -28,7 +28,7 @@ Resource requirements and recommendations vary depending on several factors, inc
 
 **Note:**  The setup instructions in this guide use VMware Workstation Professional version 12.5.7.
 
-[[/images/ws.version.png]]
+[[/images/ws-version.png]]
 
 # Deciding Whether to Use OVA or ISO
 
