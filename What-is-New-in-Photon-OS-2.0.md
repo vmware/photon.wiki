@@ -12,7 +12,6 @@ Photon OS 2.0 introduces new security and OS management capabilities, along with
 - The Photon Management Daemon (PMD) provides the remote management of a Photon instance via a command line client (pmd-cli), Python, and REST API interfaces. The PMD provides the ability to manage network interfaces,  packages, firewalls, users, and user groups.
 - Project Lightwave integration: The open source security platform from VMware authenticates and authorizes users and groups with AD or LDAP.
 - Support for persistent volumes to store the data of cloud-native apps on VMware vSAN
-- The Ceph distributed storage system has been added to serve as an object store for keys.
 - Update notification
 - Guestinfo for cloud-init
 
