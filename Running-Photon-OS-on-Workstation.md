@@ -9,6 +9,8 @@ This guide describes how to get started using Photon OS as a virtual machine wit
 - [Deploying a Containerized Application in Photon OS](#deploying-a-containerized-application-in-photon-os)
 - [Installing Photon OS 1.0](#installing-photon-os-10)
 
+**Note**: If you want to upgrade an existing Photon 1.0 VM, refer to the instructions in [Upgrading to Photon OS 2.0](https://github.com/vmware/photon/wiki/Upgrading-to-Photon-OS-2.0). 
+
 # About Photon OS
 
 Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see  [https://vmware.github.io/photon/](https://vmware.github.io/photon/).
@@ -28,7 +30,7 @@ Resource requirements and recommendations vary depending on several factors, inc
 
 **Note:**  The setup instructions in this guide use VMware Workstation Professional version 12.5.7.
 
-[[/images/ws-version.png]]
+[[/images/ws_version.png]]
 
 # Deciding Whether to Use OVA or ISO
 
@@ -131,7 +133,7 @@ From the File menu, choose **New Virtual Machine**  to create a new virtual mach
 
 [[/images/ws-iso-new.png]]
 
-Select **Typical** or **Custom** , and then choose **Next**. These instructions refer to a Typical installation.
+Select **Typical** or **Custom**, and then choose **Next**. These instructions refer to a Typical installation.
 
 [[/images/ws-iso-typical.png]]
 
@@ -175,19 +177,19 @@ Choose **Next**. Workstation displays a summary of your selections.
 
 Consider removing the following components, which are not used by Photon OS:
 
-- Select &quot;Sound Card&quot;, un-tick the &quot;Connect at power on&quot; option. Confirm your action and return to the VM Settings by choosing &quot;Close.&quot;
-- Select &quot;USB Controller&quot; and ensure that the &quot;Share Bluetooth devices with the virtual machine&quot; setting is unchecked (it should be unchecked, by default) and then choose &quot;Close&quot;.
-- Select &quot;Display&quot; and ensure that the &quot;Accelerate 3D Graphics&quot; option is unchecked (it should be unchecked, by default) and, then, return to the VM Settings by choosing &quot;Close.&quot;
+- Select **Sound Card**, un-tick the **Connect at power on** option. Confirm your action and choose **Close** to return to the VM Settings by .
+- Select **USB Controller** and ensure that the **Share Bluetooth devices with the virtual machine** setting is unchecked (it should be unchecked, by default) and then choose **Close**.
+- Select **Display** and ensure that the **Accelerate 3D Graphics** option is unchecked (it should be unchecked, by default) and then choose **Close**.
 - At this stage we have now made all the necessary customizations and you are ready to select the Photon OS ISO image to boot and begin the installation process.
 - Choose  **Finish**.
 
-In Workstation, choose **Edit virtual machine settings** , select **CD/DVD (IDE)**, and verify that **Connect at power on** is selected.
+In Workstation, choose **Edit virtual machine settings**, select **CD/DVD (IDE)**, and verify that **Connect at power on** is selected.
 
 [[/images/ws-iso-cd.png]]
 
 ## Step 7: Configure a Secure Boot (Optional)
 
-**Note:**  If you want to configure a secure boot for the Photon OS VM, in Workstation, choose  **Edit virtual machine settings** , select  **Options** , choose **Advanced** , and select **Boot with EFI instead of BIOS**.
+**Note:**  If you want to configure a secure boot for the Photon OS VM, in Workstation, choose  **Edit virtual machine settings**, select  **Options**, choose **Advanced**, and select **Boot with EFI instead of BIOS**.
 
 [[/images/ws-iso-efi.png]]
 
@@ -229,9 +231,9 @@ For each custom partition, choose **Create New**  and specify the following info
 
 **Type** - One of the following options:
 
-- ext3 - ext3 file system
-- ext4 - ext4 file system
-- swap - swap partition
+- **ext3** - ext3 file system
+- **ext4** - ext4 file system
+- **swap** - swap partition
 
 **Mountpoint** - Mount point for this partition.
 

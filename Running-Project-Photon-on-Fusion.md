@@ -9,6 +9,8 @@ This guide describes how to get started using Photon OS as a virtual machine wit
 - [Deploying a Containerized Application in Photon OS](#deploying-a-containerized-application-in-photon-os)
 - [Installing Photon OS 1.0](#installing-photon-os-10)
 
+**Note**: If you want to upgrade an existing Photon 1.0 VM, refer to the instructions in [Upgrading to Photon OS 2.0](https://github.com/vmware/photon/wiki/Upgrading-to-Photon-OS-2.0). 
+
 # About Photon OS
 
 Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see [https://vmware.github.io/photon/](https://vmware.github.io/photon/).
@@ -26,7 +28,7 @@ Using Photon OS within VMware Fusion requires the following resources:
 
 Resource requirements and recommendations vary depending on several factors, including the host environment (for example, VMware Fusion and VMware vSphere), the distribution file used (ISO or OVA), and the selected installation settings (for example, full or basic installation).
 
-**Note:**  The setup instructions in this guide use VMware Fusion Professional version 8.5.8, as per the following screenshot.
+**Note:** The setup instructions in this guide use VMware Fusion Professional version 8.5.8, as per the following screenshot.
 
 [[/images/fs-version.png]]
 
@@ -34,8 +36,8 @@ Resource requirements and recommendations vary depending on several factors, inc
 
 The first step is decide whether to use the OVA or ISO distribution to set up Photon OS.
 
-- **OVA import** : Because of the nature of an OVA, you&#39;re getting a pre-installed version of Photon OS. Choose the OVA with Hardware Version 11 (_not_ 13). The OVA benefits from a simple import process and some kernel tuning for VMware environments. However, because it&#39;s a pre-installed version, the set of packages that are installed are predetermined. Any additional packages that you need can be installed using **tdnf**.
-- **ISO install** : The ISO, on the other hand, allows for a more complete installation or automated installation via kickstart.
+- **OVA import**: Because of the nature of an OVA, you&#39;re getting a pre-installed version of Photon OS. Choose the OVA with Hardware Version 11 (_not_ 13). The OVA benefits from a simple import process and some kernel tuning for VMware environments. However, because it&#39;s a pre-installed version, the set of packages that are installed are predetermined. Any additional packages that you need can be installed using **tdnf**.
+- **ISO install**: The ISO, on the other hand, allows for a more complete installation or automated installation via kickstart.
 
 If you&#39;re just looking for the fastest way to get up and running, start with the OVA.
 
@@ -83,7 +85,7 @@ After the OVA is imported, Fusion displays a confirmation that the import has co
 
 Choose **General**.
 
-Click the selection box next to **OS** , select **Linux** , and then select **VMware Photon 64-bit**.
+Click the selection box next to **OS**, select **Linux** , and then select **VMware Photon 64-bit**.
 
 [[/images/fs-ova-os.png]]
 
@@ -130,13 +132,13 @@ From the File menu, choose  **New**.
 
 [[/images/fs-iso-new.png]]
 
-From the Select the Installation Method dialog, select **Install from disc or image** , and then choose **Continue**.
+From the Select the Installation Method dialog, select **Install from disc or image**, and then choose **Continue**.
 
 [[/images/fs-iso-new-prompt.png]]
 
 ## Step 2: Select the ISO Image
 
-Drag a disc image onto the window or choose **Use another disc or disc image...** , choose the ISO file you want, and then choose **Continue**.
+Drag a disc image onto the window or choose **Use another disc or disc image...**, choose the ISO file you want, and then choose **Continue**.
 
 [[/images/fs-iso-new-selected.png]]
 
@@ -156,7 +158,7 @@ If you are using a Fusion version that is older than Fusion 8, you might see the
 
 If you see this dialog, unless you&#39;re installing into an existing machine, choose **Create a new virtual disk**  from the Choose a Virtual Disk dialog, and then choose **Continue**.
 
-**Note:** Fusion v8 and later automatically defaults to creating a new 8GB disk and formats it automatically. If you want to use an existing disk, or if you want to pre-allocate all 8GB, go into VM Settings, choose **Add Device** , and choose either **New Hard Disk** or **Existing Hard Disk**. Expand **Advanced options**  and configure whether you want to pre-allocate disk space (disabled by default) or split into multiple files (enabled by default).
+**Note:** Fusion v8 and later automatically defaults to creating a new 8GB disk and formats it automatically. If you want to use an existing disk, or if you want to pre-allocate all 8GB, go into VM Settings, choose **Add Device**, and choose either **New Hard Disk** or **Existing Hard Disk**. Expand **Advanced options**  and configure whether you want to pre-allocate disk space (disabled by default) or split into multiple files (enabled by default).
 
 ## Step 5: Configure VM Settings
 
@@ -176,15 +178,15 @@ Choose **Save**. The virtual machine will be created. The Settings screen allows
 
 You can remove (recommended) the following components that are not used by Photon OS:
 
-- Select &quot;Display&quot; and ensure that the &quot;Accelerate 3D Graphics&quot; option is unchecked (it should be unchecked, by default). Select &quot;Show All&quot; to return to the VM Settings.
-- Select &quot;CD/DVD (IDE)&quot; and ensure that the &quot;Connect CD/DVD Drive&quot; box is checked (it should be checked by default). Select &quot;Show All&quot; to return to the VM Settings.
-- Select &quot;Sound Card&quot;, un-check the &quot;Connect Sound Card&quot; Option, and click &quot;Remove Sound Card.&quot; Choose &quot;Remove&quot; to confirm your action. Select &quot;Show All&quot; to return to the VM Settings.
-- Select &quot;USB &amp; Bluetooth&quot; and uncheck the &quot;Share Bluetooth devices with Linux&quot; setting. Select &quot;Show All&quot; to return to the VM Settings.
-- Select &quot;Printer&quot; and press the &quot;Remove Printer Port&quot; button in the bottom left hand corner. Choose &quot;Remove&quot; to confirm your action. Select &quot;Show All&quot; to return to the VM Settings.
-- Select &quot;Camera&quot; and press the &quot;Remove Camera&quot; button in the bottom left hand corner. Choose &quot;Remove&quot; to confirm your action. Select &quot;Show All&quot; to return to the VM Settings.
-- Select &quot;Advanced&quot; and ensure that the &quot;Pass Power Status to VM&quot; option is unchecked (it should be unchecked, by default). Select &quot;Show All,&quot; but do not close the VM Settings window.
+- Select **Display** and ensure that the **Accelerate 3D Graphics** option is unchecked (it should be unchecked, by default). Select **Show All** to return to the VM Settings.
+- Select **CD/DVD (IDE)** and ensure that the **Connect CD/DVD Drive** box is checked (it should be checked by default). Select **Show All** to return to the VM Settings.
+- Select **Sound Card**, un-check the **Connect Sound Card** Option, and click **Remove Sound Card.** Choose **Remove** to confirm your action. Select **Show All** to return to the VM Settings.
+- Select **USB &amp; Bluetooth** and uncheck the **Share Bluetooth devices with Linux** setting. Select **Show All** to return to the VM Settings.
+- Select **Printer** and press the **Remove Printer Port** button in the bottom left hand corner. Choose **Remove** to confirm your action. Select **Show All** to return to the VM Settings.
+- Select **Camera** and press the **Remove Camera** button in the bottom left hand corner. Choose **Remove** to confirm your action. Select **Show All** to return to the VM Settings.
+- Select **Advanced** and ensure that the **Pass Power Status to VM** option is unchecked (it should be unchecked, by default). Select **Show All,** but do not close the VM Settings window.
 
-By default, Photon OS is configured with a disk size of 8GB. However, Photon OS uses only the portion of disk space it needs, usually much less that the entire disk size. If you want to pre-allocate the entire disk size (reserving it entirely for Photon OS instead), select &quot;Hard Disk&quot;, expand &quot;Advanced options&quot;, and check &quot;Pre-allocate disk space&quot; (by default, it is unchecked). Select &quot;Show All&quot; to return to the VM Settings.
+By default, Photon OS is configured with a disk size of 8GB. However, Photon OS uses only the portion of disk space it needs, usually much less that the entire disk size. If you want to pre-allocate the entire disk size (reserving it entirely for Photon OS instead), select **Hard Disk**, expand **Advanced options**, and check **Pre-allocate disk space** (by default, it is unchecked). Select **Show All** to return to the VM Settings.
 
 ## Step 6: Configure a Secure Boot (Optional)
 
@@ -218,7 +220,7 @@ The Installer will detect one disk, which should be the 8GB volume configured as
 
 Choose **Auto**  to have the installer automatically allocate the partition, or choose **Custom** if you want to configure individual partitions, and then press the Enter key.
 
-**Note:** If you choose **Custom** , the installer displays the following screen.
+**Note:** If you choose **Custom**, the installer displays the following screen.
 
 [[/images/fs-iso-partition-custom.png]]
 
@@ -230,9 +232,9 @@ For each custom partition, choose **Create New**  and specify the following info
 
 **Type** - One of the following options:
 
-- ext3 - ext3 file system
-- ext4 - ext4 file system
-- swap - swap partition
+- **ext3** - ext3 file system
+- **ext4** - ext4 file system
+- **swap** - swap partition
 
 **Mountpoint** - Mount point for this partition.
 
