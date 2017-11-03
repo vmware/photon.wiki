@@ -1,12 +1,13 @@
 * [What is Photon OS?](#q-what-is-photon-os)
-* [How do I get started with Photon OS?](#q-how-do-i-get-started-with-photon-os?)
+* [How do I get started with Photon OS?](#q-how-do-i-get-started-with-photon-os)
+* [Can I upgrade my existing Photon OS 1.0 VMs?](#q-can-i-upgrade-my-existing-photon-os-10-vms)
 * [What kind of support comes with Photon OS?](#q-what-kind-of-support-comes-with-photon-os)
 * [How can I contribute to Photon OS?](#q-how-can-i-contribute-to-photon-os)
-* [How is Photon OS patched?](#q-how-is-Photon-OS-patched?)
+* [How is Photon OS patched?](#q-how-is-Photon-OS-patched)
 * [How does Photon OS relate to Project Lightwave?](#q-how-does-photon-os-relate-to-project-lightwave)
 * [Will VMware continue to support other container host runtime offerings on vSphere?](#q-will-vmware-continue-to-support-other-container-host-runtime-offerings-on-vsphere)
 * [How to report a security vulnerability in Photon OS?](#q-how-to-report-a-security-vulnerability-in-photon-os)
-* [What are the Docker improvements in Photon OS 2.0?](#q-what-are-the-docker-improvements-in-Photon-OS-2.0)
+* [What are the Docker improvements in Photon OS 2.0?](#q-what-are-the-docker-improvements-in-photon-os-20)
 * [Why is VMware creating Photon OS?](#q-why-is-vmware-creating-photon-os)
 * [Why is VMware open-sourcing Photon OS?](#q-why-is-vmware-open-sourcing-photon-os)
 * [In what way is Photon OS "optimized for VMware?"](#q-in-what-way-is-photon-os-optimized-for-vmware)
@@ -31,10 +32,12 @@
 A. Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see [https://vmware.github.io/photon/](https://vmware.github.io/photon/).
 
 ## Q. How do I get started with Photon OS?
-
 A. Start by deciding your target platform. Photon OS 2.0 has been certified in public cloud environments - Microsoft Azure (new), Google Compute Engine (GCE), Amazon Elastic Compute Cloud (EC2) - as well as on VMware vSphere, VMware Fusion, and VMware Workstation.
 Next, download the latest binary distributions for your target platform. The binaries are hosted on [https://bintray.com/vmware/photon/](https://bintray.com/vmware/photon/). For download instructions, see [Downloading Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS).
 Finally, go to the installation instructions for your target platform, which are listed here: [https://github.com/vmware/photon/wiki](https://github.com/vmware/photon/wiki).
+
+## Q. Can I upgrade my existing Photon OS 1.0 VMs?
+A. Yes, there is an in-place upgrade path for Photon OS 1.0 implementations. You simply download an upgrade package, run a script, and reboot the VM. Refer to the instructions in [Upgrading to Photon OS 2.0](https://github.com/vmware/photon/wiki/Upgrading-to-Photon-OS-2.0).
 
 ## Q. What kind of support comes with Photon OS?
 A. Photon OS is supported through community efforts and direct developer engagement in the communities. Potential users of Photon OS should start with the [Photon microsite](http://vmware.com/photon).

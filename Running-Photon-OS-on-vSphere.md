@@ -8,6 +8,8 @@ This guide describes how to get started using Photon OS as a virtual machine wit
 - [Deploying a Containerized Application in Photon OS](#deploying-a-containerized-application-in-photon-os)
 - [Installing Photon OS v1.0](#installing-photon-os-10)
 
+**Note**: If you want to upgrade an existing Photon 1.0 VM, refer to the instructions in [Upgrading to Photon OS 2.0](https://github.com/vmware/photon/wiki/Upgrading-to-Photon-OS-2.0). 
+
 # About Photon OS
 
 Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. For an overview, see  [https://vmware.github.io/photon/](https://vmware.github.io/photon/).
@@ -234,9 +236,9 @@ For each custom partition, choose **Create New**  and specify the following info
 
 **Type** - One of the following options:
 
-- ext3 - ext3 file system
-- ext4 - ext4 file system
-- swap - swap partition
+- **ext3** - ext3 file system
+- **ext4** - ext4 file system
+- **swap** - swap partition
 
 **Mountpoint** - Mount point for this partition.
 
