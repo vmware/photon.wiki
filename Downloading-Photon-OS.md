@@ -15,6 +15,7 @@ Photon OS is available in the following pre-packaged, binary formats.
 
 **Downloading Photon OS 2.0 GA**
 ------------------------------
+
 Photon OS 2.0 GA is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
 #### Photon OS 2.0 GA Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
@@ -25,6 +26,15 @@ Photon OS 2.0 GA is available now! Choose the download that’s right for you an
 | [Amazon AMI](http://dl.bintray.com/vmware/photon/2.0/GA/ami/photon-ami-2.0-304b817.tar.gz) | 135MB | 45f4e9bc27f7316fae77c648c8133195d38f96b3 | 486d59eca17ebc948e2f863f2af06eee |
 | [Google GCE](http://dl.bintray.com/vmware/photon/2.0/GA/gce/photon-gce-2.0-304b817.tar.gz) | 705MB | b1385dd8464090b96e6b402c32c5d958d43f9fbd | 34953176901f194f02090988e596b1a7 |
 | [Azure VHD - gz file](http://dl.bintray.com/vmware/photon/2.0/GA/azure/photon-azure-2.0-304b817.vhd.gz) | 170MB |a77d54351cca43eefcf289a907ec751c32372930 | 86d281f033f3584b11e5721a5cbda2d3 |
+
+***Photon OS 2.0 AMI ID (Update: November 7th, 2017)***
+-------------------------
+| Region | AMI ID|
+| --- | --- |
+| N.Virginia | ami-47fe4c3d |
+| Ohio | ami-29dff04c |
+| N.California | ami-065f6166 |
+| Oregon | ami-f6ab7f8e |
 
 **Downloading Photon OS 2.0 RC**
 ------------------------------
