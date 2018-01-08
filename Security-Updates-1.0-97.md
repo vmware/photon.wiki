@@ -9,6 +9,7 @@ Affected versions : PhotonOS 1.0
 
 ## Details
 An update of [linux] packages for PhotonOS has been released.
+This kernel update fixes vulnerability [CVE-2017-5754](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5754) which is commonly  known as **Meltdown** vulnerability.   
 
 ## Affected Packages:
 
