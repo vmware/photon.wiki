@@ -9,7 +9,7 @@ Affected versions : PhotonOS 1.0
 
 ## Details
 An update of [linux] packages for PhotonOS has been released.
-This kernel update fixes vulnerability [CVE-2017-5753](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5753) which is referred to as one of the variants of **Spectre** vulnerability.   
+This kernel update mitigates vulnerability [CVE-2017-5753](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5753) which is referred to as one of the variants of **Spectre** vulnerability.
 
 ## Affected Packages:
 
