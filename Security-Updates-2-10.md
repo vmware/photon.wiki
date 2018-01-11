@@ -1,10 +1,10 @@
-# [Moderate] Photon OS Security Update
+# [Critical] Photon OS Security Update
 
 
 ## Summary
 Advisory ID: PHSA-2018-2.0-0010    
 Type : Security     
-Severity : [Moderate]    
+Severity : [Critical]    
 Issued on : 2018-Jan-06     
 Affected versions : PhotonOS 2.0   
 
@@ -13,7 +13,7 @@ An update of [linux] packages for PhotonOS has been released.
 This kernel update fixes vulnerability [CVE-2017-5754](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5754) which is commonly  known as **Meltdown** vulnerability.   
 ## Affected Packages:
 
-### [Moderate]
+### [Critical]
 linux - [CVE-2017-5754](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5754)
 
 ## Solution
