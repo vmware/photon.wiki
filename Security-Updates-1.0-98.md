@@ -1,9 +1,9 @@
-# [Critical] Photon OS Security Update
+# [Important] Photon OS Security Update
 
 ## Summary
 Advisory ID: PHSA-2018-1.0-0098    
 Type : Security    
-Severity : [Critical]    
+Severity : [Important]    
 Issued on : 2018-Jan-11    
 Affected versions : PhotonOS 1.0     
 
@@ -13,7 +13,7 @@ This kernel update mitigates vulnerabilities [CVE-2017-5753](https://web.nvd.nis
 
 ## Affected Packages:
 
-### [Critical]
+### [Important]
 linux - [CVE-2017-5715](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5715) [CVE-2017-5753](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-5753)
 
 
