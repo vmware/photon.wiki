@@ -11,7 +11,7 @@ An update of {'glibc'} packages of Photon OS has been released.
    
 ## Affected Packages:    
 ### Critical    
-glibc - ['[CVE-2018-6485](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-6485)']    
+glibc - ['[CVE-2018-6485](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-6485)','[CVE-2018-6551](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-6551)']        
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
