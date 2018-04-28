@@ -1,6 +1,7 @@
 ## PhotonOS release 2.0 advisories    
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2018-2.0-0039](https://github.com/vmware/photon/wiki/Security-Updates-2-39) | Critical | 2018-Apr-27
 [PHSA-2018-2.0-0037](https://github.com/vmware/photon/wiki/Security-Updates-2-37) | Critical | 2018-Apr-23
 [PHSA-2018-2.0-0034](https://github.com/vmware/photon/wiki/Security-Updates-2-34) | Important | 2018-Apr-07
 [PHSA-2018-2.0-0031](https://github.com/vmware/photon/wiki/Security-Updates-2-31) | Important | 2018-Mar-29
