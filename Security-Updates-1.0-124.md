@@ -13,7 +13,7 @@ An update of {'curl'} packages of Photon OS has been released.
 ### Critical    
 curl - ['[CVE-2018-1000122](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-1000122)', '[CVE-2018-1000120](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-1000120)']    
 ### Important    
-curl - ['[CVE-2018-1000121](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-1000121)', '[CVE-2018-1000122](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-1000122)']    
+curl - ['[CVE-2018-1000121](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-1000121)']    
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
