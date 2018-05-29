@@ -15,7 +15,7 @@ Advisory ID | Severity | Publish Date
 [PHSA-2018-1.0-0124](https://github.com/vmware/photon/wiki/Security-Updates-1.0-124) | Critical | 2018-Apr-13
 [PHSA-2018-1.0-0123](https://github.com/vmware/photon/wiki/Security-Updates-1.0-123) | Important | 2018-Apr-07
 [PHSA-2018-1.0-0122](https://github.com/vmware/photon/wiki/Security-Updates-1.0-122) | Important | 2018-Apr-05
-[PHSA-2018-1.0-0119](https://github.com/vmware/photon/wiki/Security-Updates-1.0-119) | Critical | 2018-Mar-23
+[PHSA-2018-1.0-0119](https://github.com/vmware/photon/wiki/Security-Updates-1.0-119) | Important | 2018-Mar-23
 [PHSA-2018-1.0-0117](https://github.com/vmware/photon/wiki/Security-Updates-1.0-117) | Critical | 2018-Mar-21
 [PHSA-2018-1.0-0116](https://github.com/vmware/photon/wiki/Security-Updates-1.0-116) | Important | 2018-Mar-19
 [PHSA-2018-1.0-0112](https://github.com/vmware/photon/wiki/Security-Updates-1.0-112) | Important | 2018-Mar-02
