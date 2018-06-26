@@ -2,17 +2,18 @@
 ## Summary   
 Advisory ID : PHSA-2018-2.0-0049    
 Type : Security   
-Severity : {'Important', 'Low'}    
+Severity : {'Important', 'Moderate'}    
 Issued on : 2018-05-22   
 Affected Versions : Photon OS 2.0    
    
 ## Details   
 An update of {'linux-esx', 'linux', 'patch', 'linux-aws', 'linux-secure'} packages of Photon OS has been released.   
+This kernel update mitigates vulnerability CVE-2018-3639 which is referred to as **Speculative Store Bypass issue**    
    
 ## Affected Packages:    
 ### Important    
 patch - ['[CVE-2018-1000156](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-1000156)']    
-### Low   
+### Moderate   
 linux-aws - ['[CVE-2018-3639](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-3639)']   
 linux-esx - ['[CVE-2018-3639](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-3639)']   
 linux-secure - ['[CVE-2018-3639](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-3639)']   
