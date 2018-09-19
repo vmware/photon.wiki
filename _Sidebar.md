@@ -25,7 +25,7 @@
     -   [Running Rocket Containers](https://github.com/vmware/photon/blob/master/docs/rocket.md)
     -   [Mounting Remote File Systems](https://github.com/vmware/photon/blob/master/docs/nfs-utils.md)
     -   [Building Photon OS from the Source Code](https://github.com/vmware/photon/blob/master/docs/build-photon.md) 
-    -   [Installing and Using Lightwave on Photon OS](https://github.com/vmware/photon/wiki/Installing-and-Using-Lightwave-on-Photon-OS.md)
+    -   [Installing and Using Lightwave on Photon OS](https://github.com/vmware/photon/wiki/Installing-and-Using-Lightwave-on-Photon-OS)
 -   Security
     -   [Security Advisories](https://github.com/vmware/photon/wiki/Security-Advisories)
 -   Related
