@@ -22,7 +22,6 @@
     -   [Setting Up a Network PXE Boot Server](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md)
     -   [Working with Kickstart](https://github.com/vmware/photon/blob/master/docs/kickstart.md)
     -   [Running Kubernetes](https://github.com/vmware/photon/blob/master/docs/kubernetes.md)
-    -   [Running Rocket Containers](https://github.com/vmware/photon/blob/master/docs/rocket.md)
     -   [Mounting Remote File Systems](https://github.com/vmware/photon/blob/master/docs/nfs-utils.md)
     -   [Building Photon OS from the Source Code](https://github.com/vmware/photon/blob/master/docs/build-photon.md) 
     -   [Installing and Using Lightwave on Photon OS](https://github.com/vmware/photon/wiki/Installing-and-Using-Lightwave-on-Photon-OS)
