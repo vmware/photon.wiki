@@ -12,6 +12,22 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Amazon AMI | Pre-packaged and tested version of Photon OS made ready to deploy in your Amazon EC2 cloud environment. Previously, we'd published documentation on how to create an Amazon compatible instance, but, now we've done the work for you. |
 | Google GCE Image | Pre-packaged and tested Google GCE image that is ready to deploy in your Google Compute Engine Environment, with all modifications and package requirements for running Photon OS in GCE. | 
 | Azure VHD | Pre-packaged and tested Azure HD image that is ready to deploy in your Microsoft Azure Cloud, with all modifications and package requirements for running Photon OS in Azure. |
+| Raspberry Pi Image | Pre-packaged and tested Raspberry Pi Image (Version 3.0) on ARM architecture that is ready to deploy in your environment. |
+
+**Downloading Photon OS 3.0 Beta**
+------------------------------
+
+Photon OS 3.0 Beta is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+#### Photon OS 3.0 Beta Binaries ####
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO](http://dl.bintray.com/vmware/photon/3.0/Beta/iso/photon-3.0-5e45dc9.iso) | 4.1GB | 6d956bdd2019aafe5fa1de6f3931eb476457b329 | 09aa62b532921dc3f04fc530e69f3f71 |
+| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/Beta/ova/photon-hw11-3.0-5e45dc9.ova) | 116MB | b82cd5a73d3fa2ebf7f2682f1934d86f555068fd | 0311d303045ed52fbc6720f8efffa9d3 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/Beta/ova/photon-hw13_uefi-3.0-5e45dc9.ova) | 119MB | 41bce0c13af52a74a9baa3f28bcb4acf83351f08 | d89625ae0020a1cfe2d83eb11b9b10e2 |
+| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/Beta/ami/photon-ami-3.0-5e45dc9.tar.gz ) | 169MB | 9e670a0163d3368939d68793677a944e8b384591 | 7f5535cf008637c8416e97f000361ba2 |
+| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/Beta/gce/photon-gce-3.0-5e45dc9.tar.gz) | 802MB | 489523eba26c5ef9c7fcfb1967b9488f56d7eb71 | a7545eec4f2eb62200d5c59c53d4256b |
+| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/Beta/azure/photon-azure-3.0-5e45dc9.vhd.tar.gz) | 179MB | dd1437ec67d887c00e0e8391fb961f7f53f2b9ad | 228bc824d602384246212722668e7cdf |
+| [Raspberry Pi Image](http://dl.bintray.com/vmware/photon/3.0/Beta/rpi3/photon-rpi3-3.0-5e45dc9b.raw.xz) | 116MB | 7eb86a00df195bbb6bbea3560e70fd62a1959a1c | ab9d816f88839716e4f80aeb1779bc70 |
 
 **Downloading Photon OS 2.0 GA**
 ------------------------------
