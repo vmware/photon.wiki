@@ -1,1 +1,1 @@
-[Home](/vmware/photon/wiki) | [Download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS) | [VMware on GitHub](https://github.com/vmware)
+[Home](/vmware/photon/wiki) | [Download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS) |  [Documentation](https://vmware.github.io/photon/#getting-started) | [VMware on GitHub](https://github.com/vmware)
