@@ -15,7 +15,7 @@ Photon OS 3.0 Beta introduces new devices support including ARM64 (Raspberry Pi 
 
 ## Photon OS 2.0 GA is Available
 
-Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for cloud-native applications and VMware appliances. To download the distribution images, go to [Downloading Photon OS 2.0 GA](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-20-ga). To learn more, see .
+Photon OS 2.0 introduces new security and OS management capabilities, along with new and updated packages for cloud-native applications and VMware appliances. To download the distribution images, go to [Downloading Photon OS 2.0 GA](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-20-ga).
 
 ### Documentation
 
