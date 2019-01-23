@@ -1,6 +1,7 @@
 -   [Home](/vmware/photon/wiki)
 -   [Download Photon OS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)
 -   [User Documentation](https://vmware.github.io/photon/#getting-started)
+-   [FAQ](https://github.com/vmware/photon/wiki/Frequently-Asked-Questions)
 -   [Security Advisories](https://github.com/vmware/photon/wiki/Security-Advisories)
 -   Related Information
     -   [Lightwave](https://github.com/vmware/lightwave)
