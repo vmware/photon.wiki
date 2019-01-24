@@ -10,7 +10,7 @@ Photon OS 3.0 RC introduces new devices support including ARM64 (Raspberry Pi 3)
 ### 3.0 RC Documentation
 
 - [What is New in Photon OS 3.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-3.0)
-- [Running Photon OS on Raspberry Pi 3](https://github.com/vmware/photon/wiki/Running-Photon-OS-on-Raspberry-Pi-3)
+- [Photon OS 3.0 Documentation](https://vmware.github.io/photon/assets/files/html/3.0/index.html)
 
 
 ## Photon OS 2.0 GA is Available
@@ -20,4 +20,4 @@ Photon OS 2.0 introduces new security and OS management capabilities, along with
 ### Documentation
 
 - [What is New in Photon OS 2.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-2.0)
-- [Photon OS 1.0 and 2.0 documentation](https://vmware.github.io/photon/assets/files/html/1.0-2.0/)
+- [Photon OS 1.0 and 2.0 Documentation](https://vmware.github.io/photon/assets/files/html/1.0-2.0/)
