@@ -29,8 +29,8 @@
 
 ## Q. What is Photon OS?
 
-A. Photon OS™ is an open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. 
-Photon OS is extensible, lightweight, and supports the most common container formats including Docker, Rocket and Garden. Photon OS includes a small footprint, yum-compatible, package-based lifecycle management system, and can support an rpm-ostree image-based system versioning. 
+A. Photon OS™ is an extensible and lightweight open source Linux container host optimized for cloud-native applications, cloud platforms, and VMware infrastructure. Photon OS provides a secure run-time environment for efficiently running containers. 
+Photon OS supports the most common container formats including Docker, Rocket, and Garden. Photon OS includes a small footprint, yum-compatible, package-based lifecycle management system, and can support an rpm-ostree image-based system versioning. 
 
 For an overview, see [Introduction to Photon OS](https://vmware.github.io/photon/assets/files/html/3.0/Introduction.html).
 
@@ -40,9 +40,9 @@ A. Start by deciding your target platform. Photon OS 3.0 has been certified in p
 Next, download the latest binary distributions for your target platform. The binaries are hosted on [https://bintray.com/vmware/photon/](https://bintray.com/vmware/photon/). For download instructions, see [Downloading Photon OS](https://vmware.github.io/photon/assets/files/html/3.0/photon_installation/Downloading-Photon-OS.html).
 Finally, go to the installation instructions for your target platform, which are listed in the [Photon OS Installation Guide](https://vmware.github.io/photon/assets/files/html/3.0/photon_installation/).
 
-## Q. Can I upgrade my existing Photon OS 3.0 VMs?
+## Q. Can I upgrade my existing Photon OS 2.0 VMs?
 
-A. Yes, there is an in-place upgrade path for Photon OS 1.0 implementations. You simply download an upgrade package, run a script, and reboot the VM. Refer to the instructions in [Upgrading to Photon OS 3.0](https://vmware.github.io/photon/assets/files/html/3.0/photon_installation/Upgrading_to_photon_os_3.0.html).
+A. Yes, there is an in-place upgrade path for Photon OS 2.0 implementations. You simply download an upgrade package, run a script, and reboot the VM. See the instructions in [Upgrading to Photon OS 3.0](https://vmware.github.io/photon/assets/files/html/3.0/photon_installation/Upgrading_to_photon_os_3.0.html).
 
 ## Q. What kind of support comes with Photon OS?
 
@@ -59,12 +59,11 @@ A. We welcome community participation in the development of Photon OS and look f
 A. Within a major release, updates will be delivered as package updates. Security updates will be delivered on an as-needed basis. Non-security related updates will happen quarterly, but may not include every, single package update. The focus is on delivering a valid, functional updated stack every quarter.
 
 Photon OS isn't "patched," as a whole - instead, individual packages are updated (potentially, with patches applied to that individual package). For instance, if a package releases a fix for a critical vulnerability, we'll update the package in the Photon OS repository, for critical issues probably within a day or two. At that point, customers get that updated package by running, "tdnf update <package>"
- 
+
 ## Q. How does Photon OS relate to Project Lightwave?
 
 A. Project Lightwave is an open-sourced project that provides enterprise-grade identity and access management services, and can be used to solve key security, governance, and compliance challenges for a variety of use cases within the enterprise.
-Through integration between Photon OS and Project Lightwave, organizations can enforce security and 
-governance on container workloads, for example, by ensuring only authorized containers are run on authorized hosts, by authorized users. 
+Through integration between Photon OS and Project Lightwave, organizations can enforce security and governance on container workloads, for example, by ensuring only authorized containers are run on authorized hosts, by authorized users.
 For more information see, [Installing and Using Lightwave on Photon OS](https://vmware.github.io/photon/assets/files/html/3.0/photon_installation/Installing-and-Using-Lightwave-on-Photon-OS.html)
 
 For details about Lightwave, see [https://github.com/vmware/lightwave](https://github.com/vmware/lightwave).
@@ -73,7 +72,6 @@ For details about Lightwave, see [https://github.com/vmware/lightwave](https://g
 
 A. Yes, VMware is committed to delivering an infrastructure for all workloads, and for vSphere to have the largest guest OS support in the industry and support customer choice. 
 Toward those goals, VMware will continue to work with our technology partners to support new Guest Operating Systems and container host runtimes as they come to the market. Open-sourcing Photon OS will enable optimizations and enhancements for container host runtimes on VMware Platform are available as reference implementation for other container host runtimes as well.
-
 
 ## Q. How to report a security vulnerability in Photon OS?
 
@@ -91,18 +89,14 @@ A. It's about workloads - VMware has always positioned our vSphere platform as a
 
 Photon OS can provide a reference implementation for optimizing containers on VMware platforms across compute, network, storage and management. For example, Photon OS can deliver performance through kernel tuning to remove redundant caching between the Linux kernel and the vSphere hypervisor, and advanced security services through network micro-segmentation delivered by VMware NSX™, and more.
 
-From 3.0, Photon OS supports ARM platform, in addition to x86_64 platform, enabling it to become the preferred choice on ARM based IoT devices.
+## Does Photon OS support ARM platform?
+
+From 3.0, Photon OS supports ARM platform in addition to the x86_64 platform, enabling it to become the preferred choice on ARM based IoT devices.
 
 ## Q. Why is VMware open-sourcing Photon OS?
 
 A. Open-sourcing Photon OS encourages discussion, innovation, and collaboration with others in the container ecosystem. In particular, we want to make sure the innovations we introduce to Photon to run containers effectively on VMware are also available to any other container runtime OS. 
 Additionally, VMware is committed to supporting industry and de facto standards, as doing so also supports stronger security, interoperability, and choice for our customers. 
-
-## Q. In what way is Photon OS "optimized for VMware?"
-
-Photon OS 1.0 introduced extensive optimizations for VMware environments, which are described in detail in the following VMware white paper: [Deploying Cloud-Native Applications with Photon OS](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/whitepaper/vmware-deploying-cloud-native-apps-with-photon-os.pdf). 
-
-Photon OS 2.0 enhanced VMware optimization. The kernel message dumper (introduced in Photon OS 2.0) is a paravirt feature that extends debugging support. In case of a guest panic, the kernel (through the paravirt channel) dumps the entire kernel log buffer (including the panic message) into the VMware log file (vmware.log) for easy, consolidated access. Previously, this information was stored in a huge vmss (VM suspend state) file.
 
 ## Q. Why can't I SSH in as root?
 
@@ -112,7 +106,7 @@ For more infotmation, see [Permitting Root Login with SSH](https://vmware.github
 
 ## Q. Why is netstat not working?
 
-A. netstat is deprecated, ss or ip (part of iproute2) should be used instead. 
+A. netstat is deprecated, ss or ip (part of iproute2) should be used instead.
 
 For more information, see [Use `ip` and `ss` Commands](https://vmware.github.io/photon/assets/files/html/3.0/photon_admin/use-ip-and-ss-commands.html)
 
@@ -121,45 +115,53 @@ A. Photon OS uses the contents of /etc/machine-id to determine the duid that is 
 ~~~~
     echo -n > /etc/machine-id
 ~~~~
-With this value cleared, systemd will regenerate the machine-id and, as a result, all DHCP requests will contain a unique duid. 
+
+With this value cleared, systemd will regenerate the machine-id and, as a result, all DHCP requests will contain a unique duid.
 
 ## Q. Why is the yum command not working in a minimal installation?
 
-A. yum has package dependencies that make the system larger than it needs to be. Photon OS includes [tdnf](https://github.com/vmware/tdnf) - 'tiny' dandified yum - to provide package management and yum-functionality in a much, much smaller footprint. To install packages from cdrom, mount cdrom using following command
+A. yum has package dependencies that make the system larger than it needs to be. Photon OS includes [tdnf](https://github.com/vmware/tdnf) - 'tiny' dandified yum - to provide package management and yum-functionality in a much, much smaller footprint. To install packages from cdrom, mount cdrom using following command:
+
 ~~~~
      mount /dev/cdrom /media/cdrom
 ~~~~
-Then, you can use tdnf to install new packages. For example, to install the vim editor, 
+
+Then, you can use tdnf to install new packages. For example, to install the vim editor:
+
 ~~~~
      tdnf install vim
 ~~~~
 
 ## Q. How to install all build essentials?
 
-A. Following command can be used to install all build essentials.
+A. Use the following command to install all build essentials:
+
 ~~~~
 curl -L https://git.io/v1boE | xargs -I {} tdnf install -y {}
-tdnf -y install createrepo 
+tdnf -y install createrepo
 wget -qO- https://get.docker.com/ | sh
 pip3 install docker==2.3.0
 ~~~~
 
 ## Q. How to build new package for Photon OS??
 
-A. Assuming you have an Ubuntu development environment, setup and get the latest code pull into /workspace. Lets assume your package name is foo with version 1.0.
+A. Assuming you have an Ubuntu development environment, setup and get the latest code pull into /workspace. Let us assume your package name is foo with version 1.0.
+
 ~~~~
     cp foo-1.0.tar.gz /workspace/photon/SOURCES
     cp foo.spec /workspace/photon/SPECS/foo/
-    cd /workspace/photon/ 
+    cd /workspace/photon/
     sudo make foo
 ~~~~
 
 ## Q. I just booted into freshly installed Photon OS instance, why isn't "docker ps" working?
 
 A. Make sure docker daemon is running. By design and default in Photon OS, the docker daemon/engine is not started at boot time. To start the docker daemon for the current session, use the command:
+
 ~~~~
     systemctl start docker
 ~~~~
+
 To start the docker daemon, on boot, use the command:
 ~~~~
     systemctl enable docker
@@ -176,6 +178,6 @@ A. See [Versions] (https://vmware.github.io/photon/assets/files/html/3.0/PhotonO
 
 See [packages_minimal.json](https://github.com/vmware/photon/blob/dev/common/data/packages_minimal.json) as an example
 
-
 ## Q. Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?
+
 A. ISO includes a repository with all Photon OS packages. When you mount the ISO to a machine and boot to the Photon installer, you'll be able to choose the Photon Minimal installation option and the hypervisor-optimized Linux kernel, which will reduce the storage size.
