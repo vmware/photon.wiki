@@ -3,11 +3,11 @@
 
 This wiki serves as the place to find downloads, documentation, and security advisories. The latest official documentation is published on https://vmware.github.io/photon/.
 
-## Photon OS 3.0 RC is Available
+## Photon OS 3.0 GA is Available
 
-Photon OS 3.0 RC introduces new devices support including ARM64 (Raspberry Pi 3), installer improvements and up-to-date OSS packages including linux kernel, systemd and glibc. To download the distribution images, go to [Downloading Photon OS 3.0 RC](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-30-rc). 
+Photon OS 3.0 GA introduces new devices support including ARM64 (Raspberry Pi 3), installer improvements and up-to-date OSS packages including linux kernel, systemd and glibc. To download the distribution images, go to [Downloading Photon OS 3.0 GA](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-30-ga). 
  
-### 3.0 RC Documentation
+### 3.0 GA Documentation
 
 - [What is New in Photon OS 3.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-3.0)
 - [Photon OS 3.0 Documentation](https://vmware.github.io/photon/assets/files/html/3.0/index.html)
