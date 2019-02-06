@@ -14,6 +14,22 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Azure VHD | Pre-packaged and tested Azure HD image that is ready to deploy in your Microsoft Azure Cloud, with all modifications and package requirements for running Photon OS in Azure. |
 | Raspberry Pi3 Image | Pre-packaged and tested Raspberry Pi3 Image (Version 3.0 onwards) on ARM64 architecture. |
 
+**Downloading Photon OS 3.0 GA**
+------------------------------
+
+Photon OS 3.0 General Availability Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+#### Photon OS 3.0 GA Binaries ####
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO](http://dl.bintray.com/vmware/photon/3.0/GA/iso/photon-3.0-26156e2.iso) | 3.8G | 1c38dd6d00e11d3cbf7768ce93fc3eb8913a9673 | f875d1bedd51ea52cf0e6cf510b93298 |
+| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/GA/ova/photon-hw11-3.0-26156e2.ova) | 155M | d475371477bb2945033a2c5544586ecde618c447 | d68e5d0a4fd7f45cc69a2f0a4f8dff63 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/GA/ova/photon-hw13_uefi-3.0-26156e2.ova) | 153M | 60e99dc579344e86a4501f5e1c547cfaf68ac8fa | 272f8d3571dd991beda15d4e77092453 |
+| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/GA/ami/photon-ami-3.0-26156e2.tar.gz ) | 161M | 2a89a4ea4e810a97c4d487a41ad7396e6f6a030f  | c48c721867ef5b1c4b95d570ab1b795d |
+| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/GA/gce/photon-gce-3.0-26156e2.tar.gz) | 409M | 7d2b8a27f50503aac7a9537486b215f9eb66057f | f7a1778fa685bce53e5707dedbd03128 |
+| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/GA/azure/photon-azure-3.0-26156e2.vhd.tar.gz) | 180M | ee2dc260827474743d78e94c2457fa6ad444c562 | 0f02e42189dabbb10a0466df3ee51fa0 |
+| [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/GA/rpi3/photon-rpi3-3.0-26156e2.tar.xz) | 53M | f11515e5d8ab53b328789ff0b27aceb121c1772f  | 260d38877a2332db9f05656ef5193d1f |
+
+
 **Downloading Photon OS 3.0 RC**
 ------------------------------
 
