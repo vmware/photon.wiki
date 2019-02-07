@@ -21,7 +21,8 @@ Photon OS 3.0 General Availability Release is available now! Choose the download
 #### Photon OS 3.0 GA Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO](http://dl.bintray.com/vmware/photon/3.0/GA/iso/photon-3.0-26156e2.iso) | 3.8G | 1c38dd6d00e11d3cbf7768ce93fc3eb8913a9673 | f875d1bedd51ea52cf0e6cf510b93298 |
+| [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/GA/iso/photon-3.0-26156e2.iso) | 3.8G | 1c38dd6d00e11d3cbf7768ce93fc3eb8913a9673 | f875d1bedd51ea52cf0e6cf510b93298 |
+| [Full ISO arm64](https://dl.bintray.com/vmware/photon/3.0/GA/iso/photon-3.0-26156e2d-aarch64.iso) | 2.5G | f4058be17864358afa93ce921800adeda2c39399  | 166611311430b697dff89ef0acbb2a8c |
 | [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/GA/ova/photon-hw11-3.0-26156e2.ova) | 155M | d475371477bb2945033a2c5544586ecde618c447 | d68e5d0a4fd7f45cc69a2f0a4f8dff63 |
 | [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/GA/ova/photon-hw13_uefi-3.0-26156e2.ova) | 153M | 60e99dc579344e86a4501f5e1c547cfaf68ac8fa | 272f8d3571dd991beda15d4e77092453 |
 | [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/GA/ami/photon-ami-3.0-26156e2.tar.gz ) | 161M | 2a89a4ea4e810a97c4d487a41ad7396e6f6a030f  | c48c721867ef5b1c4b95d570ab1b795d |
