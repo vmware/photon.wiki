@@ -4,7 +4,7 @@ Advisory ID | Severity | Publish Date
 [PHSA-2019-2.0-0137](https://github.com/vmware/photon/wiki/Security-Updates-2-137) | Critical | 2019-Mar-04
 [PHSA-2019-2.0-0136](https://github.com/vmware/photon/wiki/Security-Updates-2-136) | Moderate | 2019-Mar-01
 [PHSA-2019-2.0-0135](https://github.com/vmware/photon/wiki/Security-Updates-2-135) | Critical | 2019-Feb-26
-[PHSA-2019-2.0-0134](https://github.com/vmware/photon/wiki/Security-Updates-2-134) | Important | 2019-Feb-25
+[PHSA-2019-2.0-0134](https://github.com/vmware/photon/wiki/Security-Updates-2-134) | Critical | 2019-Feb-25
 [PHSA-2019-2.0-0132](https://github.com/vmware/photon/wiki/Security-Updates-2-132) | Critical | 2019-Feb-21
 [PHSA-2019-2.0-0131](https://github.com/vmware/photon/wiki/Security-Updates-2-131) | Critical | 2019-Feb-19
 [PHSA-2019-2.0-0130](https://github.com/vmware/photon/wiki/Security-Updates-2-130) | Critical | 2019-Feb-14
