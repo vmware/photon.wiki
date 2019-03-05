@@ -11,7 +11,7 @@ An update of {'libtiff', 'curl'} packages of Photon OS has been released.
    
 ## Affected Packages:    
 ### Critical    
-curl - ['[CVE-2019-3823](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-3823)', '[CVE-2019-3822](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-3822)']    
+curl - ['[CVE-2019-3823](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-3823)']    
 ### Important    
 libtiff - ['[CVE-2019-6128](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-6128)']    
    
