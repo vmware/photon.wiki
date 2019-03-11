@@ -30,6 +30,15 @@ Photon OS 3.0 General Availability Release is available now! Choose the download
 | [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/GA/azure/photon-azure-3.0-26156e2.vhd.tar.gz) | 180M | ee2dc260827474743d78e94c2457fa6ad444c562 | 0f02e42189dabbb10a0466df3ee51fa0 |
 | [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/GA/rpi3/photon-rpi3-3.0-26156e2.tar.xz) | 53M | f11515e5d8ab53b328789ff0b27aceb121c1772f  | 260d38877a2332db9f05656ef5193d1f |
 
+***Photon OS 3.0 AMI ID***
+-------------------------
+| Region | AMI ID|
+| --- | --- |
+| us-west-1 | ami-0576199ca1b362d73 |
+| us-west-2 | ami-0a94981ba259c30d6 |
+| us-east-1 | ami-0fe41028dc85c7ae7 |
+| us-east-2 | ami-03cb284586cab0694 |
+
 
 **Downloading Photon OS 3.0 RC**
 ------------------------------
