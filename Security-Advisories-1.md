@@ -1,6 +1,11 @@
 ## PhotonOS release 1.0 advisories    
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2019-1.0-0223](https://github.com/vmware/photon/wiki/Security-Updates-1.0-223) | Critical | 2019-Apr-05
+[PHSA-2019-1.0-0222](https://github.com/vmware/photon/wiki/Security-Updates-1.0-222) | Critical | 2019-Apr-03
+[PHSA-2019-1.0-0221](https://github.com/vmware/photon/wiki/Security-Updates-1.0-221) | Critical | 2019-Apr-01
+[PHSA-2019-1.0-0220](https://github.com/vmware/photon/wiki/Security-Updates-1.0-220) | Critical | 2019-Mar-29
+[PHSA-2019-1.0-0218](https://github.com/vmware/photon/wiki/Security-Updates-1.0-218) | Important | 2019-Mar-19
 [PHSA-2019-1.0-0216](https://github.com/vmware/photon/wiki/Security-Updates-1.0-216) | Critical | 2019-Mar-15
 [PHSA-2019-1.0-0215](https://github.com/vmware/photon/wiki/Security-Updates-1.0-215) | Critical | 2019-Mar-14
 [PHSA-2019-1.0-0214](https://github.com/vmware/photon/wiki/Security-Updates-1.0-214) | Low | 2019-Mar-06
