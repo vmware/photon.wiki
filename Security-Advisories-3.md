@@ -3,6 +3,7 @@ Advisory ID | Severity | Publish Date
 --- | --- | ---
 [PHSA-2019-3.0-0010](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0010) | Critical | 2019-Apr-19
 [PHSA-2019-3.0-0009](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0009) | Critical | 2019-Apr-13
+[PHSA-2019-3.0-0008](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0008) | Important | 2019-Mar-29
 [PHSA-2019-3.0-0007](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0007) | Important | 2019-Mar-20
 [PHSA-2019-3.0-0005](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0005) | Critical | 2019-Mar-19
 [PHSA-2019-3.0-0004](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0004) | Important | 2019-Mar-09
