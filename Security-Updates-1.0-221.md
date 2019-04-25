@@ -7,11 +7,10 @@ Issued on : 2019-04-01
 Affected Versions : Photon OS 1.0    
    
 ## Details   
-An update of {'linux', 'linux-esx', 'PyYAML', 'python-requests'} packages of Photon OS has been released.   
+An update of {'linux', 'linux-esx', 'python-requests'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Critical    
-PyYAML - ['[CVE-2017-18342](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2017-18342)']    
 python-requests - ['[CVE-2018-18074](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-18074)']    
 ### Important    
 linux - ['[CVE-2019-7221](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-7221)']    
@@ -38,8 +37,5 @@ linux-esx-devel-4.4.177-1.ph1.x86_64.rpm , sha256 : b4fff09721b059e81a5d230b865a
 linux-esx-4.4.177-1.ph1.x86_64.rpm , sha256 : 6591060f742e3b4c3dfc37f6ed86402aa7d4ae72d0d508b56358ed03cf4d76bc , size : 7.7M , build_date : Mon, 01 Apr 2019 07:12:42 UTC    
 linux-esx-docs-4.4.177-1.ph1.x86_64.rpm , sha256 : 247d943ce38b1e6679365457f0132a656fad8cf728574bbac05181488b09e75b , size : 6.6M , build_date : Mon, 01 Apr 2019 07:12:42 UTC    
 linux-esx-debuginfo-4.4.177-1.ph1.x86_64.rpm , sha256 : b3b406e4301e4f0030ec8f0702076c035955dff843d74d5533bf50475fa40e48 , size : 191M , build_date : Mon, 01 Apr 2019 07:12:42 UTC    
-PyYAML-debuginfo-3.12-2.ph1.x86_64.rpm , sha256 : ae143f0f5a3e63b2fabd7ab3151a5f20b15589094fee61f7dbde190157db2430 , size : 572K , build_date : Mon, 01 Apr 2019 07:00:46 UTC    
-python3-PyYAML-3.12-2.ph1.x86_64.rpm , sha256 : f7739fa50f6ea07d8e1b529b01c6b89a11c0b881ea340315961001b7cfebf9ee , size : 191K , build_date : Mon, 01 Apr 2019 07:00:46 UTC    
-PyYAML-3.12-2.ph1.x86_64.rpm , sha256 : 6d30194bebf593fb8fe71fa89330c2d4a3a82c17e0f3552b57e32b746cf7f4b2 , size : 196K , build_date : Mon, 01 Apr 2019 07:00:46 UTC    
 python-requests-2.13.0-2.ph1.noarch.rpm , sha256 : 8de807af6bc277ffa12c8d5edd3ebfb682e37e55948783106591afe550db5eff , size : 972K , build_date : Mon, 01 Apr 2019 07:01:36 UTC    
 
