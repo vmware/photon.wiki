@@ -11,7 +11,7 @@ An update of {'openssh'} packages of Photon OS has been released.
    
 ## Affected Packages:    
 ### Low   
-openssh - ['[CVE-2018-20685](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-20685)']   
+openssh - ['[CVE-2018-15473](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-15473)', '[CVE-2018-20685](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-20685)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
