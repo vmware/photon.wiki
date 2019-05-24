@@ -13,7 +13,7 @@ An update of {'libseccomp', 'sqlite-autoconf', 'systemd', 'tar'} packages of Pho
 ### Critical    
 libseccomp - ['[CVE-2019-9893](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-9893)']    
 ### Important    
-sqlite-autoconf - ['[CVE-2019-9936](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-9936)', '[CVE-2019-9937](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-9937)']    
+sqlite-autoconf - ['[CVE-2019-9936](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-9936)']    
 systemd - ['[CVE-2019-3842](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-3842)']    
 tar - ['[CVE-2019-9923](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-9923)']    
    
