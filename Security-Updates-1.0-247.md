@@ -7,13 +7,11 @@ Issued on : 2019-08-02
 Affected Versions : Photon OS 1.0    
    
 ## Details   
-An update of {'redis', 'linux-esx', 'linux', 'libmspack', 'expat'} packages of Photon OS has been released.   
+An update of {'redis', 'libmspack', 'expat'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Important    
 redis - ['[CVE-2019-10192](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-10192)']    
-linux-esx - ['[CVE-2019-11487](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-11487)']    
-linux - ['[CVE-2019-11487](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-11487)']    
 libmspack - ['[CVE-2018-14682](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-14682)', '[CVE-2018-14681](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-14681)']    
 expat - ['[CVE-2018-20843](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2018-20843)']    
    
