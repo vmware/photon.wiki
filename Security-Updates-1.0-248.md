@@ -1,4 +1,4 @@
-#[Important] Photon OS Security Update   
+# [Important] Photon OS Security Update   
 ## Summary   
 Advisory ID : PHSA-2019-1.0-0248    
 Type : Security   
