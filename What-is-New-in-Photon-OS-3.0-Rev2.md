@@ -23,7 +23,7 @@ Photon OS 3.0 Rev2 introduces RPM Ostree Install, Trusted Platform Module Suppor
    - Cloud-init: 19.1
 
   - Critical updates for most packages available in the repo.
-  - Ability to support multiple versions of the same package (e.g. go-1.9, go-1.10, go-1.11, go-1.13 ).
+  - Ability to support multiple versions of the same package (e.g. go-1.9, go-1.10, go-1.11, go-1.13)
   - New packages including Ostree, tpm2-tss, tpm2-tools, tpm2-abrmd and others
 
 ## Notes
