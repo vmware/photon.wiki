@@ -14,6 +14,23 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Azure VHD | Pre-packaged and tested Azure HD image that is ready to deploy in your Microsoft Azure Cloud, with all modifications and package requirements for running Photon OS in Azure. |
 | Raspberry Pi3 Image | Pre-packaged and tested Raspberry Pi3 Image (Version 3.0 onwards) on ARM64 architecture. |
 
+**Downloading Photon OS 3.0 Revision 2**
+------------------------------
+
+Photon OS 3.0 Revision 2 General Availability Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+#### Photon OS 3.0 Revision 2 Binaries ####
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-3.0-58f9c74.iso) | 5.2G | 545a9d0d53cb2109381bd9ae9eb837579f2ef1ee | 2ece2dfcdcdf098e36100a2085937dca |
+| [Minimal ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-minimal-3.0-58f9c74.iso) | 280M | ae28558e57f5d8aefb8b479c9fac7473079156e1 | 187dfb1e6bc5e47606c667e9042f86a4 |
+| [Full ISO arm64](https://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-3.0-58f9c743-aarch64.iso) | 3.5G | 16848687d4d7cf393a413f3a24728b2cf042191d | 46d929c644debd27ee9fd37d35046921 |
+| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/Rev2/ova/photon-hw11-3.0-9355405.ova) | 169M | f4c22463e4567e6cd9becdbb2a178b4b916ffff9 | 514e9d9597eea5f1694df9717cffb80b |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/Rev2/ova/photon-hw13_uefi-3.0-9355405.ova) | 165M | 7cea6b552c66a6ceb6e8023938f9788179d8f697 | 6a24a68b1e56ee35c4a207ef15de261b |
+| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/Rev2/ami/photon-ami-3.0-9355405.tar.gz ) | 172M | 85949657c857fee6a4417ca72ec010da81ed09e9  | e80bd2f0991a5091d83b3b3ae6e100df |
+| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/Rev2/gce/photon-gce-3.0-9355405.tar.gz) | 456M | a97425523518a54a6e20114419cb6fb0e5900039 | c5cffb418372b72bb48a66549ee25fbf |
+| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/Rev2/azure/photon-azure-3.0-9355405.vhd.tar.gz) | 180M | c2a5438574f0b8b62d792042c7edfb655f61acdf | 24b70b81f7e3cb026e4e43bcb0650a5f |
+| [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/Rev2/rpi3/photon-rpi3-3.0-9355405.tar.xz) | 61M | 9f44bde819862eeb0c6cbfcd06fab6a48ba36594| 2ca56e575e37fc7b911dd934e5089432 |
+
 **Downloading Photon OS 3.0 GA**
 ------------------------------
 
