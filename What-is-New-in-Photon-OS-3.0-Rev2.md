@@ -1,6 +1,6 @@
 Photon OS 3.0 Rev2 introduces RPM Ostree Install, Trusted Platform Module Support (TPM), installer improvements, PMD role management Improvements and critical updates to OSS packages including linux kernel, systemd and glibc. This topic summarizes  what&#39;s new and different in Photon OS 3.0 Rev2.
 
-##Features
+## Features
 
 ### Installer improvements
  - Deployment using RPM OStree
