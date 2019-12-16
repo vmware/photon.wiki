@@ -1,9 +1,9 @@
 # [Critical] Photon OS Security Update   
 ## Summary   
-Advisory ID : PHSA-209-2.0-0175    
+Advisory ID : PHSA-2019-2.0-0175    
 Type : Security   
 Severity : {'Moderate', 'Important', 'Low', 'Critical'}    
-Issued on : 209-09-10   
+Issued on : 2019-09-10   
 Affected Versions : Photon OS 2.0    
    
 ## Details   
