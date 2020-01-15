@@ -3,7 +3,7 @@
 Advisory ID : PHSA-2019-2.0-0193   
 Type : Security   
 Severity : {'Critical'}    
-Issued on : 2019-12-16    
+Issued on : 2019-12-11    
 Affected Versions : Photon OS 2.0   
 
 ## Details   
