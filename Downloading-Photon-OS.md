@@ -10,15 +10,27 @@ Photon OS is available in the following pre-packaged, binary formats.
 | ISO Image | Contains everything needed to install either the minimal or full installation of Photon OS. The bootable ISO has a manual installer or can be used with PXE/kickstart environments for automated installations. |
 | OVA | Pre-installed minimal environment, customized for VMware hypervisor environments. These customizations include a highly sanitized and optimized kernel to give improved boot and runtime performance for containers and Linux applications. Since an OVA is a complete virtual machine definition, we've made available a Photon OS OVA that has virtual hardware version 11; this will allow for compatibility with several versions of VMware platforms or allow for the latest and greatest virtual hardware enhancements. |
 | Amazon AMI | Pre-packaged and tested version of Photon OS made ready to deploy in your Amazon EC2 cloud environment. Previously, we'd published documentation on how to create an Amazon compatible instance, but, now we've done the work for you. |
-| Google GCE Image | Pre-packaged and tested Google GCE image that is ready to deploy in your Google Compute Engine Environment, with all modifications and package requirements for running Photon OS in GCE. | 
+| Google GCE Image | Pre-packaged and tested Google GCE image that is ready to deploy in your Google Compute Engine Environment, with all modifications and package requirements for running Photon OS in GCE. |
 | Azure VHD | Pre-packaged and tested Azure HD image that is ready to deploy in your Microsoft Azure Cloud, with all modifications and package requirements for running Photon OS in Azure. |
 | Raspberry Pi3 Image | Pre-packaged and tested Raspberry Pi3 Image (Version 3.0 onwards) on ARM64 architecture. |
 
 **Downloading Photon OS 3.0 Revision 2**
 ------------------------------
 
-Photon OS 3.0 Revision 2 General Availability Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+#### Photon OS 3.0 Revision 2 Update1 Binaries ####
+Feb 7, 2020
+An update to 3.0 revision 2 ISOs is now available. This release is intended for fixing [#953](https://github.com/vmware/photon/issues/953) and a few other hotfixes in the installer codebase.
+
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/Update1/photon-3.0-a0f216d.iso) | 5.2G | b061877005730011d7b6dfd649d36b5366bb3109 | 99733995dfca007fb3468175013d2367 |
+| [Minimal ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/Update1/photon-minimal-3.0-a0f216d.iso) | 281M | 090f5c98b6b8406dbc3ad856aa1ed23bad1ce5b0 | 364b1588c94f257ff5dd02ebf3846d57 |
+| [Full ISO arm64](https://dl.bintray.com/vmware/photon/3.0/Rev2/iso/Update1/photon-3.0-1ca1d7be-aarch64.iso) | 3.5G | 782e1648c665be461f6bc6023a5c1420de420e15 | 1be344a349fb0726246c93eed321ff47 |
+
 #### Photon OS 3.0 Revision 2 Binaries ####
+Nov 7, 2019
+Photon OS 3.0 Revision 2 General Availability Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
 | [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-3.0-58f9c74.iso) | 5.2G | 545a9d0d53cb2109381bd9ae9eb837579f2ef1ee | 2ece2dfcdcdf098e36100a2085937dca |
