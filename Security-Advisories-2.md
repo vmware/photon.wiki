@@ -1,15 +1,17 @@
 ## PhotonOS release 2.0 advisories    
 Advisory ID | Severity | Publish Date
 --- | --- | ---
-[PHSA-2019-2.0-0207](https://github.com/vmware/photon/wiki/Security-Updates-2-207) | Critical | 2020-Feb-13
-[PHSA-2019-2.0-0205](https://github.com/vmware/photon/wiki/Security-Updates-2-205) | Important | 2020-Feb-08
-[PHSA-2019-2.0-0204](https://github.com/vmware/photon/wiki/Security-Updates-2-204) | Important | 2020-Feb-05
-[PHSA-2019-2.0-0203](https://github.com/vmware/photon/wiki/Security-Updates-2-203) | Important | 2020-Feb-01
-[PHSA-2019-2.0-0202](https://github.com/vmware/photon/wiki/Security-Updates-2-202) | Critical | 2020-Jan-25
-[PHSA-2019-2.0-0201](https://github.com/vmware/photon/wiki/Security-Updates-2-201) | Moderate | 2020-Jan-23
-[PHSA-2019-2.0-0200](https://github.com/vmware/photon/wiki/Security-Updates-2-200) | Critical | 2020-Jan-14
-[PHSA-2019-2.0-0199](https://github.com/vmware/photon/wiki/Security-Updates-2-199) | Important | 2020-Jan-05
-[PHSA-2019-2.0-0198](https://github.com/vmware/photon/wiki/Security-Updates-2-198) | Critical | 2020-Jan-03
+[PHSA-2020-2.0-0209](https://github.com/vmware/photon/wiki/Security-Updates-2-209) | Important | 2020-Feb-19
+[PHSA-2020-2.0-0208](https://github.com/vmware/photon/wiki/Security-Updates-2-208) | Critical | 2020-Feb-14
+[PHSA-2020-2.0-0207](https://github.com/vmware/photon/wiki/Security-Updates-2-207) | Critical | 2020-Feb-13
+[PHSA-2020-2.0-0205](https://github.com/vmware/photon/wiki/Security-Updates-2-205) | Important | 2020-Feb-08
+[PHSA-2020-2.0-0204](https://github.com/vmware/photon/wiki/Security-Updates-2-204) | Important | 2020-Feb-05
+[PHSA-2020-2.0-0203](https://github.com/vmware/photon/wiki/Security-Updates-2-203) | Important | 2020-Feb-01
+[PHSA-2020-2.0-0202](https://github.com/vmware/photon/wiki/Security-Updates-2-202) | Critical | 2020-Jan-25
+[PHSA-2020-2.0-0201](https://github.com/vmware/photon/wiki/Security-Updates-2-201) | Moderate | 2020-Jan-23
+[PHSA-2020-2.0-0200](https://github.com/vmware/photon/wiki/Security-Updates-2-200) | Critical | 2020-Jan-14
+[PHSA-2020-2.0-0199](https://github.com/vmware/photon/wiki/Security-Updates-2-199) | Important | 2020-Jan-05
+[PHSA-2020-2.0-0198](https://github.com/vmware/photon/wiki/Security-Updates-2-198) | Critical | 2020-Jan-03
 [PHSA-2019-2.0-0196](https://github.com/vmware/photon/wiki/Security-Updates-2-196) | Critical | 2019-Dec-20
 [PHSA-2019-2.0-0194](https://github.com/vmware/photon/wiki/Security-Updates-2-194) | Important | 2019-Dec-14
 [PHSA-2019-2.0-0193](https://github.com/vmware/photon/wiki/Security-Updates-2-193) | Critical | 2019-Dec-11

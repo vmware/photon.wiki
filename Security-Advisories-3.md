@@ -1,13 +1,15 @@
 ## PhotonOS release 3.0 advisories
 Advisory ID | Severity | Publish Date
 --- | --- | ---
-[PHSA-2019-3.0-0055](https://github.com/vmware/photon/wiki/Security-Updates-3.0-55) | Important | 2020-Feb-05
-[PHSA-2019-3.0-0054](https://github.com/vmware/photon/wiki/Security-Updates-3.0-54) | Moderate | 2020-Feb-04
-[PHSA-2019-3.0-0053](https://github.com/vmware/photon/wiki/Security-Updates-3.0-53) | Important | 2020-Jan-31
-[PHSA-2019-3.0-0052](https://github.com/vmware/photon/wiki/Security-Updates-3.0-52) | Important | 2020-Jan-28
-[PHSA-2019-3.0-0051](https://github.com/vmware/photon/wiki/Security-Updates-3.0-51) | Critical | 2020-Jan-23
-[PHSA-2019-3.0-0048](https://github.com/vmware/photon/wiki/Security-Updates-3.0-48) | Moderate | 2020-Jan-17
-[PHSA-2019-3.0-0047](https://github.com/vmware/photon/wiki/Security-Updates-3.0-47) | Critical | 2020-Jan-16
+[PHSA-2020-3.0-0058](https://github.com/vmware/photon/wiki/Security-Updates-3.0-58) | Moderate | 2020-Feb-15
+[PHSA-2020-3.0-0057](https://github.com/vmware/photon/wiki/Security-Updates-3.0-57) | Important | 2020-Feb-14
+[PHSA-2020-3.0-0055](https://github.com/vmware/photon/wiki/Security-Updates-3.0-55) | Important | 2020-Feb-05
+[PHSA-2020-3.0-0054](https://github.com/vmware/photon/wiki/Security-Updates-3.0-54) | Moderate | 2020-Feb-04
+[PHSA-2020-3.0-0053](https://github.com/vmware/photon/wiki/Security-Updates-3.0-53) | Important | 2020-Jan-31
+[PHSA-2020-3.0-0052](https://github.com/vmware/photon/wiki/Security-Updates-3.0-52) | Important | 2020-Jan-28
+[PHSA-2020-3.0-0051](https://github.com/vmware/photon/wiki/Security-Updates-3.0-51) | Critical | 2020-Jan-23
+[PHSA-2020-3.0-0048](https://github.com/vmware/photon/wiki/Security-Updates-3.0-48) | Moderate | 2020-Jan-17
+[PHSA-2020-3.0-0047](https://github.com/vmware/photon/wiki/Security-Updates-3.0-47) | Critical | 2020-Jan-16
 [PHSA-2019-3.0-0046](https://github.com/vmware/photon/wiki/Security-Updates-3.0-46) | Important | 2019-Dec-16
 [PHSA-2019-3.0-0045](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0045) | Important | 2019-Dec-09
 [PHSA-2019-3.0-0044](https://github.com/vmware/photon/wiki/Security-Updates-3.0-0044) | Important | 2019-Nov-27
