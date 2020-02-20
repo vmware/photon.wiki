@@ -24,6 +24,7 @@
 * [What packages are included in Minimal and Full?](#q-what-packages-are-included-in-minimal-and-full)
 * [How do I transfer or share files between Photon OS and my host machine?](#q-how-do-i-transfer-or-share-files-between-photon-and-my-host-machine)
 * [Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?](#q-why-is-the-iso-over-2gb-when-i-hear-that-photon-os-is-a-minimal-container-runtime)
+* [After updating Kernel rpm, VM fails to boot with Secure Boot?](#q-after-updating-Kernel-rpm-VM-fails-to-boot-with-secure-boot)
 
 ***
 
@@ -181,3 +182,14 @@ See [packages_minimal.json](https://github.com/vmware/photon/blob/dev/common/dat
 ## Q. Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?
 
 A. ISO includes a repository with all Photon OS packages. When you mount the ISO to a machine and boot to the Photon installer, you'll be able to choose the Photon Minimal installation option and the hypervisor-optimized Linux kernel, which will reduce the storage size.
+
+## Q. After updating Kernel rpm, VM fails to boot with Secure Boot?
+A. Add valid certificate to the firmware.  
+Steps   
+1. Download this certificate [vmware_sb2017.der](https://dl.bintray.com/vmware/photon/ova/vmware_sb2017.der)
+2. Copy the downloaded certificate to the directory containing Virtual Machine's files in the host.
+3. Power Off Virtual Machine if not already. 
+4. Remove .nvram file (Virtual Machine  name.nvram)
+5. Edit .vmx file to add following line    
+	uefi.secureBoot.dbDefault.file0 = "vmware_sb2017.der"
+6. Power On the Virtual Machine
