@@ -1,6 +1,7 @@
 ## PhotonOS release 3.0 advisories
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2020-3.0-0063](https://github.com/vmware/photon/wiki/Security-Updates-3.0-63) | Important | 2020-Feb-28
 [PHSA-2020-3.0-0060](https://github.com/vmware/photon/wiki/Security-Updates-3.0-60) | Critical | 2020-Feb-23
 [PHSA-2020-3.0-0059](https://github.com/vmware/photon/wiki/Security-Updates-3.0-59) | Important | 2020-Feb-20
 [PHSA-2020-3.0-0058](https://github.com/vmware/photon/wiki/Security-Updates-3.0-58) | Moderate | 2020-Feb-15
