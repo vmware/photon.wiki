@@ -8,6 +8,7 @@ Advisory ID | Severity | Publish Date
 [PHSA-2020-1.0-0277](https://github.com/vmware/photon/wiki/Security-Updates-1.0-277) | Critical | 2020-Feb-15
 [PHSA-2020-1.0-0276](https://github.com/vmware/photon/wiki/Security-Updates-1.0-276) | Important | 2020-Feb-13
 [PHSA-2020-1.0-0273](https://github.com/vmware/photon/wiki/Security-Updates-1.0-273) | Important | 2020-Feb-08
+[PHSA-2020-1.0-0272](https://github.com/vmware/photon/wiki/Security-Updates-1.0-272) | Critical | 2020-Feb-06
 [PHSA-2020-1.0-0271](https://github.com/vmware/photon/wiki/Security-Updates-1.0-271) | Important | 2020-Feb-05
 [PHSA-2020-1.0-0270](https://github.com/vmware/photon/wiki/Security-Updates-1.0-270) | Important | 2020-Feb-05
 [PHSA-2020-1.0-0268](https://github.com/vmware/photon/wiki/Security-Updates-1.0-268) | Critical | 2020-Jan-31
