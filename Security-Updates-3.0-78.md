@@ -21,7 +21,6 @@ libvirt - ['[CVE-2019-20485](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CV
 libtiff - ['[CVE-2019-14973](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-14973)']   
 yarn - ['[CVE-2019-15608](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-15608)']   
 ansible - ['[CVE-2020-1735](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-1735)', '[CVE-2019-10217](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-10217)', '[CVE-2019-10206](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-10206)', '[CVE-2020-1740](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-1740)', '[CVE-2020-1739](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-1739)', '[CVE-2019-14856](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-14856)']   
-httpd - ['[CVE-2020-1927](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-1927)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
