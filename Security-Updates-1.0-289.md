@@ -7,14 +7,13 @@ Issued on : 2020-04-21
 Affected Versions : Photon OS 1.0    
    
 ## Details   
-An update of {'haproxy', 'kubernetes', 'libvirt', 'nodejs10', 'file', 'sqlite-autoconf', 'nettle', 'erlang', 'PyYAML'} packages of Photon OS has been released.   
+An update of {'haproxy', 'kubernetes', 'libvirt', 'nodejs10', 'file', 'sqlite-autoconf', 'nettle', 'erlang'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Critical    
 nodejs10 - ['[CVE-2019-15606](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-15606)', '[CVE-2019-15605](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-15605)']    
 sqlite-autoconf - ['[CVE-2020-11656](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-11656)']    
 erlang - ['[CVE-2016-10253](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-10253)']    
-PyYAML - ['[CVE-2020-1747](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-1747)']    
 ### Important    
 haproxy - ['[CVE-2020-11100](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-11100)']    
 kubernetes - ['[CVE-2020-8552](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-8552)']    
