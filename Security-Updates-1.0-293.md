@@ -1,5 +1,4 @@
-
-rtant] Photon OS Security Update   
+# [Important] Photon OS Security Update   
 ## Summary   
 Advisory ID : PHSA-2020-1.0-0293    
 Type : Security   
