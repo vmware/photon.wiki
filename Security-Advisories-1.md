@@ -10,7 +10,7 @@ Advisory ID | Severity | Publish Date
 [PHSA-2020-1.0-0290](https://github.com/vmware/photon/wiki/Security-Updates-1.0-290) | Critical | 2020-Apr-23
 [PHSA-2020-1.0-0289](https://github.com/vmware/photon/wiki/Security-Updates-1.0-289) | Critical | 2020-Apr-21
 [PHSA-2020-1.0-0288](https://github.com/vmware/photon/wiki/Security-Updates-1.0-288) | Important | 2020-Apr-11
-[PHSA-2020-1.0-0287](https://github.com/vmware/photon/wiki/Security-Updates-1.0-287) | Important | 2020-Apr-04
+[PHSA-2020-1.0-0287](https://github.com/vmware/photon/wiki/Security-Updates-1.0-287) | Critical | 2020-Apr-04
 [PHSA-2020-1.0-0286](https://github.com/vmware/photon/wiki/Security-Updates-1.0-286) | Critical | 2020-Apr-02
 [PHSA-2020-1.0-0285](https://github.com/vmware/photon/wiki/Security-Updates-1.0-285) | Critical | 2020-Mar-20
 [PHSA-2020-1.0-0284](https://github.com/vmware/photon/wiki/Security-Updates-1.0-284) | Moderate | 2020-Mar-18
@@ -53,7 +53,7 @@ Advisory ID | Severity | Publish Date
 [PHSA-2019-1.0-0239](https://github.com/vmware/photon/wiki/Security-Updates-1.0-239) | Important | 2019-Jun-17
 [PHSA-2019-1.0-0238](https://github.com/vmware/photon/wiki/Security-Updates-1.0-238) | Important | 2019-Jun-13
 [PHSA-2019-1.0-0237](https://github.com/vmware/photon/wiki/Security-Updates-1.0-237) | Critical | 2019-Jun-12
-[PHSA-2019-1.0-0236](https://github.com/vmware/photon/wiki/Security-Updates-1.0-236) | Important | 2019-May-29
+[PHSA-2019-1.0-0236](https://github.com/vmware/photon/wiki/Security-Updates-1.0-236) | Critical | 2019-May-30
 [PHSA-2019-1.0-0235](https://github.com/vmware/photon/wiki/Security-Updates-1.0-235) | Important | 2019-May-23
 [PHSA-2019-1.0-0234](https://github.com/vmware/photon/wiki/Security-Updates-1.0-234) | Critical | 2019-May-17
 [PHSA-2019-1.0-0231](https://github.com/vmware/photon/wiki/Security-Updates-1.0-231) | Important | 2019-May-03
