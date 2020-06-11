@@ -15,7 +15,18 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Raspberry Pi3 Image | Pre-packaged and tested Raspberry Pi3 Image (Version 3.0 onwards) on ARM64 architecture. |
 
 **Downloading Photon OS 3.0 Revision 2**
-------------------------------
+#### Photon OS 3.0 Revision 2 Update2 Binaries ####
+Jun 11, 2020
+An update to 3.0 revision 2 Update2 binaries are now available. 
+
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO x86_64](https://packages.vmware.com/photon/3.0/Rev2/iso/Update2/photon-3.0-a0f216d.iso) | 5.2G | 250ade2baa1b3a23041d04e3b0cff66238245457 | 93dbe2f18c40863db435f3dbc9610ab1 |
+| [Minimal ISO x86_64](https://packages.vmware.com/photon/3.0/Rev2/iso/Update2/photon-minimal-3.0-a0f216d.iso) | 281M | a5acf94d564f63a174a9de200e04ab6cfe2451f2 | 7b2127ea23a6fd77dcd3a6aa6a89d938 |
+| [OVA-hw11](https://packages.vmware.com/photon/3.0/Rev2/ova/Update1/photon-hw11-3.0-0a85037c.ova) | 167M | 5fb833cd863c42ad89dab6b7b312e2e8f1c0c8b8 | ae781933f2ca713f9b4879f59deba1c8 |
+| [OVA-hw13_uefi](https://packages.vmware.com/photon/3.0/Rev2/ova/Update1/photon-hw13_uefi-3.0-074f0525.ova) | 166M | 30f54081f01d32c0de14ade040c4493a381d2d90  | 906a8268bf38197d10cce9f2de69cf23 |
+
+-----------------------------
 
 #### Photon OS 3.0 Revision 2 Update1 Binaries ####
 Feb 7, 2020
