@@ -1,6 +1,10 @@
 ## PhotonOS release 2.0 advisories    
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2020-2.0-0259](https://github.com/vmware/photon/wiki/Security-Updates-2-259) | Critical | 2020-Jul-03
+[PHSA-2020-2.0-0258](https://github.com/vmware/photon/wiki/Security-Updates-2-258) | Important | 2020-Jul-02
+[PHSA-2020-2.0-0257](https://github.com/vmware/photon/wiki/Security-Updates-2-257) | Critical | 2020-Jun-30
+[PHSA-2020-2.0-0256](https://github.com/vmware/photon/wiki/Security-Updates-2-256) | Critical | 2020-Jun-27
 [PHSA-2020-2.0-0255](https://github.com/vmware/photon/wiki/Security-Updates-2-255) | Moderate | 2020-Jun-26
 [PHSA-2020-2.0-0254](https://github.com/vmware/photon/wiki/Security-Updates-2-254) | Critical | 2020-Jun-18
 [PHSA-2020-2.0-0253](https://github.com/vmware/photon/wiki/Security-Updates-2-253) | Important | 2020-Jun-13
