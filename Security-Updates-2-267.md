@@ -1,0 +1,25 @@
+# [Important] Photon OS Security Update   
+## Summary   
+Advisory ID : PHSA-2020-2.0-0267    
+Type : Security   
+Severity : {'Moderate', 'Important'}    
+Issued on : 2020-07-30   
+Affected Versions : Photon OS 2.0    
+   
+## Details   
+An update of {'grub2'} packages of Photon OS has been released.   
+This updates fixes CVE-2020-10713 commonly known as BootHole.    
+   
+## Affected Packages:    
+### Important    
+grub2 - ['[CVE-2020-10713](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-10713)']    
+### Moderate    
+grub2 - ['[CVE-2020-15707](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-15707)', '[CVE-2020-14311](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-14311)', '[CVE-2020-15706](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-15706)', '[CVE-2020-14310](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-14310)', '[CVE-2020-14308](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-14308)', '[CVE-2020-15705](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-15705)', '[CVE-2020-14309](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-14309)']   
+   
+## Solution     
+Update the affected packages (tdnf update _package_)     
+## Updated Packages Information    
+grub2-lang-2.04-1.ph2.x86_64.rpm , sha256 : 08151e89e129d17753b553f55eaee7d9f92f466b4d7fc553c6a219de2728ac8f , size : 1.6M , build_date : Thu, 30 Jul 2020 03:14:35 UTC    
+grub2-2.04-1.ph2.x86_64.rpm , sha256 : e0b1bb73924e9e3e206a5a9dbf29b3840c1f5f778fba3b54fcc27cace1d008e4 , size : 5.8M , build_date : Thu, 30 Jul 2020 03:14:35 UTC    
+grub2-efi-2.04-1.ph2.x86_64.rpm , sha256 : 49b0cf3c925ed26954f022af42d890c57d0dbaa727c5adbe95db2677a80eabbb , size : 6.1M , build_date : Thu, 30 Jul 2020 03:14:35 UTC    
+grub2-pc-2.04-1.ph2.x86_64.rpm , sha256 : eb6e1b1a7890834819c40ce0eafd531494d54b4b30fd923e4fae192eecb54bfe , size : 5.3M , build_date : Thu, 30 Jul 2020 03:14:35 UTC    
