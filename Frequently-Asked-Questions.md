@@ -25,6 +25,7 @@
 * [How do I transfer or share files between Photon OS and my host machine?](#q-how-do-i-transfer-or-share-files-between-photon-and-my-host-machine)
 * [Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?](#q-why-is-the-iso-over-2gb-when-i-hear-that-photon-os-is-a-minimal-container-runtime)
 * [After updating Kernel rpm, VM fails to boot with Secure Boot?](#q-after-updating-Kernel-rpm-VM-fails-to-boot-with-secure-boot)
+* [How to mitigate BootHole issue in Photon OS?](#q-how-to-mitigate-boothole-issue-in-photon-os)
 
 ***
 
@@ -204,4 +205,11 @@ Steps:
 	$ sha256sum /boot/efi/EFI/Boot/*.efi   
 	bc5769ca377ed6c7149d884496f3602e905d7a8d4935b134557584543818ee2d  /boot/efi/EFI/Boot/bootx64.efi      
  	c5c342488b5ff89f19120e44dde7ffdb169909db5c16603c7b8d52af749bb3d7  /boot/efi/EFI/Boot/grubx64.efi      
-
+## Q. How to mitigate BootHole issue in Photon OS?
+A. Update bootloader binaries and dbx.     
+Steps:   
+1. Update bootloader binaries, see [instructions](https://github.com/vmware/photon/wiki/Frequently-Asked-Questions#q-after-updating-Kernel-rpm-VM-fails-to-boot-with-secure-boot)    
+2. Apply DBX update   
+	$ tdnf install -y dbxtool   
+	$ wget http://uefi.org/sites/default/files/resources/dbxupdate_x64.bin   
+	$ dbxtool -a dbxupdate_x64.bin  
