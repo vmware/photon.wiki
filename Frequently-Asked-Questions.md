@@ -184,12 +184,24 @@ See [packages_minimal.json](https://github.com/vmware/photon/blob/dev/common/dat
 A. ISO includes a repository with all Photon OS packages. When you mount the ISO to a machine and boot to the Photon installer, you'll be able to choose the Photon Minimal installation option and the hypervisor-optimized Linux kernel, which will reduce the storage size.
 
 ## Q. After updating Kernel rpm, VM fails to boot with Secure Boot?
-A. Add valid certificate to the firmware.  
-Steps   
-1. Download this certificate [vmware_sb2017.der](https://dl.bintray.com/vmware/photon/ova/vmware_sb2017.der)
-2. Copy the downloaded certificate to the directory containing Virtual Machine's files in the host.
-3. Power Off Virtual Machine if not already. 
-4. Remove .nvram file (Virtual Machine  name.nvram)
-5. Edit .vmx file to add following line    
-	uefi.secureBoot.dbDefault.file0 = "vmware_sb2017.der"
-6. Power On the Virtual Machine
+A. Update bootloader binaries (shim and grub2)          
+Steps:      
+1. Download bootloader binaries.    
+	$ wget https://github.com/vmware/photon/raw/3.0/installer/EFI_x86_64/BOOT/bootx64.efi    
+	$ wget https://github.com/vmware/photon/raw/3.0/installer/EFI_x86_64/BOOT/grubx64.efi     
+2. Mount EFI Special partition (ESP)   
+	ESP on Photon OS 3.0 rev2 release is mounted to /boot/efi, skip this step and go to step (3).   
+	ESP on previous releases can be found by running fdisk;     
+	$ fdisk -l | grep "EFI System"    
+    	/dev/sda2  10240    26623    16384   8M EFI System    
+    	$ mkdir -p /boot/efi       
+    	$ mount /dev/sda2 /boot/efi    
+
+3. Copy downloaded binaries to /EFI/Boot folder of ESP, replacing existing ones.     
+	$ cp bootx64.efi /boot/efi/EFI/Boot   
+	$ cp grubx64.efi /boot/efi/EFI/Boot     
+4. Check shasum     
+	$ sha256sum /boot/efi/EFI/Boot/*.efi   
+	bc5769ca377ed6c7149d884496f3602e905d7a8d4935b134557584543818ee2d  /boot/efi/EFI/Boot/bootx64.efi      
+ 	c5c342488b5ff89f19120e44dde7ffdb169909db5c16603c7b8d52af749bb3d7  /boot/efi/EFI/Boot/grubx64.efi      
+
