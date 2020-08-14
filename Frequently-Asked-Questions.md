@@ -212,4 +212,4 @@ Steps:
 2. Apply DBX update   
 	$ tdnf install -y dbxtool   
 	$ wget http://uefi.org/sites/default/files/resources/dbxupdate_x64.bin   
-	$ dbxtool -a dbxupdate_x64.bin  
+	$ dbxtool -a -f dbxupdate_x64.bin  
