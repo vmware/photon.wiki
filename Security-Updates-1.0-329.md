@@ -11,8 +11,8 @@ An update of {'linux-esx', 'linux'} packages of Photon OS has been released.
    
 ## Affected Packages:    
 ### Important    
-linux-esx - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']    
-linux - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']    
+linux-esx - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']    
+linux - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']    
 ### Moderate    
 linux-esx - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']   
 linux - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']   
