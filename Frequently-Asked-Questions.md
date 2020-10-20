@@ -26,7 +26,7 @@
 * [Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?](#q-why-is-the-iso-over-2gb-when-i-hear-that-photon-os-is-a-minimal-container-runtime)
 * [After updating Kernel rpm, VM fails to boot with Secure Boot?](#q-after-updating-Kernel-rpm-VM-fails-to-boot-with-secure-boot)
 * [How to mitigate BootHole issue in Photon OS?](#q-how-to-mitigate-boothole-issue-in-photon-os)
-
+* [Migrate existing rpm repository to packages.vmware.com](#q-migrate-existing-rpm-repository-to-packages.vmware.com)
 ***
 
 ## Q. What is Photon OS?
@@ -213,3 +213,10 @@ Steps:
 	$ tdnf install -y dbxtool   
 	$ wget http://uefi.org/sites/default/files/resources/dbxupdate_x64.bin   
 	$ dbxtool -a -f dbxupdate_x64.bin  
+## Q. Migrate existing rpm repository to packages.vmware.com
+A. Perform either of the following methods
+	1. Update photon-repos rpm to latest
+		$ tdnf update photon-repos
+	2.  Edit the .repo files under /etc/yum.repos.d to point to packages.vmware.com
+		$ cd /etc/yum.repos.d
+		$ sed -i 's/dl.bintray.com\/vmware/packages.vmware.com\/photon\/$releasever/g' photon.repo photon-updates.repo photon-extras.repo photon-debuginfo.repo
