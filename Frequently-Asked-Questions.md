@@ -214,9 +214,9 @@ Steps:
 	$ wget http://uefi.org/sites/default/files/resources/dbxupdate_x64.bin   
 	$ dbxtool -a -f dbxupdate_x64.bin  
 ## Q. Migrate existing rpm repository to packages.vmware.com
-A. Perform either of the following methods
-	1. Update photon-repos rpm to latest
-		$ tdnf update photon-repos
-	2.  Edit the .repo files under /etc/yum.repos.d to point to packages.vmware.com
-		$ cd /etc/yum.repos.d
-		$ sed -i 's/dl.bintray.com\/vmware/packages.vmware.com\/photon\/$releasever/g' photon.repo photon-updates.repo photon-extras.repo photon-debuginfo.repo
+A. Perform either of the following methods      
+	1. Update photon-repos rpm to latest         
+		$ tdnf update photon-repos     
+	2.  Edit the .repo files under /etc/yum.repos.d to point to packages.vmware.com           
+		$ cd /etc/yum.repos.d        
+		$ sed -i 's/dl.bintray.com\\/vmware/packages.vmware.com\\/photon\\/$releasever/g' photon.repo photon-updates.repo photon-extras.repo photon-debuginfo.repo
