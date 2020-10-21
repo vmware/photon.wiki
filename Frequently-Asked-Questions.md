@@ -220,3 +220,5 @@ A. Perform either of the following methods
 	2.  Edit the .repo files under /etc/yum.repos.d to point to packages.vmware.com           
 		$ cd /etc/yum.repos.d        
 		$ sed -i 's/dl.bintray.com\\/vmware/packages.vmware.com\\/photon\\/$releasever/g' photon.repo photon-updates.repo photon-extras.repo photon-debuginfo.repo
+
+The artifacts published as part of Photon have been refreshed to point to the new repository location for 3.0 release. The latest ISO and ova can be downloaded from [this](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#photon-os-30-revision-3-binaries) location.

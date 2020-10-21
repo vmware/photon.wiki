@@ -15,9 +15,9 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Raspberry Pi3 Image | Pre-packaged and tested Raspberry Pi3 Image (Version 3.0 onwards) on ARM64 architecture. |
 
 **Downloading Photon OS 3.0 Revision 3**
-#### Photon OS 3.0 Revision 2 Update3 Binaries ####
+#### Photon OS 3.0 Revision 3 Binaries ####
 Aug 14, 2020
-An update to 3.0 revision 2 Update3 binaries are now available. 
+Photon OS 3.0 revision 3 binaries are now available. 
 
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
