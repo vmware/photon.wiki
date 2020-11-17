@@ -27,6 +27,7 @@
 * [After updating Kernel rpm, VM fails to boot with Secure Boot?](#q-after-updating-Kernel-rpm-VM-fails-to-boot-with-secure-boot)
 * [How to mitigate BootHole issue in Photon OS?](#q-how-to-mitigate-boothole-issue-in-photon-os)
 * [Migrate existing rpm repository to packages.vmware.com](#q-migrate-existing-rpm-repository-to-packages.vmware.com)
+* [Kernel panic at boot with "Kernel panic - not syncing initramfs file already exists ..."?](#q-kernel-panic-at-boot-with-kernel-panic-not-syncing-initramfs-file-already-exists-...)
 ***
 
 ## Q. What is Photon OS?
@@ -215,10 +216,31 @@ Steps:
 	$ dbxtool -a -f dbxupdate_x64.bin  
 ## Q. Migrate existing rpm repository to packages.vmware.com
 A. Perform either of the following methods      
-	1. Update photon-repos rpm to latest         
-		$ tdnf update photon-repos     
-	2.  Edit the .repo files under /etc/yum.repos.d to point to packages.vmware.com           
-		$ cd /etc/yum.repos.d        
-		$ sed -i 's/dl.bintray.com\\/vmware/packages.vmware.com\\/photon\\/$releasever/g' photon.repo photon-updates.repo photon-extras.repo photon-debuginfo.repo
+1. Update photon-repos rpm to latest         
+	$ tdnf update photon-repos     
+2.  Edit the .repo files under /etc/yum.repos.d to point to packages.vmware.com           
+	$ cd /etc/yum.repos.d        
+	$ sed -i 's/dl.bintray.com\\/vmware/packages.vmware.com\\/photon\\/$releasever/g' photon.repo photon-updates.repo photon-extras.repo photon-debuginfo.repo
 
-The artifacts published as part of Photon have been refreshed to point to the new repository location for 3.0 release. The latest ISO and ova can be downloaded from [this](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#photon-os-30-revision-3-binaries) location.
+The artifacts published as part of Photon have been refreshed to point to the new repository location for 3.0 release. The latest ISO and ova can be downloaded from [this](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#photon-os-30-revision-3-binaries) location.   
+## Q. Kernel panic at boot with Kernel panic - not syncing initramfs file already exists ..."?
+A. This is a known regression linux-esx of Photon OS 3.0 of the following published versions;         
+        linux-esx-4.19.150-3.ph3       
+        linux-esx-4.19.154-1.ph3       
+        linux-esx-4.19.154-3.ph3      
+
+Solution to boot the system from the current state – boot without initrd:
+1. Reboot
+2. Go to grub menu
+3. Press ‘e’
+4. Remove last 3 lines (if statement with initrd command inside)
+5. Ctrl+x    
+
+System should be successfully booted.
+
+Once booted, there are several ways to fix it. Choose one among below
+1.  Upgrade linux-esx to higher than 4.19.154-3 (if available)
+2.  Downgrade linux-esx to version below 4.19.150-3
+3.  Stay on current kernel, but disable initrd in /boot/grub/grub.cfg
+
+
