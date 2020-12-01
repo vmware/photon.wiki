@@ -16,10 +16,10 @@ linux-secure - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-2566
 linux-esx - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']    
 linux-aws - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']    
 ### Moderate    
-linux - ['[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
-linux-secure - ['[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
-linux-esx - ['[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
-linux-aws - ['[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
+linux - ['[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
+linux-secure - ['[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
+linux-esx - ['[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
+linux-aws - ['[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
@@ -46,3 +46,4 @@ linux-secure-docs-4.9.243-1.ph2.x86_64.rpm , sha256 : 875ea5b510aace98a78def700e
 linux-secure-lkcm-4.9.243-1.ph2.x86_64.rpm , sha256 : 67808ed23b79604fed8c0a9807f964081b1c2502a0b0add3d02fbc4b07e99220 , size : 29K , build_date : Sat, 14 Nov 2020 05:46:11 UTC    
 linux-sound-4.9.243-1.ph2.x86_64.rpm , sha256 : 1ac211dbd0962f83673cb18c4666175de26d686e7e5956e80b668d12a2046983 , size : 273K , build_date : Sat, 14 Nov 2020 05:50:02 UTC    
 linux-tools-4.9.243-1.ph2.x86_64.rpm , sha256 : 059b3cbdd5e7581f5b1fdfceaff814a93c6b8c5eefda6325c9a29e31109af12f , size : 8.3M , build_date : Sat, 14 Nov 2020 05:50:02 UTC    
+
