@@ -7,25 +7,25 @@ Issued on : 2020-11-17
 Affected Versions : Photon OS 1.0    
    
 ## Details   
-An update of {'mysql', 'pam_tacplus', 'apache-tomcat', 'linux-esx', 'python3', 'linux', 'ruby'} packages of Photon OS has been released.   
+An update of {'python3', 'linux', 'linux-esx', 'pam_tacplus', 'mysql', 'ruby', 'apache-tomcat'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Critical    
-pam_tacplus - ['[CVE-2020-27743](https://nvd.nist.gov/vuln/detail/CVE-2020-27743)']    
 python3 - ['[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)']    
+pam_tacplus - ['[CVE-2020-27743](https://nvd.nist.gov/vuln/detail/CVE-2020-27743)']    
 ### Important    
-linux-esx - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)', '[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']    
-linux - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)', '[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']    
+linux - ['[CVE-2020-25705](https://nvd.nist.gov/vuln/detail/CVE-2020-25705)', '[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)', '[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)', '[CVE-2020-25643](https://nvd.nist.gov/vuln/detail/CVE-2020-25643)']    
+linux-esx - ['[CVE-2020-25705](https://nvd.nist.gov/vuln/detail/CVE-2020-25705)', '[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)', '[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)', '[CVE-2020-25643](https://nvd.nist.gov/vuln/detail/CVE-2020-25643)']    
 ruby - ['[CVE-2020-25613](https://nvd.nist.gov/vuln/detail/CVE-2020-25613)']    
 ### Moderate    
-linux-esx - ['[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']   
-mysql - ['[CVE-2020-14789](https://nvd.nist.gov/vuln/detail/CVE-2020-14789)', '[CVE-2020-14867](https://nvd.nist.gov/vuln/detail/CVE-2020-14867)', '[CVE-2020-14827](https://nvd.nist.gov/vuln/detail/CVE-2020-14827)', '[CVE-2020-14765](https://nvd.nist.gov/vuln/detail/CVE-2020-14765)', '[CVE-2020-14776](https://nvd.nist.gov/vuln/detail/CVE-2020-14776)', '[CVE-2020-14760](https://nvd.nist.gov/vuln/detail/CVE-2020-14760)', '[CVE-2020-14793](https://nvd.nist.gov/vuln/detail/CVE-2020-14793)', '[CVE-2020-14672](https://nvd.nist.gov/vuln/detail/CVE-2020-14672)', '[CVE-2020-14790](https://nvd.nist.gov/vuln/detail/CVE-2020-14790)', '[CVE-2020-14869](https://nvd.nist.gov/vuln/detail/CVE-2020-14869)', '[CVE-2020-14775](https://nvd.nist.gov/vuln/detail/CVE-2020-14775)', '[CVE-2020-14812](https://nvd.nist.gov/vuln/detail/CVE-2020-14812)', '[CVE-2020-14769](https://nvd.nist.gov/vuln/detail/CVE-2020-14769)']   
-linux - ['[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']   
+linux - ['[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']   
+linux-esx - ['[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']   
 apache-tomcat - ['[CVE-2020-13943](https://nvd.nist.gov/vuln/detail/CVE-2020-13943)']   
+mysql - ['[CVE-2020-14776](https://nvd.nist.gov/vuln/detail/CVE-2020-14776)', '[CVE-2020-14765](https://nvd.nist.gov/vuln/detail/CVE-2020-14765)', '[CVE-2020-14812](https://nvd.nist.gov/vuln/detail/CVE-2020-14812)', '[CVE-2020-14867](https://nvd.nist.gov/vuln/detail/CVE-2020-14867)', '[CVE-2020-14775](https://nvd.nist.gov/vuln/detail/CVE-2020-14775)', '[CVE-2020-14790](https://nvd.nist.gov/vuln/detail/CVE-2020-14790)', '[CVE-2020-14793](https://nvd.nist.gov/vuln/detail/CVE-2020-14793)', '[CVE-2020-14789](https://nvd.nist.gov/vuln/detail/CVE-2020-14789)', '[CVE-2020-14672](https://nvd.nist.gov/vuln/detail/CVE-2020-14672)', '[CVE-2020-14769](https://nvd.nist.gov/vuln/detail/CVE-2020-14769)', '[CVE-2020-14827](https://nvd.nist.gov/vuln/detail/CVE-2020-14827)', '[CVE-2020-14760](https://nvd.nist.gov/vuln/detail/CVE-2020-14760)', '[CVE-2020-14869](https://nvd.nist.gov/vuln/detail/CVE-2020-14869)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.   
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.   
 ## Updated Packages Information    
 apache-tomcat-8.5.51-5.ph1.noarch.rpm , sha256 : d24ecf6f07cedd14620f9ee36b89ff47261d59b5bf975deb6ea2780e4af202ae , size : 8.0M , build_date : Sat, 14 Nov 2020 03:40:40 UTC    
 linux-api-headers-4.4.243-1.ph1.noarch.rpm , sha256 : 067446eb1b3f52b33fef75aad7ea75341fbca5e8bf57c2999620d162a680b7a7 , size : 1.1M , build_date : Sat, 14 Nov 2020 02:53:33 UTC    
