@@ -69,7 +69,7 @@ Going back to our JSON file, **repos** is a multi-value setting that tells RPM-O
 root [ /srv/rpm-ostree ]# cat /etc/yum.repos.d/photon.repo 
 [photon]
 name=VMware Photon Linux 1.0(x86_64)
-baseurl=https://dl.bintray.com/vmware/photon_release_1.0_x86_64
+baseurl=https://packages.vmware.com/photon/photon_release_1.0_x86_64
 gpgkey=file:///etc/pki/rpm-gpg/VMWARE-RPM-GPG-KEY
 gpgcheck=1
 enabled=1
@@ -77,7 +77,7 @@ skip_if_unavailable=True
 ```
 In this case, `rpm-ostree` is instructed to download its packages in RPM format from the bintray URL, that is the location of an online RPMS repo maintained by the WMware Photon OS team. To make sure those packages are genuine, signed by VMware, the signature is checked against the official VMware public key.
 
-So what's in an RPMS repository? If we point the browser to https://dl.bintray.com/vmware/photon_release_1.0_x86_64, we can see there are three top directories:
+So what's in an RPMS repository? If we point the browser to https://packages.vmware.com/photon/photon_release_1.0_x86_64, we can see there are three top directories:
 * noarch - where all packages that don't depend on the architecture reside. Those may contain scripts, platform neutral source files, configuration.
 * x86_64 - platform dependent packages for Intel 32 and 64 bits CPUs.
 * repodata - internal repo management data, like a catalog of all packages, and for every package its name, id, version, architecture and full path file/directory list. There is also a compressed XML file containing the history of changelogs extracted from github, as packages in RPM format were built by Photon OS team members from sources.

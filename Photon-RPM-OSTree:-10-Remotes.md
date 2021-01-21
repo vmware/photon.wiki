@@ -9,7 +9,7 @@ photon
 We can inquiry about the URL for that remote name, which for the default host is the expected Photon OS online OSTree repo.
 ```
 root@photon-host-def [ ~ ]# ostree remote show-url photon
-https://dl.bintray.com/vmware/photon/rpm-ostree/1.0
+https://packages.vmware.com/photon/photon/rpm-ostree/1.0
 ```
 But where is this information stored? The repo's config file has it.
 ```
@@ -19,7 +19,7 @@ repo_version=1
 mode=bare
 
 [remote "photon"]
-url=https://dl.bintray.com/vmware/photon/rpm-ostree/1.0
+url=https://packages.vmware.com/photon/photon/rpm-ostree/1.0
 gpg-verify=false
 ```
 
