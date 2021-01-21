@@ -67,9 +67,9 @@ An update to 3.0 revision 2 ISOs is now available. This release is intended for 
 
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/Update1/photon-3.0-a0f216d.iso) | 5.2G | b061877005730011d7b6dfd649d36b5366bb3109 | 99733995dfca007fb3468175013d2367 |
-| [Minimal ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/Update1/photon-minimal-3.0-a0f216d.iso) | 281M | 090f5c98b6b8406dbc3ad856aa1ed23bad1ce5b0 | 364b1588c94f257ff5dd02ebf3846d57 |
-| [Full ISO arm64](https://dl.bintray.com/vmware/photon/3.0/Rev2/iso/Update1/photon-3.0-1ca1d7be-aarch64.iso) | 3.5G | 782e1648c665be461f6bc6023a5c1420de420e15 | 1be344a349fb0726246c93eed321ff47 |
+| [Full ISO x86_64](http://packages.vmware.com/photon/3.0/Rev2/iso/Update1/photon-3.0-a0f216d.iso) | 5.2G | b061877005730011d7b6dfd649d36b5366bb3109 | 99733995dfca007fb3468175013d2367 |
+| [Minimal ISO x86_64](http://packages.vmware.com/photon/3.0/Rev2/iso/Update1/photon-minimal-3.0-a0f216d.iso) | 281M | 090f5c98b6b8406dbc3ad856aa1ed23bad1ce5b0 | 364b1588c94f257ff5dd02ebf3846d57 |
+| [Full ISO arm64](https://packages.vmware.com/photon/3.0/Rev2/iso/Update1/photon-3.0-1ca1d7be-aarch64.iso) | 3.5G | 782e1648c665be461f6bc6023a5c1420de420e15 | 1be344a349fb0726246c93eed321ff47 |
 
 #### Photon OS 3.0 Revision 2 Binaries ####
 Nov 7, 2019
@@ -77,15 +77,15 @@ Photon OS 3.0 Revision 2 General Availability Release is available now! Choose t
 
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-3.0-58f9c74.iso) | 5.2G | 545a9d0d53cb2109381bd9ae9eb837579f2ef1ee | 2ece2dfcdcdf098e36100a2085937dca |
-| [Minimal ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-minimal-3.0-58f9c74.iso) | 280M | ae28558e57f5d8aefb8b479c9fac7473079156e1 | 187dfb1e6bc5e47606c667e9042f86a4 |
-| [Full ISO arm64](https://dl.bintray.com/vmware/photon/3.0/Rev2/iso/photon-3.0-58f9c743-aarch64.iso) | 3.5G | 16848687d4d7cf393a413f3a24728b2cf042191d | 46d929c644debd27ee9fd37d35046921 |
-| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/Rev2/ova/photon-hw11-3.0-9355405.ova) | 169M | f4c22463e4567e6cd9becdbb2a178b4b916ffff9 | 514e9d9597eea5f1694df9717cffb80b |
-| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/Rev2/ova/photon-hw13_uefi-3.0-9355405.ova) | 165M | 7cea6b552c66a6ceb6e8023938f9788179d8f697 | 6a24a68b1e56ee35c4a207ef15de261b |
-| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/Rev2/ami/photon-ami-3.0-9355405.tar.gz ) | 172M | 85949657c857fee6a4417ca72ec010da81ed09e9  | e80bd2f0991a5091d83b3b3ae6e100df |
-| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/Rev2/gce/photon-gce-3.0-9355405.tar.gz) | 456M | a97425523518a54a6e20114419cb6fb0e5900039 | c5cffb418372b72bb48a66549ee25fbf |
-| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/Rev2/azure/photon-azure-3.0-9355405.vhd.tar.gz) | 180M | c2a5438574f0b8b62d792042c7edfb655f61acdf | 24b70b81f7e3cb026e4e43bcb0650a5f |
-| [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/Rev2/rpi3/photon-rpi3-3.0-9355405.tar.xz) | 61M | 9f44bde819862eeb0c6cbfcd06fab6a48ba36594| 2ca56e575e37fc7b911dd934e5089432 |
+| [Full ISO x86_64](http://packages.vmware.com/photon/3.0/Rev2/iso/photon-3.0-58f9c74.iso) | 5.2G | 545a9d0d53cb2109381bd9ae9eb837579f2ef1ee | 2ece2dfcdcdf098e36100a2085937dca |
+| [Minimal ISO x86_64](http://packages.vmware.com/photon/3.0/Rev2/iso/photon-minimal-3.0-58f9c74.iso) | 280M | ae28558e57f5d8aefb8b479c9fac7473079156e1 | 187dfb1e6bc5e47606c667e9042f86a4 |
+| [Full ISO arm64](https://packages.vmware.com/photon/3.0/Rev2/iso/photon-3.0-58f9c743-aarch64.iso) | 3.5G | 16848687d4d7cf393a413f3a24728b2cf042191d | 46d929c644debd27ee9fd37d35046921 |
+| [OVA with virtual hardware v11](http://packages.vmware.com/photon/3.0/Rev2/ova/photon-hw11-3.0-9355405.ova) | 169M | f4c22463e4567e6cd9becdbb2a178b4b916ffff9 | 514e9d9597eea5f1694df9717cffb80b |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://packages.vmware.com/photon/3.0/Rev2/ova/photon-hw13_uefi-3.0-9355405.ova) | 165M | 7cea6b552c66a6ceb6e8023938f9788179d8f697 | 6a24a68b1e56ee35c4a207ef15de261b |
+| [Amazon AMI](http://packages.vmware.com/photon/3.0/Rev2/ami/photon-ami-3.0-9355405.tar.gz ) | 172M | 85949657c857fee6a4417ca72ec010da81ed09e9  | e80bd2f0991a5091d83b3b3ae6e100df |
+| [Google GCE](http://packages.vmware.com/photon/3.0/Rev2/gce/photon-gce-3.0-9355405.tar.gz) | 456M | a97425523518a54a6e20114419cb6fb0e5900039 | c5cffb418372b72bb48a66549ee25fbf |
+| [Azure VHD](http://packages.vmware.com/photon/3.0/Rev2/azure/photon-azure-3.0-9355405.vhd.tar.gz) | 180M | c2a5438574f0b8b62d792042c7edfb655f61acdf | 24b70b81f7e3cb026e4e43bcb0650a5f |
+| [Raspberry Pi3 Image](http://packages.vmware.com/photon/3.0/Rev2/rpi3/photon-rpi3-3.0-9355405.tar.xz) | 61M | 9f44bde819862eeb0c6cbfcd06fab6a48ba36594| 2ca56e575e37fc7b911dd934e5089432 |
 
 **Downloading Photon OS 3.0 GA**
 ------------------------------
@@ -94,14 +94,14 @@ Photon OS 3.0 General Availability Release is available now! Choose the download
 #### Photon OS 3.0 GA Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO x86_64](http://dl.bintray.com/vmware/photon/3.0/GA/iso/photon-3.0-26156e2.iso) | 3.8G | 1c38dd6d00e11d3cbf7768ce93fc3eb8913a9673 | f875d1bedd51ea52cf0e6cf510b93298 |
-| [Full ISO arm64](https://dl.bintray.com/vmware/photon/3.0/GA/iso/photon-3.0-26156e2d-aarch64.iso) | 2.5G | f4058be17864358afa93ce921800adeda2c39399  | 166611311430b697dff89ef0acbb2a8c |
-| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/GA/ova/photon-hw11-3.0-26156e2.ova) | 155M | 5394b482ef10261d5bb732601572539c2ddba3ed | 1f17d61ed42307186dc5b1af5fcfb1c6 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/GA/ova/photon-hw13_uefi-3.0-26156e2.ova) | 153M | 60e99dc579344e86a4501f5e1c547cfaf68ac8fa | 272f8d3571dd991beda15d4e77092453 |
-| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/GA/ami/photon-ami-3.0-26156e2.tar.gz ) | 161M | 2a89a4ea4e810a97c4d487a41ad7396e6f6a030f  | c48c721867ef5b1c4b95d570ab1b795d |
-| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/GA/gce/photon-gce-3.0-26156e2.tar.gz) | 409M | 7d2b8a27f50503aac7a9537486b215f9eb66057f | f7a1778fa685bce53e5707dedbd03128 |
-| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/GA/azure/photon-azure-3.0-26156e2.vhd.tar.gz) | 180M | ee2dc260827474743d78e94c2457fa6ad444c562 | 0f02e42189dabbb10a0466df3ee51fa0 |
-| [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/GA/rpi3/photon-rpi3-3.0-26156e2.tar.xz) | 53M | f11515e5d8ab53b328789ff0b27aceb121c1772f  | 260d38877a2332db9f05656ef5193d1f |
+| [Full ISO x86_64](http://packages.vmware.com/photon/3.0/GA/iso/photon-3.0-26156e2.iso) | 3.8G | 1c38dd6d00e11d3cbf7768ce93fc3eb8913a9673 | f875d1bedd51ea52cf0e6cf510b93298 |
+| [Full ISO arm64](https://packages.vmware.com/photon/3.0/GA/iso/photon-3.0-26156e2d-aarch64.iso) | 2.5G | f4058be17864358afa93ce921800adeda2c39399  | 166611311430b697dff89ef0acbb2a8c |
+| [OVA with virtual hardware v11](http://packages.vmware.com/photon/3.0/GA/ova/photon-hw11-3.0-26156e2.ova) | 155M | 5394b482ef10261d5bb732601572539c2ddba3ed | 1f17d61ed42307186dc5b1af5fcfb1c6 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://packages.vmware.com/photon/3.0/GA/ova/photon-hw13_uefi-3.0-26156e2.ova) | 153M | 60e99dc579344e86a4501f5e1c547cfaf68ac8fa | 272f8d3571dd991beda15d4e77092453 |
+| [Amazon AMI](http://packages.vmware.com/photon/3.0/GA/ami/photon-ami-3.0-26156e2.tar.gz ) | 161M | 2a89a4ea4e810a97c4d487a41ad7396e6f6a030f  | c48c721867ef5b1c4b95d570ab1b795d |
+| [Google GCE](http://packages.vmware.com/photon/3.0/GA/gce/photon-gce-3.0-26156e2.tar.gz) | 409M | 7d2b8a27f50503aac7a9537486b215f9eb66057f | f7a1778fa685bce53e5707dedbd03128 |
+| [Azure VHD](http://packages.vmware.com/photon/3.0/GA/azure/photon-azure-3.0-26156e2.vhd.tar.gz) | 180M | ee2dc260827474743d78e94c2457fa6ad444c562 | 0f02e42189dabbb10a0466df3ee51fa0 |
+| [Raspberry Pi3 Image](http://packages.vmware.com/photon/3.0/GA/rpi3/photon-rpi3-3.0-26156e2.tar.xz) | 53M | f11515e5d8ab53b328789ff0b27aceb121c1772f  | 260d38877a2332db9f05656ef5193d1f |
 
 ***Photon OS 3.0 AMI ID***
 -------------------------
@@ -120,13 +120,13 @@ Photon OS 3.0 Release is available now! Choose the download that’s right for y
 #### Photon OS 3.0 RC Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO](http://dl.bintray.com/vmware/photon/3.0/RC/iso/photon-3.0-49fd219.iso) | 4.7GB | a1340a317607d80e604c901dfa23f6915b693b66 | be9738244a584a3f8c50d8c5c05f49e5 |
-| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/RC/ova/photon-hw11-3.0-49fd219.ova) | 221MB | ca777ee3d56c622f68c961ba85238e0bbdc722a4 | 49db0aa954bef9b4be50f3bfe806dfd8 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/RC/ova/photon-hw13_uefi-3.0-49fd219.ova) | 219MB | 55fee5e5db61daac464de864e0ca3fff12f90a9f | ff7a2cebfa62d9b88e74bc2d54c7b113 |
-| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/RC/ami/photon-ami-3.0-49fd219.tar.gz ) | 242MB | c6132a9b10f0e05fef4caabcc1179d42af16ffb1 | 00429a6594dafcdd32037cf2ed367959 |
-| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/RC/gce/photon-gce-3.0-49fd219.tar.gz) | 727MB | 2bbeb86475781322fb898f1c3874a07b3c3efb29 | a30349cc1b4574e202c15c0b235cbfd6 |
-| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/RC/azure/photon-azure-3.0-49fd219.vhd.tar.gz) | 271MB | 34dbac77336ea859548a8bd40c57dcc82ce1e62f | 34615788623d1d0f4e1c56217e9ce123 |
-| [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/RC/rpi3/photon-rpi3-3.0-49fd2196.raw.xz) | 117MB | 2eb423d797693c610920b5e59a8b90de7f1a34c8 | d38f757e1d9aa7f3cc501121fa65beda |
+| [Full ISO](http://packages.vmware.com/photon/3.0/RC/iso/photon-3.0-49fd219.iso) | 4.7GB | a1340a317607d80e604c901dfa23f6915b693b66 | be9738244a584a3f8c50d8c5c05f49e5 |
+| [OVA with virtual hardware v11](http://packages.vmware.com/photon/3.0/RC/ova/photon-hw11-3.0-49fd219.ova) | 221MB | ca777ee3d56c622f68c961ba85238e0bbdc722a4 | 49db0aa954bef9b4be50f3bfe806dfd8 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://packages.vmware.com/photon/3.0/RC/ova/photon-hw13_uefi-3.0-49fd219.ova) | 219MB | 55fee5e5db61daac464de864e0ca3fff12f90a9f | ff7a2cebfa62d9b88e74bc2d54c7b113 |
+| [Amazon AMI](http://packages.vmware.com/photon/3.0/RC/ami/photon-ami-3.0-49fd219.tar.gz ) | 242MB | c6132a9b10f0e05fef4caabcc1179d42af16ffb1 | 00429a6594dafcdd32037cf2ed367959 |
+| [Google GCE](http://packages.vmware.com/photon/3.0/RC/gce/photon-gce-3.0-49fd219.tar.gz) | 727MB | 2bbeb86475781322fb898f1c3874a07b3c3efb29 | a30349cc1b4574e202c15c0b235cbfd6 |
+| [Azure VHD](http://packages.vmware.com/photon/3.0/RC/azure/photon-azure-3.0-49fd219.vhd.tar.gz) | 271MB | 34dbac77336ea859548a8bd40c57dcc82ce1e62f | 34615788623d1d0f4e1c56217e9ce123 |
+| [Raspberry Pi3 Image](http://packages.vmware.com/photon/3.0/RC/rpi3/photon-rpi3-3.0-49fd2196.raw.xz) | 117MB | 2eb423d797693c610920b5e59a8b90de7f1a34c8 | d38f757e1d9aa7f3cc501121fa65beda |
 
 
 **Downloading Photon OS 3.0 Beta**
@@ -136,13 +136,13 @@ Photon OS 3.0 Beta is available now! Choose the download that’s right for you 
 #### Photon OS 3.0 Beta Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO](http://dl.bintray.com/vmware/photon/3.0/Beta/iso/photon-3.0-5e45dc9.iso) | 4.1GB | 6d956bdd2019aafe5fa1de6f3931eb476457b329 | 09aa62b532921dc3f04fc530e69f3f71 |
-| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/3.0/Beta/ova/photon-hw11-3.0-5e45dc9.ova) | 116MB | b82cd5a73d3fa2ebf7f2682f1934d86f555068fd | 0311d303045ed52fbc6720f8efffa9d3 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://dl.bintray.com/vmware/photon/3.0/Beta/ova/photon-hw13_uefi-3.0-5e45dc9.ova) | 119MB | 41bce0c13af52a74a9baa3f28bcb4acf83351f08 | d89625ae0020a1cfe2d83eb11b9b10e2 |
-| [Amazon AMI](http://dl.bintray.com/vmware/photon/3.0/Beta/ami/photon-ami-3.0-5e45dc9.tar.gz ) | 169MB | 9e670a0163d3368939d68793677a944e8b384591 | 7f5535cf008637c8416e97f000361ba2 |
-| [Google GCE](http://dl.bintray.com/vmware/photon/3.0/Beta/gce/photon-gce-3.0-5e45dc9.tar.gz) | 802MB | 489523eba26c5ef9c7fcfb1967b9488f56d7eb71 | a7545eec4f2eb62200d5c59c53d4256b |
-| [Azure VHD](http://dl.bintray.com/vmware/photon/3.0/Beta/azure/photon-azure-3.0-5e45dc9.vhd.tar.gz) | 179MB | dd1437ec67d887c00e0e8391fb961f7f53f2b9ad | 228bc824d602384246212722668e7cdf |
-| [Raspberry Pi3 Image](http://dl.bintray.com/vmware/photon/3.0/Beta/rpi3/photon-rpi3-3.0-5e45dc9b.raw.xz) | 116MB | 7eb86a00df195bbb6bbea3560e70fd62a1959a1c | ab9d816f88839716e4f80aeb1779bc70 |
+| [Full ISO](http://packages.vmware.com/photon/3.0/Beta/iso/photon-3.0-5e45dc9.iso) | 4.1GB | 6d956bdd2019aafe5fa1de6f3931eb476457b329 | 09aa62b532921dc3f04fc530e69f3f71 |
+| [OVA with virtual hardware v11](http://packages.vmware.com/photon/3.0/Beta/ova/photon-hw11-3.0-5e45dc9.ova) | 116MB | b82cd5a73d3fa2ebf7f2682f1934d86f555068fd | 0311d303045ed52fbc6720f8efffa9d3 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](http://packages.vmware.com/photon/3.0/Beta/ova/photon-hw13_uefi-3.0-5e45dc9.ova) | 119MB | 41bce0c13af52a74a9baa3f28bcb4acf83351f08 | d89625ae0020a1cfe2d83eb11b9b10e2 |
+| [Amazon AMI](http://packages.vmware.com/photon/3.0/Beta/ami/photon-ami-3.0-5e45dc9.tar.gz ) | 169MB | 9e670a0163d3368939d68793677a944e8b384591 | 7f5535cf008637c8416e97f000361ba2 |
+| [Google GCE](http://packages.vmware.com/photon/3.0/Beta/gce/photon-gce-3.0-5e45dc9.tar.gz) | 802MB | 489523eba26c5ef9c7fcfb1967b9488f56d7eb71 | a7545eec4f2eb62200d5c59c53d4256b |
+| [Azure VHD](http://packages.vmware.com/photon/3.0/Beta/azure/photon-azure-3.0-5e45dc9.vhd.tar.gz) | 179MB | dd1437ec67d887c00e0e8391fb961f7f53f2b9ad | 228bc824d602384246212722668e7cdf |
+| [Raspberry Pi3 Image](http://packages.vmware.com/photon/3.0/Beta/rpi3/photon-rpi3-3.0-5e45dc9b.raw.xz) | 116MB | 7eb86a00df195bbb6bbea3560e70fd62a1959a1c | ab9d816f88839716e4f80aeb1779bc70 |
 
 **Downloading Photon OS 2.0 GA**
 ------------------------------
@@ -151,14 +151,14 @@ Photon OS 2.0 GA is available now! Choose the download that’s right for you an
 #### Photon OS 2.0 GA Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO](http://dl.bintray.com/vmware/photon/2.0/GA/iso/photon-2.0-304b817.iso) | 2.3GB | 68ec892a66e659b18917a12738176bd510cde829 | 6ce66c763589cf1ee49f0144ff7182dc |
-| [OVA with virtual hardware v11](http://dl.bintray.com/vmware/photon/2.0/GA/ova/photon-custom-hw11-2.0-304b817.ova) | 108MB | b8c183785bbf582bcd1be7cde7c22e5758fb3f16 | 1ce23d43a778fdeb5283ecd18320d9b5 |
-| [OVA with virtual hardware v13 (ESX 6.5 and above)](http://dl.bintray.com/vmware/photon/2.0/GA/ova/photon-custom-hw13-2.0-304b817.ova) | 106MB | 44f7b808ca48ea1af819d222561a14482a15e493 | ec490b65615284a0862e9ee4a7a0ac97 |
-| [OVA with virtual hardware v11(Workstation and Fusion)](http://dl.bintray.com/vmware/photon/2.0/GA/ova/photon-custom-lsilogic-hw11-2.0-304b817.ova) | 108MB | 6ed700cbbc5e54ba621e975f28284b27adb71f68 | 586c059bf3373984c761e254bd491f59 |
-| [Amazon AMI](http://dl.bintray.com/vmware/photon/2.0/GA/ami/photon-ami-2.0-304b817.tar.gz) | 135MB | 45f4e9bc27f7316fae77c648c8133195d38f96b3 | 486d59eca17ebc948e2f863f2af06eee |
-| [Google GCE](http://dl.bintray.com/vmware/photon/2.0/GA/gce/photon-gce-2.0-304b817.tar.gz) | 705MB | b1385dd8464090b96e6b402c32c5d958d43f9fbd | 34953176901f194f02090988e596b1a7 |
-| [Azure VHD - gz file](http://dl.bintray.com/vmware/photon/2.0/GA/azure/photon-azure-2.0-304b817.vhd.gz) | 170MB | a77d54351cca43eefcf289a907ec751c32372930 | 86d281f033f3584b11e5721a5cbda2d3 |
-| [Azure VHD - gz file - cloud-init provisioning](http://dl.bintray.com/vmware/photon/2.0/GA/azure/photon-azure-2.0-3146fa6.tar.gz) | 172MB | d7709a7b781dad03db55c4999bfa5ef6606efd8b | ee95bffe2c924d9cb2d47a94ecbbea2c |
+| [Full ISO](http://packages.vmware.com/photon/2.0/GA/iso/photon-2.0-304b817.iso) | 2.3GB | 68ec892a66e659b18917a12738176bd510cde829 | 6ce66c763589cf1ee49f0144ff7182dc |
+| [OVA with virtual hardware v11](http://packages.vmware.com/photon/2.0/GA/ova/photon-custom-hw11-2.0-304b817.ova) | 108MB | b8c183785bbf582bcd1be7cde7c22e5758fb3f16 | 1ce23d43a778fdeb5283ecd18320d9b5 |
+| [OVA with virtual hardware v13 (ESX 6.5 and above)](http://packages.vmware.com/photon/2.0/GA/ova/photon-custom-hw13-2.0-304b817.ova) | 106MB | 44f7b808ca48ea1af819d222561a14482a15e493 | ec490b65615284a0862e9ee4a7a0ac97 |
+| [OVA with virtual hardware v11(Workstation and Fusion)](http://packages.vmware.com/photon/2.0/GA/ova/photon-custom-lsilogic-hw11-2.0-304b817.ova) | 108MB | 6ed700cbbc5e54ba621e975f28284b27adb71f68 | 586c059bf3373984c761e254bd491f59 |
+| [Amazon AMI](http://packages.vmware.com/photon/2.0/GA/ami/photon-ami-2.0-304b817.tar.gz) | 135MB | 45f4e9bc27f7316fae77c648c8133195d38f96b3 | 486d59eca17ebc948e2f863f2af06eee |
+| [Google GCE](http://packages.vmware.com/photon/2.0/GA/gce/photon-gce-2.0-304b817.tar.gz) | 705MB | b1385dd8464090b96e6b402c32c5d958d43f9fbd | 34953176901f194f02090988e596b1a7 |
+| [Azure VHD - gz file](http://packages.vmware.com/photon/2.0/GA/azure/photon-azure-2.0-304b817.vhd.gz) | 170MB | a77d54351cca43eefcf289a907ec751c32372930 | 86d281f033f3584b11e5721a5cbda2d3 |
+| [Azure VHD - gz file - cloud-init provisioning](http://packages.vmware.com/photon/2.0/GA/azure/photon-azure-2.0-3146fa6.tar.gz) | 172MB | d7709a7b781dad03db55c4999bfa5ef6606efd8b | ee95bffe2c924d9cb2d47a94ecbbea2c |
 
 ***Photon OS 2.0 AMI ID (Update: November 7th, 2017)***
 -------------------------
@@ -230,8 +230,8 @@ If you're looking for the original Photon OS, version 1.0 binaries, they can sti
 #### Photon OS 1.0, Original Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO](https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso) | 2.1GB | ebd4ae77f2671ef098cf1e9f16224a4d4163bad1 | 15aea2cf5535057ecb019f3ee3cc9d34 |
+| [Full ISO](https://bintray.com/artifact/download/vmware/photon-1.0-13c08b6.iso) | 2.1GB | ebd4ae77f2671ef098cf1e9f16224a4d4163bad1 | 15aea2cf5535057ecb019f3ee3cc9d34 |
 | [OVA with virtual hardware v10](https://bintray.com/vmware/photon/download_file?file_path=photon-custom-hw10-1.0-13c08b6.ova) | 292MB | 8669842446b6aac12bd3c8158009305d46b95eac | 3ca7fa49128d1fd16eef1993cdccdd4d |
 | [OVA with virtual hardware v11](https://bintray.com/vmware/photon/download_file?file_path=photon-custom-hw11-1.0-13c08b6.ova) | 292MB | 2ee56c5ce355fe6c59888f2f3731fd9d51ff0b4d | 8838498fb8202aac5886518483639073 |
-| [Amazon AMI](https://bintray.com/artifact/download/vmware/photon/photon-ami-1.0-13c08b6.tar.gz) | 148.5MB | 91deb839d788ec3c021c6366c192cf5ac601575b | fe657aafdc8189a85430e19ef82fc04a |
-| [Google GCE](https://bintray.com/artifact/download/vmware/photon/photon-gce-1.0-13c08b6.tar.gz) | 411.7MB | 397ccc7562f575893c89a899d9beafcde6747d7d | 67a671e032996a26d749b7d57b1b1887 |
+| [Amazon AMI](https://bintray.com/artifact/download/vmware/photon-ami-1.0-13c08b6.tar.gz) | 148.5MB | 91deb839d788ec3c021c6366c192cf5ac601575b | fe657aafdc8189a85430e19ef82fc04a |
+| [Google GCE](https://bintray.com/artifact/download/vmware/photon-gce-1.0-13c08b6.tar.gz) | 411.7MB | 397ccc7562f575893c89a899d9beafcde6747d7d | 67a671e032996a26d749b7d57b1b1887 |
