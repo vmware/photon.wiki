@@ -2,6 +2,15 @@
 # Welcome to the Photon OS Wiki
 
 This wiki serves as the place to find downloads, documentation, and security advisories. The latest official documentation is published on https://vmware.github.io/photon/.
+## Photon OS 4.0 GA is Available
+
+Photon OS 4.0 GA introduces support for the Real Time flavor of kernel linux-rt, SELinux , installer improvements, PMD role management improvements and critical updates to OSS packages including linux kernel, systemd, and glibc. To download the distribution images, go to [Downloading Photon OS 4.0 GA](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-40-ga). 
+ 
+### 4.0 GA Documentation
+
+- [What is New in Photon OS 4.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-4.0)
+- [Photon OS 4.0 Documentation](https://vmware.github.io/photon/assets/files/html/4.0/index.html)
+
 
 ## Photon OS 3.0 GA is Available
 
