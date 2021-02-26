@@ -25,7 +25,6 @@ Photon OS 4.0 GA Release is available now! Choose the download that’s right fo
 | [Full ISO arm64](https://packages.vmware.com/photon/4.0/GA/iso/photon-4.0-1526e30ba-aarch64.iso) | 2.9G | 90a70674f6244201269ec397f8d569424ed83e14  | dde152dc44d2a206482d803ddca8dd38 |
 | [Minimal ISO x86_64](https://packages.vmware.com/photon/4.0/GA/iso/photon-minimal-4.0-1526e30ba.iso) | 483M | 7e834b8b152e12fd7556e4e8e0e26f6ab5bf2737 | 20f48f2dfe8d40a914609eb6b220fd70 |
 | [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/4.0/GA/iso/photon-rt-4.0-1526e30ba.iso) | 638M | 246eeebd9c1201695d16b67a8451a61002e31eb6 | 0fa44294ad89ce93c68a9b08de1f33f2 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot) arm64](https://packages.vmware.com/photon/4.0/GA/ova/photon-aarch64-hw13-uefi-4.0-1526e30ba0.ova) | 235M | 283fd304725e9e41a6f2b23e684c3334273ca8d9 | f88b340337058b6f94ce69b7673bdac1 |
 | [OVA with virtual hardware v11](https://packages.vmware.com/photon/4.0/GA/ova/photon-hw11-4.0-1526e30ba0.ova) | 234M | b1548dae245c038362a5ee2c69bfbdd7ef24112a | 4ff5ee76d0c86cdc4063de0aefa735fe |
 | [OVA with virtual hardware v13 (UEFI Secure Boot)](https://packages.vmware.com/photon/4.0/GA/ova/photon-hw13-uefi-4.0-1526e30ba0.ova) | 224M | b355a74f397c6616c295bd675d1e07b7ef13e654 | bd0c86124b9ce19dd1015d1051dd001b |
 | [Amazon AMI](https://packages.vmware.com/photon/4.0/GA/ami/photon-ami-4.0-1526e30ba.tar.gz) | 239M | 1dbc6640fe0f904bc63adf035863adfe0a84d729  | bf2395c362ccf41ccfaf810938f3034c |
