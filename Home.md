@@ -9,7 +9,7 @@ Photon OS 4.0 GA introduces support for the Real Time flavor of kernel linux-rt,
 ### 4.0 GA Documentation
 
 - [What is New in Photon OS 4.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-4.0)
-- [Photon OS 4.0 Documentation](https://vmware.github.io/photon/assets/files/html/4.0/index.html)
+- [Photon OS 4.0 Documentation](https://vmware.github.io/photon/docs/)
 
 
 ## Photon OS 3.0 GA is Available
