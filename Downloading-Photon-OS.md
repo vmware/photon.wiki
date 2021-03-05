@@ -45,7 +45,7 @@ Photon OS 4.0 RC Release is available now! Choose the download that’s right fo
 | [Full ISO arm64](https://packages.vmware.com/photon/4.0/RC/iso/photon-4.0-a3a49f540-aarch64.iso) | 2.7G | 65ea95a1a63864aaaea0b8e538462465310dfa75  | 0170478350db5a5296611f8f4b759b4b |
 | [Minimal ISO x86_64](https://packages.vmware.com/photon/4.0/RC/iso/photon-minimal-4.0-a3a49f540.iso) | 423M | b1df368370c1dced6d497bce6f53d5fb901d3eae | db08f8be07f4e53f79e91b490b6aacaf |
 | [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/4.0/RC/iso/photon-rt-4.0-a3a49f540.iso) | 558M | 08a57deb60ad0d3258c62a7d36d4e0831f3d1421 | ca1905396c4bc2fdb8c4063549279402 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot) arm64](https://packages.vmware.com/photon/4.0/RC/ova/photon-aarch64-uefi-hw13-4.0-a3a49f5400.ova) | 231M | f519edb21af43e41db73fb04f306176455e60ac7 | 1f267d9fdb25935e1c24a2483d0e6df2 |
+| [OVA with virtual hardware v13 arm64](https://packages.vmware.com/photon/4.0/RC/ova/photon-aarch64-uefi-hw13-4.0-a3a49f5400.ova) | 231M | f519edb21af43e41db73fb04f306176455e60ac7 | 1f267d9fdb25935e1c24a2483d0e6df2 |
 | [OVA with virtual hardware v11](https://packages.vmware.com/photon/4.0/RC/ova/photon-hw11-4.0-a3a49f5400.ova) | 224M | ebc5c7ce9ad790e7d3b04d94be019eee2344fdf5 | e23f03072ea641bbc13d97d96b8bbda9 |
 | [OVA with virtual hardware v13 (UEFI Secure Boot)](https://packages.vmware.com/photon/4.0/RC/ova/photon-hw13-4.0-a3a49f5400.ova) | 222M | c2a1f37963cdd1d71a4da65a831eadb3c2362d50 | 596b474d7ff9504a0055650be28350eb |
 | [Amazon AMI](https://packages.vmware.com/photon/4.0/RC/ami/photon-ami-4.0-a3a49f540.tar.gz) | 236M | f169ae5a9bfbec0c1b0cdb1b2df33a77d0f351cb  | 1616f6c7b0a7b3b6ab7f1039778e3df0 |
@@ -65,7 +65,7 @@ Photon OS 4.0 Beta Release is available now! Choose the download that’s right 
 | [Full ISO arm64](https://packages.vmware.com/photon/4.0/Beta/iso/photon-4.0-d98e681a9-aarch64.iso) | 3.5G | 63bb2e007f42b8dc68de50947d5a3a91c5c8b1f2  | 39b46dc81fca1cef3687da588ce21b06 |
 | [Minimal ISO x86_64](https://packages.vmware.com/photon/4.0/Beta/iso/photon-minimal-4.0-d98e681.iso) | 438M | 0e79045092fab21958b369646e83fae06d646d26 | 726c0bac2bda05351af6f511bc8d4758 |
 | [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/4.0/Beta/iso/photon-rt-4.0-d98e681.iso) | 631M | fc5c4b1c1d52af834b8a942ec3ff08bd5768486d | 07853bfe9edf5c9a5a234efeb33f44d5 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot) arm64](https://packages.vmware.com/photon/4.0/Beta/ova/photon-aarch64-uefi-hw13-4.0-d98e681a9.ova) | 219M | ed4a37c89b32364d0feb500665f94ce44734c76b | 29f90dd4b6e0f8886b81551dd4c4b32a |
+| [OVA with virtual hardware v13 arm64](https://packages.vmware.com/photon/4.0/Beta/ova/photon-aarch64-uefi-hw13-4.0-d98e681a9.ova) | 219M | ed4a37c89b32364d0feb500665f94ce44734c76b | 29f90dd4b6e0f8886b81551dd4c4b32a |
 | [OVA with virtual hardware v11](https://packages.vmware.com/photon/4.0/Beta/ova/photon-hw11-4.0-d98e681.ova) | 224M | d779a9f5f928069f0d2310453f93e2984f71f6cb | eb842e9f283def1429953a7e7016e657 |
 | [OVA with virtual hardware v13 (UEFI Secure Boot)](https://packages.vmware.com/photon/4.0/Beta/ova/photon-uefi-hw13-4.0-d98e681.ova) | 213M | 3f1e786e1838f9947ea03d0d937b5b10297dfcbc | 710bafb5b65d3daabcbf09fee9ce3c83 |
 | [Amazon AMI](https://packages.vmware.com/photon/4.0/Beta/ami/photon-ami-4.0-d98e681.tar.gz) | 229M | 33815ab93f7a6cf0fb48f491a5a1257946235db3  | e8e965c99b0988317cb4de30ed4c30f8 |
