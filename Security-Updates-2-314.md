@@ -7,20 +7,23 @@ Issued on : 2021-01-26
 Affected Versions : Photon OS 2.0    
    
 ## Details   
-An update of {'linux-esx', 'linux-secure', 'linux-aws', 'linux'} packages of Photon OS has been released.   
+An update of {'linux-secure', 'linux-aws', 'linux-esx', 'linux'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Important    
+linux-secure - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']    
 linux-aws - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']    
+linux-esx - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']    
+linux - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']    
 ### Moderate    
-linux-esx - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']   
 linux-secure - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']   
 linux-aws - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']   
+linux-esx - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']   
 linux - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
-Note: For packages ['linux-esx', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.   
+Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.   
 ## Updated Packages Information    
 linux-api-headers-4.9.252-1.ph2.noarch.rpm , sha256 : 7f2907d09f8a9f517c98f444fe03ec9864617284593ca61233f2c3b5cb8e1653 , size : 1.2M , build_date : Tue, 26 Jan 2021 02:49:02 UTC    
 linux-4.9.252-1.ph2.x86_64.rpm , sha256 : fe4ebc80cffabe0bb97957f82c99dfbfc515363f03f1ab9463261b338ce25271 , size : 20M , build_date : Tue, 26 Jan 2021 04:43:04 UTC    

@@ -1,17 +1,19 @@
-# [Moderate] Photon OS Security Update   
+# [Important] Photon OS Security Update   
 ## Summary   
 Advisory ID : PHSA-2021-2.0-0334    
 Type : Security   
-Severity : ['Moderate', 'Low']    
+Severity : ['Important', 'Moderate', 'Low']    
 Issued on : 2021-04-02   
 Affected Versions : Photon OS 2.0    
    
 ## Details   
-An update of {'grub2', 'curl'} packages of Photon OS has been released.   
+An update of {'curl', 'grub2'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
+### Important    
+grub2 - ['[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)', '[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)', '[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)']    
 ### Moderate    
-grub2 - ['[CVE-2021-3418](https://nvd.nist.gov/vuln/detail/CVE-2021-3418)', '[CVE-2021-20225](https://nvd.nist.gov/vuln/detail/CVE-2021-20225)']   
+grub2 - ['[CVE-2021-3418](https://nvd.nist.gov/vuln/detail/CVE-2021-3418)', '[CVE-2021-20225](https://nvd.nist.gov/vuln/detail/CVE-2021-20225)', '[CVE-2020-27749](https://nvd.nist.gov/vuln/detail/CVE-2020-27749)']   
 ### Low   
 curl - ['[CVE-2021-22890](https://nvd.nist.gov/vuln/detail/CVE-2021-22890)', '[CVE-2021-22876](https://nvd.nist.gov/vuln/detail/CVE-2021-22876)']   
    
@@ -25,4 +27,3 @@ grub2-2.06~rc1-1.ph2.x86_64.rpm , sha256 : 9b80584b1ba13fffb799ced4875698624982f
 grub2-efi-2.06~rc1-1.ph2.x86_64.rpm , sha256 : 0e3b53bd3a77e342e8719ffc1db73c6c31ebb1ef245fd9ebdbc7a59d7e438b17 , size : 6.1M , build_date : Thu, 01 Apr 2021 14:43:36 UTC    
 grub2-lang-2.06~rc1-1.ph2.x86_64.rpm , sha256 : 054701caf4991ddb61da165a2e4ba1c19ca3421d187871b681fff9285178f152 , size : 1.6M , build_date : Thu, 01 Apr 2021 14:43:36 UTC    
 grub2-pc-2.06~rc1-1.ph2.x86_64.rpm , sha256 : c3d11a3a0f12561bf9d9821e823abdfde3fa42848cf39ddf573f598398b0f1cf , size : 5.3M , build_date : Thu, 01 Apr 2021 14:43:36 UTC    
-
