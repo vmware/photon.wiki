@@ -2,27 +2,34 @@
 ## Summary   
 Advisory ID : PHSA-2021-3.0-0210    
 Type : Security   
-Severity : ['Important']    
+Severity : ['Important', 'Moderate']    
 Issued on : 2021-03-26   
 Affected Versions : Photon OS 3.0    
    
 ## Details   
-An update of {'nxtgn-openssl', 'linux', 'linux-rt', 'containerd', 'linux-secure', 'linux-aws', 'linux-esx', 'libtiff'} packages of Photon OS has been released.   
+An update of {'wpa_supplicant', 'linux-esx', 'nxtgn-openssl', 'linux', 'linux-rt', 'containerd', 'libtiff', 'linux-secure', 'linux-aws'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Important    
+wpa_supplicant - ['[CVE-2021-27803](https://nvd.nist.gov/vuln/detail/CVE-2021-27803)']    
+linux-esx - ['[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
 nxtgn-openssl - ['[CVE-2021-3449](https://nvd.nist.gov/vuln/detail/CVE-2021-3449)', '[CVE-2021-3450](https://nvd.nist.gov/vuln/detail/CVE-2021-3450)']    
-linux - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']    
-linux-rt - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']    
+linux - ['[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
+linux-rt - ['[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
 containerd - ['[CVE-2021-21334](https://nvd.nist.gov/vuln/detail/CVE-2021-21334)']    
-linux-secure - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']    
-linux-aws - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']    
-linux-esx - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']    
-libtiff - ['[CVE-2020-35523](https://nvd.nist.gov/vuln/detail/CVE-2020-35523)', '[CVE-2020-35524](https://nvd.nist.gov/vuln/detail/CVE-2020-35524)']    
+libtiff - ['[CVE-2020-35524](https://nvd.nist.gov/vuln/detail/CVE-2020-35524)', '[CVE-2020-35523](https://nvd.nist.gov/vuln/detail/CVE-2020-35523)']    
+linux-secure - ['[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
+linux-aws - ['[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
+### Moderate    
+linux-esx - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
+linux - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
+linux-rt - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
+linux-secure - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
+linux-aws - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.   
+Note: For packages ['linux-esx', 'linux', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.   
 ## Updated Packages Information    
 linux-api-headers-4.19.182-1.ph3.noarch.rpm , sha256 : 121b27503288bf66746667ba48a1f214eaee6476e104cbbc55922a5872affa06 , size : 1.4M , build_date : Thu, 25 Mar 2021 20:39:36 UTC    
 containerd-1.3.10-1.ph3.x86_64.rpm , sha256 : 704ac380e5860a1e7bb50a704695ac3512aeda524e02aabc38d79c2a26be069e , size : 25M , build_date : Thu, 25 Mar 2021 20:41:12 UTC    
@@ -63,3 +70,4 @@ nxtgn-openssl-1.1.1j-2.ph3.x86_64.rpm , sha256 : d64406c889d4021672e117749847ab0
 nxtgn-openssl-c_rehash-1.1.1j-2.ph3.x86_64.rpm , sha256 : 91488f267d92ced3d096b0e96670dd1fd243764e844a273cad52280d1ac76a79 , size : 13K , build_date : Thu, 25 Mar 2021 21:08:49 UTC    
 nxtgn-openssl-devel-1.1.1j-2.ph3.x86_64.rpm , sha256 : f300529c79ec887745e3cfd962f6050dbbdcc6ab036d155760d0ed30df536465 , size : 2.1M , build_date : Thu, 25 Mar 2021 21:08:49 UTC    
 nxtgn-openssl-perl-1.1.1j-2.ph3.x86_64.rpm , sha256 : 7d80dbd18669e9ae93ad86a766887ac980323dba297594dde01c4db2c6df31db , size : 15K , build_date : Thu, 25 Mar 2021 21:08:49 UTC    
+wpa_supplicant-2.7-6.ph3.x86_64.rpm , sha256 : a37b6a8a002d84edbdb96bdbf84655c2a1302e5a1668e70877140e6f9481a3f9 , size : 480K , build_date : Thu, 25 Mar 2021 20:43:42 UTC    
