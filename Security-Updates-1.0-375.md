@@ -2,7 +2,7 @@
 ## Summary   
 Advisory ID : PHSA-2021-1.0-0375    
 Type : Security   
-Severity : ['Important']    
+Severity : ['Important', 'Moderate']    
 Issued on : 2021-03-27   
 Affected Versions : Photon OS 1.0    
    
@@ -13,6 +13,9 @@ An update of {'linux', 'linux-esx'} packages of Photon OS has been released.
 ### Important    
 linux - ['[CVE-2021-28660](https://nvd.nist.gov/vuln/detail/CVE-2021-28660)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
 linux-esx - ['[CVE-2021-28660](https://nvd.nist.gov/vuln/detail/CVE-2021-28660)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)']    
+### Moderate    
+linux - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
+linux-esx - ['[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
@@ -29,3 +32,4 @@ linux-esx-docs-4.4.263-1.ph1.x86_64.rpm , sha256 : 81b043c05c01d5824added592b1be
 linux-oprofile-4.4.263-1.ph1.x86_64.rpm , sha256 : d8965fbe0a193d2299d1a30e8880deeaf01a4264b3efdd56c704d5d132193832 , size : 51K , build_date : Sat, 27 Mar 2021 03:20:47 UTC    
 linux-sound-4.4.263-1.ph1.x86_64.rpm , sha256 : ca5cbb9ee5b64c5d4695e076d60d07ca4a0af77767d2048e833a15a5da1c6620 , size : 266K , build_date : Sat, 27 Mar 2021 03:20:47 UTC    
 linux-tools-4.4.263-1.ph1.x86_64.rpm , sha256 : 8047116380c54a670d5741559765ad8b89f0397c7a9381b6bdb7e5c769c055d4 , size : 834K , build_date : Sat, 27 Mar 2021 03:20:47 UTC    
+
