@@ -204,8 +204,8 @@ Steps:
 	$ cp grubx64.efi /boot/efi/EFI/Boot     
 4. Check shasum     
 	$ sha256sum /boot/efi/EFI/Boot/*.efi   
-	bc5769ca377ed6c7149d884496f3602e905d7a8d4935b134557584543818ee2d  /boot/efi/EFI/Boot/bootx64.efi      
- 	c5c342488b5ff89f19120e44dde7ffdb169909db5c16603c7b8d52af749bb3d7  /boot/efi/EFI/Boot/grubx64.efi      
+	7f9d7f11e2be2e4b6f9167d0b308865bbecf67ae9d27c7ee8cfb968ba138a4e8  /boot/efi/EFI/Boot/bootx64.efi      
+ 	d99da5f2d8c4dfaf93c51e7e3ceccff2e4ba5c95fb7888b5a41450057ec723d9  /boot/efi/EFI/Boot/grubx64.efi      
 ## Q. How to mitigate BootHole issue in Photon OS?
 A. Update bootloader binaries and dbx.     
 Steps:   
