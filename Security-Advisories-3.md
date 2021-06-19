@@ -1,6 +1,9 @@
 ## PhotonOS release 3.0 advisories
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2021-3.0-0255](https://github.com/vmware/photon/wiki/Security-Updates-3.0-255) | Critical | 2021-Jun-17
+[PHSA-2021-3.0-0254](https://github.com/vmware/photon/wiki/Security-Updates-3.0-254) | Critical | 2021-Jun-17
+[PHSA-2021-3.0-0253](https://github.com/vmware/photon/wiki/Security-Updates-3.0-253) | Critical | 2021-Jun-16
 [PHSA-2021-3.0-0251](https://github.com/vmware/photon/wiki/Security-Updates-3.0-251) | Critical | 2021-Jun-08
 [PHSA-2021-3.0-0249](https://github.com/vmware/photon/wiki/Security-Updates-3.0-249) | Important | 2021-Jun-05
 [PHSA-2021-3.0-0248](https://github.com/vmware/photon/wiki/Security-Updates-3.0-248) | Important | 2021-Jun-04
