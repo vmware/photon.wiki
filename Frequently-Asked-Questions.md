@@ -187,25 +187,33 @@ A. ISO includes a repository with all Photon OS packages. When you mount the ISO
 
 ## Q. After updating Kernel rpm, VM fails to boot with Secure Boot?
 A. Update bootloader binaries (shim and grub2)          
-Steps:      
-1. Download bootloader binaries.    
-	$ wget https://github.com/vmware/photon/raw/3.0/installer/EFI_x86_64/BOOT/bootx64.efi    
-	$ wget https://github.com/vmware/photon/raw/3.0/installer/EFI_x86_64/BOOT/grubx64.efi     
-2. Mount EFI Special partition (ESP)   
-	ESP on Photon OS 3.0 rev2 release is mounted to /boot/efi, skip this step and go to step (3).   
-	ESP on previous releases can be found by running fdisk;     
-	$ fdisk -l | grep "EFI System"    
-    	/dev/sda2  10240    26623    16384   8M EFI System    
-    	$ mkdir -p /boot/efi       
-    	$ mount /dev/sda2 /boot/efi    
+Steps.   
+1. Download bootloader binaries.
+~~~~
+> $ wget https://github.com/vmware/photon/raw/3.0/installer/EFI_x86_64/BOOT/bootx64.efi
+> $ wget https://github.com/vmware/photon/raw/3.0/installer/EFI_x86_64/BOOT/grubx64.efi
+~~~~
+2. Mount EFI Special partition (ESP)    
+If Photon OS 3.0 rev2 release is mounted to /boot/efi, skip this step and go to step (3).     
+ESP on previous releases can be found by running fdisk;
+~~~~
+> $ fdisk -l | grep "grubx64.efi____2. Mount EFI Special partition (ESP)If ESP onEFI System"
+> /dev/sda2 10240 26623 16384 8M EFI System
+> $ mkdir -p /boot/efi
+> $ mount /dev/sda2 /boot/efi
+~~~~
+3. Copy downloaded binaries to /EFI/Boot folder of ESP, replacing existing ones.
+~~~~
+> $ cp bootx64.efi /boot/efi/EFI/Boot
+> $ cp grubx64.efi /boot/efi/EFI/Boot
+~~~~
+4. Check shasum
+~~~~
+> $ sha256sum /boot/efi/EFI/Boot/*.efi
+> 7f9d7f11e2be2e4b6f9167d0b308865bbecf67ae9d27c7ee8cfb968ba138a4e8 /boot/efi/EFI/Boot/bootx64.efi
+> d99da5f2d8c4dfaf93c51e7e3ceccff2e4ba5c95fb7888b5a41450057ec723d9 /boot/efi/EFI/Boot/grubx64.efi
+~~~~
 
-3. Copy downloaded binaries to /EFI/Boot folder of ESP, replacing existing ones.     
-	$ cp bootx64.efi /boot/efi/EFI/Boot   
-	$ cp grubx64.efi /boot/efi/EFI/Boot     
-4. Check shasum     
-	$ sha256sum /boot/efi/EFI/Boot/*.efi   
-	7f9d7f11e2be2e4b6f9167d0b308865bbecf67ae9d27c7ee8cfb968ba138a4e8  /boot/efi/EFI/Boot/bootx64.efi      
- 	d99da5f2d8c4dfaf93c51e7e3ceccff2e4ba5c95fb7888b5a41450057ec723d9  /boot/efi/EFI/Boot/grubx64.efi      
 ## Q. How to mitigate BootHole issue in Photon OS?
 A. Update bootloader binaries and dbx.     
 Steps:   
