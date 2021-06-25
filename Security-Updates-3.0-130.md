@@ -2,18 +2,22 @@
 ## Summary   
 Advisory ID : PHSA-2020-3.0-0130    
 Type : Security   
-Severity : ['Important']    
+Severity : ['Important', 'Moderate']    
 Issued on : 2020-08-25   
 Affected Versions : Photon OS 3.0    
    
 ## Details   
-An update of {'go'} packages of Photon OS has been released.   
+An update of {'go', 'etcd'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Important    
-go - ['[CVE-2020-16845](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2020-16845)']    
+go - ['[CVE-2020-16845](https://nvd.nist.gov/vuln/detail/CVE-2020-16845)']    
+etcd - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']    
+### Moderate    
+etcd - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
 ## Updated Packages Information    
-go-1.13.3-3.ph3.x86_64.rpm , sha256 : 51cf7d7b1874c956ff3648560503bfa1d4c6cfdfda5e3da0b13581da87eb9133 , size : 119M , build_date : Mon, 24 Aug 2020 10:31:50 UTC    
+etcd-3.4.10-2.ph3.x86_64.rpm , sha256 : 87b8c94a9f7764d1e18a721eca5eb8af0b22c769de9719bada803b73c8ec8f74 , size : 14M , build_date : Mon, 24 Aug 2020 03:38:12 PDT    
+go-1.13.3-3.ph3.x86_64.rpm , sha256 : 51cf7d7b1874c956ff3648560503bfa1d4c6cfdfda5e3da0b13581da87eb9133 , size : 119M , build_date : Mon, 24 Aug 2020 03:31:50 PDT    
