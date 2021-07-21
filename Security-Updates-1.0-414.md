@@ -7,7 +7,7 @@ Issued on : 2021-07-21
 Affected Versions : Photon OS 1.0    
    
 ## Details   
-An update of {'rpm', 'tcl', 'erlang'} packages of Photon OS has been released.   
+An update of {'rpm', 'tcl', 'docker', 'erlang'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Important    
@@ -15,11 +15,14 @@ tcl - ['[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)']
 erlang - ['[CVE-2021-29221](https://nvd.nist.gov/vuln/detail/CVE-2021-29221)']    
 ### Moderate    
 rpm - ['[CVE-2021-20266](https://nvd.nist.gov/vuln/detail/CVE-2021-20266)']   
+docker - ['[CVE-2021-32760](https://nvd.nist.gov/vuln/detail/CVE-2021-32760)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
 ## Updated Packages Information    
 deltarpm-3.6-4.ph1.x86_64.rpm , sha256 : 699aef26373eaa09854f5b67c5abfb65ae813af10c5be58a5f307454ae5a3c8c , size : 481K , build_date : Tue, 20 Jul 2021 11:10:44 PDT    
+docker-18.09.9-5.ph1.x86_64.rpm , sha256 : f0df0c85082edf29eb02c216d623128e41947fe2f524d7f2d6812cd33778dfcd , size : 76M , build_date : Tue, 20 Jul 2021 11:16:54 PDT    
+docker-doc-18.09.9-5.ph1.x86_64.rpm , sha256 : 547f4d5b3281a9aebd8dc49afb55c99b9a97a1e1a70a0e733cc63baa615d9783 , size : 244K , build_date : Tue, 20 Jul 2021 11:16:54 PDT    
 erlang-19.3-3.ph1.x86_64.rpm , sha256 : 52e99e138a4850f379249be0b7123bcb14be73de1d54c125395d2a7066a4521d , size : 46M , build_date : Tue, 20 Jul 2021 11:23:36 PDT    
 python-rpm-4.14.2-1.ph1.x86_64.rpm , sha256 : 53100f234c4ff77881ddfb71a231d1e880105b3b4a4adbd030a3fc8f4a410455 , size : 67K , build_date : Tue, 20 Jul 2021 11:08:45 PDT    
 python3-rpm-4.14.2-1.ph1.x86_64.rpm , sha256 : 687a9ba5186d2c3ec5e8d947f268d5b1dcfb77269c8f746e22908c697e3af898 , size : 68K , build_date : Tue, 20 Jul 2021 11:08:45 PDT    
