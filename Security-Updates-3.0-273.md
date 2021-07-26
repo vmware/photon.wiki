@@ -1,0 +1,24 @@
+# [Moderate] Photon OS Security Update   
+## Summary   
+Advisory ID : PHSA-2021-3.0-0273    
+Type : Security   
+Severity : ['Moderate', 'Low']    
+Issued on : 2021-07-24   
+Affected Versions : Photon OS 3.0    
+   
+## Details   
+An update of {'curl'} packages of Photon OS has been released.   
+   
+## Affected Packages:    
+### Moderate    
+curl - ['[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)', '[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)']   
+### Low   
+curl - ['[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)', '[CVE-2021-22925](https://nvd.nist.gov/vuln/detail/CVE-2021-22925)']   
+   
+## Solution     
+Update the affected packages (tdnf update _package_)     
+## Updated Packages Information    
+curl-7.75.0-4.ph3.x86_64.rpm , sha256 : 5a4e4b2483b0562b2ed271e9f5a583cba34c32067d4d6b574de0934d44e43a11 , size : 144K , build_date : Fri, 23 Jul 2021 14:53:32 PDT    
+curl-devel-7.75.0-4.ph3.x86_64.rpm , sha256 : 946d30b849d875c1bd5c01d757c0255cfbe2229956959447c73343581efc96e7 , size : 762K , build_date : Fri, 23 Jul 2021 14:53:32 PDT    
+curl-libs-7.75.0-4.ph3.x86_64.rpm , sha256 : 31b96d3f527869f68933df0a643f6d3be2bc5432873ce4900f65751207b17f69 , size : 293K , build_date : Fri, 23 Jul 2021 14:53:32 PDT    
+
