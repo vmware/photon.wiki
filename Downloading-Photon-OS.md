@@ -14,6 +14,26 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Azure VHD | Pre-packaged and tested Azure HD image that is ready to deploy in your Microsoft Azure Cloud, with all modifications and package requirements for running Photon OS in Azure. |
 | Raspberry Pi Image | Pre-packaged and tested Raspberry Pi Image (Version 3.0 onwards) on ARM64 architecture. |
 
+**Downloading Photon OS 4.0 Rev1**
+------------------------------
+
+Photon OS 4.0 Revision 1 Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+#### Photon OS 4.0 Rev1 Binaries ####
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO x86_64](https://packages.vmware.com/photon/4.0/Rev1/iso/photon-4.0-ca7c9e933.iso) | 4.3G | bec6359661b43ff15ac02b037f8028ae116dadb3 | d8c4bc561e68afaf7815518f78a5b4ab |
+| [Full ISO arm64](https://packages.vmware.com/photon/4.0/Rev1/iso/photon-4.0-ca7c9e933-aarch64.iso) | 2.9G | 561ff47ca1dfc418b64a06b41dbbb1cc13501231  | 5e22aa76f97c49e8ab793b4c353be7e8 |
+| [Minimal ISO x86_64](https://packages.vmware.com/photon/4.0/Rev1/iso/photon-minimal-4.0-ca7c9e933.iso) | 470M | b94991b7587e7c56ec3054d69bc2040bd362ae19 | 40e12c34898efe6bc52097868a4be166 |
+| [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/4.0/Rev1/iso/photon-rt-4.0-ca7c9e933.iso) | 624M | 5cd02d53423b3a4dfff4920704158f9dcadb4eb6 | 622994d971459f3815046eaf06db2dc1 |
+| [OVA with virtual hardware v13 arm64](https://packages.vmware.com/photon/4.0/Rev1/ova/photon-ova_uefi-4.0-ca7c9e9330-aarch64.ova) | 224M | d2114a217055910ad05fe4ef690591f4eec27332 | 81b59fb738354356012142269975fdbc |
+| [OVA with virtual hardware v11](https://packages.vmware.com/photon/4.0/Rev1/ova/photon-ova-4.0-ca7c9e9330.ova) | 217M | cb356cc14435e826d3db82aebe5eda2ee3d731d2 | 656eecac7c4047254b99afd443bc1ac0 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](https://packages.vmware.com/photon/4.0/Rev1/ova/photon-ova_uefi-4.0-ca7c9e9330.ova) | 215M | 96545e7326aa41888326213050dfc97c6bf9a3e6 | 58d231fcf87e02745c82621b37307289 |
+| [Amazon AMI](https://packages.vmware.com/photon/4.0/Rev1/ami/photon-ami-4.0-ca7c9e933.tar.gz) | 222M | 025231aa5968b52f710dcfcce60223f6256e3807  | 269295393d49bb1aaff320d6ebbf03b9 |
+| [Amazon AMI arm64](https://packages.vmware.com/photon/4.0/Rev1/ami/photon-ami-4.0-ca7c9e9330-aarch64.tar.gz) | 200M | 6356b2851b43868a62e28f7f8d903bdd8fabe84e  | e96c50e21953a73f0e3d989bd7e84a62 |
+| [Google GCE](https://packages.vmware.com/photon/4.0/Rev1/gce/photon-gce-4.0-ca7c9e933.tar.gz) | 440M | be6334d820119a93e597f3a5a2df27c6db9ed93c | fe131d50a36ceea47439c2d484b72944 |
+| [Azure VHD](https://packages.vmware.com/photon/4.0/Rev1/azure/photon-azure-4.0-ca7c9e933.vhd.tar.gz) | 245M | f96ab615ca46afb28d9772b4ba17305bc7d5d117 | cf9c98d9aebc7926b3eeb803058862f1 |
+| [Raspberry Pi Image](https://packages.vmware.com/photon/4.0/Rev1/rpi4/rpi.tar.xz) | 122M | afd2823dfa34bf5bddd80027da02fd103fcaaf24  | 64d5f49a92629e8e4cbffd363778315c |
+
 **Downloading Photon OS 4.0 GA**
 ------------------------------
 
