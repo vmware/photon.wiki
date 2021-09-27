@@ -1,6 +1,8 @@
 ## PhotonOS release 4.0 advisories
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2021-4.0-0105](https://github.com/vmware/photon/wiki/Security-Updates-4.0-105) | Important | 2021-Sep-24
+[PHSA-2021-4.0-0104](https://github.com/vmware/photon/wiki/Security-Updates-4.0-104) | Important | 2021-Sep-21
 [PHSA-2021-4.0-0102](https://github.com/vmware/photon/wiki/Security-Updates-4.0-102) | Moderate | 2021-Sep-17
 [PHSA-2021-4.0-0101](https://github.com/vmware/photon/wiki/Security-Updates-4.0-101) | Important | 2021-Sep-16
 [PHSA-2021-4.0-0100](https://github.com/vmware/photon/wiki/Security-Updates-4.0-100) | Important | 2021-Sep-16
