@@ -2,18 +2,20 @@
 ## Summary   
 Advisory ID : PHSA-2021-1.0-0435    
 Type : Security   
-Severity : ['Important']    
+Severity : ['Important', 'Moderate']    
 Issued on : 2021-09-21   
 Affected Versions : Photon OS 1.0    
    
 ## Details   
-An update of {'kubernetes', 'haproxy', 'httpd'} packages of Photon OS has been released.   
+An update of {'haproxy', 'kubernetes', 'libsepol', 'httpd'} packages of Photon OS has been released.   
    
 ## Affected Packages:    
 ### Important    
-kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)']    
 haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']    
+kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)']    
 httpd - ['[CVE-2021-33193](https://nvd.nist.gov/vuln/detail/CVE-2021-33193)']    
+### Moderate    
+libsepol - ['[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)']   
    
 ## Solution     
 Update the affected packages (tdnf update _package_)     
@@ -28,4 +30,6 @@ kubernetes-1.17.11-5.ph1.x86_64.rpm , sha256 : 5d64455161a0831a2f819775fae235af1
 kubernetes-kubeadm-1.17.11-5.ph1.x86_64.rpm , sha256 : a0d8f5ae893ff37e6229a7ca68c220df7d225ac278cf402f5d083ed933cc7ace , size : 12M , build_date : Tue, 21 Sep 2021 04:37:43 PDT    
 kubernetes-kubectl-extras-1.17.11-5.ph1.x86_64.rpm , sha256 : 6fba90faa6240c6f7978a6ce1972e19448ec67272c281c11c1f6c2f444c09995 , size : 38M , build_date : Tue, 21 Sep 2021 04:37:43 PDT    
 kubernetes-pause-1.17.11-5.ph1.x86_64.rpm , sha256 : 13c59ab4ec85c29db616b03a148a1311ffbbb5d18cedaa669c837223ba27d45f , size : 317K , build_date : Tue, 21 Sep 2021 04:37:43 PDT    
+libsepol-2.5-3.ph1.x86_64.rpm , sha256 : 46c1ac00bc1076c6003f4b2417efc50932c96fdc0033f3c4112f974b43bc897a , size : 258K , build_date : Tue, 21 Sep 2021 04:31:58 PDT    
+libsepol-devel-2.5-3.ph1.x86_64.rpm , sha256 : 32375f997bfddcfdaa4002610a2ba4d6f3ca08a81636a9fc6b1d7c1f9a453d23 , size : 404K , build_date : Tue, 21 Sep 2021 04:31:58 PDT    
 
