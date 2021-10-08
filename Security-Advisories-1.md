@@ -3,6 +3,7 @@ Advisory ID | Severity | Publish Date
 --- | --- | ---
 [PHSA-2021-1.0-0439](https://github.com/vmware/photon/wiki/Security-Updates-1.0-439) | Moderate | 2021-Oct-07
 [PHSA-2021-1.0-0438](https://github.com/vmware/photon/wiki/Security-Updates-1.0-438) | Important | 2021-Oct-04
+[PHSA-2021-1.0-0437](https://github.com/vmware/photon/wiki/Security-Updates-1.0-437) | Critical | 2021-Oct-01
 [PHSA-2021-1.0-0435](https://github.com/vmware/photon/wiki/Security-Updates-1.0-435) | Important | 2021-Sep-21
 [PHSA-2021-1.0-0434](https://github.com/vmware/photon/wiki/Security-Updates-1.0-434) | Moderate | 2021-Sep-17
 [PHSA-2021-1.0-0433](https://github.com/vmware/photon/wiki/Security-Updates-1.0-433) | Important | 2021-Sep-14
