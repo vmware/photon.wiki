@@ -1,6 +1,7 @@
 ecurity-Advisories-2.md
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2021-2.0-0418](https://github.com/vmware/photon/wiki/Security-Updates-2-418) | Important | 2021-Dec-03
 [PHSA-2021-2.0-0413](https://github.com/vmware/photon/wiki/Security-Updates-2-413) | Moderate | 2021-Nov-12
 [PHSA-2021-2.0-0412](https://github.com/vmware/photon/wiki/Security-Updates-2-412) | Moderate | 2021-Nov-10
 [PHSA-2021-2.0-0403](https://github.com/vmware/photon/wiki/Security-Updates-2-403) | Important | 2021-Oct-12
