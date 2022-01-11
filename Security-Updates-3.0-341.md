@@ -3,7 +3,7 @@
 Advisory ID : PHSA-2022-3.0-0341    
 Type : Security   
 Severity : ['Important']    
-Issued on : 2022-01-11   
+Issued on : 2021-12-11   
 Affected Versions : Photon OS 3.0    
    
 ## Details   
