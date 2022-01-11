@@ -1,6 +1,15 @@
 ## PhotonOS release 3.0 advisories
 Advisory ID | Severity | Publish Date
 --- | --- | ---
+[PHSA-2022-3.0-0349](https://github.com/vmware/photon/wiki/Security-Updates-3.0-349) | Moderate | 2022-Jan-08
+[PHSA-2022-3.0-0348](https://github.com/vmware/photon/wiki/Security-Updates-3.0-348) | Critical | 2022-Jan-06 
+[PHSA-2022-3.0-0347](https://github.com/vmware/photon/wiki/Security-Updates-3.0-347) | Important | 2022-Jan-05 
+[PHSA-2022-3.0-0346](https://github.com/vmware/photon/wiki/Security-Updates-3.0-346) | Critical | 2021-Dec-31 
+[PHSA-2022-3.0-0345](https://github.com/vmware/photon/wiki/Security-Updates-3.0-345) | Important | 2021-Dec-20 
+[PHSA-2022-3.0-0344](https://github.com/vmware/photon/wiki/Security-Updates-3.0-344) | Critical | 2021-Dec-16 
+[PHSA-2022-3.0-0342](https://github.com/vmware/photon/wiki/Security-Updates-3.0-342) | Important | 2021-Dec-12 
+[PHSA-2022-3.0-0341](https://github.com/vmware/photon/wiki/Security-Updates-3.0-341) | Important | 2021-Dec-11 
+[PHSA-2022-3.0-0338](https://github.com/vmware/photon/wiki/Security-Updates-3.0-338) | Important | 2021-Dec-08 
 [PHSA-2021-3.0-0337](https://github.com/vmware/photon/wiki/Security-Updates-3.0-337) | Important | 2021-Dec-03
 [PHSA-2021-3.0-0327](https://github.com/vmware/photon/wiki/Security-Updates-3.0-327) | Important | 2021-Nov-10
 [PHSA-2021-3.0-0324](https://github.com/vmware/photon/wiki/Security-Updates-3.0-324) | Critical | 2021-Nov-02
