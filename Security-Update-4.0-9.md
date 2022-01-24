@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+lua-devel-5.3.6-1.ph4.x86_64.rpm | size : 20K , sha256 : 
+dc63fe090136a8f2c81f41426867c62b4f04df86c07a0d817d3becc31672335a , build time : Wed, 14 Apr 2021 02:51:01 UTC
+  
 lua-5.3.6-1.ph4.x86_64.rpm | size : 164K , sha256 : cad1f424e31eb7ba29ead009618a79876c2189f348c19a3a2c95c022f248af09 , 
 build time : Wed, 14 Apr 2021 02:51:01 UTC
-  
-lua-devel-5.3.6-1.ph4.aarch64.rpm | size : 20K , sha256 : 
-40e144e63d52a3d12d11cb93122845b18b2a7b84522cc654b5c92213f5e714f8 , build time : Wed, 14 Apr 2021 02:53:29 UTC

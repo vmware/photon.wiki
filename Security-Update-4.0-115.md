@@ -34,7 +34,7 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
   
 password-store-1.7.4-1.ph4.noarch.rpm | size : 32K , sha256 : 
-c6165014bb8565827edc479a325017d259a256b0cded90d553025ac782dd89fd , build time : Thu, 14 Oct 2021 02:54:25 UTC
+cf79a8bb81eb6e86f54859edddc11a16ea173e42a58617b604e897cb8b7065ab , build time : Thu, 14 Oct 2021 02:51:11 UTC
   
 rubygem-nokogiri-1.12.5-1.ph4.x86_64.rpm | size : 9.9M , sha256 : 
 6875c288bf73be1e4ceb7d51808802fc392baeee24323c42877efe4f240cbbff , build time : Thu, 14 Oct 2021 02:51:41 UTC

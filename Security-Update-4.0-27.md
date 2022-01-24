@@ -35,11 +35,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-wireshark-devel-3.4.5-1.ph4.aarch64.rpm | size : 888K , sha256 : 
-4a297a67176565b5729799e4542eacc7b7c497f4633960d3c2d2e805c4ec18a8 , build time : Wed, 19 May 2021 02:53:08 UTC
+wireshark-devel-3.4.5-1.ph4.x86_64.rpm | size : 888K , sha256 : 
+fe433b267fffa01dbb49fd605976990cdf94aca1e1ca86131e992c348740291f , build time : Wed, 19 May 2021 02:51:10 UTC
   
-wireshark-devel-3.4.5-1.ph4.aarch64.rpm | size : 888K , sha256 : 
-4a297a67176565b5729799e4542eacc7b7c497f4633960d3c2d2e805c4ec18a8 , build time : Wed, 19 May 2021 02:53:08 UTC
+wireshark-3.4.5-1.ph4.x86_64.rpm | size : 23M , sha256 : 
+389d8989c4894d725ef0cd53be79461525f4df17cb110f6e1adf34d80f962957 , build time : Wed, 19 May 2021 02:51:10 UTC
   
-python3-cryptography-3.3.2-1.ph4.aarch64.rpm | size : 392K , sha256 : 
-e3b16eae1b03ac0e574d6d46b164e44d800a8c5334fb4172ce68da8db4330828 , build time : Wed, 19 May 2021 02:52:56 UTC
+python3-cryptography-3.3.2-1.ph4.x86_64.rpm | size : 404K , sha256 : 
+d4b0992d332ffeb294996263db7335478e480c793814edd89dbd8fa81333b862 , build time : Wed, 19 May 2021 02:50:59 UTC

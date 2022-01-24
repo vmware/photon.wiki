@@ -31,14 +31,14 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-kubernetes-pause-1.19.15-1.ph4.aarch64.rpm | size : 232K , sha256 : 
-7697bbd2d3e9490e0f84c3ea73b719f5e8cdc52a2cec2a8debd195b47887dbce , build time : Sun, 03 Oct 2021 03:30:13 UTC
-  
-kubernetes-kubeadm-1.19.15-1.ph4.aarch64.rpm | size : 7.1M , sha256 : 
-69ff9186df55c0ed0003403bd450bbc6b012cbb3e3e9686f274dcf5552b1623a , build time : Sun, 03 Oct 2021 03:30:13 UTC
-  
-kubernetes-kubectl-extras-1.19.15-1.ph4.aarch64.rpm | size : 7.6M , sha256 : 
-93efb63b295757000181992310fa2a06957211c1e33a1368217b26698de76703 , build time : Sun, 03 Oct 2021 03:30:13 UTC
+kubernetes-kubeadm-1.19.15-1.ph4.x86_64.rpm | size : 8.1M , sha256 : 
+a5524f892aea2320836bc37eabd6b29fec44a379417b2c77d74c8a684bf0cdb1 , build time : Mon, 04 Oct 2021 16:23:19 UTC
   
 kubernetes-pause-1.19.15-1.ph4.x86_64.rpm | size : 268K , sha256 : 
 3fcd44804d637e03f1abf1df4d252bd69b73841b50a647087418507214985650 , build time : Mon, 04 Oct 2021 16:23:19 UTC
+  
+kubernetes-1.19.15-1.ph4.x86_64.rpm | size : 100M , sha256 : 
+071f0603c9d4f7030c0efbad479e47c7b61111dda9dd1ba9f9b765a20e0caffa , build time : Mon, 04 Oct 2021 16:23:19 UTC
+  
+kubernetes-kubectl-extras-1.19.15-1.ph4.x86_64.rpm | size : 27M , sha256 : 
+827817f4330588df9574a5692f6170ccbf7cf5ff193dd32010677ecb014e6fbb , build time : Mon, 04 Oct 2021 16:23:19 UTC

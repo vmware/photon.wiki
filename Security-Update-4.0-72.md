@@ -32,5 +32,5 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-python3-lxml-4.6.3-1.ph4.aarch64.rpm | size : 1.2M , sha256 : 
-eb8d78328c8697a472b01ec76d6fb43cfe12872f5edbfc1ec4707462afc71bb0 , build time : Wed, 28 Jul 2021 20:53:10 UTC
+python3-lxml-4.6.3-1.ph4.x86_64.rpm | size : 1.2M , sha256 : 
+3cb7f57f03cfcb845ff647aa1cff416615b85fd1e3bdf19da6af13efd82d1453 , build time : Wed, 28 Jul 2021 18:00:54 UTC

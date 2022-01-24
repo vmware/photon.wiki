@@ -32,5 +32,5 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-linuxptp-3.1-3.ph4.aarch64.rpm | size : 220K , sha256 : 77273a12f7ae65b0182c1a9784d00db7d5ff60006840097261a21e8fbe212f68
- , build time : Thu, 08 Jul 2021 02:54:11 UTC
+linuxptp-3.1-3.ph4.x86_64.rpm | size : 224K , sha256 : ce7234767f4e6bacf906a463e86a84c8f74381d03024727b2900fedea9f16965 
+, build time : Thu, 08 Jul 2021 02:51:40 UTC

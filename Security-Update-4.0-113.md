@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openssh', 'containerd', 'vim', 'docker'] packages of Photon OS have been released.
+Updates of ['docker', 'vim', 'openssh', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-openssh - ['[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)']
-  
 vim - ['[CVE-2021-3796](https://nvd.nist.gov/vuln/detail/CVE-2021-3796)']
+  
+openssh - ['[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)']
 
 ### Moderate
   
@@ -43,47 +43,47 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-openssh-8.8p1-1.ph4.aarch64.rpm | size : 12K , sha256 : 2be6adce30904943a14a01cbd1522a6a6fb8190088eb65b358aabafa437af907
- , build time : Fri, 08 Oct 2021 02:58:00 UTC
+docker-cli-19.03.15-5.ph4.x86_64.rpm | size : 16M , sha256 : 
+547b262e89fac7a7cfc711348a7cd2bc7e3977e0239f62930bda85d7c54fae51 , build time : Fri, 08 Oct 2021 03:16:30 UTC
+  
+docker-19.03.15-5.ph4.x86_64.rpm | size : 8.0K , sha256 : 
+f446c34a27e21f7c98dbe49392e2c7542e72e147806519c77310208929992763 , build time : Fri, 08 Oct 2021 03:16:30 UTC
+  
+docker-engine-19.03.15-5.ph4.x86_64.rpm | size : 21M , sha256 : 
+99aa809eefbc0d024ef6e37ef25d87fa5fe501e4a0c916861cdd5789a987f91b , build time : Fri, 08 Oct 2021 03:16:30 UTC
+  
+docker-doc-19.03.15-5.ph4.x86_64.rpm | size : 208K , sha256 : 
+740e3333c76b32e663db0b2699ee94e9069a6ce4c05822d722d3cdd2389682cb , build time : Fri, 08 Oct 2021 03:16:30 UTC
+  
+vim-extra-8.2.3428-1.ph4.x86_64.rpm | size : 6.9M , sha256 : 
+6f18ee3808e5c5b1167b857780e3f2eea3496aab80d5a7313a1e037ac423c69d , build time : Fri, 08 Oct 2021 02:54:23 UTC
+  
+vim-8.2.3428-1.ph4.x86_64.rpm | size : 1.5M , sha256 : de7a2f1cda1293c42481d8f42ec611dd3c75a3e031f1099db14d92c65334026b 
+, build time : Fri, 08 Oct 2021 02:54:23 UTC
+  
+openssh-server-8.8p1-1.ph4.x86_64.rpm | size : 480K , sha256 : 
+e834b31e7a4ec3fb881c441819ac1edcd21bf82714c492c4268b59fd20dc089d , build time : Fri, 08 Oct 2021 02:54:54 UTC
+  
+openssh-8.8p1-1.ph4.x86_64.rpm | size : 12K , sha256 : 3f72aff5743f5701b99b0127ff0423f1b9bc6db5f4c7418b0d295cbe1bb8a5a9 
+, build time : Fri, 08 Oct 2021 02:54:54 UTC
   
 openssh-clients-8.8p1-1.ph4.x86_64.rpm | size : 888K , sha256 : 
 93efec7c2f2c3e5d47edbd23d3728cf860fd5e648bc6e285b8d624f0b2676100 , build time : Fri, 08 Oct 2021 02:54:54 UTC
   
-openssh-server-8.8p1-1.ph4.aarch64.rpm | size : 464K , sha256 : 
-3011cfc2500927e4f911376d8aed9c723164ef13eb078d663487cbfbb18b8ca4 , build time : Fri, 08 Oct 2021 02:58:00 UTC
+openssh-server-8.8p1-1.ph4.x86_64.rpm | size : 480K , sha256 : 
+e834b31e7a4ec3fb881c441819ac1edcd21bf82714c492c4268b59fd20dc089d , build time : Fri, 08 Oct 2021 02:54:54 UTC
   
-openssh-8.8p1-1.ph4.aarch64.rpm | size : 12K , sha256 : 2be6adce30904943a14a01cbd1522a6a6fb8190088eb65b358aabafa437af907
- , build time : Fri, 08 Oct 2021 02:58:00 UTC
+openssh-8.8p1-1.ph4.x86_64.rpm | size : 12K , sha256 : 3f72aff5743f5701b99b0127ff0423f1b9bc6db5f4c7418b0d295cbe1bb8a5a9 
+, build time : Fri, 08 Oct 2021 02:54:54 UTC
   
 openssh-clients-8.8p1-1.ph4.x86_64.rpm | size : 888K , sha256 : 
 93efec7c2f2c3e5d47edbd23d3728cf860fd5e648bc6e285b8d624f0b2676100 , build time : Fri, 08 Oct 2021 02:54:54 UTC
   
-openssh-server-8.8p1-1.ph4.aarch64.rpm | size : 464K , sha256 : 
-3011cfc2500927e4f911376d8aed9c723164ef13eb078d663487cbfbb18b8ca4 , build time : Fri, 08 Oct 2021 02:58:00 UTC
+containerd-doc-1.4.4-6.ph4.x86_64.rpm | size : 20K , sha256 : 
+f73019a8a09e544646f13aa054a4a8fb1aa547bb809595803187268a2c38fad1 , build time : Fri, 08 Oct 2021 02:58:28 UTC
   
 containerd-1.4.4-6.ph4.x86_64.rpm | size : 19M , sha256 : 
 11d54e56b394989a6b6e79b2df6f81fb853b3c65e6f5d3fd57ae38db3c3c4c95 , build time : Fri, 08 Oct 2021 02:58:28 UTC
   
-containerd-extras-1.4.4-6.ph4.aarch64.rpm | size : 6.1M , sha256 : 
-9c3dc0b7c58e05b4932e41e12c022c3ddd81544feda62c143d9bfc23bf784f6e , build time : Fri, 08 Oct 2021 02:58:01 UTC
-  
-containerd-doc-1.4.4-6.ph4.aarch64.rpm | size : 20K , sha256 : 
-7a92ad3a2e6b0fc889060ffb558d9a3f646abc7be1372f556f8a780f6b7a9ec1 , build time : Fri, 08 Oct 2021 02:58:01 UTC
-  
-vim-extra-8.2.3428-1.ph4.aarch64.rpm | size : 6.9M , sha256 : 
-cf0c8a7c45f8fa2d4a121d68024c57742d8955efe9798caa40333e22b7339d3f , build time : Fri, 08 Oct 2021 02:57:37 UTC
-  
-vim-extra-8.2.3428-1.ph4.aarch64.rpm | size : 6.9M , sha256 : 
-cf0c8a7c45f8fa2d4a121d68024c57742d8955efe9798caa40333e22b7339d3f , build time : Fri, 08 Oct 2021 02:57:37 UTC
-  
-docker-cli-19.03.15-5.ph4.aarch64.rpm | size : 11M , sha256 : 
-d4444c42405444bdfa519e1ad9be1c5a435fd964e2f7fa11dc826001e65cc0cb , build time : Fri, 08 Oct 2021 03:07:43 UTC
-  
-docker-engine-19.03.15-5.ph4.aarch64.rpm | size : 15M , sha256 : 
-1cfd538f2fd29729c3db98dd846c9c9110361ca67cc2cdcea4adb90fbec5b210 , build time : Fri, 08 Oct 2021 03:07:43 UTC
-  
-docker-cli-19.03.15-5.ph4.x86_64.rpm | size : 16M , sha256 : 
-547b262e89fac7a7cfc711348a7cd2bc7e3977e0239f62930bda85d7c54fae51 , build time : Fri, 08 Oct 2021 03:16:30 UTC
-  
-docker-doc-19.03.15-5.ph4.aarch64.rpm | size : 208K , sha256 : 
-ac38b2a5ea7ecaf84af4b0d8e332cb6de1cd01dde072435425bb572c8fbb0719 , build time : Fri, 08 Oct 2021 03:07:43 UTC
+containerd-extras-1.4.4-6.ph4.x86_64.rpm | size : 9.8M , sha256 : 
+97042ce5483ae76cd0feaa13c6133a9734388fd4cfb7cab113e23ce7fffcf399 , build time : Fri, 08 Oct 2021 02:58:28 UTC

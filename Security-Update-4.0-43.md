@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-libsolv-devel-0.6.35-8.ph4.aarch64.rpm | size : 100K , sha256 : 
-f835d958c5d0f3007cbe6aebe7b9f24fcec13fc03613fc46cdba75de3c260c0d , build time : Wed, 09 Jun 2021 16:07:01 UTC
+libsolv-0.6.35-8.ph4.x86_64.rpm | size : 308K , sha256 : 
+05eb75104be0e8f6d628d40a0b03e962b045d486446670a9cab79c8bdd81f23c , build time : Wed, 09 Jun 2021 16:06:35 UTC
   
-libsolv-devel-0.6.35-8.ph4.aarch64.rpm | size : 100K , sha256 : 
-f835d958c5d0f3007cbe6aebe7b9f24fcec13fc03613fc46cdba75de3c260c0d , build time : Wed, 09 Jun 2021 16:07:01 UTC
+libsolv-devel-0.6.35-8.ph4.x86_64.rpm | size : 100K , sha256 : 
+5ccba9a91cbee7fefe352928d040bb71081ad461fd43b5cae24bf50a30bf46ca , build time : Wed, 09 Jun 2021 16:06:35 UTC

@@ -31,5 +31,5 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-rust-1.56.0-1.ph4.aarch64.rpm | size : 106M , sha256 : e76e86b1e4ce58411a788adb0b188adb98c87eab396ada79180fe86fb142a66d 
-, build time : Mon, 01 Nov 2021 21:16:12 UTC
+rust-1.56.0-1.ph4.x86_64.rpm | size : 111M , sha256 : e47cd8e2edfb64678e4327625ddcb057af737961740488db754d4ff8c9fd70bf ,
+ build time : Mon, 01 Nov 2021 21:12:21 UTC

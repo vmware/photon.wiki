@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-vim-8.2.3428-5.ph4.aarch64.rpm | size : 1.5M , sha256 : b6bebc138438c900f2260396a84900053564657da93fff340e075cb08c6baa03
- , build time : Wed, 22 Dec 2021 02:54:17 UTC
+vim-8.2.3428-5.ph4.x86_64.rpm | size : 1.5M , sha256 : 371e6c7dd66d3f7bc482f0759693faf4f0f1d4e696a76b20125c8ac749381303 
+, build time : Wed, 22 Dec 2021 02:52:13 UTC
   
-vim-extra-8.2.3428-5.ph4.aarch64.rpm | size : 6.9M , sha256 : 
-5ed90a6f2b8221c233f6470e1659380fb023305b393b757ad846105df0693645 , build time : Wed, 22 Dec 2021 02:54:17 UTC
+vim-extra-8.2.3428-5.ph4.x86_64.rpm | size : 6.9M , sha256 : 
+5bf6b2721f5f93adae06bb9ef7ae0a6a24c120c696665042493053feb4069ea1 , build time : Wed, 22 Dec 2021 02:52:13 UTC

@@ -33,7 +33,4 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
   
 apache-ant-1.10.10-2.ph4.noarch.rpm | size : 3.4M , sha256 : 
-42792e75c1eb76f9d80ba5fbb64f37ece03fb76ee2c724c5cbcbb4a44bb56a56 , build time : Fri, 30 Jul 2021 04:12:08 UTC
-  
-ant-scripts-1.10.10-2.ph4.noarch.rpm | size : 16K , sha256 : 
-c9a5261ce8bf087c543581241737854358414b59cfff2121f693da7757070abc , build time : Fri, 30 Jul 2021 02:51:34 UTC
+2748026f226cd52669122d4b064493facb6ccbddeea27687852db4febb54b371 , build time : Fri, 30 Jul 2021 02:51:34 UTC
