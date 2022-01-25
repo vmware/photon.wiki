@@ -34,11 +34,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-cpio-2.13-6.ph4.x86_64.rpm | size : 120K , sha256 : 3ece9a7dae7575e60d437808109b50225c6be8b3997add1b6d5d6c463b2d6159 , 
-build time : Thu, 02 Sep 2021 02:52:16 UTC
-  
 cpio-lang-2.13-6.ph4.x86_64.rpm | size : 156K , sha256 : 
 6afa00e287af59ceda10ccc2a38b38313606e6569ecd44736edb834bcc38dbed , build time : Thu, 02 Sep 2021 02:52:16 UTC
+  
+cpio-2.13-6.ph4.x86_64.rpm | size : 120K , sha256 : 3ece9a7dae7575e60d437808109b50225c6be8b3997add1b6d5d6c463b2d6159 , 
+build time : Thu, 02 Sep 2021 02:52:16 UTC
   
 haproxy-2.3.4-3.ph4.x86_64.rpm | size : 904K , sha256 : 4977035a7094e11f9d1f5b80e488569229c79ecdd014bc6ada5b126cc843994f
  , build time : Thu, 02 Sep 2021 02:52:33 UTC
