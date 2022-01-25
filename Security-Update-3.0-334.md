@@ -23,8 +23,8 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Moderate
   
-go - ['[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)', 
-'[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)']
+go - ['[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', 
+'[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)']
 
 ## Solution
   

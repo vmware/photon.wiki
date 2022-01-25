@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-bluez-5.52-3.ph3.x86_64.rpm | size : 2.0M , sha256 : 9dbd531ec3ea7873059ac0e83e8ece6fc33b625a47a9a1541361659e6de0cead , 
-build time : Sat, 31 Oct 2020 02:15:47 UTC
-  
 bluez-devel-5.52-3.ph3.x86_64.rpm | size : 56K , sha256 : 
 059052ae14635578cca5d583297968e65c7732b5228f4c89312f16a422649cc4 , build time : Sat, 31 Oct 2020 02:15:47 UTC
+  
+bluez-5.52-3.ph3.x86_64.rpm | size : 2.0M , sha256 : 9dbd531ec3ea7873059ac0e83e8ece6fc33b625a47a9a1541361659e6de0cead , 
+build time : Sat, 31 Oct 2020 02:15:47 UTC

@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-cairo-devel-1.16.0-2.ph3.x86_64.rpm | size : 44K , sha256 : 
-3ed622520e975c0d163e83081f39ed071d9db4faab769fb1b1549e832b1e56da , build time : Tue, 27 Apr 2021 17:32:09 UTC
-  
 cairo-1.16.0-2.ph3.x86_64.rpm | size : 988K , sha256 : 739c088cba5666b662e7fdcfec753c15a16a83952eaa8010652f54b03f82331b 
 , build time : Tue, 27 Apr 2021 17:32:09 UTC
+  
+cairo-devel-1.16.0-2.ph3.x86_64.rpm | size : 44K , sha256 : 
+3ed622520e975c0d163e83081f39ed071d9db4faab769fb1b1549e832b1e56da , build time : Tue, 27 Apr 2021 17:32:09 UTC

@@ -39,11 +39,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-runc-doc-1.0.0.rc93-2.ph3.x86_64.rpm | size : 16K , sha256 : 
-4ea75938aee8f6a4a837b825adec3852ad31005fc7115959a865083181b4a97e , build time : Wed, 19 May 2021 10:20:26 UTC
-  
 runc-1.0.0.rc93-2.ph3.x86_64.rpm | size : 4.8M , sha256 : 
 38985cdbbcae6d9f3f5b6d765c526e071a350c59851399f7f58240008914d0dd , build time : Wed, 19 May 2021 10:20:26 UTC
+  
+runc-doc-1.0.0.rc93-2.ph3.x86_64.rpm | size : 16K , sha256 : 
+4ea75938aee8f6a4a837b825adec3852ad31005fc7115959a865083181b4a97e , build time : Wed, 19 May 2021 10:20:26 UTC
   
 tar-1.30-5.ph3.x86_64.rpm | size : 1.4M , sha256 : 9f743082514471ce6ada8cba243818aa9a95aa4e5498f85ccfe462abb9d2dea0 , 
 build time : Wed, 19 May 2021 10:19:52 UTC
