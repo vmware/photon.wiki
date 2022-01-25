@@ -23,13 +23,13 @@ Updates of ['apache-tomcat'] packages of Photon OS have been released.
 
 ### Critical
   
-apache-tomcat - ['[CVE-2020-1745](https://nvd.nist.gov/vuln/detail/CVE-2020-1745)', 
-'[CVE-2020-1938](https://nvd.nist.gov/vuln/detail/CVE-2020-1938)']
+apache-tomcat - ['[CVE-2020-1938](https://nvd.nist.gov/vuln/detail/CVE-2020-1938)', 
+'[CVE-2020-1745](https://nvd.nist.gov/vuln/detail/CVE-2020-1745)']
 
 ### Moderate
   
-apache-tomcat - ['[CVE-2020-1935](https://nvd.nist.gov/vuln/detail/CVE-2020-1935)', 
-'[CVE-2019-17569](https://nvd.nist.gov/vuln/detail/CVE-2019-17569)']
+apache-tomcat - ['[CVE-2019-17569](https://nvd.nist.gov/vuln/detail/CVE-2019-17569)', 
+'[CVE-2020-1935](https://nvd.nist.gov/vuln/detail/CVE-2020-1935)']
 
 ## Solution
   

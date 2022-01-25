@@ -42,3 +42,6 @@ kubernetes-kubectl-extras-1.11.9-1.ph2.x86_64.rpm | size : 36M , sha256 :
   
 kubernetes-pause-1.11.9-1.ph2.x86_64.rpm | size : 284K , sha256 : 
 d96fc3e1f2c0065dfec677984f464613509863e9171ac5e0a10292700f70a151 , build time : Wed, 03 Apr 2019 16:00:09 UTC
+  
+kubernetes-debuginfo-1.11.9-1.ph2.x86_64.rpm | size : 83M , sha256 : 
+96126cc3122227ed6e31bc9caa0a39fb4167ed7a0f2849c6b08ed785926984cb , build time : Wed, 03 Apr 2019 16:00:09 UTC

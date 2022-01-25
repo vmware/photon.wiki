@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-grpc-1.10.0-2.ph2.x86_64.rpm | size : 9.8M , sha256 : 61b8003cc1841bd06da99765686ab354ebb14a2457a156e45f4cc26a337b23f9 ,
- build time : Thu, 10 Dec 2020 20:50:43 UTC
-  
 grpc-devel-1.10.0-2.ph2.x86_64.rpm | size : 140K , sha256 : 
 1f7ea7f2125fc67eef853fa4ca7a5b03c2cef78ead68bc19b55a60a68a480bbc , build time : Thu, 10 Dec 2020 20:50:43 UTC
+  
+grpc-1.10.0-2.ph2.x86_64.rpm | size : 9.8M , sha256 : 61b8003cc1841bd06da99765686ab354ebb14a2457a156e45f4cc26a337b23f9 ,
+ build time : Thu, 10 Dec 2020 20:50:43 UTC

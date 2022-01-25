@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-docker-18.06.2-10.ph2.x86_64.rpm | size : 56M , sha256 : 
-1afaf20363e9f1cef2710fbaf09def24cf5574e13389f22d41d6d01e99258722 , build time : Sat, 09 May 2020 02:54:06 UTC
-  
 docker-doc-18.06.2-10.ph2.x86_64.rpm | size : 232K , sha256 : 
 3c07cfbecfce54a66385c5d176b1506599284c9584dda08cf1795224906eccd3 , build time : Sat, 09 May 2020 02:54:06 UTC
+  
+docker-18.06.2-10.ph2.x86_64.rpm | size : 56M , sha256 : 
+1afaf20363e9f1cef2710fbaf09def24cf5574e13389f22d41d6d01e99258722 , build time : Sat, 09 May 2020 02:54:06 UTC

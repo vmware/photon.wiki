@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-nettle-3.7.2-2.ph2.x86_64.rpm | size : 388K , sha256 : 06bf9d65264253d54c5d00631f81d48a9ee281494ad7c1050d471d3c25631144 
-, build time : Thu, 19 Aug 2021 03:06:03 UTC
-  
 nettle-devel-3.7.2-2.ph2.x86_64.rpm | size : 56K , sha256 : 
 8eb70950d837c23044a977e3910934d35f797ebb969ec19d807b1f2373e7ba3d , build time : Thu, 19 Aug 2021 03:06:03 UTC
+  
+nettle-3.7.2-2.ph2.x86_64.rpm | size : 388K , sha256 : 06bf9d65264253d54c5d00631f81d48a9ee281494ad7c1050d471d3c25631144 
+, build time : Thu, 19 Aug 2021 03:06:03 UTC

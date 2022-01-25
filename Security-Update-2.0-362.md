@@ -33,6 +33,3 @@ Update the affected packages (tdnf update package)
   
 python-py-1.4.33-4.ph2.noarch.rpm | size : 180K , sha256 : 
 e86116c89f8035ce267441fe0af053a8d1dbce05854000810768cf4c22172313 , build time : Wed, 23 Jun 2021 17:59:25 UTC
-  
-python3-py-1.4.33-4.ph2.noarch.rpm | size : 180K , sha256 : 
-92a85c6e5b67dc16dceaf3084b1c0bb3d78a55bc8c79ca5c17e48b7e5e80dcf9 , build time : Wed, 23 Jun 2021 17:59:25 UTC

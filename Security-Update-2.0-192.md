@@ -42,3 +42,6 @@ dhcp-server-4.3.5-6.ph2.x86_64.rpm | size : 2.7M , sha256 :
   
 dhcp-client-4.3.5-6.ph2.x86_64.rpm | size : 908K , sha256 : 
 1fc366184cea2ad65575330e61be6045edb7d33ee4d73d85c0dd2d81c44281c0 , build time : Wed, 27 Nov 2019 06:28:42 UTC
+  
+dhcp-debuginfo-4.3.5-6.ph2.x86_64.rpm | size : 7.5M , sha256 : 
+f15613dcbc5958aa99f372ec76849ceb8cc9ba9a9850e1e8b194bbf62e2356d3 , build time : Wed, 27 Nov 2019 06:28:42 UTC

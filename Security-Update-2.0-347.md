@@ -43,6 +43,3 @@ f709c189f34c85e422673f353f1cc45104d85f5c6ffc85b46458e8389bcabfa0 , build time : 
   
 python-cryptography-2.3.1-2.ph2.x86_64.rpm | size : 472K , sha256 : 
 ded11e80dc7af29aced7a0e824151165f2c37d604b539c1dd7829d03867073af , build time : Wed, 19 May 2021 10:28:34 UTC
-  
-python3-cryptography-2.3.1-2.ph2.x86_64.rpm | size : 480K , sha256 : 
-9561333d11d15cb16d7f257fddb1f089159507263d9456293eafece638bcaf56 , build time : Wed, 19 May 2021 10:28:34 UTC
