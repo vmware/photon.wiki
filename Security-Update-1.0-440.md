@@ -1,0 +1,35 @@
+
+
+
+
+# Important Photon OS Security Update
+
+## Summary
+  
+Advisory Id     : PHSA-2021-0440
+  
+Type            : Security
+  
+Severity        : ['Important']
+  
+Issue date      : 2021-10-10
+  
+Affected Release: 1.0
+
+## Details
+  
+Updates of ['openssh'] packages of Photon OS have been released.
+## Affected Packages
+
+### Important
+  
+openssh - ['[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)']
+
+## Solution
+  
+Update the affected packages (tdnf update package)
+
+## Updated Packages Information
+  
+openssh-7.4p1-13.ph1.x86_64.rpm | size : 2.0M , sha256 : 
+09ad779d10444d65eea1c3aaf11b479e3b5fe1f8b725c034e421ac8166817af7 , build time : Sat, 09 Oct 2021 03:01:48 UTC
