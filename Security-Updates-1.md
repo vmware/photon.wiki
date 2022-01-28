@@ -7,6 +7,7 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0464](https://github.com/vmware/photon/wiki/Security-Update-1.0-464)|Important|2022-01-27|['polkit']|['[CVE-2021-4034](https://nvd.nist.gov/vuln/detail/CVE-2021-4034)']|
 |[PHSA-2022-0462](https://github.com/vmware/photon/wiki/Security-Update-1.0-462)|Critical|2022-01-22|['expat']|['[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)', '[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)', '[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)', '[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)', '[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)', '[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)', '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)']|
 |[PHSA-2021-0461](https://github.com/vmware/photon/wiki/Security-Update-1.0-461)|Moderate|2021-11-29|['linux', 'linux-esx']|['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']|
 |[PHSA-2022-0460](https://github.com/vmware/photon/wiki/Security-Update-1.0-460)|Important|2022-01-05|['linux', 'linux-esx']|['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2018-25020](https://nvd.nist.gov/vuln/detail/CVE-2018-25020)']|
