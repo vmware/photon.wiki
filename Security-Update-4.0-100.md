@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-libgd-2.3.0-3.ph4.x86_64.rpm | size : 148K , sha256 : 8bcfbd8210c2b7ae6e8ee322162762ca0e98d50de6b04b2a7b1943c9acb54e68 ,
- build time : Thu, 16 Sep 2021 02:51:40 UTC
-  
 libgd-devel-2.3.0-3.ph4.x86_64.rpm | size : 36K , sha256 : 
 6e241a0ffe7a9551944ceb9629ee7289744e568af3e168c9d725564737b4df55 , build time : Thu, 16 Sep 2021 02:51:40 UTC
+  
+libgd-2.3.0-3.ph4.x86_64.rpm | size : 148K , sha256 : 8bcfbd8210c2b7ae6e8ee322162762ca0e98d50de6b04b2a7b1943c9acb54e68 ,
+ build time : Thu, 16 Sep 2021 02:51:40 UTC

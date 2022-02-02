@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['util-linux', 'polkit'] packages of Photon OS have been released.
+Updates of ['polkit', 'util-linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -36,6 +36,12 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+polkit-devel-0.120-2.ph4.x86_64.rpm | size : 76K , sha256 : 
+4291f7e0f8f48c5a32ca8c3d8f54f2aec54e8bae855abd5352e61b61c7a7ea6e , build time : Tue, 25 Jan 2022 21:05:24 UTC
+  
+polkit-0.120-2.ph4.x86_64.rpm | size : 168K , sha256 : ca94859b12455494d8de520280a372f84423a567e206b7f1292d6ab15aa0f97c 
+, build time : Tue, 25 Jan 2022 21:05:24 UTC
+  
 util-linux-libs-2.37.2-1.ph4.x86_64.rpm | size : 280K , sha256 : 
 1038b5c98961e63ea04b5426d943d9d7106b70261478ce12392e29928e1810ff , build time : Tue, 25 Jan 2022 21:03:36 UTC
   
@@ -47,9 +53,3 @@ util-linux-2.37.2-1.ph4.x86_64.rpm | size : 1.7M , sha256 :
   
 util-linux-devel-2.37.2-1.ph4.x86_64.rpm | size : 44K , sha256 : 
 bc1e835183fb7a584079ead32429520b5f02e946d3af5027421f1a5494b5940e , build time : Tue, 25 Jan 2022 21:03:36 UTC
-  
-polkit-devel-0.120-2.ph4.x86_64.rpm | size : 76K , sha256 : 
-4291f7e0f8f48c5a32ca8c3d8f54f2aec54e8bae855abd5352e61b61c7a7ea6e , build time : Tue, 25 Jan 2022 21:05:24 UTC
-  
-polkit-0.120-2.ph4.x86_64.rpm | size : 168K , sha256 : ca94859b12455494d8de520280a372f84423a567e206b7f1292d6ab15aa0f97c 
-, build time : Tue, 25 Jan 2022 21:05:24 UTC
