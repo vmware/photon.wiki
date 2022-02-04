@@ -27,8 +27,8 @@ bindutils - ['[CVE-2021-25216](https://nvd.nist.gov/vuln/detail/CVE-2021-25216)'
 
 ### Important
   
-bindutils - ['[CVE-2020-8625](https://nvd.nist.gov/vuln/detail/CVE-2020-8625)', 
-'[CVE-2021-25215](https://nvd.nist.gov/vuln/detail/CVE-2021-25215)']
+bindutils - ['[CVE-2021-25215](https://nvd.nist.gov/vuln/detail/CVE-2021-25215)', 
+'[CVE-2020-8625](https://nvd.nist.gov/vuln/detail/CVE-2020-8625)']
 
 ### Moderate
   

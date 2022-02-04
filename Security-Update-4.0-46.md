@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['rsync', 'go'] packages of Photon OS have been released.
+Updates of ['go', 'rsync'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,8 +35,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-rsync-3.2.3-2.ph4.x86_64.rpm | size : 320K , sha256 : 89393d975e67f672c3ceda007a83e1eceb9669143b57edead2a4e20c1f349702 ,
- build time : Tue, 15 Jun 2021 02:51:20 UTC
-  
 go-1.16.5-1.ph4.x86_64.rpm | size : 97M , sha256 : 1c87df1a1f41730140cbe076172d3ab9bf0e4e04ae7e21f527d6ef2f61ec2883 , 
 build time : Tue, 15 Jun 2021 02:51:13 UTC
+  
+rsync-3.2.3-2.ph4.x86_64.rpm | size : 320K , sha256 : 89393d975e67f672c3ceda007a83e1eceb9669143b57edead2a4e20c1f349702 ,
+ build time : Tue, 15 Jun 2021 02:51:20 UTC
