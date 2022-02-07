@@ -37,11 +37,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-openssh-8.5p1-1.ph4.x86_64.rpm | size : 12K , sha256 : 691893221c6d3d63c8e43e1154ed55ddae4535f139e2b2076e2c2595c5e01748 
-, build time : Wed, 26 May 2021 20:17:34 UTC
-  
 openssh-server-8.5p1-1.ph4.x86_64.rpm | size : 476K , sha256 : 
 6b53577ab54f7358e67a2cdcc6d15360871986b1b5d91d1846052a0112a1f538 , build time : Wed, 26 May 2021 20:17:34 UTC
+  
+openssh-8.5p1-1.ph4.x86_64.rpm | size : 12K , sha256 : 691893221c6d3d63c8e43e1154ed55ddae4535f139e2b2076e2c2595c5e01748 
+, build time : Wed, 26 May 2021 20:17:34 UTC
   
 openssh-clients-8.5p1-1.ph4.x86_64.rpm | size : 872K , sha256 : 
 978371bed01d58c349111463bb70f4d7fb7c1fc850b3e7264267794b0093c9b3 , build time : Wed, 26 May 2021 20:17:34 UTC
