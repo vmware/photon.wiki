@@ -29,11 +29,11 @@ expat - ['[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)',
 
 ### Important
   
-expat - ['[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)', 
+expat - ['[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)', 
+'[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)', 
 '[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)', 
 '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)', 
-'[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)', 
-'[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)']
+'[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)']
 
 ## Solution
   

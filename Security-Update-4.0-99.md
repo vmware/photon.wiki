@@ -31,8 +31,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-git-lang-2.30.0-5.ph4.x86_64.rpm | size : 1.4M , sha256 : 
-d73b1995bfe253388d7e31da306f5cdbbf9a1eaeb83615568c7bc500a4be5a09 , build time : Tue, 14 Sep 2021 17:30:57 UTC
-  
 git-2.30.0-5.ph4.x86_64.rpm | size : 4.0M , sha256 : eb86733cee7d292e12b189c1c3187b1dcc9e7ff61c251346b2cd3adf9cd91e8b , 
 build time : Tue, 14 Sep 2021 17:30:57 UTC
+  
+git-lang-2.30.0-5.ph4.x86_64.rpm | size : 1.4M , sha256 : 
+d73b1995bfe253388d7e31da306f5cdbbf9a1eaeb83615568c7bc500a4be5a09 , build time : Tue, 14 Sep 2021 17:30:57 UTC

@@ -50,11 +50,11 @@ polkit-0.120-2.ph4.x86_64.rpm | size : 168K , sha256 : ca94859b12455494d8de52028
 util-linux-libs-2.37.2-1.ph4.x86_64.rpm | size : 280K , sha256 : 
 1038b5c98961e63ea04b5426d943d9d7106b70261478ce12392e29928e1810ff , build time : Tue, 25 Jan 2022 21:03:36 UTC
   
+util-linux-lang-2.37.2-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 
+6cc7a391982f1f4f9831ee36ebb7a586d73257d178fe3d39ee1eaa09e3026b89 , build time : Tue, 25 Jan 2022 21:03:36 UTC
+  
 util-linux-2.37.2-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 
 0815f771924252a2dbecb272c3a11b8ffa7a39bc46181316ed1dc5932e657b2f , build time : Tue, 25 Jan 2022 21:03:36 UTC
   
 util-linux-devel-2.37.2-1.ph4.x86_64.rpm | size : 44K , sha256 : 
 bc1e835183fb7a584079ead32429520b5f02e946d3af5027421f1a5494b5940e , build time : Tue, 25 Jan 2022 21:03:36 UTC
-  
-util-linux-lang-2.37.2-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 
-6cc7a391982f1f4f9831ee36ebb7a586d73257d178fe3d39ee1eaa09e3026b89 , build time : Tue, 25 Jan 2022 21:03:36 UTC
