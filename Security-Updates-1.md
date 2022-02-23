@@ -1,12 +1,15 @@
 
 
 
-
 # Photon OS 1.0 Security Advisories
   
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0473](https://github.com/vmware/photon/wiki/Security-Update-1.0-473)|Moderate|2022-02-18|['libgcrypt']|['[CVE-2021-40528](https://nvd.nist.gov/vuln/detail/CVE-2021-40528)']|
+|[PHSA-2022-0472](https://github.com/vmware/photon/wiki/Security-Update-1.0-472)|Critical|2022-02-17|['freetype2']|['[CVE-2020-15999](https://nvd.nist.gov/vuln/detail/CVE-2020-15999)', '[CVE-2018-6942](https://nvd.nist.gov/vuln/detail/CVE-2018-6942)', '[CVE-2017-7857](https://nvd.nist.gov/vuln/detail/CVE-2017-7857)', '[CVE-2017-7864](https://nvd.nist.gov/vuln/detail/CVE-2017-7864)', '[CVE-2017-7858](https://nvd.nist.gov/vuln/detail/CVE-2017-7858)', '[CVE-2017-8287](https://nvd.nist.gov/vuln/detail/CVE-2017-8287)']|
+|[PHSA-2022-0471](https://github.com/vmware/photon/wiki/Security-Update-1.0-471)|Critical|2022-02-15|['unbound']|['[CVE-2019-25041](https://nvd.nist.gov/vuln/detail/CVE-2019-25041)', '[CVE-2019-25038](https://nvd.nist.gov/vuln/detail/CVE-2019-25038)', '[CVE-2019-25032](https://nvd.nist.gov/vuln/detail/CVE-2019-25032)', '[CVE-2019-25039](https://nvd.nist.gov/vuln/detail/CVE-2019-25039)', '[CVE-2019-25040](https://nvd.nist.gov/vuln/detail/CVE-2019-25040)', '[CVE-2019-25033](https://nvd.nist.gov/vuln/detail/CVE-2019-25033)']|
+|[PHSA-2022-0470](https://github.com/vmware/photon/wiki/Security-Update-1.0-470)|Important|2022-02-07|['python-numpy', 'polkit']|['[CVE-2021-41496](https://nvd.nist.gov/vuln/detail/CVE-2021-41496)', '[CVE-2021-4115](https://nvd.nist.gov/vuln/detail/CVE-2021-4115)']|
 |[PHSA-2022-0469](https://github.com/vmware/photon/wiki/Security-Update-1.0-469)|Important|2022-02-09|['linux', 'apache-tomcat', 'linux-esx', 'mariadb']|['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2021-46659](https://nvd.nist.gov/vuln/detail/CVE-2021-46659)', '[CVE-2021-46667](https://nvd.nist.gov/vuln/detail/CVE-2021-46667)', '[CVE-2022-23181](https://nvd.nist.gov/vuln/detail/CVE-2022-23181)', '[CVE-2021-46658](https://nvd.nist.gov/vuln/detail/CVE-2021-46658)', '[CVE-2021-46666](https://nvd.nist.gov/vuln/detail/CVE-2021-46666)', '[CVE-2021-46657](https://nvd.nist.gov/vuln/detail/CVE-2021-46657)']|
 |[PHSA-2022-0468](https://github.com/vmware/photon/wiki/Security-Update-1.0-468)|Critical|2022-02-11|['strongswan']|['[CVE-2021-45079](https://nvd.nist.gov/vuln/detail/CVE-2021-45079)']|
 |[PHSA-2022-0467](https://github.com/vmware/photon/wiki/Security-Update-1.0-467)|Critical|2022-02-04|['mysql', 'expat']|['[CVE-2022-21367](https://nvd.nist.gov/vuln/detail/CVE-2022-21367)', '[CVE-2022-21270](https://nvd.nist.gov/vuln/detail/CVE-2022-21270)', '[CVE-2022-21344](https://nvd.nist.gov/vuln/detail/CVE-2022-21344)', '[CVE-2022-21303](https://nvd.nist.gov/vuln/detail/CVE-2022-21303)', '[CVE-2022-21304](https://nvd.nist.gov/vuln/detail/CVE-2022-21304)', '[CVE-2022-23990](https://nvd.nist.gov/vuln/detail/CVE-2022-23990)', '[CVE-2022-21245](https://nvd.nist.gov/vuln/detail/CVE-2022-21245)']|
