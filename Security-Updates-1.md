@@ -6,6 +6,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0475](https://github.com/vmware/photon/wiki/Security-Update-1.0-475)|Critical|2022-02-25|['expat']|['[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)', '[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)']|
+|[PHSA-2022-0474](https://github.com/vmware/photon/wiki/Security-Update-1.0-474)|Critical|2022-02-21|['cassandra']|['[CVE-2021-44521](https://nvd.nist.gov/vuln/detail/CVE-2021-44521)']|
 |[PHSA-2022-0473](https://github.com/vmware/photon/wiki/Security-Update-1.0-473)|Moderate|2022-02-18|['libgcrypt']|['[CVE-2021-40528](https://nvd.nist.gov/vuln/detail/CVE-2021-40528)']|
 |[PHSA-2022-0472](https://github.com/vmware/photon/wiki/Security-Update-1.0-472)|Critical|2022-02-17|['freetype2']|['[CVE-2020-15999](https://nvd.nist.gov/vuln/detail/CVE-2020-15999)', '[CVE-2018-6942](https://nvd.nist.gov/vuln/detail/CVE-2018-6942)', '[CVE-2017-7857](https://nvd.nist.gov/vuln/detail/CVE-2017-7857)', '[CVE-2017-7864](https://nvd.nist.gov/vuln/detail/CVE-2017-7864)', '[CVE-2017-7858](https://nvd.nist.gov/vuln/detail/CVE-2017-7858)', '[CVE-2017-8287](https://nvd.nist.gov/vuln/detail/CVE-2017-8287)']|
 |[PHSA-2022-0471](https://github.com/vmware/photon/wiki/Security-Update-1.0-471)|Critical|2022-02-15|['unbound']|['[CVE-2019-25041](https://nvd.nist.gov/vuln/detail/CVE-2019-25041)', '[CVE-2019-25038](https://nvd.nist.gov/vuln/detail/CVE-2019-25038)', '[CVE-2019-25032](https://nvd.nist.gov/vuln/detail/CVE-2019-25032)', '[CVE-2019-25039](https://nvd.nist.gov/vuln/detail/CVE-2019-25039)', '[CVE-2019-25040](https://nvd.nist.gov/vuln/detail/CVE-2019-25040)', '[CVE-2019-25033](https://nvd.nist.gov/vuln/detail/CVE-2019-25033)']|
