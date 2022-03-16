@@ -7,7 +7,7 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
-|[PHSA-2022-0452](https://github.com/vmware/photon/wiki/Security-Update-2.0-452)|Important|2022-03-10|['openssl', 'nxtgn-openssl']|['[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)']|
+|[PHSA-2022-0452](https://github.com/vmware/photon/wiki/Security-Update-2.0-452)|Important|2022-03-16|['openssl', 'nxtgn-openssl']|['[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)']|
 |[PHSA-2022-0451](https://github.com/vmware/photon/wiki/Security-Update-2.0-451)|Critical|2022-03-13|['vim']|['[CVE-2022-0572](https://nvd.nist.gov/vuln/detail/CVE-2022-0572)']|
 |[PHSA-2022-0450](https://github.com/vmware/photon/wiki/Security-Update-2.0-450)|Important|2022-03-10|['vim', 'cyrus-sasl', 'libxml2', 'python3']|['[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)', '[CVE-2022-0729](https://nvd.nist.gov/vuln/detail/CVE-2022-0729)', '[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)', '[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)', '[CVE-2022-0554](https://nvd.nist.gov/vuln/detail/CVE-2022-0554)']|
 |[PHSA-2022-0449](https://github.com/vmware/photon/wiki/Security-Update-2.0-449)|Important|2022-03-07|['linux-aws', 'linux', 'linux-secure', 'linux-esx']|['[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']|
