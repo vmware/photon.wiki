@@ -12,7 +12,7 @@ Type            : Security
   
 Severity        : ['Important', 'Moderate']
   
-Issue date      : 2022-03-22
+Issue date      : 2022-03-23
   
 Affected Release: 2.0
 
@@ -28,8 +28,8 @@ nodejs - ['[CVE-2022-21824](https://nvd.nist.gov/vuln/detail/CVE-2022-21824)',
 
 ### Moderate
   
-nodejs - ['[CVE-2021-44532](https://nvd.nist.gov/vuln/detail/CVE-2021-44532)', 
-'[CVE-2021-44533](https://nvd.nist.gov/vuln/detail/CVE-2021-44533)']
+nodejs - ['[CVE-2021-44533](https://nvd.nist.gov/vuln/detail/CVE-2021-44533)', 
+'[CVE-2021-44532](https://nvd.nist.gov/vuln/detail/CVE-2021-44532)']
 
 ## Solution
   
