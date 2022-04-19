@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0468](https://github.com/vmware/photon/wiki/Security-Update-2.0-468)|Important|2022-04-17|['vim']|['[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']|
+|[PHSA-2022-0467](https://github.com/vmware/photon/wiki/Security-Update-2.0-467)|Important|2022-04-16|['bindutils']|['[CVE-2021-25220](https://nvd.nist.gov/vuln/detail/CVE-2021-25220)', '[CVE-2022-0396](https://nvd.nist.gov/vuln/detail/CVE-2022-0396)']|
 |[PHSA-2022-0466](https://github.com/vmware/photon/wiki/Security-Update-2.0-466)|Critical|2022-04-14|['gzip', 'vim', 'xz', 'nginx']|['[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)', '[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)', '[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)', '[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)', '[CVE-2022-0393](https://nvd.nist.gov/vuln/detail/CVE-2022-0393)', '[CVE-2022-1154](https://nvd.nist.gov/vuln/detail/CVE-2022-1154)', '[CVE-2022-0943](https://nvd.nist.gov/vuln/detail/CVE-2022-0943)']|
 |[PHSA-2022-0465](https://github.com/vmware/photon/wiki/Security-Update-2.0-465)|Important|2022-04-12|['vsftpd']|['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']|
 |[PHSA-2022-0464](https://github.com/vmware/photon/wiki/Security-Update-2.0-464)|Important|2022-04-07|['zlib']|['[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)']|
