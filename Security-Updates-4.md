@@ -7,6 +7,7 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0173](https://github.com/vmware/photon/wiki/Security-Update-4.0-173)|Critical|2022-04-21|['sendmail', 'lua']|['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)', '[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)']|
 |[PHSA-2022-0172](https://github.com/vmware/photon/wiki/Security-Update-4.0-172)|Important|2022-04-15|['xz', 'gzip', 'nginx']|['[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)', '[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']|
 |[PHSA-2022-0171](https://github.com/vmware/photon/wiki/Security-Update-4.0-171)|Important|2022-04-11|['vim', 'zlib', 'ImageMagick']|['[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)', '[CVE-2021-4219](https://nvd.nist.gov/vuln/detail/CVE-2021-4219)', '[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']|
 |[PHSA-2022-0170](https://github.com/vmware/photon/wiki/Security-Update-4.0-170)|Critical|2022-04-07|['protobuf', 'vim']|['[CVE-2021-22570](https://nvd.nist.gov/vuln/detail/CVE-2021-22570)', '[CVE-2022-1154](https://nvd.nist.gov/vuln/detail/CVE-2022-1154)']|
