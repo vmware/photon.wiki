@@ -7,6 +7,7 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0470](https://github.com/vmware/photon/wiki/Security-Update-2.0-470)|Important|2022-04-29|['curl', 'subversion']|['[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)', '[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)', '[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)', '[CVE-2022-24070](https://nvd.nist.gov/vuln/detail/CVE-2022-24070)']|
 |[PHSA-2022-0469](https://github.com/vmware/photon/wiki/Security-Update-2.0-469)|Critical|2022-04-20|['sendmail', 'lua']|['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)', '[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']|
 |[PHSA-2022-0468](https://github.com/vmware/photon/wiki/Security-Update-2.0-468)|Important|2022-04-17|['vim']|['[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']|
 |[PHSA-2022-0467](https://github.com/vmware/photon/wiki/Security-Update-2.0-467)|Important|2022-04-16|['bindutils']|['[CVE-2021-25220](https://nvd.nist.gov/vuln/detail/CVE-2021-25220)', '[CVE-2022-0396](https://nvd.nist.gov/vuln/detail/CVE-2022-0396)']|
