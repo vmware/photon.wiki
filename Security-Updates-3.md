@@ -7,6 +7,7 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0388](https://github.com/vmware/photon/wiki/Security-Update-3.0-388)|Moderate|2022-04-30|['curl']|['[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)', '[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)']|
 |[PHSA-2022-0386](https://github.com/vmware/photon/wiki/Security-Update-3.0-386)|Critical|2022-04-22|['lua']|['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)']|
 |[PHSA-2022-0383](https://github.com/vmware/photon/wiki/Security-Update-3.0-383)|Important|2022-04-16|['vim']|['[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']|
 |[PHSA-2022-0382](https://github.com/vmware/photon/wiki/Security-Update-3.0-382)|Important|2022-04-14|['xz', 'gzip', 'nginx', 'sendmail']|['[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)', '[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']|
