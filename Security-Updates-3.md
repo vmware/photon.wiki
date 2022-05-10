@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0390](https://github.com/vmware/photon/wiki/Security-Update-3.0-390)|Important|2022-05-05|['vim']|['[CVE-2022-1381](https://nvd.nist.gov/vuln/detail/CVE-2022-1381)', '[CVE-2022-1420](https://nvd.nist.gov/vuln/detail/CVE-2022-1420)']|
+|[PHSA-2022-0389](https://github.com/vmware/photon/wiki/Security-Update-3.0-389)|Important|2022-05-03|['subversion']|['[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)', '[CVE-2022-24070](https://nvd.nist.gov/vuln/detail/CVE-2022-24070)']|
 |[PHSA-2022-0388](https://github.com/vmware/photon/wiki/Security-Update-3.0-388)|Moderate|2022-04-30|['curl']|['[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)', '[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)']|
 |[PHSA-2022-0386](https://github.com/vmware/photon/wiki/Security-Update-3.0-386)|Critical|2022-04-22|['lua']|['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)']|
 |[PHSA-2022-0383](https://github.com/vmware/photon/wiki/Security-Update-3.0-383)|Important|2022-04-16|['vim']|['[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']|

@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0472](https://github.com/vmware/photon/wiki/Security-Update-2.0-472)|Critical|2022-05-10|['freetype2']|['[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)']|
+|[PHSA-2022-0471](https://github.com/vmware/photon/wiki/Security-Update-2.0-471)|Moderate|2022-05-06|['mysql']|['[CVE-2022-21417](https://nvd.nist.gov/vuln/detail/CVE-2022-21417)', '[CVE-2022-21460](https://nvd.nist.gov/vuln/detail/CVE-2022-21460)', '[CVE-2022-21444](https://nvd.nist.gov/vuln/detail/CVE-2022-21444)', '[CVE-2022-21451](https://nvd.nist.gov/vuln/detail/CVE-2022-21451)', '[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)', '[CVE-2022-21454](https://nvd.nist.gov/vuln/detail/CVE-2022-21454)']|
 |[PHSA-2022-0470](https://github.com/vmware/photon/wiki/Security-Update-2.0-470)|Important|2022-04-29|['curl', 'subversion']|['[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)', '[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)', '[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)', '[CVE-2022-24070](https://nvd.nist.gov/vuln/detail/CVE-2022-24070)']|
 |[PHSA-2022-0469](https://github.com/vmware/photon/wiki/Security-Update-2.0-469)|Critical|2022-04-20|['sendmail', 'lua']|['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)', '[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']|
 |[PHSA-2022-0468](https://github.com/vmware/photon/wiki/Security-Update-2.0-468)|Important|2022-04-17|['vim']|['[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']|
