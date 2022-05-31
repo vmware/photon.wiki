@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0398](https://github.com/vmware/photon/wiki/Security-Update-3.0-398)|Important|2022-05-30|['libxslt']|['[CVE-2021-30560](https://nvd.nist.gov/vuln/detail/CVE-2021-30560)']|
+|[PHSA-2022-0397](https://github.com/vmware/photon/wiki/Security-Update-3.0-397)|Important|2022-05-26|['ImageMagick', 'vim']|['[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)', '[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)', '[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)', '[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)', '[CVE-2022-1114](https://nvd.nist.gov/vuln/detail/CVE-2022-1114)', '[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)']|
 |[PHSA-2022-0396](https://github.com/vmware/photon/wiki/Security-Update-3.0-396)|Critical|2022-05-23|['openldap']|['[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)']|
 |[PHSA-2022-0395](https://github.com/vmware/photon/wiki/Security-Update-3.0-395)|Important|2022-05-18|['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'linux-esx']|['[CVE-2022-1048](https://nvd.nist.gov/vuln/detail/CVE-2022-1048)']|
 |[PHSA-2022-0394](https://github.com/vmware/photon/wiki/Security-Update-3.0-394)|Important|2022-05-16|['freetype2']|['[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)', '[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)']|
