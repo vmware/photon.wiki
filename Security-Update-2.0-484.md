@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-0484
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Moderate']
   
 Issue date      : 2022-06-10
   
@@ -21,7 +21,7 @@ Affected Release: 2.0
 Updates of ['envoy'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Moderate
   
 envoy - ['[CVE-2022-29224](https://nvd.nist.gov/vuln/detail/CVE-2022-29224)']
 
