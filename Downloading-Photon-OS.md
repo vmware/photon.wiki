@@ -116,6 +116,23 @@ Photon OS 4.0 Beta Release is available now! Choose the download that’s right 
 
 
 **Downloading Photon OS 3.0 Revision 3**
+#### Photon OS 3.0 Revision 3 Update1 Binaries ####
+Jun 21, 2022
+An update to 3.0 revision 3 Update1 binaries are now available.
+
+| Download | Size | sha1 checksum | md5 checksum |
+| --- | --- | --- | --- |
+| [Full ISO x86_64](https://packages.vmware.com/photon/3.0/Rev3/iso/Update1/photon-3.0-913b49438.iso) | 5.8G | c9de7b6a741d6b6c414a0d4f281d439ecd0e58db | 3e05174147e3bddda12ce144dccfd44e |
+| [Minimal ISO x86_64](https://packages.vmware.com/photon/3.0/Rev3/iso/Update1/photon-minimal-3.0-913b49438.iso) | 313M | 76fbe13df3f7340c94cf5706a0ec33ffc377c47e | dd13556c88a9a7f51df659aa7c696a75 |
+| [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/3.0/Rev3/iso/Update1/photon-rt-3.0-913b49438.iso) | 506M | 7ca44b14a013dfbc7d232d05133c9735fccb8d7a | 68e142322436fbb2a7bf5acda562a7f2 |
+| [OVA-hw11](https://packages.vmware.com/photon/3.0/Rev3/ova/Update1/photon-hw11-3.0-913b49438.ova) | 196M | 8880a22994c93b40a6da7bc71473d7fe5e02471d | 47ae2b31d788ebd4444b1757b61c8129 |
+| [OVA-hw13_uefi](https://packages.vmware.com/photon/3.0/Rev3/ova/Update1/photon-hw13_uefi-3.0-913b49438.ova) | 194M | e28036bccc4c560fae5b6903c084888fe4968a5b | 27251db8075c1ea3d9e4b003a0245a5f |
+| [Amazon AMI](https://packages.vmware.com/photon/3.0/Rev3/ami/Update1/photon-ami-3.0-913b49438.tar.gz) | 198M | a02e309160eccf2ed8878822b35d2311c5255667 | 8fbb692adf26a8efce9d57f0d5f7f637 |
+| [Google GCE](https://packages.vmware.com/photon/3.0/Rev3/gce/Update1/photon-gce-3.0-913b49438.tar.gz) | 439M | 2dac9eefc078293acb9ee6ec82d972a8b4c58695 | 9da0d97764a91b48b4a04b5d52b262f4 |
+| [Azure VHD](https://packages.vmware.com/photon/3.0/Rev3/azure/Update1/photon-azure-3.0-913b49438.vhd.tar.gz) | 220M | bf162a17aa3375c9e34bd6f4f93ccb806d36dcd8 | 0b0d491b4ec10ac90a27e861d2e2045f |
+
+-----------------------------
+
 #### Photon OS 3.0 Revision 3 Binaries ####
 Aug 14, 2020
 Photon OS 3.0 revision 3 binaries are now available. 
