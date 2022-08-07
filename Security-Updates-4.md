@@ -7,6 +7,11 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0223](https://github.com/vmware/photon/wiki/Security-Update-4.0-223)|Important|2022-08-04|['rsync']|['[CVE-2022-29154](https://nvd.nist.gov/vuln/detail/CVE-2022-29154)']|
+|[PHSA-2022-0221](https://github.com/vmware/photon/wiki/Security-Update-4.0-221)|Moderate|2022-08-03|['vim']|['[CVE-2022-2231](https://nvd.nist.gov/vuln/detail/CVE-2022-2231)']|
+|[PHSA-2022-0220](https://github.com/vmware/photon/wiki/Security-Update-4.0-220)|Important|2022-08-02|['git']|['[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)']|
+|[PHSA-2022-0218](https://github.com/vmware/photon/wiki/Security-Update-4.0-218)|Moderate|2022-07-29|['gnupg']|['[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)']|
+|[PHSA-2022-0216](https://github.com/vmware/photon/wiki/Security-Update-4.0-216)|Moderate|2022-07-25|['sqlite']|['[CVE-2021-20227](https://nvd.nist.gov/vuln/detail/CVE-2021-20227)']|
 |[PHSA-2022-0214](https://github.com/vmware/photon/wiki/Security-Update-4.0-214)|Important|2022-07-21|['linux-esx', 'linux-aws', 'linux', 'linux-rt', 'linux-secure', 'go', 'libtiff', 'ImageMagick']|['[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)', '[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)', '[CVE-2022-21505](https://nvd.nist.gov/vuln/detail/CVE-2022-21505)', '[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)', '[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)', '[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)', '[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)']|
 |[PHSA-2022-0213](https://github.com/vmware/photon/wiki/Security-Update-4.0-213)|Critical|2022-07-15|['python3']|['[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)']|
 |[PHSA-2022-0209](https://github.com/vmware/photon/wiki/Security-Update-4.0-209)|Critical|2022-07-11|['vim']|['[CVE-2022-2210](https://nvd.nist.gov/vuln/detail/CVE-2022-2210)', '[CVE-2022-2208](https://nvd.nist.gov/vuln/detail/CVE-2022-2208)', '[CVE-2022-2207](https://nvd.nist.gov/vuln/detail/CVE-2022-2207)', '[CVE-2022-2206](https://nvd.nist.gov/vuln/detail/CVE-2022-2206)']|

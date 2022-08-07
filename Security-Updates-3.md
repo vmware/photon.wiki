@@ -7,6 +7,12 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0430](https://github.com/vmware/photon/wiki/Security-Update-3.0-430)|Important|2022-08-05|['rsync']|['[CVE-2022-29154](https://nvd.nist.gov/vuln/detail/CVE-2022-29154)']|
+|[PHSA-2022-0429](https://github.com/vmware/photon/wiki/Security-Update-3.0-429)|Moderate|2022-08-03|['vim']|['[CVE-2022-2231](https://nvd.nist.gov/vuln/detail/CVE-2022-2231)']|
+|[PHSA-2022-0428](https://github.com/vmware/photon/wiki/Security-Update-3.0-428)|Moderate|2022-07-29|['gnupg']|['[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)']|
+|[PHSA-2022-0426](https://github.com/vmware/photon/wiki/Security-Update-3.0-426)|Critical|2022-07-26|['nodejs']|['[CVE-2022-32214](https://nvd.nist.gov/vuln/detail/CVE-2022-32214)', '[CVE-2022-32212](https://nvd.nist.gov/vuln/detail/CVE-2022-32212)', '[CVE-2022-32215](https://nvd.nist.gov/vuln/detail/CVE-2022-32215)', '[CVE-2022-32213](https://nvd.nist.gov/vuln/detail/CVE-2022-32213)']|
+|[PHSA-2022-0425](https://github.com/vmware/photon/wiki/Security-Update-3.0-425)|Moderate|2022-07-23|['linux-rt', 'linux-esx', 'linux-secure', 'linux', 'linux-aws']|['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']|
+|[PHSA-2022-0424](https://github.com/vmware/photon/wiki/Security-Update-3.0-424)|Moderate|2022-07-23|['libvirt']|['[CVE-2021-3631](https://nvd.nist.gov/vuln/detail/CVE-2021-3631)', '[CVE-2021-3667](https://nvd.nist.gov/vuln/detail/CVE-2021-3667)']|
 |[PHSA-2022-0422](https://github.com/vmware/photon/wiki/Security-Update-3.0-422)|Important|2022-07-16|['lua']|['[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']|
 |[PHSA-2022-0421](https://github.com/vmware/photon/wiki/Security-Update-3.0-421)|Moderate|2022-07-14|['libtiff']|['[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)', '[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)', '[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)']|
 |[PHSA-2022-0418](https://github.com/vmware/photon/wiki/Security-Update-3.0-418)|Critical|2022-07-11|['vim', 'ImageMagick']|['[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)', '[CVE-2022-2206](https://nvd.nist.gov/vuln/detail/CVE-2022-2206)', '[CVE-2022-2207](https://nvd.nist.gov/vuln/detail/CVE-2022-2207)', '[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)', '[CVE-2022-2210](https://nvd.nist.gov/vuln/detail/CVE-2022-2210)', '[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)']|
