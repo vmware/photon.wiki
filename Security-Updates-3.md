@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0433](https://github.com/vmware/photon/wiki/Security-Update-3.0-433)|Moderate|2022-08-11|['linux-aws', 'squid', 'linux-esx', 'linux-secure', 'linux', 'linux-rt', 'python3']|['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)', '[CVE-2021-46784](https://nvd.nist.gov/vuln/detail/CVE-2021-46784)']|
+|[PHSA-2022-0431](https://github.com/vmware/photon/wiki/Security-Update-3.0-431)|Important|2022-08-09|['libtirpc', 'zstd']|['[CVE-2021-24032](https://nvd.nist.gov/vuln/detail/CVE-2021-24032)', '[CVE-2021-46828](https://nvd.nist.gov/vuln/detail/CVE-2021-46828)']|
 |[PHSA-2022-0430](https://github.com/vmware/photon/wiki/Security-Update-3.0-430)|Important|2022-08-05|['rsync']|['[CVE-2022-29154](https://nvd.nist.gov/vuln/detail/CVE-2022-29154)']|
 |[PHSA-2022-0429](https://github.com/vmware/photon/wiki/Security-Update-3.0-429)|Moderate|2022-08-03|['vim']|['[CVE-2022-2231](https://nvd.nist.gov/vuln/detail/CVE-2022-2231)']|
 |[PHSA-2022-0428](https://github.com/vmware/photon/wiki/Security-Update-3.0-428)|Moderate|2022-07-29|['gnupg']|['[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)']|
