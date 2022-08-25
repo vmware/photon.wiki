@@ -7,6 +7,14 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0237](https://github.com/vmware/photon/wiki/Security-Update-4.0-237)|Important|2022-08-24|['open-vm-tools']|['[CVE-2022-31676](https://nvd.nist.gov/vuln/detail/CVE-2022-31676)']|
+|[PHSA-2022-0236](https://github.com/vmware/photon/wiki/Security-Update-4.0-236)|Critical|2022-08-23|['zlib']|['[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)']|
+|[PHSA-2022-0235](https://github.com/vmware/photon/wiki/Security-Update-4.0-235)|Moderate|2022-08-22|['zstd']|['[CVE-2021-24032](https://nvd.nist.gov/vuln/detail/CVE-2021-24032)']|
+|[PHSA-2022-0234](https://github.com/vmware/photon/wiki/Security-Update-4.0-234)|Moderate|2022-08-22|['ImageMagick']|['[CVE-2022-2719](https://nvd.nist.gov/vuln/detail/CVE-2022-2719)']|
+|[PHSA-2022-0232](https://github.com/vmware/photon/wiki/Security-Update-4.0-232)|Important|2022-08-18|['unbound', 'gnutls']|['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)', '[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)', '[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)']|
+|[PHSA-2022-0231](https://github.com/vmware/photon/wiki/Security-Update-4.0-231)|Critical|2022-08-17|['libtar', 'libtiff']|['[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']|
+|[PHSA-2022-0230](https://github.com/vmware/photon/wiki/Security-Update-4.0-230)|Important|2022-08-17|['linux', 'redis', 'linux-secure', 'linux-aws', 'linux-rt']|['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)', '[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']|
+|[PHSA-2022-0227](https://github.com/vmware/photon/wiki/Security-Update-4.0-227)|Important|2022-08-12|['libxml2']|['[CVE-2022-2309](https://nvd.nist.gov/vuln/detail/CVE-2022-2309)']|
 |[PHSA-2022-0226](https://github.com/vmware/photon/wiki/Security-Update-4.0-226)|Important|2022-08-10|['linux-aws', 'linux', 'linux-rt', 'linux-esx', 'linux-secure']|['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']|
 |[PHSA-2022-0224](https://github.com/vmware/photon/wiki/Security-Update-4.0-224)|Important|2022-08-06|['squid', 'libtirpc']|['[CVE-2021-46784](https://nvd.nist.gov/vuln/detail/CVE-2021-46784)', '[CVE-2021-46828](https://nvd.nist.gov/vuln/detail/CVE-2021-46828)']|
 |[PHSA-2022-0223](https://github.com/vmware/photon/wiki/Security-Update-4.0-223)|Important|2022-08-04|['rsync']|['[CVE-2022-29154](https://nvd.nist.gov/vuln/detail/CVE-2022-29154)']|

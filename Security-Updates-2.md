@@ -7,6 +7,10 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0511](https://github.com/vmware/photon/wiki/Security-Update-2.0-511)|Important|2022-08-24|['open-vm-tools', 'unbound']|['[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)', '[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)', '[CVE-2022-31676](https://nvd.nist.gov/vuln/detail/CVE-2022-31676)']|
+|[PHSA-2022-0510](https://github.com/vmware/photon/wiki/Security-Update-2.0-510)|Moderate|2022-08-20|['libtiff']|['[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)']|
+|[PHSA-2022-0509](https://github.com/vmware/photon/wiki/Security-Update-2.0-509)|Critical|2022-08-18|['libtar']|['[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)']|
+|[PHSA-2022-0508](https://github.com/vmware/photon/wiki/Security-Update-2.0-508)|Critical|2022-08-17|['zlib']|['[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)']|
 |[PHSA-2022-0506](https://github.com/vmware/photon/wiki/Security-Update-2.0-506)|Moderate|2022-08-10|['linux-esx', 'linux', 'linux-secure', 'linux-aws']|['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']|
 |[PHSA-2022-0504](https://github.com/vmware/photon/wiki/Security-Update-2.0-504)|Important|2022-08-06|['libtirpc']|['[CVE-2021-46828](https://nvd.nist.gov/vuln/detail/CVE-2021-46828)']|
 |[PHSA-2022-0503](https://github.com/vmware/photon/wiki/Security-Update-2.0-503)|Important|2022-08-05|['rsync']|['[CVE-2022-29154](https://nvd.nist.gov/vuln/detail/CVE-2022-29154)']|
