@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0240](https://github.com/vmware/photon/wiki/Security-Update-4.0-240)|Important|2022-09-05|['curl', 'python3']|['[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)', '[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)']|
+|[PHSA-2022-0238](https://github.com/vmware/photon/wiki/Security-Update-4.0-238)|Critical|2022-08-26|['postgresql10', 'postgresql', 'linux-aws', 'linux-secure', 'linux', 'linux-rt']|['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)', '[CVE-2022-33743](https://nvd.nist.gov/vuln/detail/CVE-2022-33743)', '[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)', '[CVE-2022-2078](https://nvd.nist.gov/vuln/detail/CVE-2022-2078)', '[CVE-2022-1852](https://nvd.nist.gov/vuln/detail/CVE-2022-1852)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)']|
 |[PHSA-2022-0237](https://github.com/vmware/photon/wiki/Security-Update-4.0-237)|Important|2022-08-24|['open-vm-tools']|['[CVE-2022-31676](https://nvd.nist.gov/vuln/detail/CVE-2022-31676)']|
 |[PHSA-2022-0236](https://github.com/vmware/photon/wiki/Security-Update-4.0-236)|Critical|2022-08-23|['zlib']|['[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)']|
 |[PHSA-2022-0235](https://github.com/vmware/photon/wiki/Security-Update-4.0-235)|Moderate|2022-08-22|['zstd']|['[CVE-2021-24032](https://nvd.nist.gov/vuln/detail/CVE-2021-24032)']|
