@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0524](https://github.com/vmware/photon/wiki/Security-Update-2.0-524)|Critical|2022-09-29|['python2']|['[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)']|
+|[PHSA-2022-0523](https://github.com/vmware/photon/wiki/Security-Update-2.0-523)|Important|2022-09-23|['bindutils']|['[CVE-2022-3080](https://nvd.nist.gov/vuln/detail/CVE-2022-3080)', '[CVE-2022-38177](https://nvd.nist.gov/vuln/detail/CVE-2022-38177)', '[CVE-2022-2795](https://nvd.nist.gov/vuln/detail/CVE-2022-2795)', '[CVE-2022-38178](https://nvd.nist.gov/vuln/detail/CVE-2022-38178)']|
 |[PHSA-2022-0522](https://github.com/vmware/photon/wiki/Security-Update-2.0-522)|Important|2022-09-23|['linux-secure', 'linux', 'linux-aws', 'linux-esx']|['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']|
 |[PHSA-2022-0520](https://github.com/vmware/photon/wiki/Security-Update-2.0-520)|Critical|2022-09-21|['expat']|['[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)']|
 |[PHSA-2022-0519](https://github.com/vmware/photon/wiki/Security-Update-2.0-519)|Important|2022-09-20|['go']|['[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)']|

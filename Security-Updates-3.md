@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0459](https://github.com/vmware/photon/wiki/Security-Update-3.0-459)|Important|2022-09-27|['linux-aws', 'linux', 'linux-secure', 'linux-rt', 'linux-esx']|['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']|
+|[PHSA-2022-0458](https://github.com/vmware/photon/wiki/Security-Update-3.0-458)|Important|2022-09-24|['bindutils']|['[CVE-2022-3080](https://nvd.nist.gov/vuln/detail/CVE-2022-3080)', '[CVE-2022-2795](https://nvd.nist.gov/vuln/detail/CVE-2022-2795)', '[CVE-2022-38177](https://nvd.nist.gov/vuln/detail/CVE-2022-38177)', '[CVE-2022-38178](https://nvd.nist.gov/vuln/detail/CVE-2022-38178)']|
 |[PHSA-2022-0456](https://github.com/vmware/photon/wiki/Security-Update-3.0-456)|Critical|2022-09-21|['systemd', 'expat']|['[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)', '[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)']|
 |[PHSA-2022-0455](https://github.com/vmware/photon/wiki/Security-Update-3.0-455)|Important|2022-09-20|['ImageMagick', 'go']|['[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)', '[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)']|
 |[PHSA-2022-0453](https://github.com/vmware/photon/wiki/Security-Update-3.0-453)|Important|2022-09-17|['bluez']|['[CVE-2022-39176](https://nvd.nist.gov/vuln/detail/CVE-2022-39176)', '[CVE-2022-39177](https://nvd.nist.gov/vuln/detail/CVE-2022-39177)']|
