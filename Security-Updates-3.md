@@ -7,6 +7,11 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0465](https://github.com/vmware/photon/wiki/Security-Update-3.0-465)|Moderate|2022-10-07|['dhcp']|['[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)', '[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)']|
+|[PHSA-2022-0464](https://github.com/vmware/photon/wiki/Security-Update-3.0-464)|Important|2022-10-06|['linux', 'linux-rt', 'linux-aws', 'linux-secure']|['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']|
+|[PHSA-2022-0463](https://github.com/vmware/photon/wiki/Security-Update-3.0-463)|Critical|2022-10-05|['python3', 'python2']|['[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)', '[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)']|
+|[PHSA-2022-0462](https://github.com/vmware/photon/wiki/Security-Update-3.0-462)|Important|2022-10-04|['unbound']|['[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)']|
+|[PHSA-2022-0461](https://github.com/vmware/photon/wiki/Security-Update-3.0-461)|Important|2022-10-01|['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt']|['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']|
 |[PHSA-2022-0459](https://github.com/vmware/photon/wiki/Security-Update-3.0-459)|Important|2022-09-27|['linux-aws', 'linux', 'linux-secure', 'linux-rt', 'linux-esx']|['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']|
 |[PHSA-2022-0458](https://github.com/vmware/photon/wiki/Security-Update-3.0-458)|Important|2022-09-24|['bindutils']|['[CVE-2022-3080](https://nvd.nist.gov/vuln/detail/CVE-2022-3080)', '[CVE-2022-2795](https://nvd.nist.gov/vuln/detail/CVE-2022-2795)', '[CVE-2022-38177](https://nvd.nist.gov/vuln/detail/CVE-2022-38177)', '[CVE-2022-38178](https://nvd.nist.gov/vuln/detail/CVE-2022-38178)']|
 |[PHSA-2022-0456](https://github.com/vmware/photon/wiki/Security-Update-3.0-456)|Critical|2022-09-21|['systemd', 'expat']|['[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)', '[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)']|
