@@ -7,8 +7,11 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0263](https://github.com/vmware/photon/wiki/Security-Update-4.0-263)|Moderate|2022-10-14|['dbus']|['[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)', '[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)', '[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)']|
+|[PHSA-2022-0262](https://github.com/vmware/photon/wiki/Security-Update-4.0-262)|Critical|2022-10-12|['nodejs']|['[CVE-2022-32213](https://nvd.nist.gov/vuln/detail/CVE-2022-32213)']|
 |[PHSA-2022-0259](https://github.com/vmware/photon/wiki/Security-Update-4.0-259)|Moderate|2022-10-06|['dhcp']|['[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)', '[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)']|
 |[PHSA-2022-0257](https://github.com/vmware/photon/wiki/Security-Update-4.0-257)|Important|2022-10-03|['unbound']|['[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)']|
+|[PHSA-2022-0256](https://github.com/vmware/photon/wiki/Security-Update-4.0-256)|Moderate|2022-10-02|['wireshark']|['[CVE-2022-3190](https://nvd.nist.gov/vuln/detail/CVE-2022-3190)']|
 |[PHSA-2022-0253](https://github.com/vmware/photon/wiki/Security-Update-4.0-253)|Critical|2022-09-29|['wayland']|['[CVE-2021-3782](https://nvd.nist.gov/vuln/detail/CVE-2021-3782)']|
 |[PHSA-2022-0252](https://github.com/vmware/photon/wiki/Security-Update-4.0-252)|Critical|2022-09-28|['ImageMagick', 'redis']|['[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)', '[CVE-2022-35951](https://nvd.nist.gov/vuln/detail/CVE-2022-35951)']|
 |[PHSA-2022-0251](https://github.com/vmware/photon/wiki/Security-Update-4.0-251)|Important|2022-09-23|['bindutils']|['[CVE-2022-38177](https://nvd.nist.gov/vuln/detail/CVE-2022-38177)', '[CVE-2022-3080](https://nvd.nist.gov/vuln/detail/CVE-2022-3080)', '[CVE-2022-2795](https://nvd.nist.gov/vuln/detail/CVE-2022-2795)', '[CVE-2022-38178](https://nvd.nist.gov/vuln/detail/CVE-2022-38178)']|
