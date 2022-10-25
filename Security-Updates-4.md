@@ -7,6 +7,9 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0269](https://github.com/vmware/photon/wiki/Security-Update-4.0-269)|Important|2022-10-24|['device-mapper-multipath']|['[CVE-2022-41973](https://nvd.nist.gov/vuln/detail/CVE-2022-41973)', '[CVE-2022-41974](https://nvd.nist.gov/vuln/detail/CVE-2022-41974)']|
+|[PHSA-2022-0267](https://github.com/vmware/photon/wiki/Security-Update-4.0-267)|Important|2022-10-21|['pgbouncer', 'openssl']|['[CVE-2022-3358](https://nvd.nist.gov/vuln/detail/CVE-2022-3358)', '[CVE-2021-3935](https://nvd.nist.gov/vuln/detail/CVE-2021-3935)']|
+|[PHSA-2022-0266](https://github.com/vmware/photon/wiki/Security-Update-4.0-266)|Important|2022-10-19|['kafka', 'runc']|['[CVE-2022-34917](https://nvd.nist.gov/vuln/detail/CVE-2022-34917)', '[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)', '[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)']|
 |[PHSA-2022-0263](https://github.com/vmware/photon/wiki/Security-Update-4.0-263)|Moderate|2022-10-14|['dbus']|['[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)', '[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)', '[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)']|
 |[PHSA-2022-0262](https://github.com/vmware/photon/wiki/Security-Update-4.0-262)|Critical|2022-10-12|['nodejs']|['[CVE-2022-32213](https://nvd.nist.gov/vuln/detail/CVE-2022-32213)']|
 |[PHSA-2022-0259](https://github.com/vmware/photon/wiki/Security-Update-4.0-259)|Moderate|2022-10-06|['dhcp']|['[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)', '[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)']|

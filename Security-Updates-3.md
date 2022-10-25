@@ -7,6 +7,9 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0476](https://github.com/vmware/photon/wiki/Security-Update-3.0-476)|Important|2022-10-24|['device-mapper-multipath']|['[CVE-2022-41973](https://nvd.nist.gov/vuln/detail/CVE-2022-41973)', '[CVE-2022-41974](https://nvd.nist.gov/vuln/detail/CVE-2022-41974)']|
+|[PHSA-2022-0473](https://github.com/vmware/photon/wiki/Security-Update-3.0-473)|Important|2022-10-21|['pgbouncer']|['[CVE-2021-3935](https://nvd.nist.gov/vuln/detail/CVE-2021-3935)']|
+|[PHSA-2022-0471](https://github.com/vmware/photon/wiki/Security-Update-3.0-471)|Important|2022-10-19|['kafka']|['[CVE-2022-34917](https://nvd.nist.gov/vuln/detail/CVE-2022-34917)']|
 |[PHSA-2022-0470](https://github.com/vmware/photon/wiki/Security-Update-3.0-470)|Critical|2022-10-16|['influxdb', 'dbus', 'wireshark', 'paramiko']|['[CVE-2022-36640](https://nvd.nist.gov/vuln/detail/CVE-2022-36640)', '[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)', '[CVE-2022-3190](https://nvd.nist.gov/vuln/detail/CVE-2022-3190)', '[CVE-2022-24302](https://nvd.nist.gov/vuln/detail/CVE-2022-24302)', '[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)']|
 |[PHSA-2022-0465](https://github.com/vmware/photon/wiki/Security-Update-3.0-465)|Moderate|2022-10-07|['dhcp']|['[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)', '[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)']|
 |[PHSA-2022-0464](https://github.com/vmware/photon/wiki/Security-Update-3.0-464)|Important|2022-10-06|['linux', 'linux-rt', 'linux-aws', 'linux-secure']|['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']|

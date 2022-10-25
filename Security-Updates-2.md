@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0530](https://github.com/vmware/photon/wiki/Security-Update-2.0-530)|Important|2022-10-24|['device-mapper-multipath']|['[CVE-2022-41973](https://nvd.nist.gov/vuln/detail/CVE-2022-41973)', '[CVE-2022-41974](https://nvd.nist.gov/vuln/detail/CVE-2022-41974)']|
+|[PHSA-2022-0529](https://github.com/vmware/photon/wiki/Security-Update-2.0-529)|Important|2022-10-19|['runc']|['[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)']|
 |[PHSA-2022-0528](https://github.com/vmware/photon/wiki/Security-Update-2.0-528)|Critical|2022-10-18|['ansible', 'influxdb']|['[CVE-2021-20180](https://nvd.nist.gov/vuln/detail/CVE-2021-20180)', '[CVE-2021-20178](https://nvd.nist.gov/vuln/detail/CVE-2021-20178)', '[CVE-2020-10744](https://nvd.nist.gov/vuln/detail/CVE-2020-10744)', '[CVE-2022-36640](https://nvd.nist.gov/vuln/detail/CVE-2022-36640)', '[CVE-2021-20191](https://nvd.nist.gov/vuln/detail/CVE-2021-20191)']|
 |[PHSA-2022-0527](https://github.com/vmware/photon/wiki/Security-Update-2.0-527)|Important|2022-10-15|['paramiko', 'linux', 'linux-aws']|['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)', '[CVE-2022-24302](https://nvd.nist.gov/vuln/detail/CVE-2022-24302)']|
 |[PHSA-2022-0526](https://github.com/vmware/photon/wiki/Security-Update-2.0-526)|Moderate|2022-10-06|['dhcp']|['[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)', '[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)']|
