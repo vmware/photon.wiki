@@ -7,6 +7,11 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0288](https://github.com/vmware/photon/wiki/Security-Update-4.0-288)|Important|2022-11-22|['wireshark']|['[CVE-2022-3725](https://nvd.nist.gov/vuln/detail/CVE-2022-3725)']|
+|[PHSA-2022-0286](https://github.com/vmware/photon/wiki/Security-Update-4.0-286)|Critical|2022-11-21|['linux-rt', 'libtiff', 'linux', 'linux-aws', 'linux-secure']|['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)', '[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']|
+|[PHSA-2022-0283](https://github.com/vmware/photon/wiki/Security-Update-4.0-283)|Important|2022-11-16|['python3']|['[CVE-2022-42919](https://nvd.nist.gov/vuln/detail/CVE-2022-42919)', '[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)']|
+|[PHSA-2022-0282](https://github.com/vmware/photon/wiki/Security-Update-4.0-282)|Important|2022-11-15|['go']|['[CVE-2022-41716](https://nvd.nist.gov/vuln/detail/CVE-2022-41716)']|
+|[PHSA-2022-0280](https://github.com/vmware/photon/wiki/Security-Update-4.0-280)|Important|2022-11-11|['linux-rt', 'linux-aws', 'linux', 'linux-secure']|['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)', '[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']|
 |[PHSA-2022-0279](https://github.com/vmware/photon/wiki/Security-Update-4.0-279)|Important|2022-11-10|['strongswan', 'powershell', 'pixman']|['[CVE-2022-40617](https://nvd.nist.gov/vuln/detail/CVE-2022-40617)', '[CVE-2022-26788](https://nvd.nist.gov/vuln/detail/CVE-2022-26788)', '[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)']|
 |[PHSA-2022-0276](https://github.com/vmware/photon/wiki/Security-Update-4.0-276)|Important|2022-11-04|['redis']|['[CVE-2022-3647](https://nvd.nist.gov/vuln/detail/CVE-2022-3647)']|
 |[PHSA-2022-0275](https://github.com/vmware/photon/wiki/Security-Update-4.0-275)|Important|2022-11-04|['linux-aws', 'linux-secure', 'linux', 'linux-rt']|['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-42719](https://nvd.nist.gov/vuln/detail/CVE-2022-42719)']|
