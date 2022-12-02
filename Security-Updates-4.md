@@ -7,6 +7,8 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2022-0290](https://github.com/vmware/photon/wiki/Security-Update-4.0-290)|Important|2022-12-01|['linux-esx', 'linux-secure', 'linux-rt', 'linux', 'linux-aws']|['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']|
+|[PHSA-2022-0289](https://github.com/vmware/photon/wiki/Security-Update-4.0-289)|Important|2022-12-01|['linux-rt', 'linux-secure', 'linux', 'linux-aws']|['[CVE-2022-3522](https://nvd.nist.gov/vuln/detail/CVE-2022-3522)']|
 |[PHSA-2022-0288](https://github.com/vmware/photon/wiki/Security-Update-4.0-288)|Important|2022-11-22|['wireshark']|['[CVE-2022-3725](https://nvd.nist.gov/vuln/detail/CVE-2022-3725)']|
 |[PHSA-2022-0286](https://github.com/vmware/photon/wiki/Security-Update-4.0-286)|Critical|2022-11-21|['linux-rt', 'libtiff', 'linux', 'linux-aws', 'linux-secure']|['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)', '[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']|
 |[PHSA-2022-0283](https://github.com/vmware/photon/wiki/Security-Update-4.0-283)|Important|2022-11-16|['python3']|['[CVE-2022-42919](https://nvd.nist.gov/vuln/detail/CVE-2022-42919)', '[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)']|
