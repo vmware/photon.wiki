@@ -7,6 +7,7 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2023-0552](https://github.com/vmware/photon/wiki/Security-Update-2.0-552)|Critical|2023-01-06|['libksba']|['[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)']|
 |[PHSA-2022-0551](https://github.com/vmware/photon/wiki/Security-Update-2.0-551)|Important|2022-12-21|['curl']|['[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)', '[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)']|
 |[PHSA-2022-0550](https://github.com/vmware/photon/wiki/Security-Update-2.0-550)|Important|2022-12-21|['grub2']|['[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)']|
 |[PHSA-2022-0547](https://github.com/vmware/photon/wiki/Security-Update-2.0-547)|Critical|2022-12-10|['linux-esx', 'linux-secure', 'linux', 'linux-aws']|['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']|

@@ -7,6 +7,15 @@
 
 |Advisory ID|Severity|Publish Date|Affected Packages|Fixed cves|
 | :--- | :--- | :--- | :--- | :--- |
+|[PHSA-2023-0316](https://github.com/vmware/photon/wiki/Security-Update-4.0-316)|Critical|2023-01-18|['openvswitch', 'sudo']|['[CVE-2022-4337](https://nvd.nist.gov/vuln/detail/CVE-2022-4337)', '[CVE-2022-4338](https://nvd.nist.gov/vuln/detail/CVE-2022-4338)', '[CVE-2023-22809](https://nvd.nist.gov/vuln/detail/CVE-2023-22809)']|
+|[PHSA-2023-0315](https://github.com/vmware/photon/wiki/Security-Update-4.0-315)|Important|2023-01-18|['e2fsprogs']|['[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)']|
+|[PHSA-2023-0314](https://github.com/vmware/photon/wiki/Security-Update-4.0-314)|Important|2023-01-17|['apache-tomcat']|['[CVE-2022-42252](https://nvd.nist.gov/vuln/detail/CVE-2022-42252)']|
+|[PHSA-2023-0310](https://github.com/vmware/photon/wiki/Security-Update-4.0-310)|Important|2023-01-09|['squid']|['[CVE-2022-41318](https://nvd.nist.gov/vuln/detail/CVE-2022-41318)', '[CVE-2022-41317](https://nvd.nist.gov/vuln/detail/CVE-2022-41317)']|
+|[PHSA-2023-0309](https://github.com/vmware/photon/wiki/Security-Update-4.0-309)|Critical|2023-01-06|['libksba']|['[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)']|
+|[PHSA-2023-0308](https://github.com/vmware/photon/wiki/Security-Update-4.0-308)|Important|2023-01-05|['openssl']|['[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)']|
+|[PHSA-2023-0307](https://github.com/vmware/photon/wiki/Security-Update-4.0-307)|Moderate|2023-01-04|['libtiff']|['[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)', '[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)', '[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)', '[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)', '[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)']|
+|[PHSA-2023-0306](https://github.com/vmware/photon/wiki/Security-Update-4.0-306)|Important|2023-01-03|['grub2']|['[CVE-2022-28733](https://nvd.nist.gov/vuln/detail/CVE-2022-28733)']|
+|[PHSA-2022-0305](https://github.com/vmware/photon/wiki/Security-Update-4.0-305)|Moderate|2022-12-31|['go']|['[CVE-2022-41717](https://nvd.nist.gov/vuln/detail/CVE-2022-41717)']|
 |[PHSA-2022-0304](https://github.com/vmware/photon/wiki/Security-Update-4.0-304)|Important|2022-12-21|['systemd', 'curl']|['[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)', '[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)', '[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)']|
 |[PHSA-2022-0303](https://github.com/vmware/photon/wiki/Security-Update-4.0-303)|Important|2022-12-21|['grub2']|['[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)']|
 |[PHSA-2022-0300](https://github.com/vmware/photon/wiki/Security-Update-4.0-300)|Critical|2022-12-16|['pkg-config', 'sqlite']|['[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)', '[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)']|
