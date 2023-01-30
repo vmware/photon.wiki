@@ -21,17 +21,17 @@ Photon OS 5.0 Beta Release is available now! Choose the download that’s right 
 #### Photon OS 5.0 Beta Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
-| [Full ISO x86_64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-5.0-9e778f409.iso) | 4.57G | ad77df196480ea347344c5141ff4594eec674873 | a9ae0d556297579663283b15845e6e94 |
-| [Full ISO arm64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-5.0-9e778f409-aarch64.iso) | 3.99G | 1b9c26cc9ee02706f02d7a301274df97246b52e1 | 7497a76640392e3213739d91b5f0826f |
-| [Minimal ISO x86_64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-minimal-5.0-9e778f409.iso) | 460M | d3caf9b23509c56ffc36e8b89c9d7671f71ce789 | 937e7ec1ff0761d487461a4437dd89b3 |
-| [Minimal ISO arm64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-minimal-5.0-9e778f409-aarch64.iso) | 433.8M | cd78e3746711311265a3e2ba1350d8fdfbe8eac2 | f243252bfc644df6d5913c8e87ff2ba6 |
-| [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/5.0/Beta/iso/photon-rt-5.0-9e778f409.iso) | 619.5M | e8d5451c8801a91deba6edc6c8dcd66274796d61 | cfb9e040c3cbac335899b793081791ba |
-| [OVA with virtual hardware v13 arm64](https://packages.vmware.com/photon/5.0/Beta/ova/photon-aarch64-uefi-hw13-5.0-9e778f4090.ova) | 333.4M | 1c338b733dd265eaae9ef76dab9f72701ac98d6f | 2e207a8b489606d730092a0f740ce3dd |
-| [OVA with virtual hardware v11](https://packages.vmware.com/photon/5.0/Beta/ova/photon-hw11-5.0-9e778f4090.ova) | 298.1M | f4aba0bfdf4020bec314aceba34c141e31c7e120 | db1dc7322d1cb808f50ace47f61d60e0 |
-| [OVA with virtual hardware v13 (UEFI Secure Boot)](https://packages.vmware.com/photon/5.0/Beta/ova/photon-uefi-hw13-5.0-9e778f4090.ova) | 295.9M | be84c787054bc22eeda1612d7ab375402e9ec7a9 | 62b3218b5eaac67a5d4b99f3e1c68185 |
-| [Amazon AMI](https://packages.vmware.com/photon/5.0/Beta/ami/photon-ami-5.0-9e778f409.tar.gz) | 319.2M | 8c229d3b34ebe694b220f0a68ba2eaf2d54747e2 | 54399df809a8f477b33d4ea6541cf748 |
-| [Google GCE](https://packages.vmware.com/photon/5.0/Beta/gce/photon-gce-5.0-9e778f409.tar.gz) | 563.2M | da82d30403a6ca6a4a6781484bdcac0af8bfb040 | d8c813f4ef05126cc001f668a2025e00 |
-| [Azure VHD](https://packages.vmware.com/photon/5.0/Beta/azure/photon-azure-5.0-9e778f409.vhd.tar.gz) | 325M | 16fba8c5c451e6fa76a9226d692912d33df3241b | d3bc16051553204955911dbfd98c7baa |
+| [Full ISO x86_64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-5.0-9e778f409.iso) | 4.3G | ad77df196480ea347344c5141ff4594eec674873 | a9ae0d556297579663283b15845e6e94 |
+| [Full ISO arm64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-5.0-9e778f409-aarch64.iso) | 3.8G | 1b9c26cc9ee02706f02d7a301274df97246b52e1 | 7497a76640392e3213739d91b5f0826f |
+| [Minimal ISO x86_64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-minimal-5.0-9e778f409.iso) | 439M | d3caf9b23509c56ffc36e8b89c9d7671f71ce789 | 937e7ec1ff0761d487461a4437dd89b3 |
+| [Minimal ISO arm64](https://packages.vmware.com/photon/5.0/Beta/iso/photon-minimal-5.0-9e778f409-aarch64.iso) | 414M | cd78e3746711311265a3e2ba1350d8fdfbe8eac2 | f243252bfc644df6d5913c8e87ff2ba6 |
+| [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/5.0/Beta/iso/photon-rt-5.0-9e778f409.iso) | 591M | e8d5451c8801a91deba6edc6c8dcd66274796d61 | cfb9e040c3cbac335899b793081791ba |
+| [OVA with virtual hardware v13 arm64](https://packages.vmware.com/photon/5.0/Beta/ova/photon-aarch64-uefi-hw13-5.0-9e778f4090.ova) | 318M | 1c338b733dd265eaae9ef76dab9f72701ac98d6f | 2e207a8b489606d730092a0f740ce3dd |
+| [OVA with virtual hardware v11](https://packages.vmware.com/photon/5.0/Beta/ova/photon-hw11-5.0-9e778f4090.ova) | 285M | f4aba0bfdf4020bec314aceba34c141e31c7e120 | db1dc7322d1cb808f50ace47f61d60e0 |
+| [OVA with virtual hardware v13 (UEFI Secure Boot)](https://packages.vmware.com/photon/5.0/Beta/ova/photon-uefi-hw13-5.0-9e778f4090.ova) | 283M | be84c787054bc22eeda1612d7ab375402e9ec7a9 | 62b3218b5eaac67a5d4b99f3e1c68185 |
+| [Amazon AMI](https://packages.vmware.com/photon/5.0/Beta/ami/photon-ami-5.0-9e778f409.tar.gz) | 305M | 8c229d3b34ebe694b220f0a68ba2eaf2d54747e2 | 54399df809a8f477b33d4ea6541cf748 |
+| [Google GCE](https://packages.vmware.com/photon/5.0/Beta/gce/photon-gce-5.0-9e778f409.tar.gz) | 538M | da82d30403a6ca6a4a6781484bdcac0af8bfb040 | d8c813f4ef05126cc001f668a2025e00 |
+| [Azure VHD](https://packages.vmware.com/photon/5.0/Beta/azure/photon-azure-5.0-9e778f409.vhd.tar.gz) | 310M | 16fba8c5c451e6fa76a9226d692912d33df3241b | d3bc16051553204955911dbfd98c7baa |
 
 **Downloading Photon OS 4.0 Rev2**
 ------------------------------
