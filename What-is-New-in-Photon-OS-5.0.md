@@ -38,7 +38,7 @@ Photon OS 5.0 Beta provides enhancements in Network Configuration Manager, PMD-n
 - **Network-event-broker:** Network-event-broker now supports emitting network data in JSON format.
 
 
-- **Kernel-Version Update:** The following Kernel flavors are updated to kernel version 6.0.7 LTS in Photon OS:
+- **Kernel-Version Update:** The following Kernel flavors are updated to kernel version 6.0.7 in Photon OS:
 	- Linux
 	- Linux-esx
 	- Linux-secure
