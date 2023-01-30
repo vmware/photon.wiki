@@ -2,6 +2,14 @@
 # Welcome to the Photon OS Wiki
 
 This wiki serves as the place to find downloads, documentation, and security advisories. The latest official documentation is published on https://vmware.github.io/photon/.
+## Photon OS 5.0 Beta is Available
+
+Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextgen, Container Runtime Security, Linux Real-Time Kernel, and TDNF Features. This release of Photon OS also supports XFS and BTRFS filesystems, Control Group V2,  ARM64 support on Linux-esx kernel, PostgreSQL, installer improvements, and critical updates to OSS packages including Linux kernel version updates. To download the distribution images, go to [Downloading Photon OS 5.0 Beta](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-50-beta).
+ 
+### 5.0 Beta Documentation
+
+- [What is New in Photon OS 5.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-5.0-Beta)
+
 ## Photon OS 4.0 GA is Available
 
 Photon OS 4.0 GA introduces support for the Real Time flavor of kernel linux-rt, SELinux , installer improvements, PMD role management improvements and critical updates to OSS packages including linux kernel, systemd, and glibc. To download the distribution images, go to [Downloading Photon OS 4.0 GA](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-40-ga). 
