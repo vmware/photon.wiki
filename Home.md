@@ -8,7 +8,7 @@ Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextg
  
 ### 5.0 Beta Documentation
 
-- [What is New in Photon OS 5.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-5.0-Beta)
+- [What is New in Photon OS 5.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-5.0)
 
 ## Photon OS 4.0 GA is Available
 
