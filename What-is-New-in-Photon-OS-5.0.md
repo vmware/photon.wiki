@@ -53,6 +53,7 @@ Photon OS 5.0 Beta provides enhancements in Network Configuration Manager, PMD-n
 
 - **Support for Control Group V2:** cgroup v2 is now available in Photon OS. With cgroup v2, you get improved resource management capabilities, a unified hierarchy scheme, and a safer sub-tree delegation to containers. Features like Pressure Stall Information and rootless containers in cgroup v2 ensure better management and security capabilities of the control groups.
 
+- **Support for Kernel Live Patching** Administrators can patch a running kernel without reboot with Kernel Live Patching
 
 - **Enhanced Container Runtime Security:** To improve the runtime security of the containers, the following enhancements are added to Photon OS:
 	- Support for SELinux policy: You can now enable and configure the SELinux policy to manage access to files, directories, and other system resources. This drastically reduces the risk of a security breach.
