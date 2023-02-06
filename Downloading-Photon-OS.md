@@ -17,7 +17,7 @@ Photon OS is available in the following pre-packaged, binary formats.
 **Downloading Photon OS 5.0 Beta**
 ------------------------------
 
-Photon OS 5.0 Beta Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums.
+Photon OS 5.0 Beta Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha1sums and md5sums. Lean more about licenses of PhotonOS files, [OSL](https://packages.vmware.com/photon/5.0/Beta/OSL/open_source_license_Photon_OS_5.0_Beta.txt)
 #### Photon OS 5.0 Beta Binaries ####
 | Download | Size | sha1 checksum | md5 checksum |
 | --- | --- | --- | --- |
