@@ -6,13 +6,13 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0274
+Advisory Id     : PHSA-2021-3.0-0274
   
 Type            : Security
   
 Severity        : ['Moderate']
   
-Issue date      : 2021-07-26
+Issue date      : 2021-07-27
   
 Affected Release: 3.0
 
@@ -31,6 +31,9 @@ apache-ant - ['[CVE-2021-36373](https://nvd.nist.gov/vuln/detail/CVE-2021-36373)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+apache-ant-1.10.8-3.ph3.noarch.rpm | size : 3.4M , sha256 : 
+d526d62d144a54dede8eade967b3149f9b0d551db943806e1e069ecd2d74b44c , build time : Mon, 26 Jul 2021 16:38:54 UTC
   
 apache-ant-1.10.8-3.ph3.noarch.rpm | size : 3.4M , sha256 : 
 d526d62d144a54dede8eade967b3149f9b0d551db943806e1e069ecd2d74b44c , build time : Mon, 26 Jul 2021 16:38:54 UTC

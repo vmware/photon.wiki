@@ -6,13 +6,13 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0258
+Advisory Id     : PHSA-2021-3.0-0258
   
 Type            : Security
   
 Severity        : ['Important']
   
-Issue date      : 2021-06-23
+Issue date      : 2021-06-24
   
 Affected Release: 3.0
 

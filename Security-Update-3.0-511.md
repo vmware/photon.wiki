@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2023-0511
+Advisory Id     : PHSA-2023-3.0-0511
   
 Type            : Security
   

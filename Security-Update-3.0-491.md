@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2022-0491
+Advisory Id     : PHSA-2022-3.0-0491
   
 Type            : Security
   
@@ -18,10 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['wireshark', 'libtiff'] packages of Photon OS have been released.
+Updates of ['sysstat', 'wireshark', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
+  
+sysstat - ['[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
   
 libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
 
@@ -34,6 +36,9 @@ wireshark - ['[CVE-2022-3725](https://nvd.nist.gov/vuln/detail/CVE-2022-3725)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+sysstat-12.7.1-1.ph3.x86_64.rpm | size : 608K , sha256 : 
+cc59bf9a716436e448e2721a258466bb617c43058df09cd2da268adb3b4c78b9 , build time : Mon, 21 Nov 2022 20:05:01 UTC
   
 wireshark-3.6.9-1.ph3.x86_64.rpm | size : 31M , sha256 : 
 53cc2b13557818ded59b4f209128d74ccbd2b62e89d5370bba3d202fd73f7433 , build time : Mon, 21 Nov 2022 20:07:17 UTC

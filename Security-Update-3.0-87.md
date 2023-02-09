@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2020-0087
+Advisory Id     : PHSA-2020-3.0-0087
   
 Type            : Security
   
@@ -33,3 +33,9 @@ Update the affected packages (tdnf update package)
   
 go-1.13.3-2.ph3.x86_64.rpm | size : 119M , sha256 : 2b1b247bf34c59d6745ab16d33d4398f12ce6dc6cf2b139607ad1e56672c78da , 
 build time : Fri, 08 May 2020 02:32:38 UTC
+  
+go-md2man-2.0.0-2.ph3.x86_64.rpm | size : 880K , sha256 : 
+93e445a6b7e6a6768b119e003482507500052b454777540bb402dcc97bf3af22 , build time : Fri, 08 May 2020 02:35:11 UTC
+  
+go-md2man-debuginfo-2.0.0-2.ph3.x86_64.rpm | size : 692K , sha256 : 
+8927e30215193e10bae2e4e6621f1db965d54c72b83f2f8de94ef39e3a8a278f , build time : Fri, 08 May 2020 02:35:11 UTC

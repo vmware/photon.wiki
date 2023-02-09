@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2020-0096
+Advisory Id     : PHSA-2020-3.0-0096
   
 Type            : Security
   
@@ -32,11 +32,20 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-unbound-docs-1.8.0-4.ph3.x86_64.rpm | size : 64K , sha256 : 
-7f29ddc3587474dbbabf58c8c3bd947f371531c589cb863e3a1679eefa1795dc , build time : Wed, 27 May 2020 02:20:25 UTC
+unbound-1.8.0-4.ph3.x86_64.rpm | size : 1.8M , sha256 : 694b62a1ddb150a79bde46ed05babadbe63e0633a135ef1dfa7b490741895eb9
+ , build time : Wed, 27 May 2020 02:20:25 UTC
   
 unbound-devel-1.8.0-4.ph3.x86_64.rpm | size : 20K , sha256 : 
 0a879804682aacec8ff19de2d5e3038a1b7b2c58e0a55a0128f573f65ef6a0ad , build time : Wed, 27 May 2020 02:20:25 UTC
   
+unbound-docs-1.8.0-4.ph3.x86_64.rpm | size : 64K , sha256 : 
+7f29ddc3587474dbbabf58c8c3bd947f371531c589cb863e3a1679eefa1795dc , build time : Wed, 27 May 2020 02:20:25 UTC
+  
 unbound-1.8.0-4.ph3.x86_64.rpm | size : 1.8M , sha256 : 694b62a1ddb150a79bde46ed05babadbe63e0633a135ef1dfa7b490741895eb9
  , build time : Wed, 27 May 2020 02:20:25 UTC
+  
+unbound-devel-1.8.0-4.ph3.x86_64.rpm | size : 20K , sha256 : 
+0a879804682aacec8ff19de2d5e3038a1b7b2c58e0a55a0128f573f65ef6a0ad , build time : Wed, 27 May 2020 02:20:25 UTC
+  
+unbound-docs-1.8.0-4.ph3.x86_64.rpm | size : 64K , sha256 : 
+7f29ddc3587474dbbabf58c8c3bd947f371531c589cb863e3a1679eefa1795dc , build time : Wed, 27 May 2020 02:20:25 UTC

@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0227
+Advisory Id     : PHSA-2021-3.0-0227
   
 Type            : Security
   
@@ -34,8 +34,8 @@ Update the affected packages (tdnf update package)
 sqlite-3.35.5-1.ph3.x86_64.rpm | size : 780K , sha256 : 010f03763e8c5b8f9fd45ba3b1494c5bfb09153ab65ce86f123821d5c81e3522
  , build time : Thu, 29 Apr 2021 02:18:44 UTC
   
-sqlite-libs-3.35.5-1.ph3.x86_64.rpm | size : 652K , sha256 : 
-db81146aa056ff8d2a87159db320e13e7f9e638d2ac31a05818766e23bc7cc79 , build time : Thu, 29 Apr 2021 02:18:44 UTC
-  
 sqlite-devel-3.35.5-1.ph3.x86_64.rpm | size : 164K , sha256 : 
 fdf78708edbd7f7511f22787b898a1f70aa922cffe7e5a7eeb6e21026b0a7281 , build time : Thu, 29 Apr 2021 02:18:44 UTC
+  
+sqlite-libs-3.35.5-1.ph3.x86_64.rpm | size : 652K , sha256 : 
+db81146aa056ff8d2a87159db320e13e7f9e638d2ac31a05818766e23bc7cc79 , build time : Thu, 29 Apr 2021 02:18:44 UTC

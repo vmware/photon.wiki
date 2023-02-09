@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2020-0068
+Advisory Id     : PHSA-2020-3.0-0068
   
 Type            : Security
   
@@ -31,5 +31,5 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-yarn-1.21.1-1.ph3.noarch.rpm | size : 6.3M , sha256 : 1786a91cbc6d3de6d3b47de0ead88870e012e99338533462f25349c81b027c32 ,
- build time : Wed, 06 May 2020 02:48:57 UTC
+yarn-1.10.1-7.ph3.noarch.rpm | size : 4.5M , sha256 : c1113546691b4e6147b83df070cda79ef874de180304eecadc8723547fc6adbc ,
+ build time : Wed, 11 Mar 2020 02:17:32 UTC

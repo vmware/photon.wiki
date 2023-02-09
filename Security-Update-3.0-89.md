@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2020-0089
+Advisory Id     : PHSA-2020-3.0-0089
   
 Type            : Security
   
@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['ruby', 'linux-esx', 'linux', 'openldap', 'linux-secure', 'linux-aws'] packages of Photon OS have been 
+Updates of ['linux-esx', 'ruby', 'linux', 'openldap', 'linux-secure', 'linux-aws'] packages of Photon OS have been 
 released.
 ## Affected Packages
 
@@ -30,9 +30,9 @@ openldap - ['[CVE-2020-12243](https://nvd.nist.gov/vuln/detail/CVE-2020-12243)']
 
 ### Moderate
   
-ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
-  
 linux-esx - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
+  
+ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
   
 linux - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
@@ -48,41 +48,53 @@ Note: For packages ['linux-esx', 'linux', 'linux-secure', 'linux-aws'] after upd
 effect.
 ## Updated Packages Information
   
-ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , 
-build time : Tue, 12 May 2020 20:32:46 UTC
-  
-ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , 
-build time : Tue, 12 May 2020 20:32:46 UTC
-  
-linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
-  
-linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : 
-fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
+linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : 
+db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
   
 linux-esx-devel-4.19.115-5.ph3.x86_64.rpm | size : 12M , sha256 : 
 04d34f2858489963cce5a9638bc722e4c877e81a6ac88e88fcff9ca654dcdcd1 , build time : Tue, 12 May 2020 20:49:29 UTC
   
-linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : 
-db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
-  
 linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 
 839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
   
 linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : 
 fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
   
-linux-drivers-sound-4.19.115-5.ph3.x86_64.rpm | size : 536K , sha256 : 
-3b1a861fd4ceaf84ef4b88a67b67b63446ca87754cec5186d417965ccdaf2b0a , build time : Tue, 12 May 2020 20:59:56 UTC
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , 
+build time : Tue, 12 May 2020 20:32:46 UTC
   
-linux-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 36K , sha256 : 
-2af0132b3945c6c1e1f1717fb28f4782db4b86cb2692372c8297001ea7e75213 , build time : Tue, 12 May 2020 20:59:56 UTC
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , 
+build time : Tue, 12 May 2020 20:32:46 UTC
   
-linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : 
-db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , 
+build time : Tue, 12 May 2020 20:32:46 UTC
   
-linux-aws-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 20K , sha256 : 
-46cf70c9df96c672731b2588628b4fb6a691030e8be966b93187f646ca4d6db4 , build time : Fri, 29 May 2020 02:48:23 UTC
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , 
+build time : Tue, 12 May 2020 20:32:46 UTC
+  
+linux-4.19.115-5.ph3.x86_64.rpm | size : 22M , sha256 : ba7ac1339b5143165d3b3dffb88bf05530e5ff603a0b255ece30263c8281307f
+ , build time : Tue, 12 May 2020 21:42:47 UTC
+  
+linux-aws-4.19.115-3.ph3.x86_64.rpm | size : 17M , sha256 : 
+22dcdcbd3b1ceaddf4460e8727f40df2ef1240b46590be90abc17229e4c37695 , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-devel-4.19.115-3.ph3.x86_64.rpm | size : 16M , sha256 : 
+eac19053daf18cd7ed808467e628d8894bfc4c7521a60f70e7041978928378d2 , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+a221d344a1714b060a27dcc00753bfbed65f5cb5001ae173866275d00d4e0872 , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-drivers-gpu-4.19.115-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 
+202c3fc22797f7b49e3ef2b87a3c927c13ba0f7debdf360d6e26de4de729fd34 , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 20K , sha256 : 
+d6b5b7a44f34decd163586185d58eff1c1a06450caec7c9b97aa39466091851e , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-oprofile-4.19.115-3.ph3.x86_64.rpm | size : 36K , sha256 : 
+ca9f3c0de41c89a83a9b573bd92c52d178f8daf986a171dda49c5a5da9448f9a , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-sound-4.19.115-3.ph3.x86_64.rpm | size : 240K , sha256 : 
+c485500d37e17d56fef178574809352e2aa4b109b20e8ff27a3d77d2c5db55a0 , build time : Tue, 12 May 2020 21:01:11 UTC
   
 linux-devel-4.19.115-5.ph3.x86_64.rpm | size : 13M , sha256 : 
 5349d730b0f5d6877cfa2d30191a8bcbfe83fd7bb03b00021d0c19377415d42d , build time : Tue, 12 May 2020 20:59:56 UTC
@@ -90,89 +102,83 @@ linux-devel-4.19.115-5.ph3.x86_64.rpm | size : 13M , sha256 :
 linux-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 
 4637f3627dbab17229bb0e04bc926d52364ddab5ab3e082f1d058b8cd510bdd6 , build time : Tue, 12 May 2020 20:59:56 UTC
   
-linux-secure-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-cae1ffe24691e250eefe0d576d07ed48645e5aa8c50b8dc0a6389d87cf646b21 , build time : Fri, 29 May 2020 02:46:47 UTC
+linux-drivers-gpu-4.19.115-5.ph3.x86_64.rpm | size : 1.5M , sha256 : 
+c1e5266f76b18c88e25f59f911fc01f116ec55b5cf6517fdc573e806156da021 , build time : Tue, 12 May 2020 20:59:56 UTC
   
-linux-secure-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 28K , sha256 : 
-9321597c2b7c775db2090e3b8a399d779bbe90c645ead6c88ea179e322cbcd82 , build time : Fri, 29 May 2020 02:46:47 UTC
+linux-drivers-sound-4.19.115-5.ph3.x86_64.rpm | size : 536K , sha256 : 
+3b1a861fd4ceaf84ef4b88a67b67b63446ca87754cec5186d417965ccdaf2b0a , build time : Tue, 12 May 2020 20:59:56 UTC
   
-linux-4.19.115-5.ph3.x86_64.rpm | size : 22M , sha256 : ba7ac1339b5143165d3b3dffb88bf05530e5ff603a0b255ece30263c8281307f
- , build time : Tue, 12 May 2020 21:42:47 UTC
-  
-linux-oprofile-4.19.115-5.ph3.x86_64.rpm | size : 52K , sha256 : 
-8147c40030bffb60dcaeb99fece55714c6a1b113edd41bb346ad653f75c5b166 , build time : Tue, 12 May 2020 20:59:56 UTC
+linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : 
+db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
   
 linux-esx-devel-4.19.115-5.ph3.x86_64.rpm | size : 12M , sha256 : 
 04d34f2858489963cce5a9638bc722e4c877e81a6ac88e88fcff9ca654dcdcd1 , build time : Tue, 12 May 2020 20:49:29 UTC
   
-linux-aws-sound-4.19.115-5.ph3.x86_64.rpm | size : 244K , sha256 : 
-694b970d190b6c4b2487dd01cde0d80db0a5a45d9da59b626fc8dcffdc7ffe52 , build time : Fri, 29 May 2020 02:48:23 UTC
+linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
   
-linux-aws-devel-4.19.115-5.ph3.x86_64.rpm | size : 16M , sha256 : 
-f783617e5275a786d3720dc88c42aed2659c4fd718e2ca4f62ba06d1fe966632 , build time : Fri, 29 May 2020 02:48:23 UTC
+linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : 
+fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
   
-linux-drivers-gpu-4.19.115-5.ph3.x86_64.rpm | size : 1.5M , sha256 : 
-c1e5266f76b18c88e25f59f911fc01f116ec55b5cf6517fdc573e806156da021 , build time : Tue, 12 May 2020 20:59:56 UTC
+linux-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 36K , sha256 : 
+2af0132b3945c6c1e1f1717fb28f4782db4b86cb2692372c8297001ea7e75213 , build time : Tue, 12 May 2020 20:59:56 UTC
   
-linux-aws-oprofile-4.19.115-5.ph3.x86_64.rpm | size : 36K , sha256 : 
-525c29cf6e3582fae4b05d7e6fa66c0379e49beb27860c3b5612d23ff956996b , build time : Fri, 29 May 2020 02:48:23 UTC
-  
-linux-aws-drivers-gpu-4.19.115-5.ph3.x86_64.rpm | size : 1.5M , sha256 : 
-4859a8794ba2f3845cce1393baa4d61bb032c872f093bf5d98ed281bcd6a674e , build time : Fri, 29 May 2020 02:48:23 UTC
-  
-linux-secure-4.19.115-5.ph3.x86_64.rpm | size : 23M , sha256 : 
-4d785ea966a8307637f81c9b67d61cac4d0b04d05aa1f9327409dd1cef0f5db1 , build time : Fri, 29 May 2020 03:38:33 UTC
-  
-linux-aws-4.19.115-5.ph3.x86_64.rpm | size : 17M , sha256 : 
-7f42f45bce082ff5b774900bc840c2e2b8179d6c4a49e401b683d32d444fe69d , build time : Fri, 29 May 2020 02:48:23 UTC
-  
-linux-aws-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-1b65a7907608d91739b3db70f1c1162e53c51e6fe63d00898ed83f658e24a824 , build time : Fri, 29 May 2020 02:48:23 UTC
-  
-linux-tools-4.19.115-5.ph3.x86_64.rpm | size : 9.7M , sha256 : 
-3b5b142d41b4b6da8435c4545e22cee7c453d53bafde6669df22b5b7d906a216 , build time : Tue, 12 May 2020 20:59:56 UTC
-  
-linux-secure-devel-4.19.115-5.ph3.x86_64.rpm | size : 13M , sha256 : 
-465d0a15b711ceff1ec288834f2ac8155fd9be934a84fcf7130b2cf20b667b47 , build time : Fri, 29 May 2020 02:46:47 UTC
-  
-linux-secure-lkcm-4.19.115-5.ph3.x86_64.rpm | size : 28K , sha256 : 
-354aa51aba2e09767b8693d772fbc3f9b8e4e86c13cf2f9b17c0248d8230121c , build time : Fri, 29 May 2020 02:46:47 UTC
-  
-openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 
-4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC
-  
-linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 
-46f5d74a30b6e1b7e40e6ef360828db15c2df13475b0fd4e0320e9ed07530b22 , build time : Tue, 12 May 2020 20:57:00 UTC
-  
-linux-secure-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-fa58e00971b41506134595d97c4dfce7f5f1d7635a14073af51db465f3abb1ab , build time : Tue, 12 May 2020 20:57:00 UTC
+linux-oprofile-4.19.115-5.ph3.x86_64.rpm | size : 52K , sha256 : 
+8147c40030bffb60dcaeb99fece55714c6a1b113edd41bb346ad653f75c5b166 , build time : Tue, 12 May 2020 20:59:56 UTC
   
 linux-secure-4.19.115-3.ph3.x86_64.rpm | size : 23M , sha256 : 
 e8f1c83a07d758f7054176a9e8c8cb35d307c0bdb60d94d6627d31f6db2a80dd , build time : Tue, 12 May 2020 21:42:47 UTC
   
+linux-secure-devel-4.19.115-3.ph3.x86_64.rpm | size : 13M , sha256 : 
+355b094e2ad5abd4f787ddb5ede8f1c706831064ef341aae007500f1786ed4c1 , build time : Tue, 12 May 2020 20:57:00 UTC
+  
+linux-secure-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+fa58e00971b41506134595d97c4dfce7f5f1d7635a14073af51db465f3abb1ab , build time : Tue, 12 May 2020 20:57:00 UTC
+  
+linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 
+46f5d74a30b6e1b7e40e6ef360828db15c2df13475b0fd4e0320e9ed07530b22 , build time : Tue, 12 May 2020 20:57:00 UTC
+  
 linux-secure-lkcm-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 
 00030b0f0e187c11d534f3ba737fcca9367f9ae6e5b5fcaaa47c14825281da9d , build time : Tue, 12 May 2020 20:57:00 UTC
+  
+linux-tools-4.19.115-5.ph3.x86_64.rpm | size : 9.7M , sha256 : 
+3b5b142d41b4b6da8435c4545e22cee7c453d53bafde6669df22b5b7d906a216 , build time : Tue, 12 May 2020 20:59:56 UTC
+  
+openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 
+4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC
+  
+linux-secure-4.19.115-3.ph3.x86_64.rpm | size : 23M , sha256 : 
+e8f1c83a07d758f7054176a9e8c8cb35d307c0bdb60d94d6627d31f6db2a80dd , build time : Tue, 12 May 2020 21:42:47 UTC
   
 linux-secure-devel-4.19.115-3.ph3.x86_64.rpm | size : 13M , sha256 : 
 355b094e2ad5abd4f787ddb5ede8f1c706831064ef341aae007500f1786ed4c1 , build time : Tue, 12 May 2020 20:57:00 UTC
   
-linux-aws-sound-4.19.115-3.ph3.x86_64.rpm | size : 240K , sha256 : 
-c485500d37e17d56fef178574809352e2aa4b109b20e8ff27a3d77d2c5db55a0 , build time : Tue, 12 May 2020 21:01:11 UTC
+linux-secure-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+fa58e00971b41506134595d97c4dfce7f5f1d7635a14073af51db465f3abb1ab , build time : Tue, 12 May 2020 20:57:00 UTC
+  
+linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 
+46f5d74a30b6e1b7e40e6ef360828db15c2df13475b0fd4e0320e9ed07530b22 , build time : Tue, 12 May 2020 20:57:00 UTC
+  
+linux-secure-lkcm-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 
+00030b0f0e187c11d534f3ba737fcca9367f9ae6e5b5fcaaa47c14825281da9d , build time : Tue, 12 May 2020 20:57:00 UTC
   
 linux-aws-4.19.115-3.ph3.x86_64.rpm | size : 17M , sha256 : 
 22dcdcbd3b1ceaddf4460e8727f40df2ef1240b46590be90abc17229e4c37695 , build time : Tue, 12 May 2020 21:01:11 UTC
   
-linux-aws-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 20K , sha256 : 
-d6b5b7a44f34decd163586185d58eff1c1a06450caec7c9b97aa39466091851e , build time : Tue, 12 May 2020 21:01:11 UTC
+linux-aws-devel-4.19.115-3.ph3.x86_64.rpm | size : 16M , sha256 : 
+eac19053daf18cd7ed808467e628d8894bfc4c7521a60f70e7041978928378d2 , build time : Tue, 12 May 2020 21:01:11 UTC
   
 linux-aws-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 
 a221d344a1714b060a27dcc00753bfbed65f5cb5001ae173866275d00d4e0872 , build time : Tue, 12 May 2020 21:01:11 UTC
   
-linux-aws-devel-4.19.115-3.ph3.x86_64.rpm | size : 16M , sha256 : 
-eac19053daf18cd7ed808467e628d8894bfc4c7521a60f70e7041978928378d2 , build time : Tue, 12 May 2020 21:01:11 UTC
-  
 linux-aws-drivers-gpu-4.19.115-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 
 202c3fc22797f7b49e3ef2b87a3c927c13ba0f7debdf360d6e26de4de729fd34 , build time : Tue, 12 May 2020 21:01:11 UTC
   
+linux-aws-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 20K , sha256 : 
+d6b5b7a44f34decd163586185d58eff1c1a06450caec7c9b97aa39466091851e , build time : Tue, 12 May 2020 21:01:11 UTC
+  
 linux-aws-oprofile-4.19.115-3.ph3.x86_64.rpm | size : 36K , sha256 : 
 ca9f3c0de41c89a83a9b573bd92c52d178f8daf986a171dda49c5a5da9448f9a , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+linux-aws-sound-4.19.115-3.ph3.x86_64.rpm | size : 240K , sha256 : 
+c485500d37e17d56fef178574809352e2aa4b109b20e8ff27a3d77d2c5db55a0 , build time : Tue, 12 May 2020 21:01:11 UTC

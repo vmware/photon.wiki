@@ -2,15 +2,15 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0337
+Advisory Id     : PHSA-2021-3.0-0337
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2021-12-03
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['nss'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 nss - ['[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)']
 
