@@ -6,13 +6,13 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0123
+Advisory Id     : PHSA-2021-4.0-0123
   
 Type            : Security
   
 Severity        : ['Important']
   
-Issue date      : 2021-11-03
+Issue date      : 2021-11-04
   
 Affected Release: 4.0
 

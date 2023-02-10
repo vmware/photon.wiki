@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2022-0249
+Advisory Id     : PHSA-2022-4.0-0249
   
 Type            : Security
   
@@ -31,6 +31,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+expat-2.2.9-10.ph4.x86_64.rpm | size : 24K , sha256 : b3a8a82baadbecc74febaa49d248539546cf6503b127857ae3bbc0ee8ac1c1b6 ,
+ build time : Tue, 20 Sep 2022 19:00:39 UTC
+  
 expat-devel-2.2.9-10.ph4.x86_64.rpm | size : 24K , sha256 : 
 538a6b3c43473cd73c3d047dcb6d35e15351e0bdb43f4bac534a6ff88cb8e21b , build time : Tue, 20 Sep 2022 19:00:39 UTC
   
@@ -39,6 +42,3 @@ expat-docs-2.2.9-10.ph4.x86_64.rpm | size : 24K , sha256 :
   
 expat-libs-2.2.9-10.ph4.x86_64.rpm | size : 76K , sha256 : 
 528ce0d9fde077ff0b0f20e958ad161b5e221c9b16aea02fe21102a35809fd11 , build time : Tue, 20 Sep 2022 19:00:39 UTC
-  
-expat-2.2.9-10.ph4.x86_64.rpm | size : 24K , sha256 : b3a8a82baadbecc74febaa49d248539546cf6503b127857ae3bbc0ee8ac1c1b6 ,
- build time : Tue, 20 Sep 2022 19:00:39 UTC

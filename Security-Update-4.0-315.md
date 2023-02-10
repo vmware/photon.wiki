@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2023-0315
+Advisory Id     : PHSA-2023-4.0-0315
   
 Type            : Security
   
@@ -31,9 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-e2fsprogs-libs-1.46.5-2.ph4.x86_64.rpm | size : 28K , sha256 : 
-0348ee8f6adfec851d63c9944225f6c7adf9eac0cf9b34c1e03e525e193cc699 , build time : Wed, 18 Jan 2023 02:55:33 UTC
-  
 e2fsprogs-1.46.5-2.ph4.x86_64.rpm | size : 672K , sha256 : 
 7b4d8199aa88f18f0f8a086dcac1434ccbb4e0499782deeac978153ca9a47e46 , build time : Wed, 18 Jan 2023 02:55:33 UTC
   
@@ -42,3 +39,6 @@ e2fsprogs-devel-1.46.5-2.ph4.x86_64.rpm | size : 256K , sha256 :
   
 e2fsprogs-lang-1.46.5-2.ph4.x86_64.rpm | size : 508K , sha256 : 
 3302bb81d3ded3e0268846420d0ea5817f8368000ef1157e415b5035eb9e597a , build time : Wed, 18 Jan 2023 02:55:33 UTC
+  
+e2fsprogs-libs-1.46.5-2.ph4.x86_64.rpm | size : 28K , sha256 : 
+0348ee8f6adfec851d63c9944225f6c7adf9eac0cf9b34c1e03e525e193cc699 , build time : Wed, 18 Jan 2023 02:55:33 UTC

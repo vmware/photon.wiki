@@ -2,15 +2,15 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0074
+Advisory Id     : PHSA-2021-4.0-0074
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2021-08-02
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 nodejs - ['[CVE-2021-22918](https://nvd.nist.gov/vuln/detail/CVE-2021-22918)']
 

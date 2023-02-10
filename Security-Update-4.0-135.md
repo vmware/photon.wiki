@@ -2,15 +2,15 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0135
+Advisory Id     : PHSA-2021-4.0-0135
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2021-12-03
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['nss'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 nss - ['[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)']
 
@@ -31,11 +31,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-nss-libs-3.66-2.ph4.x86_64.rpm | size : 944K , sha256 : ae6495323ca1ce71d34baa69885a141fc1ca829a3483f8c5171248002f8bb153
- , build time : Fri, 03 Dec 2021 06:06:02 UTC
+nss-3.66-2.ph4.x86_64.rpm | size : 612K , sha256 : dcbb29e007ec25ee7153237eb990003400781662e0092f0682d863fa07418fdd , 
+build time : Fri, 03 Dec 2021 06:06:02 UTC
   
 nss-devel-3.66-2.ph4.x86_64.rpm | size : 424K , sha256 : 
 e0bda64a6675b72baeb03c167e362966c9e62661c7ae9921ef2b1bd2ecb9fdb5 , build time : Fri, 03 Dec 2021 06:06:02 UTC
   
-nss-3.66-2.ph4.x86_64.rpm | size : 612K , sha256 : dcbb29e007ec25ee7153237eb990003400781662e0092f0682d863fa07418fdd , 
-build time : Fri, 03 Dec 2021 06:06:02 UTC
+nss-libs-3.66-2.ph4.x86_64.rpm | size : 944K , sha256 : ae6495323ca1ce71d34baa69885a141fc1ca829a3483f8c5171248002f8bb153
+ , build time : Fri, 03 Dec 2021 06:06:02 UTC

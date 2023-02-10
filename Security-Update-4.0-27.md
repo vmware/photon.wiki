@@ -6,13 +6,13 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0027
+Advisory Id     : PHSA-2021-4.0-0027
   
 Type            : Security
   
 Severity        : ['Critical', 'Moderate']
   
-Issue date      : 2021-05-18
+Issue date      : 2021-05-19
   
 Affected Release: 4.0
 

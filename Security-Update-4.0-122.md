@@ -2,17 +2,17 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
-Advisory Id     : PHSA-2021-0122
+Advisory Id     : PHSA-2021-4.0-0122
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
-Issue date      : 2021-11-01
+Issue date      : 2021-11-02
   
 Affected Release: 4.0
 
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['rust'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 rust - ['[CVE-2021-42574](https://nvd.nist.gov/vuln/detail/CVE-2021-42574)']
 

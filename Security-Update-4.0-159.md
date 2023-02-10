@@ -6,13 +6,13 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2022-0159
+Advisory Id     : PHSA-2022-4.0-0159
   
 Type            : Security
   
 Severity        : ['Critical', 'Important']
   
-Issue date      : 2022-03-02
+Issue date      : 2022-03-07
   
 Affected Release: 4.0
 
@@ -41,8 +41,38 @@ Update the affected packages (tdnf update package)
 go-1.17.2-3.ph4.x86_64.rpm | size : 105M , sha256 : 3b7d13efc0f7376a22445e35e9bd43e9f5b0ca45e1178562b144fe34bf60ab26 , 
 build time : Sun, 06 Mar 2022 13:38:11 UTC
   
+go-md2man-2.0.0-9.ph4.x86_64.rpm | size : 688K , sha256 : 
+9bfc9afbbf174fb7d320b7a084716609bbab2ae37b9e2e1085b3c35325ab25d3 , build time : Sun, 06 Mar 2022 13:51:26 UTC
+  
 go-1.17.2-3.ph4.x86_64.rpm | size : 105M , sha256 : 3b7d13efc0f7376a22445e35e9bd43e9f5b0ca45e1178562b144fe34bf60ab26 , 
 build time : Sun, 06 Mar 2022 13:38:11 UTC
+  
+go-md2man-2.0.0-9.ph4.x86_64.rpm | size : 688K , sha256 : 
+9bfc9afbbf174fb7d320b7a084716609bbab2ae37b9e2e1085b3c35325ab25d3 , build time : Sun, 06 Mar 2022 13:51:26 UTC
+  
+go-1.17.2-3.ph4.x86_64.rpm | size : 105M , sha256 : 3b7d13efc0f7376a22445e35e9bd43e9f5b0ca45e1178562b144fe34bf60ab26 , 
+build time : Sun, 06 Mar 2022 13:38:11 UTC
+  
+go-md2man-2.0.0-9.ph4.x86_64.rpm | size : 688K , sha256 : 
+9bfc9afbbf174fb7d320b7a084716609bbab2ae37b9e2e1085b3c35325ab25d3 , build time : Sun, 06 Mar 2022 13:51:26 UTC
+  
+go-1.17.2-3.ph4.x86_64.rpm | size : 105M , sha256 : 3b7d13efc0f7376a22445e35e9bd43e9f5b0ca45e1178562b144fe34bf60ab26 , 
+build time : Sun, 06 Mar 2022 13:38:11 UTC
+  
+go-md2man-2.0.0-9.ph4.x86_64.rpm | size : 688K , sha256 : 
+9bfc9afbbf174fb7d320b7a084716609bbab2ae37b9e2e1085b3c35325ab25d3 , build time : Sun, 06 Mar 2022 13:51:26 UTC
+  
+go-1.17.2-3.ph4.x86_64.rpm | size : 105M , sha256 : 3b7d13efc0f7376a22445e35e9bd43e9f5b0ca45e1178562b144fe34bf60ab26 , 
+build time : Sun, 06 Mar 2022 13:38:11 UTC
+  
+go-md2man-2.0.0-9.ph4.x86_64.rpm | size : 688K , sha256 : 
+9bfc9afbbf174fb7d320b7a084716609bbab2ae37b9e2e1085b3c35325ab25d3 , build time : Sun, 06 Mar 2022 13:51:26 UTC
+  
+go-1.17.2-3.ph4.x86_64.rpm | size : 105M , sha256 : 3b7d13efc0f7376a22445e35e9bd43e9f5b0ca45e1178562b144fe34bf60ab26 , 
+build time : Sun, 06 Mar 2022 13:38:11 UTC
+  
+go-md2man-2.0.0-9.ph4.x86_64.rpm | size : 688K , sha256 : 
+9bfc9afbbf174fb7d320b7a084716609bbab2ae37b9e2e1085b3c35325ab25d3 , build time : Sun, 06 Mar 2022 13:51:26 UTC
   
 containerd-1.4.12-3.ph4.x86_64.rpm | size : 19M , sha256 : 
 1b48b3f7e907fa634b67832cd6b97d6217d3fbc74867708779b35c00f82e20a9 , build time : Sun, 06 Mar 2022 14:07:40 UTC

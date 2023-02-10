@@ -6,7 +6,7 @@
 
 ## Summary
   
-Advisory Id     : PHSA-2022-0294
+Advisory Id     : PHSA-2022-4.0-0294
   
 Type            : Security
   
