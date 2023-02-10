@@ -23,8 +23,8 @@ Updates of ['apache-ant'] packages of Photon OS have been released.
 
 ### Moderate
   
-apache-ant - ['[CVE-2021-36373](https://nvd.nist.gov/vuln/detail/CVE-2021-36373)', 
-'[CVE-2021-36374](https://nvd.nist.gov/vuln/detail/CVE-2021-36374)']
+apache-ant - ['[CVE-2021-36374](https://nvd.nist.gov/vuln/detail/CVE-2021-36374)', 
+'[CVE-2021-36373](https://nvd.nist.gov/vuln/detail/CVE-2021-36373)']
 
 ## Solution
   

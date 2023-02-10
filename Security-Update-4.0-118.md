@@ -27,8 +27,8 @@ httpd - ['[CVE-2021-42013](https://nvd.nist.gov/vuln/detail/CVE-2021-42013)']
 
 ### Important
   
-httpd - ['[CVE-2021-41773](https://nvd.nist.gov/vuln/detail/CVE-2021-41773)', 
-'[CVE-2021-41524](https://nvd.nist.gov/vuln/detail/CVE-2021-41524)']
+httpd - ['[CVE-2021-41524](https://nvd.nist.gov/vuln/detail/CVE-2021-41524)', 
+'[CVE-2021-41773](https://nvd.nist.gov/vuln/detail/CVE-2021-41773)']
 
 ## Solution
   

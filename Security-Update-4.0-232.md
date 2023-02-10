@@ -27,8 +27,8 @@ gnutls - ['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)']
 
 ### Moderate
   
-unbound - ['[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)', 
-'[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)']
+unbound - ['[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)', 
+'[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)']
 
 ## Solution
   

@@ -27,9 +27,9 @@ libtar - ['[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)']
 
 ### Important
   
-libtar - ['[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', 
+libtar - ['[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', 
 '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', 
-'[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']
+'[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)']
 
 ### Moderate
   
