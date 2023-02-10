@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['curl', 'kibana'] packages of Photon OS have been released.
+Updates of ['kibana', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,6 +35,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+kibana-6.8.10-1.ph3.x86_64.rpm | size : 70M , sha256 : 6a7c272f5112c26e47ba38f9000fc27569aeffe239fb82e1a5fd98d30541ca22 
+, build time : Wed, 24 Jun 2020 14:23:34 UTC
+  
 curl-7.61.1-7.ph3.x86_64.rpm | size : 128K , sha256 : df72ade45ffc745b46eab6499a69cacc214a71cfde99fa01690e2a97b7edcf7b ,
  build time : Wed, 24 Jun 2020 13:49:23 UTC
   
@@ -43,6 +46,3 @@ curl-devel-7.61.1-7.ph3.x86_64.rpm | size : 688K , sha256 :
   
 curl-libs-7.61.1-7.ph3.x86_64.rpm | size : 264K , sha256 : 
 7aa2eb5e1fbc2ee262937563fac1cafe5f988f236d7e7600bc573bbd6b1a0d69 , build time : Wed, 24 Jun 2020 13:49:23 UTC
-  
-kibana-6.8.10-1.ph3.x86_64.rpm | size : 70M , sha256 : 6a7c272f5112c26e47ba38f9000fc27569aeffe239fb82e1a5fd98d30541ca22 
-, build time : Wed, 24 Jun 2020 14:23:34 UTC

@@ -18,15 +18,15 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'linux-secure', 'linux-aws', 'logstash'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'linux-secure', 'linux-aws', 'logstash'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', 
+linux - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', 
 '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
   
-linux - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', 
+linux-esx - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', 
 '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
   
 linux-secure - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', 
@@ -39,90 +39,42 @@ logstash - ['[CVE-2019-7620](https://nvd.nist.gov/vuln/detail/CVE-2019-7620)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', 
+linux - ['[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', 
 '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', 
-'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
-'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
 '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', 
-'[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)']
+'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
+'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
+'[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)']
   
-linux - ['[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', 
+linux-esx - ['[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', 
 '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', 
-'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
-'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
 '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', 
-'[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)']
+'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
+'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
+'[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)']
   
-linux-secure - ['[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', 
+linux-secure - ['[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', 
 '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', 
-'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
-'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
 '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', 
-'[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)']
+'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
+'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
+'[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)']
   
-linux-aws - ['[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', 
+linux-aws - ['[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', 
 '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', 
-'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
-'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
 '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', 
-'[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)']
+'[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', 
+'[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', 
+'[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking 
+Note: For packages ['linux', 'linux-esx', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking 
 effect.
 ## Updated Packages Information
   
-linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
-f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
-  
-linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
-b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
-67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
-f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
-  
-linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
-b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
-67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
-f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
-  
-linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
-b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
-67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
-f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
-  
-linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
-b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
-linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
-67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
-  
 linux-4.19.87-1.ph3.x86_64.rpm | size : 22M , sha256 : b91ac0c037638e3befd3dc63e32e50c182febffc9c3ab0c3defe3fc168a7e840 
 , build time : Mon, 16 Dec 2019 04:41:57 UTC
   
@@ -422,6 +374,54 @@ linux-secure-lkcm-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 :
   
 linux-tools-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
 6f57c98efa0061cff5131561718d5fa3d0758b6cf072b5c869a3b4c6dcf76891 , build time : Mon, 16 Dec 2019 03:55:57 UTC
+  
+linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
+f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
+  
+linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
+b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
+67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
+f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
+  
+linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
+b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
+67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
+f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
+  
+linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
+b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
+67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 
+f1a6931abc0f47b9a6be7e1ad677d84095a23268695d3683b9eb4d662b3f9e49 , build time : Mon, 16 Dec 2019 04:40:56 UTC
+  
+linux-esx-devel-4.19.87-1.ph3.x86_64.rpm | size : 12M , sha256 : 
+b2b0e558938057d32e55a03f215d2d4619cb776bae05dba2ca61dc8fbc7f50dd , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+fba8f30d55b23917e44d602dce0142cdcd696d76e32ebebf2ac050b979e21b08 , build time : Mon, 16 Dec 2019 03:51:19 UTC
+  
+linux-esx-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 
+67a0132d5928a6946413e52e01592e48085a97ffed8ce3c2f2ed5c9adc1f8f86 , build time : Mon, 16 Dec 2019 03:51:19 UTC
   
 linux-secure-4.19.87-1.ph3.x86_64.rpm | size : 23M , sha256 : 
 da6f36f58dd9b6fa92ddfef0596384ffe478f194dfa066244b776b7932050e9c , build time : Mon, 16 Dec 2019 04:41:14 UTC

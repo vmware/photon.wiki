@@ -28,8 +28,8 @@ vim - ['[CVE-2022-2207](https://nvd.nist.gov/vuln/detail/CVE-2022-2207)',
 
 ### Important
   
-ImageMagick - ['[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)', 
-'[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)', 
+ImageMagick - ['[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)', 
+'[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)', 
 '[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)']
   
 vim - ['[CVE-2022-2206](https://nvd.nist.gov/vuln/detail/CVE-2022-2206)']

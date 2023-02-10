@@ -23,8 +23,8 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 
 ### Moderate
   
-bindutils - ['[CVE-2020-8618](https://nvd.nist.gov/vuln/detail/CVE-2020-8618)', 
-'[CVE-2020-8619](https://nvd.nist.gov/vuln/detail/CVE-2020-8619)']
+bindutils - ['[CVE-2020-8619](https://nvd.nist.gov/vuln/detail/CVE-2020-8619)', 
+'[CVE-2020-8618](https://nvd.nist.gov/vuln/detail/CVE-2020-8618)']
 
 ## Solution
   

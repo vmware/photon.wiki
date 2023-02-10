@@ -23,8 +23,8 @@ Updates of ['krb5', 'nss'] packages of Photon OS have been released.
 
 ### Moderate
   
-krb5 - ['[CVE-2018-20217](https://nvd.nist.gov/vuln/detail/CVE-2018-20217)', 
-'[CVE-2018-5729](https://nvd.nist.gov/vuln/detail/CVE-2018-5729)']
+krb5 - ['[CVE-2018-5729](https://nvd.nist.gov/vuln/detail/CVE-2018-5729)', 
+'[CVE-2018-20217](https://nvd.nist.gov/vuln/detail/CVE-2018-20217)']
   
 nss - ['[CVE-2018-12404](https://nvd.nist.gov/vuln/detail/CVE-2018-12404)']
 

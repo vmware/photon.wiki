@@ -23,8 +23,8 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Critical
   
-nodejs - ['[CVE-2019-15605](https://nvd.nist.gov/vuln/detail/CVE-2019-15605)', 
-'[CVE-2019-15606](https://nvd.nist.gov/vuln/detail/CVE-2019-15606)']
+nodejs - ['[CVE-2019-15606](https://nvd.nist.gov/vuln/detail/CVE-2019-15606)', 
+'[CVE-2019-15605](https://nvd.nist.gov/vuln/detail/CVE-2019-15605)']
 
 ### Important
   
