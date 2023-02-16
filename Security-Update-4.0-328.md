@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libtiff', 'redis'] packages of Photon OS have been released.
+Updates of ['redis', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -36,14 +36,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+redis-7.0.0-6.ph4.x86_64.rpm | size : 1.4M , sha256 : 55a2155f8970d5e3dbdbe8e4f5b273cd0ed69fd4340f9097a8e39f187a721fe1 ,
+ build time : Tue, 07 Feb 2023 02:54:20 UTC
+  
 libtiff-4.5.0-2.ph4.x86_64.rpm | size : 376K , sha256 : d00d05ed252a487ff8adab0578d05821c8eabdaa5f80732d000092cd4be3a84a
  , build time : Tue, 07 Feb 2023 03:16:30 UTC
   
 libtiff-devel-4.5.0-2.ph4.x86_64.rpm | size : 148K , sha256 : 
 4e9868cd5bf7e47f90350fb78f702355cfcd59fda2b3c4004b0dc9ea5b62b57b , build time : Tue, 07 Feb 2023 03:16:30 UTC
-  
-redis-7.0.0-6.ph4.x86_64.rpm | size : 1.4M , sha256 : 55a2155f8970d5e3dbdbe8e4f5b273cd0ed69fd4340f9097a8e39f187a721fe1 ,
- build time : Tue, 07 Feb 2023 02:54:20 UTC
-  
-redis-7.0.0-6.ph4.x86_64.rpm | size : 1.4M , sha256 : 55a2155f8970d5e3dbdbe8e4f5b273cd0ed69fd4340f9097a8e39f187a721fe1 ,
- build time : Tue, 07 Feb 2023 02:54:20 UTC

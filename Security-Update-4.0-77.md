@@ -31,11 +31,11 @@ falco - ['[CVE-2021-33505](https://nvd.nist.gov/vuln/detail/CVE-2021-33505)']
 
 ### Moderate
   
-mysql - ['[CVE-2021-2357](https://nvd.nist.gov/vuln/detail/CVE-2021-2357)', 
+mysql - ['[CVE-2021-2356](https://nvd.nist.gov/vuln/detail/CVE-2021-2356)', 
 '[CVE-2021-2354](https://nvd.nist.gov/vuln/detail/CVE-2021-2354)', 
-'[CVE-2021-2352](https://nvd.nist.gov/vuln/detail/CVE-2021-2352)', 
 '[CVE-2021-2339](https://nvd.nist.gov/vuln/detail/CVE-2021-2339)', 
-'[CVE-2021-2356](https://nvd.nist.gov/vuln/detail/CVE-2021-2356)']
+'[CVE-2021-2352](https://nvd.nist.gov/vuln/detail/CVE-2021-2352)', 
+'[CVE-2021-2357](https://nvd.nist.gov/vuln/detail/CVE-2021-2357)']
 
 ## Solution
   
@@ -43,30 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-mysql-8.0.26-2.ph4.x86_64.rpm | size : 30M , sha256 : 9c02260784fadffa17643e9865e2f31e94fc87c8390db1eda34c20b0b7c6dba5 ,
- build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-devel-8.0.26-2.ph4.x86_64.rpm | size : 1.9M , sha256 : 
-e4a30f6af1f8d1327f7eaa5c9be1b5ef62b52071b09fed15c3e8c46a8f03823a , build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-8.0.26-2.ph4.x86_64.rpm | size : 30M , sha256 : 9c02260784fadffa17643e9865e2f31e94fc87c8390db1eda34c20b0b7c6dba5 ,
- build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-devel-8.0.26-2.ph4.x86_64.rpm | size : 1.9M , sha256 : 
-e4a30f6af1f8d1327f7eaa5c9be1b5ef62b52071b09fed15c3e8c46a8f03823a , build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-8.0.26-2.ph4.x86_64.rpm | size : 30M , sha256 : 9c02260784fadffa17643e9865e2f31e94fc87c8390db1eda34c20b0b7c6dba5 ,
- build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-devel-8.0.26-2.ph4.x86_64.rpm | size : 1.9M , sha256 : 
-e4a30f6af1f8d1327f7eaa5c9be1b5ef62b52071b09fed15c3e8c46a8f03823a , build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-8.0.26-2.ph4.x86_64.rpm | size : 30M , sha256 : 9c02260784fadffa17643e9865e2f31e94fc87c8390db1eda34c20b0b7c6dba5 ,
- build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-mysql-devel-8.0.26-2.ph4.x86_64.rpm | size : 1.9M , sha256 : 
-e4a30f6af1f8d1327f7eaa5c9be1b5ef62b52071b09fed15c3e8c46a8f03823a , build time : Mon, 09 Aug 2021 17:14:37 UTC
   
 mysql-8.0.26-2.ph4.x86_64.rpm | size : 30M , sha256 : 9c02260784fadffa17643e9865e2f31e94fc87c8390db1eda34c20b0b7c6dba5 ,
  build time : Mon, 09 Aug 2021 17:14:37 UTC

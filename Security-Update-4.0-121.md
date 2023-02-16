@@ -48,21 +48,3 @@ vim-8.2.3428-2.ph4.x86_64.rpm | size : 1.5M , sha256 : b2ca19a289d2efa07507d6881
   
 vim-extra-8.2.3428-2.ph4.x86_64.rpm | size : 6.9M , sha256 : 
 8a4bef4337f8e901483bf870f188740adea472b07b05bfe7a8ecc63763aebab9 , build time : Fri, 29 Oct 2021 17:05:31 UTC
-  
-vim-8.2.3428-2.ph4.x86_64.rpm | size : 1.5M , sha256 : b2ca19a289d2efa07507d68812512652c1364c991f821cc686d0c244558e88e1 
-, build time : Fri, 29 Oct 2021 17:05:31 UTC
-  
-vim-extra-8.2.3428-2.ph4.x86_64.rpm | size : 6.9M , sha256 : 
-8a4bef4337f8e901483bf870f188740adea472b07b05bfe7a8ecc63763aebab9 , build time : Fri, 29 Oct 2021 17:05:31 UTC
-  
-vim-8.2.3428-2.ph4.x86_64.rpm | size : 1.5M , sha256 : b2ca19a289d2efa07507d68812512652c1364c991f821cc686d0c244558e88e1 
-, build time : Fri, 29 Oct 2021 17:05:31 UTC
-  
-vim-extra-8.2.3428-2.ph4.x86_64.rpm | size : 6.9M , sha256 : 
-8a4bef4337f8e901483bf870f188740adea472b07b05bfe7a8ecc63763aebab9 , build time : Fri, 29 Oct 2021 17:05:31 UTC
-  
-vim-8.2.3428-2.ph4.x86_64.rpm | size : 1.5M , sha256 : b2ca19a289d2efa07507d68812512652c1364c991f821cc686d0c244558e88e1 
-, build time : Fri, 29 Oct 2021 17:05:31 UTC
-  
-vim-extra-8.2.3428-2.ph4.x86_64.rpm | size : 6.9M , sha256 : 
-8a4bef4337f8e901483bf870f188740adea472b07b05bfe7a8ecc63763aebab9 , build time : Fri, 29 Oct 2021 17:05:31 UTC

@@ -59,12 +59,3 @@ git-lang-2.35.6-1.ph4.x86_64.rpm | size : 1.5M , sha256 :
   
 git-lfs-2.12.0-17.ph4.x86_64.rpm | size : 3.4M , sha256 : 
 85444a8a7ba839f28f13e9c41677e393a3f970636e45145e1aa84b9ebf2a12ec , build time : Mon, 06 Feb 2023 02:57:12 UTC
-  
-git-2.35.6-1.ph4.x86_64.rpm | size : 4.1M , sha256 : c9eea7a6de4a9b7a40759631e47b1faa6e9b7162c2a69740c5ee0d872a969d4d , 
-build time : Mon, 06 Feb 2023 02:54:24 UTC
-  
-git-lang-2.35.6-1.ph4.x86_64.rpm | size : 1.5M , sha256 : 
-1ed185f32efa83f3a46eca4cce1308903e76f5109e768ffce075fabca1df8bd1 , build time : Mon, 06 Feb 2023 02:54:24 UTC
-  
-git-lfs-2.12.0-17.ph4.x86_64.rpm | size : 3.4M , sha256 : 
-85444a8a7ba839f28f13e9c41677e393a3f970636e45145e1aa84b9ebf2a12ec , build time : Mon, 06 Feb 2023 02:57:12 UTC

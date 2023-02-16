@@ -41,15 +41,6 @@ Note: For packages ['systemd'] after updating, a reboot is required for taking e
 apache-tomcat-8.5.68-1.ph4.noarch.rpm | size : 7.9M , sha256 : 
 fb20075f2a305cb759198b206b9ca3bf1d195d8d61e3ad9d1498630ead626801 , build time : Wed, 21 Jul 2021 16:43:22 UTC
   
-apache-tomcat-8.5.68-1.ph4.noarch.rpm | size : 7.9M , sha256 : 
-fb20075f2a305cb759198b206b9ca3bf1d195d8d61e3ad9d1498630ead626801 , build time : Wed, 21 Jul 2021 16:43:22 UTC
-  
-apache-tomcat-8.5.68-1.ph4.noarch.rpm | size : 7.9M , sha256 : 
-fb20075f2a305cb759198b206b9ca3bf1d195d8d61e3ad9d1498630ead626801 , build time : Wed, 21 Jul 2021 16:43:22 UTC
-  
-apache-tomcat-8.5.68-1.ph4.noarch.rpm | size : 7.9M , sha256 : 
-fb20075f2a305cb759198b206b9ca3bf1d195d8d61e3ad9d1498630ead626801 , build time : Wed, 21 Jul 2021 16:43:22 UTC
-  
 systemd-247.7-1.ph4.x86_64.rpm | size : 7.4M , sha256 : f05d621c974b3a6b1505364c5efbaae83edf7213357af9dd573d002954e39922
  , build time : Wed, 21 Jul 2021 16:43:32 UTC
   

@@ -42,36 +42,3 @@ Update the affected packages (tdnf update package)
   
 bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
 8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC
-  
-bindutils-9.16.15-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 
-8f63f5b7d8fb23cac97de06aa60ee92fa1dded4b93666f3f470295fd2d5998c8 , build time : Mon, 07 Jun 2021 19:13:29 UTC

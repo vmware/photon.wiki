@@ -38,18 +38,3 @@ Update the affected packages (tdnf update package)
   
 consul-1.9.8-2.ph4.x86_64.rpm | size : 16M , sha256 : 5398a12a5c5c46e561b543a0deca11866016ee1f96c54c73495771658d50c8d8 ,
  build time : Fri, 24 Sep 2021 02:52:20 UTC
-  
-consul-1.9.8-2.ph4.x86_64.rpm | size : 16M , sha256 : 5398a12a5c5c46e561b543a0deca11866016ee1f96c54c73495771658d50c8d8 ,
- build time : Fri, 24 Sep 2021 02:52:20 UTC
-  
-consul-1.9.8-2.ph4.x86_64.rpm | size : 16M , sha256 : 5398a12a5c5c46e561b543a0deca11866016ee1f96c54c73495771658d50c8d8 ,
- build time : Fri, 24 Sep 2021 02:52:20 UTC
-  
-consul-1.9.8-2.ph4.x86_64.rpm | size : 16M , sha256 : 5398a12a5c5c46e561b543a0deca11866016ee1f96c54c73495771658d50c8d8 ,
- build time : Fri, 24 Sep 2021 02:52:20 UTC
-  
-consul-1.9.8-2.ph4.x86_64.rpm | size : 16M , sha256 : 5398a12a5c5c46e561b543a0deca11866016ee1f96c54c73495771658d50c8d8 ,
- build time : Fri, 24 Sep 2021 02:52:20 UTC
-  
-consul-1.9.8-2.ph4.x86_64.rpm | size : 16M , sha256 : 5398a12a5c5c46e561b543a0deca11866016ee1f96c54c73495771658d50c8d8 ,
- build time : Fri, 24 Sep 2021 02:52:20 UTC

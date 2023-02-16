@@ -34,6 +34,3 @@ Update the affected packages (tdnf update package)
   
 consul-1.9.8-1.ph4.x86_64.rpm | size : 16M , sha256 : d59668b46ee0c7854fe99e094f796d60d10ab59712aaf2f4420257d49bced630 ,
  build time : Tue, 03 Aug 2021 16:40:09 UTC
-  
-consul-1.9.8-1.ph4.x86_64.rpm | size : 16M , sha256 : d59668b46ee0c7854fe99e094f796d60d10ab59712aaf2f4420257d49bced630 ,
- build time : Tue, 03 Aug 2021 16:40:09 UTC

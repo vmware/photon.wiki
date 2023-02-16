@@ -45,21 +45,3 @@ vim-8.2.4827-1.ph4.x86_64.rpm | size : 1.6M , sha256 : f71d3e4f1f6bdeda549fbeeb7
   
 vim-extra-8.2.4827-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 
 5fda6b27eaadb0469e8f341a50280f1c198e477df2a7dfcd3a252dbaddcbb22a , build time : Tue, 03 May 2022 00:54:44 UTC
-  
-vim-8.2.4827-1.ph4.x86_64.rpm | size : 1.6M , sha256 : f71d3e4f1f6bdeda549fbeeb7b3ea62f02a152ea8f7881a568f25cbbdd954350 
-, build time : Tue, 03 May 2022 00:54:44 UTC
-  
-vim-extra-8.2.4827-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 
-5fda6b27eaadb0469e8f341a50280f1c198e477df2a7dfcd3a252dbaddcbb22a , build time : Tue, 03 May 2022 00:54:44 UTC
-  
-vim-8.2.4827-1.ph4.x86_64.rpm | size : 1.6M , sha256 : f71d3e4f1f6bdeda549fbeeb7b3ea62f02a152ea8f7881a568f25cbbdd954350 
-, build time : Tue, 03 May 2022 00:54:44 UTC
-  
-vim-extra-8.2.4827-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 
-5fda6b27eaadb0469e8f341a50280f1c198e477df2a7dfcd3a252dbaddcbb22a , build time : Tue, 03 May 2022 00:54:44 UTC
-  
-vim-8.2.4827-1.ph4.x86_64.rpm | size : 1.6M , sha256 : f71d3e4f1f6bdeda549fbeeb7b3ea62f02a152ea8f7881a568f25cbbdd954350 
-, build time : Tue, 03 May 2022 00:54:44 UTC
-  
-vim-extra-8.2.4827-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 
-5fda6b27eaadb0469e8f341a50280f1c198e477df2a7dfcd3a252dbaddcbb22a , build time : Tue, 03 May 2022 00:54:44 UTC
