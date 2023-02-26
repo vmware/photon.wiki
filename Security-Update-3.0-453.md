@@ -37,9 +37,3 @@ build time : Fri, 16 Sep 2022 18:14:14 UTC
   
 bluez-devel-5.58-5.ph3.x86_64.rpm | size : 56K , sha256 : 
 3bc55dd2b480793e7b0a7e2cba313d510299f78d0477c1a198854f957c1a0079 , build time : Fri, 16 Sep 2022 18:14:14 UTC
-  
-bluez-5.58-5.ph3.x86_64.rpm | size : 2.4M , sha256 : fa37d31095b9b2ca31dee2236e3eec4b26a6c8e0d21a571cd97f8fa34afd0ba7 , 
-build time : Fri, 16 Sep 2022 18:14:14 UTC
-  
-bluez-devel-5.58-5.ph3.x86_64.rpm | size : 56K , sha256 : 
-3bc55dd2b480793e7b0a7e2cba313d510299f78d0477c1a198854f957c1a0079 , build time : Fri, 16 Sep 2022 18:14:14 UTC

@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2020-3.0-0176
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2020-12-11
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['grpc'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 grpc - ['[CVE-2020-7768](https://nvd.nist.gov/vuln/detail/CVE-2020-7768)']
 

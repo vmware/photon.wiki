@@ -41,27 +41,3 @@ Update the affected packages (tdnf update package)
   
 bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
 2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC
-  
-bindutils-9.16.15-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 
-2bf39c94b0669b6f08598e0ea393d9fafecf116b421e10337fe66e2ca738284b , build time : Thu, 20 May 2021 06:35:48 UTC

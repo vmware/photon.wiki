@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0483
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Low']
   
 Issue date      : 2022-11-07
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['redis'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Low
   
 redis - ['[CVE-2022-3647](https://nvd.nist.gov/vuln/detail/CVE-2022-3647)']
 

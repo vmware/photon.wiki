@@ -62,21 +62,3 @@ acbbe1b6a4e07398fa65d6b57140f7a68ca33ed3775d6c6e58f6dc03cf2dae2b , build time : 
   
 docker-engine-18.09.9-2.ph3.x86_64.rpm | size : 27M , sha256 : 
 beb434dd43cd988e81e39789304e93657b0883292c25cf8c26886ba5c718509a , build time : Thu, 30 Apr 2020 18:17:51 UTC
-  
-docker-18.06.2-10.ph3.x86_64.rpm | size : 67M , sha256 : 
-d810fecb2976e50daa6c584a900dca509fe36c8660ace7afff8096bb5ab6195a , build time : Thu, 30 Apr 2020 18:21:57 UTC
-  
-docker-18.09.9-2.ph3.x86_64.rpm | size : 8.0K , sha256 : 
-f58afeb920428645598fcc9200a3d37ef566e1b23dd54d6e41334c416b65fffc , build time : Thu, 30 Apr 2020 18:17:51 UTC
-  
-docker-cli-18.09.9-2.ph3.x86_64.rpm | size : 21M , sha256 : 
-5bbb9fda07fe199811065a9a07780348b42c0251c5d77b432e814a467afebf3f , build time : Thu, 30 Apr 2020 18:17:51 UTC
-  
-docker-doc-18.06.2-10.ph3.x86_64.rpm | size : 240K , sha256 : 
-0fbffa1042e29df39090563bc318a6ed232048a26d95f2a61d34685d90705f5c , build time : Thu, 30 Apr 2020 18:21:57 UTC
-  
-docker-doc-18.09.9-2.ph3.x86_64.rpm | size : 240K , sha256 : 
-acbbe1b6a4e07398fa65d6b57140f7a68ca33ed3775d6c6e58f6dc03cf2dae2b , build time : Thu, 30 Apr 2020 18:17:51 UTC
-  
-docker-engine-18.09.9-2.ph3.x86_64.rpm | size : 27M , sha256 : 
-beb434dd43cd988e81e39789304e93657b0883292c25cf8c26886ba5c718509a , build time : Thu, 30 Apr 2020 18:17:51 UTC

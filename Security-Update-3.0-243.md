@@ -103,30 +103,3 @@ curl-devel-7.75.0-2.ph3.x86_64.rpm | size : 764K , sha256 :
   
 curl-libs-7.75.0-2.ph3.x86_64.rpm | size : 292K , sha256 : 
 ce0bbff48c2f7e5e49f1f7b1f26cff6d041ad3288a34799f45a96938e3badb24 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-7.75.0-2.ph3.x86_64.rpm | size : 148K , sha256 : e097a6881ab1c1707dcfa5eb466e5e963dfc6b7361f35f212f66ed350787a4f1 ,
- build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-devel-7.75.0-2.ph3.x86_64.rpm | size : 764K , sha256 : 
-82c666900fd9c3fd0340b3d7253f51c59c72b1007e8f087b22ad6bad4d5d3088 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-libs-7.75.0-2.ph3.x86_64.rpm | size : 292K , sha256 : 
-ce0bbff48c2f7e5e49f1f7b1f26cff6d041ad3288a34799f45a96938e3badb24 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-7.75.0-2.ph3.x86_64.rpm | size : 148K , sha256 : e097a6881ab1c1707dcfa5eb466e5e963dfc6b7361f35f212f66ed350787a4f1 ,
- build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-devel-7.75.0-2.ph3.x86_64.rpm | size : 764K , sha256 : 
-82c666900fd9c3fd0340b3d7253f51c59c72b1007e8f087b22ad6bad4d5d3088 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-libs-7.75.0-2.ph3.x86_64.rpm | size : 292K , sha256 : 
-ce0bbff48c2f7e5e49f1f7b1f26cff6d041ad3288a34799f45a96938e3badb24 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-7.75.0-2.ph3.x86_64.rpm | size : 148K , sha256 : e097a6881ab1c1707dcfa5eb466e5e963dfc6b7361f35f212f66ed350787a4f1 ,
- build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-devel-7.75.0-2.ph3.x86_64.rpm | size : 764K , sha256 : 
-82c666900fd9c3fd0340b3d7253f51c59c72b1007e8f087b22ad6bad4d5d3088 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-libs-7.75.0-2.ph3.x86_64.rpm | size : 292K , sha256 : 
-ce0bbff48c2f7e5e49f1f7b1f26cff6d041ad3288a34799f45a96938e3badb24 , build time : Wed, 26 May 2021 15:54:09 UTC

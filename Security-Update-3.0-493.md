@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0493
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Low']
   
 Issue date      : 2022-11-26
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['unzip'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Low
   
 unzip - ['[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)']
 

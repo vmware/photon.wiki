@@ -37,12 +37,3 @@ Update the affected packages (tdnf update package)
   
 squid-4.17-2.ph3.x86_64.rpm | size : 4.3M , sha256 : 342012c55d3f2f3c7d7a0e4d2891ae431819cfce3ba22a3c181558450b219150 , 
 build time : Mon, 09 Jan 2023 16:46:56 UTC
-  
-squid-4.17-2.ph3.x86_64.rpm | size : 4.3M , sha256 : 342012c55d3f2f3c7d7a0e4d2891ae431819cfce3ba22a3c181558450b219150 , 
-build time : Mon, 09 Jan 2023 16:46:56 UTC
-  
-squid-4.17-2.ph3.x86_64.rpm | size : 4.3M , sha256 : 342012c55d3f2f3c7d7a0e4d2891ae431819cfce3ba22a3c181558450b219150 , 
-build time : Mon, 09 Jan 2023 16:46:56 UTC
-  
-squid-4.17-2.ph3.x86_64.rpm | size : 4.3M , sha256 : 342012c55d3f2f3c7d7a0e4d2891ae431819cfce3ba22a3c181558450b219150 , 
-build time : Mon, 09 Jan 2023 16:46:56 UTC

@@ -27,13 +27,13 @@ grub2 - ['[CVE-2020-10713](https://nvd.nist.gov/vuln/detail/CVE-2020-10713)']
 
 ### Moderate
   
-grub2 - ['[CVE-2020-15705](https://nvd.nist.gov/vuln/detail/CVE-2020-15705)', 
-'[CVE-2020-14310](https://nvd.nist.gov/vuln/detail/CVE-2020-14310)', 
-'[CVE-2020-14309](https://nvd.nist.gov/vuln/detail/CVE-2020-14309)', 
+grub2 - ['[CVE-2020-14311](https://nvd.nist.gov/vuln/detail/CVE-2020-14311)', 
 '[CVE-2020-15706](https://nvd.nist.gov/vuln/detail/CVE-2020-15706)', 
-'[CVE-2020-14311](https://nvd.nist.gov/vuln/detail/CVE-2020-14311)', 
-'[CVE-2020-15707](https://nvd.nist.gov/vuln/detail/CVE-2020-15707)', 
-'[CVE-2020-14308](https://nvd.nist.gov/vuln/detail/CVE-2020-14308)']
+'[CVE-2020-14309](https://nvd.nist.gov/vuln/detail/CVE-2020-14309)', 
+'[CVE-2020-15705](https://nvd.nist.gov/vuln/detail/CVE-2020-15705)', 
+'[CVE-2020-14310](https://nvd.nist.gov/vuln/detail/CVE-2020-14310)', 
+'[CVE-2020-14308](https://nvd.nist.gov/vuln/detail/CVE-2020-14308)', 
+'[CVE-2020-15707](https://nvd.nist.gov/vuln/detail/CVE-2020-15707)']
   
 linux - ['[CVE-2020-15780](https://nvd.nist.gov/vuln/detail/CVE-2020-15780)']
 
@@ -43,186 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
-build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-efi-2.04-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 
-4993952f8005cc16462cf3dcdfc6b4355f3306c25755f3c8ee431b99d3d663a6 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-lang-2.04-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 
-a2374fe557d6d55b256c64714e1151c6467d0c71eda2cb2a5023404923d62523 , build time : Thu, 30 Jul 2020 02:20:37 UTC
-  
-grub2-pc-2.04-1.ph3.x86_64.rpm | size : 5.3M , sha256 : f3a6fe2aa89143de64859a83488a7971f4955b81ce222085bb30388b52efc49a
- , build time : Thu, 30 Jul 2020 02:20:37 UTC
   
 grub2-2.04-1.ph3.x86_64.rpm | size : 5.9M , sha256 : 2fdeea1313c4ab1c3e1cf91919e1d2c4d49dd385afffcf0c6cb5526e5fdb2069 , 
 build time : Thu, 30 Jul 2020 02:20:37 UTC

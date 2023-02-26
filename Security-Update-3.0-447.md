@@ -42,9 +42,3 @@ libarchive-3.3.3-8.ph3.x86_64.rpm | size : 384K , sha256 :
   
 libarchive-devel-3.3.3-8.ph3.x86_64.rpm | size : 164K , sha256 : 
 f423f5e937b4b65376cbf5dc9ed061d65a325a13fb314d24eb7667ad6b3e8934 , build time : Wed, 07 Sep 2022 17:05:44 UTC
-  
-libarchive-3.3.3-8.ph3.x86_64.rpm | size : 384K , sha256 : 
-82db0dd4d5f215206ae1ace4a5dfaaa50efebb96f9f2b4320a21c505b4d75d6d , build time : Wed, 07 Sep 2022 17:05:44 UTC
-  
-libarchive-devel-3.3.3-8.ph3.x86_64.rpm | size : 164K , sha256 : 
-f423f5e937b4b65376cbf5dc9ed061d65a325a13fb314d24eb7667ad6b3e8934 , build time : Wed, 07 Sep 2022 17:05:44 UTC

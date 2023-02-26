@@ -18,24 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']
   
+linux-secure - ['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']
+  
 linux-rt - ['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']
   
 linux-aws - ['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']
-  
-linux-secure - ['[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking 
+Note: For packages ['linux', 'linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking 
 effect.
 ## Updated Packages Information
   
@@ -126,6 +126,21 @@ f6b8c69aa1b66314734d704a98c2580befd59378986f6d7f9cef764302846dc6 , build time : 
 linux-tools-4.19.256-4.ph3.x86_64.rpm | size : 9.8M , sha256 : 
 72d50bf2a79a4edbb4b687766040f8873983c88c103f2fc91a3ed02f62a33c37 , build time : Wed, 05 Oct 2022 20:43:44 UTC
   
+linux-secure-4.19.256-4.ph3.x86_64.rpm | size : 24M , sha256 : 
+7a524b5668259ebd923cfb85039a4a2612578bd4f00befb8829ca35714191518 , build time : Wed, 05 Oct 2022 21:36:47 UTC
+  
+linux-secure-devel-4.19.256-4.ph3.x86_64.rpm | size : 13M , sha256 : 
+f8f446cbab290310c115037fca97692db6511716685129792461408d01506580 , build time : Wed, 05 Oct 2022 20:38:31 UTC
+  
+linux-secure-docs-4.19.256-4.ph3.x86_64.rpm | size : 8.2M , sha256 : 
+d41ecfdb1620e0ee65c02c4718e9174fc37aba6e3a37a41932bb513ab26f5a7b , build time : Wed, 05 Oct 2022 20:38:31 UTC
+  
+linux-secure-hmacgen-4.19.256-4.ph3.x86_64.rpm | size : 36K , sha256 : 
+d5870261f5cba5d520925a7f3a71ada5c3a3eabe47545d1dd7c071fcb82399cb , build time : Wed, 05 Oct 2022 20:38:31 UTC
+  
+linux-secure-lkcm-4.19.256-4.ph3.x86_64.rpm | size : 36K , sha256 : 
+f6b8c69aa1b66314734d704a98c2580befd59378986f6d7f9cef764302846dc6 , build time : Wed, 05 Oct 2022 20:38:31 UTC
+  
 linux-rt-4.19.256-5.ph3.x86_64.rpm | size : 22M , sha256 : 
 8db788ee9595e15b01535bf4ff4fbdff0ccec87c7468555126f58352edc29556 , build time : Wed, 05 Oct 2022 21:37:08 UTC
   
@@ -155,18 +170,3 @@ linux-aws-oprofile-4.19.256-4.ph3.x86_64.rpm | size : 44K , sha256 :
   
 linux-aws-sound-4.19.256-4.ph3.x86_64.rpm | size : 256K , sha256 : 
 b8efc4206a8e6659aaa548d18f1c5c5fbabb1d3beae3b4c92d05e8114d54c5af , build time : Wed, 05 Oct 2022 20:39:34 UTC
-  
-linux-secure-4.19.256-4.ph3.x86_64.rpm | size : 24M , sha256 : 
-7a524b5668259ebd923cfb85039a4a2612578bd4f00befb8829ca35714191518 , build time : Wed, 05 Oct 2022 21:36:47 UTC
-  
-linux-secure-devel-4.19.256-4.ph3.x86_64.rpm | size : 13M , sha256 : 
-f8f446cbab290310c115037fca97692db6511716685129792461408d01506580 , build time : Wed, 05 Oct 2022 20:38:31 UTC
-  
-linux-secure-docs-4.19.256-4.ph3.x86_64.rpm | size : 8.2M , sha256 : 
-d41ecfdb1620e0ee65c02c4718e9174fc37aba6e3a37a41932bb513ab26f5a7b , build time : Wed, 05 Oct 2022 20:38:31 UTC
-  
-linux-secure-hmacgen-4.19.256-4.ph3.x86_64.rpm | size : 36K , sha256 : 
-d5870261f5cba5d520925a7f3a71ada5c3a3eabe47545d1dd7c071fcb82399cb , build time : Wed, 05 Oct 2022 20:38:31 UTC
-  
-linux-secure-lkcm-4.19.256-4.ph3.x86_64.rpm | size : 36K , sha256 : 
-f6b8c69aa1b66314734d704a98c2580befd59378986f6d7f9cef764302846dc6 , build time : Wed, 05 Oct 2022 20:38:31 UTC

@@ -34,6 +34,3 @@ Update the affected packages (tdnf update package)
   
 apache-tomcat-8.5.60-2.ph3.noarch.rpm | size : 8.2M , sha256 : 
 13aac4e96faf6de6e0440784280cb5d528815d9ebc74313a6b9d691aa1ea7769 , build time : Tue, 16 Mar 2021 02:16:30 UTC
-  
-apache-tomcat-8.5.60-2.ph3.noarch.rpm | size : 8.2M , sha256 : 
-13aac4e96faf6de6e0440784280cb5d528815d9ebc74313a6b9d691aa1ea7769 , build time : Tue, 16 Mar 2021 02:16:30 UTC

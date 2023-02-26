@@ -23,8 +23,8 @@ Updates of ['commons-httpclient', 'openssl'] packages of Photon OS have been rel
 
 ### Moderate
   
-commons-httpclient - ['[CVE-2015-5262](https://nvd.nist.gov/vuln/detail/CVE-2015-5262)', 
-'[CVE-2014-3577](https://nvd.nist.gov/vuln/detail/CVE-2014-3577)', 
+commons-httpclient - ['[CVE-2014-3577](https://nvd.nist.gov/vuln/detail/CVE-2014-3577)', 
+'[CVE-2015-5262](https://nvd.nist.gov/vuln/detail/CVE-2015-5262)', 
 '[CVE-2012-5783](https://nvd.nist.gov/vuln/detail/CVE-2012-5783)']
 
 ### Low
@@ -36,12 +36,6 @@ openssl - ['[CVE-2020-1968](https://nvd.nist.gov/vuln/detail/CVE-2020-1968)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-commons-httpclient-3.1-1.ph3.noarch.rpm | size : 432K , sha256 : 
-545cd93f8a6ccc5dec32be4d6ef9d860ed0005c0e1e0ff9c79cb2055c9a0ccb1 , build time : Wed, 16 Sep 2020 17:27:28 UTC
-  
-commons-httpclient-3.1-1.ph3.noarch.rpm | size : 432K , sha256 : 
-545cd93f8a6ccc5dec32be4d6ef9d860ed0005c0e1e0ff9c79cb2055c9a0ccb1 , build time : Wed, 16 Sep 2020 17:27:28 UTC
   
 commons-httpclient-3.1-1.ph3.noarch.rpm | size : 432K , sha256 : 
 545cd93f8a6ccc5dec32be4d6ef9d860ed0005c0e1e0ff9c79cb2055c9a0ccb1 , build time : Wed, 16 Sep 2020 17:27:28 UTC

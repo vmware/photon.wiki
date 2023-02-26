@@ -37,9 +37,3 @@ device-mapper-multipath-0.9.1-1.ph3.x86_64.rpm | size : 432K , sha256 :
   
 device-mapper-multipath-devel-0.9.1-1.ph3.x86_64.rpm | size : 40K , sha256 : 
 a94015329b592bce4135a102d9e9aab27786bc7e7817b1cc378ceedcac2e9f2c , build time : Mon, 24 Oct 2022 15:39:46 UTC
-  
-device-mapper-multipath-0.9.1-1.ph3.x86_64.rpm | size : 432K , sha256 : 
-1654f1a166ff60e9f1f72683a1d0d3c5a66901a72776dab94045519b0c7e91f9 , build time : Mon, 24 Oct 2022 15:39:46 UTC
-  
-device-mapper-multipath-devel-0.9.1-1.ph3.x86_64.rpm | size : 40K , sha256 : 
-a94015329b592bce4135a102d9e9aab27786bc7e7817b1cc378ceedcac2e9f2c , build time : Mon, 24 Oct 2022 15:39:46 UTC

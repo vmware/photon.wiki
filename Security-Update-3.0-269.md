@@ -27,11 +27,11 @@ squid - ['[CVE-2021-28651](https://nvd.nist.gov/vuln/detail/CVE-2021-28651)']
 
 ### Moderate
   
-squid - ['[CVE-2021-28652](https://nvd.nist.gov/vuln/detail/CVE-2021-28652)', 
+squid - ['[CVE-2021-31806](https://nvd.nist.gov/vuln/detail/CVE-2021-31806)', 
+'[CVE-2021-28652](https://nvd.nist.gov/vuln/detail/CVE-2021-28652)', 
 '[CVE-2021-31808](https://nvd.nist.gov/vuln/detail/CVE-2021-31808)', 
 '[CVE-2021-31807](https://nvd.nist.gov/vuln/detail/CVE-2021-31807)', 
-'[CVE-2021-33620](https://nvd.nist.gov/vuln/detail/CVE-2021-33620)', 
-'[CVE-2021-31806](https://nvd.nist.gov/vuln/detail/CVE-2021-31806)']
+'[CVE-2021-33620](https://nvd.nist.gov/vuln/detail/CVE-2021-33620)']
   
 containerd - ['[CVE-2021-32760](https://nvd.nist.gov/vuln/detail/CVE-2021-32760)']
 
@@ -40,39 +40,6 @@ containerd - ['[CVE-2021-32760](https://nvd.nist.gov/vuln/detail/CVE-2021-32760)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
-  
-squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
-build time : Mon, 19 Jul 2021 22:03:53 UTC
   
 squid-4.16-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 3dfe429b7574cb6d96987c3b82a5c149ed16fbe0272ea890da77792899d62369 , 
 build time : Mon, 19 Jul 2021 22:03:53 UTC
