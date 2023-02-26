@@ -23,8 +23,8 @@ Updates of ['haproxy', 'cpio'] packages of Photon OS have been released.
 
 ### Important
   
-haproxy - ['[CVE-2021-39242](https://nvd.nist.gov/vuln/detail/CVE-2021-39242)', 
-'[CVE-2021-39240](https://nvd.nist.gov/vuln/detail/CVE-2021-39240)']
+haproxy - ['[CVE-2021-39240](https://nvd.nist.gov/vuln/detail/CVE-2021-39240)', 
+'[CVE-2021-39242](https://nvd.nist.gov/vuln/detail/CVE-2021-39242)']
   
 cpio - ['[CVE-2021-38185](https://nvd.nist.gov/vuln/detail/CVE-2021-38185)']
 

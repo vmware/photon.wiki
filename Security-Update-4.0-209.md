@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0209
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2022-07-11
   
@@ -21,14 +21,11 @@ Affected Release: 4.0
 Updates of ['vim'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-vim - ['[CVE-2022-2207](https://nvd.nist.gov/vuln/detail/CVE-2022-2207)', 
-'[CVE-2022-2210](https://nvd.nist.gov/vuln/detail/CVE-2022-2210)']
-
 ### Important
   
-vim - ['[CVE-2022-2206](https://nvd.nist.gov/vuln/detail/CVE-2022-2206)']
+vim - ['[CVE-2022-2206](https://nvd.nist.gov/vuln/detail/CVE-2022-2206)', 
+'[CVE-2022-2210](https://nvd.nist.gov/vuln/detail/CVE-2022-2210)', 
+'[CVE-2022-2207](https://nvd.nist.gov/vuln/detail/CVE-2022-2207)']
 
 ### Moderate
   

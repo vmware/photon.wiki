@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'linux-esx', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,17 +27,17 @@ linux-secure - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-2915
   
 linux-aws - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
   
-linux-rt - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
-  
 linux-esx - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
   
 linux - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
+  
+linux-rt - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required 
+Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux', 'linux-rt'] after updating, a reboot is required 
 for taking effect.
 ## Updated Packages Information
   
@@ -67,15 +67,6 @@ linux-aws-oprofile-5.10.25-2.ph4.x86_64.rpm | size : 40K , sha256 :
   
 linux-aws-sound-5.10.25-2.ph4.x86_64.rpm | size : 252K , sha256 : 
 0c8e89b25e16ff6bea94c1d138692e666f6f26446b6a70a0ef2617b6b0002346 , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-rt-5.10.25-2.ph4.x86_64.rpm | size : 28M , sha256 : 
-a1589ebdf5ecf82140a38e97061326e01a42ba5f44352ac5c50e7e6ac1f82877 , build time : Mon, 19 Apr 2021 17:56:07 UTC
-  
-linux-rt-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 
-035500d7f770952f73df7863ecec8419243e7dd64292b4509c44f9168932f59a , build time : Mon, 19 Apr 2021 16:18:06 UTC
-  
-linux-rt-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 
-317ae65d521533d34fabcee5025f69385f92b480bdc2e16bb6d4051abe8145aa , build time : Mon, 19 Apr 2021 16:18:06 UTC
   
 linux-esx-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 
 c33354c7bea243634b59af237bbf80021341465be8b2737b165031cac92dac36 , build time : Mon, 19 Apr 2021 17:56:01 UTC
@@ -157,3 +148,12 @@ linux-secure-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 :
   
 linux-tools-5.10.25-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 
 eedde1096e87dce2c22bde08a9b6750ac6e11015740a2092f2864768070b8205 , build time : Mon, 19 Apr 2021 16:17:57 UTC
+  
+linux-rt-5.10.25-2.ph4.x86_64.rpm | size : 28M , sha256 : 
+a1589ebdf5ecf82140a38e97061326e01a42ba5f44352ac5c50e7e6ac1f82877 , build time : Mon, 19 Apr 2021 17:56:07 UTC
+  
+linux-rt-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 
+035500d7f770952f73df7863ecec8419243e7dd64292b4509c44f9168932f59a , build time : Mon, 19 Apr 2021 16:18:06 UTC
+  
+linux-rt-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 
+317ae65d521533d34fabcee5025f69385f92b480bdc2e16bb6d4051abe8145aa , build time : Mon, 19 Apr 2021 16:18:06 UTC

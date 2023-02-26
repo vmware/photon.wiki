@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0242
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2022-09-07
   
@@ -23,22 +23,25 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', 
-'[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', 
+go - ['[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', 
 '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', 
-'[CVE-2022-29804](https://nvd.nist.gov/vuln/detail/CVE-2022-29804)', 
-'[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', 
-'[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', 
 '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', 
-'[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', 
+'[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', 
+'[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', 
+'[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', 
 '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', 
-'[CVE-2022-30629](https://nvd.nist.gov/vuln/detail/CVE-2022-30629)']
+'[CVE-2022-29804](https://nvd.nist.gov/vuln/detail/CVE-2022-29804)', 
+'[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)']
 
 ### Moderate
   
-go - ['[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', 
-'[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', 
+go - ['[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', 
+'[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', 
 '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)']
+
+### Low
+  
+go - ['[CVE-2022-30629](https://nvd.nist.gov/vuln/detail/CVE-2022-30629)']
 
 ## Solution
   

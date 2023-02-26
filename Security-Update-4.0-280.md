@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0280
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2022-11-11
   
@@ -23,17 +23,23 @@ Updates of ['linux-rt', 'linux-secure', 'linux', 'linux-aws'] packages of Photon
 
 ### Important
   
-linux-rt - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', 
-'[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-rt - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux-secure - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', 
-'[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-secure - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', 
-'[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux-aws - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', 
-'[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-aws - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
+
+### Moderate
+  
+linux-rt - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+  
+linux-secure - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+  
+linux - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+  
+linux-aws - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
 
 ## Solution
   

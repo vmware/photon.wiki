@@ -18,56 +18,59 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'pkg-config', 'linux'] packages of Photon OS have been
+Updates of ['pkg-config', 'linux-secure', 'linux-aws', 'linux-esx', 'linux', 'linux-rt'] packages of Photon OS have been
  released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
-'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', 
-'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)']
-  
-linux-aws - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
-'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', 
-'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', 
-'[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
-  
-linux-rt - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
-'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', 
-'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)']
-  
-linux-esx - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', 
-'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)']
-  
 pkg-config - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', 
 '[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)']
   
+linux-secure - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
+'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', 
+'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+  
+linux-aws - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
+'[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)', 
+'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', 
+'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+  
+linux-esx - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', 
+'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+  
 linux - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
-'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', 
-'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)']
+'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', 
+'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+  
+linux-rt - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', 
+'[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', 
+'[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', 
-'[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+linux-secure - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', 
+'[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
   
-linux-aws - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', 
-'[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+linux-aws - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', 
+'[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
   
-linux-rt - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', 
-'[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+linux - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', 
+'[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
   
-linux - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', 
-'[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+linux-rt - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', 
+'[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required 
+Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux', 'linux-rt'] after updating, a reboot is required 
 for taking effect.
 ## Updated Packages Information
+  
+pkg-config-0.29.2-4.ph4.x86_64.rpm | size : 240K , sha256 : 
+32220ddc60abaa80e8fdf9bd15df1cb566dbfc492af25e909e6fc38de6cf68d8 , build time : Tue, 25 Jan 2022 04:59:14 UTC
   
 linux-secure-5.10.93-1.ph4.x86_64.rpm | size : 26M , sha256 : 
 ae474bf8530a4601d7b2e905d198aa3a2653a5f84f1cebb648b86792f6c0addb , build time : Tue, 25 Jan 2022 06:40:42 UTC
@@ -96,15 +99,6 @@ linux-aws-oprofile-5.10.93-1.ph4.x86_64.rpm | size : 40K , sha256 :
 linux-aws-sound-5.10.93-1.ph4.x86_64.rpm | size : 256K , sha256 : 
 c2b74c3ae9e7e49b95cd9c6c575896bdb36376e1981618ddd98c8d5f8fca8024 , build time : Tue, 25 Jan 2022 05:01:03 UTC
   
-linux-rt-5.10.93-1.ph4.x86_64.rpm | size : 28M , sha256 : 
-59e545fad8610e634548b39dfe7fa527afb05ad97508bc49b8273a71e9c445ec , build time : Tue, 25 Jan 2022 06:41:03 UTC
-  
-linux-rt-devel-5.10.93-1.ph4.x86_64.rpm | size : 12M , sha256 : 
-0f3fd27470ddd7adaa4d3916882655c298361c5ad0c52f38201bf3f084809218 , build time : Tue, 25 Jan 2022 05:01:08 UTC
-  
-linux-rt-docs-5.10.93-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 
-6b94e5770dcaf52cac950f50b5958da047b57ffff5922a73da4abc0290f2488e , build time : Tue, 25 Jan 2022 05:01:08 UTC
-  
 linux-esx-5.10.93-1.ph4.x86_64.rpm | size : 12M , sha256 : 
 54d504f6ec63c94e468b121b2444bb8908a68ceca189b496544ffc8462053dba , build time : Tue, 25 Jan 2022 06:39:52 UTC
   
@@ -113,9 +107,6 @@ linux-esx-devel-5.10.93-1.ph4.x86_64.rpm | size : 11M , sha256 :
   
 linux-esx-docs-5.10.93-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 
 3a042e5396cdbdc88e9ec13105899a83337792f87a9371284e9f2c2376e164dc , build time : Tue, 25 Jan 2022 05:00:35 UTC
-  
-pkg-config-0.29.2-4.ph4.x86_64.rpm | size : 240K , sha256 : 
-32220ddc60abaa80e8fdf9bd15df1cb566dbfc492af25e909e6fc38de6cf68d8 , build time : Tue, 25 Jan 2022 04:59:14 UTC
   
 linux-5.10.93-1.ph4.x86_64.rpm | size : 29M , sha256 : c864a3406d6e50112d45d2db5e3ae34862c0734e8cac0e1b2f27767e59b619fb 
 , build time : Tue, 25 Jan 2022 06:40:15 UTC
@@ -191,3 +182,12 @@ linux-secure-docs-5.10.93-1.ph4.x86_64.rpm | size : 7.8M , sha256 :
   
 linux-tools-5.10.93-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 
 2c6c61ab52d2de9498a41cc2c9fb21e52ebb4339a5ac6985c841691eb93c4ac6 , build time : Tue, 25 Jan 2022 05:01:04 UTC
+  
+linux-rt-5.10.93-1.ph4.x86_64.rpm | size : 28M , sha256 : 
+59e545fad8610e634548b39dfe7fa527afb05ad97508bc49b8273a71e9c445ec , build time : Tue, 25 Jan 2022 06:41:03 UTC
+  
+linux-rt-devel-5.10.93-1.ph4.x86_64.rpm | size : 12M , sha256 : 
+0f3fd27470ddd7adaa4d3916882655c298361c5ad0c52f38201bf3f084809218 , build time : Tue, 25 Jan 2022 05:01:08 UTC
+  
+linux-rt-docs-5.10.93-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 
+6b94e5770dcaf52cac950f50b5958da047b57ffff5922a73da4abc0290f2488e , build time : Tue, 25 Jan 2022 05:01:08 UTC

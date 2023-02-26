@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0331
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2023-02-13
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['apr'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 apr - ['[CVE-2022-24963](https://nvd.nist.gov/vuln/detail/CVE-2022-24963)']
 

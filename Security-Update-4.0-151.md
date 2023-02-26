@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'linux-esx', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,17 +27,17 @@ linux-secure - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)
   
 linux-aws - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)']
   
-linux-rt - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)']
-  
 linux-esx - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)']
   
 linux - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)']
+  
+linux-rt - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required 
+Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux', 'linux-rt'] after updating, a reboot is required 
 for taking effect.
 ## Updated Packages Information
   
@@ -67,15 +67,6 @@ e5097ee143f3954d53f3fe84544386348b2984c461693d5eb5f839fc3d3b62ad , build time : 
   
 linux-aws-sound-5.10.93-4.ph4.x86_64.rpm | size : 256K , sha256 : 
 f0088f7aeba07891421d780a9ab338599ced64587f3852f5d72c798648f3bf7c , build time : Thu, 10 Feb 2022 02:52:44 UTC
-  
-linux-rt-5.10.93-4.ph4.x86_64.rpm | size : 28M , sha256 : 
-81b9ff0da4540ded452baaa857857d0c7949a267042ee8fe275cf5d1e0fcee9a , build time : Thu, 10 Feb 2022 04:31:15 UTC
-  
-linux-rt-devel-5.10.93-4.ph4.x86_64.rpm | size : 12M , sha256 : 
-5b7aaf54effbf497c29c18804857077be5ba0c98d689c326957e12195be49800 , build time : Thu, 10 Feb 2022 02:52:51 UTC
-  
-linux-rt-docs-5.10.93-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 
-2997fa00d2455074b999e398dcb4101f0e01bf9afb5a5878e88eca3ba807ff0b , build time : Thu, 10 Feb 2022 02:52:51 UTC
   
 linux-esx-5.10.93-4.ph4.x86_64.rpm | size : 12M , sha256 : 
 6470586a4e0dfa3d5f7d87f0b9d621ccf7055fb166989dbe88167901ba5eeea4 , build time : Thu, 10 Feb 2022 04:30:19 UTC
@@ -157,3 +148,12 @@ db6072b5b0772d7cb3238adb9c81168dece47a977c7d5c088c4e235c04923fe7 , build time : 
   
 linux-tools-5.10.93-4.ph4.x86_64.rpm | size : 1.7M , sha256 : 
 058001d623a015ca209db27b2c25278207d6e28f2c00173d625c04aa2ac0a37e , build time : Thu, 10 Feb 2022 02:52:46 UTC
+  
+linux-rt-5.10.93-4.ph4.x86_64.rpm | size : 28M , sha256 : 
+81b9ff0da4540ded452baaa857857d0c7949a267042ee8fe275cf5d1e0fcee9a , build time : Thu, 10 Feb 2022 04:31:15 UTC
+  
+linux-rt-devel-5.10.93-4.ph4.x86_64.rpm | size : 12M , sha256 : 
+5b7aaf54effbf497c29c18804857077be5ba0c98d689c326957e12195be49800 , build time : Thu, 10 Feb 2022 02:52:51 UTC
+  
+linux-rt-docs-5.10.93-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 
+2997fa00d2455074b999e398dcb4101f0e01bf9afb5a5878e88eca3ba807ff0b , build time : Thu, 10 Feb 2022 02:52:51 UTC

@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0262
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Moderate']
   
 Issue date      : 2022-10-12
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Moderate
   
 nodejs - ['[CVE-2022-32213](https://nvd.nist.gov/vuln/detail/CVE-2022-32213)']
 

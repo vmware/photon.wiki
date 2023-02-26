@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0170
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2022-04-07
   
@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['protobuf', 'vim'] packages of Photon OS have been released.
+Updates of ['vim', 'protobuf'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 vim - ['[CVE-2022-1154](https://nvd.nist.gov/vuln/detail/CVE-2022-1154)']
 
-### Important
+### Moderate
   
 protobuf - ['[CVE-2021-22570](https://nvd.nist.gov/vuln/detail/CVE-2021-22570)']
 
@@ -34,6 +34,12 @@ protobuf - ['[CVE-2021-22570](https://nvd.nist.gov/vuln/detail/CVE-2021-22570)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+vim-8.2.4646-1.ph4.x86_64.rpm | size : 1.6M , sha256 : a37eb13b6c2a5dae156a9fefe0b50663c3c78f69ab35bbf7c9c89cf8841b2853 
+, build time : Thu, 07 Apr 2022 02:53:18 UTC
+  
+vim-extra-8.2.4646-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 
+176183b71077e1c8dfb77bfb2a626901477e9ef34882f3bad97f6eae59ab3116 , build time : Thu, 07 Apr 2022 02:53:18 UTC
   
 protobuf-3.19.4-1.ph4.x86_64.rpm | size : 2.0M , sha256 : 
 f7cf99ae2a47697e446ba76638d9f2ec5dc06f217b4c903f3448b5e491bab2f2 , build time : Thu, 07 Apr 2022 02:53:24 UTC
@@ -58,9 +64,3 @@ protobuf-python3-3.19.4-1.ph4.x86_64.rpm | size : 216K , sha256 :
   
 protobuf-static-3.19.4-1.ph4.x86_64.rpm | size : 2.1M , sha256 : 
 eca824f059de7b2824a166f4ec6333edbb685f187d6d32a1228aeb4c14b1bb59 , build time : Thu, 07 Apr 2022 02:53:24 UTC
-  
-vim-8.2.4646-1.ph4.x86_64.rpm | size : 1.6M , sha256 : a37eb13b6c2a5dae156a9fefe0b50663c3c78f69ab35bbf7c9c89cf8841b2853 
-, build time : Thu, 07 Apr 2022 02:53:18 UTC
-  
-vim-extra-8.2.4646-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 
-176183b71077e1c8dfb77bfb2a626901477e9ef34882f3bad97f6eae59ab3116 , build time : Thu, 07 Apr 2022 02:53:18 UTC

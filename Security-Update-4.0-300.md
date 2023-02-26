@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0300
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Important']
   
 Issue date      : 2022-12-16
   
@@ -21,11 +21,9 @@ Affected Release: 4.0
 Updates of ['sqlite', 'pkg-config'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 sqlite - ['[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)']
-
-### Important
   
 pkg-config - ['[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)']
 

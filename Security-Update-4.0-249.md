@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0249
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2022-09-21
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['expat'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 expat - ['[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)']
 
