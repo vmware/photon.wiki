@@ -23,8 +23,8 @@ Updates of ['grub2'] packages of Photon OS have been released.
 
 ### Important
   
-grub2 - ['[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)', 
-'[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)']
+grub2 - ['[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)', 
+'[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)']
 
 ## Solution
   

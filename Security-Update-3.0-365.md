@@ -30,8 +30,8 @@ wireshark - ['[CVE-2022-0582](https://nvd.nist.gov/vuln/detail/CVE-2022-0582)']
 
 ### Important
   
-wireshark - ['[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)', 
-'[CVE-2022-0586](https://nvd.nist.gov/vuln/detail/CVE-2022-0586)', 
+wireshark - ['[CVE-2022-0586](https://nvd.nist.gov/vuln/detail/CVE-2022-0586)', 
+'[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)', 
 '[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)']
 
 ### Moderate

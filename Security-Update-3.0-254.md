@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libjpeg-turbo', 'linux-rt', 'zookeeper', 'linux-secure', 'linux', 'nss', 'linux-esx', 'linux-aws'] packages
+Updates of ['linux-rt', 'linux-esx', 'linux-aws', 'libjpeg-turbo', 'zookeeper', 'nss', 'linux-secure', 'linux'] packages
  of Photon OS have been released.
 ## Affected Packages
 
@@ -28,25 +28,25 @@ nss - ['[CVE-2020-12403](https://nvd.nist.gov/vuln/detail/CVE-2020-12403)']
 
 ### Important
   
+linux-rt - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', 
+'[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+  
+linux-esx - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', 
+'[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+  
+linux-aws - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', 
+'[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+  
 libjpeg-turbo - ['[CVE-2020-17541](https://nvd.nist.gov/vuln/detail/CVE-2020-17541)']
   
-linux-rt - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', 
-'[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
+linux-secure - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', 
+'[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
   
-linux-secure - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', 
-'[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
-  
-linux - ['[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', 
-'[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', 
-'[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)', 
+linux - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', 
 '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', 
-'[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)']
-  
-linux-esx - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', 
-'[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
-  
-linux-aws - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', 
-'[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
+'[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)', 
+'[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', 
+'[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)']
 
 ### Moderate
   
@@ -56,7 +56,7 @@ zookeeper - ['[CVE-2021-21409](https://nvd.nist.gov/vuln/detail/CVE-2021-21409)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-esx', 'linux-aws'] after updating, a reboot is required 
+Note: For packages ['linux-rt', 'linux-esx', 'linux-aws', 'linux-secure', 'linux'] after updating, a reboot is required 
 for taking effect.
 ## Updated Packages Information
   
