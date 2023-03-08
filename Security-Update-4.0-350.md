@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['haproxy', 'containerd'] packages of Photon OS have been released.
+Updates of ['containerd', 'haproxy'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -39,12 +39,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-haproxy-2.6.0-2.ph4.x86_64.rpm | size : 1.1M , sha256 : d4f118232e02323441848e395264022e579c38b0236ffb79dab4138f28543638
- , build time : Tue, 07 Mar 2023 18:36:14 UTC
-  
-haproxy-doc-2.6.0-2.ph4.x86_64.rpm | size : 380K , sha256 : 
-9524958d0190e0cacc4ee2f5af71afcfef9546896cc93ea566b829f235d2d763 , build time : Tue, 07 Mar 2023 18:36:14 UTC
-  
 containerd-1.6.8-4.ph4.x86_64.rpm | size : 23M , sha256 : 
 8df6d5c7e2c8a2943fd7948cbc245918f9271bc3661600d68b300e66d126c9f8 , build time : Tue, 07 Mar 2023 18:36:22 UTC
   
@@ -53,3 +47,9 @@ c33e9263297cc6769cf7c0a203a6175d6c4a2828306409692126ca10090740a2 , build time : 
   
 containerd-extras-1.6.8-4.ph4.x86_64.rpm | size : 12M , sha256 : 
 2e1667df0ece896cbd6834fff65738fef8bf472d61dffc4fd5a5562d9a61a9d0 , build time : Tue, 07 Mar 2023 18:36:22 UTC
+  
+haproxy-2.6.0-2.ph4.x86_64.rpm | size : 1.1M , sha256 : d4f118232e02323441848e395264022e579c38b0236ffb79dab4138f28543638
+ , build time : Tue, 07 Mar 2023 18:36:14 UTC
+  
+haproxy-doc-2.6.0-2.ph4.x86_64.rpm | size : 380K , sha256 : 
+9524958d0190e0cacc4ee2f5af71afcfef9546896cc93ea566b829f235d2d763 , build time : Tue, 07 Mar 2023 18:36:14 UTC

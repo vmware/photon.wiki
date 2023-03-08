@@ -33,9 +33,9 @@ vim - ['[CVE-2021-4173](https://nvd.nist.gov/vuln/detail/CVE-2021-4173)',
 ### Moderate
   
 vim - ['[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', 
-'[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)', 
+'[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)', 
 '[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)', 
-'[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)']
+'[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)']
 
 ### Low
   

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['ansible', 'glibc'] packages of Photon OS have been released.
+Updates of ['glibc', 'ansible'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,9 +35,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-ansible-2.9.22-1.ph4.noarch.rpm | size : 15M , sha256 : f417bc36be5f833b3669c0cc7e8513927529d81988f350760ca656b26597f6c4
- , build time : Fri, 04 Jun 2021 02:57:25 UTC
   
 glibc-2.32-6.ph4.x86_64.rpm | size : 2.7M , sha256 : f8f17971d7d010c86c9c3b3b91e9df4fe53f87128ca8cffe8f37c31c22f75a34 , 
 build time : Fri, 04 Jun 2021 02:56:10 UTC
@@ -59,3 +56,6 @@ glibc-nscd-2.32-6.ph4.x86_64.rpm | size : 76K , sha256 :
   
 glibc-tools-2.32-6.ph4.x86_64.rpm | size : 328K , sha256 : 
 a9975a85f675d8719f8c1789d859ceef8d5e42d5837989a7313ed246f846d8de , build time : Fri, 04 Jun 2021 02:56:10 UTC
+  
+ansible-2.9.22-1.ph4.noarch.rpm | size : 15M , sha256 : f417bc36be5f833b3669c0cc7e8513927529d81988f350760ca656b26597f6c4
+ , build time : Fri, 04 Jun 2021 02:57:25 UTC

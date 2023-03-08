@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3', 'cups', 'containerd', 'u-boot'] packages of Photon OS have been released.
+Updates of ['python3', 'containerd', 'u-boot', 'cups'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,10 +29,10 @@ u-boot - ['[CVE-2022-2347](https://nvd.nist.gov/vuln/detail/CVE-2022-2347)']
 
 ### Moderate
   
+containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+  
 cups - ['[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)', 
 '[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
-  
-containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
 
 ## Solution
   
@@ -76,12 +76,6 @@ a6ee222e14e59ea2b4e340c2a2539b51211588b0490b102319b17b3b06aa5467 , build time : 
 python3-xml-3.10.0-10.ph4.x86_64.rpm | size : 96K , sha256 : 
 470a11b3a2e42a21b6e069eb83c61317f90ee17cce0758d6aa11c7c5f56a3afc , build time : Tue, 07 Feb 2023 18:17:02 UTC
   
-cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , 
-build time : Tue, 07 Feb 2023 18:36:50 UTC
-  
-cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 
-0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
-  
 containerd-1.6.8-3.ph4.x86_64.rpm | size : 23M , sha256 : 
 547d85db78dfe251b22c899238ba46fb26d6071203da23159d1e2efe3674c741 , build time : Tue, 07 Feb 2023 18:37:32 UTC
   
@@ -102,3 +96,9 @@ u-boot-rpi4-2020.07-7.ph4.aarch64.rpm | size : 232K , sha256 :
   
 u-boot-utils-2020.07-7.ph4.aarch64.rpm | size : 28K , sha256 : 
 ec2481a45dacd45c58c5762fb5048d1ea4ff947ea6334604f7ab03ece9c31914 , build time : Tue, 07 Feb 2023 18:19:18 UTC
+  
+cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , 
+build time : Tue, 07 Feb 2023 18:36:50 UTC
+  
+cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 
+0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
