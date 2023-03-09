@@ -39,19 +39,19 @@ openjdk8 - ['[CVE-2020-2816](https://nvd.nist.gov/vuln/detail/CVE-2020-2816)',
   
 ansible - ['[CVE-2020-1733](https://nvd.nist.gov/vuln/detail/CVE-2020-1733)']
   
-openjdk8 - ['[CVE-2020-2800](https://nvd.nist.gov/vuln/detail/CVE-2020-2800)', 
-'[CVE-2020-2781](https://nvd.nist.gov/vuln/detail/CVE-2020-2781)', 
+openjdk8 - ['[CVE-2020-2830](https://nvd.nist.gov/vuln/detail/CVE-2020-2830)', 
+'[CVE-2020-2800](https://nvd.nist.gov/vuln/detail/CVE-2020-2800)', 
 '[CVE-2020-2767](https://nvd.nist.gov/vuln/detail/CVE-2020-2767)', 
-'[CVE-2020-2830](https://nvd.nist.gov/vuln/detail/CVE-2020-2830)']
+'[CVE-2020-2781](https://nvd.nist.gov/vuln/detail/CVE-2020-2781)']
 
 ### Low
   
-openjdk8 - ['[CVE-2020-2754](https://nvd.nist.gov/vuln/detail/CVE-2020-2754)', 
+openjdk8 - ['[CVE-2020-2757](https://nvd.nist.gov/vuln/detail/CVE-2020-2757)', 
 '[CVE-2020-2755](https://nvd.nist.gov/vuln/detail/CVE-2020-2755)', 
+'[CVE-2020-2754](https://nvd.nist.gov/vuln/detail/CVE-2020-2754)', 
+'[CVE-2020-2756](https://nvd.nist.gov/vuln/detail/CVE-2020-2756)', 
 '[CVE-2020-2773](https://nvd.nist.gov/vuln/detail/CVE-2020-2773)', 
-'[CVE-2020-2757](https://nvd.nist.gov/vuln/detail/CVE-2020-2757)', 
-'[CVE-2020-2778](https://nvd.nist.gov/vuln/detail/CVE-2020-2778)', 
-'[CVE-2020-2756](https://nvd.nist.gov/vuln/detail/CVE-2020-2756)']
+'[CVE-2020-2778](https://nvd.nist.gov/vuln/detail/CVE-2020-2778)']
 
 ## Solution
   

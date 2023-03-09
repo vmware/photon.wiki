@@ -23,9 +23,9 @@ Updates of ['nxtgn-openssl'] packages of Photon OS have been released.
 
 ### Important
   
-nxtgn-openssl - ['[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)', 
-'[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', 
-'[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)']
+nxtgn-openssl - ['[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', 
+'[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)', 
+'[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)']
 
 ### Moderate
   

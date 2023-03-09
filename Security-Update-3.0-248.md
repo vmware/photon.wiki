@@ -29,8 +29,8 @@ polkit - ['[CVE-2021-3560](https://nvd.nist.gov/vuln/detail/CVE-2021-3560)']
 
 ### Moderate
   
-go - ['[CVE-2021-3114](https://nvd.nist.gov/vuln/detail/CVE-2021-3114)', 
-'[CVE-2020-24553](https://nvd.nist.gov/vuln/detail/CVE-2020-24553)', 
+go - ['[CVE-2020-24553](https://nvd.nist.gov/vuln/detail/CVE-2020-24553)', 
+'[CVE-2021-3114](https://nvd.nist.gov/vuln/detail/CVE-2021-3114)', 
 '[CVE-2020-29510](https://nvd.nist.gov/vuln/detail/CVE-2020-29510)']
 
 ## Solution

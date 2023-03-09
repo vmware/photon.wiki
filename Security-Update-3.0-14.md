@@ -18,32 +18,32 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['mercurial', 'openssh', 'kibana', 'libpng', 'sqlite', 'openjdk8', 'elasticsearch'] packages of Photon OS 
+Updates of ['kibana', 'openssh', 'mercurial', 'libpng', 'sqlite', 'openjdk8', 'elasticsearch'] packages of Photon OS 
 have been released.
 ## Affected Packages
 
 ### Critical
   
-mercurial - ['[CVE-2018-17983](https://nvd.nist.gov/vuln/detail/CVE-2018-17983)']
-  
 kibana - ['[CVE-2019-7610](https://nvd.nist.gov/vuln/detail/CVE-2019-7610)']
+  
+mercurial - ['[CVE-2018-17983](https://nvd.nist.gov/vuln/detail/CVE-2018-17983)']
 
 ### Important
   
 sqlite - ['[CVE-2019-9937](https://nvd.nist.gov/vuln/detail/CVE-2019-9937)']
   
-openjdk8 - ['[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)', 
-'[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)', 
+openjdk8 - ['[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)', 
+'[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)', 
 '[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)']
   
 elasticsearch - ['[CVE-2019-7611](https://nvd.nist.gov/vuln/detail/CVE-2019-7611)']
 
 ### Moderate
   
-openssh - ['[CVE-2019-6111](https://nvd.nist.gov/vuln/detail/CVE-2019-6111)', 
-'[CVE-2019-6109](https://nvd.nist.gov/vuln/detail/CVE-2019-6109)']
-  
 kibana - ['[CVE-2019-7608](https://nvd.nist.gov/vuln/detail/CVE-2019-7608)']
+  
+openssh - ['[CVE-2019-6109](https://nvd.nist.gov/vuln/detail/CVE-2019-6109)', 
+'[CVE-2019-6111](https://nvd.nist.gov/vuln/detail/CVE-2019-6111)']
   
 libpng - ['[CVE-2019-7317](https://nvd.nist.gov/vuln/detail/CVE-2019-7317)']
   
@@ -55,11 +55,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : 
-fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
-  
-mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 
-6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
+kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f ,
+ build time : Sat, 11 May 2019 00:34:24 UTC
   
 openssh-7.8p1-3.ph3.x86_64.rpm | size : 12K , sha256 : aa2a1e8e44c997bc1c47b8175438d1948841c8aafd909452fb83d4c8081fae93 
 , build time : Fri, 10 May 2019 23:22:59 UTC
@@ -73,8 +70,11 @@ openssh-debuginfo-7.8p1-3.ph3.x86_64.rpm | size : 4.4M , sha256 :
 openssh-server-7.8p1-3.ph3.x86_64.rpm | size : 432K , sha256 : 
 03c3d40f718afb9dbc4ac6005e0ab62eac9c6a4029997ea124f2950f4ed1f6e9 , build time : Fri, 10 May 2019 23:22:59 UTC
   
-kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f ,
- build time : Sat, 11 May 2019 00:34:24 UTC
+mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : 
+fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
+  
+mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 
+6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
   
 libpng-1.6.35-2.ph3.x86_64.rpm | size : 140K , sha256 : 6cf614d75bf680937557c7979b65ee437b7a859a43dfe16abe2b822344ea9dcf
  , build time : Fri, 10 May 2019 23:18:16 UTC
