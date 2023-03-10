@@ -23,8 +23,8 @@ Updates of ['patch'] packages of Photon OS have been released.
 
 ### Important
   
-patch - ['[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)', 
-'[CVE-2019-13638](https://nvd.nist.gov/vuln/detail/CVE-2019-13638)']
+patch - ['[CVE-2019-13638](https://nvd.nist.gov/vuln/detail/CVE-2019-13638)', 
+'[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)']
 
 ### Moderate
   

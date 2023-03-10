@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['glibc', 'cpio'] packages of Photon OS have been released.
+Updates of ['cpio', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-glibc - ['[CVE-2021-38604](https://nvd.nist.gov/vuln/detail/CVE-2021-38604)']
-  
 cpio - ['[CVE-2021-38185](https://nvd.nist.gov/vuln/detail/CVE-2021-38185)']
+  
+glibc - ['[CVE-2021-38604](https://nvd.nist.gov/vuln/detail/CVE-2021-38604)']
 
 ## Solution
   
@@ -33,6 +33,12 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+cpio-2.13-3.ph3.x86_64.rpm | size : 168K , sha256 : d87d455effa079fd101b98934165570679a4581692b0ebbadbc3cab5e7d2c8f5 , 
+build time : Fri, 03 Sep 2021 16:24:42 UTC
+  
+cpio-lang-2.13-3.ph3.x86_64.rpm | size : 240K , sha256 : 
+aec8963aeddbad551bfdfe86139c820569c8bd9f03cda05c052a3b2a5f9ec169 , build time : Fri, 03 Sep 2021 16:24:42 UTC
   
 glibc-2.28-16.ph3.x86_64.rpm | size : 3.9M , sha256 : 5a48ec99c1b6f84b29195c8eff0348a29ed1c93775003b579b92889804e6cf13 ,
  build time : Fri, 03 Sep 2021 16:22:56 UTC
@@ -54,9 +60,3 @@ glibc-nscd-2.28-16.ph3.x86_64.rpm | size : 80K , sha256 :
   
 glibc-tools-2.28-16.ph3.x86_64.rpm | size : 356K , sha256 : 
 00f3164edc1b0333f027f36049edb57b722fd66ea28240e4e21c2a76e01750d5 , build time : Fri, 03 Sep 2021 16:22:56 UTC
-  
-cpio-2.13-3.ph3.x86_64.rpm | size : 168K , sha256 : d87d455effa079fd101b98934165570679a4581692b0ebbadbc3cab5e7d2c8f5 , 
-build time : Fri, 03 Sep 2021 16:24:42 UTC
-  
-cpio-lang-2.13-3.ph3.x86_64.rpm | size : 240K , sha256 : 
-aec8963aeddbad551bfdfe86139c820569c8bd9f03cda05c052a3b2a5f9ec169 , build time : Fri, 03 Sep 2021 16:24:42 UTC

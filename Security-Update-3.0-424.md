@@ -23,8 +23,8 @@ Updates of ['libvirt'] packages of Photon OS have been released.
 
 ### Moderate
   
-libvirt - ['[CVE-2021-3667](https://nvd.nist.gov/vuln/detail/CVE-2021-3667)', 
-'[CVE-2021-3631](https://nvd.nist.gov/vuln/detail/CVE-2021-3631)']
+libvirt - ['[CVE-2021-3631](https://nvd.nist.gov/vuln/detail/CVE-2021-3631)', 
+'[CVE-2021-3667](https://nvd.nist.gov/vuln/detail/CVE-2021-3667)']
 
 ## Solution
   
