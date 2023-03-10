@@ -23,8 +23,8 @@ Updates of ['trousers'] packages of Photon OS have been released.
 
 ### Important
   
-trousers - ['[CVE-2020-24331](https://nvd.nist.gov/vuln/detail/CVE-2020-24331)', 
-'[CVE-2020-24330](https://nvd.nist.gov/vuln/detail/CVE-2020-24330)']
+trousers - ['[CVE-2020-24330](https://nvd.nist.gov/vuln/detail/CVE-2020-24330)', 
+'[CVE-2020-24331](https://nvd.nist.gov/vuln/detail/CVE-2020-24331)']
 
 ### Moderate
   

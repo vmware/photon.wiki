@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['systemd', 'kibana', 'sqlite'] packages of Photon OS have been released.
+Updates of ['kibana', 'systemd', 'sqlite'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -38,6 +38,9 @@ Update the affected packages (tdnf update package)
 Note: For packages ['systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+kibana-6.4.3-2.ph3.x86_64.rpm | size : 61M , sha256 : d3c21d6749e2490e0d1828ed879ce71b6b87aa1a8337182975ac867779c280d3 ,
+ build time : Thu, 25 Apr 2019 07:47:09 UTC
+  
 systemd-239-11.ph3.x86_64.rpm | size : 6.4M , sha256 : ed8887636a53d7a4640446ec9d7f8b0a19cda68df685258d18190a46ab2dfd5c 
 , build time : Thu, 25 Apr 2019 06:43:41 UTC
   
@@ -49,9 +52,6 @@ systemd-devel-239-11.ph3.x86_64.rpm | size : 296K , sha256 :
   
 systemd-lang-239-11.ph3.x86_64.rpm | size : 96K , sha256 : 
 0a7faf628e9241fe51e6bcf1771cee362fce201ff32f306ff833639d18277bd7 , build time : Thu, 25 Apr 2019 06:43:41 UTC
-  
-kibana-6.4.3-2.ph3.x86_64.rpm | size : 61M , sha256 : d3c21d6749e2490e0d1828ed879ce71b6b87aa1a8337182975ac867779c280d3 ,
- build time : Thu, 25 Apr 2019 07:47:09 UTC
   
 sqlite-3.27.2-1.ph3.x86_64.rpm | size : 708K , sha256 : b3b82a6fe083fd965b31a8fff9d11be9b8efc8727197a9f633102cd38fe273ae
  , build time : Thu, 25 Apr 2019 06:42:39 UTC

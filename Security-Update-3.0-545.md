@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['haproxy', 'containerd', 'nodejs'] packages of Photon OS have been released.
+Updates of ['containerd', 'nodejs', 'haproxy'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -44,12 +44,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-haproxy-2.2.6-5.ph3.x86_64.rpm | size : 1.1M , sha256 : a13e9bb7eb3971ad2e2b95da7b638bb34b027994dea708bbea806f5e3655a44d
- , build time : Tue, 07 Mar 2023 08:14:25 UTC
-  
-haproxy-doc-2.2.6-5.ph3.x86_64.rpm | size : 436K , sha256 : 
-288ea515c6a001f0c5d0dc6ab8f7db9f506bf683966651e0d7967ab59c33f87f , build time : Tue, 07 Mar 2023 08:14:25 UTC
-  
 containerd-1.6.8-3.ph3.x86_64.rpm | size : 28M , sha256 : 
 ceb11e811e6594f505f5705715ca57728782f884f8957ba9c2213110e21ca7e4 , build time : Tue, 07 Mar 2023 08:15:24 UTC
   
@@ -64,3 +58,9 @@ nodejs-16.19.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 3a996b9466d9d4f10170de10
   
 nodejs-devel-16.19.1-1.ph3.x86_64.rpm | size : 648K , sha256 : 
 b762d33bb1d9fb92c6e0846737823ef90876ef72c70f5552bfb9c00ce0b9c2a0 , build time : Tue, 07 Mar 2023 08:30:08 UTC
+  
+haproxy-2.2.6-5.ph3.x86_64.rpm | size : 1.1M , sha256 : a13e9bb7eb3971ad2e2b95da7b638bb34b027994dea708bbea806f5e3655a44d
+ , build time : Tue, 07 Mar 2023 08:14:25 UTC
+  
+haproxy-doc-2.2.6-5.ph3.x86_64.rpm | size : 436K , sha256 : 
+288ea515c6a001f0c5d0dc6ab8f7db9f506bf683966651e0d7967ab59c33f87f , build time : Tue, 07 Mar 2023 08:14:25 UTC
