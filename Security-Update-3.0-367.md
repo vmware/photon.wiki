@@ -18,24 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['mariadb', 'vim', 'containerd', 'python3'] packages of Photon OS have been released.
+Updates of ['mariadb', 'vim', 'python3', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 vim - ['[CVE-2022-0368](https://nvd.nist.gov/vuln/detail/CVE-2022-0368)']
   
-containerd - ['[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)']
-  
 python3 - ['[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)']
+  
+containerd - ['[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)']
 
 ### Moderate
   
-mariadb - ['[CVE-2021-46663](https://nvd.nist.gov/vuln/detail/CVE-2021-46663)', 
-'[CVE-2021-46668](https://nvd.nist.gov/vuln/detail/CVE-2021-46668)', 
+mariadb - ['[CVE-2021-46668](https://nvd.nist.gov/vuln/detail/CVE-2021-46668)', 
 '[CVE-2021-46661](https://nvd.nist.gov/vuln/detail/CVE-2021-46661)', 
+'[CVE-2021-46664](https://nvd.nist.gov/vuln/detail/CVE-2021-46664)', 
 '[CVE-2021-46665](https://nvd.nist.gov/vuln/detail/CVE-2021-46665)', 
-'[CVE-2021-46664](https://nvd.nist.gov/vuln/detail/CVE-2021-46664)']
+'[CVE-2021-46663](https://nvd.nist.gov/vuln/detail/CVE-2021-46663)']
 
 ## Solution
   
@@ -64,15 +64,6 @@ vim-8.2.3408-20.ph3.x86_64.rpm | size : 1.7M , sha256 : 537d9584d27d029510fc0276
 vim-extra-8.2.3408-20.ph3.x86_64.rpm | size : 11M , sha256 : 
 cb4a83ac714723d44bcfa8a73219f8f285f75babdf15d2085e8af51a3ef6bef5 , build time : Sun, 06 Mar 2022 13:39:10 UTC
   
-containerd-1.4.12-1.ph3.x86_64.rpm | size : 23M , sha256 : 
-a0c15d8c6bfb934762a6d3296ab532a3ce616207b9c9e6420bec72e001b20bf3 , build time : Sun, 06 Mar 2022 13:43:13 UTC
-  
-containerd-doc-1.4.12-1.ph3.x86_64.rpm | size : 20K , sha256 : 
-fee7355e1e5236b1d49b49d5cb488bb3718959ec8c1c2ded25a75f956d3e8ec7 , build time : Sun, 06 Mar 2022 13:43:13 UTC
-  
-containerd-extras-1.4.12-1.ph3.x86_64.rpm | size : 12M , sha256 : 
-89bacd66e419033aa672f464e50115800d8236fae316a3a5064fdf2e48c83b66 , build time : Sun, 06 Mar 2022 13:43:13 UTC
-  
 python3-3.7.5-17.ph3.x86_64.rpm | size : 1.2M , sha256 : 
 17e272f44b9eaf62dba20250c6b55c94ab98502be6327a4a52b3d181961854ca , build time : Sun, 06 Mar 2022 13:41:29 UTC
   
@@ -96,3 +87,12 @@ python3-tools-3.7.5-17.ph3.x86_64.rpm | size : 16K , sha256 :
   
 python3-xml-3.7.5-17.ph3.x86_64.rpm | size : 100K , sha256 : 
 60c96b0972b44d13342294831afaf0ff7d82b8f340bd02be26fe91eef85f4cda , build time : Sun, 06 Mar 2022 13:41:29 UTC
+  
+containerd-1.4.12-1.ph3.x86_64.rpm | size : 23M , sha256 : 
+a0c15d8c6bfb934762a6d3296ab532a3ce616207b9c9e6420bec72e001b20bf3 , build time : Sun, 06 Mar 2022 13:43:13 UTC
+  
+containerd-doc-1.4.12-1.ph3.x86_64.rpm | size : 20K , sha256 : 
+fee7355e1e5236b1d49b49d5cb488bb3718959ec8c1c2ded25a75f956d3e8ec7 , build time : Sun, 06 Mar 2022 13:43:13 UTC
+  
+containerd-extras-1.4.12-1.ph3.x86_64.rpm | size : 12M , sha256 : 
+89bacd66e419033aa672f464e50115800d8236fae316a3a5064fdf2e48c83b66 , build time : Sun, 06 Mar 2022 13:43:13 UTC

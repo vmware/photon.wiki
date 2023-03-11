@@ -18,21 +18,21 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['systemd', 'linux-aws', 'linux-rt', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been 
+Updates of ['linux-esx', 'linux-secure', 'systemd', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been 
 released.
 ## Affected Packages
 
 ### Important
+  
+linux-esx - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
+  
+linux-secure - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
 linux-aws - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
 linux-rt - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
 linux - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
-  
-linux-secure - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
-  
-linux-esx - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
 
 ### Moderate
   
@@ -42,9 +42,27 @@ systemd - ['[CVE-2021-33910](https://nvd.nist.gov/vuln/detail/CVE-2021-33910)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['systemd', 'linux-aws', 'linux-rt', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot 
+Note: For packages ['linux-esx', 'linux-secure', 'systemd', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot 
 is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : 
+5602a6358a11c81149b6d6cddb996a26c2b261426fa49eeb0cf32271ae1a3a4b , build time : Wed, 21 Jul 2021 04:37:17 UTC
+  
+linux-esx-devel-5.10.46-2.ph4.x86_64.rpm | size : 11M , sha256 : 
+e22225aed4220078ddd6550c14f81e29cb15152955fc70917ccb8a86b1528e11 , build time : Wed, 21 Jul 2021 02:51:57 UTC
+  
+linux-esx-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 
+44ccea89960e4d3f5ae19a862e7875784f3d6e4b3cc4bd906f77663d8fbdc908 , build time : Wed, 21 Jul 2021 02:51:57 UTC
+  
+linux-secure-5.10.46-2.ph4.x86_64.rpm | size : 26M , sha256 : 
+daa64ad2f4ff1d24cd9586a4983c4ef49ad793b2b8fd9e9cd7a79dff9617c37e , build time : Wed, 21 Jul 2021 04:36:43 UTC
+  
+linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : 
+e8b14de309fd56400d6d4e0d5819de8394223c05c249281e1acca67a4b166348 , build time : Wed, 21 Jul 2021 02:51:57 UTC
+  
+linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 
+ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
   
 systemd-247.6-2.ph4.x86_64.rpm | size : 11M , sha256 : b7df9ebd1840324e5bfc6bf7ebee6f7119ff1f34d273a0930bb777ce31051f96 
 , build time : Wed, 21 Jul 2021 02:51:58 UTC
@@ -174,21 +192,3 @@ ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : 
   
 linux-tools-5.10.46-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 
 736be196d823ca5286b481d7b26617d1dee99a54f305349a356455919a904717 , build time : Wed, 21 Jul 2021 03:01:29 UTC
-  
-linux-secure-5.10.46-2.ph4.x86_64.rpm | size : 26M , sha256 : 
-daa64ad2f4ff1d24cd9586a4983c4ef49ad793b2b8fd9e9cd7a79dff9617c37e , build time : Wed, 21 Jul 2021 04:36:43 UTC
-  
-linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : 
-e8b14de309fd56400d6d4e0d5819de8394223c05c249281e1acca67a4b166348 , build time : Wed, 21 Jul 2021 02:51:57 UTC
-  
-linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 
-ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
-  
-linux-esx-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : 
-5602a6358a11c81149b6d6cddb996a26c2b261426fa49eeb0cf32271ae1a3a4b , build time : Wed, 21 Jul 2021 04:37:17 UTC
-  
-linux-esx-devel-5.10.46-2.ph4.x86_64.rpm | size : 11M , sha256 : 
-e22225aed4220078ddd6550c14f81e29cb15152955fc70917ccb8a86b1528e11 , build time : Wed, 21 Jul 2021 02:51:57 UTC
-  
-linux-esx-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 
-44ccea89960e4d3f5ae19a862e7875784f3d6e4b3cc4bd906f77663d8fbdc908 , build time : Wed, 21 Jul 2021 02:51:57 UTC

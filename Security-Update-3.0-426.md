@@ -27,9 +27,9 @@ nodejs - ['[CVE-2022-32212](https://nvd.nist.gov/vuln/detail/CVE-2022-32212)']
 
 ### Moderate
   
-nodejs - ['[CVE-2022-32215](https://nvd.nist.gov/vuln/detail/CVE-2022-32215)', 
-'[CVE-2022-32214](https://nvd.nist.gov/vuln/detail/CVE-2022-32214)', 
-'[CVE-2022-32213](https://nvd.nist.gov/vuln/detail/CVE-2022-32213)']
+nodejs - ['[CVE-2022-32213](https://nvd.nist.gov/vuln/detail/CVE-2022-32213)', 
+'[CVE-2022-32215](https://nvd.nist.gov/vuln/detail/CVE-2022-32215)', 
+'[CVE-2022-32214](https://nvd.nist.gov/vuln/detail/CVE-2022-32214)']
 
 ## Solution
   

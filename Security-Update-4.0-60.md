@@ -29,8 +29,8 @@ zeromq - ['[CVE-2020-36400](https://nvd.nist.gov/vuln/detail/CVE-2020-36400)']
   
 python3-urllib3 - ['[CVE-2021-33503](https://nvd.nist.gov/vuln/detail/CVE-2021-33503)']
   
-rubygem-bundler - ['[CVE-2020-36327](https://nvd.nist.gov/vuln/detail/CVE-2020-36327)', 
-'[CVE-2019-3881](https://nvd.nist.gov/vuln/detail/CVE-2019-3881)']
+rubygem-bundler - ['[CVE-2019-3881](https://nvd.nist.gov/vuln/detail/CVE-2019-3881)', 
+'[CVE-2020-36327](https://nvd.nist.gov/vuln/detail/CVE-2020-36327)']
 
 ## Solution
   

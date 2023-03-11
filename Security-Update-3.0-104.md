@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libjpeg-turbo', 'libvirt', 'perl'] packages of Photon OS have been released.
+Updates of ['perl', 'libjpeg-turbo', 'libvirt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libjpeg-turbo - ['[CVE-2020-13790](https://nvd.nist.gov/vuln/detail/CVE-2020-13790)']
-  
-perl - ['[CVE-2020-10543](https://nvd.nist.gov/vuln/detail/CVE-2020-10543)', 
-'[CVE-2020-10878](https://nvd.nist.gov/vuln/detail/CVE-2020-10878)', 
+perl - ['[CVE-2020-10878](https://nvd.nist.gov/vuln/detail/CVE-2020-10878)', 
+'[CVE-2020-10543](https://nvd.nist.gov/vuln/detail/CVE-2020-10543)', 
 '[CVE-2020-12723](https://nvd.nist.gov/vuln/detail/CVE-2020-12723)']
+  
+libjpeg-turbo - ['[CVE-2020-13790](https://nvd.nist.gov/vuln/detail/CVE-2020-13790)']
 
 ### Moderate
   
@@ -38,6 +38,9 @@ libvirt - ['[CVE-2020-10703](https://nvd.nist.gov/vuln/detail/CVE-2020-10703)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+perl-5.28.0-7.ph3.x86_64.rpm | size : 20M , sha256 : c557a14e66f18e9aedf12d1aeb5dc475e299fecd14b8063a83ad25c9819d6d4d , 
+build time : Fri, 19 Jun 2020 02:23:33 UTC
   
 libjpeg-turbo-2.0.0-5.ph3.x86_64.rpm | size : 628K , sha256 : 
 2528daaf7805a3887b84587c42911bc6e3d91fa41b4b2fa7d342dc5de4b1014a , build time : Fri, 19 Jun 2020 02:25:09 UTC
@@ -53,6 +56,3 @@ libvirt-devel-4.7.0-6.ph3.x86_64.rpm | size : 216K , sha256 :
   
 libvirt-docs-4.7.0-6.ph3.x86_64.rpm | size : 6.8M , sha256 : 
 8e08742c0387863a2fa58c1dbcce561d91d238aa61b61072fc0cb9d8e6cb357a , build time : Fri, 19 Jun 2020 02:31:24 UTC
-  
-perl-5.28.0-7.ph3.x86_64.rpm | size : 20M , sha256 : c557a14e66f18e9aedf12d1aeb5dc475e299fecd14b8063a83ad25c9819d6d4d , 
-build time : Fri, 19 Jun 2020 02:23:33 UTC

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openvswitch', 'sudo'] packages of Photon OS have been released.
+Updates of ['sudo', 'openvswitch'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -36,6 +36,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+sudo-1.9.5-3.ph4.x86_64.rpm | size : 1.2M , sha256 : 0020b72a2df5832121c119762fbb188f1cbdd0d58c39daf0db2c546318662095 , 
+build time : Wed, 18 Jan 2023 16:02:04 UTC
+  
 openvswitch-2.14.0-12.ph4.x86_64.rpm | size : 1.7M , sha256 : 
 565a722368e289f03eba1b89d64cfde5ca5f29ce43910ba8f9adbf2bd8400bc2 , build time : Wed, 18 Jan 2023 16:02:04 UTC
   
@@ -47,6 +50,3 @@ openvswitch-devel-static-2.14.0-12.ph4.x86_64.rpm | size : 1.4M , sha256 :
   
 openvswitch-doc-2.14.0-12.ph4.x86_64.rpm | size : 292K , sha256 : 
 643f05a21958c2ea4c897abc23d3d8917595f2a07a244ff26a7819a10a2be841 , build time : Wed, 18 Jan 2023 16:02:04 UTC
-  
-sudo-1.9.5-3.ph4.x86_64.rpm | size : 1.2M , sha256 : 0020b72a2df5832121c119762fbb188f1cbdd0d58c39daf0db2c546318662095 , 
-build time : Wed, 18 Jan 2023 16:02:04 UTC
