@@ -23,9 +23,9 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 
 ### Important
   
-bindutils - ['[CVE-2022-2795](https://nvd.nist.gov/vuln/detail/CVE-2022-2795)', 
+bindutils - ['[CVE-2022-38177](https://nvd.nist.gov/vuln/detail/CVE-2022-38177)', 
+'[CVE-2022-2795](https://nvd.nist.gov/vuln/detail/CVE-2022-2795)', 
 '[CVE-2022-3080](https://nvd.nist.gov/vuln/detail/CVE-2022-3080)', 
-'[CVE-2022-38177](https://nvd.nist.gov/vuln/detail/CVE-2022-38177)', 
 '[CVE-2022-38178](https://nvd.nist.gov/vuln/detail/CVE-2022-38178)']
 
 ## Solution

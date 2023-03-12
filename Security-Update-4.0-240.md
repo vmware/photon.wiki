@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['curl', 'python3', 'gnutls'] packages of Photon OS have been released.
+Updates of ['gnutls', 'curl', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -38,6 +38,12 @@ curl - ['[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+gnutls-3.7.1-4.ph4.x86_64.rpm | size : 1.4M , sha256 : d4f8b8aa37144a5d48c90222536a2263e0b64d3bf641f5ee4c397cf4c24b4831 
+, build time : Sun, 04 Sep 2022 18:51:03 UTC
+  
+gnutls-devel-3.7.1-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 
+0bef579d392f9d3dead80151915fe8ec4d7223e4cabde6538c5636172c456fba , build time : Sun, 04 Sep 2022 18:51:03 UTC
   
 curl-7.83.1-3.ph4.x86_64.rpm | size : 148K , sha256 : 3e4b6350e6e4ed910588c3135157a6ff366951793b467c1dfeed087ede7f56d6 ,
  build time : Sun, 04 Sep 2022 18:51:03 UTC
@@ -80,9 +86,3 @@ python3-tools-3.10.0-7.ph4.x86_64.rpm | size : 148K , sha256 :
   
 python3-xml-3.10.0-7.ph4.x86_64.rpm | size : 96K , sha256 : 
 29427008a50334b3532704197dd2c3ced2f39a08655f9acc5c9d0a40ddd4e79d , build time : Sun, 04 Sep 2022 18:51:01 UTC
-  
-gnutls-3.7.1-4.ph4.x86_64.rpm | size : 1.4M , sha256 : d4f8b8aa37144a5d48c90222536a2263e0b64d3bf641f5ee4c397cf4c24b4831 
-, build time : Sun, 04 Sep 2022 18:51:03 UTC
-  
-gnutls-devel-3.7.1-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 
-0bef579d392f9d3dead80151915fe8ec4d7223e4cabde6538c5636172c456fba , build time : Sun, 04 Sep 2022 18:51:03 UTC

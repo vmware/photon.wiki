@@ -25,13 +25,13 @@ Updates of ['libgcrypt', 'httpd'] packages of Photon OS have been released.
   
 libgcrypt - ['[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)']
   
-httpd - ['[CVE-2020-35452](https://nvd.nist.gov/vuln/detail/CVE-2020-35452)', 
-'[CVE-2020-13950](https://nvd.nist.gov/vuln/detail/CVE-2020-13950)']
+httpd - ['[CVE-2020-13950](https://nvd.nist.gov/vuln/detail/CVE-2020-13950)', 
+'[CVE-2020-35452](https://nvd.nist.gov/vuln/detail/CVE-2020-35452)']
 
 ### Moderate
   
-httpd - ['[CVE-2021-30641](https://nvd.nist.gov/vuln/detail/CVE-2021-30641)', 
-'[CVE-2019-17567](https://nvd.nist.gov/vuln/detail/CVE-2019-17567)']
+httpd - ['[CVE-2019-17567](https://nvd.nist.gov/vuln/detail/CVE-2019-17567)', 
+'[CVE-2021-30641](https://nvd.nist.gov/vuln/detail/CVE-2021-30641)']
 
 ## Solution
   
