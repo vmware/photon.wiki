@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openssl', 'nxtgn-openssl'] packages of Photon OS have been released.
+Updates of ['nxtgn-openssl', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,27 +27,15 @@ nxtgn-openssl - ['[CVE-2021-3711](https://nvd.nist.gov/vuln/detail/CVE-2021-3711
 
 ### Important
   
-openssl - ['[CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712)']
-  
 nxtgn-openssl - ['[CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712)']
+  
+openssl - ['[CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-openssl-1.0.2za-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 
-b98bbf793cbf54d064577baab1fbf9696cef57a85909355ae242d14e691b2ec0 , build time : Fri, 27 Aug 2021 02:22:23 UTC
-  
-openssl-c_rehash-1.0.2za-1.ph3.x86_64.rpm | size : 16K , sha256 : 
-385849c9d8680a6a840e604680933b64e96714ea7a63fe471af39257974a519c , build time : Fri, 27 Aug 2021 02:22:23 UTC
-  
-openssl-devel-1.0.2za-1.ph3.x86_64.rpm | size : 3.2M , sha256 : 
-63da883aabc21262df41d923fc34592cd45ee4d608006f26f089bfb66571ea37 , build time : Fri, 27 Aug 2021 02:22:23 UTC
-  
-openssl-perl-1.0.2za-1.ph3.x86_64.rpm | size : 16K , sha256 : 
-60a82d6af13879839199b7cda3daf569cdcb2ab2a223359af9ddf7ed6c693796 , build time : Fri, 27 Aug 2021 02:22:23 UTC
   
 nxtgn-openssl-1.1.1l-1.ph3.x86_64.rpm | size : 1.9M , sha256 : 
 6d067c286b538ab7903a77912874548a54a766ecb50effb02e3a9b71e8c1d054 , build time : Fri, 27 Aug 2021 02:40:03 UTC
@@ -60,3 +48,15 @@ nxtgn-openssl-devel-1.1.1l-1.ph3.x86_64.rpm | size : 2.1M , sha256 :
   
 nxtgn-openssl-perl-1.1.1l-1.ph3.x86_64.rpm | size : 16K , sha256 : 
 266d37a9d3748e4d4a784566ee1d6bab18469339b0da5ffb0ecdaf9b2d2eb2a4 , build time : Fri, 27 Aug 2021 02:40:03 UTC
+  
+openssl-1.0.2za-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 
+b98bbf793cbf54d064577baab1fbf9696cef57a85909355ae242d14e691b2ec0 , build time : Fri, 27 Aug 2021 02:22:23 UTC
+  
+openssl-c_rehash-1.0.2za-1.ph3.x86_64.rpm | size : 16K , sha256 : 
+385849c9d8680a6a840e604680933b64e96714ea7a63fe471af39257974a519c , build time : Fri, 27 Aug 2021 02:22:23 UTC
+  
+openssl-devel-1.0.2za-1.ph3.x86_64.rpm | size : 3.2M , sha256 : 
+63da883aabc21262df41d923fc34592cd45ee4d608006f26f089bfb66571ea37 , build time : Fri, 27 Aug 2021 02:22:23 UTC
+  
+openssl-perl-1.0.2za-1.ph3.x86_64.rpm | size : 16K , sha256 : 
+60a82d6af13879839199b7cda3daf569cdcb2ab2a223359af9ddf7ed6c693796 , build time : Fri, 27 Aug 2021 02:22:23 UTC

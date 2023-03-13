@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openssl', 'curl', 'libvirt'] packages of Photon OS have been released.
+Updates of ['openssl', 'libvirt', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -28,9 +28,9 @@ curl - ['[CVE-2019-5481](https://nvd.nist.gov/vuln/detail/CVE-2019-5481)',
 
 ### Important
   
-libvirt - ['[CVE-2019-10167](https://nvd.nist.gov/vuln/detail/CVE-2019-10167)', 
-'[CVE-2019-10168](https://nvd.nist.gov/vuln/detail/CVE-2019-10168)', 
-'[CVE-2019-10166](https://nvd.nist.gov/vuln/detail/CVE-2019-10166)']
+libvirt - ['[CVE-2019-10166](https://nvd.nist.gov/vuln/detail/CVE-2019-10166)', 
+'[CVE-2019-10167](https://nvd.nist.gov/vuln/detail/CVE-2019-10167)', 
+'[CVE-2019-10168](https://nvd.nist.gov/vuln/detail/CVE-2019-10168)']
 
 ### Moderate
   
@@ -61,18 +61,6 @@ f1ded0028071e9c77fb7ea4208d9259c7037afd3f0d39b4dcc15d9e44dd91af5 , build time : 
 openssl-perl-1.0.2t-1.ph3.x86_64.rpm | size : 16K , sha256 : 
 e4e886e31769a8fca445579ac3cde4916337878de49536cbff03248adcbaf66e , build time : Thu, 03 Oct 2019 23:37:54 UTC
   
-curl-7.61.1-5.ph3.x86_64.rpm | size : 180K , sha256 : bed9cad730dea1809334ff5252f92879817fb7e9609c301f7f53cf7e563087d3 ,
- build time : Thu, 03 Oct 2019 23:39:23 UTC
-  
-curl-debuginfo-7.61.1-5.ph3.x86_64.rpm | size : 40K , sha256 : 
-4e5ac0669cfeaf50bcaccc1ae4e59e02d639c26baf3b7890760d72958b583e27 , build time : Thu, 03 Oct 2019 23:39:23 UTC
-  
-curl-devel-7.61.1-5.ph3.x86_64.rpm | size : 688K , sha256 : 
-82d5128a8f1eb3adefd8411b3cfef6b05d00ea79902046022c3f90e80affdb8e , build time : Thu, 03 Oct 2019 23:39:23 UTC
-  
-curl-libs-7.61.1-5.ph3.x86_64.rpm | size : 252K , sha256 : 
-0bd9a76835497584f69de90985f245d8a113829ada655cdba7ebd955da834688 , build time : Thu, 03 Oct 2019 23:39:23 UTC
-  
 libvirt-4.7.0-4.ph3.x86_64.rpm | size : 4.8M , sha256 : c8132743919bac0f2dca92a03ecf1d222ac929d375207e5e647750ad1cfd6fa3
  , build time : Thu, 03 Oct 2019 23:41:29 UTC
   
@@ -84,3 +72,15 @@ b7b3437aaf6b879187e4d40ce15988b30bc83a71908e2b7f331a9fcc5c8aa89d , build time : 
   
 libvirt-docs-4.7.0-4.ph3.x86_64.rpm | size : 6.8M , sha256 : 
 8fa3084607dbcb5186a66ea7bb1e0b83603ec184e6cd813a5eb0649032208477 , build time : Thu, 03 Oct 2019 23:41:29 UTC
+  
+curl-7.61.1-5.ph3.x86_64.rpm | size : 180K , sha256 : bed9cad730dea1809334ff5252f92879817fb7e9609c301f7f53cf7e563087d3 ,
+ build time : Thu, 03 Oct 2019 23:39:23 UTC
+  
+curl-debuginfo-7.61.1-5.ph3.x86_64.rpm | size : 40K , sha256 : 
+4e5ac0669cfeaf50bcaccc1ae4e59e02d639c26baf3b7890760d72958b583e27 , build time : Thu, 03 Oct 2019 23:39:23 UTC
+  
+curl-devel-7.61.1-5.ph3.x86_64.rpm | size : 688K , sha256 : 
+82d5128a8f1eb3adefd8411b3cfef6b05d00ea79902046022c3f90e80affdb8e , build time : Thu, 03 Oct 2019 23:39:23 UTC
+  
+curl-libs-7.61.1-5.ph3.x86_64.rpm | size : 252K , sha256 : 
+0bd9a76835497584f69de90985f245d8a113829ada655cdba7ebd955da834688 , build time : Thu, 03 Oct 2019 23:39:23 UTC

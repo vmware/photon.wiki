@@ -18,26 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libgd', 'openvswitch'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'libgd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-libgd - ['[CVE-2021-38115](https://nvd.nist.gov/vuln/detail/CVE-2021-38115)']
-  
 openvswitch - ['[CVE-2021-36980](https://nvd.nist.gov/vuln/detail/CVE-2021-36980)']
+  
+libgd - ['[CVE-2021-38115](https://nvd.nist.gov/vuln/detail/CVE-2021-38115)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-libgd-2.2.5-8.ph3.x86_64.rpm | size : 164K , sha256 : 07a24f09f80ba51fb9310230d5043a3563eb87b941a71c8fa379a31a88eb00a0 ,
- build time : Tue, 31 Aug 2021 02:18:53 UTC
-  
-libgd-devel-2.2.5-8.ph3.x86_64.rpm | size : 40K , sha256 : 
-897df5bdcfd29dd59471557d4e035178f1e899716e41daab563937804840cc24 , build time : Tue, 31 Aug 2021 02:18:53 UTC
   
 openvswitch-2.12.0-5.ph3.x86_64.rpm | size : 4.1M , sha256 : 
 58724b5345c937e3c1bcfbb348ebbe141ec9f8e3036882dd7757282a283e5875 , build time : Tue, 31 Aug 2021 02:19:52 UTC
@@ -50,3 +44,9 @@ openvswitch-devel-static-2.12.0-5.ph3.x86_64.rpm | size : 2.0M , sha256 :
   
 openvswitch-doc-2.12.0-5.ph3.x86_64.rpm | size : 304K , sha256 : 
 1aa10ea9bd8c2a66b5c949ddf016281afc772e886a7926f05bcf8cee8ec28b68 , build time : Tue, 31 Aug 2021 02:19:52 UTC
+  
+libgd-2.2.5-8.ph3.x86_64.rpm | size : 164K , sha256 : 07a24f09f80ba51fb9310230d5043a3563eb87b941a71c8fa379a31a88eb00a0 ,
+ build time : Tue, 31 Aug 2021 02:18:53 UTC
+  
+libgd-devel-2.2.5-8.ph3.x86_64.rpm | size : 40K , sha256 : 
+897df5bdcfd29dd59471557d4e035178f1e899716e41daab563937804840cc24 , build time : Tue, 31 Aug 2021 02:18:53 UTC

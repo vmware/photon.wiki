@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['gnupg', 'gnutls', 'file', 'PyYAML', 'postgresql'] packages of Photon OS have been released.
+Updates of ['gnupg', 'gnutls', 'file', 'postgresql', 'PyYAML'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -36,8 +36,8 @@ file - ['[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)',
 
 ### Moderate
   
-file - ['[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)', 
-'[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)']
+file - ['[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)', 
+'[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)']
   
 postgresql - ['[CVE-2020-1720](https://nvd.nist.gov/vuln/detail/CVE-2020-1720)']
 
@@ -74,12 +74,6 @@ c81d1ef4313eea13844b01e6a3010ba669488cd33724b98df771848d930c6a74 , build time : 
 file-libs-5.38-1.ph3.x86_64.rpm | size : 368K , sha256 : 
 8d5cc52016813b89921795e7460ae2ea1c295a13401acea8a5788b55ebb43756 , build time : Tue, 14 Apr 2020 09:02:14 UTC
   
-PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 ,
- build time : Tue, 14 Apr 2020 09:04:35 UTC
-  
-PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 
-2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC
-  
 postgresql-10.10-4.ph3.x86_64.rpm | size : 5.5M , sha256 : 
 0058c0731ad1053f072645ff4a38912216e7cd949320d74a6e66e652981feaa6 , build time : Tue, 14 Apr 2020 09:13:55 UTC
   
@@ -91,3 +85,9 @@ postgresql-devel-10.10-4.ph3.x86_64.rpm | size : 1.5M , sha256 :
   
 postgresql-libs-10.10-4.ph3.x86_64.rpm | size : 1.2M , sha256 : 
 eb4cf73b1424c0ad43677c35b0404ac5cc06368c9de1b88b0d610c854dd296d8 , build time : Tue, 14 Apr 2020 09:13:55 UTC
+  
+PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 ,
+ build time : Tue, 14 Apr 2020 09:04:35 UTC
+  
+PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 
+2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC

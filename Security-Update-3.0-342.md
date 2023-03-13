@@ -23,8 +23,8 @@ Updates of ['krb5'] packages of Photon OS have been released.
 
 ### Important
   
-krb5 - ['[CVE-2020-28196](https://nvd.nist.gov/vuln/detail/CVE-2020-28196)', 
-'[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)']
+krb5 - ['[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)', 
+'[CVE-2020-28196](https://nvd.nist.gov/vuln/detail/CVE-2020-28196)']
 
 ### Moderate
   

@@ -29,8 +29,8 @@ vim - ['[CVE-2022-0393](https://nvd.nist.gov/vuln/detail/CVE-2022-0393)',
 
 ### Moderate
   
-vim - ['[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)', 
-'[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)']
+vim - ['[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)', 
+'[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)']
 
 ### Low
   
