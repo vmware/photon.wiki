@@ -23,8 +23,8 @@ Updates of ['libxml2', 'emacs'] packages of Photon OS have been released.
 
 ### Important
   
-libxml2 - ['[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)', 
-'[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)']
+libxml2 - ['[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)', 
+'[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)']
   
 emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)']
 

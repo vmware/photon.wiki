@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['cpio', 'e2fsprogs'] packages of Photon OS have been released.
+Updates of ['e2fsprogs', 'cpio'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,15 +35,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-cpio-2.12-5.ph3.x86_64.rpm | size : 156K , sha256 : 72a5b531a4321cf281e40a7fdf2f68d572cfc50dc7714ad9f9f5a0c3579797ce , 
-build time : Thu, 30 Jan 2020 21:36:43 UTC
-  
-cpio-debuginfo-2.12-5.ph3.x86_64.rpm | size : 516K , sha256 : 
-05dbdd4dc1484bfac97d5623b71552449b784561fb0a73905796d80959fe2ccd , build time : Thu, 30 Jan 2020 21:36:43 UTC
-  
-cpio-lang-2.12-5.ph3.x86_64.rpm | size : 184K , sha256 : 
-cb8debb24a48c487c121b38c516515521dd37c3461d7257f7b41dc5b7ec85308 , build time : Thu, 30 Jan 2020 21:36:43 UTC
-  
 e2fsprogs-1.45.5-1.ph3.x86_64.rpm | size : 780K , sha256 : 
 431cce8a894b9aa5a2bcafc6b23b032f7accb0862445b010842121e0eb04a08a , build time : Thu, 30 Jan 2020 21:39:25 UTC
   
@@ -58,3 +49,12 @@ e75caf6f460cf366905419f9926b65a4f0e8be37cf2f136b5ac9ab9322689830 , build time : 
   
 e2fsprogs-libs-1.45.5-1.ph3.x86_64.rpm | size : 32K , sha256 : 
 982e1822690e56059169a699035123673e4002e1aff42ebf99e36a343ad9abfc , build time : Thu, 30 Jan 2020 21:39:25 UTC
+  
+cpio-2.12-5.ph3.x86_64.rpm | size : 156K , sha256 : 72a5b531a4321cf281e40a7fdf2f68d572cfc50dc7714ad9f9f5a0c3579797ce , 
+build time : Thu, 30 Jan 2020 21:36:43 UTC
+  
+cpio-debuginfo-2.12-5.ph3.x86_64.rpm | size : 516K , sha256 : 
+05dbdd4dc1484bfac97d5623b71552449b784561fb0a73905796d80959fe2ccd , build time : Thu, 30 Jan 2020 21:36:43 UTC
+  
+cpio-lang-2.12-5.ph3.x86_64.rpm | size : 184K , sha256 : 
+cb8debb24a48c487c121b38c516515521dd37c3461d7257f7b41dc5b7ec85308 , build time : Thu, 30 Jan 2020 21:36:43 UTC

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['redis', 'openssl', 'curl'] packages of Photon OS have been released.
+Updates of ['openssl', 'curl', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -42,9 +42,6 @@ curl - ['[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)',
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-redis-7.0.0-2.ph4.x86_64.rpm | size : 1.5M , sha256 : 4b2c9a5eff29e47947250830363a7128641e486d91b20cef74ca6864627e3bb8 ,
- build time : Wed, 06 Jul 2022 03:04:53 UTC
   
 openssl-3.0.3-3.ph4.x86_64.rpm | size : 2.3M , sha256 : 7b81a7de9472a2e4c68a4cac71fc266fd8a4efd79496ef9d10508f2b94f84afd
  , build time : Wed, 06 Jul 2022 02:58:58 UTC
@@ -72,3 +69,6 @@ curl-devel-7.83.1-2.ph4.x86_64.rpm | size : 784K , sha256 :
   
 curl-libs-7.83.1-2.ph4.x86_64.rpm | size : 284K , sha256 : 
 b4d515e855e8734b6d4621f646ba73e14bb498400472a421fba9be1802db6c52 , build time : Wed, 06 Jul 2022 03:03:07 UTC
+  
+redis-7.0.0-2.ph4.x86_64.rpm | size : 1.5M , sha256 : 4b2c9a5eff29e47947250830363a7128641e486d91b20cef74ca6864627e3bb8 ,
+ build time : Wed, 06 Jul 2022 03:04:53 UTC

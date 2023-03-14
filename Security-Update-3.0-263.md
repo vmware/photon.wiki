@@ -25,8 +25,8 @@ Updates of ['tpm2-tools', 'bluez'] packages of Photon OS have been released.
   
 tpm2-tools - ['[CVE-2021-3565](https://nvd.nist.gov/vuln/detail/CVE-2021-3565)']
   
-bluez - ['[CVE-2020-12352](https://nvd.nist.gov/vuln/detail/CVE-2020-12352)', 
-'[CVE-2021-0129](https://nvd.nist.gov/vuln/detail/CVE-2021-0129)']
+bluez - ['[CVE-2021-0129](https://nvd.nist.gov/vuln/detail/CVE-2021-0129)', 
+'[CVE-2020-12352](https://nvd.nist.gov/vuln/detail/CVE-2020-12352)']
 
 ## Solution
   

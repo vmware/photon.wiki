@@ -23,8 +23,8 @@ Updates of ['ImageMagick'] packages of Photon OS have been released.
 
 ### Moderate
   
-ImageMagick - ['[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)', 
-'[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)']
+ImageMagick - ['[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)', 
+'[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)']
 
 ## Solution
   
