@@ -18,68 +18,68 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
-'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', 
-'[CVE-2021-42008](https://nvd.nist.gov/vuln/detail/CVE-2021-42008)', 
-'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)']
-  
-linux-secure - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
-'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', 
-'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)']
+linux-esx - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
+'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)', 
+'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
   
 linux-rt - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
-'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', 
-'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)']
+'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)', 
+'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
   
 linux-aws - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
-'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', 
-'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)']
+'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)', 
+'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
   
-linux-esx - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
-'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', 
-'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)']
+linux - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
+'[CVE-2021-42008](https://nvd.nist.gov/vuln/detail/CVE-2021-42008)', 
+'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)', 
+'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
+  
+linux-secure - ['[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', 
+'[CVE-2021-22543](https://nvd.nist.gov/vuln/detail/CVE-2021-22543)', 
+'[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
 
 ### Moderate
   
-linux - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
-'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
-'[CVE-2021-0920](https://nvd.nist.gov/vuln/detail/CVE-2021-0920)', 
-'[CVE-2021-3732](https://nvd.nist.gov/vuln/detail/CVE-2021-3732)', 
+linux-esx - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
 '[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', 
 '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', 
-'[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', 
-'[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)']
-  
-linux-secure - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
 '[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
-'[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', 
-'[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', 
 '[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', 
 '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)']
   
 linux-rt - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
-'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
 '[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', 
 '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', 
+'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
 '[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', 
 '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)']
   
 linux-aws - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
-'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
 '[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', 
 '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', 
+'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
 '[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', 
 '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)']
   
-linux-esx - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
-'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
+linux - ['[CVE-2021-3732](https://nvd.nist.gov/vuln/detail/CVE-2021-3732)', 
+'[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
 '[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', 
 '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', 
+'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
+'[CVE-2021-0920](https://nvd.nist.gov/vuln/detail/CVE-2021-0920)', 
+'[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', 
+'[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)']
+  
+linux-secure - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', 
+'[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', 
+'[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', 
+'[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)', 
 '[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', 
 '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)']
 
@@ -87,6 +87,6 @@ linux-esx - ['[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)',
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'linux-esx'] after updating, a reboot is required 
+Note: For packages ['linux-esx', 'linux-rt', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required 
 for taking effect.
 ## Updated Packages Information

@@ -23,8 +23,8 @@ Updates of ['nss', 'wireshark', 'u-boot'] packages of Photon OS have been releas
 
 ### Critical
   
-u-boot - ['[CVE-2022-34835](https://nvd.nist.gov/vuln/detail/CVE-2022-34835)', 
-'[CVE-2022-30767](https://nvd.nist.gov/vuln/detail/CVE-2022-30767)']
+u-boot - ['[CVE-2022-30767](https://nvd.nist.gov/vuln/detail/CVE-2022-30767)', 
+'[CVE-2022-34835](https://nvd.nist.gov/vuln/detail/CVE-2022-34835)']
 
 ### Important
   

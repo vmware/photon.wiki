@@ -25,9 +25,9 @@ Updates of ['haproxy', 'dbus'] packages of Photon OS have been released.
   
 haproxy - ['[CVE-2021-39241](https://nvd.nist.gov/vuln/detail/CVE-2021-39241)']
   
-dbus - ['[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)', 
-'[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)', 
-'[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)']
+dbus - ['[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)', 
+'[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)', 
+'[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)']
 
 ## Solution
   

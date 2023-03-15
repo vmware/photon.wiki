@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['glib', 'go', 'sqlite'] packages of Photon OS have been released.
+Updates of ['go', 'glib', 'sqlite'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,6 +37,12 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+go-1.9.7-2.ph3.x86_64.rpm | size : 66M , sha256 : 015f806c112dfbf9132c38d64d76c65d2fa99f550f3b497793b677835aeb5243 , 
+build time : Wed, 12 Jun 2019 03:47:53 UTC
+  
+go-debuginfo-1.9.7-2.ph3.x86_64.rpm | size : 11M , sha256 : 
+69f088749e79efe0cf26e84c1d81f925543541dc826994c2ce7e1c2750f2ab64 , build time : Wed, 12 Jun 2019 03:47:53 UTC
+  
 glib-2.58.0-3.ph3.x86_64.rpm | size : 1.3M , sha256 : 57ec49969f0649cdc221ddde75b19628983d098ec7552a1a3de0cbc6e17f093f ,
  build time : Wed, 12 Jun 2019 03:45:44 UTC
   
@@ -48,12 +54,6 @@ b27e9ef252967e47f5c370ee14e0e303b02ab414e0c7f9c1f325b51c9a2237e6 , build time : 
   
 glib-schemas-2.58.0-3.ph3.x86_64.rpm | size : 40K , sha256 : 
 81b59ba8a9eab153e980f5dd449409947d2403ecee932b5bae32208765d4ed2e , build time : Wed, 12 Jun 2019 03:45:44 UTC
-  
-go-1.9.7-2.ph3.x86_64.rpm | size : 66M , sha256 : 015f806c112dfbf9132c38d64d76c65d2fa99f550f3b497793b677835aeb5243 , 
-build time : Wed, 12 Jun 2019 03:47:53 UTC
-  
-go-debuginfo-1.9.7-2.ph3.x86_64.rpm | size : 11M , sha256 : 
-69f088749e79efe0cf26e84c1d81f925543541dc826994c2ce7e1c2750f2ab64 , build time : Wed, 12 Jun 2019 03:47:53 UTC
   
 sqlite-3.27.2-3.ph3.x86_64.rpm | size : 708K , sha256 : e238e501ad7a50088cae9faf5b417d01ab8e247cbeea40bd706106eedc36a06a
  , build time : Wed, 12 Jun 2019 03:43:35 UTC

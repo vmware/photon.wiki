@@ -23,8 +23,8 @@ Updates of ['git', 'mariadb'] packages of Photon OS have been released.
 
 ### Critical
   
-git - ['[CVE-2022-41903](https://nvd.nist.gov/vuln/detail/CVE-2022-41903)', 
-'[CVE-2022-23521](https://nvd.nist.gov/vuln/detail/CVE-2022-23521)']
+git - ['[CVE-2022-23521](https://nvd.nist.gov/vuln/detail/CVE-2022-23521)', 
+'[CVE-2022-41903](https://nvd.nist.gov/vuln/detail/CVE-2022-41903)']
 
 ### Moderate
   

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat', 'systemd'] packages of Photon OS have been released.
+Updates of ['systemd', 'apache-tomcat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ apache-tomcat - ['[CVE-2021-30639](https://nvd.nist.gov/vuln/detail/CVE-2021-306
 
 ### Moderate
   
-apache-tomcat - ['[CVE-2021-33037](https://nvd.nist.gov/vuln/detail/CVE-2021-33037)']
-  
 systemd - ['[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)']
+  
+apache-tomcat - ['[CVE-2021-33037](https://nvd.nist.gov/vuln/detail/CVE-2021-33037)']
 
 ## Solution
   
@@ -37,9 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-apache-tomcat-8.5.68-1.ph4.noarch.rpm | size : 7.9M , sha256 : 
-fb20075f2a305cb759198b206b9ca3bf1d195d8d61e3ad9d1498630ead626801 , build time : Wed, 21 Jul 2021 16:43:22 UTC
   
 systemd-247.7-1.ph4.x86_64.rpm | size : 7.4M , sha256 : f05d621c974b3a6b1505364c5efbaae83edf7213357af9dd573d002954e39922
  , build time : Wed, 21 Jul 2021 16:43:32 UTC
@@ -70,3 +67,6 @@ d5515c006755bb2d74876e71dfb07d4e514fd4553865bc1a67a58cd3db8bb422 , build time : 
   
 systemd-udev-247.7-1.ph4.x86_64.rpm | size : 1.3M , sha256 : 
 e359498f8b039874480e8d791b2873110da40025e828717d8a149a0bcfe3cca9 , build time : Wed, 21 Jul 2021 16:43:32 UTC
+  
+apache-tomcat-8.5.68-1.ph4.noarch.rpm | size : 7.9M , sha256 : 
+fb20075f2a305cb759198b206b9ca3bf1d195d8d61e3ad9d1498630ead626801 , build time : Wed, 21 Jul 2021 16:43:22 UTC
