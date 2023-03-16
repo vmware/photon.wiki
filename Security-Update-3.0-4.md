@@ -23,8 +23,8 @@ Updates of ['libarchive'] packages of Photon OS have been released.
 
 ### Important
   
-libarchive - ['[CVE-2018-1000878](https://nvd.nist.gov/vuln/detail/CVE-2018-1000878)', 
-'[CVE-2018-1000877](https://nvd.nist.gov/vuln/detail/CVE-2018-1000877)']
+libarchive - ['[CVE-2018-1000877](https://nvd.nist.gov/vuln/detail/CVE-2018-1000877)', 
+'[CVE-2018-1000878](https://nvd.nist.gov/vuln/detail/CVE-2018-1000878)']
 
 ## Solution
   

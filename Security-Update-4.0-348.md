@@ -27,8 +27,8 @@ emacs - ['[CVE-2022-48337](https://nvd.nist.gov/vuln/detail/CVE-2022-48337)']
 
 ### Important
   
-emacs - ['[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', 
-'[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)']
+emacs - ['[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)', 
+'[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)']
 
 ## Solution
   

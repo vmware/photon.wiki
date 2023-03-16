@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['vim', 'httpd', 'gnupg'] packages of Photon OS have been released.
+Updates of ['gnupg', 'vim', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2022-36760](https://nvd.nist.gov/vuln/detail/CVE-2022-36760)']
-  
 gnupg - ['[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)']
+  
+httpd - ['[CVE-2022-36760](https://nvd.nist.gov/vuln/detail/CVE-2022-36760)']
 
 ### Important
   
@@ -42,6 +42,9 @@ httpd - ['[CVE-2022-37436](https://nvd.nist.gov/vuln/detail/CVE-2022-37436)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+gnupg-2.2.18-4.ph3.x86_64.rpm | size : 4.1M , sha256 : a2b1f27d16b4d88a96cde12f092e9da6defd96a07ba5aa9a166ade5e8182b28d 
+, build time : Mon, 30 Jan 2023 19:59:38 UTC
   
 vim-8.2.5169-3.ph3.x86_64.rpm | size : 1.7M , sha256 : 0e6e5dc6f0519c0c5524d28504db183f732d5399f0173f5d7bcb4426aee12ae3 
 , build time : Mon, 30 Jan 2023 19:59:48 UTC
@@ -63,6 +66,3 @@ httpd-mod_jk-1.2.48-4.ph3.x86_64.rpm | size : 204K , sha256 :
   
 httpd-tools-2.4.55-1.ph3.x86_64.rpm | size : 24K , sha256 : 
 bd8de511e121357fde4c16d3600182d32cec03f7900700b60a5d2a65114d923c , build time : Mon, 30 Jan 2023 20:00:35 UTC
-  
-gnupg-2.2.18-4.ph3.x86_64.rpm | size : 4.1M , sha256 : a2b1f27d16b4d88a96cde12f092e9da6defd96a07ba5aa9a166ade5e8182b28d 
-, build time : Mon, 30 Jan 2023 19:59:38 UTC
