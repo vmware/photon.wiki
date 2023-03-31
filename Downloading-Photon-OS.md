@@ -20,7 +20,7 @@ Photon OS is available in the following pre-packaged, binary formats.
 Photon OS 5.0 RC Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha512sum. Lean more about licenses of PhotonOS files, [OSL](https://packages.vmware.com/photon/5.0/RC/OSL/open_source_license.txt)
 #### Photon OS 5.0 RC Binaries ####
 | Download | Size | sha512 checksum |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | [Full ISO x86_64](https://packages.vmware.com/photon/5.0/RC/iso/photon-5.0-4d5974638.x86_64.iso) | 4.3G | 88db7af7be86899b746e3c8e6e3e90e2b87713a0893772e8a0785a21f540150ab8eb3452fe3abc8327e2939977481924e7dc9df11fc481e1f1b37e26bd440b38 |
 | [Full ISO arm64](https://packages.vmware.com/photon/5.0/RC/iso/photon-5.0-4d5974638.aarch64.iso) | 3.8G | fb50abe4190a9d399f0babbac91a055c9f35f5f536bdffbe11640f13b5ad0b8f87aa451f7c140b28c5a01a87a5277ebc0b19575247df379727fc9604df8d0b19 |
 | [Minimal ISO x86_64](https://packages.vmware.com/photon/5.0/RC/iso/photon-minimal-5.0-4d5974638.x86_64.iso) | 537M | 02d1011ff07ffea1e7242e72dc79e15db16ea17ce46f09c1c5b1f2ead5b30e1717694a31d3d4fcb27edb5d37e382503fdc4da9a4ad76c860fa95cbde5ebd035b |
