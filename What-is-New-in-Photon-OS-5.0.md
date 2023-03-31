@@ -5,35 +5,35 @@ Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextg
 
 - **Enhancements in Network Configuration Manager:** You can now use Network Configuration Manager to perform the following tasks:
 
-        - Configure multiple routes and addresses section
-        - Configure WireGuard
-        - Configure SR-IOV
-        - Create NetDev, VLAN, VXLAN, Bridge, Bond, VETH (Virtual Ethernet), MacVLAN/MacVTap, IPvlan/IPvtap, tunnels (IPIP, SIT, GRE, VTI)
-        - Create, configure, and remove virtual network devices
-        - Generate more flexible netplan like network configuration from a YAML file
+  - Configure multiple routes and addresses section
+  - Configure WireGuard
+  - Configure SR-IOV
+  - Create NetDev, VLAN, VXLAN, Bridge, Bond, VETH (Virtual Ethernet), MacVLAN/MacVTap, IPvlan/IPvtap, tunnels (IPIP, SIT, GRE, VTI)
+  - Create, configure, and remove virtual network devices
+  - Generate more flexible netplan like network configuration from a YAML file
 
-        You can run query or configure the following parameters of network devices:
+  You can run query or configure the following parameters of network devices:
 
-        - Alias, Description, MTUBytes, WakeOnLan, WakeOnLanPassword, Port, BitsPerSecond, Duplex and Advertise
-        - Offload parameters and other features
-        - MACAddressPolicy or MACAddress
-        - NamePolicy or Name
-        - AlternativeNamesPolicy or AlternativeName
-        - Pending packets receive a buffer
-        - Queue size
-        - Flow control
-        - GSO
-        - Channels
-        - Coalesce
-        - Coalesced frames
-        - Coalesce packet rate
+    - Alias, Description, MTUBytes, WakeOnLan, WakeOnLanPassword, Port, BitsPerSecond, Duplex and Advertise
+    - Offload parameters and other features
+    - MACAddressPolicy or MACAddress
+    - NamePolicy or Name
+    - AlternativeNamesPolicy or AlternativeName
+    - Pending packets receive a buffer
+    - Queue size
+    - Flow control
+    - GSO
+    - Channels
+    - Coalesce
+    - Coalesced frames
+    - Coalesce packet rate
 
 - **PMD-Nextgen Enhancement:** The capabilities to configure the following options are added to pmd-nextgen:
-        - Configure system hostname
-        - Configure network sriov
-        - Configure Tun
-        - Configure Tap
-        - Configure TLS
+  - Configure system hostname
+  - Configure network sriov
+  - Configure Tun
+  - Configure Tap
+  - Configure TLS
 
 
 - **Network-event-broker:** Network-event-broker now supports emitting network data in JSON format.
@@ -42,15 +42,15 @@ Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextg
 
 
 - **Kernel-Version Update:** The following Kernel flavors are updated to kernel version 6.1.10 in Photon OS:
-        - Linux
-        - Linux-esx
-        - Linux-secure
-        - Linux-rt
+  - Linux
+  - Linux-esx
+  - Linux-secure
+  - Linux-rt
 
 
 - **Support for New Filesystems:** Support is added for the following filesystems in Photon OS:
-        - XFS: With the support of the XFS filesystem, you can implement an environment that requires high performance, and scalability for data-intensive tasks.
-        - BTRFS: You can use the BTRFS filesystem for high performance, better reliability, and efficient data storage capabilities.
+  - XFS: With the support of the XFS filesystem, you can implement an environment that requires high performance, and scalability for data-intensive tasks.
+  - BTRFS: You can use the BTRFS filesystem for high performance, better reliability, and efficient data storage capabilities.
 
 
 
@@ -60,8 +60,8 @@ Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextg
 
 
 - **Enhanced Container Runtime Security:** To improve the runtime security of the containers, the following enhancements are added to Photon OS:
-        - Support for SELinux policy: You can now enable and configure the SELinux policy to manage access to files, directories, and other system resources. This drastically reduces the risk of a security breach.
-        - Support for rootless containers: Photon OS supports rootless containers. An unprivileged user can now create and manage containers. Since unprivileged users do not have root privileges on the host machine, it prevents any security threat to the host machine.
+  - Support for SELinux policy: You can now enable and configure the SELinux policy to manage access to files, directories, and other system resources. This drastically reduces the risk of a security breach.
+  - Support for rootless containers: Photon OS supports rootless containers. An unprivileged user can now create and manage containers. Since unprivileged users do not have root privileges on the host machine, it prevents any security threat to the host machine.
 
 
 
@@ -72,26 +72,26 @@ Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextg
 
 
 - **PostgreSQL versions:** The following PostgreSQL versions are supported on Photon OS:
-        - PostgreSQL 13
-        - PostgreSQL 14
-        - PostgreSQL 15
+  - PostgreSQL 13
+  - PostgreSQL 14
+  - PostgreSQL 15
 
 - **TDNF Feature Enhancements:** The metalink functionality in tdnf is now available as a plugin. In tdnf, support is added for the following:
 
-        - history (`list`, `rollback`, `undo` and `redo`)
-        - `mark` command
-        - checking the available cache size of a download
-        - multiple base URLs
-        - `--skip-broken` option
-        - `--alldeps` option when downloading
-        - `--testonly` option
-        - `--nodeps` option for `--downloadonly`
-        - `--source` and `--builddeps` options
-        - `dnf_check_update_compat` config file option
-        - support for `tsflags=nodocs`
-        - `--repofromdir` option
-        - `--arch` option to repoquery
-        - Configuration tool: Set of commands to change tdnf's configuration files and repository files.
+  - history (`list`, `rollback`, `undo` and `redo`)
+  - `mark` command
+  - checking the available cache size of a download
+  - multiple base URLs
+  - `--skip-broken` option
+  - `--alldeps` option when downloading
+  - `--testonly` option
+  - `--nodeps` option for `--downloadonly`
+  - `--source` and `--builddeps` options
+  - `dnf_check_update_compat` config file option
+  - support for `tsflags=nodocs`
+  - `--repofromdir` option
+  - `--arch` option to repoquery
+  - Configuration tool: Set of commands to change tdnf's configuration files and repository files.
 
 - **OVA Updates**: UEFI OVA is built with hardware version 15.
 
@@ -100,8 +100,8 @@ Photon OS 5.0  provides enhancements in Network Configuration Manager, PMD-nextg
 - Support Pre-install script in photon installer
 - Command line tool is available to generate a custom initial RAM disk (initrd), custom installer ISO and custom RPM-OSTree ISO.
 - Support is added for the following features in Kickstart:
-        - `sizepercent`: specifies the size of the partition in percent of the total disk space.
-        - `repos`: Specifies the RPM repositories to install the RPMs.
+  - `sizepercent`: specifies the size of the partition in percent of the total disk space.
+  - `repos`: Specifies the RPM repositories to install the RPMs.
 - Support for A/B Partition System: Photon OS 5.0 supports seamless updates and rollback with the A/B storage partition system.
 - **Kickstart Network Configuration**: Improved flexibility for network configuration that allows multiple interfaces and facilitates better handling of the VLAN interfaces.
 
