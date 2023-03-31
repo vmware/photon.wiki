@@ -18,24 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libsolv', 'kubernetes', 'openssh', 'nginx', 'perl', 'python3'] packages of Photon OS have been released.
+Updates of ['libsolv', 'kubernetes', 'openssh', 'nginx', 'python3', 'perl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
 kubernetes - ['[CVE-2018-1002105](https://nvd.nist.gov/vuln/detail/CVE-2018-1002105)']
   
-perl - ['[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)', '[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)']
+perl - ['[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)', '[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)']
 
 ### Important
   
-nginx - ['[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)', '[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)']
+nginx - ['[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)', '[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)']
   
 python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
 
 ### Moderate
   
-libsolv - ['[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)']
+libsolv - ['[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)']
   
 openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
 
@@ -73,10 +73,6 @@ nginx-1.15.3-5.ph3.x86_64.rpm | size : 544K , sha256 : b4d32a9bf112070c8c89e607c
   
 nginx-debuginfo-1.15.3-5.ph3.x86_64.rpm | size : 4.4M , sha256 : 2725a824caaf7e2572e0cf0bc0b94d015b685aafa4bbfb2d6412bd5c1d66a268 , build time : Wed, 06 Mar 2019 14:45:35 UTC
   
-perl-5.28.0-3.ph3.x86_64.rpm | size : 20M , sha256 : d893bf6d278e4c722767c842df8e309398136119f5b94ae2ede3c457737da893 , build time : Wed, 06 Mar 2019 14:44:40 UTC
-  
-perl-debuginfo-5.28.0-3.ph3.x86_64.rpm | size : 300K , sha256 : 9df033160806d8521561f186f1423aba1b5e5558a3acd42e4a2c3b695fb853a1 , build time : Wed, 06 Mar 2019 14:44:40 UTC
-  
 python3-3.7.0-4.ph3.x86_64.rpm | size : 1.1M , sha256 : bec73a583c99c382e3f1f38ec7ae127c822f028aebfffa9cc4fd543184b32665 , build time : Wed, 06 Mar 2019 14:48:14 UTC
   
 python3-curses-3.7.0-4.ph3.x86_64.rpm | size : 52K , sha256 : a1af9d7a9fde5ab048007e32a6d14f13aa7cc9277350f8a0a7c3811ec94043d7 , build time : Wed, 06 Mar 2019 14:48:14 UTC
@@ -96,3 +92,7 @@ python3-test-3.7.0-4.ph3.x86_64.rpm | size : 3.6M , sha256 : 778a30bbd1dfeea3f15
 python3-tools-3.7.0-4.ph3.x86_64.rpm | size : 172K , sha256 : 1e95c82645998db5af20e7fca2806c2c68c13de7fcb2fec01f7033b4c360ca33 , build time : Wed, 06 Mar 2019 14:48:14 UTC
   
 python3-xml-3.7.0-4.ph3.x86_64.rpm | size : 96K , sha256 : ee3758d435c00d949fdff7297dfc78d507098e26d949ddc8bc42321d028ecc87 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+perl-5.28.0-3.ph3.x86_64.rpm | size : 20M , sha256 : d893bf6d278e4c722767c842df8e309398136119f5b94ae2ede3c457737da893 , build time : Wed, 06 Mar 2019 14:44:40 UTC
+  
+perl-debuginfo-5.28.0-3.ph3.x86_64.rpm | size : 300K , sha256 : 9df033160806d8521561f186f1423aba1b5e5558a3acd42e4a2c3b695fb853a1 , build time : Wed, 06 Mar 2019 14:44:40 UTC
