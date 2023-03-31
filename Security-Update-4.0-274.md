@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-powershell-7.2.0-4.ph4.x86_64.rpm | size : 54M , sha256 : 
-b2dc627ba1c60aa027b22222c3ee61b0005d91de283a6e9744263a2878708354 , build time : Thu, 03 Nov 2022 16:55:07 UTC
+powershell-7.2.0-4.ph4.x86_64.rpm | size : 54M , sha256 : b2dc627ba1c60aa027b22222c3ee61b0005d91de283a6e9744263a2878708354 , build time : Thu, 03 Nov 2022 16:55:07 UTC

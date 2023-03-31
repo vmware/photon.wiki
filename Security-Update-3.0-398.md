@@ -31,8 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-libxslt-1.1.32-9.ph3.x86_64.rpm | size : 180K , sha256 : 
-267de6b56dd02e9701b0f55489a18cf0f0dd769b28ffe51c1f769213f4dbe0cf , build time : Sun, 29 May 2022 02:22:07 UTC
+libxslt-1.1.32-9.ph3.x86_64.rpm | size : 180K , sha256 : 267de6b56dd02e9701b0f55489a18cf0f0dd769b28ffe51c1f769213f4dbe0cf , build time : Sun, 29 May 2022 02:22:07 UTC
   
-libxslt-devel-1.1.32-9.ph3.x86_64.rpm | size : 348K , sha256 : 
-76bc31a7f0a1971677b059a0ec3ed0f0d8bb933a227ab243f3282dfa02367397 , build time : Sun, 29 May 2022 02:22:07 UTC
+libxslt-devel-1.1.32-9.ph3.x86_64.rpm | size : 348K , sha256 : 76bc31a7f0a1971677b059a0ec3ed0f0d8bb933a227ab243f3282dfa02367397 , build time : Sun, 29 May 2022 02:22:07 UTC

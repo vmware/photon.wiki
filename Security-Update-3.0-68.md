@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-yarn-1.10.1-7.ph3.noarch.rpm | size : 4.5M , sha256 : c1113546691b4e6147b83df070cda79ef874de180304eecadc8723547fc6adbc ,
- build time : Wed, 11 Mar 2020 02:17:32 UTC
+yarn-1.10.1-7.ph3.noarch.rpm | size : 4.5M , sha256 : c1113546691b4e6147b83df070cda79ef874de180304eecadc8723547fc6adbc , build time : Wed, 11 Mar 2020 02:17:32 UTC

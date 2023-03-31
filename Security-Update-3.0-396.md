@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-openldap-2.4.57-3.ph3.x86_64.rpm | size : 888K , sha256 : 
-c99e0ea3e2cfa1cffce9045055fd303ed5bb53e0ebb790c0abf48020841477ea , build time : Sun, 22 May 2022 19:14:38 UTC
+openldap-2.4.57-3.ph3.x86_64.rpm | size : 888K , sha256 : c99e0ea3e2cfa1cffce9045055fd303ed5bb53e0ebb790c0abf48020841477ea , build time : Sun, 22 May 2022 19:14:38 UTC

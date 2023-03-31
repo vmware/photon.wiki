@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-elasticsearch-6.8.13-1.ph3.x86_64.rpm | size : 65M , sha256 : 
-d6b44e572a6e9caf2295797ebad505a59f5972c7aa3b7489e638b3e3a50bb254 , build time : Tue, 24 Nov 2020 19:57:46 UTC
+elasticsearch-6.8.13-1.ph3.x86_64.rpm | size : 65M , sha256 : d6b44e572a6e9caf2295797ebad505a59f5972c7aa3b7489e638b3e3a50bb254 , build time : Tue, 24 Nov 2020 19:57:46 UTC

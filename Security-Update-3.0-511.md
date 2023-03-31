@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-libksba-1.3.5-2.ph3.x86_64.rpm | size : 144K , sha256 : e41c826f317e9eab3acebaf81b226889d12d3e7d56122eb61968138682871cf0
- , build time : Thu, 05 Jan 2023 21:54:22 UTC
+libksba-1.3.5-2.ph3.x86_64.rpm | size : 144K , sha256 : e41c826f317e9eab3acebaf81b226889d12d3e7d56122eb61968138682871cf0 , build time : Thu, 05 Jan 2023 21:54:22 UTC

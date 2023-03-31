@@ -31,8 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-libksba-1.4.0-3.ph4.x86_64.rpm | size : 116K , sha256 : 166e5c00b2965210bc654bc64c6f5cd4a0546494f2150e203d58ee42db8323e1
- , build time : Thu, 05 Jan 2023 21:53:11 UTC
+libksba-1.4.0-3.ph4.x86_64.rpm | size : 116K , sha256 : 166e5c00b2965210bc654bc64c6f5cd4a0546494f2150e203d58ee42db8323e1 , build time : Thu, 05 Jan 2023 21:53:11 UTC
   
-libksba-devel-1.4.0-3.ph4.x86_64.rpm | size : 44K , sha256 : 
-f6f7b843cb2f41d92052c7fd4208b0a1c3edb2a6ddf45abbe4a9b35086abd11f , build time : Thu, 05 Jan 2023 21:53:11 UTC
+libksba-devel-1.4.0-3.ph4.x86_64.rpm | size : 44K , sha256 : f6f7b843cb2f41d92052c7fd4208b0a1c3edb2a6ddf45abbe4a9b35086abd11f , build time : Thu, 05 Jan 2023 21:53:11 UTC

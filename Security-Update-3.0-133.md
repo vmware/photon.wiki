@@ -31,8 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-ntp-4.2.8p14-2.ph3.x86_64.rpm | size : 3.6M , sha256 : 6051818a451d54bf917120913adb34f82e2629cafc2d35b70d8a52d7402f51b1 
-, build time : Sat, 29 Aug 2020 02:17:42 UTC
+ntp-4.2.8p14-2.ph3.x86_64.rpm | size : 3.6M , sha256 : 6051818a451d54bf917120913adb34f82e2629cafc2d35b70d8a52d7402f51b1 , build time : Sat, 29 Aug 2020 02:17:42 UTC
   
-ntp-perl-4.2.8p14-2.ph3.x86_64.rpm | size : 28K , sha256 : 
-386754d16f4808978afd44a1b7929cd84d513cea231a17d9afb467cfb68fdd41 , build time : Sat, 29 Aug 2020 02:17:42 UTC
+ntp-perl-4.2.8p14-2.ph3.x86_64.rpm | size : 28K , sha256 : 386754d16f4808978afd44a1b7929cd84d513cea231a17d9afb467cfb68fdd41 , build time : Sat, 29 Aug 2020 02:17:42 UTC

@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-tpm2-tools-4.3.2-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 
-564aca7fa8aa2c737121e98e63fc854a0710c3a51fe81cf671973cc998013a71 , build time : Thu, 08 Dec 2022 16:53:43 UTC
+tpm2-tools-4.3.2-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 564aca7fa8aa2c737121e98e63fc854a0710c3a51fe81cf671973cc998013a71 , build time : Thu, 08 Dec 2022 16:53:43 UTC

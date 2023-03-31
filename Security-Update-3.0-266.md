@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-python-urllib3-1.25.11-2.ph3.noarch.rpm | size : 216K , sha256 : 
-1675da47445d673e7b8750ca7992bb4c0b45ceb92511506710bfa8a46c2006fd , build time : Mon, 12 Jul 2021 02:16:57 UTC
+python-urllib3-1.25.11-2.ph3.noarch.rpm | size : 216K , sha256 : 1675da47445d673e7b8750ca7992bb4c0b45ceb92511506710bfa8a46c2006fd , build time : Mon, 12 Jul 2021 02:16:57 UTC

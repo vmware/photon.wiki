@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-ruby-2.7.4-1.ph4.x86_64.rpm | size : 9.3M , sha256 : 0c3d83ce261b0189fff81c31337ebb73d56270e6ab67e17ddb0f9cb9d9e6884e , 
-build time : Tue, 07 Sep 2021 02:52:12 UTC
+ruby-2.7.4-1.ph4.x86_64.rpm | size : 9.3M , sha256 : 0c3d83ce261b0189fff81c31337ebb73d56270e6ab67e17ddb0f9cb9d9e6884e , build time : Tue, 07 Sep 2021 02:52:12 UTC

@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-tmux-3.1b-2.ph4.x86_64.rpm | size : 348K , sha256 : aaca7e0fa5eec2c5673783757476219bdc32ce0d12a9790eeaf39b1aab7cae7b , 
-build time : Mon, 17 May 2021 20:24:43 UTC
+tmux-3.1b-2.ph4.x86_64.rpm | size : 348K , sha256 : aaca7e0fa5eec2c5673783757476219bdc32ce0d12a9790eeaf39b1aab7cae7b , build time : Mon, 17 May 2021 20:24:43 UTC

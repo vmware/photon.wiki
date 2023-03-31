@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-apache-ant-1.10.8-1.ph3.noarch.rpm | size : 3.4M , sha256 : 
-68f9b9599374f613abaf80530b10edcb2d373185a5846725d9f7ff7bb3035980 , build time : Mon, 01 Jun 2020 02:20:11 UTC
+apache-ant-1.10.8-1.ph3.noarch.rpm | size : 3.4M , sha256 : 68f9b9599374f613abaf80530b10edcb2d373185a5846725d9f7ff7bb3035980 , build time : Mon, 01 Jun 2020 02:20:11 UTC

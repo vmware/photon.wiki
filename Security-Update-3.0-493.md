@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-unzip-6.0-17.ph3.x86_64.rpm | size : 136K , sha256 : b729f80810c1f7d411c84ae8cf74a85b60c2497289336af0c1cfea20b2bb4354 , 
-build time : Sat, 26 Nov 2022 02:20:13 UTC
+unzip-6.0-17.ph3.x86_64.rpm | size : 136K , sha256 : b729f80810c1f7d411c84ae8cf74a85b60c2497289336af0c1cfea20b2bb4354 , build time : Sat, 26 Nov 2022 02:20:13 UTC

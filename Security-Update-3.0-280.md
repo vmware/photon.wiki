@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-falco-0.15.1-2.0419198001.ph3.x86_64.rpm | size : 2.7M , sha256 : 
-b4f2b4058a690688e9722037fa0dc930f7e439d6a3e5b7d6026c774fe6816fba , build time : Thu, 05 Aug 2021 02:29:36 UTC
+falco-0.15.1-2.0419198001.ph3.x86_64.rpm | size : 2.7M , sha256 : b4f2b4058a690688e9722037fa0dc930f7e439d6a3e5b7d6026c774fe6816fba , build time : Thu, 05 Aug 2021 02:29:36 UTC

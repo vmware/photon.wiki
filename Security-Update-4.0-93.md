@@ -31,8 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-dnsmasq-2.85-1.ph4.x86_64.rpm | size : 260K , sha256 : 1643f60310bed73a582055c481580fd2c14684e48adc000c7034a0ac85217a90 
-, build time : Thu, 02 Sep 2021 17:54:38 UTC
+dnsmasq-2.85-1.ph4.x86_64.rpm | size : 260K , sha256 : 1643f60310bed73a582055c481580fd2c14684e48adc000c7034a0ac85217a90 , build time : Thu, 02 Sep 2021 17:54:38 UTC
   
-dnsmasq-utils-2.85-1.ph4.x86_64.rpm | size : 24K , sha256 : 
-f1354454504bebf5fa4b7bf7036d1af71b0dc8634501973308fe14c3bd16c329 , build time : Thu, 02 Sep 2021 17:54:38 UTC
+dnsmasq-utils-2.85-1.ph4.x86_64.rpm | size : 24K , sha256 : f1354454504bebf5fa4b7bf7036d1af71b0dc8634501973308fe14c3bd16c329 , build time : Thu, 02 Sep 2021 17:54:38 UTC

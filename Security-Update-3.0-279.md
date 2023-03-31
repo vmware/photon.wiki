@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-consul-1.8.14-1.ph3.x86_64.rpm | size : 20M , sha256 : 07454c06eb468af61bd615f56ce4f0b7a5e486221fdc9190337fbfd0526c171c 
-, build time : Tue, 03 Aug 2021 16:41:19 UTC
+consul-1.8.14-1.ph3.x86_64.rpm | size : 20M , sha256 : 07454c06eb468af61bd615f56ce4f0b7a5e486221fdc9190337fbfd0526c171c , build time : Tue, 03 Aug 2021 16:41:19 UTC

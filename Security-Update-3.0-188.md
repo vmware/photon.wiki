@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-sudo-1.9.5-2.ph3.x86_64.rpm | size : 1.8M , sha256 : 1a8131431bb6c527abc6f0afd8061ac143660ca011bd314af93ad81373a51b95 , 
-build time : Wed, 27 Jan 2021 02:16:42 UTC
+sudo-1.9.5-2.ph3.x86_64.rpm | size : 1.8M , sha256 : 1a8131431bb6c527abc6f0afd8061ac143660ca011bd314af93ad81373a51b95 , build time : Wed, 27 Jan 2021 02:16:42 UTC

@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-erlang-23.1-2.ph3.x86_64.rpm | size : 43M , sha256 : 0a67382d28f8e0380f79f372cce628688cd7ebf1d331c6bb0744cd7a6876ba73 , 
-build time : Wed, 12 May 2021 02:44:43 UTC
+erlang-23.1-2.ph3.x86_64.rpm | size : 43M , sha256 : 0a67382d28f8e0380f79f372cce628688cd7ebf1d331c6bb0744cd7a6876ba73 , build time : Wed, 12 May 2021 02:44:43 UTC

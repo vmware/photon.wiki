@@ -31,8 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-libarchive-3.3.3-9.ph3.x86_64.rpm | size : 384K , sha256 : 
-bcc638f64194595ff9d275065c6fe10deea91cde646ad925c53fe08f30c63d14 , build time : Fri, 10 Feb 2023 21:07:56 UTC
+libarchive-3.3.3-9.ph3.x86_64.rpm | size : 384K , sha256 : bcc638f64194595ff9d275065c6fe10deea91cde646ad925c53fe08f30c63d14 , build time : Fri, 10 Feb 2023 21:07:56 UTC
   
-libarchive-devel-3.3.3-9.ph3.x86_64.rpm | size : 164K , sha256 : 
-69e787c97927e1aafb39b362ab05424015d871d3fe61b74a64ba9259e4b173de , build time : Fri, 10 Feb 2023 21:07:56 UTC
+libarchive-devel-3.3.3-9.ph3.x86_64.rpm | size : 164K , sha256 : 69e787c97927e1aafb39b362ab05424015d871d3fe61b74a64ba9259e4b173de , build time : Fri, 10 Feb 2023 21:07:56 UTC

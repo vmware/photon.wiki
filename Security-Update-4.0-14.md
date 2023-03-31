@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-wpa_supplicant-2.9-4.ph4.x86_64.rpm | size : 440K , sha256 : 
-8355d034a7b35f440651272d118423ffc3096057d9da0064ddd5808ae20ee9f6 , build time : Sat, 24 Apr 2021 02:50:56 UTC
+wpa_supplicant-2.9-4.ph4.x86_64.rpm | size : 440K , sha256 : 8355d034a7b35f440651272d118423ffc3096057d9da0064ddd5808ae20ee9f6 , build time : Sat, 24 Apr 2021 02:50:56 UTC

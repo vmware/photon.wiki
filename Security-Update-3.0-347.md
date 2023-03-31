@@ -31,8 +31,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-vim-8.2.3408-10.ph3.x86_64.rpm | size : 1.7M , sha256 : f05acac407ca9584348414e533b369185cbaee9a6d523a6e95e930b7d475fd3f
- , build time : Wed, 05 Jan 2022 02:20:09 UTC
+vim-8.2.3408-10.ph3.x86_64.rpm | size : 1.7M , sha256 : f05acac407ca9584348414e533b369185cbaee9a6d523a6e95e930b7d475fd3f , build time : Wed, 05 Jan 2022 02:20:09 UTC
   
-vim-extra-8.2.3408-10.ph3.x86_64.rpm | size : 11M , sha256 : 
-cafa4871f47e4ac8d0d5a5ad45afe1dea363fb83c85e58e8ffccbf4e80549947 , build time : Wed, 05 Jan 2022 02:20:09 UTC
+vim-extra-8.2.3408-10.ph3.x86_64.rpm | size : 11M , sha256 : cafa4871f47e4ac8d0d5a5ad45afe1dea363fb83c85e58e8ffccbf4e80549947 , build time : Wed, 05 Jan 2022 02:20:09 UTC

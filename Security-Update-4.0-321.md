@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-keepalived-2.1.5-5.ph4.x86_64.rpm | size : 396K , sha256 : 
-a96dfe60f807c63283b9b7282cee1c8ec9fd3322603d209756a0257833975f01 , build time : Tue, 24 Jan 2023 02:55:42 UTC
+keepalived-2.1.5-5.ph4.x86_64.rpm | size : 396K , sha256 : a96dfe60f807c63283b9b7282cee1c8ec9fd3322603d209756a0257833975f01 , build time : Tue, 24 Jan 2023 02:55:42 UTC

@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-gnuplot-5.4.0-2.ph4.x86_64.rpm | size : 892K , sha256 : f9ea0605c9bf3a98593dfd660d9dcf092ed09dc6e69b9aa29b28e5ac4f77d664
- , build time : Tue, 11 May 2021 02:51:11 UTC
+gnuplot-5.4.0-2.ph4.x86_64.rpm | size : 892K , sha256 : f9ea0605c9bf3a98593dfd660d9dcf092ed09dc6e69b9aa29b28e5ac4f77d664 , build time : Tue, 11 May 2021 02:51:11 UTC

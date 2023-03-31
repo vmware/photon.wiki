@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-python3-babel-2.9.1-1.ph4.noarch.rpm | size : 5.9M , sha256 : 
-03cd3a5352142a7accbda5d0c295ef15ff61e60be4c7ae6b29c0794e6a721a78 , build time : Wed, 03 Nov 2021 16:41:17 UTC
+python3-babel-2.9.1-1.ph4.noarch.rpm | size : 5.9M , sha256 : 03cd3a5352142a7accbda5d0c295ef15ff61e60be4c7ae6b29c0794e6a721a78 , build time : Wed, 03 Nov 2021 16:41:17 UTC

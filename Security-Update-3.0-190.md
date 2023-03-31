@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-PyYAML-3.13-6.ph3.x86_64.rpm | size : 208K , sha256 : c873034ec269869cf2b4763214e2dbc725b5705329b216b7fa6171f3d05ad44c ,
- build time : Mon, 01 Feb 2021 18:10:59 UTC
+PyYAML-3.13-6.ph3.x86_64.rpm | size : 208K , sha256 : c873034ec269869cf2b4763214e2dbc725b5705329b216b7fa6171f3d05ad44c , build time : Mon, 01 Feb 2021 18:10:59 UTC

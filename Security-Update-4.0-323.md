@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-gnupg-2.2.23-3.ph4.x86_64.rpm | size : 2.4M , sha256 : 346bb916ceb76c4990f59619029224c74157813c95ec615c534de1749cfc4e05 
-, build time : Mon, 30 Jan 2023 02:55:53 UTC
+gnupg-2.2.23-3.ph4.x86_64.rpm | size : 2.4M , sha256 : 346bb916ceb76c4990f59619029224c74157813c95ec615c534de1749cfc4e05 , build time : Mon, 30 Jan 2023 02:55:53 UTC

@@ -31,5 +31,4 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-redis-6.0.15-3.ph4.x86_64.rpm | size : 1.2M , sha256 : 7a3a90830bcb958952fd92aad3fc07d31d4ee8e951d18ebd2e9ed97e14f1d37a 
-, build time : Mon, 18 Oct 2021 16:30:58 UTC
+redis-6.0.15-3.ph4.x86_64.rpm | size : 1.2M , sha256 : 7a3a90830bcb958952fd92aad3fc07d31d4ee8e951d18ebd2e9ed97e14f1d37a , build time : Mon, 18 Oct 2021 16:30:58 UTC
