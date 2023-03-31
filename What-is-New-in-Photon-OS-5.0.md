@@ -151,10 +151,11 @@ The following OS packages are removed in this release.
 - scsi_generic is compiled as a module in 6.1.10 esx kernel. If needed, use `modprobe sg` command to load it.
   - Workaround:
     - Create a conf file under /etc/modules-load.d/sg.conf to load the required modules during boot.
-      `[ ~ ]# cat /etc/modules-load.d/sg.conf`
-      `sg`
+      ```
+      [ ~ ]# cat /etc/modules-load.d/sg.conf`
+      sg
+      ```
 - Currently, OSTree does not support updating the kernel using the install command as a layered package. As an alternative, update the kernel in the server repo tree as a new commit and then try using the following command in the client machine:
-
-`rpm-ostree upgrade`
+        -`rpm-ostree upgrade`
 
 - ntpd service is failing to start due to apparmor profile limitation. Workaround: Disabling ntpd profile from apparmor fixes the issue.
