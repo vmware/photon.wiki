@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python3', 'u-boot', 'libtiff', 'redis'] packages of Photon OS have been released.
+Updates of ['redis', 'python3', 'libtiff', 'u-boot'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,15 +29,17 @@ u-boot - ['[CVE-2022-2347](https://nvd.nist.gov/vuln/detail/CVE-2022-2347)']
 
 ### Moderate
   
-libtiff - ['[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)']
-  
 redis - ['[CVE-2022-35977](https://nvd.nist.gov/vuln/detail/CVE-2022-35977)', '[CVE-2023-22458](https://nvd.nist.gov/vuln/detail/CVE-2023-22458)']
+  
+libtiff - ['[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+redis-6.2.7-3.ph3.x86_64.rpm | size : 1.8M , sha256 : d9288c7692e67961930770dfe5f31f447a9ac7f135963bc86656a3cae8a58633 , build time : Wed, 08 Feb 2023 02:24:34 UTC
   
 python3-3.7.5-24.ph3.x86_64.rpm | size : 1.2M , sha256 : fd23762f20225e2127d8c2e1cc6fa6a8df939d0fcf84fe2580474713ea7fdef3 , build time : Wed, 08 Feb 2023 02:22:49 UTC
   
@@ -55,12 +57,10 @@ python3-tools-3.7.5-24.ph3.x86_64.rpm | size : 16K , sha256 : dc8ed8f9ea7595de8a
   
 python3-xml-3.7.5-24.ph3.x86_64.rpm | size : 100K , sha256 : 249ca0a35943e88576dbfcb6a78c3ea8d4376f5b6b85731089388f0b71d97526 , build time : Wed, 08 Feb 2023 02:22:49 UTC
   
-u-boot-2019.10-4.ph3.aarch64.rpm | size : 248K , sha256 : a094d1cea05ea2329d29d0d54e17773243841df06ccb3866495a5bef1f01a117 , build time : Wed, 08 Feb 2023 02:24:04 UTC
-  
-u-boot-utils-2019.10-4.ph3.aarch64.rpm | size : 24K , sha256 : 2e77b21d990062fe36011f35abf3a4f5abd0129a3f1cdc76f47203a4c4698a9a , build time : Wed, 08 Feb 2023 02:24:04 UTC
-  
 libtiff-4.5.0-2.ph3.x86_64.rpm | size : 432K , sha256 : f98e6ff47a6fa11e750b196ab92e4c8ec23cf9c8445ad50de17157ed8bb7b4a7 , build time : Wed, 08 Feb 2023 02:20:17 UTC
   
 libtiff-devel-4.5.0-2.ph3.x86_64.rpm | size : 168K , sha256 : f443c3203dadc8ef09cfd051249434ff5ba83d726d3deaa0028828b4557d7364 , build time : Wed, 08 Feb 2023 02:20:17 UTC
   
-redis-6.2.7-3.ph3.x86_64.rpm | size : 1.8M , sha256 : d9288c7692e67961930770dfe5f31f447a9ac7f135963bc86656a3cae8a58633 , build time : Wed, 08 Feb 2023 02:24:34 UTC
+u-boot-2019.10-4.ph3.aarch64.rpm | size : 248K , sha256 : a094d1cea05ea2329d29d0d54e17773243841df06ccb3866495a5bef1f01a117 , build time : Wed, 08 Feb 2023 02:24:04 UTC
+  
+u-boot-utils-2019.10-4.ph3.aarch64.rpm | size : 24K , sha256 : 2e77b21d990062fe36011f35abf3a4f5abd0129a3f1cdc76f47203a4c4698a9a , build time : Wed, 08 Feb 2023 02:24:04 UTC
