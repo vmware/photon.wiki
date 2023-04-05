@@ -25,13 +25,13 @@ Updates of ['python2', 'binutils', 'kubernetes'] packages of Photon OS have been
   
 python2 - ['[CVE-2019-16056](https://nvd.nist.gov/vuln/detail/CVE-2019-16056)']
   
-kubernetes - ['[CVE-2019-11253](https://nvd.nist.gov/vuln/detail/CVE-2019-11253)', '[CVE-2019-11247](https://nvd.nist.gov/vuln/detail/CVE-2019-11247)', '[CVE-2019-11248](https://nvd.nist.gov/vuln/detail/CVE-2019-11248)']
+kubernetes - ['[CVE-2019-11247](https://nvd.nist.gov/vuln/detail/CVE-2019-11247)', '[CVE-2019-11248](https://nvd.nist.gov/vuln/detail/CVE-2019-11248)', '[CVE-2019-11253](https://nvd.nist.gov/vuln/detail/CVE-2019-11253)']
 
 ### Moderate
   
 binutils - ['[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)']
   
-kubernetes - ['[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)', '[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)']
+kubernetes - ['[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)', '[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)']
 
 ## Solution
   

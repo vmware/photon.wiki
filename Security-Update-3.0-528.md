@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['u-boot', 'libtiff', 'redis', 'python3'] packages of Photon OS have been released.
+Updates of ['u-boot', 'libtiff', 'python3', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -47,8 +47,6 @@ libtiff-4.5.0-2.ph3.x86_64.rpm | size : 432K , sha256 : f98e6ff47a6fa11e750b196a
   
 libtiff-devel-4.5.0-2.ph3.x86_64.rpm | size : 168K , sha256 : f443c3203dadc8ef09cfd051249434ff5ba83d726d3deaa0028828b4557d7364 , build time : Wed, 08 Feb 2023 02:20:17 UTC
   
-redis-6.2.7-3.ph3.x86_64.rpm | size : 1.8M , sha256 : d9288c7692e67961930770dfe5f31f447a9ac7f135963bc86656a3cae8a58633 , build time : Wed, 08 Feb 2023 02:24:34 UTC
-  
 python3-3.7.5-24.ph3.x86_64.rpm | size : 1.2M , sha256 : fd23762f20225e2127d8c2e1cc6fa6a8df939d0fcf84fe2580474713ea7fdef3 , build time : Wed, 08 Feb 2023 02:22:49 UTC
   
 python3-curses-3.7.5-24.ph3.x86_64.rpm | size : 60K , sha256 : 8320d307d3bd2bd98bc8e646c1b007bd92390113edded3aa56d137cdda0e63bf , build time : Wed, 08 Feb 2023 02:22:49 UTC
@@ -64,3 +62,5 @@ python3-test-3.7.5-24.ph3.x86_64.rpm | size : 3.7M , sha256 : 2f0f88964eba60ca9b
 python3-tools-3.7.5-24.ph3.x86_64.rpm | size : 16K , sha256 : dc8ed8f9ea7595de8aadfaa10f517f0e7a18ba431ad480edbc16313c55ce506f , build time : Wed, 08 Feb 2023 02:22:49 UTC
   
 python3-xml-3.7.5-24.ph3.x86_64.rpm | size : 100K , sha256 : 249ca0a35943e88576dbfcb6a78c3ea8d4376f5b6b85731089388f0b71d97526 , build time : Wed, 08 Feb 2023 02:22:49 UTC
+  
+redis-6.2.7-3.ph3.x86_64.rpm | size : 1.8M , sha256 : d9288c7692e67961930770dfe5f31f447a9ac7f135963bc86656a3cae8a58633 , build time : Wed, 08 Feb 2023 02:24:34 UTC
