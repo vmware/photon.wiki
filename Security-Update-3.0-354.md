@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['ruby', 'expat', 'aide', 'ImageMagick'] packages of Photon OS have been released.
+Updates of ['ruby', 'expat', 'ImageMagick', 'aide'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -47,8 +47,6 @@ expat-devel-2.2.9-4.ph3.x86_64.rpm | size : 24K , sha256 : 6de8d22530ed3dfd6ea12
   
 expat-libs-2.2.9-4.ph3.x86_64.rpm | size : 84K , sha256 : 9dd7179f64ed9140d263a6e823448096d88e105c9d5aa48374ea0d498fb34412 , build time : Fri, 21 Jan 2022 02:30:55 UTC
   
-aide-0.16.2-2.ph3.x86_64.rpm | size : 116K , sha256 : 0a8848fc0de3bd434c11f6509b16418d51fb05ce2e0b3d36f56ce863b316ba3b , build time : Fri, 21 Jan 2022 02:31:25 UTC
-  
 ImageMagick-7.1.0.1-2.ph3.x86_64.rpm | size : 100K , sha256 : cf9c0143ea5dcac4152a0721b3da5b528396a79d0203901279cd7a6e4c85a143 , build time : Fri, 21 Jan 2022 02:33:22 UTC
   
 ImageMagick-c++-7.1.0.1-2.ph3.x86_64.rpm | size : 220K , sha256 : 5394b793d81e4846a833aa35955136980f24d36a1679fd5a6a5289fdc4f1ff39 , build time : Fri, 21 Jan 2022 02:33:22 UTC
@@ -60,3 +58,5 @@ ImageMagick-devel-7.1.0.1-2.ph3.x86_64.rpm | size : 100K , sha256 : 9e54e145487e
 ImageMagick-doc-7.1.0.1-2.ph3.x86_64.rpm | size : 6.0M , sha256 : ce3b31071f40f49095f90b1c6d48dbbaf0b4fd61537b1a473898475c327caedc , build time : Fri, 21 Jan 2022 02:33:22 UTC
   
 ImageMagick-libs-7.1.0.1-2.ph3.x86_64.rpm | size : 2.1M , sha256 : 80a4ee736b95940e1581211af10d6006892a94f238e9f6ce7a80851868e1a64f , build time : Fri, 21 Jan 2022 02:33:22 UTC
+  
+aide-0.16.2-2.ph3.x86_64.rpm | size : 116K , sha256 : 0a8848fc0de3bd434c11f6509b16418d51fb05ce2e0b3d36f56ce863b316ba3b , build time : Fri, 21 Jan 2022 02:31:25 UTC
