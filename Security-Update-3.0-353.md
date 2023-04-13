@@ -23,7 +23,7 @@ Updates of ['cryptsetup', 'expat'] packages of Photon OS have been released.
 
 ### Critical
   
-expat - ['[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)', '[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)']
+expat - ['[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)', '[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)']
 
 ### Important
   
