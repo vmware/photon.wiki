@@ -23,9 +23,9 @@ Updates of ['kubernetes', 'binutils'] packages of Photon OS have been released.
 
 ### Moderate
   
-kubernetes - ['[CVE-2020-8564](https://nvd.nist.gov/vuln/detail/CVE-2020-8564)', '[CVE-2020-8566](https://nvd.nist.gov/vuln/detail/CVE-2020-8566)']
+kubernetes - ['[CVE-2020-8566](https://nvd.nist.gov/vuln/detail/CVE-2020-8566)', '[CVE-2020-8564](https://nvd.nist.gov/vuln/detail/CVE-2020-8564)']
   
-binutils - ['[CVE-2020-35493](https://nvd.nist.gov/vuln/detail/CVE-2020-35493)', '[CVE-2020-35495](https://nvd.nist.gov/vuln/detail/CVE-2020-35495)', '[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)', '[CVE-2020-35494](https://nvd.nist.gov/vuln/detail/CVE-2020-35494)', '[CVE-2020-35496](https://nvd.nist.gov/vuln/detail/CVE-2020-35496)']
+binutils - ['[CVE-2020-35494](https://nvd.nist.gov/vuln/detail/CVE-2020-35494)', '[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)', '[CVE-2020-35495](https://nvd.nist.gov/vuln/detail/CVE-2020-35495)', '[CVE-2020-35493](https://nvd.nist.gov/vuln/detail/CVE-2020-35493)', '[CVE-2020-35496](https://nvd.nist.gov/vuln/detail/CVE-2020-35496)']
 
 ## Solution
   
