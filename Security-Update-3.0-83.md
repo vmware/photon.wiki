@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['lz4', 'unzip', 'sqlite', 'openjdk8', 'systemd', 'ansible'] packages of Photon OS have been released.
+Updates of ['lz4', 'unzip', 'sqlite', 'ansible', 'openjdk8', 'systemd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,19 +29,19 @@ unzip - ['[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)'
   
 sqlite - ['[CVE-2020-9327](https://nvd.nist.gov/vuln/detail/CVE-2020-9327)']
   
-openjdk8 - ['[CVE-2020-2805](https://nvd.nist.gov/vuln/detail/CVE-2020-2805)', '[CVE-2020-2803](https://nvd.nist.gov/vuln/detail/CVE-2020-2803)', '[CVE-2020-2816](https://nvd.nist.gov/vuln/detail/CVE-2020-2816)']
+openjdk8 - ['[CVE-2020-2816](https://nvd.nist.gov/vuln/detail/CVE-2020-2816)', '[CVE-2020-2803](https://nvd.nist.gov/vuln/detail/CVE-2020-2803)', '[CVE-2020-2805](https://nvd.nist.gov/vuln/detail/CVE-2020-2805)']
   
 systemd - ['[CVE-2020-1712](https://nvd.nist.gov/vuln/detail/CVE-2020-1712)']
 
 ### Moderate
   
-openjdk8 - ['[CVE-2020-2767](https://nvd.nist.gov/vuln/detail/CVE-2020-2767)', '[CVE-2020-2830](https://nvd.nist.gov/vuln/detail/CVE-2020-2830)', '[CVE-2020-2781](https://nvd.nist.gov/vuln/detail/CVE-2020-2781)', '[CVE-2020-2800](https://nvd.nist.gov/vuln/detail/CVE-2020-2800)']
-  
 ansible - ['[CVE-2020-1733](https://nvd.nist.gov/vuln/detail/CVE-2020-1733)']
+  
+openjdk8 - ['[CVE-2020-2781](https://nvd.nist.gov/vuln/detail/CVE-2020-2781)', '[CVE-2020-2767](https://nvd.nist.gov/vuln/detail/CVE-2020-2767)', '[CVE-2020-2800](https://nvd.nist.gov/vuln/detail/CVE-2020-2800)', '[CVE-2020-2830](https://nvd.nist.gov/vuln/detail/CVE-2020-2830)']
 
 ### Low
   
-openjdk8 - ['[CVE-2020-2754](https://nvd.nist.gov/vuln/detail/CVE-2020-2754)', '[CVE-2020-2755](https://nvd.nist.gov/vuln/detail/CVE-2020-2755)', '[CVE-2020-2756](https://nvd.nist.gov/vuln/detail/CVE-2020-2756)', '[CVE-2020-2773](https://nvd.nist.gov/vuln/detail/CVE-2020-2773)', '[CVE-2020-2757](https://nvd.nist.gov/vuln/detail/CVE-2020-2757)', '[CVE-2020-2778](https://nvd.nist.gov/vuln/detail/CVE-2020-2778)']
+openjdk8 - ['[CVE-2020-2778](https://nvd.nist.gov/vuln/detail/CVE-2020-2778)', '[CVE-2020-2756](https://nvd.nist.gov/vuln/detail/CVE-2020-2756)', '[CVE-2020-2754](https://nvd.nist.gov/vuln/detail/CVE-2020-2754)', '[CVE-2020-2757](https://nvd.nist.gov/vuln/detail/CVE-2020-2757)', '[CVE-2020-2773](https://nvd.nist.gov/vuln/detail/CVE-2020-2773)', '[CVE-2020-2755](https://nvd.nist.gov/vuln/detail/CVE-2020-2755)']
 
 ## Solution
   
@@ -68,6 +68,8 @@ sqlite-devel-3.31.1-3.ph3.x86_64.rpm | size : 160K , sha256 : 5a78a2d91790574c8b
   
 sqlite-libs-3.31.1-3.ph3.x86_64.rpm | size : 632K , sha256 : 6f7ff0849be8577ac7e31a49f9ee0ef10a7ef59c55e6d1fb8d3f8ea0df779c5f , build time : Thu, 23 Apr 2020 02:16:58 UTC
   
+ansible-2.8.10-2.ph3.noarch.rpm | size : 21M , sha256 : e40aec1b45d5a086ec0339cb614aa18004ad33d0a896e41b05916522280a897a , build time : Thu, 23 Apr 2020 02:23:19 UTC
+  
 openjdk8-1.8.0.252-1.ph3.x86_64.rpm | size : 12M , sha256 : d6246f3b7a75789fa91615e509d1fa7711ab6b68cd42ac1f79188e6f4e35e56d , build time : Thu, 23 Apr 2020 02:26:11 UTC
   
 openjdk8-debuginfo-1.8.0.252-1.ph3.x86_64.rpm | size : 11M , sha256 : 368e11a39ba64c83a1e5979cfbd0f232813badc11f4351b288c7bf12fff7b050 , build time : Thu, 23 Apr 2020 02:26:11 UTC
@@ -85,5 +87,3 @@ systemd-debuginfo-239-21.ph3.x86_64.rpm | size : 616K , sha256 : 50624b929361f7a
 systemd-devel-239-21.ph3.x86_64.rpm | size : 296K , sha256 : 00d0c85513f04615f756090dd5cff8cbf6f8b1df6b1c5f491dec757816371c96 , build time : Thu, 23 Apr 2020 02:18:45 UTC
   
 systemd-lang-239-21.ph3.x86_64.rpm | size : 96K , sha256 : 0003d91e10a3516ef74ebcbb21335aa8ac495cf65bc1c75b4d2f60745cc74748 , build time : Thu, 23 Apr 2020 02:18:45 UTC
-  
-ansible-2.8.10-2.ph3.noarch.rpm | size : 21M , sha256 : e40aec1b45d5a086ec0339cb614aa18004ad33d0a896e41b05916522280a897a , build time : Thu, 23 Apr 2020 02:23:19 UTC
