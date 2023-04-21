@@ -27,7 +27,7 @@ libevent - ['[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)',
 
 ### Low
   
-nasm - ['[CVE-2018-20535](https://nvd.nist.gov/vuln/detail/CVE-2018-20535)', '[CVE-2021-45257](https://nvd.nist.gov/vuln/detail/CVE-2021-45257)', '[CVE-2019-7147](https://nvd.nist.gov/vuln/detail/CVE-2019-7147)', '[CVE-2020-24978](https://nvd.nist.gov/vuln/detail/CVE-2020-24978)', '[CVE-2018-1000886](https://nvd.nist.gov/vuln/detail/CVE-2018-1000886)', '[CVE-2018-19755](https://nvd.nist.gov/vuln/detail/CVE-2018-19755)']
+nasm - ['[CVE-2020-24978](https://nvd.nist.gov/vuln/detail/CVE-2020-24978)', '[CVE-2021-45257](https://nvd.nist.gov/vuln/detail/CVE-2021-45257)', '[CVE-2018-19755](https://nvd.nist.gov/vuln/detail/CVE-2018-19755)', '[CVE-2019-7147](https://nvd.nist.gov/vuln/detail/CVE-2019-7147)', '[CVE-2018-1000886](https://nvd.nist.gov/vuln/detail/CVE-2018-1000886)', '[CVE-2018-20535](https://nvd.nist.gov/vuln/detail/CVE-2018-20535)']
 
 ## Solution
   

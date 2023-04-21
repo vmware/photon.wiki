@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-esx', 'linux-rt', 'linux', 'systemd'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'systemd', 'linux-esx', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
-  
 linux-aws - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
+  
+linux-secure - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
 linux-esx - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
@@ -41,14 +41,8 @@ systemd - ['[CVE-2021-33910](https://nvd.nist.gov/vuln/detail/CVE-2021-33910)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux-rt', 'linux', 'systemd'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'systemd', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.46-2.ph4.x86_64.rpm | size : 26M , sha256 : daa64ad2f4ff1d24cd9586a4983c4ef49ad793b2b8fd9e9cd7a79dff9617c37e , build time : Wed, 21 Jul 2021 04:36:43 UTC
-  
-linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : e8b14de309fd56400d6d4e0d5819de8394223c05c249281e1acca67a4b166348 , build time : Wed, 21 Jul 2021 02:51:57 UTC
-  
-linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
   
 linux-aws-5.10.46-2.ph4.x86_64.rpm | size : 23M , sha256 : 3b002b4d63990c30caf08a3ef60ddf8ed13f4969583b6c2960f91e81dfb803b8 , build time : Wed, 21 Jul 2021 03:01:28 UTC
   
@@ -61,6 +55,32 @@ linux-aws-drivers-gpu-5.10.46-2.ph4.x86_64.rpm | size : 2.2M , sha256 : 1508ec90
 linux-aws-oprofile-5.10.46-2.ph4.x86_64.rpm | size : 40K , sha256 : 60931ee78ac945c70d21de6639353e1f32a9abc1224329cd79663c9490a7c17a , build time : Wed, 21 Jul 2021 03:01:28 UTC
   
 linux-aws-sound-5.10.46-2.ph4.x86_64.rpm | size : 252K , sha256 : 6a142f1ffa075939134a9b44a1485e27398fb548225493ef7079ec04478e3fe6 , build time : Wed, 21 Jul 2021 03:01:28 UTC
+  
+linux-secure-5.10.46-2.ph4.x86_64.rpm | size : 26M , sha256 : daa64ad2f4ff1d24cd9586a4983c4ef49ad793b2b8fd9e9cd7a79dff9617c37e , build time : Wed, 21 Jul 2021 04:36:43 UTC
+  
+linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : e8b14de309fd56400d6d4e0d5819de8394223c05c249281e1acca67a4b166348 , build time : Wed, 21 Jul 2021 02:51:57 UTC
+  
+linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
+  
+systemd-247.6-2.ph4.x86_64.rpm | size : 11M , sha256 : b7df9ebd1840324e5bfc6bf7ebee6f7119ff1f34d273a0930bb777ce31051f96 , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-container-247.6-2.ph4.x86_64.rpm | size : 228K , sha256 : 632ff2300bdafdc03c0f1f659e84b7295005576cb9f029c4c81c7cfb77dea1c6 , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-devel-247.6-2.ph4.x86_64.rpm | size : 44K , sha256 : 0baefdd902d5efdbadfcec592765f3911c01cac6a1263211afb60fd7c4a5b35b , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-journal-remote-247.6-2.ph4.x86_64.rpm | size : 76K , sha256 : 4e72689b1b5b163a1a8dbefa3c9f9516d1236d461a7223ad48584faabbe6d958 , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-lang-247.6-2.ph4.x86_64.rpm | size : 96K , sha256 : e28169279fe46f104495dacca5cc869480601222241416e9332466c3c1abe334 , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-libs-247.6-2.ph4.x86_64.rpm | size : 1.3M , sha256 : 938faf11d004ca125546dbe8781273f4ce6964eb3f952f8cbd064c69a576ef3b , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-pam-247.6-2.ph4.x86_64.rpm | size : 468K , sha256 : 4e5c934a891d804c6f45fbc4f22a5f0f3b885b618b2e58a1a7cf05554ffb80f6 , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-rpm-macros-247.6-2.ph4.noarch.rpm | size : 20K , sha256 : e78dcf1a57aae9f3e483ecb74c7d1b8480111026d918a68e6fc3e9db9627267c , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-tests-247.6-2.ph4.x86_64.rpm | size : 7.0M , sha256 : d1f649fb19ecdd1bf4a7c0a9808a2f8dfd54658260906492f585c9722d95efa9 , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+systemd-udev-247.6-2.ph4.x86_64.rpm | size : 1.3M , sha256 : b8147bb4647b7a656ad9a0920ef045025dedc7cc38652dedc042cf5f20ed137c , build time : Wed, 21 Jul 2021 02:51:58 UTC
   
 linux-esx-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : 5602a6358a11c81149b6d6cddb996a26c2b261426fa49eeb0cf32271ae1a3a4b , build time : Wed, 21 Jul 2021 04:37:17 UTC
   
@@ -121,23 +141,3 @@ linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : e8b14de309fd
 linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
   
 linux-tools-5.10.46-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 736be196d823ca5286b481d7b26617d1dee99a54f305349a356455919a904717 , build time : Wed, 21 Jul 2021 03:01:29 UTC
-  
-systemd-247.6-2.ph4.x86_64.rpm | size : 11M , sha256 : b7df9ebd1840324e5bfc6bf7ebee6f7119ff1f34d273a0930bb777ce31051f96 , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-container-247.6-2.ph4.x86_64.rpm | size : 228K , sha256 : 632ff2300bdafdc03c0f1f659e84b7295005576cb9f029c4c81c7cfb77dea1c6 , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-devel-247.6-2.ph4.x86_64.rpm | size : 44K , sha256 : 0baefdd902d5efdbadfcec592765f3911c01cac6a1263211afb60fd7c4a5b35b , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-journal-remote-247.6-2.ph4.x86_64.rpm | size : 76K , sha256 : 4e72689b1b5b163a1a8dbefa3c9f9516d1236d461a7223ad48584faabbe6d958 , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-lang-247.6-2.ph4.x86_64.rpm | size : 96K , sha256 : e28169279fe46f104495dacca5cc869480601222241416e9332466c3c1abe334 , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-libs-247.6-2.ph4.x86_64.rpm | size : 1.3M , sha256 : 938faf11d004ca125546dbe8781273f4ce6964eb3f952f8cbd064c69a576ef3b , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-pam-247.6-2.ph4.x86_64.rpm | size : 468K , sha256 : 4e5c934a891d804c6f45fbc4f22a5f0f3b885b618b2e58a1a7cf05554ffb80f6 , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-rpm-macros-247.6-2.ph4.noarch.rpm | size : 20K , sha256 : e78dcf1a57aae9f3e483ecb74c7d1b8480111026d918a68e6fc3e9db9627267c , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-tests-247.6-2.ph4.x86_64.rpm | size : 7.0M , sha256 : d1f649fb19ecdd1bf4a7c0a9808a2f8dfd54658260906492f585c9722d95efa9 , build time : Wed, 21 Jul 2021 02:51:58 UTC
-  
-systemd-udev-247.6-2.ph4.x86_64.rpm | size : 1.3M , sha256 : b8147bb4647b7a656ad9a0920ef045025dedc7cc38652dedc042cf5f20ed137c , build time : Wed, 21 Jul 2021 02:51:58 UTC
