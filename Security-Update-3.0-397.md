@@ -23,7 +23,7 @@ Updates of ['vim', 'ImageMagick'] packages of Photon OS have been released.
 
 ### Important
   
-vim - ['[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)', '[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)', '[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)', '[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)', '[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)']
+vim - ['[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)', '[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)', '[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)', '[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)', '[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)']
   
 ImageMagick - ['[CVE-2022-1114](https://nvd.nist.gov/vuln/detail/CVE-2022-1114)']
 
