@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'cloud-init', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'linux-secure', 'linux-esx', 'cloud-init'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-esx - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
+linux-aws - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
   
 linux - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
   
-cloud-init - ['[CVE-2020-8631](https://nvd.nist.gov/vuln/detail/CVE-2020-8631)']
-  
-linux-aws - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
-  
 linux-secure - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
+  
+linux-esx - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
+  
+cloud-init - ['[CVE-2020-8631](https://nvd.nist.gov/vuln/detail/CVE-2020-8631)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 cloud-init-19.1-6.ph3.noarch.rpm | size : 1.2M , sha256 : 4f3c09b5b318d43f38552135fbcd56df15242f40652492195e51c81ec303d5d6 , build time : Tue, 03 Mar 2020 03:15:55 UTC

@@ -23,11 +23,11 @@ Updates of ['libevent', 'nasm'] packages of Photon OS have been released.
 
 ### Moderate
   
-libevent - ['[CVE-2016-10197](https://nvd.nist.gov/vuln/detail/CVE-2016-10197)', '[CVE-2016-10196](https://nvd.nist.gov/vuln/detail/CVE-2016-10196)', '[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)']
+libevent - ['[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)', '[CVE-2016-10197](https://nvd.nist.gov/vuln/detail/CVE-2016-10197)', '[CVE-2016-10196](https://nvd.nist.gov/vuln/detail/CVE-2016-10196)']
 
 ### Low
   
-nasm - ['[CVE-2021-45257](https://nvd.nist.gov/vuln/detail/CVE-2021-45257)', '[CVE-2018-1000886](https://nvd.nist.gov/vuln/detail/CVE-2018-1000886)', '[CVE-2018-20535](https://nvd.nist.gov/vuln/detail/CVE-2018-20535)', '[CVE-2019-7147](https://nvd.nist.gov/vuln/detail/CVE-2019-7147)', '[CVE-2018-19755](https://nvd.nist.gov/vuln/detail/CVE-2018-19755)', '[CVE-2020-24978](https://nvd.nist.gov/vuln/detail/CVE-2020-24978)']
+nasm - ['[CVE-2019-7147](https://nvd.nist.gov/vuln/detail/CVE-2019-7147)', '[CVE-2018-19755](https://nvd.nist.gov/vuln/detail/CVE-2018-19755)', '[CVE-2018-20535](https://nvd.nist.gov/vuln/detail/CVE-2018-20535)', '[CVE-2020-24978](https://nvd.nist.gov/vuln/detail/CVE-2020-24978)', '[CVE-2021-45257](https://nvd.nist.gov/vuln/detail/CVE-2021-45257)', '[CVE-2018-1000886](https://nvd.nist.gov/vuln/detail/CVE-2018-1000886)']
 
 ## Solution
   
