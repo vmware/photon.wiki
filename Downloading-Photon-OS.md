@@ -14,6 +14,27 @@ Photon OS is available in the following pre-packaged, binary formats.
 | Azure VHD | Pre-packaged and tested Azure HD image that is ready to deploy in your Microsoft Azure Cloud, with all modifications and package requirements for running Photon OS in Azure. |
 | Raspberry Pi Image | Pre-packaged and tested Raspberry Pi Image (Version 3.0 onwards) on ARM64 architecture. |
 
+**Downloading Photon OS 5.0 GA**
+------------------------------
+
+Photon OS 5.0 GA Release is available now! Choose the download that’s right for you and click one of the links below. Refer to the associated sha512sum. Lean more about licenses of PhotonOS files, [OSL](https://packages.vmware.com/photon/5.0/GA/OSL/open_source_license_Photon_OS_5.0_GA.txt)
+#### Photon OS 5.0 GA Binaries ####
+| Download | Size | sha512 checksum |
+| --- | --- | --- |
+| [Full ISO x86_64](https://packages.vmware.com/photon/5.0/GA/iso/photon-5.0-dde71ec57.x86_64.iso) | 4.4G | 6a7a258399a258da742032987c043ab25503698d35edafaf1ae000f12127da1a161d8b84caa17fd8f23d129e81e1faa7ab087c20ab9229772a643f8f9475305f |
+| [Full ISO arm64](https://packages.vmware.com/photon/5.0/GA/iso/photon-5.0-dde71ec57.aarch64.iso) | 3.9G | 329a27ea5092387ae3cf7e5e7615365ad29620146ab2975362c563a71d74a017776a0cfa5e95bdda85dfe23a02d5c947a10ab282ed97f5c3297359afa9e6493e |
+| [Minimal ISO x86_64](https://packages.vmware.com/photon/5.0/GA/iso/photon-minimal-5.0-dde71ec57.x86_64.iso) | 538M | 85cddaa8da26c095cf55d3f22f0838ad5d9ae73aa476d0c5c8e54bfbfcb432deaf940733c2cb5af14d1e5b133da65c17f3f4e215bf381d5b8b411d548b66a463 |
+| [Minimal ISO arm64](https://packages.vmware.com/photon/5.0/GA/iso/photon-minimal-5.0-dde71ec57.aarch64.iso) | 521M | df2af6133827b5c6ead3e5eb26eb06f79fa920555d45fc51c1d3bbcc03608167859aa70e1f2c90bde1fe2603af59196815816aeea49cec2be4206a454a765ab9 |
+| [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/5.0/GA/iso/photon-rt-5.0-dde71ec57.x86_64.iso) | 683M | 2f6bf3b010eba62f37aedb86d12ffd8ec3abda2046911455d1723e968ad2e43a4d18a5e251455c4edc30dffd14f26c17d50bd4906f381ecbbd95e31245342e90 |
+| [OVA with virtual hardware v14 arm64](https://packages.vmware.com/photon/5.0/GA/ova/photon-uefi-hw14-5.0-dde71ec57.aarch64.ova) | 280M | ffecb532158fc2b0148e3fc2c7d54fcc743d6741fa4c733acf589cd6c493556630c08b4e601e65a5523db404f88ad1e8b4f6df0484a8a7a0de0889a99e6fea5a |
+| [OVA with virtual hardware v15 (Supports both BIOS and UEFI boot, default is UEFI)](https://packages.vmware.com/photon/5.0/GA/ova/photon-hw15-5.0-dde71ec57.x86_64.ova) | 308M | 6bd6a307745adb00b8452013f2c308c9abefd24a9d82611e8a1551afb965873388ebde81a34296dc0ad2fa7f0f7b4cd3924701abde0c963ea40b363c444bb037 |
+| [Amazon AMI](https://packages.vmware.com/photon/5.0/GA/ami/photon-ami-5.0-dde71ec57.x86_64.tar.gz) | 310M | 73f3e96922d6f6d7c279b99f1842893b89bdf9d2a3a13bea0c2fdb682b3290e54078d3f142b07c8b713a2302b8a76d6400dc32a3d0e5fd2da44b94043d9df152 |
+| [Amazon AMI arm64](https://packages.vmware.com/photon/5.0/GA/ami/photon-ami-5.0-dde71ec57.aarch64.tar.gz) | 282M | 038d0932ac231f1c729e9fb3d900a0894b0c7f3cd132a9b22519784dd79a4c1148cb7117a398eb59cf82fcfcf22b7cecf4b77e8824acdc8c16ac7a6f28278e42 |
+| [Google GCE](https://packages.vmware.com/photon/5.0/GA/gce/photon-gce-5.0-dde71ec57.x86_64.tar.gz) | 551M | f14ca81c2272525ae425ba920577eb041d271ebda2fe0c29c5b052cef5afdc89068324dd481115a7c4c2c083fa5d05a2dfaee64bd45b385899bc2db4681039f4 |
+| [Azure VHD](https://packages.vmware.com/photon/5.0/GA/azure/photon-azure-5.0-dde71ec57.x86_64.vhd.tar.gz) | 320M | 72e824aec102846613f54d939c637ecb78ba43a575085b8225ab73257b4b4a342ff32aea5542bb3bb19f861a28ba2d2847cce9687fa2dfaa5ae4753df10cbcc5 |
+| [Raspberry Pi Image](https://packages.vmware.com/photon/5.0/GA/rpi/rpi.aarch64.tar.xz) | 137M | 28e8689c512639f0ef3e99699eb898c9898bdbe714d16ed9b16767c3190be9fb61556e80712489ecf8d737eea334869e84276df808dfa102e8fa734d862609df |
+
+
 **Downloading Photon OS 5.0 RC**
 ------------------------------
 
@@ -26,7 +47,7 @@ Photon OS 5.0 RC Release is available now! Choose the download that’s right fo
 | [Minimal ISO x86_64](https://packages.vmware.com/photon/5.0/RC/iso/photon-minimal-5.0-4d5974638.x86_64.iso) | 537M | 02d1011ff07ffea1e7242e72dc79e15db16ea17ce46f09c1c5b1f2ead5b30e1717694a31d3d4fcb27edb5d37e382503fdc4da9a4ad76c860fa95cbde5ebd035b |
 | [Minimal ISO arm64](https://packages.vmware.com/photon/5.0/RC/iso/photon-minimal-5.0-4d5974638.aarch64.iso) | 520M | 2a49743e61133bd1a405075d99242f53f2aa0a9448a07952939a3774864584bbc343cd35b5d7640ff57651d77d09d0a6ed5741d8a1e9011aaa083f7b670bbf96 |
 | [ISO x86_64 Real-Time flavour](https://packages.vmware.com/photon/5.0/RC/iso/photon-rt-5.0-4d5974638.x86_64.iso) | 682M | 2592772eb14ac6be05a2de5a729e8d493125e81541e511b87dc9449a8a7240b438e1dcb8d683ebda35d7e4d75bd7c96d4b20cb537152c52ad576ce7c60355fda |
-| [OVA with virtual hardware v15 arm64](https://packages.vmware.com/photon/5.0/RC/ova/photon-uefi-hw15-5.0-4d5974638.aarch64.ova) | 281M | d02d9f8c4e35aa4a1d425174dd531983572809d39cf18854d236147213d84917db960d61ae53cefbf6ac15826d45143cd39012ff3ff4ee36ad65d9c937bc792e |
+| [OVA with virtual hardware v14 arm64](https://packages.vmware.com/photon/5.0/RC/ova/photon-uefi-hw14-5.0-4d5974638.aarch64.ova) | 281M | d02d9f8c4e35aa4a1d425174dd531983572809d39cf18854d236147213d84917db960d61ae53cefbf6ac15826d45143cd39012ff3ff4ee36ad65d9c937bc792e |
 | [OVA with virtual hardware v11](https://packages.vmware.com/photon/5.0/RC/ova/photon-hw11-5.0-4d5974638.x86_64.ova) | 495M | 1d576ae7454c27fc02bebc07511b87fedf828ee56ed04af6da42cc9192e46c95d8ffd6b463306eda704595a5e0028b642531970af2c6ad8822697a287e7d1944 |
 | [OVA with virtual hardware v15 (UEFI Secure Boot)](https://packages.vmware.com/photon/5.0/RC/ova/photon-uefi-hw15-5.0-4d5974638.x86_64.ova) | 493M | bd125d66430e6d1e15bd306508c3f574ff5d9ee5fcb1374c36b4b130a371708b3660981f68de6371b0d6cb3cdf2869d7620911cdd32aac955d103e8340b52b6a |
 | [Amazon AMI](https://packages.vmware.com/photon/5.0/RC/ami/photon-ami-5.0-4d5974638.x86_64.tar.gz) | 549M | 5e831878c62a4eccd702dd0e628b53e6f2e75e2f633ed25e9e822b59619eab1c7e6f28687d3edcd8e374b50c611c06521eb7d5e9f53e57fbbb61abac51568a18 |

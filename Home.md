@@ -3,11 +3,11 @@
 
 This wiki serves as the place to find downloads, documentation, and security advisories. The latest official documentation is published on https://vmware.github.io/photon/.
 
-## Photon OS 5.0 RC is Available
+## Photon OS 5.0 GA is Available
 
-Photon OS 5.0 provides enhancements in Network Configuration Manager, PMD-nextgen, Container Runtime Security, Linux Real-Time Kernel, and TDNF Features. The release introduces the Photon OS Container Builder tool. This release of Photon OS also supports XFS and BTRFS filesystems, Control Group V2, ARM64 on Linux-esx kernel, PostgreSQL. It contains installer improvements and critical updates to the OSS packages including Linux kernel version updates. To download the distribution images, go to [Downloading Photon OS 5.0 RC](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-50-rc).
+Photon OS 5.0 provides enhancements in Network Configuration Manager, PMD-nextgen, Container Runtime Security, Linux Real-Time Kernel, and TDNF Features. The release introduces the Photon OS Container Builder tool. This release of Photon OS also supports XFS and BTRFS filesystems, Control Group V2, ARM64 on Linux-esx kernel, PostgreSQL. It contains installer improvements and critical updates to the OSS packages including Linux kernel version updates. To download the distribution images, go to [Downloading Photon OS 5.0 GA](https://github.com/vmware/photon/wiki/Downloading-Photon-OS#downloading-photon-os-50-ga).
 
-### 5.0 RC Documentation
+### 5.0 GA Documentation
 
 - [What is New in Photon OS 5.0](https://github.com/vmware/photon/wiki/What-is-New-in-Photon-OS-5.0)
 
