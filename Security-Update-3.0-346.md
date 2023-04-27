@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bluez', 'vim', 'pkg-config', 'httpd', 'consul'] packages of Photon OS have been released.
+Updates of ['consul', 'bluez', 'vim', 'pkg-config', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ httpd - ['[CVE-2021-44790](https://nvd.nist.gov/vuln/detail/CVE-2021-44790)']
 
 ### Important
   
+consul - ['[CVE-2021-41805](https://nvd.nist.gov/vuln/detail/CVE-2021-41805)']
+  
 vim - ['[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)', '[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)']
   
-pkg-config - ['[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)', '[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)']
-  
-consul - ['[CVE-2021-41805](https://nvd.nist.gov/vuln/detail/CVE-2021-41805)']
+pkg-config - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)']
 
 ### Moderate
   
@@ -42,6 +42,8 @@ bluez - ['[CVE-2021-41229](https://nvd.nist.gov/vuln/detail/CVE-2021-41229)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+consul-1.8.17-1.ph3.x86_64.rpm | size : 19M , sha256 : 346c2bf579662781b137fdc835186b6ebeecfe9a6659a18ead16e6c5a355fac3 , build time : Sun, 26 Dec 2021 02:20:12 UTC
   
 bluez-5.58-2.ph3.x86_64.rpm | size : 2.4M , sha256 : 558e4f8974d61071b485f20d37efcce5872a63a20730b441237c61f79f3aabee , build time : Sun, 26 Dec 2021 02:25:10 UTC
   
@@ -60,5 +62,3 @@ httpd-devel-2.4.52-1.ph3.x86_64.rpm | size : 208K , sha256 : 37a96b598ffd82fa300
 httpd-docs-2.4.52-1.ph3.x86_64.rpm | size : 5.5M , sha256 : 5e0445f3c0d78363cdc8f7747ded7ca294bd18f0f9fa151a8e57786b0e02fb38 , build time : Sun, 26 Dec 2021 02:27:41 UTC
   
 httpd-tools-2.4.52-1.ph3.x86_64.rpm | size : 20K , sha256 : f14c9005c7cd7ac30e83441bca08e71c7ecbd095231f7bcbc5cc6a4edc3d36cd , build time : Sun, 26 Dec 2021 02:27:41 UTC
-  
-consul-1.8.17-1.ph3.x86_64.rpm | size : 19M , sha256 : 346c2bf579662781b137fdc835186b6ebeecfe9a6659a18ead16e6c5a355fac3 , build time : Sun, 26 Dec 2021 02:20:12 UTC
