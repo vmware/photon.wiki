@@ -23,7 +23,7 @@ Updates of ['libevent'] packages of Photon OS have been released.
 
 ### Moderate
   
-libevent - ['[CVE-2016-10196](https://nvd.nist.gov/vuln/detail/CVE-2016-10196)', '[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)', '[CVE-2016-10197](https://nvd.nist.gov/vuln/detail/CVE-2016-10197)']
+libevent - ['[CVE-2016-10196](https://nvd.nist.gov/vuln/detail/CVE-2016-10196)', '[CVE-2016-10197](https://nvd.nist.gov/vuln/detail/CVE-2016-10197)', '[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)']
 
 ## Solution
   
