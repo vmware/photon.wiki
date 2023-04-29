@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['postgresql', 'PyYAML', 'ansible', 'libxslt', 'haproxy'] packages of Photon OS have been released.
+Updates of ['ansible', 'postgresql', 'PyYAML', 'libxslt', 'haproxy'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -43,6 +43,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+ansible-2.7.6-2.ph3.noarch.rpm | size : 15M , sha256 : 5b12810808cfe7e696d63ce137b0a7c13f9ed40e763190b3424b14ba3dded9b7 , build time : Thu, 18 Apr 2019 06:42:31 UTC
+  
 postgresql-10.5-2.ph3.x86_64.rpm | size : 5.2M , sha256 : 44e2932cfa60093d84ad9564d6c1692e1386bc4d2c228181740f571b20d88baa , build time : Thu, 18 Apr 2019 06:42:46 UTC
   
 postgresql-debuginfo-10.5-2.ph3.x86_64.rpm | size : 29M , sha256 : d85717b750200758080ffb3d21d6d59742fd88939ef4c396c84539216b8b14b9 , build time : Thu, 18 Apr 2019 06:42:46 UTC
@@ -54,8 +56,6 @@ postgresql-libs-10.5-2.ph3.x86_64.rpm | size : 1.1M , sha256 : 6b7d66a200e1e4af3
 PyYAML-3.13-3.ph3.x86_64.rpm | size : 204K , sha256 : b2d31bfbd00abf0f6d2a943047399beeb434889c8e15a1e010b1bee71a3e1d84 , build time : Thu, 18 Apr 2019 06:40:44 UTC
   
 PyYAML-debuginfo-3.13-3.ph3.x86_64.rpm | size : 540K , sha256 : fa11489edc92150187ab1ef329c4f7f836818628df5ffa38c40d6ac25f254198 , build time : Thu, 18 Apr 2019 06:40:44 UTC
-  
-ansible-2.7.6-2.ph3.noarch.rpm | size : 15M , sha256 : 5b12810808cfe7e696d63ce137b0a7c13f9ed40e763190b3424b14ba3dded9b7 , build time : Thu, 18 Apr 2019 06:42:31 UTC
   
 libxslt-1.1.32-2.ph3.x86_64.rpm | size : 172K , sha256 : 9341429d060a0d6ce87e30b78b09320f30212be39360eada9baaf2c94c48545f , build time : Thu, 18 Apr 2019 06:40:41 UTC
   
