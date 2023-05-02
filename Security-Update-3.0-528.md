@@ -31,7 +31,7 @@ u-boot - ['[CVE-2022-2347](https://nvd.nist.gov/vuln/detail/CVE-2022-2347)']
   
 libtiff - ['[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)']
   
-redis - ['[CVE-2022-35977](https://nvd.nist.gov/vuln/detail/CVE-2022-35977)', '[CVE-2023-22458](https://nvd.nist.gov/vuln/detail/CVE-2023-22458)']
+redis - ['[CVE-2023-22458](https://nvd.nist.gov/vuln/detail/CVE-2023-22458)', '[CVE-2022-35977](https://nvd.nist.gov/vuln/detail/CVE-2022-35977)']
 
 ## Solution
   
