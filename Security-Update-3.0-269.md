@@ -29,7 +29,7 @@ squid - ['[CVE-2021-28651](https://nvd.nist.gov/vuln/detail/CVE-2021-28651)']
   
 containerd - ['[CVE-2021-32760](https://nvd.nist.gov/vuln/detail/CVE-2021-32760)']
   
-squid - ['[CVE-2021-31808](https://nvd.nist.gov/vuln/detail/CVE-2021-31808)', '[CVE-2021-31807](https://nvd.nist.gov/vuln/detail/CVE-2021-31807)', '[CVE-2021-31806](https://nvd.nist.gov/vuln/detail/CVE-2021-31806)', '[CVE-2021-28652](https://nvd.nist.gov/vuln/detail/CVE-2021-28652)', '[CVE-2021-33620](https://nvd.nist.gov/vuln/detail/CVE-2021-33620)']
+squid - ['[CVE-2021-33620](https://nvd.nist.gov/vuln/detail/CVE-2021-33620)', '[CVE-2021-31806](https://nvd.nist.gov/vuln/detail/CVE-2021-31806)', '[CVE-2021-28652](https://nvd.nist.gov/vuln/detail/CVE-2021-28652)', '[CVE-2021-31807](https://nvd.nist.gov/vuln/detail/CVE-2021-31807)', '[CVE-2021-31808](https://nvd.nist.gov/vuln/detail/CVE-2021-31808)']
 
 ## Solution
   
