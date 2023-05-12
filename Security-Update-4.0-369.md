@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0369
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-04-03
   
@@ -24,6 +24,10 @@ Updates of ['libmspack'] packages of Photon OS have been released.
 ### Important
   
 libmspack - ['[CVE-2017-6419](https://nvd.nist.gov/vuln/detail/CVE-2017-6419)']
+
+### Moderate
+  
+libmspack - ['[CVE-2017-11423](https://nvd.nist.gov/vuln/detail/CVE-2017-11423)']
 
 ## Solution
   
