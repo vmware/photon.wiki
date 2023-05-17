@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['expat', 'cryptsetup'] packages of Photon OS have been released.
+Updates of ['cryptsetup', 'expat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
