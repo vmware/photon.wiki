@@ -18,40 +18,40 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'glibc', 'linux-aws', 'linux', 'cassandra'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'glibc', 'linux', 'linux-secure', 'cassandra', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
-  
-linux-rt - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
-  
-linux-secure - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
+linux-rt - ['[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)', '[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)']
   
 glibc - ['[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)']
   
-linux-aws - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
+linux - ['[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)', '[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)']
   
-linux - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
+linux-secure - ['[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)', '[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)']
   
 cassandra - ['[CVE-2020-17516](https://nvd.nist.gov/vuln/detail/CVE-2020-17516)']
+  
+linux-esx - ['[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)', '[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)']
+  
+linux-aws - ['[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)', '[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
+linux-rt - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
   
-linux-rt - ['[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
+linux - ['[CVE-2021-39648](https://nvd.nist.gov/vuln/detail/CVE-2021-39648)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2021-39657](https://nvd.nist.gov/vuln/detail/CVE-2021-39657)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
   
-linux-secure - ['[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
+linux-secure - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
   
-linux-aws - ['[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
+linux-esx - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
   
-linux - ['[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2021-39657](https://nvd.nist.gov/vuln/detail/CVE-2021-39657)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-39648](https://nvd.nist.gov/vuln/detail/CVE-2021-39648)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
+linux-aws - ['[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'glibc', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'glibc', 'linux', 'linux-secure', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
