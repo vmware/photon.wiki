@@ -23,13 +23,13 @@ Updates of ['linux-rt', 'linux-aws', 'linux', 'linux-secure'] packages of Photon
 
 ### Important
   
-linux-rt - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-rt - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
-linux-aws - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-aws - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
-linux - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
-linux-secure - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-secure - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
 
 ### Moderate
   
