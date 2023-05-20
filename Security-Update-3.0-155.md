@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['oniguruma', 'python3', 'containerd', 'apache-ant'] packages of Photon OS have been released.
+Updates of ['oniguruma', 'python3', 'apache-ant', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -61,10 +61,10 @@ python3-tools-3.7.5-7.ph3.x86_64.rpm | size : 12K , sha256 : 77b94ef439a93f8303d
   
 python3-xml-3.7.5-7.ph3.x86_64.rpm | size : 96K , sha256 : 868462e81babf0e46c67374a0fcf7e7f1ec9da0384601ae6feff73298fac2105 , build time : Fri, 23 Oct 2020 02:23:35 UTC
   
+apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC
+  
 containerd-1.2.14-1.ph3.x86_64.rpm | size : 24M , sha256 : 619e7015c35e9eb9fc9a28f5364cdaa689f23806140e2d85e9d0863a5c8e75cd , build time : Fri, 23 Oct 2020 02:25:11 UTC
   
 containerd-doc-1.2.14-1.ph3.x86_64.rpm | size : 16K , sha256 : 466ab6689df53fdc556d00f5259de7e416e85e9952700f9e005b8448ff425b8a , build time : Fri, 23 Oct 2020 02:25:11 UTC
   
 containerd-extras-1.2.14-1.ph3.x86_64.rpm | size : 9.5M , sha256 : ea35461fd216e349333e6994317ff7aa89fa08058e5e157d6af9dd532285b028 , build time : Fri, 23 Oct 2020 02:25:11 UTC
-  
-apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC
