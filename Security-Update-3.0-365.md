@@ -23,13 +23,13 @@ Updates of ['expat', 'wireshark'] packages of Photon OS have been released.
 
 ### Critical
   
-expat - ['[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)', '[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)']
+expat - ['[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)', '[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)']
   
 wireshark - ['[CVE-2022-0582](https://nvd.nist.gov/vuln/detail/CVE-2022-0582)']
 
 ### Important
   
-wireshark - ['[CVE-2022-0586](https://nvd.nist.gov/vuln/detail/CVE-2022-0586)', '[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)', '[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)']
+wireshark - ['[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)', '[CVE-2022-0586](https://nvd.nist.gov/vuln/detail/CVE-2022-0586)', '[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)']
 
 ### Moderate
   
