@@ -23,11 +23,11 @@ Updates of ['vim'] packages of Photon OS have been released.
 
 ### Important
   
-vim - ['[CVE-2022-0943](https://nvd.nist.gov/vuln/detail/CVE-2022-0943)', '[CVE-2022-0393](https://nvd.nist.gov/vuln/detail/CVE-2022-0393)', '[CVE-2022-1154](https://nvd.nist.gov/vuln/detail/CVE-2022-1154)']
+vim - ['[CVE-2022-1154](https://nvd.nist.gov/vuln/detail/CVE-2022-1154)', '[CVE-2022-0943](https://nvd.nist.gov/vuln/detail/CVE-2022-0943)', '[CVE-2022-0393](https://nvd.nist.gov/vuln/detail/CVE-2022-0393)']
 
 ### Moderate
   
-vim - ['[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)', '[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)']
+vim - ['[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)', '[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)']
 
 ### Low
   
