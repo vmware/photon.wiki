@@ -29,7 +29,7 @@ PyYAML - ['[CVE-2020-1747](https://nvd.nist.gov/vuln/detail/CVE-2020-1747)']
   
 gnupg - ['[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)']
   
-file - ['[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)', '[CVE-2019-8907](https://nvd.nist.gov/vuln/detail/CVE-2019-8907)']
+file - ['[CVE-2019-8907](https://nvd.nist.gov/vuln/detail/CVE-2019-8907)', '[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)']
   
 gnutls - ['[CVE-2020-11501](https://nvd.nist.gov/vuln/detail/CVE-2020-11501)']
 
@@ -37,7 +37,7 @@ gnutls - ['[CVE-2020-11501](https://nvd.nist.gov/vuln/detail/CVE-2020-11501)']
   
 postgresql - ['[CVE-2020-1720](https://nvd.nist.gov/vuln/detail/CVE-2020-1720)']
   
-file - ['[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)', '[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)']
+file - ['[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)', '[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)']
 
 ## Solution
   
