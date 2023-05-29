@@ -27,7 +27,7 @@ nodejs - ['[CVE-2019-9512](https://nvd.nist.gov/vuln/detail/CVE-2019-9512)', '[C
 
 ### Moderate
   
-nodejs - ['[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)']
+nodejs - ['[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)']
 
 ## Solution
   
