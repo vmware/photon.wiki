@@ -23,11 +23,11 @@ Updates of ['cifs-utils', 'unbound'] packages of Photon OS have been released.
 
 ### Critical
   
-unbound - ['[CVE-2019-25034](https://nvd.nist.gov/vuln/detail/CVE-2019-25034)', '[CVE-2019-25033](https://nvd.nist.gov/vuln/detail/CVE-2019-25033)', '[CVE-2019-25032](https://nvd.nist.gov/vuln/detail/CVE-2019-25032)', '[CVE-2019-25042](https://nvd.nist.gov/vuln/detail/CVE-2019-25042)', '[CVE-2019-25039](https://nvd.nist.gov/vuln/detail/CVE-2019-25039)', '[CVE-2019-25038](https://nvd.nist.gov/vuln/detail/CVE-2019-25038)', '[CVE-2019-25035](https://nvd.nist.gov/vuln/detail/CVE-2019-25035)']
+unbound - ['[CVE-2019-25032](https://nvd.nist.gov/vuln/detail/CVE-2019-25032)', '[CVE-2019-25035](https://nvd.nist.gov/vuln/detail/CVE-2019-25035)', '[CVE-2019-25033](https://nvd.nist.gov/vuln/detail/CVE-2019-25033)', '[CVE-2019-25042](https://nvd.nist.gov/vuln/detail/CVE-2019-25042)', '[CVE-2019-25034](https://nvd.nist.gov/vuln/detail/CVE-2019-25034)', '[CVE-2019-25038](https://nvd.nist.gov/vuln/detail/CVE-2019-25038)', '[CVE-2019-25039](https://nvd.nist.gov/vuln/detail/CVE-2019-25039)']
 
 ### Important
   
-unbound - ['[CVE-2019-25037](https://nvd.nist.gov/vuln/detail/CVE-2019-25037)', '[CVE-2019-25036](https://nvd.nist.gov/vuln/detail/CVE-2019-25036)', '[CVE-2019-25041](https://nvd.nist.gov/vuln/detail/CVE-2019-25041)', '[CVE-2019-25040](https://nvd.nist.gov/vuln/detail/CVE-2019-25040)']
+unbound - ['[CVE-2019-25036](https://nvd.nist.gov/vuln/detail/CVE-2019-25036)', '[CVE-2019-25040](https://nvd.nist.gov/vuln/detail/CVE-2019-25040)', '[CVE-2019-25037](https://nvd.nist.gov/vuln/detail/CVE-2019-25037)', '[CVE-2019-25041](https://nvd.nist.gov/vuln/detail/CVE-2019-25041)']
 
 ### Moderate
   
