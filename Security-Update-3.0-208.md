@@ -23,7 +23,7 @@ Updates of ['apache-tomcat'] packages of Photon OS have been released.
 
 ### Important
   
-apache-tomcat - ['[CVE-2021-25122](https://nvd.nist.gov/vuln/detail/CVE-2021-25122)', '[CVE-2021-25329](https://nvd.nist.gov/vuln/detail/CVE-2021-25329)']
+apache-tomcat - ['[CVE-2021-25329](https://nvd.nist.gov/vuln/detail/CVE-2021-25329)', '[CVE-2021-25122](https://nvd.nist.gov/vuln/detail/CVE-2021-25122)']
 
 ## Solution
   
