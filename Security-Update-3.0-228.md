@@ -31,7 +31,7 @@ rust - ['[CVE-2021-28878](https://nvd.nist.gov/vuln/detail/CVE-2021-28878)']
 
 ### Moderate
   
-docker - ['[CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284)', '[CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285)']
+docker - ['[CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285)', '[CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284)']
   
 rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
   
