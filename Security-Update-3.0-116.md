@@ -23,7 +23,7 @@ Updates of ['apache-tomcat'] packages of Photon OS have been released.
 
 ### Important
   
-apache-tomcat - ['[CVE-2020-13934](https://nvd.nist.gov/vuln/detail/CVE-2020-13934)', '[CVE-2020-13935](https://nvd.nist.gov/vuln/detail/CVE-2020-13935)']
+apache-tomcat - ['[CVE-2020-13935](https://nvd.nist.gov/vuln/detail/CVE-2020-13935)', '[CVE-2020-13934](https://nvd.nist.gov/vuln/detail/CVE-2020-13934)']
 
 ## Solution
   
