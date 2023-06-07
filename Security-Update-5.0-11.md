@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0011
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate', 'Low']
   
 Issue date      : 2023-05-24
   
@@ -27,11 +27,15 @@ gnupg - ['[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)']
 
 ### Important
   
-nodejs - ['[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)', '[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)']
+nodejs - ['[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)', '[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)']
 
 ### Moderate
   
 gnupg - ['[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)']
+  
+nodejs - ['[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)']
+
+### Low
   
 nodejs - ['[CVE-2023-23920](https://nvd.nist.gov/vuln/detail/CVE-2023-23920)']
 

@@ -23,15 +23,15 @@ Updates of ['libtiff', 'dmidecode', 'libxml2'] packages of Photon OS have been r
 
 ### Important
   
-libtiff - ['[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)', '[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)', '[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)', '[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)', '[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)', '[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)', '[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)']
+libtiff - ['[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)', '[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)', '[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)', '[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)', '[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)', '[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)', '[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)']
   
 dmidecode - ['[CVE-2023-30630](https://nvd.nist.gov/vuln/detail/CVE-2023-30630)']
   
-libxml2 - ['[CVE-2022-2309](https://nvd.nist.gov/vuln/detail/CVE-2022-2309)', '[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)']
+libxml2 - ['[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)', '[CVE-2022-2309](https://nvd.nist.gov/vuln/detail/CVE-2022-2309)']
 
 ### Moderate
   
-libtiff - ['[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)', '[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)', '[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)', '[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)']
+libtiff - ['[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)', '[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)', '[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)', '[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)']
 
 ## Solution
   

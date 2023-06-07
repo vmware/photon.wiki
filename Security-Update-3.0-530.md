@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0530
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2023-02-10
   
@@ -21,13 +21,9 @@ Affected Release: 3.0
 Updates of ['nxtgn-openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-nxtgn-openssl - ['[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)', '[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)', '[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)']
-
 ### Moderate
   
-nxtgn-openssl - ['[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)']
+nxtgn-openssl - ['[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', '[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)', '[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)', '[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)']
 
 ## Solution
   
