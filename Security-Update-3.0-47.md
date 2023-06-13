@@ -18,64 +18,42 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libxslt', 'haproxy', 'ncurses', 'libssh2', 'sysstat', 'git', 'oniguruma', 'ruby', 'unbound'] packages of Photon OS have been released.
+Updates of ['sysstat', 'git', 'oniguruma', 'ruby', 'unbound', 'libssh2', 'haproxy', 'libxslt', 'ncurses'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-haproxy - ['[CVE-2019-19330](https://nvd.nist.gov/vuln/detail/CVE-2019-19330)']
-  
 sysstat - ['[CVE-2019-19725](https://nvd.nist.gov/vuln/detail/CVE-2019-19725)']
   
 oniguruma - ['[CVE-2019-19012](https://nvd.nist.gov/vuln/detail/CVE-2019-19012)']
+  
+haproxy - ['[CVE-2019-19330](https://nvd.nist.gov/vuln/detail/CVE-2019-19330)']
 
 ### Important
   
-libxslt - ['[CVE-2019-5815](https://nvd.nist.gov/vuln/detail/CVE-2019-5815)']
+git - ['[CVE-2019-19604](https://nvd.nist.gov/vuln/detail/CVE-2019-19604)']
+  
+oniguruma - ['[CVE-2019-19204](https://nvd.nist.gov/vuln/detail/CVE-2019-19204)', '[CVE-2019-19246](https://nvd.nist.gov/vuln/detail/CVE-2019-19246)', '[CVE-2019-19203](https://nvd.nist.gov/vuln/detail/CVE-2019-19203)']
+  
+ruby - ['[CVE-2020-5247](https://nvd.nist.gov/vuln/detail/CVE-2020-5247)', '[CVE-2019-16201](https://nvd.nist.gov/vuln/detail/CVE-2019-16201)', '[CVE-2019-16255](https://nvd.nist.gov/vuln/detail/CVE-2019-16255)']
+  
+unbound - ['[CVE-2019-18934](https://nvd.nist.gov/vuln/detail/CVE-2019-18934)']
   
 libssh2 - ['[CVE-2019-17498](https://nvd.nist.gov/vuln/detail/CVE-2019-17498)']
   
-git - ['[CVE-2019-19604](https://nvd.nist.gov/vuln/detail/CVE-2019-19604)']
-  
-oniguruma - ['[CVE-2019-19246](https://nvd.nist.gov/vuln/detail/CVE-2019-19246)', '[CVE-2019-19204](https://nvd.nist.gov/vuln/detail/CVE-2019-19204)', '[CVE-2019-19203](https://nvd.nist.gov/vuln/detail/CVE-2019-19203)']
-  
-ruby - ['[CVE-2019-16201](https://nvd.nist.gov/vuln/detail/CVE-2019-16201)', '[CVE-2019-16255](https://nvd.nist.gov/vuln/detail/CVE-2019-16255)', '[CVE-2020-5247](https://nvd.nist.gov/vuln/detail/CVE-2020-5247)']
-  
-unbound - ['[CVE-2019-18934](https://nvd.nist.gov/vuln/detail/CVE-2019-18934)']
+libxslt - ['[CVE-2019-5815](https://nvd.nist.gov/vuln/detail/CVE-2019-5815)']
 
 ### Moderate
   
-ncurses - ['[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)', '[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)']
-  
 ruby - ['[CVE-2019-15845](https://nvd.nist.gov/vuln/detail/CVE-2019-15845)']
+  
+ncurses - ['[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)', '[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-libxslt-1.1.32-6.ph3.x86_64.rpm | size : 172K , sha256 : d5eb19fc718735c912828af34c2bb52a723e04df5bfe55132b3aa575eaac684f , build time : Wed, 15 Jan 2020 03:17:56 UTC
-  
-libxslt-devel-1.1.32-6.ph3.x86_64.rpm | size : 348K , sha256 : 419a9d314ddea92e4fc5ca0554596df98ecbf6ef30c7de2c149dc36d0b45500f , build time : Wed, 15 Jan 2020 03:17:56 UTC
-  
-haproxy-2.0.10-1.ph3.x86_64.rpm | size : 852K , sha256 : 0a1bfff1a8256df1b89ade65e3c3b000caa3a52f13ec2c4d0ada5e8297a9a723 , build time : Wed, 15 Jan 2020 03:32:25 UTC
-  
-haproxy-doc-2.0.10-1.ph3.x86_64.rpm | size : 400K , sha256 : 98ab216d055b63dcf04077e1d7137437f6d55a11bbf4788d057867dde2e8f8b4 , build time : Wed, 15 Jan 2020 03:32:25 UTC
-  
-ncurses-6.1-2.ph3.x86_64.rpm | size : 208K , sha256 : 9da06013ceeebdf1f5d48bbc5ea2c1e935aa8b202ece9f51ebae7955b6701f8a , build time : Wed, 15 Jan 2020 03:16:55 UTC
-  
-ncurses-compat-6.1-2.ph3.x86_64.rpm | size : 256K , sha256 : ac56c92b9c34c391657395be334816da81b02cf86febcc7f332f37a8272aa2b3 , build time : Wed, 15 Jan 2020 03:16:55 UTC
-  
-ncurses-devel-6.1-2.ph3.x86_64.rpm | size : 1.4M , sha256 : 7a47b373fe03a26561994db29860ce1fcec20aa9e1a0007395ff60558564dbad , build time : Wed, 15 Jan 2020 03:16:55 UTC
-  
-ncurses-libs-6.1-2.ph3.x86_64.rpm | size : 276K , sha256 : 2469b4b3275ab811b155e23f7ed02bb171d77f122a9b41c63e13f007ec9f05b1 , build time : Wed, 15 Jan 2020 03:16:55 UTC
-  
-ncurses-terminfo-6.1-2.ph3.x86_64.rpm | size : 620K , sha256 : fc4e9b612bbe7a74f1628a8eb4d2ec6d63195768e7c665cd532341d556299dea , build time : Wed, 15 Jan 2020 03:16:55 UTC
-  
-libssh2-1.9.0-2.ph3.x86_64.rpm | size : 112K , sha256 : 9d198e2b42cecdbe5c37749a4d30d59d571b2ce2e15deae920bf65347ee4cea9 , build time : Wed, 15 Jan 2020 03:17:57 UTC
-  
-libssh2-devel-1.9.0-2.ph3.x86_64.rpm | size : 140K , sha256 : 35921aa53c4caf6f582b8afb79d8f778d4146a8ef0ae0d2df7d479a7a88230a4 , build time : Wed, 15 Jan 2020 03:17:57 UTC
   
 sysstat-12.2.0-1.ph3.x86_64.rpm | size : 536K , sha256 : 38355d70fa8647858a8b86f05216141091c4a26e1aed4d4cb011a6030ae88896 , build time : Wed, 15 Jan 2020 03:37:25 UTC
   
@@ -94,3 +72,25 @@ unbound-1.8.0-3.ph3.x86_64.rpm | size : 1.7M , sha256 : 8ac23285b20c8acf32859bff
 unbound-devel-1.8.0-3.ph3.x86_64.rpm | size : 20K , sha256 : c6545ebed0b727c6392600012e7710788553286e432e6e1899bf9387f0570c99 , build time : Wed, 15 Jan 2020 03:34:29 UTC
   
 unbound-docs-1.8.0-3.ph3.x86_64.rpm | size : 64K , sha256 : 0a68d848baa5a285e32b3a22ec1c1a15be96a818231672d0bc4d9f16c2e613ba , build time : Wed, 15 Jan 2020 03:34:29 UTC
+  
+libssh2-1.9.0-2.ph3.x86_64.rpm | size : 112K , sha256 : 9d198e2b42cecdbe5c37749a4d30d59d571b2ce2e15deae920bf65347ee4cea9 , build time : Wed, 15 Jan 2020 03:17:57 UTC
+  
+libssh2-devel-1.9.0-2.ph3.x86_64.rpm | size : 140K , sha256 : 35921aa53c4caf6f582b8afb79d8f778d4146a8ef0ae0d2df7d479a7a88230a4 , build time : Wed, 15 Jan 2020 03:17:57 UTC
+  
+haproxy-2.0.10-1.ph3.x86_64.rpm | size : 852K , sha256 : 0a1bfff1a8256df1b89ade65e3c3b000caa3a52f13ec2c4d0ada5e8297a9a723 , build time : Wed, 15 Jan 2020 03:32:25 UTC
+  
+haproxy-doc-2.0.10-1.ph3.x86_64.rpm | size : 400K , sha256 : 98ab216d055b63dcf04077e1d7137437f6d55a11bbf4788d057867dde2e8f8b4 , build time : Wed, 15 Jan 2020 03:32:25 UTC
+  
+libxslt-1.1.32-6.ph3.x86_64.rpm | size : 172K , sha256 : d5eb19fc718735c912828af34c2bb52a723e04df5bfe55132b3aa575eaac684f , build time : Wed, 15 Jan 2020 03:17:56 UTC
+  
+libxslt-devel-1.1.32-6.ph3.x86_64.rpm | size : 348K , sha256 : 419a9d314ddea92e4fc5ca0554596df98ecbf6ef30c7de2c149dc36d0b45500f , build time : Wed, 15 Jan 2020 03:17:56 UTC
+  
+ncurses-6.1-2.ph3.x86_64.rpm | size : 208K , sha256 : 9da06013ceeebdf1f5d48bbc5ea2c1e935aa8b202ece9f51ebae7955b6701f8a , build time : Wed, 15 Jan 2020 03:16:55 UTC
+  
+ncurses-compat-6.1-2.ph3.x86_64.rpm | size : 256K , sha256 : ac56c92b9c34c391657395be334816da81b02cf86febcc7f332f37a8272aa2b3 , build time : Wed, 15 Jan 2020 03:16:55 UTC
+  
+ncurses-devel-6.1-2.ph3.x86_64.rpm | size : 1.4M , sha256 : 7a47b373fe03a26561994db29860ce1fcec20aa9e1a0007395ff60558564dbad , build time : Wed, 15 Jan 2020 03:16:55 UTC
+  
+ncurses-libs-6.1-2.ph3.x86_64.rpm | size : 276K , sha256 : 2469b4b3275ab811b155e23f7ed02bb171d77f122a9b41c63e13f007ec9f05b1 , build time : Wed, 15 Jan 2020 03:16:55 UTC
+  
+ncurses-terminfo-6.1-2.ph3.x86_64.rpm | size : 620K , sha256 : fc4e9b612bbe7a74f1628a8eb4d2ec6d63195768e7c665cd532341d556299dea , build time : Wed, 15 Jan 2020 03:16:55 UTC

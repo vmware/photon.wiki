@@ -31,7 +31,7 @@ nodejs - ['[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[C
 
 ### Moderate
   
-nodejs - ['[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)']
+nodejs - ['[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)']
   
 gnupg - ['[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)']
 

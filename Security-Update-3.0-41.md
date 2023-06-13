@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libarchive', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-esx', 'linux-secure', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,8 +33,6 @@ linux-secure - ['[CVE-2019-18814](https://nvd.nist.gov/vuln/detail/CVE-2019-1881
 
 ### Important
   
-libarchive - ['[CVE-2019-18408](https://nvd.nist.gov/vuln/detail/CVE-2019-18408)']
-  
 linux - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
   
 linux-aws - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
@@ -42,16 +40,18 @@ linux-aws - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)'
 linux-esx - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
   
 linux-secure - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
+  
+libarchive - ['[CVE-2019-18408](https://nvd.nist.gov/vuln/detail/CVE-2019-18408)']
 
 ### Moderate
   
-linux - ['[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)']
+linux - ['[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)']
   
-linux-aws - ['[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)']
+linux-aws - ['[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)']
   
-linux-esx - ['[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)']
+linux-esx - ['[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)']
   
-linux-secure - ['[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)']
+linux-secure - ['[CVE-2019-19922](https://nvd.nist.gov/vuln/detail/CVE-2019-19922)', '[CVE-2019-19529](https://nvd.nist.gov/vuln/detail/CVE-2019-19529)', '[CVE-2019-18282](https://nvd.nist.gov/vuln/detail/CVE-2019-18282)']
 
 ## Solution
   

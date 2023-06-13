@@ -27,7 +27,7 @@ consul - ['[CVE-2022-29153](https://nvd.nist.gov/vuln/detail/CVE-2022-29153)', '
 
 ### Moderate
   
-haproxy - ['[CVE-2023-0056](https://nvd.nist.gov/vuln/detail/CVE-2023-0056)', '[CVE-2023-0836](https://nvd.nist.gov/vuln/detail/CVE-2023-0836)']
+haproxy - ['[CVE-2023-0836](https://nvd.nist.gov/vuln/detail/CVE-2023-0836)', '[CVE-2023-0056](https://nvd.nist.gov/vuln/detail/CVE-2023-0056)']
   
 consul - ['[CVE-2022-40716](https://nvd.nist.gov/vuln/detail/CVE-2022-40716)']
 

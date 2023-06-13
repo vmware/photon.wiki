@@ -27,7 +27,7 @@ nghttp2 - ['[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)']
 
 ### Moderate
   
-libevent - ['[CVE-2016-10197](https://nvd.nist.gov/vuln/detail/CVE-2016-10197)', '[CVE-2016-10196](https://nvd.nist.gov/vuln/detail/CVE-2016-10196)', '[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)']
+libevent - ['[CVE-2016-10197](https://nvd.nist.gov/vuln/detail/CVE-2016-10197)', '[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)', '[CVE-2016-10196](https://nvd.nist.gov/vuln/detail/CVE-2016-10196)']
 
 ## Solution
   
