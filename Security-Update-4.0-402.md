@@ -23,7 +23,7 @@ Updates of ['ImageMagick', 'libarchive'] packages of Photon OS have been release
 
 ### Important
   
-ImageMagick - ['[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)']
+ImageMagick - ['[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)', '[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)']
 
 ### Moderate
   
