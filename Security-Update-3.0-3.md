@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libsolv', 'nginx', 'kubernetes', 'python3', 'perl', 'openssh'] packages of Photon OS have been released.
+Updates of ['kubernetes', 'python3', 'perl', 'openssh', 'nginx', 'libsolv'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,31 +29,21 @@ perl - ['[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)', '[C
 
 ### Important
   
-nginx - ['[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)', '[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)']
-  
 python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
+  
+nginx - ['[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)', '[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)']
 
 ### Moderate
   
-libsolv - ['[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)']
-  
 openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
+  
+libsolv - ['[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-libsolv-0.6.26-5.ph3.x86_64.rpm | size : 332K , sha256 : 27640791d124112f1e74290602cafe5a929c7c5b304f2a0eea3d425c7a56cd49 , build time : Wed, 06 Mar 2019 14:48:51 UTC
-  
-libsolv-debuginfo-0.6.26-5.ph3.x86_64.rpm | size : 48K , sha256 : 38bdfa75fb2c79ba5029289ba206bb91587c49618c526a272896fdf9dabacec2 , build time : Wed, 06 Mar 2019 14:48:51 UTC
-  
-libsolv-devel-0.6.26-5.ph3.x86_64.rpm | size : 96K , sha256 : 7adc7acf73f5ed5c6420ebfab4c298561d8c7f02dfcd00cf49cff23a02659264 , build time : Wed, 06 Mar 2019 14:48:51 UTC
-  
-nginx-1.15.3-5.ph3.x86_64.rpm | size : 544K , sha256 : b4d32a9bf112070c8c89e607c05e135c91013524fd96051d836d169eccc6578b , build time : Wed, 06 Mar 2019 14:45:35 UTC
-  
-nginx-debuginfo-1.15.3-5.ph3.x86_64.rpm | size : 4.4M , sha256 : 2725a824caaf7e2572e0cf0bc0b94d015b685aafa4bbfb2d6412bd5c1d66a268 , build time : Wed, 06 Mar 2019 14:45:35 UTC
   
 kubernetes-1.12.5-2.ph3.x86_64.rpm | size : 161M , sha256 : 6ad7c1abaca580b86fe2e0372d28e7e72f76d07a0d35ca63e8b4a82e8f8a48ab , build time : Wed, 06 Mar 2019 14:57:07 UTC
   
@@ -96,3 +86,13 @@ openssh-clients-7.8p1-2.ph3.x86_64.rpm | size : 1.4M , sha256 : 9f38b57b19fb6491
 openssh-debuginfo-7.8p1-2.ph3.x86_64.rpm | size : 4.4M , sha256 : 9d068ef63227304174a78856d73ae429935a355ea9451028939d790111d9c563 , build time : Wed, 06 Mar 2019 14:50:10 UTC
   
 openssh-server-7.8p1-2.ph3.x86_64.rpm | size : 432K , sha256 : d5d8e7ed1a3bd1cdd6e3e7a2cb15557770cdd8815b73e99fd261793342b04eee , build time : Wed, 06 Mar 2019 14:50:10 UTC
+  
+nginx-1.15.3-5.ph3.x86_64.rpm | size : 544K , sha256 : b4d32a9bf112070c8c89e607c05e135c91013524fd96051d836d169eccc6578b , build time : Wed, 06 Mar 2019 14:45:35 UTC
+  
+nginx-debuginfo-1.15.3-5.ph3.x86_64.rpm | size : 4.4M , sha256 : 2725a824caaf7e2572e0cf0bc0b94d015b685aafa4bbfb2d6412bd5c1d66a268 , build time : Wed, 06 Mar 2019 14:45:35 UTC
+  
+libsolv-0.6.26-5.ph3.x86_64.rpm | size : 332K , sha256 : 27640791d124112f1e74290602cafe5a929c7c5b304f2a0eea3d425c7a56cd49 , build time : Wed, 06 Mar 2019 14:48:51 UTC
+  
+libsolv-debuginfo-0.6.26-5.ph3.x86_64.rpm | size : 48K , sha256 : 38bdfa75fb2c79ba5029289ba206bb91587c49618c526a272896fdf9dabacec2 , build time : Wed, 06 Mar 2019 14:48:51 UTC
+  
+libsolv-devel-0.6.26-5.ph3.x86_64.rpm | size : 96K , sha256 : 7adc7acf73f5ed5c6420ebfab4c298561d8c7f02dfcd00cf49cff23a02659264 , build time : Wed, 06 Mar 2019 14:48:51 UTC
