@@ -27,7 +27,7 @@ httpd - ['[CVE-2021-40438](https://nvd.nist.gov/vuln/detail/CVE-2021-40438)']
 
 ### Important
   
-httpd - ['[CVE-2021-36160](https://nvd.nist.gov/vuln/detail/CVE-2021-36160)', '[CVE-2021-34798](https://nvd.nist.gov/vuln/detail/CVE-2021-34798)']
+httpd - ['[CVE-2021-34798](https://nvd.nist.gov/vuln/detail/CVE-2021-34798)', '[CVE-2021-36160](https://nvd.nist.gov/vuln/detail/CVE-2021-36160)']
   
 vim - ['[CVE-2021-3778](https://nvd.nist.gov/vuln/detail/CVE-2021-3778)']
 
