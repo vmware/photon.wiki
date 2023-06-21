@@ -35,7 +35,7 @@ python2 - ['[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)']
   
 yarn - ['[CVE-2019-15608](https://nvd.nist.gov/vuln/detail/CVE-2019-15608)']
   
-ansible - ['[CVE-2019-10206](https://nvd.nist.gov/vuln/detail/CVE-2019-10206)', '[CVE-2020-1735](https://nvd.nist.gov/vuln/detail/CVE-2020-1735)', '[CVE-2019-14856](https://nvd.nist.gov/vuln/detail/CVE-2019-14856)', '[CVE-2019-10217](https://nvd.nist.gov/vuln/detail/CVE-2019-10217)', '[CVE-2020-1740](https://nvd.nist.gov/vuln/detail/CVE-2020-1740)']
+ansible - ['[CVE-2020-1740](https://nvd.nist.gov/vuln/detail/CVE-2020-1740)', '[CVE-2019-14856](https://nvd.nist.gov/vuln/detail/CVE-2019-14856)', '[CVE-2019-10217](https://nvd.nist.gov/vuln/detail/CVE-2019-10217)', '[CVE-2020-1735](https://nvd.nist.gov/vuln/detail/CVE-2020-1735)', '[CVE-2019-10206](https://nvd.nist.gov/vuln/detail/CVE-2019-10206)']
   
 python3 - ['[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)']
   

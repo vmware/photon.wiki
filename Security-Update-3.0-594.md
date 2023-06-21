@@ -23,7 +23,7 @@ Updates of ['nxtgn-openssl', 'python3'] packages of Photon OS have been released
 
 ### Moderate
   
-nxtgn-openssl - ['[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)']
+nxtgn-openssl - ['[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)', '[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)']
   
 python3 - ['[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)']
 
