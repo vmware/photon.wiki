@@ -23,13 +23,13 @@ Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon
 
 ### Important
   
-linux-rt - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
+linux-rt - ['[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)']
   
-linux-secure - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
+linux-secure - ['[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)']
   
-linux-aws - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
+linux-aws - ['[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)']
   
-linux - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
+linux - ['[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)']
 
 ## Solution
   

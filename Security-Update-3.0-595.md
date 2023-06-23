@@ -27,7 +27,7 @@ ImageMagick - ['[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152
 
 ### Moderate
   
-openssl - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)']
+openssl - ['[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)', '[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)']
 
 ## Solution
   

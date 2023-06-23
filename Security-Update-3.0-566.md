@@ -23,7 +23,7 @@ Updates of ['haproxy'] packages of Photon OS have been released.
 
 ### Moderate
   
-haproxy - ['[CVE-2023-0836](https://nvd.nist.gov/vuln/detail/CVE-2023-0836)', '[CVE-2023-0056](https://nvd.nist.gov/vuln/detail/CVE-2023-0056)']
+haproxy - ['[CVE-2023-0056](https://nvd.nist.gov/vuln/detail/CVE-2023-0056)', '[CVE-2023-0836](https://nvd.nist.gov/vuln/detail/CVE-2023-0836)']
 
 ## Solution
   

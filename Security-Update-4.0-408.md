@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['open-vm-tools'] packages of Photon OS have been released.
+Updates of ['sysstat', 'open-vm-tools'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
+  
+sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
   
 open-vm-tools - ['[CVE-2023-20867](https://nvd.nist.gov/vuln/detail/CVE-2023-20867)']
 
@@ -30,6 +32,8 @@ open-vm-tools - ['[CVE-2023-20867](https://nvd.nist.gov/vuln/detail/CVE-2023-208
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+sysstat-12.7.2-1.ph4.x86_64.rpm | size : 480K , sha256 : 9f8afe73e367c5c03a3c349fb745e767f9aa3219f1895bd9ce0ab6328317f2c1 , build time : Tue, 13 Jun 2023 18:31:31 UTC
   
 open-vm-tools-12.2.0-2.ph4.x86_64.rpm | size : 828K , sha256 : 657b5e0c79faf54ba8663b03b2bef18b7429b4103b40ba8c5964e0b24e9b637b , build time : Tue, 13 Jun 2023 18:31:31 UTC
   
