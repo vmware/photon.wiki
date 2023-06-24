@@ -27,7 +27,7 @@ curl - ['[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)', '[C
 
 ### Moderate
   
-curl - ['[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)', '[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)']
+curl - ['[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)']
 
 ## Solution
   

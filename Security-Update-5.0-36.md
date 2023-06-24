@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0036
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2023-06-22
   
@@ -18,12 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['binutils', 'nmap'] packages of Photon OS have been released.
+Updates of ['binutils', 'nmap', 'libXi'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
 nmap - ['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)']
+
+### Important
+  
+libXi - ['[CVE-2016-7945](https://nvd.nist.gov/vuln/detail/CVE-2016-7945)', '[CVE-2016-7946](https://nvd.nist.gov/vuln/detail/CVE-2016-7946)']
 
 ### Moderate
   
@@ -44,3 +48,7 @@ binutils-libs-2.39-3.ph5.x86_64.rpm | size : 952K , sha256 : 58d8c4e6093e31f0497
 nmap-7.93-7.ph5.x86_64.rpm | size : 4.8M , sha256 : 87f49e8654b844c644d4b7be7db84a3fdc13c16ffbd1f855909e659f7cae2792 , build time : Thu, 22 Jun 2023 17:44:56 UTC
   
 nmap-ncat-7.93-7.ph5.x86_64.rpm | size : 108K , sha256 : b8d5e587750b4d43fb0d49b9cee5962fba29c0dacdf4461be4c2b4ba8f6b4dad , build time : Thu, 22 Jun 2023 17:44:56 UTC
+  
+libXi-1.7.10-1.ph5.x86_64.rpm | size : 36K , sha256 : 59ba397438f914c2532bbbb9e829a57e85c112bd716b69d956526d92526cd8f6 , build time : Thu, 22 Jun 2023 17:44:58 UTC
+  
+libXi-devel-1.7.10-1.ph5.x86_64.rpm | size : 164K , sha256 : 6ad7d91f4c75221c281ec3b1786e731bc33d749545d5b9c9266bc675493349b9 , build time : Thu, 22 Jun 2023 17:44:58 UTC
