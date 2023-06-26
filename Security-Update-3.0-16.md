@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['tar', 'wget', 'polkit', 'libvirt', 'python3', 'python2', 'u-boot', 'dhcp'] packages of Photon OS have been released.
+Updates of ['wget', 'polkit', 'libvirt', 'u-boot', 'python3', 'python2', 'dhcp', 'tar'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,11 +31,9 @@ u-boot - ['[CVE-2019-11059](https://nvd.nist.gov/vuln/detail/CVE-2019-11059)']
   
 wget - ['[CVE-2018-20483](https://nvd.nist.gov/vuln/detail/CVE-2018-20483)']
   
-dhcp - ['[CVE-2018-5733](https://nvd.nist.gov/vuln/detail/CVE-2018-5733)', '[CVE-2017-3144](https://nvd.nist.gov/vuln/detail/CVE-2017-3144)']
+dhcp - ['[CVE-2017-3144](https://nvd.nist.gov/vuln/detail/CVE-2017-3144)', '[CVE-2018-5733](https://nvd.nist.gov/vuln/detail/CVE-2018-5733)']
 
 ### Moderate
-  
-tar - ['[CVE-2018-20482](https://nvd.nist.gov/vuln/detail/CVE-2018-20482)']
   
 polkit - ['[CVE-2019-6133](https://nvd.nist.gov/vuln/detail/CVE-2019-6133)']
   
@@ -44,16 +42,14 @@ libvirt - ['[CVE-2019-3840](https://nvd.nist.gov/vuln/detail/CVE-2019-3840)']
 python3 - ['[CVE-2019-9740](https://nvd.nist.gov/vuln/detail/CVE-2019-9740)', '[CVE-2019-9947](https://nvd.nist.gov/vuln/detail/CVE-2019-9947)']
   
 python2 - ['[CVE-2019-9740](https://nvd.nist.gov/vuln/detail/CVE-2019-9740)', '[CVE-2019-9947](https://nvd.nist.gov/vuln/detail/CVE-2019-9947)']
+  
+tar - ['[CVE-2018-20482](https://nvd.nist.gov/vuln/detail/CVE-2018-20482)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-tar-1.30-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 4e0f1936a31c186509c03cc87e5c8bb1d98924c2319a8da6164f187d514601ad , build time : Wed, 29 May 2019 19:59:51 UTC
-  
-tar-debuginfo-1.30-3.ph3.x86_64.rpm | size : 1.1M , sha256 : a2b73c57dd1e75455fa3717084ff710612320f568776620331d4770b628c4404 , build time : Wed, 29 May 2019 19:59:51 UTC
   
 wget-1.20.3-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 783d35142e1c83a7eec820fe1585c7881c5c41bc463662409ff1c8490bf49d31 , build time : Wed, 29 May 2019 20:01:36 UTC
   
@@ -114,3 +110,7 @@ dhcp-devel-4.3.5-5.ph3.x86_64.rpm | size : 24K , sha256 : 034933170fbe8625ca3803
 dhcp-libs-4.3.5-5.ph3.x86_64.rpm | size : 68K , sha256 : 2825023d7d2191310579a357ac95734d242992a645e7b3fc5a8a755e1602b8df , build time : Wed, 29 May 2019 20:06:26 UTC
   
 dhcp-server-4.3.5-5.ph3.x86_64.rpm | size : 2.6M , sha256 : cf226706d956414c78baefb0ca8ecfbadd2311c51a5e3392f62c1fd9857ef4b7 , build time : Wed, 29 May 2019 20:06:26 UTC
+  
+tar-1.30-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 4e0f1936a31c186509c03cc87e5c8bb1d98924c2319a8da6164f187d514601ad , build time : Wed, 29 May 2019 19:59:51 UTC
+  
+tar-debuginfo-1.30-3.ph3.x86_64.rpm | size : 1.1M , sha256 : a2b73c57dd1e75455fa3717084ff710612320f568776620331d4770b628c4404 , build time : Wed, 29 May 2019 19:59:51 UTC

@@ -25,7 +25,7 @@ Updates of ['redis', 'bluez'] packages of Photon OS have been released.
   
 redis - ['[CVE-2023-28856](https://nvd.nist.gov/vuln/detail/CVE-2023-28856)']
   
-bluez - ['[CVE-2022-3563](https://nvd.nist.gov/vuln/detail/CVE-2022-3563)', '[CVE-2022-3637](https://nvd.nist.gov/vuln/detail/CVE-2022-3637)', '[CVE-2021-43400](https://nvd.nist.gov/vuln/detail/CVE-2021-43400)']
+bluez - ['[CVE-2022-3637](https://nvd.nist.gov/vuln/detail/CVE-2022-3637)', '[CVE-2021-43400](https://nvd.nist.gov/vuln/detail/CVE-2021-43400)', '[CVE-2022-3563](https://nvd.nist.gov/vuln/detail/CVE-2022-3563)']
 
 ## Solution
   
