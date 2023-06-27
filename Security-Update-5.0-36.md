@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0036
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate', 'Low']
   
 Issue date      : 2023-06-22
   
@@ -28,10 +28,18 @@ nmap - ['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)']
 ### Important
   
 libXi - ['[CVE-2016-7946](https://nvd.nist.gov/vuln/detail/CVE-2016-7946)', '[CVE-2016-7945](https://nvd.nist.gov/vuln/detail/CVE-2016-7945)']
+  
+nmap - ['[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)', '[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']
 
 ### Moderate
   
 binutils - ['[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
+  
+nmap - ['[CVE-2020-24369](https://nvd.nist.gov/vuln/detail/CVE-2020-24369)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)', '[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)']
+
+### Low
+  
+nmap - ['[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)']
 
 ## Solution
   

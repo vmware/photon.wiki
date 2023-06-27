@@ -33,7 +33,7 @@ nodejs - ['[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)', '
   
 gnupg - ['[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)']
   
-nodejs - ['[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)']
+nodejs - ['[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)']
 
 ### Low
   
