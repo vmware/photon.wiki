@@ -18,49 +18,43 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'influxdb', 'vim', 'haproxy', 'linux-secure', 'tcpdump'] packages of Photon OS have been released.
+Updates of ['linux', 'haproxy', 'linux-secure', 'linux-rt', 'influxdb', 'tcpdump', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-influxdb - ['[CVE-2022-36640](https://nvd.nist.gov/vuln/detail/CVE-2022-36640)']
-  
 haproxy - ['[CVE-2023-25725](https://nvd.nist.gov/vuln/detail/CVE-2023-25725)']
+  
+influxdb - ['[CVE-2022-36640](https://nvd.nist.gov/vuln/detail/CVE-2022-36640)']
 
 ### Important
   
-linux-rt - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
+linux - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
-linux - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
+linux-secure - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
-vim - ['[CVE-2023-2426](https://nvd.nist.gov/vuln/detail/CVE-2023-2426)']
-  
-linux-secure - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
+linux-rt - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
 tcpdump - ['[CVE-2023-1801](https://nvd.nist.gov/vuln/detail/CVE-2023-1801)']
+  
+vim - ['[CVE-2023-2426](https://nvd.nist.gov/vuln/detail/CVE-2023-2426)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2023-28866](https://nvd.nist.gov/vuln/detail/CVE-2023-28866)', '[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)', '[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)', '[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
+linux - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)', '[CVE-2023-28866](https://nvd.nist.gov/vuln/detail/CVE-2023-28866)', '[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)']
   
-linux - ['[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2023-28866](https://nvd.nist.gov/vuln/detail/CVE-2023-28866)', '[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)', '[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)', '[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
+linux-secure - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)']
   
-vim - ['[CVE-2023-2610](https://nvd.nist.gov/vuln/detail/CVE-2023-2610)', '[CVE-2023-1264](https://nvd.nist.gov/vuln/detail/CVE-2023-1264)', '[CVE-2023-2609](https://nvd.nist.gov/vuln/detail/CVE-2023-2609)', '[CVE-2023-1170](https://nvd.nist.gov/vuln/detail/CVE-2023-1170)', '[CVE-2023-1355](https://nvd.nist.gov/vuln/detail/CVE-2023-1355)', '[CVE-2023-1175](https://nvd.nist.gov/vuln/detail/CVE-2023-1175)', '[CVE-2023-1127](https://nvd.nist.gov/vuln/detail/CVE-2023-1127)']
+linux-rt - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)', '[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)', '[CVE-2023-28866](https://nvd.nist.gov/vuln/detail/CVE-2023-28866)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)']
   
-linux-secure - ['[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)', '[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)', '[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
+vim - ['[CVE-2023-1175](https://nvd.nist.gov/vuln/detail/CVE-2023-1175)', '[CVE-2023-1170](https://nvd.nist.gov/vuln/detail/CVE-2023-1170)', '[CVE-2023-1355](https://nvd.nist.gov/vuln/detail/CVE-2023-1355)', '[CVE-2023-1127](https://nvd.nist.gov/vuln/detail/CVE-2023-1127)', '[CVE-2023-2609](https://nvd.nist.gov/vuln/detail/CVE-2023-2609)', '[CVE-2023-2610](https://nvd.nist.gov/vuln/detail/CVE-2023-2610)', '[CVE-2023-1264](https://nvd.nist.gov/vuln/detail/CVE-2023-1264)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-6.1.28-1.ph5.x86_64.rpm | size : 32M , sha256 : 4342bbcdbd6b785b9bd77c260f53cc17ff023f0f319bb51067a515973a29a906 , build time : Mon, 22 May 2023 16:57:01 UTC
-  
-linux-rt-devel-6.1.28-1.ph5.x86_64.rpm | size : 12M , sha256 : c4f80122e769e00ce78ef09e7341e69baa8b5f89ad2c4c1b87a9a8f16eb7b1a4 , build time : Mon, 22 May 2023 15:23:05 UTC
-  
-linux-rt-docs-6.1.28-1.ph5.x86_64.rpm | size : 9.2M , sha256 : 82e06cace1766aafff38e8c005f6998366cc3dfdc322dab533a25d6a9da3ca82 , build time : Mon, 22 May 2023 15:23:05 UTC
   
 linux-6.1.28-1.ph5.x86_64.rpm | size : 34M , sha256 : 5d028f671dc4685c04e1c3781901d1641854aa361b07f05841bd80e739a8efaf , build time : Mon, 22 May 2023 16:55:24 UTC
   
@@ -96,12 +90,6 @@ linux-secure-docs-6.1.28-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 1f339fc6f1c0f
   
 linux-tools-6.1.28-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 18d5b7c58839ae7ac40630abae0932cc993f9764e8daf9526303f963e90ac9ed , build time : Mon, 22 May 2023 15:23:05 UTC
   
-influxdb-1.8.10-1.ph5.x86_64.rpm | size : 29M , sha256 : fff2b6098bc0290ec94d6294549f4a1b8b41be616def135310aed9f85d3d7a12 , build time : Mon, 22 May 2023 15:23:05 UTC
-  
-vim-9.0.1532-1.ph5.x86_64.rpm | size : 1.6M , sha256 : 4c9fefb8ff19491ac4c10af2712d0df7acaaf84eaf9baf781d9726c0d577e7dc , build time : Mon, 22 May 2023 15:22:03 UTC
-  
-vim-extra-9.0.1532-1.ph5.x86_64.rpm | size : 7.4M , sha256 : 237be74bebece52c0606f218f5cb4d3d094917399b7a4ad574ba2886d3492473 , build time : Mon, 22 May 2023 15:22:03 UTC
-  
 haproxy-2.7.3-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 58ebb19492d1778019a63d2a278bdac89fe366e0ffe5818a25a39616f3618163 , build time : Mon, 22 May 2023 15:22:49 UTC
   
 haproxy-dataplaneapi-2.7.1-4.ph5.x86_64.rpm | size : 6.6M , sha256 : be8523b061f0cf24955772145ceb6e5ac512772891803a27a80996608d4fbef4 , build time : Mon, 22 May 2023 15:27:07 UTC
@@ -114,4 +102,16 @@ linux-secure-devel-6.1.28-2.ph5.x86_64.rpm | size : 12M , sha256 : b88e950e5a989
   
 linux-secure-docs-6.1.28-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 1f339fc6f1c0f429ececd16e570da515e60ae6f3e1d519af9eb0c9cd50b870ac , build time : Mon, 22 May 2023 15:22:15 UTC
   
+linux-rt-6.1.28-1.ph5.x86_64.rpm | size : 32M , sha256 : 4342bbcdbd6b785b9bd77c260f53cc17ff023f0f319bb51067a515973a29a906 , build time : Mon, 22 May 2023 16:57:01 UTC
+  
+linux-rt-devel-6.1.28-1.ph5.x86_64.rpm | size : 12M , sha256 : c4f80122e769e00ce78ef09e7341e69baa8b5f89ad2c4c1b87a9a8f16eb7b1a4 , build time : Mon, 22 May 2023 15:23:05 UTC
+  
+linux-rt-docs-6.1.28-1.ph5.x86_64.rpm | size : 9.2M , sha256 : 82e06cace1766aafff38e8c005f6998366cc3dfdc322dab533a25d6a9da3ca82 , build time : Mon, 22 May 2023 15:23:05 UTC
+  
+influxdb-1.8.10-1.ph5.x86_64.rpm | size : 29M , sha256 : fff2b6098bc0290ec94d6294549f4a1b8b41be616def135310aed9f85d3d7a12 , build time : Mon, 22 May 2023 15:23:05 UTC
+  
 tcpdump-4.99.4-1.ph5.x86_64.rpm | size : 468K , sha256 : da8be813cc44b406e971496ff1e561e4187edbfe34602cf84c88d223ba141784 , build time : Mon, 22 May 2023 15:24:37 UTC
+  
+vim-9.0.1532-1.ph5.x86_64.rpm | size : 1.6M , sha256 : 4c9fefb8ff19491ac4c10af2712d0df7acaaf84eaf9baf781d9726c0d577e7dc , build time : Mon, 22 May 2023 15:22:03 UTC
+  
+vim-extra-9.0.1532-1.ph5.x86_64.rpm | size : 7.4M , sha256 : 237be74bebece52c0606f218f5cb4d3d094917399b7a4ad574ba2886d3492473 , build time : Mon, 22 May 2023 15:22:03 UTC
