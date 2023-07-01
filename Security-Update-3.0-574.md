@@ -23,9 +23,9 @@ Updates of ['net-snmp', 'wireshark'] packages of Photon OS have been released.
 
 ### Moderate
   
-net-snmp - ['[CVE-2022-44792](https://nvd.nist.gov/vuln/detail/CVE-2022-44792)', '[CVE-2022-44793](https://nvd.nist.gov/vuln/detail/CVE-2022-44793)']
+net-snmp - ['[CVE-2022-44793](https://nvd.nist.gov/vuln/detail/CVE-2022-44793)', '[CVE-2022-44792](https://nvd.nist.gov/vuln/detail/CVE-2022-44792)']
   
-wireshark - ['[CVE-2023-0414](https://nvd.nist.gov/vuln/detail/CVE-2023-0414)', '[CVE-2023-1993](https://nvd.nist.gov/vuln/detail/CVE-2023-1993)', '[CVE-2023-1992](https://nvd.nist.gov/vuln/detail/CVE-2023-1992)', '[CVE-2023-1994](https://nvd.nist.gov/vuln/detail/CVE-2023-1994)', '[CVE-2022-4344](https://nvd.nist.gov/vuln/detail/CVE-2022-4344)']
+wireshark - ['[CVE-2023-1993](https://nvd.nist.gov/vuln/detail/CVE-2023-1993)', '[CVE-2023-0414](https://nvd.nist.gov/vuln/detail/CVE-2023-0414)', '[CVE-2023-1994](https://nvd.nist.gov/vuln/detail/CVE-2023-1994)', '[CVE-2022-4344](https://nvd.nist.gov/vuln/detail/CVE-2022-4344)', '[CVE-2023-1992](https://nvd.nist.gov/vuln/detail/CVE-2023-1992)']
 
 ## Solution
   
