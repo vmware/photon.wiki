@@ -18,20 +18,26 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['calico', 'bindutils'] packages of Photon OS have been released.
+Updates of ['pmd-ng', 'calico', 'bindutils', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-calico - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
+pmd-ng - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
   
-bindutils - ['[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)', '[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)']
+calico - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
+  
+bindutils - ['[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)', '[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)']
+  
+go - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+pmd-ng-0.1-3.ph5.x86_64.rpm | size : 6.8M , sha256 : 1c442d3485467dcd28543ba0ebf8f2e831606e2584b20c67340f23ca07b54f1b , build time : Fri, 23 Jun 2023 11:55:21 UTC
   
 calico-3.25.0-5.ph5.x86_64.rpm | size : 15M , sha256 : b79233970d882fe71cf734f9ad783e524b8d78a7b9a5c4ca05dc7da12524dc3d , build time : Fri, 23 Jun 2023 11:44:24 UTC
   
@@ -52,3 +58,7 @@ bindutils-9.19.14-1.ph5.x86_64.rpm | size : 540K , sha256 : 6d500c46a1564386beb3
 bindutils-devel-9.19.14-1.ph5.x86_64.rpm | size : 320K , sha256 : 729c5cc4f9c53f145c9e307220936b0b4dfeab5a398a27ac26a3260a3a60554c , build time : Fri, 23 Jun 2023 11:38:58 UTC
   
 bindutils-libs-9.19.14-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 9e0b04d5a398fa67b73b822745a8fc6d4a4db271eb241e979eabf22212a7f468 , build time : Fri, 23 Jun 2023 11:38:58 UTC
+  
+go-1.20.5-1.ph5.x86_64.rpm | size : 76M , sha256 : 3ac11db9f10225ae1ca2c958e7454328a1b8291590e575fef1e8c69c16aeab4c , build time : Fri, 23 Jun 2023 11:38:59 UTC
+  
+go-md2man-2.0.2-4.ph5.x86_64.rpm | size : 732K , sha256 : 92197e75e0068fbbf0ed35ae188178e5cd3296bbc755a052a86d0e3851aa24d8 , build time : Fri, 23 Jun 2023 11:44:15 UTC
