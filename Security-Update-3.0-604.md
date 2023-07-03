@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0604
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-06-27
   
@@ -18,18 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['binutils'] packages of Photon OS have been released.
+Updates of ['docker-compose', 'binutils'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Important
+  
+docker-compose - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
 
 ### Moderate
   
-binutils - ['[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)']
+binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+docker-compose-2.19.0-1.ph3.x86_64.rpm | size : 17M , sha256 : 542aea6b45a3aae724c998c5ba7ee85cda294ebb0e7bf7fab9f8b1b13f6b50dd , build time : Mon, 26 Jun 2023 21:52:52 UTC
   
 binutils-2.32-8.ph3.x86_64.rpm | size : 7.8M , sha256 : 7e36616010327b9aa18229136e768c67438e4faeda230eca4b274e31bd1f42ca , build time : Mon, 26 Jun 2023 21:51:23 UTC
   

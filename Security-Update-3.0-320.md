@@ -25,7 +25,7 @@ Updates of ['strongswan', 'redis'] packages of Photon OS have been released.
   
 strongswan - ['[CVE-2021-41991](https://nvd.nist.gov/vuln/detail/CVE-2021-41991)', '[CVE-2021-41990](https://nvd.nist.gov/vuln/detail/CVE-2021-41990)']
   
-redis - ['[CVE-2021-41099](https://nvd.nist.gov/vuln/detail/CVE-2021-41099)', '[CVE-2021-32626](https://nvd.nist.gov/vuln/detail/CVE-2021-32626)', '[CVE-2021-32687](https://nvd.nist.gov/vuln/detail/CVE-2021-32687)', '[CVE-2021-32675](https://nvd.nist.gov/vuln/detail/CVE-2021-32675)', '[CVE-2021-32628](https://nvd.nist.gov/vuln/detail/CVE-2021-32628)', '[CVE-2021-32627](https://nvd.nist.gov/vuln/detail/CVE-2021-32627)', '[CVE-2021-32762](https://nvd.nist.gov/vuln/detail/CVE-2021-32762)']
+redis - ['[CVE-2021-41099](https://nvd.nist.gov/vuln/detail/CVE-2021-41099)', '[CVE-2021-32626](https://nvd.nist.gov/vuln/detail/CVE-2021-32626)', '[CVE-2021-32627](https://nvd.nist.gov/vuln/detail/CVE-2021-32627)', '[CVE-2021-32762](https://nvd.nist.gov/vuln/detail/CVE-2021-32762)', '[CVE-2021-32675](https://nvd.nist.gov/vuln/detail/CVE-2021-32675)', '[CVE-2021-32628](https://nvd.nist.gov/vuln/detail/CVE-2021-32628)', '[CVE-2021-32687](https://nvd.nist.gov/vuln/detail/CVE-2021-32687)']
 
 ## Solution
   

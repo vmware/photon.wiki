@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['ntp', 'libtiff', 'docker-compose', 'libXi', 'binutils', 'bindutils', 'protobuf', 'kube-bench'] packages of Photon OS have been released.
+Updates of ['bindutils', 'protobuf', 'docker-compose', 'libtiff', 'libXi', 'binutils', 'kube-bench', 'ntp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,49 +27,27 @@ kube-bench - ['[CVE-2019-15562](https://nvd.nist.gov/vuln/detail/CVE-2019-15562)
 
 ### Important
   
-ntp - ['[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)']
-  
-libtiff - ['[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)', '[CVE-2023-25434](https://nvd.nist.gov/vuln/detail/CVE-2023-25434)', '[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)', '[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)', '[CVE-2023-26965](https://nvd.nist.gov/vuln/detail/CVE-2023-26965)', '[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)', '[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)', '[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)', '[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)']
+bindutils - ['[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)', '[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)']
   
 docker-compose - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
+libtiff - ['[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)', '[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)', '[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)', '[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)', '[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)', '[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)', '[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)', '[CVE-2023-26965](https://nvd.nist.gov/vuln/detail/CVE-2023-26965)', '[CVE-2023-25434](https://nvd.nist.gov/vuln/detail/CVE-2023-25434)']
+  
 libXi - ['[CVE-2016-7945](https://nvd.nist.gov/vuln/detail/CVE-2016-7945)', '[CVE-2016-7946](https://nvd.nist.gov/vuln/detail/CVE-2016-7946)']
   
-bindutils - ['[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)', '[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)']
+ntp - ['[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)']
 
 ### Moderate
   
-binutils - ['[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)']
-  
 protobuf - ['[CVE-2022-3509](https://nvd.nist.gov/vuln/detail/CVE-2022-3509)']
+  
+binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-ntp-4.2.8p16-1.ph4.x86_64.rpm | size : 2.0M , sha256 : 757822ccb546d94afc443f4d01b5c398334f7a52b9af2a53b7fe681f45e708bc , build time : Thu, 29 Jun 2023 22:33:20 UTC
-  
-ntp-perl-4.2.8p16-1.ph4.x86_64.rpm | size : 28K , sha256 : 548874f2160b3d77be9b64fc04c74ef1488415566cff189e6f200986e185fcf8 , build time : Thu, 29 Jun 2023 22:33:20 UTC
-  
-libtiff-4.5.1-1.ph4.x86_64.rpm | size : 380K , sha256 : a7b3a343265919e493ff18437f347eecbec99c93b7896b7d8958d911d08af1af , build time : Thu, 29 Jun 2023 22:24:45 UTC
-  
-libtiff-devel-4.5.1-1.ph4.x86_64.rpm | size : 152K , sha256 : 493bf66c279f40fff0f0ec011e272c209905e504f25f639d20d7775b737d57bf , build time : Thu, 29 Jun 2023 22:24:45 UTC
-  
-docker-compose-2.19.0-1.ph4.x86_64.rpm | size : 13M , sha256 : acd54877c6a446dcc03b9fe38ad015bdbd2dbd08dce18442ef58826cd4fae265 , build time : Thu, 29 Jun 2023 22:26:26 UTC
-  
-libXi-1.7.10-1.ph4.x86_64.rpm | size : 36K , sha256 : 347b8845d064e49d89407899f7209d9474354a105c3321dd4cd788c3f50cb7b6 , build time : Thu, 29 Jun 2023 22:24:45 UTC
-  
-libXi-devel-1.7.10-1.ph4.x86_64.rpm | size : 164K , sha256 : 7b9e5e3af10302c33e2ec740448048ab95eb94b65f32d23def9fb6df83f8881f , build time : Thu, 29 Jun 2023 22:24:45 UTC
-  
-binutils-2.35-8.ph4.x86_64.rpm | size : 4.6M , sha256 : bfbdeeee7ef3976714cea35efae28cf2828db25581906da4685e26ccc4be1529 , build time : Thu, 29 Jun 2023 22:20:44 UTC
-  
-binutils-aarch64-linux-gnu-2.35-3.ph4.x86_64.rpm | size : 2.8M , sha256 : e5434c37a23d80a5c4f2abae784e6ee7ca86fcc6d615d9d87d204b8946573283 , build time : Thu, 29 Jun 2023 22:24:37 UTC
-  
-binutils-devel-2.35-8.ph4.x86_64.rpm | size : 1.1M , sha256 : 0ab1295e84e767c4fdc045bfe450cac5e5f47191cd5807147837ef09e5e841c1 , build time : Thu, 29 Jun 2023 22:20:44 UTC
-  
-binutils-libs-2.35-8.ph4.x86_64.rpm | size : 884K , sha256 : 4b43dc90c18bf64e7440b481887a80d21f2b7a31200f1915ebec9d14ba74d3eb , build time : Thu, 29 Jun 2023 22:20:44 UTC
   
 bindutils-9.16.38-4.ph4.x86_64.rpm | size : 2.0M , sha256 : 601af28f1f6637b96790f1db199c1771ae8be726a7601074de2b15adb07c469b , build time : Thu, 29 Jun 2023 22:24:39 UTC
   
@@ -89,4 +67,26 @@ protobuf-python3-3.19.6-2.ph4.x86_64.rpm | size : 232K , sha256 : a0e3d03a4f22d8
   
 protobuf-static-3.19.6-2.ph4.x86_64.rpm | size : 8.0K , sha256 : 84a3db4cd49adda114d4d7aec20632ac425631d132caab909ad9a078931ae729 , build time : Thu, 29 Jun 2023 22:24:50 UTC
   
+docker-compose-2.19.0-1.ph4.x86_64.rpm | size : 13M , sha256 : acd54877c6a446dcc03b9fe38ad015bdbd2dbd08dce18442ef58826cd4fae265 , build time : Thu, 29 Jun 2023 22:26:26 UTC
+  
+libtiff-4.5.1-1.ph4.x86_64.rpm | size : 380K , sha256 : a7b3a343265919e493ff18437f347eecbec99c93b7896b7d8958d911d08af1af , build time : Thu, 29 Jun 2023 22:24:45 UTC
+  
+libtiff-devel-4.5.1-1.ph4.x86_64.rpm | size : 152K , sha256 : 493bf66c279f40fff0f0ec011e272c209905e504f25f639d20d7775b737d57bf , build time : Thu, 29 Jun 2023 22:24:45 UTC
+  
+libXi-1.7.10-1.ph4.x86_64.rpm | size : 36K , sha256 : 347b8845d064e49d89407899f7209d9474354a105c3321dd4cd788c3f50cb7b6 , build time : Thu, 29 Jun 2023 22:24:45 UTC
+  
+libXi-devel-1.7.10-1.ph4.x86_64.rpm | size : 164K , sha256 : 7b9e5e3af10302c33e2ec740448048ab95eb94b65f32d23def9fb6df83f8881f , build time : Thu, 29 Jun 2023 22:24:45 UTC
+  
+binutils-2.35-8.ph4.x86_64.rpm | size : 4.6M , sha256 : bfbdeeee7ef3976714cea35efae28cf2828db25581906da4685e26ccc4be1529 , build time : Thu, 29 Jun 2023 22:20:44 UTC
+  
+binutils-aarch64-linux-gnu-2.35-3.ph4.x86_64.rpm | size : 2.8M , sha256 : e5434c37a23d80a5c4f2abae784e6ee7ca86fcc6d615d9d87d204b8946573283 , build time : Thu, 29 Jun 2023 22:24:37 UTC
+  
+binutils-devel-2.35-8.ph4.x86_64.rpm | size : 1.1M , sha256 : 0ab1295e84e767c4fdc045bfe450cac5e5f47191cd5807147837ef09e5e841c1 , build time : Thu, 29 Jun 2023 22:20:44 UTC
+  
+binutils-libs-2.35-8.ph4.x86_64.rpm | size : 884K , sha256 : 4b43dc90c18bf64e7440b481887a80d21f2b7a31200f1915ebec9d14ba74d3eb , build time : Thu, 29 Jun 2023 22:20:44 UTC
+  
 kube-bench-0.6.12-1.ph4.x86_64.rpm | size : 4.9M , sha256 : 75965611704777973c1200c756a3e67cd1d33c87f577ea8fbbd1bd31e32c3076 , build time : Thu, 29 Jun 2023 22:26:27 UTC
+  
+ntp-4.2.8p16-1.ph4.x86_64.rpm | size : 2.0M , sha256 : 757822ccb546d94afc443f4d01b5c398334f7a52b9af2a53b7fe681f45e708bc , build time : Thu, 29 Jun 2023 22:33:20 UTC
+  
+ntp-perl-4.2.8p16-1.ph4.x86_64.rpm | size : 28K , sha256 : 548874f2160b3d77be9b64fc04c74ef1488415566cff189e6f200986e185fcf8 , build time : Thu, 29 Jun 2023 22:33:20 UTC
