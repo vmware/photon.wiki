@@ -23,7 +23,7 @@ Updates of ['freetype2'] packages of Photon OS have been released.
 
 ### Important
   
-freetype2 - ['[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)', '[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)']
+freetype2 - ['[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)', '[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)']
 
 ## Solution
   

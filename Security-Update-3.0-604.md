@@ -27,7 +27,7 @@ docker-compose - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25
 
 ### Moderate
   
-binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)']
+binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)']
 
 ## Solution
   
