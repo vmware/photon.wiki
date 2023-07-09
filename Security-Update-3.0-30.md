@@ -18,47 +18,37 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux', 'linux-aws', 'python3'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'linux-aws', 'linux-secure', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)']
+linux-esx - ['[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)']
   
-linux-esx - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)']
+linux - ['[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)']
   
-linux - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)']
+linux-aws - ['[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)']
   
-linux-aws - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)']
+linux-secure - ['[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)']
   
 python3 - ['[CVE-2019-16056](https://nvd.nist.gov/vuln/detail/CVE-2019-16056)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux-esx - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
   
-linux-esx - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
   
-linux - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux-aws - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
   
-linux-aws - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux-secure - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.72-1.ph3.x86_64.rpm | size : 23M , sha256 : 962876a95d9b321fdc41715cecd30d510aea5199ce1a7f0d501548b110db1084 , build time : Sat, 21 Sep 2019 02:41:38 UTC
-  
-linux-secure-debuginfo-4.19.72-1.ph3.x86_64.rpm | size : 204M , sha256 : 6c8f4ab095a36c2e576d01316ec11851be03f981723242d25e496ca5fac00271 , build time : Sat, 21 Sep 2019 00:31:09 UTC
-  
-linux-secure-devel-4.19.72-1.ph3.x86_64.rpm | size : 13M , sha256 : 80c953ae1d0a626c39ed2800fb40bdcbc6f51995fcbc65a5d062c1fc855c510f , build time : Sat, 21 Sep 2019 00:31:09 UTC
-  
-linux-secure-docs-4.19.72-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 6c1121648c6219d0e3dcd348e72c384bd08707e118e9651b21e11351b817e022 , build time : Sat, 21 Sep 2019 00:31:09 UTC
-  
-linux-secure-lkcm-4.19.72-1.ph3.x86_64.rpm | size : 24K , sha256 : 39204bb0a6f28b17f96b17698207d2159bf0128824e666d9dc36fb76bc80153c , build time : Sat, 21 Sep 2019 00:31:09 UTC
   
 linux-esx-4.19.72-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 6dd2cf32641e65b059b223bd0a7c67fbe51f21116e188d51a14f17945e49a6df , build time : Sat, 21 Sep 2019 02:41:30 UTC
   
@@ -131,6 +121,16 @@ linux-aws-drivers-gpu-4.19.72-1.ph3.x86_64.rpm | size : 1.5M , sha256 : 3051460c
 linux-aws-oprofile-4.19.72-1.ph3.x86_64.rpm | size : 32K , sha256 : b167975a44dfb43e5d5350bbff83fa94aa2597263237397aea9b1a00549036aa , build time : Sat, 21 Sep 2019 00:28:45 UTC
   
 linux-aws-sound-4.19.72-1.ph3.x86_64.rpm | size : 240K , sha256 : fa53b563cd86da212dd87118e7db0caf728b03e4451805de89621868a4cfda8b , build time : Sat, 21 Sep 2019 00:28:45 UTC
+  
+linux-secure-4.19.72-1.ph3.x86_64.rpm | size : 23M , sha256 : 962876a95d9b321fdc41715cecd30d510aea5199ce1a7f0d501548b110db1084 , build time : Sat, 21 Sep 2019 02:41:38 UTC
+  
+linux-secure-debuginfo-4.19.72-1.ph3.x86_64.rpm | size : 204M , sha256 : 6c8f4ab095a36c2e576d01316ec11851be03f981723242d25e496ca5fac00271 , build time : Sat, 21 Sep 2019 00:31:09 UTC
+  
+linux-secure-devel-4.19.72-1.ph3.x86_64.rpm | size : 13M , sha256 : 80c953ae1d0a626c39ed2800fb40bdcbc6f51995fcbc65a5d062c1fc855c510f , build time : Sat, 21 Sep 2019 00:31:09 UTC
+  
+linux-secure-docs-4.19.72-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 6c1121648c6219d0e3dcd348e72c384bd08707e118e9651b21e11351b817e022 , build time : Sat, 21 Sep 2019 00:31:09 UTC
+  
+linux-secure-lkcm-4.19.72-1.ph3.x86_64.rpm | size : 24K , sha256 : 39204bb0a6f28b17f96b17698207d2159bf0128824e666d9dc36fb76bc80153c , build time : Sat, 21 Sep 2019 00:31:09 UTC
   
 python3-3.7.3-3.ph3.x86_64.rpm | size : 1.1M , sha256 : bb64630a0e128b2ef4b723bfcd5c273771abb095e8d563bddf5a153a152869c4 , build time : Fri, 20 Sep 2019 23:45:04 UTC
   

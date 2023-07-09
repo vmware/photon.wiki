@@ -18,18 +18,18 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['go', 'pmd-ng', 'bindutils', 'calico'] packages of Photon OS have been released.
+Updates of ['pmd-ng', 'go', 'bindutils', 'calico'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-go - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
+pmd-ng - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
   
-pmd-ng - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
+go - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
   
 bindutils - ['[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)', '[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)']
   
-calico - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
+calico - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
 
 ## Solution
   
@@ -37,11 +37,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+pmd-ng-0.1-3.ph5.x86_64.rpm | size : 6.8M , sha256 : 1c442d3485467dcd28543ba0ebf8f2e831606e2584b20c67340f23ca07b54f1b , build time : Fri, 23 Jun 2023 11:55:21 UTC
+  
 go-1.20.5-1.ph5.x86_64.rpm | size : 76M , sha256 : 3ac11db9f10225ae1ca2c958e7454328a1b8291590e575fef1e8c69c16aeab4c , build time : Fri, 23 Jun 2023 11:38:59 UTC
   
 go-md2man-2.0.2-4.ph5.x86_64.rpm | size : 732K , sha256 : 92197e75e0068fbbf0ed35ae188178e5cd3296bbc755a052a86d0e3851aa24d8 , build time : Fri, 23 Jun 2023 11:44:15 UTC
-  
-pmd-ng-0.1-3.ph5.x86_64.rpm | size : 6.8M , sha256 : 1c442d3485467dcd28543ba0ebf8f2e831606e2584b20c67340f23ca07b54f1b , build time : Fri, 23 Jun 2023 11:55:21 UTC
   
 bindutils-9.19.14-1.ph5.x86_64.rpm | size : 540K , sha256 : 6d500c46a1564386beb364f030b8c7bf5deef22c17c83da85df5fe0e00bd2bf3 , build time : Fri, 23 Jun 2023 11:38:58 UTC
   
