@@ -29,9 +29,9 @@ nerdctl - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
 
 ### Moderate
   
-libtiff - ['[CVE-2023-25435](https://nvd.nist.gov/vuln/detail/CVE-2023-25435)', '[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)', '[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)', '[CVE-2023-2731](https://nvd.nist.gov/vuln/detail/CVE-2023-2731)']
+libtiff - ['[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)', '[CVE-2023-2731](https://nvd.nist.gov/vuln/detail/CVE-2023-2731)', '[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)', '[CVE-2023-25435](https://nvd.nist.gov/vuln/detail/CVE-2023-25435)']
   
-nerdctl - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)']
+nerdctl - ['[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
 
 ### Low
   
