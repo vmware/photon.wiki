@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['PyYAML', 'postgresql', 'gnupg', 'gnutls', 'file'] packages of Photon OS have been released.
+Updates of ['gnupg', 'PyYAML', 'postgresql', 'gnutls', 'file'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,7 +31,7 @@ gnupg - ['[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)']
   
 gnutls - ['[CVE-2020-11501](https://nvd.nist.gov/vuln/detail/CVE-2020-11501)']
   
-file - ['[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)', '[CVE-2019-8907](https://nvd.nist.gov/vuln/detail/CVE-2019-8907)']
+file - ['[CVE-2019-8907](https://nvd.nist.gov/vuln/detail/CVE-2019-8907)', '[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)']
 
 ### Moderate
   
@@ -45,6 +45,10 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+gnupg-2.2.18-1.ph3.x86_64.rpm | size : 4.1M , sha256 : 13facbc1dbfb6f3092e9aa0b16ac696704143317f3b6ca40b51d044ec70ed474 , build time : Tue, 14 Apr 2020 09:09:26 UTC
+  
+gnupg-debuginfo-2.2.18-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 93de2efc230dde2c7ecf18cf09fb3d6048695500acdedb2e6964e6828aedbed9 , build time : Tue, 14 Apr 2020 09:09:26 UTC
+  
 PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 , build time : Tue, 14 Apr 2020 09:04:35 UTC
   
 PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC
@@ -56,10 +60,6 @@ postgresql-debuginfo-10.10-4.ph3.x86_64.rpm | size : 29M , sha256 : 73f9962f3b87
 postgresql-devel-10.10-4.ph3.x86_64.rpm | size : 1.5M , sha256 : 268d2198e7738fd23b16afca016a44edeb03a004a95eecb59ddf3e8d2fec1d2f , build time : Tue, 14 Apr 2020 09:13:55 UTC
   
 postgresql-libs-10.10-4.ph3.x86_64.rpm | size : 1.2M , sha256 : eb4cf73b1424c0ad43677c35b0404ac5cc06368c9de1b88b0d610c854dd296d8 , build time : Tue, 14 Apr 2020 09:13:55 UTC
-  
-gnupg-2.2.18-1.ph3.x86_64.rpm | size : 4.1M , sha256 : 13facbc1dbfb6f3092e9aa0b16ac696704143317f3b6ca40b51d044ec70ed474 , build time : Tue, 14 Apr 2020 09:09:26 UTC
-  
-gnupg-debuginfo-2.2.18-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 93de2efc230dde2c7ecf18cf09fb3d6048695500acdedb2e6964e6828aedbed9 , build time : Tue, 14 Apr 2020 09:09:26 UTC
   
 gnutls-3.6.13-1.ph3.x86_64.rpm | size : 1.6M , sha256 : e4dfcb00da894fb29ccb844365ceff2387a6f2d014d459533c87455d16e9c873 , build time : Tue, 14 Apr 2020 09:17:20 UTC
   
