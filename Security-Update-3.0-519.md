@@ -23,7 +23,7 @@ Updates of ['openvswitch', 'libksba'] packages of Photon OS have been released.
 
 ### Critical
   
-openvswitch - ['[CVE-2022-4338](https://nvd.nist.gov/vuln/detail/CVE-2022-4338)', '[CVE-2022-4337](https://nvd.nist.gov/vuln/detail/CVE-2022-4337)']
+openvswitch - ['[CVE-2022-4337](https://nvd.nist.gov/vuln/detail/CVE-2022-4337)', '[CVE-2022-4338](https://nvd.nist.gov/vuln/detail/CVE-2022-4338)']
   
 libksba - ['[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)']
 

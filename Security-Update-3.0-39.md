@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['wpa_supplicant', 'linux-aws', 'linux', 'python3', 'linux-esx', 'python2', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux', 'python3', 'wpa_supplicant', 'python2', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,26 +29,30 @@ python2 - ['[CVE-2019-17514](https://nvd.nist.gov/vuln/detail/CVE-2019-17514)']
 
 ### Moderate
   
+linux-esx - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+  
+linux-aws - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+  
+linux - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+  
 wpa_supplicant - ['[CVE-2019-16275](https://nvd.nist.gov/vuln/detail/CVE-2019-16275)']
   
-linux-aws - ['[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
-  
-linux - ['[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
-  
-linux-esx - ['[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
-  
-linux-secure - ['[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+linux-secure - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-wpa_supplicant-2.7-5.ph3.x86_64.rpm | size : 456K , sha256 : 21d090e5277a9ca2b002a95479d33825d7848df87dbd27feddafbebe18541072 , build time : Thu, 14 Nov 2019 01:01:57 UTC
+linux-esx-4.19.82-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 4266105478cd3cc398d1413741393b04b4842346387ec8630f2b2003e542330f , build time : Thu, 14 Nov 2019 04:15:50 UTC
   
-wpa_supplicant-debuginfo-2.7-5.ph3.x86_64.rpm | size : 2.3M , sha256 : 5b0cc0d565204f3cb31bb2e48457a0599107df1ea8489ed0199f0d801debbc7d , build time : Thu, 14 Nov 2019 01:01:57 UTC
+linux-esx-debuginfo-4.19.82-1.ph3.x86_64.rpm | size : 247M , sha256 : 904c0b74c645591eb4ee089c4e19121967945b3e098b8709d69c7a43435f8afb , build time : Thu, 14 Nov 2019 01:17:23 UTC
+  
+linux-esx-devel-4.19.82-1.ph3.x86_64.rpm | size : 12M , sha256 : a7f284153fde5f06e903736bdb1d4cad6cc582017db49bc3e35e60d87a3be6ca , build time : Thu, 14 Nov 2019 01:17:23 UTC
+  
+linux-esx-docs-4.19.82-1.ph3.x86_64.rpm | size : 8.2M , sha256 : df6d3103bb38e2c305dc116841049e1185cf97c898d243f318535c6020d26148 , build time : Thu, 14 Nov 2019 01:17:23 UTC
   
 linux-aws-4.19.82-1.ph3.x86_64.rpm | size : 17M , sha256 : c54abac2e89950c718966cdecc207f9ba50a8e1a8d23e008db5933e7ad4d97dc , build time : Thu, 14 Nov 2019 04:16:14 UTC
   
@@ -134,13 +138,9 @@ python3-tools-3.7.5-1.ph3.x86_64.rpm | size : 172K , sha256 : 9b4d83e6167c4d9b7b
   
 python3-xml-3.7.5-1.ph3.x86_64.rpm | size : 96K , sha256 : e43f0650481278d5ef76f3d9f3a286c46465aafa3439270d059dca87e15ef3e5 , build time : Thu, 14 Nov 2019 00:46:32 UTC
   
-linux-esx-4.19.82-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 4266105478cd3cc398d1413741393b04b4842346387ec8630f2b2003e542330f , build time : Thu, 14 Nov 2019 04:15:50 UTC
+wpa_supplicant-2.7-5.ph3.x86_64.rpm | size : 456K , sha256 : 21d090e5277a9ca2b002a95479d33825d7848df87dbd27feddafbebe18541072 , build time : Thu, 14 Nov 2019 01:01:57 UTC
   
-linux-esx-debuginfo-4.19.82-1.ph3.x86_64.rpm | size : 247M , sha256 : 904c0b74c645591eb4ee089c4e19121967945b3e098b8709d69c7a43435f8afb , build time : Thu, 14 Nov 2019 01:17:23 UTC
-  
-linux-esx-devel-4.19.82-1.ph3.x86_64.rpm | size : 12M , sha256 : a7f284153fde5f06e903736bdb1d4cad6cc582017db49bc3e35e60d87a3be6ca , build time : Thu, 14 Nov 2019 01:17:23 UTC
-  
-linux-esx-docs-4.19.82-1.ph3.x86_64.rpm | size : 8.2M , sha256 : df6d3103bb38e2c305dc116841049e1185cf97c898d243f318535c6020d26148 , build time : Thu, 14 Nov 2019 01:17:23 UTC
+wpa_supplicant-debuginfo-2.7-5.ph3.x86_64.rpm | size : 2.3M , sha256 : 5b0cc0d565204f3cb31bb2e48457a0599107df1ea8489ed0199f0d801debbc7d , build time : Thu, 14 Nov 2019 01:01:57 UTC
   
 python2-2.7.16-3.ph3.x86_64.rpm | size : 764K , sha256 : ebe896db53785aa2fb53204f62e25555e7e5397f5a38271878e86be23035a95a , build time : Thu, 14 Nov 2019 00:42:13 UTC
   

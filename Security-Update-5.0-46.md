@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'falco', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-rt', 'linux', 'falco'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ linux-secure - ['[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)
   
 linux-rt - ['[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)']
   
-falco - ['[CVE-2022-30634](https://nvd.nist.gov/vuln/detail/CVE-2022-30634)', '[CVE-2022-2880](https://nvd.nist.gov/vuln/detail/CVE-2022-2880)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)']
-  
 linux - ['[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)']
+  
+falco - ['[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-30634](https://nvd.nist.gov/vuln/detail/CVE-2022-30634)', '[CVE-2022-2880](https://nvd.nist.gov/vuln/detail/CVE-2022-2880)']
 
 ### Moderate
   
@@ -53,10 +53,6 @@ linux-rt-6.1.37-1.ph5.x86_64.rpm | size : 32M , sha256 : e5fbdbcd328736c77d71d13
 linux-rt-devel-6.1.37-1.ph5.x86_64.rpm | size : 12M , sha256 : b9bd1a73eea18925eeaa2d520ad6879ad3d702d40c160123c411d9aa56b90cac , build time : Sun, 09 Jul 2023 07:42:00 UTC
   
 linux-rt-docs-6.1.37-1.ph5.x86_64.rpm | size : 9.2M , sha256 : a613cdcf9e53fe1cf0afa7f43edb01f64b806420e0b7f7ebcc4561f5aaa10ea1 , build time : Sun, 09 Jul 2023 07:42:00 UTC
-  
-falco-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 8.0M , sha256 : 83792a3b65586d730cb9bd69d55f251ffd493a51590d2c6d70458f98f0184785 , build time : Sun, 09 Jul 2023 08:54:10 UTC
-  
-falco-devel-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 4.2M , sha256 : cdc5fa3b0ba43a69c79f41785679c742671e305b83f827471b412634621813fa , build time : Sun, 09 Jul 2023 08:54:10 UTC
   
 linux-6.1.37-1.ph5.x86_64.rpm | size : 34M , sha256 : b4a6b865088df02988f4695b9a0cfaf2217896b737560a1dea81b14df3d95d18 , build time : Sun, 09 Jul 2023 09:01:58 UTC
   
@@ -91,3 +87,7 @@ linux-secure-devel-6.1.37-1.ph5.x86_64.rpm | size : 12M , sha256 : 1e20b7f09369a
 linux-secure-docs-6.1.37-1.ph5.x86_64.rpm | size : 9.3M , sha256 : eb1f283f1e4c79be5114c2433fd93e6ec7b51afca3172a4aad6747dea04d2b8f , build time : Sun, 09 Jul 2023 07:41:39 UTC
   
 linux-tools-6.1.37-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 45300ece3b321ae9c17e89d5853d005e6fa5c7c9d6ff3812c87a1bb03c4e58f9 , build time : Sun, 09 Jul 2023 07:42:00 UTC
+  
+falco-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 8.0M , sha256 : 83792a3b65586d730cb9bd69d55f251ffd493a51590d2c6d70458f98f0184785 , build time : Sun, 09 Jul 2023 08:54:10 UTC
+  
+falco-devel-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 4.2M , sha256 : cdc5fa3b0ba43a69c79f41785679c742671e305b83f827471b412634621813fa , build time : Sun, 09 Jul 2023 08:54:10 UTC
