@@ -18,22 +18,28 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['glib', 'ImageMagick', 'openjdk11'] packages of Photon OS have been released.
+Updates of ['openjdk11', 'glib', 'ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+openjdk11 - ['[CVE-2022-34169](https://nvd.nist.gov/vuln/detail/CVE-2022-34169)']
+  
 glib - ['[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)']
   
 ImageMagick - ['[CVE-2022-0284](https://nvd.nist.gov/vuln/detail/CVE-2022-0284)']
-  
-openjdk11 - ['[CVE-2022-34169](https://nvd.nist.gov/vuln/detail/CVE-2022-34169)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+openjdk11-11.0.12-3.ph3.x86_64.rpm | size : 183M , sha256 : e3fc5a36ab8c7a5937f91846205e84efd5b5c169f5d221629f96503825873d5d , build time : Fri, 09 Sep 2022 05:48:42 UTC
+  
+openjdk11-doc-11.0.12-3.ph3.x86_64.rpm | size : 5.6M , sha256 : a2e665a2dc4a46e0de5acdbcdb6846c3c05958aa22a7e8f8087c55bbf03dbca4 , build time : Fri, 09 Sep 2022 05:48:42 UTC
+  
+openjdk11-src-11.0.12-3.ph3.x86_64.rpm | size : 52M , sha256 : 8f339df4c1579b5d972d45bf70d3a8591a7199f23154ecaae121b020bc4b0b7b , build time : Fri, 09 Sep 2022 05:48:42 UTC
   
 glib-2.58.0-9.ph3.x86_64.rpm | size : 1.3M , sha256 : dd63566dd130acb96fae717f327c38a9b870c758a63e30b21ed2de300febbe45 , build time : Fri, 09 Sep 2022 05:30:58 UTC
   
@@ -52,9 +58,3 @@ ImageMagick-devel-7.1.0.19-5.ph3.x86_64.rpm | size : 100K , sha256 : aba382e7c8f
 ImageMagick-doc-7.1.0.19-5.ph3.x86_64.rpm | size : 6.0M , sha256 : 9138f0e756adbbd5c429d39cbc6b5f7d3da3718372992065cf818c5115162709 , build time : Fri, 09 Sep 2022 05:30:12 UTC
   
 ImageMagick-libs-7.1.0.19-5.ph3.x86_64.rpm | size : 2.0M , sha256 : 72a747856d69101d12b4022b85c65b0c30c24b80a6bca3b081e53c853a1943aa , build time : Fri, 09 Sep 2022 05:30:12 UTC
-  
-openjdk11-11.0.12-3.ph3.x86_64.rpm | size : 183M , sha256 : e3fc5a36ab8c7a5937f91846205e84efd5b5c169f5d221629f96503825873d5d , build time : Fri, 09 Sep 2022 05:48:42 UTC
-  
-openjdk11-doc-11.0.12-3.ph3.x86_64.rpm | size : 5.6M , sha256 : a2e665a2dc4a46e0de5acdbcdb6846c3c05958aa22a7e8f8087c55bbf03dbca4 , build time : Fri, 09 Sep 2022 05:48:42 UTC
-  
-openjdk11-src-11.0.12-3.ph3.x86_64.rpm | size : 52M , sha256 : 8f339df4c1579b5d972d45bf70d3a8591a7199f23154ecaae121b020bc4b0b7b , build time : Fri, 09 Sep 2022 05:48:42 UTC

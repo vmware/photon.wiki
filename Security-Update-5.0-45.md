@@ -27,13 +27,13 @@ kapacitor - ['[CVE-2022-1996](https://nvd.nist.gov/vuln/detail/CVE-2022-1996)', 
 
 ### Important
   
-kapacitor - ['[CVE-2020-7219](https://nvd.nist.gov/vuln/detail/CVE-2020-7219)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2022-25365](https://nvd.nist.gov/vuln/detail/CVE-2022-25365)', '[CVE-2020-13401](https://nvd.nist.gov/vuln/detail/CVE-2020-13401)', '[CVE-2019-5736](https://nvd.nist.gov/vuln/detail/CVE-2019-5736)', '[CVE-2019-13509](https://nvd.nist.gov/vuln/detail/CVE-2019-13509)', '[CVE-2018-15664](https://nvd.nist.gov/vuln/detail/CVE-2018-15664)', '[CVE-2021-3162](https://nvd.nist.gov/vuln/detail/CVE-2021-3162)', '[CVE-2019-15752](https://nvd.nist.gov/vuln/detail/CVE-2019-15752)', '[CVE-2019-13139](https://nvd.nist.gov/vuln/detail/CVE-2019-13139)']
+kapacitor - ['[CVE-2022-25365](https://nvd.nist.gov/vuln/detail/CVE-2022-25365)', '[CVE-2020-7219](https://nvd.nist.gov/vuln/detail/CVE-2020-7219)', '[CVE-2020-13401](https://nvd.nist.gov/vuln/detail/CVE-2020-13401)', '[CVE-2021-3162](https://nvd.nist.gov/vuln/detail/CVE-2021-3162)', '[CVE-2019-15752](https://nvd.nist.gov/vuln/detail/CVE-2019-15752)', '[CVE-2018-15664](https://nvd.nist.gov/vuln/detail/CVE-2018-15664)', '[CVE-2019-13139](https://nvd.nist.gov/vuln/detail/CVE-2019-13139)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2019-5736](https://nvd.nist.gov/vuln/detail/CVE-2019-5736)', '[CVE-2019-13509](https://nvd.nist.gov/vuln/detail/CVE-2019-13509)']
 
 ### Moderate
   
 coredns - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
   
-kapacitor - ['[CVE-2017-14992](https://nvd.nist.gov/vuln/detail/CVE-2017-14992)', '[CVE-2018-12608](https://nvd.nist.gov/vuln/detail/CVE-2018-12608)', '[CVE-2018-10892](https://nvd.nist.gov/vuln/detail/CVE-2018-10892)', '[CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285)', '[CVE-2017-16539](https://nvd.nist.gov/vuln/detail/CVE-2017-16539)', '[CVE-2017-15133](https://nvd.nist.gov/vuln/detail/CVE-2017-15133)', '[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)', '[CVE-2018-20699](https://nvd.nist.gov/vuln/detail/CVE-2018-20699)', '[CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284)', '[CVE-2020-27534](https://nvd.nist.gov/vuln/detail/CVE-2020-27534)', '[CVE-2019-19794](https://nvd.nist.gov/vuln/detail/CVE-2019-19794)']
+kapacitor - ['[CVE-2017-14992](https://nvd.nist.gov/vuln/detail/CVE-2017-14992)', '[CVE-2018-10892](https://nvd.nist.gov/vuln/detail/CVE-2018-10892)', '[CVE-2017-16539](https://nvd.nist.gov/vuln/detail/CVE-2017-16539)', '[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)', '[CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285)', '[CVE-2018-20699](https://nvd.nist.gov/vuln/detail/CVE-2018-20699)', '[CVE-2018-12608](https://nvd.nist.gov/vuln/detail/CVE-2018-12608)', '[CVE-2020-27534](https://nvd.nist.gov/vuln/detail/CVE-2020-27534)', '[CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284)', '[CVE-2019-19794](https://nvd.nist.gov/vuln/detail/CVE-2019-19794)', '[CVE-2017-15133](https://nvd.nist.gov/vuln/detail/CVE-2017-15133)']
 
 ## Solution
   

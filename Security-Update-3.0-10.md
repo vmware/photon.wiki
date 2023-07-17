@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['ansible', 'libxslt', 'PyYAML', 'postgresql', 'haproxy'] packages of Photon OS have been released.
+Updates of ['ansible', 'haproxy', 'libxslt', 'PyYAML', 'postgresql'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -45,6 +45,12 @@ Update the affected packages (tdnf update package)
   
 ansible-2.7.6-2.ph3.noarch.rpm | size : 15M , sha256 : 5b12810808cfe7e696d63ce137b0a7c13f9ed40e763190b3424b14ba3dded9b7 , build time : Thu, 18 Apr 2019 06:42:31 UTC
   
+haproxy-1.8.14-3.ph3.x86_64.rpm | size : 640K , sha256 : f4d33256516267134e4ba57f57e08243f3f7797b2cbe5ac20dccd70711513fe6 , build time : Thu, 18 Apr 2019 06:40:39 UTC
+  
+haproxy-debuginfo-1.8.14-3.ph3.x86_64.rpm | size : 4.2M , sha256 : 0549cf97aebb9a8ae8dc9e0485fe02b9e8a31bf9add84d4314340361bb3234a2 , build time : Thu, 18 Apr 2019 06:40:39 UTC
+  
+haproxy-doc-1.8.14-3.ph3.x86_64.rpm | size : 364K , sha256 : 911bfc9a2154d41ae6e13366efc49335a92929b84edf0ac58c254b1534e9154d , build time : Thu, 18 Apr 2019 06:40:39 UTC
+  
 libxslt-1.1.32-2.ph3.x86_64.rpm | size : 172K , sha256 : 9341429d060a0d6ce87e30b78b09320f30212be39360eada9baaf2c94c48545f , build time : Thu, 18 Apr 2019 06:40:41 UTC
   
 libxslt-debuginfo-1.1.32-2.ph3.x86_64.rpm | size : 696K , sha256 : 6f81eaefcfcb9a40fac0b6538ba849e6189fe62a3bbc1a2b1f2327d08622cf18 , build time : Thu, 18 Apr 2019 06:40:41 UTC
@@ -62,9 +68,3 @@ postgresql-debuginfo-10.5-2.ph3.x86_64.rpm | size : 29M , sha256 : d85717b750200
 postgresql-devel-10.5-2.ph3.x86_64.rpm | size : 1.5M , sha256 : 36e3011cd1757a2c50ee1cfadb2e403c6d67292b57403fdaf4e09e1cf762df0f , build time : Thu, 18 Apr 2019 06:42:46 UTC
   
 postgresql-libs-10.5-2.ph3.x86_64.rpm | size : 1.1M , sha256 : 6b7d66a200e1e4af36521b13e6d309baea6cdef01c72c77f1a618265a2f368b9 , build time : Thu, 18 Apr 2019 06:42:46 UTC
-  
-haproxy-1.8.14-3.ph3.x86_64.rpm | size : 640K , sha256 : f4d33256516267134e4ba57f57e08243f3f7797b2cbe5ac20dccd70711513fe6 , build time : Thu, 18 Apr 2019 06:40:39 UTC
-  
-haproxy-debuginfo-1.8.14-3.ph3.x86_64.rpm | size : 4.2M , sha256 : 0549cf97aebb9a8ae8dc9e0485fe02b9e8a31bf9add84d4314340361bb3234a2 , build time : Thu, 18 Apr 2019 06:40:39 UTC
-  
-haproxy-doc-1.8.14-3.ph3.x86_64.rpm | size : 364K , sha256 : 911bfc9a2154d41ae6e13366efc49335a92929b84edf0ac58c254b1534e9154d , build time : Thu, 18 Apr 2019 06:40:39 UTC
