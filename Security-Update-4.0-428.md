@@ -23,7 +23,7 @@ Updates of ['gnuplot'] packages of Photon OS have been released.
 
 ### Moderate
   
-gnuplot - ['[CVE-2020-25559](https://nvd.nist.gov/vuln/detail/CVE-2020-25559)']
+gnuplot - ['[CVE-2020-25969](https://nvd.nist.gov/vuln/detail/CVE-2020-25969)', '[CVE-2020-25559](https://nvd.nist.gov/vuln/detail/CVE-2020-25559)']
 
 ## Solution
   
