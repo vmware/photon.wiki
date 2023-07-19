@@ -31,13 +31,13 @@ haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']
 
 ### Moderate
   
-libtiff - ['[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)', '[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)']
+libtiff - ['[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)', '[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)']
   
 consul - ['[CVE-2021-38698](https://nvd.nist.gov/vuln/detail/CVE-2021-38698)']
 
 ### Low
   
-libsepol - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)']
+libsepol - ['[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)']
 
 ## Solution
   

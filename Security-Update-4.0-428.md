@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0428
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2023-07-15
   
@@ -24,6 +24,10 @@ Updates of ['gnuplot'] packages of Photon OS have been released.
 ### Moderate
   
 gnuplot - ['[CVE-2020-25969](https://nvd.nist.gov/vuln/detail/CVE-2020-25969)', '[CVE-2020-25559](https://nvd.nist.gov/vuln/detail/CVE-2020-25559)']
+
+### Low
+  
+gnuplot - ['[CVE-2021-44917](https://nvd.nist.gov/vuln/detail/CVE-2021-44917)']
 
 ## Solution
   
