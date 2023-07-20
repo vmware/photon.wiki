@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['binutils-aarch64-linux-gnu', 'binutils', 'git-lfs'] packages of Photon OS have been released.
+Updates of ['git-lfs', 'binutils-aarch64-linux-gnu', 'binutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -37,6 +37,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+git-lfs-3.2.0-1.ph4.x86_64.rpm | size : 3.7M , sha256 : 4b06329e6b2ab7459be0168b2d40c6297ebee56a5815f531dcfbd3554b1e49f1 , build time : Wed, 12 Jul 2023 21:42:15 UTC
+  
 binutils-aarch64-linux-gnu-2.35-4.ph4.x86_64.rpm | size : 2.8M , sha256 : 9291d4c9746e33280f0b3d34c0dc455bceffc4e8d562819e3e006eea257ff591 , build time : Wed, 12 Jul 2023 21:40:58 UTC
   
 binutils-2.35-9.ph4.x86_64.rpm | size : 4.6M , sha256 : 5ad6a8bda8a048a2cc2787f3c5a4394d5990a9185e717a4766fa19e96a0a2201 , build time : Wed, 12 Jul 2023 21:37:01 UTC
@@ -46,5 +48,3 @@ binutils-aarch64-linux-gnu-2.35-4.ph4.x86_64.rpm | size : 2.8M , sha256 : 9291d4
 binutils-devel-2.35-9.ph4.x86_64.rpm | size : 1.1M , sha256 : 9841ccc32d0bf5dd4d7b6f47665fc71fbd2010054bb42dd8ee716471c8b9f4a9 , build time : Wed, 12 Jul 2023 21:37:01 UTC
   
 binutils-libs-2.35-9.ph4.x86_64.rpm | size : 880K , sha256 : 073859be947bd5ce5ef243b34c6e5211352394382a7835582086a28d120fd6eb , build time : Wed, 12 Jul 2023 21:37:01 UTC
-  
-git-lfs-3.2.0-1.ph4.x86_64.rpm | size : 3.7M , sha256 : 4b06329e6b2ab7459be0168b2d40c6297ebee56a5815f531dcfbd3554b1e49f1 , build time : Wed, 12 Jul 2023 21:42:15 UTC

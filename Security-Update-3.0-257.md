@@ -29,7 +29,7 @@ httpd - ['[CVE-2020-35452](https://nvd.nist.gov/vuln/detail/CVE-2020-35452)', '[
 
 ### Moderate
   
-httpd - ['[CVE-2021-30641](https://nvd.nist.gov/vuln/detail/CVE-2021-30641)', '[CVE-2019-17567](https://nvd.nist.gov/vuln/detail/CVE-2019-17567)']
+httpd - ['[CVE-2019-17567](https://nvd.nist.gov/vuln/detail/CVE-2019-17567)', '[CVE-2021-30641](https://nvd.nist.gov/vuln/detail/CVE-2021-30641)']
 
 ## Solution
   
