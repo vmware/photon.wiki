@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['calico', 'kubernetes', 'redis', 'flannel', 'python3'] packages of Photon OS have been released.
+Updates of ['calico', 'kubernetes', 'python3', 'flannel', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,21 +27,21 @@ calico - ['[CVE-2022-1996](https://nvd.nist.gov/vuln/detail/CVE-2022-1996)']
 
 ### Important
   
-calico - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
-redis - ['[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)']
+calico - ['[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
   
 flannel - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
+  
+redis - ['[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)']
 
 ### Moderate
   
-calico - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
+calico - ['[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
   
 kubernetes - ['[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)', '[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)']
   
-redis - ['[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)']
+python3 - ['[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)', '[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)']
   
-python3 - ['[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)', '[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)']
+redis - ['[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)']
 
 ### Low
   
@@ -71,10 +71,6 @@ kubernetes-kubeadm-1.27.3-1.ph4.x86_64.rpm | size : 11M , sha256 : 484e330ba9fac
   
 kubernetes-pause-1.27.3-1.ph4.x86_64.rpm | size : 264K , sha256 : 4ede2447f1e2835b29538b1e867965a0dc66681981ae4960786ebe2bb62c5694 , build time : Fri, 14 Jul 2023 00:17:22 UTC
   
-redis-7.0.12-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 399e7450ed3ea40bed6598342fa55a58a53282b12342e0fff4c25190d82d8a62 , build time : Fri, 14 Jul 2023 00:15:53 UTC
-  
-flannel-0.22.0-1.ph4.x86_64.rpm | size : 8.8M , sha256 : b169e8a5b44c1f65e099e8a422bdc61978aedb40eeaa962fd8a3f257d794f6c2 , build time : Fri, 14 Jul 2023 00:17:20 UTC
-  
 python3-3.10.11-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 6ccb55a40284e175dbcd33c677ad0cef2bb37de90e7904a4d6507c7747b805f6 , build time : Fri, 14 Jul 2023 00:06:33 UTC
   
 python3-ConcurrentLogHandler-0.9.23-1.ph4.noarch.rpm | size : 36K , sha256 : bddac8333c87d4db12d3d3d2567a3b3869466fcfb08d22758762b7f683ae44dd , build time : Fri, 14 Jul 2023 00:15:34 UTC
@@ -100,3 +96,7 @@ python3-test-3.10.11-1.ph4.x86_64.rpm | size : 3.2M , sha256 : 9cdd4c9566b2938fa
 python3-tools-3.10.11-1.ph4.x86_64.rpm | size : 148K , sha256 : 12b528d53ecef50af965e2ea3789939ddac08e814e5e15a7ff4d169cd836fb20 , build time : Fri, 14 Jul 2023 00:06:33 UTC
   
 python3-xml-3.10.11-1.ph4.x86_64.rpm | size : 96K , sha256 : 4c0b9b2882e490b257d4d8730c7092a551f59bb16538dd6cf3104ea8a0ce723c , build time : Fri, 14 Jul 2023 00:06:33 UTC
+  
+flannel-0.22.0-1.ph4.x86_64.rpm | size : 8.8M , sha256 : b169e8a5b44c1f65e099e8a422bdc61978aedb40eeaa962fd8a3f257d794f6c2 , build time : Fri, 14 Jul 2023 00:17:20 UTC
+  
+redis-7.0.12-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 399e7450ed3ea40bed6598342fa55a58a53282b12342e0fff4c25190d82d8a62 , build time : Fri, 14 Jul 2023 00:15:53 UTC
