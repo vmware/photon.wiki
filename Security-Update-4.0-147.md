@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['polkit', 'util-linux', 'rust'] packages of Photon OS have been released.
+Updates of ['rust', 'polkit', 'util-linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,15 +27,17 @@ polkit - ['[CVE-2021-4034](https://nvd.nist.gov/vuln/detail/CVE-2021-4034)']
 
 ### Moderate
   
-util-linux - ['[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)', '[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)']
-  
 rust - ['[CVE-2022-21658](https://nvd.nist.gov/vuln/detail/CVE-2022-21658)']
+  
+util-linux - ['[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)', '[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+rust-1.58.1-1.ph4.x86_64.rpm | size : 115M , sha256 : 5f82cd299118fa3ef1f182feeb07f34f9812e36e163e59e8b7592eebdf2ae5b8 , build time : Tue, 25 Jan 2022 21:05:51 UTC
   
 polkit-0.120-2.ph4.x86_64.rpm | size : 168K , sha256 : ca94859b12455494d8de520280a372f84423a567e206b7f1292d6ab15aa0f97c , build time : Tue, 25 Jan 2022 21:05:24 UTC
   
@@ -48,5 +50,3 @@ util-linux-devel-2.37.2-1.ph4.x86_64.rpm | size : 44K , sha256 : bc1e835183fb7a5
 util-linux-lang-2.37.2-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 6cc7a391982f1f4f9831ee36ebb7a586d73257d178fe3d39ee1eaa09e3026b89 , build time : Tue, 25 Jan 2022 21:03:36 UTC
   
 util-linux-libs-2.37.2-1.ph4.x86_64.rpm | size : 280K , sha256 : 1038b5c98961e63ea04b5426d943d9d7106b70261478ce12392e29928e1810ff , build time : Tue, 25 Jan 2022 21:03:36 UTC
-  
-rust-1.58.1-1.ph4.x86_64.rpm | size : 115M , sha256 : 5f82cd299118fa3ef1f182feeb07f34f9812e36e163e59e8b7592eebdf2ae5b8 , build time : Tue, 25 Jan 2022 21:05:51 UTC

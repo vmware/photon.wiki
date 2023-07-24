@@ -18,12 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['ansible', 'u-boot', 'vim'] packages of Photon OS have been released.
+Updates of ['u-boot', 'ansible', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-u-boot - ['[CVE-2019-13106](https://nvd.nist.gov/vuln/detail/CVE-2019-13106)', '[CVE-2019-13104](https://nvd.nist.gov/vuln/detail/CVE-2019-13104)']
+u-boot - ['[CVE-2019-13104](https://nvd.nist.gov/vuln/detail/CVE-2019-13104)', '[CVE-2019-13106](https://nvd.nist.gov/vuln/detail/CVE-2019-13106)']
   
 vim - ['[CVE-2019-12735](https://nvd.nist.gov/vuln/detail/CVE-2019-12735)']
 

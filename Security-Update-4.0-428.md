@@ -23,7 +23,7 @@ Updates of ['gnuplot', 'telegraf'] packages of Photon OS have been released.
 
 ### Important
   
-telegraf - ['[CVE-2019-3826](https://nvd.nist.gov/vuln/detail/CVE-2019-3826)', '[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)']
+telegraf - ['[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)', '[CVE-2019-3826](https://nvd.nist.gov/vuln/detail/CVE-2019-3826)']
 
 ### Moderate
   
