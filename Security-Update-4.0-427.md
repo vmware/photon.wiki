@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['redis', 'flannel', 'python3', 'kubernetes', 'calico'] packages of Photon OS have been released.
+Updates of ['flannel', 'redis', 'python3', 'kubernetes', 'calico'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ calico - ['[CVE-2022-1996](https://nvd.nist.gov/vuln/detail/CVE-2022-1996)']
 
 ### Important
   
+flannel - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
+  
 redis - ['[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)']
   
-flannel - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
-calico - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)']
+calico - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)']
 
 ### Moderate
   
@@ -39,9 +39,9 @@ redis - ['[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)']
   
 python3 - ['[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)', '[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)']
   
-kubernetes - ['[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)', '[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)']
+kubernetes - ['[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)', '[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)']
   
-calico - ['[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)']
+calico - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
 
 ### Low
   
@@ -55,9 +55,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-redis-7.0.12-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 399e7450ed3ea40bed6598342fa55a58a53282b12342e0fff4c25190d82d8a62 , build time : Fri, 14 Jul 2023 00:15:53 UTC
-  
 flannel-0.22.0-1.ph4.x86_64.rpm | size : 8.8M , sha256 : b169e8a5b44c1f65e099e8a422bdc61978aedb40eeaa962fd8a3f257d794f6c2 , build time : Fri, 14 Jul 2023 00:17:20 UTC
+  
+redis-7.0.12-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 399e7450ed3ea40bed6598342fa55a58a53282b12342e0fff4c25190d82d8a62 , build time : Fri, 14 Jul 2023 00:15:53 UTC
   
 python3-3.10.11-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 6ccb55a40284e175dbcd33c677ad0cef2bb37de90e7904a4d6507c7747b805f6 , build time : Fri, 14 Jul 2023 00:06:33 UTC
   

@@ -18,10 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['gdk-pixbuf', 'curl'] packages of Photon OS have been released.
+Updates of ['perl', 'gdk-pixbuf', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+perl - ['[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)']
   
 gdk-pixbuf - ['[CVE-2021-46829](https://nvd.nist.gov/vuln/detail/CVE-2021-46829)']
 
@@ -34,6 +36,8 @@ curl - ['[CVE-2023-32001](https://nvd.nist.gov/vuln/detail/CVE-2023-32001)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+perl-5.36.0-3.ph5.x86_64.rpm | size : 16M , sha256 : 7ae99e794eb853d3d376644e24215ef01f76f2a7966324bfc5363eb4c5f83a82 , build time : Wed, 19 Jul 2023 19:52:57 UTC
   
 gdk-pixbuf-2.42.0-6.ph5.x86_64.rpm | size : 172K , sha256 : 7c37a812c3b1ac3b13e5cc63e07d5e5bf387b9e41ad36e8eff8f35edbb80803a , build time : Wed, 19 Jul 2023 19:57:15 UTC
   
