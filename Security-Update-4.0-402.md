@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libarchive', 'ImageMagick'] packages of Photon OS have been released.
+Updates of ['ImageMagick', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-ImageMagick - ['[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)']
+ImageMagick - ['[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)']
 
 ### Moderate
   
-libarchive - ['[CVE-2022-26280](https://nvd.nist.gov/vuln/detail/CVE-2022-26280)']
-  
 ImageMagick - ['[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)']
+  
+libarchive - ['[CVE-2022-26280](https://nvd.nist.gov/vuln/detail/CVE-2022-26280)']
 
 ### Low
   
@@ -40,10 +40,6 @@ ImageMagick - ['[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-libarchive-3.4.3-9.ph4.x86_64.rpm | size : 364K , sha256 : 07eb201e833351800a41d333436a71815f34e2a92c5d67bf1100c584e0c939bb , build time : Mon, 05 Jun 2023 02:56:36 UTC
-  
-libarchive-devel-3.4.3-9.ph4.x86_64.rpm | size : 164K , sha256 : 4a6ffd7d3b3293dea934d9d12a367ecf7ed5aaa9b99e01a363be6670d134e254 , build time : Mon, 05 Jun 2023 02:56:36 UTC
   
 ImageMagick-7.1.1.11-1.ph4.x86_64.rpm | size : 60K , sha256 : 0644f07c460bea5d1fd777d371e9a13f681ab0a673fff7be17154099e0210005 , build time : Mon, 05 Jun 2023 02:56:36 UTC
   
@@ -56,3 +52,7 @@ ImageMagick-devel-7.1.1.11-1.ph4.x86_64.rpm | size : 92K , sha256 : bffcf654c698
 ImageMagick-doc-7.1.1.11-1.ph4.x86_64.rpm | size : 5.4M , sha256 : 82b5809302909d62a89e471704ca0b9923f131a9b124d97b35094ad896c3c967 , build time : Mon, 05 Jun 2023 02:56:36 UTC
   
 ImageMagick-libs-7.1.1.11-1.ph4.x86_64.rpm | size : 1.8M , sha256 : 7c28f923641f42e2c227a744b84da325ef4c08c9131a326de65a3b3e0299c843 , build time : Mon, 05 Jun 2023 02:56:36 UTC
+  
+libarchive-3.4.3-9.ph4.x86_64.rpm | size : 364K , sha256 : 07eb201e833351800a41d333436a71815f34e2a92c5d67bf1100c584e0c939bb , build time : Mon, 05 Jun 2023 02:56:36 UTC
+  
+libarchive-devel-3.4.3-9.ph4.x86_64.rpm | size : 164K , sha256 : 4a6ffd7d3b3293dea934d9d12a367ecf7ed5aaa9b99e01a363be6670d134e254 , build time : Mon, 05 Jun 2023 02:56:36 UTC
