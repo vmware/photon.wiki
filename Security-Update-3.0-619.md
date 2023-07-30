@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['haproxy', 'nss'] packages of Photon OS have been released.
+Updates of ['haproxy', 'nss', 'pcre2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
@@ -26,6 +26,8 @@ Updates of ['haproxy', 'nss'] packages of Photon OS have been released.
 haproxy - ['[CVE-2021-39241](https://nvd.nist.gov/vuln/detail/CVE-2021-39241)']
   
 nss - ['[CVE-2019-11745](https://nvd.nist.gov/vuln/detail/CVE-2019-11745)']
+  
+pcre2 - ['[CVE-2022-41409](https://nvd.nist.gov/vuln/detail/CVE-2022-41409)']
 
 ## Solution
   
@@ -44,3 +46,9 @@ nss-3.44-11.ph3.x86_64.rpm | size : 920K , sha256 : ff96124f26f8056df9d61b42197a
 nss-devel-3.44-11.ph3.x86_64.rpm | size : 504K , sha256 : 1f6697cc93a41c4c59cbdd581089a35d4fe74b3b91bcde878b09501d28325fbf , build time : Thu, 27 Jul 2023 02:28:22 UTC
   
 nss-libs-3.44-11.ph3.x86_64.rpm | size : 912K , sha256 : 9917e2e2ced5c9cdef6c693edbbd017eadfdf851aa6cef961dd312629fb41b27 , build time : Thu, 27 Jul 2023 02:28:22 UTC
+  
+pcre2-10.40-2.ph3.x86_64.rpm | size : 36K , sha256 : 0dba72da7af9562e01415a49e4d2d588c4828034c9c2bde827573c0971bbda5f , build time : Thu, 27 Jul 2023 02:28:58 UTC
+  
+pcre2-devel-10.40-2.ph3.x86_64.rpm | size : 88K , sha256 : 90d6a5dff0af1486c7b78cb783a60f1c8517a54289032b86a1e84d4b033219a7 , build time : Thu, 27 Jul 2023 02:28:58 UTC
+  
+pcre2-libs-10.40-2.ph3.x86_64.rpm | size : 400K , sha256 : cc519e5cd6dbc21890255b14ecfba294ef83998f25a0732179b19d6e67ae5149 , build time : Thu, 27 Jul 2023 02:28:58 UTC

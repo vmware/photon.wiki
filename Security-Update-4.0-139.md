@@ -23,11 +23,11 @@ Updates of ['krb5', 'bluez', 'rubygem-bundler', 'wireshark'] packages of Photon 
 
 ### Important
   
-krb5 - ['[CVE-2020-28196](https://nvd.nist.gov/vuln/detail/CVE-2020-28196)', '[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)']
+krb5 - ['[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)', '[CVE-2020-28196](https://nvd.nist.gov/vuln/detail/CVE-2020-28196)']
   
 rubygem-bundler - ['[CVE-2021-43809](https://nvd.nist.gov/vuln/detail/CVE-2021-43809)']
   
-wireshark - ['[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)']
+wireshark - ['[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)']
 
 ### Moderate
   
