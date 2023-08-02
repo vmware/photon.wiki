@@ -23,7 +23,7 @@ Updates of ['httpd', 'openssl', 'libtiff'] packages of Photon OS have been relea
 
 ### Critical
   
-httpd - ['[CVE-2022-31813](https://nvd.nist.gov/vuln/detail/CVE-2022-31813)', '[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)']
+httpd - ['[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)', '[CVE-2022-31813](https://nvd.nist.gov/vuln/detail/CVE-2022-31813)']
   
 openssl - ['[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)']
 
@@ -33,9 +33,9 @@ httpd - ['[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)', '[
 
 ### Moderate
   
-httpd - ['[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)', '[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)']
+httpd - ['[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)', '[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)']
   
-libtiff - ['[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)', '[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)']
+libtiff - ['[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)', '[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)']
 
 ## Solution
   
