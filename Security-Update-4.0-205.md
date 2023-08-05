@@ -27,7 +27,7 @@ curl - ['[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[C
 
 ### Moderate
   
-curl - ['[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)']
+curl - ['[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)']
 
 ## Solution
   
