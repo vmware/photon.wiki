@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'gnutls', 'runc'] packages of Photon OS have been released.
+Updates of ['libxml2', 'runc', 'gnutls'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
