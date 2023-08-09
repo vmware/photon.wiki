@@ -29,9 +29,9 @@ kubernetes - ['[CVE-2019-11247](https://nvd.nist.gov/vuln/detail/CVE-2019-11247)
 
 ### Moderate
   
-kubernetes - ['[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)', '[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)']
+kubernetes - ['[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)', '[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)']
   
-binutils - ['[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)', '[CVE-2018-12698](https://nvd.nist.gov/vuln/detail/CVE-2018-12698)', '[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)', '[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)']
+binutils - ['[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)', '[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)', '[CVE-2018-12698](https://nvd.nist.gov/vuln/detail/CVE-2018-12698)', '[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)']
 
 ## Solution
   
