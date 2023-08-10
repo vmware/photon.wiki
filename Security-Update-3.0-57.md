@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nginx', 'bash', 'python2', 'libsolv', 'yarn'] packages of Photon OS have been released.
+Updates of ['bash', 'python2', 'libsolv', 'yarn', 'nginx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -40,10 +40,6 @@ nginx - ['[CVE-2019-20372](https://nvd.nist.gov/vuln/detail/CVE-2019-20372)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-nginx-1.16.1-2.ph3.x86_64.rpm | size : 548K , sha256 : e19931c748c4530adbc3bb56af0af64d6fed88fae2d3214ba532d3f7806a47dd , build time : Thu, 13 Feb 2020 03:20:56 UTC
-  
-nginx-debuginfo-1.16.1-2.ph3.x86_64.rpm | size : 4.5M , sha256 : 0061a2445babe9f28e428498383774b7ae5accc06fa68932bd68cb1a92493726 , build time : Thu, 13 Feb 2020 03:20:56 UTC
   
 bash-4.4.18-2.ph3.x86_64.rpm | size : 1016K , sha256 : 718892ecc659550550af9ed1bdfe4b11631f2a2aa3cfba1795957153b09cb00c , build time : Thu, 13 Feb 2020 03:17:08 UTC
   
@@ -72,3 +68,7 @@ libsolv-debuginfo-0.6.35-2.ph3.x86_64.rpm | size : 52K , sha256 : e19301472a4600
 libsolv-devel-0.6.35-2.ph3.x86_64.rpm | size : 100K , sha256 : f7b876af62dd3efa28eb5cedeb41d6589f7f8d3655da7ca6e1d7ba0fd14264a7 , build time : Thu, 13 Feb 2020 03:20:42 UTC
   
 yarn-1.10.1-6.ph3.noarch.rpm | size : 4.5M , sha256 : 9096aa781882f6af19ffde6dae0fb22a13ee95777e12a13b202377926465d33b , build time : Thu, 13 Feb 2020 03:27:57 UTC
+  
+nginx-1.16.1-2.ph3.x86_64.rpm | size : 548K , sha256 : e19931c748c4530adbc3bb56af0af64d6fed88fae2d3214ba532d3f7806a47dd , build time : Thu, 13 Feb 2020 03:20:56 UTC
+  
+nginx-debuginfo-1.16.1-2.ph3.x86_64.rpm | size : 4.5M , sha256 : 0061a2445babe9f28e428498383774b7ae5accc06fa68932bd68cb1a92493726 , build time : Thu, 13 Feb 2020 03:20:56 UTC
