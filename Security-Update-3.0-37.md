@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['e2fsprogs', 'go', 'file', 'libxslt'] packages of Photon OS have been released.
+Updates of ['libxslt', 'e2fsprogs', 'go', 'file'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-go - ['[CVE-2019-16276](https://nvd.nist.gov/vuln/detail/CVE-2019-16276)', '[CVE-2019-17596](https://nvd.nist.gov/vuln/detail/CVE-2019-17596)']
+libxslt - ['[CVE-2019-18197](https://nvd.nist.gov/vuln/detail/CVE-2019-18197)']
+  
+go - ['[CVE-2019-17596](https://nvd.nist.gov/vuln/detail/CVE-2019-17596)', '[CVE-2019-16276](https://nvd.nist.gov/vuln/detail/CVE-2019-16276)']
   
 file - ['[CVE-2019-18218](https://nvd.nist.gov/vuln/detail/CVE-2019-18218)']
-  
-libxslt - ['[CVE-2019-18197](https://nvd.nist.gov/vuln/detail/CVE-2019-18197)']
 
 ### Moderate
   
@@ -38,6 +38,12 @@ e2fsprogs - ['[CVE-2019-5094](https://nvd.nist.gov/vuln/detail/CVE-2019-5094)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+libxslt-1.1.32-5.ph3.x86_64.rpm | size : 172K , sha256 : b04c84f94ceb32702ae2747ce4e88b862ae12172cfe94dfa4c4bde1440fef458 , build time : Thu, 31 Oct 2019 05:52:22 UTC
+  
+libxslt-debuginfo-1.1.32-5.ph3.x86_64.rpm | size : 696K , sha256 : 5c4faf5422d19e0649849100b1bd8a4502d180c5449e8d4b0f43db1613e4d2a5 , build time : Thu, 31 Oct 2019 05:52:22 UTC
+  
+libxslt-devel-1.1.32-5.ph3.x86_64.rpm | size : 348K , sha256 : 46a182cdb4dab68758ad81a136fb7d7df81f746620701255201f2a45dc8654d9 , build time : Thu, 31 Oct 2019 05:52:22 UTC
   
 e2fsprogs-1.44.3-3.ph3.x86_64.rpm | size : 736K , sha256 : 6734081d5aede8787a7795b349fa305a6ba641a1212f6cb1575fcc2f52d1240e , build time : Thu, 31 Oct 2019 05:48:41 UTC
   
@@ -58,9 +64,3 @@ file-debuginfo-5.34-2.ph3.x86_64.rpm | size : 292K , sha256 : 1a71fe45354ab35f34
 file-devel-5.34-2.ph3.x86_64.rpm | size : 16K , sha256 : f3af31f71fc0b3809afdd24ca05c85b4b55cc3305a8e0eafb5706100b169caa3 , build time : Thu, 31 Oct 2019 05:40:28 UTC
   
 file-libs-5.34-2.ph3.x86_64.rpm | size : 336K , sha256 : 88b031478ec2044dc8fbfe04c59c190a6de9296c739af5e80ff0d13394e683e7 , build time : Thu, 31 Oct 2019 05:40:28 UTC
-  
-libxslt-1.1.32-5.ph3.x86_64.rpm | size : 172K , sha256 : b04c84f94ceb32702ae2747ce4e88b862ae12172cfe94dfa4c4bde1440fef458 , build time : Thu, 31 Oct 2019 05:52:22 UTC
-  
-libxslt-debuginfo-1.1.32-5.ph3.x86_64.rpm | size : 696K , sha256 : 5c4faf5422d19e0649849100b1bd8a4502d180c5449e8d4b0f43db1613e4d2a5 , build time : Thu, 31 Oct 2019 05:52:22 UTC
-  
-libxslt-devel-1.1.32-5.ph3.x86_64.rpm | size : 348K , sha256 : 46a182cdb4dab68758ad81a136fb7d7df81f746620701255201f2a45dc8654d9 , build time : Thu, 31 Oct 2019 05:52:22 UTC
