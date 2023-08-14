@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['consul', 'openssh', 'wpa_supplicant', 'libtiff', 'zookeeper', 'curl'] packages of Photon OS have been released.
+Updates of ['wpa_supplicant', 'openssh', 'consul', 'libtiff', 'zookeeper', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ curl - ['[CVE-2019-5436](https://nvd.nist.gov/vuln/detail/CVE-2019-5436)']
 
 ### Moderate
   
-consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
-  
 openssh - ['[CVE-2019-6110](https://nvd.nist.gov/vuln/detail/CVE-2019-6110)']
+  
+consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
   
 libtiff - ['[CVE-2019-7663](https://nvd.nist.gov/vuln/detail/CVE-2019-7663)']
   
@@ -45,7 +45,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
+wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
+  
+wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
   
 openssh-7.8p1-4.ph3.x86_64.rpm | size : 12K , sha256 : c1ac2dbef4604d856fae084fbaa2d623d1dfbcffc1318b4fd41e7568da984358 , build time : Wed, 05 Jun 2019 03:48:02 UTC
   
@@ -55,9 +57,7 @@ openssh-debuginfo-7.8p1-4.ph3.x86_64.rpm | size : 4.4M , sha256 : f8a326593b36a9
   
 openssh-server-7.8p1-4.ph3.x86_64.rpm | size : 432K , sha256 : 99abcfc54e5ba30407a96220c5025c95fa7928f5c87a1f873cd45a66a115d0bd , build time : Wed, 05 Jun 2019 03:48:02 UTC
   
-wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
-  
-wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
+consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
   
 libtiff-4.0.10-4.ph3.x86_64.rpm | size : 428K , sha256 : 98a892b9a227bc08d82da0cc083a0d1b55d6f5120a140c987991cfdd3ecd6d98 , build time : Wed, 05 Jun 2019 03:45:17 UTC
   

@@ -25,7 +25,7 @@ Updates of ['vim', 'ansible', 'u-boot'] packages of Photon OS have been released
   
 vim - ['[CVE-2019-12735](https://nvd.nist.gov/vuln/detail/CVE-2019-12735)']
   
-u-boot - ['[CVE-2019-13104](https://nvd.nist.gov/vuln/detail/CVE-2019-13104)', '[CVE-2019-13106](https://nvd.nist.gov/vuln/detail/CVE-2019-13106)']
+u-boot - ['[CVE-2019-13106](https://nvd.nist.gov/vuln/detail/CVE-2019-13106)', '[CVE-2019-13104](https://nvd.nist.gov/vuln/detail/CVE-2019-13104)']
 
 ### Moderate
   
