@@ -23,7 +23,7 @@ Updates of ['wireshark', 'lua', 'grub2'] packages of Photon OS have been release
 
 ### Moderate
   
-wireshark - ['[CVE-2023-0666](https://nvd.nist.gov/vuln/detail/CVE-2023-0666)', '[CVE-2023-0667](https://nvd.nist.gov/vuln/detail/CVE-2023-0667)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
+wireshark - ['[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)', '[CVE-2023-0667](https://nvd.nist.gov/vuln/detail/CVE-2023-0667)', '[CVE-2023-0666](https://nvd.nist.gov/vuln/detail/CVE-2023-0666)']
   
 lua - ['[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)']
   
