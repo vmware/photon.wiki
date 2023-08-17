@@ -27,9 +27,9 @@ nmap - ['[CVE-2022-28805](https://nvd.nist.gov/vuln/detail/CVE-2022-28805)']
 
 ### Important
   
-nmap - ['[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)', '[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']
+nmap - ['[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)', '[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']
   
-libXi - ['[CVE-2016-7945](https://nvd.nist.gov/vuln/detail/CVE-2016-7945)', '[CVE-2016-7946](https://nvd.nist.gov/vuln/detail/CVE-2016-7946)']
+libXi - ['[CVE-2016-7946](https://nvd.nist.gov/vuln/detail/CVE-2016-7946)', '[CVE-2016-7945](https://nvd.nist.gov/vuln/detail/CVE-2016-7945)']
 
 ### Moderate
   
