@@ -35,9 +35,9 @@ containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)
 
 ### Moderate
   
-nodejs - ['[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)']
+nodejs - ['[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)']
   
-curl - ['[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)', '[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)']
+curl - ['[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)', '[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)']
   
 containerd - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
 
