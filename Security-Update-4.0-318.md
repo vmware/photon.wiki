@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux', 'linux-esx', 'linux-rt', 'linux-aws', 'krb5'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'linux-secure', 'linux-rt', 'linux-aws', 'krb5'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,28 +29,22 @@ krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
-  
-linux - ['[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)']
   
 linux-esx - ['[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
+linux-secure - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+  
 linux-rt - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
-linux-aws - ['[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-aws - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux', 'linux-esx', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx', 'linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.162-1.ph4.x86_64.rpm | size : 26M , sha256 : c562701275e50a1bcbcb03e95fe605279d77b87a0e1d0f585619abb3fb9939f7 , build time : Sat, 21 Jan 2023 04:22:56 UTC
-  
-linux-secure-devel-5.10.162-1.ph4.x86_64.rpm | size : 12M , sha256 : 00ec1fe03f82a44ec198c23cbb337d630a12ed5044e36d02da839ec448742c0e , build time : Sat, 21 Jan 2023 02:56:14 UTC
-  
-linux-secure-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 97aa0bfd3bd01dfe9d9b9771479409383ed601da2da2b0713e12603332d96db8 , build time : Sat, 21 Jan 2023 02:56:14 UTC
   
 linux-5.10.162-1.ph4.x86_64.rpm | size : 31M , sha256 : 7bbaec2d25c4bbda766f6acbd7b55c45baad42e3db92d9fe6d3b9aed0cdb1832 , build time : Sat, 21 Jan 2023 04:21:03 UTC
   
@@ -107,6 +101,12 @@ linux-esx-5.10.162-1.ph4.x86_64.rpm | size : 14M , sha256 : b211ec5c0d126d99d132
 linux-esx-devel-5.10.162-1.ph4.x86_64.rpm | size : 11M , sha256 : 1890138a5937fd9b824186fbeae90bd4319b40e9f75071c087766946194ed2fb , build time : Sat, 21 Jan 2023 02:56:15 UTC
   
 linux-esx-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c37dc255021e0bdc29cb844d5f853a9d586f70539a7ddb1e893cc69bef11bd52 , build time : Sat, 21 Jan 2023 02:56:15 UTC
+  
+linux-secure-5.10.162-1.ph4.x86_64.rpm | size : 26M , sha256 : c562701275e50a1bcbcb03e95fe605279d77b87a0e1d0f585619abb3fb9939f7 , build time : Sat, 21 Jan 2023 04:22:56 UTC
+  
+linux-secure-devel-5.10.162-1.ph4.x86_64.rpm | size : 12M , sha256 : 00ec1fe03f82a44ec198c23cbb337d630a12ed5044e36d02da839ec448742c0e , build time : Sat, 21 Jan 2023 02:56:14 UTC
+  
+linux-secure-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 97aa0bfd3bd01dfe9d9b9771479409383ed601da2da2b0713e12603332d96db8 , build time : Sat, 21 Jan 2023 02:56:14 UTC
   
 linux-rt-5.10.162-1.ph4.x86_64.rpm | size : 29M , sha256 : 24efe89cdf5ebbe24e2db5f34b703131044553b5dfb39788346130bf60e63107 , build time : Sat, 21 Jan 2023 04:19:32 UTC
   

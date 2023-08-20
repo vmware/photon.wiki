@@ -23,11 +23,11 @@ Updates of ['libxml2', 'gnutls', 'runc'] packages of Photon OS have been release
 
 ### Critical
   
-gnutls - ['[CVE-2021-20231](https://nvd.nist.gov/vuln/detail/CVE-2021-20231)', '[CVE-2021-20232](https://nvd.nist.gov/vuln/detail/CVE-2021-20232)']
+gnutls - ['[CVE-2021-20232](https://nvd.nist.gov/vuln/detail/CVE-2021-20232)', '[CVE-2021-20231](https://nvd.nist.gov/vuln/detail/CVE-2021-20231)']
 
 ### Important
   
-libxml2 - ['[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)', '[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)']
+libxml2 - ['[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)', '[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)']
   
 runc - ['[CVE-2021-30465](https://nvd.nist.gov/vuln/detail/CVE-2021-30465)']
 
