@@ -27,7 +27,7 @@ curl - ['[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)', '[C
 
 ### Moderate
   
-curl - ['[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)', '[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)', '[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)']
+curl - ['[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)', '[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)']
 
 ## Solution
   
