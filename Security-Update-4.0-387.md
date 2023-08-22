@@ -29,7 +29,7 @@ go - ['[CVE-2023-29013](https://nvd.nist.gov/vuln/detail/CVE-2023-29013)']
   
 libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
   
-go - ['[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)']
+go - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)']
 
 ## Solution
   

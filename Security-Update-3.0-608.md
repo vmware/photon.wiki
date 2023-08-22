@@ -18,12 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'coredns', 'linux', 'nerdctl'] packages of Photon OS have been released.
+Updates of ['coredns', 'linux', 'nerdctl', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-coredns - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)']
+coredns - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
   
 linux - ['[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)']
   
@@ -31,13 +31,13 @@ nerdctl - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)', 
 
 ### Moderate
   
-linux-aws - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)']
+coredns - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)']
   
-coredns - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
+linux - ['[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)']
   
-linux - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)']
+nerdctl - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
   
-nerdctl - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
+linux-aws - ['[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)']
 
 ### Low
   
@@ -47,22 +47,8 @@ nerdctl - ['[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.285-1.ph3.x86_64.rpm | size : 17M , sha256 : 6bbd6a4b767579811dc6e54dbf955de0ed7265661e413ef5b150c5c31e04cd1f , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-linux-aws-devel-4.19.285-1.ph3.x86_64.rpm | size : 17M , sha256 : 187555533aff349d3a1e87b62a1d7b6758b776828345b3b7428009448fdeff12 , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-linux-aws-docs-4.19.285-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e1fadb0bc231f601c904a7d9e3d98282c4034ffef8701cd097f578a915282782 , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-linux-aws-drivers-gpu-4.19.285-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 90e1df0a420af27490e0aed55167824cca5ed8cd434c38f1a4e71c8b695dd5de , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-linux-aws-hmacgen-4.19.285-1.ph3.x86_64.rpm | size : 32K , sha256 : 685774d30e109fb2736b59da8c6e67c66c971e2e362956695524d20cbafdb880 , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-linux-aws-oprofile-4.19.285-1.ph3.x86_64.rpm | size : 44K , sha256 : 546564f6ff129234cd732e0ae51193818fb1b581b7cb56bf08b442d08fbed04f , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-linux-aws-sound-4.19.285-1.ph3.x86_64.rpm | size : 260K , sha256 : bba722c2be7f6e01af93b4454c2efc2816ff1d5b429b2ff9127d3e74a18fed95 , build time : Wed, 05 Jul 2023 02:58:38 UTC
   
 coredns-1.10.1-1.ph3.x86_64.rpm | size : 15M , sha256 : 0e2255d3b6cd054dc5629c089aa30833396e6b771540fc48355d3a6347e44dd4 , build time : Wed, 05 Jul 2023 02:29:25 UTC
   
@@ -149,3 +135,17 @@ linux-secure-lkcm-4.19.285-1.ph3.x86_64.rpm | size : 40K , sha256 : de224d1802fe
 linux-tools-4.19.285-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 64d84abc4b2866929f29fde8791a85811243bac8987d412ca5f8d084281c04a2 , build time : Wed, 05 Jul 2023 03:01:48 UTC
   
 nerdctl-1.4.0-1.ph3.x86_64.rpm | size : 8.7M , sha256 : 1d8edc09dd9df4190ff00ac6cf8263d77eed22fbc8b7b23d70e4f3d0c5e75987 , build time : Wed, 05 Jul 2023 02:25:41 UTC
+  
+linux-aws-4.19.285-1.ph3.x86_64.rpm | size : 17M , sha256 : 6bbd6a4b767579811dc6e54dbf955de0ed7265661e413ef5b150c5c31e04cd1f , build time : Wed, 05 Jul 2023 02:58:38 UTC
+  
+linux-aws-devel-4.19.285-1.ph3.x86_64.rpm | size : 17M , sha256 : 187555533aff349d3a1e87b62a1d7b6758b776828345b3b7428009448fdeff12 , build time : Wed, 05 Jul 2023 02:58:38 UTC
+  
+linux-aws-docs-4.19.285-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e1fadb0bc231f601c904a7d9e3d98282c4034ffef8701cd097f578a915282782 , build time : Wed, 05 Jul 2023 02:58:38 UTC
+  
+linux-aws-drivers-gpu-4.19.285-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 90e1df0a420af27490e0aed55167824cca5ed8cd434c38f1a4e71c8b695dd5de , build time : Wed, 05 Jul 2023 02:58:38 UTC
+  
+linux-aws-hmacgen-4.19.285-1.ph3.x86_64.rpm | size : 32K , sha256 : 685774d30e109fb2736b59da8c6e67c66c971e2e362956695524d20cbafdb880 , build time : Wed, 05 Jul 2023 02:58:38 UTC
+  
+linux-aws-oprofile-4.19.285-1.ph3.x86_64.rpm | size : 44K , sha256 : 546564f6ff129234cd732e0ae51193818fb1b581b7cb56bf08b442d08fbed04f , build time : Wed, 05 Jul 2023 02:58:38 UTC
+  
+linux-aws-sound-4.19.285-1.ph3.x86_64.rpm | size : 260K , sha256 : bba722c2be7f6e01af93b4454c2efc2816ff1d5b429b2ff9127d3e74a18fed95 , build time : Wed, 05 Jul 2023 02:58:38 UTC
