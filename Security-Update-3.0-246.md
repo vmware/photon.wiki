@@ -31,7 +31,7 @@ python-urllib3 - ['[CVE-2019-11324](https://nvd.nist.gov/vuln/detail/CVE-2019-11
   
 libxml2 - ['[CVE-2021-3537](https://nvd.nist.gov/vuln/detail/CVE-2021-3537)']
   
-python-urllib3 - ['[CVE-2020-26137](https://nvd.nist.gov/vuln/detail/CVE-2020-26137)', '[CVE-2019-11236](https://nvd.nist.gov/vuln/detail/CVE-2019-11236)']
+python-urllib3 - ['[CVE-2019-11236](https://nvd.nist.gov/vuln/detail/CVE-2019-11236)', '[CVE-2020-26137](https://nvd.nist.gov/vuln/detail/CVE-2020-26137)']
 
 ## Solution
   

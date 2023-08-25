@@ -27,7 +27,7 @@ go - ['[CVE-2019-9512](https://nvd.nist.gov/vuln/detail/CVE-2019-9512)']
 
 ### Moderate
   
-go - ['[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)', '[CVE-2022-41723](https://nvd.nist.gov/vuln/detail/CVE-2022-41723)', '[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)']
+go - ['[CVE-2022-41723](https://nvd.nist.gov/vuln/detail/CVE-2022-41723)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)']
 
 ## Solution
   

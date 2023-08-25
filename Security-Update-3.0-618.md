@@ -23,7 +23,7 @@ Updates of ['fuse-overlayfs-snapshotter'] packages of Photon OS have been releas
 
 ### Important
   
-fuse-overlayfs-snapshotter - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2021-43816](https://nvd.nist.gov/vuln/detail/CVE-2021-43816)']
+fuse-overlayfs-snapshotter - ['[CVE-2021-43816](https://nvd.nist.gov/vuln/detail/CVE-2021-43816)', '[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
 
 ### Moderate
   
