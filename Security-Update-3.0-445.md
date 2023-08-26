@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['rpm', 'python3', 'go', 'curl', 'gnutls'] packages of Photon OS have been released.
+Updates of ['rpm', 'python3', 'go', 'gnutls', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,7 +29,7 @@ python3 - ['[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)']
   
 python3 - ['[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)']
   
-go - ['[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)']
+go - ['[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)']
   
 gnutls - ['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)']
 
@@ -37,7 +37,7 @@ gnutls - ['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)']
   
 rpm - ['[CVE-2021-3521](https://nvd.nist.gov/vuln/detail/CVE-2021-3521)']
   
-go - ['[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)', '[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)']
+go - ['[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)']
 
 ### Low
   
@@ -89,12 +89,12 @@ go-1.18.5-1.ph3.x86_64.rpm | size : 142M , sha256 : 4a863fc33ea59383147fc404a819
   
 go-md2man-2.0.0-14.ph3.x86_64.rpm | size : 780K , sha256 : b4406316bfc832ba24461b0242182195df5d7f1eb5c73e1c6a7a857982e441fe , build time : Sun, 04 Sep 2022 19:04:45 UTC
   
+gnutls-3.6.16-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 7d65e44d0ec3b46cf433aeed6d18dd1f057d561f495553f8bfa02a074d60a3ee , build time : Sun, 04 Sep 2022 18:57:55 UTC
+  
+gnutls-devel-3.6.16-3.ph3.x86_64.rpm | size : 1.2M , sha256 : 243387ce37fe221d8058c0e8513c6ede00986e40992f634c75abae7fe7d613e9 , build time : Sun, 04 Sep 2022 18:57:55 UTC
+  
 curl-7.83.1-3.ph3.x86_64.rpm | size : 156K , sha256 : 36c70fee1f6a646574aae372723223c700fa0af3be5eea0104572d73c5638c54 , build time : Sun, 04 Sep 2022 18:56:13 UTC
   
 curl-devel-7.83.1-3.ph3.x86_64.rpm | size : 804K , sha256 : 775440df88bcb025dc991d0cd70512eb9c473a963a7dfa7cc773b55bb68b7edc , build time : Sun, 04 Sep 2022 18:56:13 UTC
   
 curl-libs-7.83.1-3.ph3.x86_64.rpm | size : 304K , sha256 : a503b2683fe265b6eacfc231d324604437364a700875ef8cb7dc19fe985178bc , build time : Sun, 04 Sep 2022 18:56:13 UTC
-  
-gnutls-3.6.16-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 7d65e44d0ec3b46cf433aeed6d18dd1f057d561f495553f8bfa02a074d60a3ee , build time : Sun, 04 Sep 2022 18:57:55 UTC
-  
-gnutls-devel-3.6.16-3.ph3.x86_64.rpm | size : 1.2M , sha256 : 243387ce37fe221d8058c0e8513c6ede00986e40992f634c75abae7fe7d613e9 , build time : Sun, 04 Sep 2022 18:57:55 UTC
