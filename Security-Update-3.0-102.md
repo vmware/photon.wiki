@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'runc', 'linux-aws', 'vim', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'vim', 'linux', 'linux-secure', 'runc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-esx - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
   
-runc - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
-  
 linux-aws - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
   
 linux - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
   
 linux-secure - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
+  
+runc - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
 
 ### Moderate
   
@@ -51,10 +51,6 @@ linux-esx-devel-4.19.124-3.ph3.x86_64.rpm | size : 12M , sha256 : 1be28a4f9a6655
 linux-esx-docs-4.19.124-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 5e7253851e9a9cc48d04b382bfcdb560e0b500d6927b82944f2dca27ca0f2d34 , build time : Sat, 06 Jun 2020 02:47:25 UTC
   
 linux-esx-hmacgen-4.19.124-3.ph3.x86_64.rpm | size : 32K , sha256 : 382b4121ac64a69c2cbd9abcce838fd432cbc4b64a80f755450cc94534e61ac5 , build time : Sat, 06 Jun 2020 02:47:25 UTC
-  
-runc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 3.2M , sha256 : 1de2404ae56192341ccbe436f1a36c48209fca49d755bc042d3543f1a6352ea3 , build time : Sat, 06 Jun 2020 02:16:37 UTC
-  
-runc-doc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 16K , sha256 : 45760f8c1b655637d5327fd5adb5ccde3a1ba5e7e91bfbbc8b65d75b0dcca65b , build time : Sat, 06 Jun 2020 02:16:37 UTC
   
 linux-aws-4.19.124-2.ph3.x86_64.rpm | size : 17M , sha256 : 8bfc26de6f4c7c813681f08c6a3f799ef3e7ed07a7f858207f5bf5c58df91385 , build time : Sat, 06 Jun 2020 02:50:14 UTC
   
@@ -133,3 +129,7 @@ linux-secure-docs-4.19.124-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 4f4f44ebca8
 linux-secure-hmacgen-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : 6f802b7cf5179ddd0379aba97673b323cf086f41e6b2829f3e482097bca1215d , build time : Sat, 06 Jun 2020 02:48:07 UTC
   
 linux-secure-lkcm-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : c46db8e432d02e998d222cbebc215210c6c68bb3cdc87d4cb5e34be89037267a , build time : Sat, 06 Jun 2020 02:48:07 UTC
+  
+runc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 3.2M , sha256 : 1de2404ae56192341ccbe436f1a36c48209fca49d755bc042d3543f1a6352ea3 , build time : Sat, 06 Jun 2020 02:16:37 UTC
+  
+runc-doc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 16K , sha256 : 45760f8c1b655637d5327fd5adb5ccde3a1ba5e7e91bfbbc8b65d75b0dcca65b , build time : Sat, 06 Jun 2020 02:16:37 UTC

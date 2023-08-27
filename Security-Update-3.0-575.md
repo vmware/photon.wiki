@@ -31,7 +31,7 @@ dmidecode - ['[CVE-2023-30630](https://nvd.nist.gov/vuln/detail/CVE-2023-30630)'
   
 freetype2 - ['[CVE-2023-2004](https://nvd.nist.gov/vuln/detail/CVE-2023-2004)']
   
-go - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)']
+go - ['[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)']
 
 ## Solution
   
