@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0589
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2023-05-31
   
@@ -23,11 +23,15 @@ Updates of ['curl'] packages of Photon OS have been released.
 
 ### Important
   
-curl - ['[CVE-2023-28319](https://nvd.nist.gov/vuln/detail/CVE-2023-28319)', '[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)']
+curl - ['[CVE-2023-28319](https://nvd.nist.gov/vuln/detail/CVE-2023-28319)', '[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)']
 
 ### Moderate
   
-curl - ['[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)', '[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)', '[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)']
+curl - ['[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)', '[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)']
+
+### Low
+  
+curl - ['[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)']
 
 ## Solution
   
