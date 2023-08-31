@@ -23,7 +23,7 @@ Updates of ['openssl', 'ImageMagick', 'linux-secure'] packages of Photon OS have
 
 ### Important
   
-ImageMagick - ['[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)', '[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)']
+ImageMagick - ['[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)', '[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)']
   
 linux-secure - ['[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)']
 
