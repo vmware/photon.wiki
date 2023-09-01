@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0439
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-07-28
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['pcre2', 'grub2'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 pcre2 - ['[CVE-2022-41409](https://nvd.nist.gov/vuln/detail/CVE-2022-41409)']
   

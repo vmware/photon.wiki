@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0594
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-06-08
   
@@ -21,11 +21,15 @@ Affected Release: 3.0
 Updates of ['python3', 'nxtgn-openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 python3 - ['[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)']
   
-nxtgn-openssl - ['[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)']
+nxtgn-openssl - ['[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)']
+
+### Moderate
+  
+nxtgn-openssl - ['[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)']
 
 ## Solution
   

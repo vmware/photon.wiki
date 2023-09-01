@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0446
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Moderate']
   
 Issue date      : 2023-08-04
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['sudo'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Moderate
   
 sudo - ['[CVE-2023-28486](https://nvd.nist.gov/vuln/detail/CVE-2023-28486)', '[CVE-2023-28487](https://nvd.nist.gov/vuln/detail/CVE-2023-28487)']
 

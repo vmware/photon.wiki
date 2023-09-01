@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0048
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-07-12
   
@@ -24,6 +24,8 @@ Updates of ['emacs', 'tar'] packages of Photon OS have been released.
 ### Important
   
 emacs - ['[CVE-2023-27986](https://nvd.nist.gov/vuln/detail/CVE-2023-27986)', '[CVE-2023-27985](https://nvd.nist.gov/vuln/detail/CVE-2023-27985)']
+
+### Moderate
   
 tar - ['[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)']
 

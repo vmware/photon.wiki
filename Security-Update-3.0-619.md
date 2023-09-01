@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0619
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-07-27
   
@@ -21,13 +21,15 @@ Affected Release: 3.0
 Updates of ['haproxy', 'pcre2', 'nss'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
-  
-haproxy - ['[CVE-2021-39241](https://nvd.nist.gov/vuln/detail/CVE-2021-39241)']
+### Important
   
 pcre2 - ['[CVE-2022-41409](https://nvd.nist.gov/vuln/detail/CVE-2022-41409)']
   
 nss - ['[CVE-2019-11745](https://nvd.nist.gov/vuln/detail/CVE-2019-11745)']
+
+### Moderate
+  
+haproxy - ['[CVE-2021-39241](https://nvd.nist.gov/vuln/detail/CVE-2021-39241)']
 
 ## Solution
   

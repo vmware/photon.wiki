@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2021-4.0-0022
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Critical']
   
 Issue date      : 2021-05-11
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['gnuplot'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Critical
   
 gnuplot - ['[CVE-2020-25412](https://nvd.nist.gov/vuln/detail/CVE-2020-25412)']
 

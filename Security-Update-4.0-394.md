@@ -23,11 +23,11 @@ Updates of ['postgresql14'] packages of Photon OS have been released.
 
 ### Important
   
-postgresql14 - ['[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)']
+postgresql14 - ['[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)']
 
 ### Moderate
   
-postgresql14 - ['[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)']
+postgresql14 - ['[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)']
 
 ## Solution
   

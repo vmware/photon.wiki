@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0020
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2023-06-07
   
@@ -27,7 +27,7 @@ libcap - ['[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)']
   
 cassandra - ['[CVE-2023-30601](https://nvd.nist.gov/vuln/detail/CVE-2023-30601)']
 
-### Moderate
+### Low
   
 libcap - ['[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)']
 

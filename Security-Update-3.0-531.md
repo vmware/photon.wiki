@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0531
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Low']
   
 Issue date      : 2023-02-10
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['postgresql13'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Low
   
 postgresql13 - ['[CVE-2022-41862](https://nvd.nist.gov/vuln/detail/CVE-2022-41862)']
 

@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0593
   
 Type            : Security
   
-Severity        : ['Moderate', 'Low']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-06-08
   
@@ -21,13 +21,13 @@ Affected Release: 3.0
 Updates of ['ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+ImageMagick - ['[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463)']
+
 ### Moderate
   
 ImageMagick - ['[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)']
-
-### Low
-  
-ImageMagick - ['[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463)']
 
 ## Solution
   

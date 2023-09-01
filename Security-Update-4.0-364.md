@@ -24,12 +24,12 @@ Updates of ['kubernetes', 'cups'] packages of Photon OS have been released.
 ### Important
   
 kubernetes - ['[CVE-2022-3294](https://nvd.nist.gov/vuln/detail/CVE-2022-3294)']
-  
-cups - ['[CVE-2019-2228](https://nvd.nist.gov/vuln/detail/CVE-2019-2228)', '[CVE-2020-10001](https://nvd.nist.gov/vuln/detail/CVE-2020-10001)']
 
 ### Moderate
   
 kubernetes - ['[CVE-2022-3162](https://nvd.nist.gov/vuln/detail/CVE-2022-3162)']
+  
+cups - ['[CVE-2020-10001](https://nvd.nist.gov/vuln/detail/CVE-2020-10001)', '[CVE-2019-2228](https://nvd.nist.gov/vuln/detail/CVE-2019-2228)']
 
 ## Solution
   

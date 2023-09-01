@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0022
   
 Type            : Security
   
-Severity        : ['Moderate', 'Low']
+Severity        : ['Moderate']
   
 Issue date      : 2023-06-08
   
@@ -23,11 +23,7 @@ Updates of ['protobuf-c'] packages of Photon OS have been released.
 
 ### Moderate
   
-protobuf-c - ['[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)']
-
-### Low
-  
-protobuf-c - ['[CVE-2022-48468](https://nvd.nist.gov/vuln/detail/CVE-2022-48468)']
+protobuf-c - ['[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)', '[CVE-2022-48468](https://nvd.nist.gov/vuln/detail/CVE-2022-48468)']
 
 ## Solution
   

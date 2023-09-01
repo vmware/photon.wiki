@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0395
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-05-20
   
@@ -21,9 +21,13 @@ Affected Release: 4.0
 Updates of ['vim'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+vim - ['[CVE-2023-2610](https://nvd.nist.gov/vuln/detail/CVE-2023-2610)']
+
 ### Moderate
   
-vim - ['[CVE-2023-2610](https://nvd.nist.gov/vuln/detail/CVE-2023-2610)', '[CVE-2023-2609](https://nvd.nist.gov/vuln/detail/CVE-2023-2609)']
+vim - ['[CVE-2023-2609](https://nvd.nist.gov/vuln/detail/CVE-2023-2609)']
 
 ## Solution
   

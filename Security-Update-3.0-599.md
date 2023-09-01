@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0599
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2023-06-17
   
@@ -27,11 +27,9 @@ falco - ['[CVE-2020-27304](https://nvd.nist.gov/vuln/detail/CVE-2020-27304)']
 
 ### Important
   
-apache-tomcat - ['[CVE-2023-28709](https://nvd.nist.gov/vuln/detail/CVE-2023-28709)']
-
-### Moderate
-  
 libX11 - ['[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)']
+  
+apache-tomcat - ['[CVE-2023-28709](https://nvd.nist.gov/vuln/detail/CVE-2023-28709)']
 
 ## Solution
   

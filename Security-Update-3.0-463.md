@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0463
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2022-10-05
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['python3', 'python2'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 python2 - ['[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)']
 

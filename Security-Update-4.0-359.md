@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0359
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2023-03-20
   
@@ -21,9 +21,13 @@ Affected Release: 4.0
 Updates of ['vim'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+vim - ['[CVE-2022-3520](https://nvd.nist.gov/vuln/detail/CVE-2022-3520)']
+
 ### Important
   
-vim - ['[CVE-2022-2946](https://nvd.nist.gov/vuln/detail/CVE-2022-2946)', '[CVE-2022-4292](https://nvd.nist.gov/vuln/detail/CVE-2022-4292)', '[CVE-2022-3520](https://nvd.nist.gov/vuln/detail/CVE-2022-3520)', '[CVE-2022-2819](https://nvd.nist.gov/vuln/detail/CVE-2022-2819)', '[CVE-2022-3324](https://nvd.nist.gov/vuln/detail/CVE-2022-3324)', '[CVE-2022-3591](https://nvd.nist.gov/vuln/detail/CVE-2022-3591)']
+vim - ['[CVE-2022-2946](https://nvd.nist.gov/vuln/detail/CVE-2022-2946)', '[CVE-2022-3591](https://nvd.nist.gov/vuln/detail/CVE-2022-3591)', '[CVE-2022-4292](https://nvd.nist.gov/vuln/detail/CVE-2022-4292)', '[CVE-2022-3324](https://nvd.nist.gov/vuln/detail/CVE-2022-3324)', '[CVE-2022-2819](https://nvd.nist.gov/vuln/detail/CVE-2022-2819)']
 
 ## Solution
   

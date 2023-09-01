@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0410
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2023-06-16
   
@@ -25,7 +25,7 @@ Updates of ['falco', 'libX11'] packages of Photon OS have been released.
   
 falco - ['[CVE-2020-27304](https://nvd.nist.gov/vuln/detail/CVE-2020-27304)']
 
-### Moderate
+### Important
   
 libX11 - ['[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)']
 

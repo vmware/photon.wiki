@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0031
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical']
   
 Issue date      : 2023-06-18
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['ntp'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Critical
   
 ntp - ['[CVE-2016-10195](https://nvd.nist.gov/vuln/detail/CVE-2016-10195)']
 

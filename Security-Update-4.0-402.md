@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0402
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2023-06-05
   
@@ -21,19 +21,19 @@ Affected Release: 4.0
 Updates of ['ImageMagick', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+ImageMagick - ['[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)']
+
 ### Important
   
-ImageMagick - ['[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)', '[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)']
+ImageMagick - ['[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)']
 
 ### Moderate
   
-ImageMagick - ['[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)']
+ImageMagick - ['[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)']
   
 libarchive - ['[CVE-2022-26280](https://nvd.nist.gov/vuln/detail/CVE-2022-26280)']
-
-### Low
-  
-ImageMagick - ['[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463)']
 
 ## Solution
   

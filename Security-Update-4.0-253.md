@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0253
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Moderate']
   
 Issue date      : 2022-09-29
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['wayland'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Moderate
   
 wayland - ['[CVE-2021-3782](https://nvd.nist.gov/vuln/detail/CVE-2021-3782)']
 

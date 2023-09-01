@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0570
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical', 'Moderate']
   
 Issue date      : 2023-04-25
   
@@ -21,9 +21,13 @@ Affected Release: 3.0
 Updates of ['bluez', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+bluez - ['[CVE-2021-43400](https://nvd.nist.gov/vuln/detail/CVE-2021-43400)']
+
 ### Moderate
   
-bluez - ['[CVE-2022-3563](https://nvd.nist.gov/vuln/detail/CVE-2022-3563)', '[CVE-2022-3637](https://nvd.nist.gov/vuln/detail/CVE-2022-3637)', '[CVE-2021-43400](https://nvd.nist.gov/vuln/detail/CVE-2021-43400)']
+bluez - ['[CVE-2022-3563](https://nvd.nist.gov/vuln/detail/CVE-2022-3563)', '[CVE-2022-3637](https://nvd.nist.gov/vuln/detail/CVE-2022-3637)']
   
 redis - ['[CVE-2023-28856](https://nvd.nist.gov/vuln/detail/CVE-2023-28856)']
 

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0303
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2022-12-21
   
@@ -23,11 +23,7 @@ Updates of ['grub2'] packages of Photon OS have been released.
 
 ### Important
   
-grub2 - ['[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)', '[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)']
-
-### Moderate
-  
-grub2 - ['[CVE-2022-28735](https://nvd.nist.gov/vuln/detail/CVE-2022-28735)']
+grub2 - ['[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)', '[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)', '[CVE-2022-28735](https://nvd.nist.gov/vuln/detail/CVE-2022-28735)']
 
 ## Solution
   

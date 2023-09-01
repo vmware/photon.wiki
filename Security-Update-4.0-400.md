@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0400
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2023-06-02
   
@@ -27,9 +27,11 @@ libcap - ['[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)']
 
 ### Moderate
   
-libcap - ['[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)']
-  
 cups - ['[CVE-2023-32324](https://nvd.nist.gov/vuln/detail/CVE-2023-32324)']
+
+### Low
+  
+libcap - ['[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)']
 
 ## Solution
   
