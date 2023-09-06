@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libsolv', 'python2', 'yarn', 'bash', 'nginx'] packages of Photon OS have been released.
+Updates of ['libsolv', 'python2', 'bash', 'nginx', 'yarn'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ libsolv - ['[CVE-2019-20387](https://nvd.nist.gov/vuln/detail/CVE-2019-20387)']
   
 python2 - ['[CVE-2019-9674](https://nvd.nist.gov/vuln/detail/CVE-2019-9674)']
   
-yarn - ['[CVE-2019-10773](https://nvd.nist.gov/vuln/detail/CVE-2019-10773)']
-  
 bash - ['[CVE-2019-18276](https://nvd.nist.gov/vuln/detail/CVE-2019-18276)']
+  
+yarn - ['[CVE-2019-10773](https://nvd.nist.gov/vuln/detail/CVE-2019-10773)']
 
 ### Moderate
   
@@ -59,8 +59,6 @@ python2-test-2.7.17-2.ph3.x86_64.rpm | size : 2.7M , sha256 : d5cf8bd78c0b05e79d
   
 python2-tools-2.7.17-2.ph3.x86_64.rpm | size : 12K , sha256 : 149dbae838291e692b778ca0b8b377a3aff385270a6d6def06ec9a71724d8ef8 , build time : Thu, 13 Feb 2020 03:19:56 UTC
   
-yarn-1.10.1-6.ph3.noarch.rpm | size : 4.5M , sha256 : 9096aa781882f6af19ffde6dae0fb22a13ee95777e12a13b202377926465d33b , build time : Thu, 13 Feb 2020 03:27:57 UTC
-  
 bash-4.4.18-2.ph3.x86_64.rpm | size : 1016K , sha256 : 718892ecc659550550af9ed1bdfe4b11631f2a2aa3cfba1795957153b09cb00c , build time : Thu, 13 Feb 2020 03:17:08 UTC
   
 bash-debuginfo-4.4.18-2.ph3.x86_64.rpm | size : 80K , sha256 : 3ce2af83f9fe7978aefdab1fb7312558765effef34f21be42be990394d707c17 , build time : Thu, 13 Feb 2020 03:17:08 UTC
@@ -72,3 +70,5 @@ bash-lang-4.4.18-2.ph3.x86_64.rpm | size : 1.3M , sha256 : fbb410ca4fec159959aa7
 nginx-1.16.1-2.ph3.x86_64.rpm | size : 548K , sha256 : e19931c748c4530adbc3bb56af0af64d6fed88fae2d3214ba532d3f7806a47dd , build time : Thu, 13 Feb 2020 03:20:56 UTC
   
 nginx-debuginfo-1.16.1-2.ph3.x86_64.rpm | size : 4.5M , sha256 : 0061a2445babe9f28e428498383774b7ae5accc06fa68932bd68cb1a92493726 , build time : Thu, 13 Feb 2020 03:20:56 UTC
+  
+yarn-1.10.1-6.ph3.noarch.rpm | size : 4.5M , sha256 : 9096aa781882f6af19ffde6dae0fb22a13ee95777e12a13b202377926465d33b , build time : Thu, 13 Feb 2020 03:27:57 UTC
