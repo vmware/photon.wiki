@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['vim', 'haproxy', 'bluez', 'consul', 'kubernetes', 'libtiff'] packages of Photon OS have been released.
+Updates of ['vim', 'haproxy', 'bluez', 'kubernetes', 'consul', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,9 +31,9 @@ vim - ['[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', '[CVE-
   
 bluez - ['[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)']
   
-consul - ['[CVE-2022-24687](https://nvd.nist.gov/vuln/detail/CVE-2022-24687)']
-  
 kubernetes - ['[CVE-2020-8554](https://nvd.nist.gov/vuln/detail/CVE-2020-8554)']
+  
+consul - ['[CVE-2022-24687](https://nvd.nist.gov/vuln/detail/CVE-2022-24687)']
   
 libtiff - ['[CVE-2022-0561](https://nvd.nist.gov/vuln/detail/CVE-2022-0561)']
 
@@ -55,8 +55,6 @@ bluez-5.58-3.ph3.x86_64.rpm | size : 2.4M , sha256 : 66f59d9e5ab8f94bf8629040454
   
 bluez-devel-5.58-3.ph3.x86_64.rpm | size : 52K , sha256 : f5129e2e0ed7e39a529437cc588f8dce4c6b9cb86b7472e7b999fbfe6d88057f , build time : Mon, 21 Mar 2022 19:00:02 UTC
   
-consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
-  
 kubernetes-1.18.19-12.ph3.x86_64.rpm | size : 124M , sha256 : a923da5849f340ce8cec76c8967163844de5157e35d5fb695f2812c7b305b6bf , build time : Mon, 21 Mar 2022 19:04:05 UTC
   
 kubernetes-kubeadm-1.18.19-12.ph3.x86_64.rpm | size : 9.8M , sha256 : 49f9734112b0b4efdb8fd191b96ca83a6645a841e33ee9177c6e685a9299387c , build time : Mon, 21 Mar 2022 19:04:05 UTC
@@ -64,6 +62,8 @@ kubernetes-kubeadm-1.18.19-12.ph3.x86_64.rpm | size : 9.8M , sha256 : 49f9734112
 kubernetes-kubectl-extras-1.18.19-12.ph3.x86_64.rpm | size : 34M , sha256 : 8b740053c4bf188d261919e36f93e78b6be6ecc8acaadeaf66a2691cd063a782 , build time : Mon, 21 Mar 2022 19:04:05 UTC
   
 kubernetes-pause-1.18.19-12.ph3.x86_64.rpm | size : 284K , sha256 : ce8b8b1c5cff3b2016dd2df5da2dc322438e524e8c6d848b71936c8ac45e3f9b , build time : Mon, 21 Mar 2022 19:04:05 UTC
+  
+consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
   
 libtiff-4.1.0-4.ph3.x86_64.rpm | size : 464K , sha256 : efa5fac9612ff0461cf7894322ea71163e85b42c726298eafe0c967062bdcb1c , build time : Mon, 21 Mar 2022 18:59:53 UTC
   
