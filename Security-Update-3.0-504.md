@@ -18,32 +18,32 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-esx', 'linux-rt', 'linux-secure', 'nodejs'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure', 'nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2023-26607](https://nvd.nist.gov/vuln/detail/CVE-2023-26607)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+linux-rt - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
   
-linux-aws - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+linux - ['[CVE-2023-26607](https://nvd.nist.gov/vuln/detail/CVE-2023-26607)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
   
-linux-esx - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+linux-aws - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
-linux-rt - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+linux-esx - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
-linux-secure - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+linux-secure - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
 nodejs - ['[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)']
 
 ### Moderate
   
-linux - ['[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
+linux-rt - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
+  
+linux - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)']
   
 linux-aws - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
   
 linux-esx - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
-  
-linux-rt - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
   
 linux-secure - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
 
@@ -55,8 +55,30 @@ linux - ['[CVE-2022-3521](https://nvd.nist.gov/vuln/detail/CVE-2022-3521)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-esx', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-4.19.268-1.ph3.x86_64.rpm | size : 21M , sha256 : 40d52a9b7dd49104fc3dac4192c6e79eee7ad10751257cd033fc66422a724e1e , build time : Sat, 17 Dec 2022 05:12:41 UTC
+  
+linux-rt-devel-4.19.268-1.ph3.x86_64.rpm | size : 13M , sha256 : e24cae5b0dbbdcf72aecc1174e02840a45492a8b5e08fdb16305689664b40694 , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-docs-4.19.268-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 07180fe85c905a8a15aafbfcf8ecb6868c9902b3bc70997a6b33ecc6ae93f4ea , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-i40e-2.15.9-4.19.268-1.ph3.x86_64.rpm | size : 216K , sha256 : 622b00073e71c6217a46edcbb4d205bfa594d2c64d85a7c9f60ab3d1d2ea886a , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-i40e-2.16.11-4.19.268-1.ph3.x86_64.rpm | size : 216K , sha256 : c75f5e0dc03dd569fdba2a3ca775744151419cca0f8535892458e98e26b8fae8 , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-iavf-4.2.7-4.19.268-1.ph3.x86_64.rpm | size : 76K , sha256 : 62cdd55fe0734d9e60a163f81f52cd27d1a383b27e03395c91f294febd8351eb , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-iavf-4.4.2-4.19.268-1.ph3.x86_64.rpm | size : 88K , sha256 : d3f9e7691296a67f0f2d9ff5e115d8be48c4c63fe7c6fe6577881a96cad2a19f , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-iavf-4.5.3-4.19.268-1.ph3.x86_64.rpm | size : 88K , sha256 : 8f2c5af319e538407794e8cc70ce65cc405150d71854eb31ef131641227f13a0 , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-ice-1.6.4-4.19.268-1.ph3.x86_64.rpm | size : 340K , sha256 : e4a9dd0e99df8c44eab84370d4c1ece4e66484468bca0bc4102e09e0ff1931c5 , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-ice-1.8.3-4.19.268-1.ph3.x86_64.rpm | size : 368K , sha256 : 2000116445626237f1822fac6e4d41c6a8884a68868f2d58cb44306a223d32c5 , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+linux-rt-drivers-intel-ice-1.9.11-4.19.268-1.ph3.x86_64.rpm | size : 376K , sha256 : ceffbb5d4f37566dc959a5299e27b317fe8e2bf608daa5462f3d769db11b7505 , build time : Sat, 17 Dec 2022 03:47:34 UTC
   
 linux-4.19.268-2.ph3.x86_64.rpm | size : 23M , sha256 : f2e581cdabfd252d6465d9f6bb25579a51712b03821c2e6605bab05f97f04b2a , build time : Sat, 17 Dec 2022 05:12:39 UTC
   
@@ -155,28 +177,6 @@ linux-esx-devel-4.19.268-2.ph3.x86_64.rpm | size : 13M , sha256 : 82abc9616f2b32
 linux-esx-docs-4.19.268-2.ph3.x86_64.rpm | size : 8.3M , sha256 : a88ad86c9188723aa13f55979855cd7e31fdcd9262cabc0f3370557713cbb94e , build time : Sat, 17 Dec 2022 03:30:29 UTC
   
 linux-esx-hmacgen-4.19.268-2.ph3.x86_64.rpm | size : 48K , sha256 : 3824284d17a5f16adbf6dd9cb65992ffeedaf4041d6f9c818adf3bfb65caa0f4 , build time : Sat, 17 Dec 2022 03:30:29 UTC
-  
-linux-rt-4.19.268-1.ph3.x86_64.rpm | size : 21M , sha256 : 40d52a9b7dd49104fc3dac4192c6e79eee7ad10751257cd033fc66422a724e1e , build time : Sat, 17 Dec 2022 05:12:41 UTC
-  
-linux-rt-devel-4.19.268-1.ph3.x86_64.rpm | size : 13M , sha256 : e24cae5b0dbbdcf72aecc1174e02840a45492a8b5e08fdb16305689664b40694 , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-docs-4.19.268-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 07180fe85c905a8a15aafbfcf8ecb6868c9902b3bc70997a6b33ecc6ae93f4ea , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-i40e-2.15.9-4.19.268-1.ph3.x86_64.rpm | size : 216K , sha256 : 622b00073e71c6217a46edcbb4d205bfa594d2c64d85a7c9f60ab3d1d2ea886a , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-i40e-2.16.11-4.19.268-1.ph3.x86_64.rpm | size : 216K , sha256 : c75f5e0dc03dd569fdba2a3ca775744151419cca0f8535892458e98e26b8fae8 , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-iavf-4.2.7-4.19.268-1.ph3.x86_64.rpm | size : 76K , sha256 : 62cdd55fe0734d9e60a163f81f52cd27d1a383b27e03395c91f294febd8351eb , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-iavf-4.4.2-4.19.268-1.ph3.x86_64.rpm | size : 88K , sha256 : d3f9e7691296a67f0f2d9ff5e115d8be48c4c63fe7c6fe6577881a96cad2a19f , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-iavf-4.5.3-4.19.268-1.ph3.x86_64.rpm | size : 88K , sha256 : 8f2c5af319e538407794e8cc70ce65cc405150d71854eb31ef131641227f13a0 , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-ice-1.6.4-4.19.268-1.ph3.x86_64.rpm | size : 340K , sha256 : e4a9dd0e99df8c44eab84370d4c1ece4e66484468bca0bc4102e09e0ff1931c5 , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-ice-1.8.3-4.19.268-1.ph3.x86_64.rpm | size : 368K , sha256 : 2000116445626237f1822fac6e4d41c6a8884a68868f2d58cb44306a223d32c5 , build time : Sat, 17 Dec 2022 03:47:34 UTC
-  
-linux-rt-drivers-intel-ice-1.9.11-4.19.268-1.ph3.x86_64.rpm | size : 376K , sha256 : ceffbb5d4f37566dc959a5299e27b317fe8e2bf608daa5462f3d769db11b7505 , build time : Sat, 17 Dec 2022 03:47:34 UTC
   
 linux-secure-4.19.268-1.ph3.x86_64.rpm | size : 24M , sha256 : 353d18305b5d99c511242e6d6e838f3d09bb8360d451f7a63b70f3e2ba227793 , build time : Sat, 17 Dec 2022 05:12:33 UTC
   

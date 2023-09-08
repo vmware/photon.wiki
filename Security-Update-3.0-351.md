@@ -18,22 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-esx', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-rt - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-aws - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-esx - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-aws - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-rt - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-esx - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-secure - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-secure - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
 
 ### Moderate
+  
+linux-rt - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
 linux - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
@@ -41,16 +43,20 @@ linux-aws - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
 linux-esx - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
-linux-rt - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
-  
 linux-secure - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-esx', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-4.19.224-2.ph3.x86_64.rpm | size : 22M , sha256 : 7f98885f91806c682686222a375326c1722220bed390041405cae529f48ab2b6 , build time : Wed, 12 Jan 2022 03:51:03 UTC
+  
+linux-rt-devel-4.19.224-2.ph3.x86_64.rpm | size : 13M , sha256 : a663bb3126d28162979a2e0e4199a5d547967df96ae998ae9459dc2bd92b59ac , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-rt-docs-4.19.224-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7497cadff127c09384482c2cf9b25d5448ced1add23ef7c6f3777a902eebafeb , build time : Wed, 12 Jan 2022 02:57:01 UTC
   
 linux-4.19.224-2.ph3.x86_64.rpm | size : 23M , sha256 : ad8c6abf0cc44d6508dcc7a495857a3ac8d54e651c5d49eb2852631281db3258 , build time : Wed, 12 Jan 2022 03:51:05 UTC
   
@@ -131,12 +137,6 @@ linux-esx-devel-4.19.224-3.ph3.x86_64.rpm | size : 12M , sha256 : e3a5cb73146d6d
 linux-esx-docs-4.19.224-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 0b8463cc19b34203e605fe44956070ff183055279daafc32b040fe2d16d6170f , build time : Wed, 12 Jan 2022 02:54:20 UTC
   
 linux-esx-hmacgen-4.19.224-3.ph3.x86_64.rpm | size : 44K , sha256 : 21c373fde44b2d1d12c2dd089735cbe5605bf6f5e52038d2f00e41db7b654ea8 , build time : Wed, 12 Jan 2022 02:54:20 UTC
-  
-linux-rt-4.19.224-2.ph3.x86_64.rpm | size : 22M , sha256 : 7f98885f91806c682686222a375326c1722220bed390041405cae529f48ab2b6 , build time : Wed, 12 Jan 2022 03:51:03 UTC
-  
-linux-rt-devel-4.19.224-2.ph3.x86_64.rpm | size : 13M , sha256 : a663bb3126d28162979a2e0e4199a5d547967df96ae998ae9459dc2bd92b59ac , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-rt-docs-4.19.224-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7497cadff127c09384482c2cf9b25d5448ced1add23ef7c6f3777a902eebafeb , build time : Wed, 12 Jan 2022 02:57:01 UTC
   
 linux-secure-4.19.224-2.ph3.x86_64.rpm | size : 24M , sha256 : 6cd0cee98d6658669615d90674a7d96ee84a78de2705627df1ecc0958bedac19 , build time : Wed, 12 Jan 2022 03:50:40 UTC
   
