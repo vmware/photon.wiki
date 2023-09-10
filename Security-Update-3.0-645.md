@@ -18,22 +18,30 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['xerces-c', 'libssh'] packages of Photon OS have been released.
+Updates of ['vim', 'xerces-c', 'libssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4751](https://nvd.nist.gov/vuln/detail/CVE-2023-4751)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)']
   
 xerces-c - ['[CVE-2012-0880](https://nvd.nist.gov/vuln/detail/CVE-2012-0880)']
 
 ### Moderate
   
-libssh - ['[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)', '[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)']
+vim - ['[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)']
+  
+libssh - ['[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)', '[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+vim-8.2.5169-10.ph3.x86_64.rpm | size : 1.7M , sha256 : e5bbaaa8b9fa8f79edf84f5eb5c0746fd03c9308d867606796bb710bec81a5cc , build time : Wed, 06 Sep 2023 16:44:47 UTC
+  
+vim-extra-8.2.5169-10.ph3.x86_64.rpm | size : 12M , sha256 : e180019c3e7ce17cd40bffe67348feb6b97830f845e8165acc70acec0947fc24 , build time : Wed, 06 Sep 2023 16:44:47 UTC
   
 xerces-c-3.2.4-1.ph3.x86_64.rpm | size : 1.4M , sha256 : 28907191d1b285beef3050e7ddbdd4d9be322dff9673eac0b8ef4d3da80d071c , build time : Wed, 06 Sep 2023 16:44:33 UTC
   
