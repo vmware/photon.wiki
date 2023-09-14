@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux', 'linux-secure', 'openjdk17', 'sysstat', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux', 'linux-secure', 'openjdk17', 'sysstat', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,17 +27,17 @@ sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
 
 ### Moderate
   
+linux-esx - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
+  
 linux-aws - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
 linux - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
 linux-secure - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
-openjdk17 - ['[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)']
+openjdk17 - ['[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)']
   
 linux-rt - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
-  
-linux-esx - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
 
 ### Low
   
@@ -47,8 +47,16 @@ openjdk17 - ['[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-4.19.283-3.ph3.x86_64.rpm | size : 11M , sha256 : d5f6e913e50f59375b805b110e9c8361ea3927b4ccc68623990ee62e9b6a2038 , build time : Fri, 16 Jun 2023 03:43:46 UTC
+  
+linux-esx-devel-4.19.283-3.ph3.x86_64.rpm | size : 13M , sha256 : dea8f67948f54c2d42c1670a0f83703e8a86dc80efa663c021e3803c70e867d3 , build time : Fri, 16 Jun 2023 02:56:53 UTC
+  
+linux-esx-docs-4.19.283-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 0907fb8d3b81c3b9544de29800c1fd57a1a8472c0c094528d70d4d9ed51d6b2e , build time : Fri, 16 Jun 2023 02:56:53 UTC
+  
+linux-esx-hmacgen-4.19.283-3.ph3.x86_64.rpm | size : 48K , sha256 : f809672ea355b0894c2ddc455aff2e7d9f60f3ce1d8e9f750d6b30f0dfff4d4e , build time : Fri, 16 Jun 2023 02:56:53 UTC
   
 linux-aws-4.19.283-4.ph3.x86_64.rpm | size : 17M , sha256 : fb1127820cf98e15a63ff550955687b39e4427bfca7c1b3eac1220eb5856b9dd , build time : Fri, 16 Jun 2023 02:59:32 UTC
   
@@ -189,11 +197,3 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.283-4.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.283-4.ph3.x86_64.rpm | size : 368K , sha256 : ec1a52b0e76b3c299fb7a79886503dda5b028ef6836988daa7e468b4b34f089d , build time : Fri, 16 Jun 2023 03:02:29 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.283-4.ph3.x86_64.rpm | size : 376K , sha256 : 3e498921f46a55af0707656d281c91ac288e478e3574989a68bf52266ac48a58 , build time : Fri, 16 Jun 2023 03:02:29 UTC
-  
-linux-esx-4.19.283-3.ph3.x86_64.rpm | size : 11M , sha256 : d5f6e913e50f59375b805b110e9c8361ea3927b4ccc68623990ee62e9b6a2038 , build time : Fri, 16 Jun 2023 03:43:46 UTC
-  
-linux-esx-devel-4.19.283-3.ph3.x86_64.rpm | size : 13M , sha256 : dea8f67948f54c2d42c1670a0f83703e8a86dc80efa663c021e3803c70e867d3 , build time : Fri, 16 Jun 2023 02:56:53 UTC
-  
-linux-esx-docs-4.19.283-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 0907fb8d3b81c3b9544de29800c1fd57a1a8472c0c094528d70d4d9ed51d6b2e , build time : Fri, 16 Jun 2023 02:56:53 UTC
-  
-linux-esx-hmacgen-4.19.283-3.ph3.x86_64.rpm | size : 48K , sha256 : f809672ea355b0894c2ddc455aff2e7d9f60f3ce1d8e9f750d6b30f0dfff4d4e , build time : Fri, 16 Jun 2023 02:56:53 UTC

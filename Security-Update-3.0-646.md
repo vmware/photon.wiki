@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['binutils', 'openvswitch', 'python3'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'python3', 'binutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ python3 - ['[CVE-2022-48565](https://nvd.nist.gov/vuln/detail/CVE-2022-48565)']
 
 ### Important
   
-binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
-  
 openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
   
-python3 - ['[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)', '[CVE-2022-48560](https://nvd.nist.gov/vuln/detail/CVE-2022-48560)']
+python3 - ['[CVE-2022-48560](https://nvd.nist.gov/vuln/detail/CVE-2022-48560)', '[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)']
+  
+binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
 
 ### Moderate
   
@@ -42,12 +42,6 @@ python3 - ['[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-binutils-2.32-10.ph3.x86_64.rpm | size : 7.8M , sha256 : 5f8a9cfae1503012f7d4e7de5e8171e30ded7ac8fb6b40574b4e0f30d3e46b60 , build time : Sat, 09 Sep 2023 00:15:43 UTC
-  
-binutils-devel-2.32-10.ph3.x86_64.rpm | size : 936K , sha256 : 30c3cf624f7d86cbe1394640a2fc425aee74f84aa528058b4d37987b5c2f6839 , build time : Sat, 09 Sep 2023 00:15:43 UTC
-  
-binutils-libs-2.32-10.ph3.x86_64.rpm | size : 632K , sha256 : d4d27a3b1979da24de271f4a9308ff2efee3a2d7a52952083e0ec145756ca314 , build time : Sat, 09 Sep 2023 00:15:43 UTC
   
 openvswitch-2.12.0-8.ph3.x86_64.rpm | size : 4.1M , sha256 : 0bee3a05a624afa92e84df8789cca95697c139c8b48a4d27a3523963dfde7d92 , build time : Sat, 09 Sep 2023 00:22:23 UTC
   
@@ -72,3 +66,9 @@ python3-test-3.7.5-29.ph3.x86_64.rpm | size : 3.7M , sha256 : 778cc02027ada8084c
 python3-tools-3.7.5-29.ph3.x86_64.rpm | size : 16K , sha256 : c082f1b95c837c9e04be8bbdc61e35f4d452d679c4fa3d797ecbeab656985aba , build time : Sat, 09 Sep 2023 00:19:37 UTC
   
 python3-xml-3.7.5-29.ph3.x86_64.rpm | size : 100K , sha256 : 5d63a67d4732864c5016fea6d3961a2ea44b6a62b0d066accc965804497ef091 , build time : Sat, 09 Sep 2023 00:19:37 UTC
+  
+binutils-2.32-10.ph3.x86_64.rpm | size : 7.8M , sha256 : 5f8a9cfae1503012f7d4e7de5e8171e30ded7ac8fb6b40574b4e0f30d3e46b60 , build time : Sat, 09 Sep 2023 00:15:43 UTC
+  
+binutils-devel-2.32-10.ph3.x86_64.rpm | size : 936K , sha256 : 30c3cf624f7d86cbe1394640a2fc425aee74f84aa528058b4d37987b5c2f6839 , build time : Sat, 09 Sep 2023 00:15:43 UTC
+  
+binutils-libs-2.32-10.ph3.x86_64.rpm | size : 632K , sha256 : d4d27a3b1979da24de271f4a9308ff2efee3a2d7a52952083e0ec145756ca314 , build time : Sat, 09 Sep 2023 00:15:43 UTC
