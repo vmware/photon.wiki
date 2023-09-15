@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['curl', 'nodejs', 'haproxy', 'containerd'] packages of Photon OS have been released.
+Updates of ['nodejs', 'curl', 'haproxy', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,15 +29,15 @@ haproxy - ['[CVE-2023-25725](https://nvd.nist.gov/vuln/detail/CVE-2023-25725)']
 
 ### Important
   
-nodejs - ['[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)', '[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2019-9512](https://nvd.nist.gov/vuln/detail/CVE-2019-9512)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)']
+nodejs - ['[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)', '[CVE-2019-9512](https://nvd.nist.gov/vuln/detail/CVE-2019-9512)', '[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)']
   
 containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
 
 ### Moderate
   
-curl - ['[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)', '[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)']
-  
 nodejs - ['[CVE-2023-23920](https://nvd.nist.gov/vuln/detail/CVE-2023-23920)']
+  
+curl - ['[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)', '[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)']
   
 containerd - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
 
@@ -47,15 +47,15 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+nodejs-16.19.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 3a996b9466d9d4f10170de10a362506f490c491de4a235d6582b6c00190820c5 , build time : Tue, 07 Mar 2023 08:30:08 UTC
+  
+nodejs-devel-16.19.1-1.ph3.x86_64.rpm | size : 648K , sha256 : b762d33bb1d9fb92c6e0846737823ef90876ef72c70f5552bfb9c00ce0b9c2a0 , build time : Tue, 07 Mar 2023 08:30:08 UTC
+  
 curl-7.86.0-4.ph3.x86_64.rpm | size : 160K , sha256 : deb267bc3641d19754f1c6f2866e3af33516d0fe88fee706a2f0cee4ad227cd6 , build time : Tue, 07 Mar 2023 08:15:47 UTC
   
 curl-devel-7.86.0-4.ph3.x86_64.rpm | size : 836K , sha256 : bd4d3de861761f1e8cea7a3ae736925e9652b4c96ec168681f2d8517226622b9 , build time : Tue, 07 Mar 2023 08:15:47 UTC
   
 curl-libs-7.86.0-4.ph3.x86_64.rpm | size : 312K , sha256 : 19753e3bcd86f927d2b7f4a0c796bc0f6a208f5bca8fff5743b69e497e375267 , build time : Tue, 07 Mar 2023 08:15:47 UTC
-  
-nodejs-16.19.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 3a996b9466d9d4f10170de10a362506f490c491de4a235d6582b6c00190820c5 , build time : Tue, 07 Mar 2023 08:30:08 UTC
-  
-nodejs-devel-16.19.1-1.ph3.x86_64.rpm | size : 648K , sha256 : b762d33bb1d9fb92c6e0846737823ef90876ef72c70f5552bfb9c00ce0b9c2a0 , build time : Tue, 07 Mar 2023 08:30:08 UTC
   
 haproxy-2.2.6-5.ph3.x86_64.rpm | size : 1.1M , sha256 : a13e9bb7eb3971ad2e2b95da7b638bb34b027994dea708bbea806f5e3655a44d , build time : Tue, 07 Mar 2023 08:14:25 UTC
   

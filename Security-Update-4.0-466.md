@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat', 'linux', 'libssh'] packages of Photon OS have been released.
+Updates of ['linux', 'libssh', 'apache-tomcat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-apache-tomcat - ['[CVE-2023-34981](https://nvd.nist.gov/vuln/detail/CVE-2023-34981)']
-  
 linux - ['[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
+  
+apache-tomcat - ['[CVE-2023-34981](https://nvd.nist.gov/vuln/detail/CVE-2023-34981)']
 
 ### Moderate
   
@@ -37,10 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-apache-tomcat-8.5.93-1.ph4.noarch.rpm | size : 8.0M , sha256 : 7a545b6eb468163ba4a9b1a8b58b19f6e7fc144199fe253146f6feb12bf2031b , build time : Wed, 06 Sep 2023 19:04:37 UTC
-  
-apache-tomcat-webapps-8.5.93-1.ph4.noarch.rpm | size : 100K , sha256 : d882bc08f312911fb7757aad85cd497559695e75b2b6b3162fd0f3a0b22df581 , build time : Wed, 06 Sep 2023 19:04:37 UTC
   
 linux-5.10.190-2.ph4.x86_64.rpm | size : 32M , sha256 : 9011b477d603f2093e79750d33942cd8411cbf7beaa089e703b0808aeb5c311e , build time : Wed, 06 Sep 2023 20:18:47 UTC
   
@@ -77,3 +73,7 @@ libssh-0.10.5-1.ph4.x86_64.rpm | size : 208K , sha256 : 0ba52b0b61a67e7e2e65efe7
 libssh-config-0.10.5-1.ph4.noarch.rpm | size : 8.0K , sha256 : 48909435c8db4b885aa1a7673d740f0c6b8928fe1b50b53d4085a3b7cd20111b , build time : Wed, 06 Sep 2023 19:04:43 UTC
   
 libssh-devel-0.10.5-1.ph4.x86_64.rpm | size : 40K , sha256 : 1730badf830e0132c6fa0d2658a9f43ef196c46af17e6b88d2596dac5a3414b9 , build time : Wed, 06 Sep 2023 19:04:43 UTC
+  
+apache-tomcat-8.5.93-1.ph4.noarch.rpm | size : 8.0M , sha256 : 7a545b6eb468163ba4a9b1a8b58b19f6e7fc144199fe253146f6feb12bf2031b , build time : Wed, 06 Sep 2023 19:04:37 UTC
+  
+apache-tomcat-webapps-8.5.93-1.ph4.noarch.rpm | size : 100K , sha256 : d882bc08f312911fb7757aad85cd497559695e75b2b6b3162fd0f3a0b22df581 , build time : Wed, 06 Sep 2023 19:04:37 UTC
