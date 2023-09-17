@@ -18,38 +18,44 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openresty', 'perl', 'grub2', 'mysql'] packages of Photon OS have been released.
+Updates of ['mysql', 'openresty', 'perl', 'grub2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-grub2 - ['[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)']
-  
 mysql - ['[CVE-2021-3520](https://nvd.nist.gov/vuln/detail/CVE-2021-3520)']
+  
+grub2 - ['[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)']
 
 ### Important
   
-openresty - ['[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)', '[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)']
+mysql - ['[CVE-2019-17543](https://nvd.nist.gov/vuln/detail/CVE-2019-17543)']
+  
+openresty - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)', '[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)']
   
 perl - ['[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)']
-  
-mysql - ['[CVE-2019-17543](https://nvd.nist.gov/vuln/detail/CVE-2019-17543)']
 
 ### Moderate
   
-grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
+mysql - ['[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)']
   
-mysql - ['[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)']
+grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
 
 ### Low
   
-mysql - ['[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22038](https://nvd.nist.gov/vuln/detail/CVE-2023-22038)', '[CVE-2023-22048](https://nvd.nist.gov/vuln/detail/CVE-2023-22048)']
+mysql - ['[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)', '[CVE-2023-22048](https://nvd.nist.gov/vuln/detail/CVE-2023-22048)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22038](https://nvd.nist.gov/vuln/detail/CVE-2023-22038)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+mysql-8.0.34-1.ph3.x86_64.rpm | size : 80M , sha256 : 13960fd820c29ea506b000ec7e670e507b903607918e3ed67fdb03cfc38ab450 , build time : Mon, 24 Jul 2023 22:30:35 UTC
+  
+mysql-devel-8.0.34-1.ph3.x86_64.rpm | size : 2.3M , sha256 : ba774c62b4988fd27bfd42bce3441952821a40349b758d09ee24d5ede7523805 , build time : Mon, 24 Jul 2023 22:30:35 UTC
+  
+mysql-icu-data-files-8.0.34-1.ph3.x86_64.rpm | size : 12K , sha256 : 134de81655e3ca8e045d626360e0577352952d67ec2057b820cdd6de3ae7e968 , build time : Mon, 24 Jul 2023 22:30:35 UTC
   
 openresty-1.21.4.1-3.ph3.x86_64.rpm | size : 1.7M , sha256 : 2e3b41dcf820804857d866139df6ebb82eb1807e37c5832ab411d8c254b40430 , build time : Mon, 24 Jul 2023 21:43:38 UTC
   
@@ -68,9 +74,3 @@ grub2-efi-2.06-6.ph3.x86_64.rpm | size : 1.4M , sha256 : b62c4b334e688ead8d1cc1a
 grub2-lang-2.06-6.ph3.x86_64.rpm | size : 1.7M , sha256 : 8a8b2b866642630cfea59fec144f6d0d0add70ee7cf452efad9bcf7168881c05 , build time : Mon, 24 Jul 2023 22:02:49 UTC
   
 grub2-pc-2.06-6.ph3.x86_64.rpm | size : 1.3M , sha256 : 2de58843c54d380c4d98ce9a7e667b0399756db8427f7c92ae930e936b13b6e1 , build time : Mon, 24 Jul 2023 22:02:49 UTC
-  
-mysql-8.0.34-1.ph3.x86_64.rpm | size : 80M , sha256 : 13960fd820c29ea506b000ec7e670e507b903607918e3ed67fdb03cfc38ab450 , build time : Mon, 24 Jul 2023 22:30:35 UTC
-  
-mysql-devel-8.0.34-1.ph3.x86_64.rpm | size : 2.3M , sha256 : ba774c62b4988fd27bfd42bce3441952821a40349b758d09ee24d5ede7523805 , build time : Mon, 24 Jul 2023 22:30:35 UTC
-  
-mysql-icu-data-files-8.0.34-1.ph3.x86_64.rpm | size : 12K , sha256 : 134de81655e3ca8e045d626360e0577352952d67ec2057b820cdd6de3ae7e968 , build time : Mon, 24 Jul 2023 22:30:35 UTC
