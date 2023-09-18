@@ -33,7 +33,7 @@ grub2 - ['[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)']
   
 lua - ['[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)']
   
-wireshark - ['[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)', '[CVE-2023-0666](https://nvd.nist.gov/vuln/detail/CVE-2023-0666)']
+wireshark - ['[CVE-2023-0666](https://nvd.nist.gov/vuln/detail/CVE-2023-0666)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
 
 ## Solution
   
