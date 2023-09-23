@@ -23,7 +23,7 @@ Updates of ['unbound'] packages of Photon OS have been released.
 
 ### Important
   
-unbound - ['[CVE-2020-12662](https://nvd.nist.gov/vuln/detail/CVE-2020-12662)', '[CVE-2020-12663](https://nvd.nist.gov/vuln/detail/CVE-2020-12663)']
+unbound - ['[CVE-2020-12663](https://nvd.nist.gov/vuln/detail/CVE-2020-12663)', '[CVE-2020-12662](https://nvd.nist.gov/vuln/detail/CVE-2020-12662)']
 
 ## Solution
   
