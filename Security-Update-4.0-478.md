@@ -23,7 +23,7 @@ Updates of ['binutils'] packages of Photon OS have been released.
 
 ### Moderate
   
-binutils - ['[CVE-2022-47011](https://nvd.nist.gov/vuln/detail/CVE-2022-47011)', '[CVE-2022-47007](https://nvd.nist.gov/vuln/detail/CVE-2022-47007)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-47008](https://nvd.nist.gov/vuln/detail/CVE-2022-47008)', '[CVE-2022-47010](https://nvd.nist.gov/vuln/detail/CVE-2022-47010)']
+binutils - ['[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-47010](https://nvd.nist.gov/vuln/detail/CVE-2022-47010)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-47011](https://nvd.nist.gov/vuln/detail/CVE-2022-47011)', '[CVE-2022-47007](https://nvd.nist.gov/vuln/detail/CVE-2022-47007)', '[CVE-2022-47008](https://nvd.nist.gov/vuln/detail/CVE-2022-47008)']
 
 ## Solution
   
