@@ -18,12 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['go', 'gnutls', 'rpm', 'curl', 'python3'] packages of Photon OS have been released.
+Updates of ['curl', 'go', 'gnutls', 'rpm', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-go - ['[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)']
+go - ['[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)']
   
 gnutls - ['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)']
   
@@ -31,21 +31,27 @@ python3 - ['[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)', 
 
 ### Moderate
   
-go - ['[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)']
+go - ['[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)']
   
 rpm - ['[CVE-2021-3521](https://nvd.nist.gov/vuln/detail/CVE-2021-3521)']
 
 ### Low
   
-go - ['[CVE-2022-30629](https://nvd.nist.gov/vuln/detail/CVE-2022-30629)']
-  
 curl - ['[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)']
+  
+go - ['[CVE-2022-30629](https://nvd.nist.gov/vuln/detail/CVE-2022-30629)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+curl-7.83.1-3.ph3.x86_64.rpm | size : 156K , sha256 : 36c70fee1f6a646574aae372723223c700fa0af3be5eea0104572d73c5638c54 , build time : Sun, 04 Sep 2022 18:56:13 UTC
+  
+curl-devel-7.83.1-3.ph3.x86_64.rpm | size : 804K , sha256 : 775440df88bcb025dc991d0cd70512eb9c473a963a7dfa7cc773b55bb68b7edc , build time : Sun, 04 Sep 2022 18:56:13 UTC
+  
+curl-libs-7.83.1-3.ph3.x86_64.rpm | size : 304K , sha256 : a503b2683fe265b6eacfc231d324604437364a700875ef8cb7dc19fe985178bc , build time : Sun, 04 Sep 2022 18:56:13 UTC
   
 go-1.18.5-1.ph3.x86_64.rpm | size : 142M , sha256 : 4a863fc33ea59383147fc404a81937b97ba2f363ec2a4901d556b5eee4ff2c5c , build time : Sun, 04 Sep 2022 19:02:22 UTC
   
@@ -64,12 +70,6 @@ rpm-devel-4.14.3-4.ph3.x86_64.rpm | size : 88K , sha256 : 5e84c809e337920aefce4b
 rpm-lang-4.14.3-4.ph3.x86_64.rpm | size : 520K , sha256 : 0db9de7252f8d4557600487808380af1a0337a6b568156129ada160ba905fdcb , build time : Sun, 04 Sep 2022 18:54:47 UTC
   
 rpm-libs-4.14.3-4.ph3.x86_64.rpm | size : 360K , sha256 : 80f6ef831a441ac7e89fb574c88db2bcc5196279f28d1fe0ec52458456bb92c1 , build time : Sun, 04 Sep 2022 18:54:47 UTC
-  
-curl-7.83.1-3.ph3.x86_64.rpm | size : 156K , sha256 : 36c70fee1f6a646574aae372723223c700fa0af3be5eea0104572d73c5638c54 , build time : Sun, 04 Sep 2022 18:56:13 UTC
-  
-curl-devel-7.83.1-3.ph3.x86_64.rpm | size : 804K , sha256 : 775440df88bcb025dc991d0cd70512eb9c473a963a7dfa7cc773b55bb68b7edc , build time : Sun, 04 Sep 2022 18:56:13 UTC
-  
-curl-libs-7.83.1-3.ph3.x86_64.rpm | size : 304K , sha256 : a503b2683fe265b6eacfc231d324604437364a700875ef8cb7dc19fe985178bc , build time : Sun, 04 Sep 2022 18:56:13 UTC
   
 python3-3.7.5-21.ph3.x86_64.rpm | size : 1.2M , sha256 : 399e3f90cabc73690700c8e2be61a83d1540ed6c1d6fd082e102a1612a746ea6 , build time : Sun, 04 Sep 2022 18:53:09 UTC
   

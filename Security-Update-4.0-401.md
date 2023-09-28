@@ -27,7 +27,7 @@ net-snmp - ['[CVE-2022-24809](https://nvd.nist.gov/vuln/detail/CVE-2022-24809)',
 
 ### Low
   
-net-snmp - ['[CVE-2022-24810](https://nvd.nist.gov/vuln/detail/CVE-2022-24810)', '[CVE-2022-24808](https://nvd.nist.gov/vuln/detail/CVE-2022-24808)']
+net-snmp - ['[CVE-2022-24808](https://nvd.nist.gov/vuln/detail/CVE-2022-24808)', '[CVE-2022-24810](https://nvd.nist.gov/vuln/detail/CVE-2022-24810)']
 
 ## Solution
   
