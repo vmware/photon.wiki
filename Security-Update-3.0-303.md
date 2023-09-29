@@ -18,32 +18,34 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['kubernetes', 'haproxy', 'libsepol', 'libtiff', 'consul'] packages of Photon OS have been released.
+Updates of ['consul', 'kubernetes', 'haproxy', 'libsepol', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
+  
 kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)']
   
 haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']
-  
-consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
 
 ### Moderate
   
-libtiff - ['[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)', '[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)']
-  
 consul - ['[CVE-2021-38698](https://nvd.nist.gov/vuln/detail/CVE-2021-38698)']
+  
+libtiff - ['[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)', '[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)']
 
 ### Low
   
-libsepol - ['[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)']
+libsepol - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
   
 kubernetes-1.18.19-7.ph3.x86_64.rpm | size : 128M , sha256 : ec432c6de9621ddf628f27417f7575acddff0210d8bc3c97190e84db8c33e916 , build time : Wed, 22 Sep 2021 02:23:34 UTC
   
@@ -64,5 +66,3 @@ libsepol-devel-2.8-2.ph3.x86_64.rpm | size : 472K , sha256 : 92de756f836487e0007
 libtiff-4.1.0-3.ph3.x86_64.rpm | size : 464K , sha256 : b4334509c4b90e7947ad760e9744196204729858e0e7a474045a3ea392b8f6e4 , build time : Wed, 22 Sep 2021 02:19:25 UTC
   
 libtiff-devel-4.1.0-3.ph3.x86_64.rpm | size : 576K , sha256 : 08c91f4d793582d94d29cb8bfdd57a7cdfe98688320c9c813871eb0565a53c58 , build time : Wed, 22 Sep 2021 02:19:25 UTC
-  
-consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
