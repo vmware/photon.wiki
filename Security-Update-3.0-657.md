@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0657
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2023-09-28
   
@@ -20,6 +20,10 @@ Affected Release: 3.0
   
 Updates of ['libwebp'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Critical
+  
+libwebp - ['[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)']
 
 ### Important
   
