@@ -23,7 +23,7 @@ Updates of ['wireshark', 'c-ares', 'perl'] packages of Photon OS have been relea
 
 ### Important
   
-wireshark - ['[CVE-2021-22174](https://nvd.nist.gov/vuln/detail/CVE-2021-22174)', '[CVE-2021-22173](https://nvd.nist.gov/vuln/detail/CVE-2021-22173)']
+wireshark - ['[CVE-2021-22173](https://nvd.nist.gov/vuln/detail/CVE-2021-22173)', '[CVE-2021-22174](https://nvd.nist.gov/vuln/detail/CVE-2021-22174)']
   
 c-ares - ['[CVE-2020-8277](https://nvd.nist.gov/vuln/detail/CVE-2020-8277)']
   
