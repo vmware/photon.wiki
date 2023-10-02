@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['aide', 'expat', 'ImageMagick', 'ruby'] packages of Photon OS have been released.
+Updates of ['ruby', 'expat', 'ImageMagick', 'aide'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-aide - ['[CVE-2021-45417](https://nvd.nist.gov/vuln/detail/CVE-2021-45417)']
-  
-expat - ['[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)', '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)']
-  
 ruby - ['[CVE-2021-31799](https://nvd.nist.gov/vuln/detail/CVE-2021-31799)']
+  
+expat - ['[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)', '[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)']
+  
+aide - ['[CVE-2021-45417](https://nvd.nist.gov/vuln/detail/CVE-2021-45417)']
 
 ### Low
   
@@ -39,7 +39,7 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-aide-0.16.2-2.ph3.x86_64.rpm | size : 116K , sha256 : 0a8848fc0de3bd434c11f6509b16418d51fb05ce2e0b3d36f56ce863b316ba3b , build time : Fri, 21 Jan 2022 02:31:25 UTC
+ruby-2.5.8-3.ph3.x86_64.rpm | size : 9.6M , sha256 : bdeb59e0dcb62ac4d9e4d06f34d247cdc14ec90ba8a118be9aac6f3c656bf7ea , build time : Fri, 21 Jan 2022 02:36:57 UTC
   
 expat-2.2.9-4.ph3.x86_64.rpm | size : 36K , sha256 : e28d32734f057e6298c3e732c16f0af1bc3c3d5f9cfcc0fdf31b90fdbc79ff65 , build time : Fri, 21 Jan 2022 02:30:55 UTC
   
@@ -59,4 +59,4 @@ ImageMagick-doc-7.1.0.1-2.ph3.x86_64.rpm | size : 6.0M , sha256 : ce3b31071f40f4
   
 ImageMagick-libs-7.1.0.1-2.ph3.x86_64.rpm | size : 2.1M , sha256 : 80a4ee736b95940e1581211af10d6006892a94f238e9f6ce7a80851868e1a64f , build time : Fri, 21 Jan 2022 02:33:22 UTC
   
-ruby-2.5.8-3.ph3.x86_64.rpm | size : 9.6M , sha256 : bdeb59e0dcb62ac4d9e4d06f34d247cdc14ec90ba8a118be9aac6f3c656bf7ea , build time : Fri, 21 Jan 2022 02:36:57 UTC
+aide-0.16.2-2.ph3.x86_64.rpm | size : 116K , sha256 : 0a8848fc0de3bd434c11f6509b16418d51fb05ce2e0b3d36f56ce863b316ba3b , build time : Fri, 21 Jan 2022 02:31:25 UTC
