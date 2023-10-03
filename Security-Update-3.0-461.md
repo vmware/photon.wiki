@@ -23,15 +23,15 @@ Updates of ['linux-esx', 'linux-aws', 'linux-secure', 'linux', 'linux-rt'] packa
 
 ### Important
   
-linux-esx - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
+linux-esx - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
-linux-aws - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
+linux-aws - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
-linux-secure - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
+linux-secure - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
-linux - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
+linux - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
-linux-rt - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
+linux-rt - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
 
 ## Solution
   

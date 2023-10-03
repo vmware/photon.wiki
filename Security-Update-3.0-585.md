@@ -29,7 +29,7 @@ linux-aws - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)'
   
 linux-secure - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
   
-linux - ['[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)', '[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)', '[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)', '[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)', '[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)']
+linux - ['[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)', '[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)', '[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)', '[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)', '[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)']
   
 linux-rt - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
 
@@ -41,7 +41,7 @@ linux-aws - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
   
 linux-secure - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
   
-linux - ['[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)', '[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)', '[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)', '[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)', '[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
+linux - ['[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)', '[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)', '[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)', '[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)']
   
 linux-rt - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
 

@@ -29,7 +29,7 @@ linux-aws - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)'
   
 linux-secure - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
   
-linux - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-3760](https://nvd.nist.gov/vuln/detail/CVE-2021-3760)']
+linux - ['[CVE-2021-3760](https://nvd.nist.gov/vuln/detail/CVE-2021-3760)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
   
 linux-rt - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
 
@@ -41,7 +41,7 @@ linux-aws - ['[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)'
   
 linux-secure - ['[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)', '[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)']
   
-linux - ['[CVE-2021-3744](https://nvd.nist.gov/vuln/detail/CVE-2021-3744)', '[CVE-2022-0322](https://nvd.nist.gov/vuln/detail/CVE-2022-0322)', '[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-43389](https://nvd.nist.gov/vuln/detail/CVE-2021-43389)', '[CVE-2021-20321](https://nvd.nist.gov/vuln/detail/CVE-2021-20321)', '[CVE-2021-4203](https://nvd.nist.gov/vuln/detail/CVE-2021-4203)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)', '[CVE-2021-3764](https://nvd.nist.gov/vuln/detail/CVE-2021-3764)']
+linux - ['[CVE-2021-4203](https://nvd.nist.gov/vuln/detail/CVE-2021-4203)', '[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-3764](https://nvd.nist.gov/vuln/detail/CVE-2021-3764)', '[CVE-2021-3744](https://nvd.nist.gov/vuln/detail/CVE-2021-3744)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)', '[CVE-2021-20321](https://nvd.nist.gov/vuln/detail/CVE-2021-20321)', '[CVE-2022-0322](https://nvd.nist.gov/vuln/detail/CVE-2022-0322)', '[CVE-2021-43389](https://nvd.nist.gov/vuln/detail/CVE-2021-43389)']
   
 linux-rt - ['[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)', '[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)']
 

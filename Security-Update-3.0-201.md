@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'openldap', 'glib', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'openldap', 'linux-secure', 'glib', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,9 +29,9 @@ linux-aws - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)'
   
 openldap - ['[CVE-2021-27212](https://nvd.nist.gov/vuln/detail/CVE-2021-27212)']
   
-glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)']
-  
 linux-secure - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
+  
+glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)']
   
 linux - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
   
@@ -80,12 +80,6 @@ linux-aws-sound-4.19.177-1.ph3.x86_64.rpm | size : 244K , sha256 : 581a6161a1df1
   
 openldap-2.4.57-2.ph3.x86_64.rpm | size : 888K , sha256 : eaa82195a00497370481058fb16c96241ce153245d626aefb30b5acec27a16bf , build time : Tue, 02 Mar 2021 02:30:51 UTC
   
-glib-2.58.0-6.ph3.x86_64.rpm | size : 1.3M , sha256 : d88c26be7e79e1cf9e5258082ad11dbe6bb03d010996b0bc7c57f29b0af19508 , build time : Tue, 02 Mar 2021 02:21:16 UTC
-  
-glib-devel-2.58.0-6.ph3.x86_64.rpm | size : 3.1M , sha256 : efd27706c4cd99b0e862bce58c39109d118f902583fdf4416308d0a599f8290f , build time : Tue, 02 Mar 2021 02:21:16 UTC
-  
-glib-schemas-2.58.0-6.ph3.x86_64.rpm | size : 40K , sha256 : ce3e2091904592e4df04be1e44c2e49f97ba0a6b51a8e3960a90ddd8968814f9 , build time : Tue, 02 Mar 2021 02:21:16 UTC
-  
 linux-secure-4.19.177-1.ph3.x86_64.rpm | size : 23M , sha256 : 928cec0debc9576b68fcbd80ba5e80a0d849af5519f0492a93fb69bc2ee1ce3a , build time : Tue, 02 Mar 2021 04:11:28 UTC
   
 linux-secure-devel-4.19.177-1.ph3.x86_64.rpm | size : 13M , sha256 : f323d376904b188796c2f521760297a7399ed02e4541ec2a6faf862da6d53c39 , build time : Tue, 02 Mar 2021 02:59:02 UTC
@@ -95,6 +89,12 @@ linux-secure-docs-4.19.177-1.ph3.x86_64.rpm | size : 8.2M , sha256 : dcf0f1dc4fc
 linux-secure-hmacgen-4.19.177-1.ph3.x86_64.rpm | size : 28K , sha256 : fbd7e53c47b7487f66e986f9969f08a04208bcb88a7e338b3f007f0d70699ba6 , build time : Tue, 02 Mar 2021 02:59:02 UTC
   
 linux-secure-lkcm-4.19.177-1.ph3.x86_64.rpm | size : 32K , sha256 : 629f7c80560d8236b1f066d5f044d4bd025d1cdca976d626c8923147e67c2cb1 , build time : Tue, 02 Mar 2021 02:59:02 UTC
+  
+glib-2.58.0-6.ph3.x86_64.rpm | size : 1.3M , sha256 : d88c26be7e79e1cf9e5258082ad11dbe6bb03d010996b0bc7c57f29b0af19508 , build time : Tue, 02 Mar 2021 02:21:16 UTC
+  
+glib-devel-2.58.0-6.ph3.x86_64.rpm | size : 3.1M , sha256 : efd27706c4cd99b0e862bce58c39109d118f902583fdf4416308d0a599f8290f , build time : Tue, 02 Mar 2021 02:21:16 UTC
+  
+glib-schemas-2.58.0-6.ph3.x86_64.rpm | size : 40K , sha256 : ce3e2091904592e4df04be1e44c2e49f97ba0a6b51a8e3960a90ddd8968814f9 , build time : Tue, 02 Mar 2021 02:21:16 UTC
   
 linux-4.19.177-1.ph3.x86_64.rpm | size : 22M , sha256 : f45aacb5e1c12a487f1b6432049b55907a11391c73689bbaadc1f7f52e6aecc9 , build time : Tue, 02 Mar 2021 04:09:43 UTC
   

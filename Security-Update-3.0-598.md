@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'sysstat', 'linux-secure', 'openjdk17', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'sysstat', 'linux-secure', 'linux', 'openjdk17', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -33,15 +33,15 @@ linux-aws - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
 linux-secure - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
-openjdk17 - ['[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)']
-  
 linux - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
+  
+openjdk17 - ['[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)']
   
 linux-rt - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
 
 ### Low
   
-openjdk17 - ['[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
+openjdk17 - ['[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)', '[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)']
 
 ## Solution
   
@@ -83,12 +83,6 @@ linux-secure-docs-4.19.283-4.ph3.x86_64.rpm | size : 8.2M , sha256 : ce1637b1dc2
 linux-secure-hmacgen-4.19.283-4.ph3.x86_64.rpm | size : 36K , sha256 : 29d03167b5fc42839426a8b539333f5e5c56f97017213f77c9d1667b7daf5a24 , build time : Fri, 16 Jun 2023 02:59:28 UTC
   
 linux-secure-lkcm-4.19.283-4.ph3.x86_64.rpm | size : 40K , sha256 : 8e5674cad6d98af4a53a09854e21f7a482e6767226724f0a1c89c4431a4f33ae , build time : Fri, 16 Jun 2023 02:59:28 UTC
-  
-openjdk17-17.0.8-1.ph3.x86_64.rpm | size : 183M , sha256 : 1922e0223db54266c4dc52ef76ddead6b693876c59f9d32bcb249b568ff59491 , build time : Fri, 16 Jun 2023 02:58:10 UTC
-  
-openjdk17-doc-17.0.8-1.ph3.x86_64.rpm | size : 5.5M , sha256 : e9d749871534bb84829ad272f3bb6acb7a78f333b6590b29f0b76e6faf81e788 , build time : Fri, 16 Jun 2023 02:58:10 UTC
-  
-openjdk17-src-17.0.8-1.ph3.x86_64.rpm | size : 47M , sha256 : dcdfb6a5052f4d61b79d911267930c20ea1c3089d8488e601af5fbe397f70688 , build time : Fri, 16 Jun 2023 02:58:10 UTC
   
 linux-4.19.283-3.ph3.x86_64.rpm | size : 23M , sha256 : 3afa0eb0f7c9bfa580226741babd3c9d0aaea2986b97f9da3bc797d4a3ba1934 , build time : Fri, 16 Jun 2023 03:43:10 UTC
   
@@ -169,6 +163,12 @@ linux-secure-hmacgen-4.19.283-4.ph3.x86_64.rpm | size : 36K , sha256 : 29d03167b
 linux-secure-lkcm-4.19.283-4.ph3.x86_64.rpm | size : 40K , sha256 : 8e5674cad6d98af4a53a09854e21f7a482e6767226724f0a1c89c4431a4f33ae , build time : Fri, 16 Jun 2023 02:59:28 UTC
   
 linux-tools-4.19.283-3.ph3.x86_64.rpm | size : 9.8M , sha256 : 915bade6c48a2291e0aeb8013ef79e7277a54c7e38588ac67a9430f125c9072e , build time : Fri, 16 Jun 2023 03:02:21 UTC
+  
+openjdk17-17.0.8-1.ph3.x86_64.rpm | size : 183M , sha256 : 1922e0223db54266c4dc52ef76ddead6b693876c59f9d32bcb249b568ff59491 , build time : Fri, 16 Jun 2023 02:58:10 UTC
+  
+openjdk17-doc-17.0.8-1.ph3.x86_64.rpm | size : 5.5M , sha256 : e9d749871534bb84829ad272f3bb6acb7a78f333b6590b29f0b76e6faf81e788 , build time : Fri, 16 Jun 2023 02:58:10 UTC
+  
+openjdk17-src-17.0.8-1.ph3.x86_64.rpm | size : 47M , sha256 : dcdfb6a5052f4d61b79d911267930c20ea1c3089d8488e601af5fbe397f70688 , build time : Fri, 16 Jun 2023 02:58:10 UTC
   
 linux-rt-4.19.283-4.ph3.x86_64.rpm | size : 21M , sha256 : 5a503f74d3650d68ae078ab8ec0171bf5be52113a4b78016ee80f55d692a8786 , build time : Fri, 16 Jun 2023 03:41:57 UTC
   

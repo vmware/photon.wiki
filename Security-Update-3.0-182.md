@@ -29,21 +29,21 @@ linux-aws - ['[CVE-2020-29569](https://nvd.nist.gov/vuln/detail/CVE-2020-29569)'
   
 linux-secure - ['[CVE-2020-29661](https://nvd.nist.gov/vuln/detail/CVE-2020-29661)']
   
-linux - ['[CVE-2020-29569](https://nvd.nist.gov/vuln/detail/CVE-2020-29569)', '[CVE-2020-29661](https://nvd.nist.gov/vuln/detail/CVE-2020-29661)', '[CVE-2020-35519](https://nvd.nist.gov/vuln/detail/CVE-2020-35519)']
+linux - ['[CVE-2020-35519](https://nvd.nist.gov/vuln/detail/CVE-2020-35519)', '[CVE-2020-29569](https://nvd.nist.gov/vuln/detail/CVE-2020-29569)', '[CVE-2020-29661](https://nvd.nist.gov/vuln/detail/CVE-2020-29661)']
   
 linux-rt - ['[CVE-2020-29661](https://nvd.nist.gov/vuln/detail/CVE-2020-29661)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)']
+linux-esx - ['[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)']
   
 linux-aws - ['[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)', '[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)']
   
-linux-secure - ['[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)']
+linux-secure - ['[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)']
   
-linux - ['[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)', '[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)', '[CVE-2021-0938](https://nvd.nist.gov/vuln/detail/CVE-2021-0938)', '[CVE-2020-27830](https://nvd.nist.gov/vuln/detail/CVE-2020-27830)']
+linux - ['[CVE-2020-27830](https://nvd.nist.gov/vuln/detail/CVE-2020-27830)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)', '[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)', '[CVE-2021-0938](https://nvd.nist.gov/vuln/detail/CVE-2021-0938)']
   
-linux-rt - ['[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)']
+linux-rt - ['[CVE-2020-29660](https://nvd.nist.gov/vuln/detail/CVE-2020-29660)', '[CVE-2020-29568](https://nvd.nist.gov/vuln/detail/CVE-2020-29568)', '[CVE-2021-20177](https://nvd.nist.gov/vuln/detail/CVE-2021-20177)']
 
 ## Solution
   

@@ -18,39 +18,33 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux-rt - ['[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
   
-linux-secure - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux-secure - ['[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
   
-linux - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux - ['[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
 
 ### Moderate
   
+linux-rt - ['[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)', '[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)']
+  
+linux-secure - ['[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)', '[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)']
+  
+linux - ['[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)', '[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)']
+  
 linux-esx - ['[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)']
-  
-linux-rt - ['[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)', '[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)']
-  
-linux-secure - ['[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)', '[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)']
-  
-linux - ['[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)', '[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-6.1.53-1.ph5.x86_64.rpm | size : 17M , sha256 : f56d6208b5d63a607d72c20f7f4b5c3b34b5b6a0d9088cb51df6851acc60f01f , build time : Tue, 26 Sep 2023 16:25:44 UTC
-  
-linux-esx-devel-6.1.53-1.ph5.x86_64.rpm | size : 12M , sha256 : e4749bf95357a71a9bc3c9fa4eee203d46f46d5683b3b6ef6bf6faa80ccf5f87 , build time : Tue, 26 Sep 2023 14:55:42 UTC
-  
-linux-esx-docs-6.1.53-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 8754559283d6ce9cdedf6c13757056a747c05bd4f9c94fa8a20b2184f7f2a6e8 , build time : Tue, 26 Sep 2023 14:55:42 UTC
   
 linux-rt-6.1.53-1.ph5.x86_64.rpm | size : 34M , sha256 : 4fceae8b4b6c053201948423066c5b00b5e49b13a92ba4354241e26e7dded6f9 , build time : Tue, 26 Sep 2023 16:25:58 UTC
   
@@ -97,3 +91,9 @@ linux-secure-devel-6.1.53-1.ph5.x86_64.rpm | size : 12M , sha256 : 657fd928051d8
 linux-secure-docs-6.1.53-1.ph5.x86_64.rpm | size : 9.3M , sha256 : dcc04fddee131cfffa7a1474406c7c67a9c107d0a48ebba0fcbb0f7b66f35160 , build time : Tue, 26 Sep 2023 14:55:41 UTC
   
 linux-tools-6.1.53-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 5918e03f6b6969ee1c314847c7bd7dca0d450ee274d866de2aedfc1462044b66 , build time : Tue, 26 Sep 2023 14:56:05 UTC
+  
+linux-esx-6.1.53-1.ph5.x86_64.rpm | size : 17M , sha256 : f56d6208b5d63a607d72c20f7f4b5c3b34b5b6a0d9088cb51df6851acc60f01f , build time : Tue, 26 Sep 2023 16:25:44 UTC
+  
+linux-esx-devel-6.1.53-1.ph5.x86_64.rpm | size : 12M , sha256 : e4749bf95357a71a9bc3c9fa4eee203d46f46d5683b3b6ef6bf6faa80ccf5f87 , build time : Tue, 26 Sep 2023 14:55:42 UTC
+  
+linux-esx-docs-6.1.53-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 8754559283d6ce9cdedf6c13757056a747c05bd4f9c94fa8a20b2184f7f2a6e8 , build time : Tue, 26 Sep 2023 14:55:42 UTC

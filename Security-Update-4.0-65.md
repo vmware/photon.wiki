@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'linux-secure', 'systemd', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'systemd', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -41,7 +41,7 @@ systemd - ['[CVE-2021-33910](https://nvd.nist.gov/vuln/detail/CVE-2021-33910)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-aws', 'linux-secure', 'systemd', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'systemd', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-esx-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : 5602a6358a11c81149b6d6cddb996a26c2b261426fa49eeb0cf32271ae1a3a4b , build time : Wed, 21 Jul 2021 04:37:17 UTC
@@ -62,12 +62,6 @@ linux-aws-oprofile-5.10.46-2.ph4.x86_64.rpm | size : 40K , sha256 : 60931ee78ac9
   
 linux-aws-sound-5.10.46-2.ph4.x86_64.rpm | size : 252K , sha256 : 6a142f1ffa075939134a9b44a1485e27398fb548225493ef7079ec04478e3fe6 , build time : Wed, 21 Jul 2021 03:01:28 UTC
   
-linux-secure-5.10.46-2.ph4.x86_64.rpm | size : 26M , sha256 : daa64ad2f4ff1d24cd9586a4983c4ef49ad793b2b8fd9e9cd7a79dff9617c37e , build time : Wed, 21 Jul 2021 04:36:43 UTC
-  
-linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : e8b14de309fd56400d6d4e0d5819de8394223c05c249281e1acca67a4b166348 , build time : Wed, 21 Jul 2021 02:51:57 UTC
-  
-linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
-  
 systemd-247.6-2.ph4.x86_64.rpm | size : 11M , sha256 : b7df9ebd1840324e5bfc6bf7ebee6f7119ff1f34d273a0930bb777ce31051f96 , build time : Wed, 21 Jul 2021 02:51:58 UTC
   
 systemd-container-247.6-2.ph4.x86_64.rpm | size : 228K , sha256 : 632ff2300bdafdc03c0f1f659e84b7295005576cb9f029c4c81c7cfb77dea1c6 , build time : Wed, 21 Jul 2021 02:51:58 UTC
@@ -87,6 +81,12 @@ systemd-rpm-macros-247.6-2.ph4.noarch.rpm | size : 20K , sha256 : e78dcf1a57aae9
 systemd-tests-247.6-2.ph4.x86_64.rpm | size : 7.0M , sha256 : d1f649fb19ecdd1bf4a7c0a9808a2f8dfd54658260906492f585c9722d95efa9 , build time : Wed, 21 Jul 2021 02:51:58 UTC
   
 systemd-udev-247.6-2.ph4.x86_64.rpm | size : 1.3M , sha256 : b8147bb4647b7a656ad9a0920ef045025dedc7cc38652dedc042cf5f20ed137c , build time : Wed, 21 Jul 2021 02:51:58 UTC
+  
+linux-secure-5.10.46-2.ph4.x86_64.rpm | size : 26M , sha256 : daa64ad2f4ff1d24cd9586a4983c4ef49ad793b2b8fd9e9cd7a79dff9617c37e , build time : Wed, 21 Jul 2021 04:36:43 UTC
+  
+linux-secure-devel-5.10.46-2.ph4.x86_64.rpm | size : 12M , sha256 : e8b14de309fd56400d6d4e0d5819de8394223c05c249281e1acca67a4b166348 , build time : Wed, 21 Jul 2021 02:51:57 UTC
+  
+linux-secure-docs-5.10.46-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ab640e34d832390d51a60e8236733f4c493f6ba965bb9c80999b9939a1a5df12 , build time : Wed, 21 Jul 2021 02:51:57 UTC
   
 linux-5.10.46-2.ph4.x86_64.rpm | size : 29M , sha256 : c1f82ffe13142934e6387780ffc61e531b0dd21f4e89e3fc6988d12e83f20b2a , build time : Wed, 21 Jul 2021 04:38:49 UTC
   

@@ -37,11 +37,11 @@ linux-rt - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
 linux-esx - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
   
-linux-aws - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+linux-aws - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
   
-linux-secure - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+linux-secure - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
   
-linux - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+linux - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
   
 linux-rt - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
 

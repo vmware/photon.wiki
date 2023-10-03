@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'wireshark', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux-secure', 'linux', 'wireshark', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-wireshark - ['[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)']
+linux - ['[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)', '[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)']
   
-linux - ['[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)', '[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)']
+wireshark - ['[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)']
 
 ### Moderate
   
@@ -35,7 +35,7 @@ linux-aws - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
 linux-secure - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux - ['[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
+linux - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)']
   
 linux-rt - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
 
@@ -67,10 +67,6 @@ linux-aws-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 24K , sha256 : 134722e696a1
 linux-aws-oprofile-4.19.219-1.ph3.x86_64.rpm | size : 40K , sha256 : c2e2d7f0186f49dd8421c7ec6a4f5c5b99b31ff99f7429223b74cfa2f7285eda , build time : Fri, 10 Dec 2021 23:16:11 UTC
   
 linux-aws-sound-4.19.219-1.ph3.x86_64.rpm | size : 248K , sha256 : d841fb7430196f1bef54af7622fc9d74a2a9fc314322fb749119f5ce67943871 , build time : Fri, 10 Dec 2021 23:16:11 UTC
-  
-wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
-  
-wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
   
 linux-secure-4.19.219-1.ph3.x86_64.rpm | size : 24M , sha256 : 01b5e454e7f0a1f81f0afa30ee1456cb3fbe746ade90661cc4a0895ceb2bb143 , build time : Sat, 11 Dec 2021 00:05:34 UTC
   
@@ -141,6 +137,10 @@ linux-secure-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 94c50763a
 linux-secure-lkcm-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 4dd3aac429444bface093b183461dc40919d26c00c0a1f9269824752ab54a176 , build time : Fri, 10 Dec 2021 23:14:56 UTC
   
 linux-tools-4.19.219-1.ph3.x86_64.rpm | size : 11M , sha256 : 17a67bce73d81cd9ebb9f8de464bc51fe203f458e90d20cef2e53889124757c5 , build time : Fri, 10 Dec 2021 23:20:39 UTC
+  
+wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
+  
+wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
   
 linux-rt-4.19.219-1.ph3.x86_64.rpm | size : 22M , sha256 : 718165751e5ad95f0fe4861a3f7100b48c42d383b9109f773eb716c9809db7e8 , build time : Sat, 11 Dec 2021 00:04:31 UTC
   

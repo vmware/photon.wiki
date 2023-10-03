@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['vim', 'wireshark', 'linux'] packages of Photon OS have been released.
+Updates of ['wireshark', 'linux', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-vim - ['[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)']
-  
 wireshark - ['[CVE-2023-4512](https://nvd.nist.gov/vuln/detail/CVE-2023-4512)', '[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)', '[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)']
   
 linux - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
+  
+vim - ['[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)']
 
 ### Moderate
   
@@ -39,10 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-vim-9.0.1876-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 9697a668c1e4b1a9f62ce3aabaa09573d9ee7ba8474b8333bc6edbc5e7824847 , build time : Thu, 07 Sep 2023 15:21:44 UTC
-  
-vim-extra-9.0.1876-1.ph4.x86_64.rpm | size : 7.5M , sha256 : 3f4b5f87deba8291433e484a3aa7e813cabb0c7ab8201beaac4a604e4c86434b , build time : Thu, 07 Sep 2023 15:21:44 UTC
   
 wireshark-4.0.8-1.ph4.x86_64.rpm | size : 26M , sha256 : 117cc49b96d03edcec56ea16aeca141522f737d753679f49ad3d567476dda363 , build time : Thu, 07 Sep 2023 15:22:13 UTC
   
@@ -95,3 +91,7 @@ linux-secure-devel-5.10.190-3.ph4.x86_64.rpm | size : 12M , sha256 : acedd958ee1
 linux-secure-docs-5.10.190-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 8f4f6460a11ef2cd6472d8aa9ff12260d1c110d41c019287903541e706326fb9 , build time : Thu, 07 Sep 2023 15:21:57 UTC
   
 linux-tools-5.10.190-3.ph4.x86_64.rpm | size : 1.7M , sha256 : cf490db768feacfd0ddd1e1da8b7be8daa7adc49b5ac6f1a686f6f16862b64ea , build time : Thu, 07 Sep 2023 15:22:20 UTC
+  
+vim-9.0.1876-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 9697a668c1e4b1a9f62ce3aabaa09573d9ee7ba8474b8333bc6edbc5e7824847 , build time : Thu, 07 Sep 2023 15:21:44 UTC
+  
+vim-extra-9.0.1876-1.ph4.x86_64.rpm | size : 7.5M , sha256 : 3f4b5f87deba8291433e484a3aa7e813cabb0c7ab8201beaac4a604e4c86434b , build time : Thu, 07 Sep 2023 15:21:44 UTC
