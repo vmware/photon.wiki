@@ -31,7 +31,7 @@ binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
   
 openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
   
-python3 - ['[CVE-2022-48560](https://nvd.nist.gov/vuln/detail/CVE-2022-48560)', '[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)']
+python3 - ['[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)', '[CVE-2022-48560](https://nvd.nist.gov/vuln/detail/CVE-2022-48560)']
 
 ### Moderate
   

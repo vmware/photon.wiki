@@ -23,7 +23,7 @@ Updates of ['mozjs'] packages of Photon OS have been released.
 
 ### Important
   
-mozjs - ['[CVE-2022-42928](https://nvd.nist.gov/vuln/detail/CVE-2022-42928)', '[CVE-2021-43539](https://nvd.nist.gov/vuln/detail/CVE-2021-43539)']
+mozjs - ['[CVE-2021-43539](https://nvd.nist.gov/vuln/detail/CVE-2021-43539)', '[CVE-2022-42928](https://nvd.nist.gov/vuln/detail/CVE-2022-42928)']
 
 ## Solution
   
