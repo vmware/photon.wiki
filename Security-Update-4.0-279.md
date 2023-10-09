@@ -33,7 +33,7 @@ powershell - ['[CVE-2022-24512](https://nvd.nist.gov/vuln/detail/CVE-2022-24512)
 
 ### Moderate
   
-powershell - ['[CVE-2020-8927](https://nvd.nist.gov/vuln/detail/CVE-2020-8927)', '[CVE-2022-34716](https://nvd.nist.gov/vuln/detail/CVE-2022-34716)']
+powershell - ['[CVE-2022-34716](https://nvd.nist.gov/vuln/detail/CVE-2022-34716)', '[CVE-2020-8927](https://nvd.nist.gov/vuln/detail/CVE-2020-8927)']
 
 ## Solution
   
