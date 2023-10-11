@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['mysql', 'etcd', 'openvswitch', 'protobuf-c', 'runc', 'nss'] packages of Photon OS have been released.
+Updates of ['protobuf-c', 'mysql', 'etcd', 'openvswitch', 'runc', 'nss'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -45,6 +45,12 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+protobuf-c-1.3.3-5.ph4.x86_64.rpm | size : 104K , sha256 : ee7f96157dfc5cbc3aca56c6dec8fb9f634d2320e45c5b332ca8459a52e58f8b , build time : Thu, 11 May 2023 18:08:35 UTC
+  
+protobuf-c-devel-1.3.3-5.ph4.x86_64.rpm | size : 20K , sha256 : ab8d61c45603a75741d7417ead169c3e0eee0f539cbf754d3db1f2fa8ee8b817 , build time : Thu, 11 May 2023 18:08:35 UTC
+  
+protobuf-c-static-1.3.3-5.ph4.x86_64.rpm | size : 24K , sha256 : b24d8a54dd7f421d89926746ca43bea9a8453bb6fb6e52275f38c472d75ed4b2 , build time : Thu, 11 May 2023 18:08:35 UTC
+  
 mysql-8.0.33-1.ph4.x86_64.rpm | size : 51M , sha256 : 26af7767a0f46b14f8aca14207e93e477ab9aeeffe22a358acb9cc037b1c7ba4 , build time : Thu, 11 May 2023 18:08:47 UTC
   
 mysql-devel-8.0.33-1.ph4.x86_64.rpm | size : 2.0M , sha256 : c5feb595916ed45fadfd73c5ccdf00b45905e2f1fa22f802fbd3d6601972ab0c , build time : Thu, 11 May 2023 18:08:47 UTC
@@ -60,12 +66,6 @@ openvswitch-devel-2.14.0-13.ph4.x86_64.rpm | size : 128K , sha256 : 9da62128c228
 openvswitch-devel-static-2.14.0-13.ph4.x86_64.rpm | size : 1.4M , sha256 : ecd6dacfd6519377d144aba8a0c726b5edc16f1383c2cda84b0d0e8cbfdcab97 , build time : Thu, 11 May 2023 18:08:41 UTC
   
 openvswitch-doc-2.14.0-13.ph4.x86_64.rpm | size : 292K , sha256 : 745f3627b09394a9b0e8eb3efda8b53e9a9561f5d809dafc30435cd261e04663 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-protobuf-c-1.3.3-5.ph4.x86_64.rpm | size : 104K , sha256 : ee7f96157dfc5cbc3aca56c6dec8fb9f634d2320e45c5b332ca8459a52e58f8b , build time : Thu, 11 May 2023 18:08:35 UTC
-  
-protobuf-c-devel-1.3.3-5.ph4.x86_64.rpm | size : 20K , sha256 : ab8d61c45603a75741d7417ead169c3e0eee0f539cbf754d3db1f2fa8ee8b817 , build time : Thu, 11 May 2023 18:08:35 UTC
-  
-protobuf-c-static-1.3.3-5.ph4.x86_64.rpm | size : 24K , sha256 : b24d8a54dd7f421d89926746ca43bea9a8453bb6fb6e52275f38c472d75ed4b2 , build time : Thu, 11 May 2023 18:08:35 UTC
   
 runc-1.1.4-7.ph4.x86_64.rpm | size : 3.1M , sha256 : 604f7c38a3c03a360d9e099113ac66caf51e6fedca3827c5d2a623f343317948 , build time : Thu, 11 May 2023 18:08:37 UTC
   
