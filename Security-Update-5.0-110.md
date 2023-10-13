@@ -1,0 +1,49 @@
+
+
+
+
+# Important Photon OS Security Update
+
+## Summary
+  
+Advisory Id     : PHSA-2023-5.0-0110
+  
+Type            : Security
+  
+Severity        : ['Important']
+  
+Issue date      : 2023-10-06
+  
+Affected Release: 5.0
+
+## Details
+  
+Updates of ['glibc'] packages of Photon OS have been released.
+## Affected Packages
+
+### Important
+  
+glibc - ['[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)']
+
+## Solution
+  
+Update the affected packages (tdnf update package)
+  
+Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
+## Updated Packages Information
+  
+glibc-2.36-8.ph5.x86_64.rpm | size : 1.9M , sha256 : f896ba0e5ed85c9395d7934fab3723b5ff93a3b58adb2fdbb45518cc04656713 , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-devel-2.36-8.ph5.x86_64.rpm | size : 2.0M , sha256 : 3aa273c9f105cb60bbd761658e6950b7f4018d43b42f9537c91455ea594e77fc , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-i18n-2.36-8.ph5.x86_64.rpm | size : 3.3M , sha256 : c5f4a387391fb8047ef35289fd9a53f6266505a12e6575b2d7b433f268cfedbc , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-iconv-2.36-8.ph5.x86_64.rpm | size : 1.6M , sha256 : 161403f9067bd78f5030b1c88db24cf9024e54de9310bc56b6543b5ea7db878b , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-lang-2.36-8.ph5.x86_64.rpm | size : 708K , sha256 : 533fef043f061b992d18545c599cec700aa6a1e96aaff52502da14722d68775e , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-libs-2.36-8.ph5.x86_64.rpm | size : 1.7M , sha256 : 1dbe6f4e83059b8f6cc603bf4e03ee6283e30c1fd16d65df47bf73132b9b8606 , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-nscd-2.36-8.ph5.x86_64.rpm | size : 80K , sha256 : 3d898fd038f0fc352ba8ea7953729ae51408b864c566d89e09655a373ce233e2 , build time : Fri, 06 Oct 2023 20:06:50 UTC
+  
+glibc-tools-2.36-8.ph5.x86_64.rpm | size : 348K , sha256 : 30146c5e304c4191c7ca0d2feb3950751e78c92cd27536e32c8c4fdd31dd87a4 , build time : Fri, 06 Oct 2023 20:06:50 UTC
