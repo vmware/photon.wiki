@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['vim', 'consul', 'pkg-config', 'httpd', 'bluez'] packages of Photon OS have been released.
+Updates of ['bluez', 'vim', 'consul', 'pkg-config', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,7 +27,7 @@ httpd - ['[CVE-2021-44790](https://nvd.nist.gov/vuln/detail/CVE-2021-44790)']
 
 ### Important
   
-vim - ['[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)', '[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)']
+vim - ['[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)', '[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)']
   
 consul - ['[CVE-2021-41805](https://nvd.nist.gov/vuln/detail/CVE-2021-41805)']
   
@@ -42,6 +42,10 @@ bluez - ['[CVE-2021-41229](https://nvd.nist.gov/vuln/detail/CVE-2021-41229)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+bluez-5.58-2.ph3.x86_64.rpm | size : 2.4M , sha256 : 558e4f8974d61071b485f20d37efcce5872a63a20730b441237c61f79f3aabee , build time : Sun, 26 Dec 2021 02:25:10 UTC
+  
+bluez-devel-5.58-2.ph3.x86_64.rpm | size : 52K , sha256 : 00a88c082c5b5d3ef57fa518fc01aa54e2001b4246be06e10b6f42eea3560fba , build time : Sun, 26 Dec 2021 02:25:10 UTC
   
 vim-8.2.3408-9.ph3.x86_64.rpm | size : 1.7M , sha256 : 5eb67532ef80ab3cc744ccbf7dc0d7175930834d776c15ea5b08d109ca220b5c , build time : Sun, 26 Dec 2021 02:21:30 UTC
   
@@ -58,7 +62,3 @@ httpd-devel-2.4.52-1.ph3.x86_64.rpm | size : 208K , sha256 : 37a96b598ffd82fa300
 httpd-docs-2.4.52-1.ph3.x86_64.rpm | size : 5.5M , sha256 : 5e0445f3c0d78363cdc8f7747ded7ca294bd18f0f9fa151a8e57786b0e02fb38 , build time : Sun, 26 Dec 2021 02:27:41 UTC
   
 httpd-tools-2.4.52-1.ph3.x86_64.rpm | size : 20K , sha256 : f14c9005c7cd7ac30e83441bca08e71c7ecbd095231f7bcbc5cc6a4edc3d36cd , build time : Sun, 26 Dec 2021 02:27:41 UTC
-  
-bluez-5.58-2.ph3.x86_64.rpm | size : 2.4M , sha256 : 558e4f8974d61071b485f20d37efcce5872a63a20730b441237c61f79f3aabee , build time : Sun, 26 Dec 2021 02:25:10 UTC
-  
-bluez-devel-5.58-2.ph3.x86_64.rpm | size : 52K , sha256 : 00a88c082c5b5d3ef57fa518fc01aa54e2001b4246be06e10b6f42eea3560fba , build time : Sun, 26 Dec 2021 02:25:10 UTC
