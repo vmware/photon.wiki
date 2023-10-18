@@ -27,7 +27,7 @@ python3 - ['[CVE-2022-48565](https://nvd.nist.gov/vuln/detail/CVE-2022-48565)']
 
 ### Important
   
-python3 - ['[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)', '[CVE-2022-48560](https://nvd.nist.gov/vuln/detail/CVE-2022-48560)']
+python3 - ['[CVE-2022-48560](https://nvd.nist.gov/vuln/detail/CVE-2022-48560)', '[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)']
   
 binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
   

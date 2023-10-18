@@ -18,28 +18,28 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nerdctl', 'coredns', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['nerdctl', 'linux-aws', 'linux', 'coredns'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-nerdctl - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
+nerdctl - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
-coredns - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)']
-  
-linux-aws - ['[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)']
+linux-aws - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)']
   
 linux - ['[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)']
+  
+coredns - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)']
 
 ### Moderate
   
-nerdctl - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)']
-  
-coredns - ['[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)']
+nerdctl - ['[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
   
 linux-aws - ['[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)']
   
 linux - ['[CVE-2022-45887](https://nvd.nist.gov/vuln/detail/CVE-2022-45887)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)']
+  
+coredns - ['[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
 
 ## Solution
   
@@ -49,8 +49,6 @@ Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required f
 ## Updated Packages Information
   
 nerdctl-1.4.0-1.ph3.x86_64.rpm | size : 8.7M , sha256 : 1d8edc09dd9df4190ff00ac6cf8263d77eed22fbc8b7b23d70e4f3d0c5e75987 , build time : Wed, 05 Jul 2023 02:25:41 UTC
-  
-coredns-1.10.1-1.ph3.x86_64.rpm | size : 15M , sha256 : 0e2255d3b6cd054dc5629c089aa30833396e6b771540fc48355d3a6347e44dd4 , build time : Wed, 05 Jul 2023 02:29:25 UTC
   
 linux-aws-4.19.285-1.ph3.x86_64.rpm | size : 17M , sha256 : 6bbd6a4b767579811dc6e54dbf955de0ed7265661e413ef5b150c5c31e04cd1f , build time : Wed, 05 Jul 2023 02:58:38 UTC
   
@@ -147,3 +145,5 @@ linux-secure-hmacgen-4.19.285-1.ph3.x86_64.rpm | size : 36K , sha256 : 32e4ab0fa
 linux-secure-lkcm-4.19.285-1.ph3.x86_64.rpm | size : 40K , sha256 : de224d1802fe390dba12033bed75420f25d7cd8ee54188fa239f3aa0c6c6f083 , build time : Wed, 05 Jul 2023 02:58:27 UTC
   
 linux-tools-4.19.285-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 64d84abc4b2866929f29fde8791a85811243bac8987d412ca5f8d084281c04a2 , build time : Wed, 05 Jul 2023 03:01:48 UTC
+  
+coredns-1.10.1-1.ph3.x86_64.rpm | size : 15M , sha256 : 0e2255d3b6cd054dc5629c089aa30833396e6b771540fc48355d3a6347e44dd4 , build time : Wed, 05 Jul 2023 02:29:25 UTC
