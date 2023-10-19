@@ -27,7 +27,7 @@ httpd - ['[CVE-2021-44790](https://nvd.nist.gov/vuln/detail/CVE-2021-44790)']
 
 ### Important
   
-vim - ['[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)', '[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)']
+vim - ['[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)', '[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)']
   
 consul - ['[CVE-2021-41805](https://nvd.nist.gov/vuln/detail/CVE-2021-41805)']
   
