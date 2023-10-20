@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0119
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2023-10-17
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 libxml2 - ['[CVE-2023-45322](https://nvd.nist.gov/vuln/detail/CVE-2023-45322)']
 

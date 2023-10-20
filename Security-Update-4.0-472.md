@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0472
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Important']
   
 Issue date      : 2023-09-15
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Important
   
 openssl - ['[CVE-2023-4807](https://nvd.nist.gov/vuln/detail/CVE-2023-4807)']
 

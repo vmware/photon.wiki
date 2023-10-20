@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0086
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Moderate']
   
 Issue date      : 2023-09-01
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['hwloc'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Moderate
   
 hwloc - ['[CVE-2022-47022](https://nvd.nist.gov/vuln/detail/CVE-2022-47022)']
 

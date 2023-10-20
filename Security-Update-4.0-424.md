@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0424
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-07-11
   
@@ -23,9 +23,11 @@ Updates of ['ImageMagick', 'tcpdump'] packages of Photon OS have been released.
 
 ### Important
   
-ImageMagick - ['[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)']
-  
 tcpdump - ['[CVE-2020-8036](https://nvd.nist.gov/vuln/detail/CVE-2020-8036)']
+
+### Moderate
+  
+ImageMagick - ['[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)']
 
 ## Solution
   

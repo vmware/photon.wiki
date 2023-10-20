@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0486
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-10-11
   
@@ -21,9 +21,13 @@ Affected Release: 4.0
 Updates of ['libX11'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+libX11 - ['[CVE-2023-43787](https://nvd.nist.gov/vuln/detail/CVE-2023-43787)']
+
 ### Moderate
   
-libX11 - ['[CVE-2023-43787](https://nvd.nist.gov/vuln/detail/CVE-2023-43787)', '[CVE-2023-43785](https://nvd.nist.gov/vuln/detail/CVE-2023-43785)', '[CVE-2023-43786](https://nvd.nist.gov/vuln/detail/CVE-2023-43786)']
+libX11 - ['[CVE-2023-43786](https://nvd.nist.gov/vuln/detail/CVE-2023-43786)', '[CVE-2023-43785](https://nvd.nist.gov/vuln/detail/CVE-2023-43785)']
 
 ## Solution
   

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0471
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-09-14
   
@@ -24,8 +24,6 @@ Updates of ['binutils', 'curl'] packages of Photon OS have been released.
 ### Important
   
 binutils - ['[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)']
-
-### Moderate
   
 curl - ['[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)']
 
