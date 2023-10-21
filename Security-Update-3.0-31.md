@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python2', 'binutils', 'kubernetes'] packages of Photon OS have been released.
+Updates of ['binutils', 'kubernetes', 'python2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+binutils - ['[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)', '[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)', '[CVE-2018-12698](https://nvd.nist.gov/vuln/detail/CVE-2018-12698)']
+  
+kubernetes - ['[CVE-2019-11247](https://nvd.nist.gov/vuln/detail/CVE-2019-11247)', '[CVE-2019-11248](https://nvd.nist.gov/vuln/detail/CVE-2019-11248)', '[CVE-2019-11253](https://nvd.nist.gov/vuln/detail/CVE-2019-11253)']
+  
 python2 - ['[CVE-2019-16056](https://nvd.nist.gov/vuln/detail/CVE-2019-16056)']
-  
-binutils - ['[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)', '[CVE-2018-12698](https://nvd.nist.gov/vuln/detail/CVE-2018-12698)', '[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)']
-  
-kubernetes - ['[CVE-2019-11247](https://nvd.nist.gov/vuln/detail/CVE-2019-11247)', '[CVE-2019-11253](https://nvd.nist.gov/vuln/detail/CVE-2019-11253)', '[CVE-2019-11248](https://nvd.nist.gov/vuln/detail/CVE-2019-11248)']
 
 ### Moderate
   
-binutils - ['[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)']
+binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)']
   
 kubernetes - ['[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)', '[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)']
 
@@ -40,18 +40,6 @@ kubernetes - ['[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-python2-2.7.15-10.ph3.x86_64.rpm | size : 764K , sha256 : 87b19cfb33d96dfad2776cba629363fdcdf2d01ca2e7f8d5a52de5083a6428b8 , build time : Fri, 27 Sep 2019 21:37:33 UTC
-  
-python2-debuginfo-2.7.15-10.ph3.x86_64.rpm | size : 6.0M , sha256 : 594025d79ffed7557b8ffba81f7da4682846102327c6e42c98ba51bcbe4d4653 , build time : Fri, 27 Sep 2019 21:37:33 UTC
-  
-python2-devel-2.7.15-10.ph3.x86_64.rpm | size : 1.1M , sha256 : 5cc6fd9ab0f4fd2ac3dd07282ca1498578d94fecbd0d13d72d2be79edec5a713 , build time : Fri, 27 Sep 2019 21:37:33 UTC
-  
-python2-libs-2.7.15-10.ph3.x86_64.rpm | size : 5.7M , sha256 : 8bf58a5f211edca0d72c2c01b114047e1f739469ef9e40333ef5f49a0441c5a6 , build time : Fri, 27 Sep 2019 21:37:33 UTC
-  
-python2-test-2.7.15-10.ph3.x86_64.rpm | size : 2.6M , sha256 : 952622e0d4c7894da4c66b12f2daa746c299338d8222013b0274b0656e4884ec , build time : Fri, 27 Sep 2019 21:37:33 UTC
-  
-python2-tools-2.7.15-10.ph3.x86_64.rpm | size : 12K , sha256 : 44aafcbf199db99fb567c4fcce2bd13c323f25b6880cae07fac30d849befd1e5 , build time : Fri, 27 Sep 2019 21:37:33 UTC
   
 binutils-2.32-1.ph3.x86_64.rpm | size : 8.4M , sha256 : 58db1aa29f7f74fb3d5233a24927f89c02977c0c1df894f8392448c0abca40e1 , build time : Fri, 27 Sep 2019 21:34:52 UTC
   
@@ -68,3 +56,15 @@ kubernetes-kubeadm-1.12.10-1.ph3.x86_64.rpm | size : 11M , sha256 : 8d16e4724565
 kubernetes-kubectl-extras-1.12.10-1.ph3.x86_64.rpm | size : 50M , sha256 : 51a440f398afa05d419a0bcc1de7a0b86b3df76cb622a936fc2d6c6cd023170c , build time : Thu, 26 Sep 2019 06:16:12 UTC
   
 kubernetes-pause-1.12.10-1.ph3.x86_64.rpm | size : 284K , sha256 : c1f934e91ce742ef94f97764861ce01d50d326972a730a558bd9d41d1b362531 , build time : Thu, 26 Sep 2019 06:16:12 UTC
+  
+python2-2.7.15-10.ph3.x86_64.rpm | size : 764K , sha256 : 87b19cfb33d96dfad2776cba629363fdcdf2d01ca2e7f8d5a52de5083a6428b8 , build time : Fri, 27 Sep 2019 21:37:33 UTC
+  
+python2-debuginfo-2.7.15-10.ph3.x86_64.rpm | size : 6.0M , sha256 : 594025d79ffed7557b8ffba81f7da4682846102327c6e42c98ba51bcbe4d4653 , build time : Fri, 27 Sep 2019 21:37:33 UTC
+  
+python2-devel-2.7.15-10.ph3.x86_64.rpm | size : 1.1M , sha256 : 5cc6fd9ab0f4fd2ac3dd07282ca1498578d94fecbd0d13d72d2be79edec5a713 , build time : Fri, 27 Sep 2019 21:37:33 UTC
+  
+python2-libs-2.7.15-10.ph3.x86_64.rpm | size : 5.7M , sha256 : 8bf58a5f211edca0d72c2c01b114047e1f739469ef9e40333ef5f49a0441c5a6 , build time : Fri, 27 Sep 2019 21:37:33 UTC
+  
+python2-test-2.7.15-10.ph3.x86_64.rpm | size : 2.6M , sha256 : 952622e0d4c7894da4c66b12f2daa746c299338d8222013b0274b0656e4884ec , build time : Fri, 27 Sep 2019 21:37:33 UTC
+  
+python2-tools-2.7.15-10.ph3.x86_64.rpm | size : 12K , sha256 : 44aafcbf199db99fb567c4fcce2bd13c323f25b6880cae07fac30d849befd1e5 , build time : Fri, 27 Sep 2019 21:37:33 UTC
