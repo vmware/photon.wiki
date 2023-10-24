@@ -23,7 +23,7 @@ Updates of ['go', 'curl', 'gnutls', 'rpm', 'python3'] packages of Photon OS have
 
 ### Important
   
-go - ['[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)']
+go - ['[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)']
   
 gnutls - ['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)']
   
@@ -31,7 +31,7 @@ python3 - ['[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)', 
 
 ### Moderate
   
-go - ['[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)']
+go - ['[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)']
   
 rpm - ['[CVE-2021-3521](https://nvd.nist.gov/vuln/detail/CVE-2021-3521)']
 

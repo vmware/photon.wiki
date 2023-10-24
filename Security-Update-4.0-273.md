@@ -23,7 +23,7 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[CVE-2022-2880](https://nvd.nist.gov/vuln/detail/CVE-2022-2880)', '[CVE-2022-41715](https://nvd.nist.gov/vuln/detail/CVE-2022-41715)', '[CVE-2022-2879](https://nvd.nist.gov/vuln/detail/CVE-2022-2879)']
+go - ['[CVE-2022-2879](https://nvd.nist.gov/vuln/detail/CVE-2022-2879)', '[CVE-2022-41715](https://nvd.nist.gov/vuln/detail/CVE-2022-41715)', '[CVE-2022-2880](https://nvd.nist.gov/vuln/detail/CVE-2022-2880)']
 
 ## Solution
   

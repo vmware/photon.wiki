@@ -31,7 +31,7 @@ containerd - ['[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)
 
 ### Moderate
   
-mariadb - ['[CVE-2021-46664](https://nvd.nist.gov/vuln/detail/CVE-2021-46664)', '[CVE-2021-46663](https://nvd.nist.gov/vuln/detail/CVE-2021-46663)', '[CVE-2021-46665](https://nvd.nist.gov/vuln/detail/CVE-2021-46665)', '[CVE-2021-46668](https://nvd.nist.gov/vuln/detail/CVE-2021-46668)', '[CVE-2021-46661](https://nvd.nist.gov/vuln/detail/CVE-2021-46661)']
+mariadb - ['[CVE-2021-46665](https://nvd.nist.gov/vuln/detail/CVE-2021-46665)', '[CVE-2021-46661](https://nvd.nist.gov/vuln/detail/CVE-2021-46661)', '[CVE-2021-46664](https://nvd.nist.gov/vuln/detail/CVE-2021-46664)', '[CVE-2021-46668](https://nvd.nist.gov/vuln/detail/CVE-2021-46668)', '[CVE-2021-46663](https://nvd.nist.gov/vuln/detail/CVE-2021-46663)']
 
 ## Solution
   
