@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libtiff', 'kubernetes', 'haproxy', 'libsepol', 'consul'] packages of Photon OS have been released.
+Updates of ['libtiff', 'kubernetes', 'haproxy', 'consul', 'libsepol'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,7 +27,7 @@ kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)
   
 haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']
   
-consul - ['[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)', '[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)']
+consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
 
 ### Moderate
   
@@ -61,8 +61,8 @@ haproxy-2.2.6-3.ph3.x86_64.rpm | size : 1.1M , sha256 : d1ce25408354c7e48fa58e37
   
 haproxy-doc-2.2.6-3.ph3.x86_64.rpm | size : 436K , sha256 : 8545e74f580dc81b27e544656ab108a75d2da169f9d30a378d45ffd103b62a49 , build time : Wed, 22 Sep 2021 02:18:43 UTC
   
+consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
+  
 libsepol-2.8-2.ph3.x86_64.rpm | size : 320K , sha256 : d819f720305005d85b092095f3e8585bdaff3d20e40a6508421374b3577330ba , build time : Wed, 22 Sep 2021 02:18:28 UTC
   
 libsepol-devel-2.8-2.ph3.x86_64.rpm | size : 472K , sha256 : 92de756f836487e00071122169679f3ff8c035a606a669e3345d78ac86cd2fb4 , build time : Wed, 22 Sep 2021 02:18:28 UTC
-  
-consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
