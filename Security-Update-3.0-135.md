@@ -29,7 +29,7 @@ bindutils - ['[CVE-2020-8623](https://nvd.nist.gov/vuln/detail/CVE-2020-8623)']
   
 elasticsearch - ['[CVE-2020-7019](https://nvd.nist.gov/vuln/detail/CVE-2020-7019)']
   
-kibana - ['[CVE-2020-7017](https://nvd.nist.gov/vuln/detail/CVE-2020-7017)', '[CVE-2020-7016](https://nvd.nist.gov/vuln/detail/CVE-2020-7016)']
+kibana - ['[CVE-2020-7016](https://nvd.nist.gov/vuln/detail/CVE-2020-7016)', '[CVE-2020-7017](https://nvd.nist.gov/vuln/detail/CVE-2020-7017)']
   
 bindutils - ['[CVE-2020-8624](https://nvd.nist.gov/vuln/detail/CVE-2020-8624)']
 
