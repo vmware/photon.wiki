@@ -23,7 +23,7 @@ Updates of ['openssh', 'perl', 'nginx', 'libsolv', 'python3', 'kubernetes'] pack
 
 ### Critical
   
-perl - ['[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)', '[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)']
+perl - ['[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)', '[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)']
   
 kubernetes - ['[CVE-2018-1002105](https://nvd.nist.gov/vuln/detail/CVE-2018-1002105)']
 
@@ -37,7 +37,7 @@ python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
   
 openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
   
-libsolv - ['[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)']
+libsolv - ['[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)']
 
 ## Solution
   
