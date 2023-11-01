@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0494
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-10-19
   
@@ -18,8 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['binutils'] packages of Photon OS have been released.
+Updates of ['syslog-ng', 'binutils'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Important
+  
+syslog-ng - ['[CVE-2022-38725](https://nvd.nist.gov/vuln/detail/CVE-2022-38725)']
 
 ### Moderate
   
@@ -30,6 +34,10 @@ binutils - ['[CVE-2022-35205](https://nvd.nist.gov/vuln/detail/CVE-2022-35205)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+syslog-ng-4.3.1-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 3d556fd8e4f0338a009c42b21b47432429d8d2a8d8d9dc44ff969d70b9b5c2e6 , build time : Thu, 19 Oct 2023 16:36:11 UTC
+  
+syslog-ng-devel-4.3.1-1.ph4.x86_64.rpm | size : 144K , sha256 : 2f1076db082992c5d420cee04d8bd36eaab6c13758e9b66c405fe4c2b489d1d4 , build time : Thu, 19 Oct 2023 16:36:11 UTC
   
 binutils-2.35-14.ph4.x86_64.rpm | size : 4.6M , sha256 : 8194573257e0b20ea3301325b147a1b4f6fbab14f00fd039a39866e5df7b66a9 , build time : Thu, 19 Oct 2023 16:32:30 UTC
   
