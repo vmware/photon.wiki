@@ -23,7 +23,7 @@ Updates of ['glibc'] packages of Photon OS have been released.
 
 ### Important
   
-glibc - ['[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)', '[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)', '[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)']
+glibc - ['[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)', '[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)', '[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)']
 
 ## Solution
   

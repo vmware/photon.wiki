@@ -27,7 +27,7 @@ go - ['[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE
 
 ### Moderate
   
-curl - ['[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)', '[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)']
+curl - ['[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)', '[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)']
   
 go - ['[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)']
 
