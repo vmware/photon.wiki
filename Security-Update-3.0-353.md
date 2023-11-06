@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['expat', 'cryptsetup'] packages of Photon OS have been released.
+Updates of ['cryptsetup', 'expat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-expat - ['[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)', '[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)']
+expat - ['[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)', '[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)']
 
 ### Important
   
-expat - ['[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)', '[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)', '[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)']
+expat - ['[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)', '[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)', '[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)']
 
 ### Moderate
   

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['sysdig', 'go', 'postgresql', 'wpa_supplicant', 'bzip2', 'falco'] packages of Photon OS have been released.
+Updates of ['falco', 'go', 'postgresql', 'wpa_supplicant', 'bzip2', 'sysdig'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,13 +33,13 @@ postgresql - ['[CVE-2019-10164](https://nvd.nist.gov/vuln/detail/CVE-2019-10164)
 
 ### Moderate
   
-sysdig - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
+falco - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
   
 go - ['[CVE-2019-9741](https://nvd.nist.gov/vuln/detail/CVE-2019-9741)']
   
-wpa_supplicant - ['[CVE-2019-9494](https://nvd.nist.gov/vuln/detail/CVE-2019-9494)', '[CVE-2019-11555](https://nvd.nist.gov/vuln/detail/CVE-2019-11555)']
+wpa_supplicant - ['[CVE-2019-11555](https://nvd.nist.gov/vuln/detail/CVE-2019-11555)', '[CVE-2019-9494](https://nvd.nist.gov/vuln/detail/CVE-2019-9494)']
   
-falco - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
+sysdig - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
 
 ## Solution
   
@@ -47,9 +47,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-sysdig-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 4.0M , sha256 : 5981057ed8603fb1630e99ccfef1d9e792db484bcff2a0818a76d2a52cad99bf , build time : Wed, 03 Jul 2019 04:20:07 UTC
+falco-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 2.7M , sha256 : 604ec56bc4c01b12560c95b7df7aa6c8d51bf34f4b65a952402c26849afc2047 , build time : Wed, 03 Jul 2019 04:34:09 UTC
   
-sysdig-debuginfo-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 38M , sha256 : 90199f5c49a8453daaa68c3acf0f604f70bf7917035931afd435f7ef522d0dd7 , build time : Wed, 03 Jul 2019 04:20:07 UTC
+falco-debuginfo-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 20M , sha256 : 107f440fec5a93d9ed2a25cd095b31c179841707c231290215ec13a970bf9bc0 , build time : Wed, 03 Jul 2019 04:34:09 UTC
   
 go-1.10.7-2.ph3.x86_64.rpm | size : 93M , sha256 : 2f9d75bbb3d53ad57afa9c5482be3d90954b3c5592d7cf870046fc69561d9b04 , build time : Wed, 03 Jul 2019 03:47:57 UTC
   
@@ -79,6 +79,6 @@ bzip2-devel-1.0.6-10.ph3.x86_64.rpm | size : 432K , sha256 : 5c53016cbc5b6272e96
   
 bzip2-libs-1.0.6-10.ph3.x86_64.rpm | size : 40K , sha256 : ef0dd37d6fd9b82d2d8f41ee967b70b57ca54aa6367e9d24d6c1899973f1a260 , build time : Wed, 03 Jul 2019 03:39:50 UTC
   
-falco-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 2.7M , sha256 : 604ec56bc4c01b12560c95b7df7aa6c8d51bf34f4b65a952402c26849afc2047 , build time : Wed, 03 Jul 2019 04:34:09 UTC
+sysdig-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 4.0M , sha256 : 5981057ed8603fb1630e99ccfef1d9e792db484bcff2a0818a76d2a52cad99bf , build time : Wed, 03 Jul 2019 04:20:07 UTC
   
-falco-debuginfo-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 20M , sha256 : 107f440fec5a93d9ed2a25cd095b31c179841707c231290215ec13a970bf9bc0 , build time : Wed, 03 Jul 2019 04:34:09 UTC
+sysdig-debuginfo-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 38M , sha256 : 90199f5c49a8453daaa68c3acf0f604f70bf7917035931afd435f7ef522d0dd7 , build time : Wed, 03 Jul 2019 04:20:07 UTC
