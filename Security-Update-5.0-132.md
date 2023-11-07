@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0132
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-11-01
   
@@ -24,6 +24,10 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 ### Important
   
 nodejs - ['[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)']
+
+### Moderate
+  
+nodejs - ['[CVE-2023-39333](https://nvd.nist.gov/vuln/detail/CVE-2023-39333)']
 
 ## Solution
   
