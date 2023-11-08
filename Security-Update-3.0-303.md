@@ -37,7 +37,7 @@ libtiff - ['[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)', 
 
 ### Low
   
-libsepol - ['[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)']
+libsepol - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)']
 
 ## Solution
   
