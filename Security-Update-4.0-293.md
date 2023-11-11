@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'linux-rt', 'emacs', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['libxml2', 'emacs', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libxml2 - ['[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)', '[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)']
-  
-linux-rt - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
+libxml2 - ['[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)', '[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)']
   
 emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)']
+  
+linux-rt - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
   
 linux-secure - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
   
@@ -46,13 +46,13 @@ libxml2-2.9.12-7.ph4.x86_64.rpm | size : 640K , sha256 : 7e12a18382e6fa6e968d462
   
 libxml2-devel-2.9.12-7.ph4.x86_64.rpm | size : 624K , sha256 : a846b0bede320a70bc39f0c060303b02fd6faf67c858267f30b3f83761e6f684 , build time : Mon, 05 Dec 2022 17:21:30 UTC
   
+emacs-27.1-3.ph4.x86_64.rpm | size : 34M , sha256 : c0bcb37fafb2d0ebc4f2c235859a8af0de42eb3cd441da1d867d940df26cb225 , build time : Mon, 05 Dec 2022 17:21:49 UTC
+  
 linux-rt-5.10.152-8.ph4.x86_64.rpm | size : 30M , sha256 : fcb6d84d00017aa9de1d8cb97de7a5369da0998d8a293318d7426ef9ee528c34 , build time : Mon, 05 Dec 2022 19:17:18 UTC
   
 linux-rt-devel-5.10.152-8.ph4.x86_64.rpm | size : 12M , sha256 : fdc0906ff48e46f00c96332d223e91d5b8b02ce9306d5c4418bc6b41da7277c4 , build time : Mon, 05 Dec 2022 17:22:01 UTC
   
 linux-rt-docs-5.10.152-8.ph4.x86_64.rpm | size : 7.8M , sha256 : f8be8823990a2051c49cb33e4bfebb7a2823cee36eaa2773431cae695636bacb , build time : Mon, 05 Dec 2022 17:22:01 UTC
-  
-emacs-27.1-3.ph4.x86_64.rpm | size : 34M , sha256 : c0bcb37fafb2d0ebc4f2c235859a8af0de42eb3cd441da1d867d940df26cb225 , build time : Mon, 05 Dec 2022 17:21:49 UTC
   
 linux-secure-5.10.152-8.ph4.x86_64.rpm | size : 26M , sha256 : 25f676b7fb8b1a6dde0fb6a7a9d4dc3b856de981d88eb219a7f30af6c75a69f8 , build time : Mon, 05 Dec 2022 19:15:13 UTC
   
