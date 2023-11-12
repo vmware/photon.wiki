@@ -18,36 +18,36 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bluez', 'linux-aws', 'python2', 'python3', 'linux-secure', 'linux-esx', 'linux', 'zsh'] packages of Photon OS have been released.
+Updates of ['python2', 'bluez', 'linux-aws', 'python3', 'linux-secure', 'linux-esx', 'linux', 'zsh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 bluez - ['[CVE-2020-0556](https://nvd.nist.gov/vuln/detail/CVE-2020-0556)']
   
-linux-aws - ['[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)', '[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)']
+linux-aws - ['[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)', '[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)']
   
-linux-secure - ['[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)', '[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)']
+linux-secure - ['[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)', '[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)']
   
-linux-esx - ['[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)', '[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)']
+linux-esx - ['[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)', '[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)']
   
-linux - ['[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)', '[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)']
+linux - ['[CVE-2020-29370](https://nvd.nist.gov/vuln/detail/CVE-2020-29370)', '[CVE-2020-8648](https://nvd.nist.gov/vuln/detail/CVE-2020-8648)']
   
 zsh - ['[CVE-2019-20044](https://nvd.nist.gov/vuln/detail/CVE-2019-20044)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)']
-  
 python2 - ['[CVE-2019-18348](https://nvd.nist.gov/vuln/detail/CVE-2019-18348)']
+  
+linux-aws - ['[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)']
   
 python3 - ['[CVE-2019-18348](https://nvd.nist.gov/vuln/detail/CVE-2019-18348)']
   
-linux-secure - ['[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)']
+linux-secure - ['[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)']
   
-linux-esx - ['[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)']
+linux-esx - ['[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)']
   
-linux - ['[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)']
+linux - ['[CVE-2020-8649](https://nvd.nist.gov/vuln/detail/CVE-2020-8649)', '[CVE-2020-8992](https://nvd.nist.gov/vuln/detail/CVE-2020-8992)', '[CVE-2020-12465](https://nvd.nist.gov/vuln/detail/CVE-2020-12465)', '[CVE-2020-8647](https://nvd.nist.gov/vuln/detail/CVE-2020-8647)', '[CVE-2020-10942](https://nvd.nist.gov/vuln/detail/CVE-2020-10942)']
 
 ## Solution
   
@@ -55,6 +55,18 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux-secure', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+python2-2.7.17-3.ph3.x86_64.rpm | size : 736K , sha256 : dbe8794dc39c47d02685e3fa3496ec324299cce5c32d4b365c9a62de386c2907 , build time : Fri, 27 Mar 2020 09:29:43 UTC
+  
+python2-debuginfo-2.7.17-3.ph3.x86_64.rpm | size : 6.0M , sha256 : fa43dfd4820f84ca56dbaa7be1f3ef71676cacc95dc63e80f19421d8c1803be0 , build time : Fri, 27 Mar 2020 09:29:43 UTC
+  
+python2-devel-2.7.17-3.ph3.x86_64.rpm | size : 1.1M , sha256 : 6a2c064442c201e69921c8ed809c99ab08cc64bbaf40714e4880d88c62ededdd , build time : Fri, 27 Mar 2020 09:29:43 UTC
+  
+python2-libs-2.7.17-3.ph3.x86_64.rpm | size : 5.6M , sha256 : 3db9f705f2006c9298c78426de2369c436c9aefcf1b025c249e15a8ebbd1bd50 , build time : Fri, 27 Mar 2020 09:29:43 UTC
+  
+python2-test-2.7.17-3.ph3.x86_64.rpm | size : 2.7M , sha256 : 13d402833764ceef74f07ec221fe4567341041851162793c4084830d0b1cc0eb , build time : Fri, 27 Mar 2020 09:29:43 UTC
+  
+python2-tools-2.7.17-3.ph3.x86_64.rpm | size : 12K , sha256 : 9b05193c8bfd9e9a337bc4337f53590d4758544e453a1168cb202bf677fd50cd , build time : Fri, 27 Mar 2020 09:29:43 UTC
   
 bluez-5.52-2.ph3.x86_64.rpm | size : 1.9M , sha256 : 8d8e1d30f92394593e3df9a33e0922d136ebe0ea321d1241839770616cd05dd6 , build time : Fri, 27 Mar 2020 09:38:55 UTC
   
@@ -77,18 +89,6 @@ linux-aws-hmacgen-4.19.112-1.ph3.x86_64.rpm | size : 20K , sha256 : a06bb054c95c
 linux-aws-oprofile-4.19.112-1.ph3.x86_64.rpm | size : 36K , sha256 : b972b2974626ce61365350b5907d000208340b76651202d95893a8a287b94d56 , build time : Fri, 27 Mar 2020 10:08:46 UTC
   
 linux-aws-sound-4.19.112-1.ph3.x86_64.rpm | size : 240K , sha256 : 429f56748dccee28b825e7954809e540ccf83529b5619cfed6c7ffb334379138 , build time : Fri, 27 Mar 2020 10:08:46 UTC
-  
-python2-2.7.17-3.ph3.x86_64.rpm | size : 736K , sha256 : dbe8794dc39c47d02685e3fa3496ec324299cce5c32d4b365c9a62de386c2907 , build time : Fri, 27 Mar 2020 09:29:43 UTC
-  
-python2-debuginfo-2.7.17-3.ph3.x86_64.rpm | size : 6.0M , sha256 : fa43dfd4820f84ca56dbaa7be1f3ef71676cacc95dc63e80f19421d8c1803be0 , build time : Fri, 27 Mar 2020 09:29:43 UTC
-  
-python2-devel-2.7.17-3.ph3.x86_64.rpm | size : 1.1M , sha256 : 6a2c064442c201e69921c8ed809c99ab08cc64bbaf40714e4880d88c62ededdd , build time : Fri, 27 Mar 2020 09:29:43 UTC
-  
-python2-libs-2.7.17-3.ph3.x86_64.rpm | size : 5.6M , sha256 : 3db9f705f2006c9298c78426de2369c436c9aefcf1b025c249e15a8ebbd1bd50 , build time : Fri, 27 Mar 2020 09:29:43 UTC
-  
-python2-test-2.7.17-3.ph3.x86_64.rpm | size : 2.7M , sha256 : 13d402833764ceef74f07ec221fe4567341041851162793c4084830d0b1cc0eb , build time : Fri, 27 Mar 2020 09:29:43 UTC
-  
-python2-tools-2.7.17-3.ph3.x86_64.rpm | size : 12K , sha256 : 9b05193c8bfd9e9a337bc4337f53590d4758544e453a1168cb202bf677fd50cd , build time : Fri, 27 Mar 2020 09:29:43 UTC
   
 python3-3.7.5-2.ph3.x86_64.rpm | size : 1.1M , sha256 : c7edc2d4b313db15f58a782be79c39ed41bc348556ef39419455c11141b8582b , build time : Fri, 27 Mar 2020 09:33:31 UTC
   

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0496
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-10-25
   
@@ -24,8 +24,6 @@ Updates of ['nghttp2', 'openssl'] packages of Photon OS have been released.
 ### Important
   
 nghttp2 - ['[CVE-2023-35945](https://nvd.nist.gov/vuln/detail/CVE-2023-35945)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
-
-### Moderate
   
 openssl - ['[CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)']
 

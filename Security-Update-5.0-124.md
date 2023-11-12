@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0124
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-10-24
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 openssl - ['[CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)']
 
