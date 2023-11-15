@@ -23,7 +23,7 @@ Updates of ['ntp', 'glibc'] packages of Photon OS have been released.
 
 ### Moderate
   
-ntp - ['[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)']
+ntp - ['[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)']
   
 glibc - ['[CVE-2022-39046](https://nvd.nist.gov/vuln/detail/CVE-2022-39046)']
 
