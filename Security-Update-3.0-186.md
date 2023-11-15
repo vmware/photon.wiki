@@ -37,7 +37,7 @@ dnsmasq - ['[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)', 
 
 ### Low
   
-dnsmasq - ['[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)', '[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)']
+dnsmasq - ['[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)', '[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)']
 
 ## Solution
   
