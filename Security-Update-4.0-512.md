@@ -27,10 +27,9 @@ sssd - ['[CVE-2023-34060](https://nvd.nist.gov/vuln/detail/CVE-2023-34060)']
 
 ## Solution
   
-Update the affected packages (tdnf update package)   
- 
+Update the affected packages (tdnf update package)
+  
 Note for sssd: Though this version of sssd is vulnerability free, updating to this version on an affected system will not mitigate this vulnerability. In order to mitigate the vulnerability on an affected system, please follow [security-advisory-CVE-2023-34060](https://github.com/vmware/photon/wiki/security-advisory-CVE-2023-34060)
-
 ## Updated Packages Information
   
 sssd-2.8.2-9.ph4.x86_64.rpm | size : 20K , sha256 : 8b4e1d8389b0088b4fed1b6a5a8b2c2a5bd15a7fab99e2953d334f6d031652eb , build time : Tue, 14 Nov 2023 21:36:11 UTC
