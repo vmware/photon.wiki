@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['postgresql14'] packages of Photon OS have been released.
+Updates of ['gst-plugins-bad', 'postgresql14'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+gst-plugins-bad - ['[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)']
   
 postgresql14 - ['[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)']
 
@@ -38,6 +40,10 @@ postgresql14 - ['[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+gst-plugins-bad-1.17.1-4.ph4.x86_64.rpm | size : 456K , sha256 : 60734586e0ef1147e6ded2b04f6cdeadb1daf4d90c96b84edfd48618a94fcd38 , build time : Wed, 15 Nov 2023 19:26:43 UTC
+  
+gst-plugins-bad-devel-1.17.1-4.ph4.x86_64.rpm | size : 1.8M , sha256 : c0303b12780b50b5b148e25bcb2eb02052aa5755e0fcfe4379e2250f563362ea , build time : Wed, 15 Nov 2023 19:26:43 UTC
   
 postgresql14-14.10-1.ph4.x86_64.rpm | size : 5.4M , sha256 : ff60c9ba710704837d0e5b6d16adce26b50c36473949bd405e7f6c1db2a7883c , build time : Wed, 15 Nov 2023 19:26:43 UTC
   
