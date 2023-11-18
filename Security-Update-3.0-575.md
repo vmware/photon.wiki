@@ -27,7 +27,7 @@ go - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)']
 
 ### Important
   
-go - ['[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-29013](https://nvd.nist.gov/vuln/detail/CVE-2023-29013)']
+go - ['[CVE-2023-29013](https://nvd.nist.gov/vuln/detail/CVE-2023-29013)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)']
   
 dmidecode - ['[CVE-2023-30630](https://nvd.nist.gov/vuln/detail/CVE-2023-30630)']
 

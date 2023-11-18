@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nss', 'u-boot', 'wireshark'] packages of Photon OS have been released.
+Updates of ['nss', 'wireshark', 'u-boot'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -45,10 +45,10 @@ nss-devel-3.44-9.ph3.x86_64.rpm | size : 504K , sha256 : b7a174e7145365f90972761
   
 nss-libs-3.44-9.ph3.x86_64.rpm | size : 912K , sha256 : 1b88ca09a637aac741dd16972227734379343d1d73d3fe3a7c9f04e9c0fbf131 , build time : Thu, 26 Jan 2023 20:52:19 UTC
   
-u-boot-2019.10-3.ph3.aarch64.rpm | size : 248K , sha256 : dabbb25058de835f3961dfd29d7d1849742017b65abea24823ddde0be48ae986 , build time : Thu, 26 Jan 2023 21:03:53 UTC
-  
-u-boot-utils-2019.10-3.ph3.aarch64.rpm | size : 24K , sha256 : 43ae8d3ded7fd82efa0b201916cbdad58b083b66a89e9ca4e68159ad9e5cdb53 , build time : Thu, 26 Jan 2023 21:03:53 UTC
-  
 wireshark-3.6.11-1.ph3.x86_64.rpm | size : 31M , sha256 : 21bdb1b5f6389b18c11010b7fe95833ad10961bdfba73b75df455b87b1c66328 , build time : Thu, 26 Jan 2023 20:54:46 UTC
   
 wireshark-devel-3.6.11-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 51078483bce94dc99f017c006e7257aa7f223aedfc6b96230a2031cc54e0b4e0 , build time : Thu, 26 Jan 2023 20:54:46 UTC
+  
+u-boot-2019.10-3.ph3.aarch64.rpm | size : 248K , sha256 : dabbb25058de835f3961dfd29d7d1849742017b65abea24823ddde0be48ae986 , build time : Thu, 26 Jan 2023 21:03:53 UTC
+  
+u-boot-utils-2019.10-3.ph3.aarch64.rpm | size : 24K , sha256 : 43ae8d3ded7fd82efa0b201916cbdad58b083b66a89e9ca4e68159ad9e5cdb53 , build time : Thu, 26 Jan 2023 21:03:53 UTC
