@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['gnuplot', 'cloud-init', 'open-iscsi', 'etcd', 'mysql', 'runc'] packages of Photon OS have been released.
+Updates of ['gnuplot', 'cloud-init', 'etcd', 'open-iscsi', 'mysql', 'runc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -53,11 +53,11 @@ gnuplot-5.4.6-1.ph3.x86_64.rpm | size : 1012K , sha256 : 3c849971970e33bb18aca23
   
 cloud-init-22.4.2-5.ph3.noarch.rpm | size : 1.6M , sha256 : 4312a5fc56755635bbbfb0bd31b550dcc0f017e047507f47a97dff771409c06e , build time : Thu, 11 May 2023 20:38:39 UTC
   
+etcd-3.5.1-10.ph3.x86_64.rpm | size : 14M , sha256 : 549e68fad94f93a98150a56ff46b36f00002db15028ab9d0ed256a0087e279db , build time : Thu, 11 May 2023 20:39:12 UTC
+  
 open-iscsi-2.1.1-3.ph3.x86_64.rpm | size : 812K , sha256 : ed512c1b5d001871a64f27ca481f55e008d3062c91de98d61dd4a5b2317ca6c6 , build time : Thu, 11 May 2023 20:38:50 UTC
   
 open-iscsi-devel-2.1.1-3.ph3.x86_64.rpm | size : 16K , sha256 : 32a1f75973c5b0592e41e0a49ad73d1e389131cb4aa5752d66a97d7fa862c5b1 , build time : Thu, 11 May 2023 20:38:50 UTC
-  
-etcd-3.5.1-10.ph3.x86_64.rpm | size : 14M , sha256 : 549e68fad94f93a98150a56ff46b36f00002db15028ab9d0ed256a0087e279db , build time : Thu, 11 May 2023 20:39:12 UTC
   
 mysql-8.0.33-1.ph3.x86_64.rpm | size : 88M , sha256 : 8494517c8df06c0869486b3a02ba000d3a1899db65453cd069373d52c0021dc6 , build time : Thu, 11 May 2023 20:55:34 UTC
   
