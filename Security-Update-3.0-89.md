@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openldap', 'linux-aws', 'linux-esx', 'linux', 'linux-secure', 'ruby'] packages of Photon OS have been released.
+Updates of ['openldap', 'linux-aws', 'ruby', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,13 +31,13 @@ ruby - ['[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663)']
   
 linux-aws - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
+ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
+  
 linux-esx - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
 linux - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
 linux-secure - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
-  
-ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
 
 ## Solution
   
@@ -61,6 +61,8 @@ linux-aws-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 20K , sha256 : d6b5b7a44f34
 linux-aws-oprofile-4.19.115-3.ph3.x86_64.rpm | size : 36K , sha256 : ca9f3c0de41c89a83a9b573bd92c52d178f8daf986a171dda49c5a5da9448f9a , build time : Tue, 12 May 2020 21:01:11 UTC
   
 linux-aws-sound-4.19.115-3.ph3.x86_64.rpm | size : 240K , sha256 : c485500d37e17d56fef178574809352e2aa4b109b20e8ff27a3d77d2c5db55a0 , build time : Tue, 12 May 2020 21:01:11 UTC
+  
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC
   
 linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
   
@@ -127,5 +129,3 @@ linux-secure-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : fa58e00971b
 linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 46f5d74a30b6e1b7e40e6ef360828db15c2df13475b0fd4e0320e9ed07530b22 , build time : Tue, 12 May 2020 20:57:00 UTC
   
 linux-secure-lkcm-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 00030b0f0e187c11d534f3ba737fcca9367f9ae6e5b5fcaaa47c14825281da9d , build time : Tue, 12 May 2020 20:57:00 UTC
-  
-ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC

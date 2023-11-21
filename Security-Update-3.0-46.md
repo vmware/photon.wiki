@@ -18,30 +18,30 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'logstash'] packages of Photon OS have been released.
+Updates of ['logstash', 'linux-aws', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
-  
-linux-esx - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
-  
-linux - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
-  
-linux-secure - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
-  
 logstash - ['[CVE-2019-7620](https://nvd.nist.gov/vuln/detail/CVE-2019-7620)']
+  
+linux-aws - ['[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)']
+  
+linux-esx - ['[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)']
+  
+linux - ['[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)']
+  
+linux-secure - ['[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)']
+linux-aws - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
   
-linux-esx - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)']
+linux-esx - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
   
-linux - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)']
+linux - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
   
-linux-secure - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)']
+linux-secure - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
 
 ## Solution
   
@@ -49,6 +49,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+logstash-6.7.0-5.ph3.x86_64.rpm | size : 170M , sha256 : b15e2f5de4509aa1ab715a8cfe5e66443e12eb61147df7686f1b06b09a9b2e9f , build time : Mon, 16 Dec 2019 03:45:43 UTC
   
 linux-aws-4.19.87-1.ph3.x86_64.rpm | size : 17M , sha256 : c2862a78fc045058b48b9fc3300a9a1ba3c75873a6231827d2d4ad5f87ca6846 , build time : Mon, 16 Dec 2019 03:54:23 UTC
   
@@ -131,5 +133,3 @@ linux-secure-docs-4.19.87-1.ph3.x86_64.rpm | size : 8.2M , sha256 : bce7e06bdc82
 linux-secure-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 24K , sha256 : 53febbe2e104541ea404010759926f98dd32ce23e7f6cef4c4621e0fb832a8b6 , build time : Mon, 16 Dec 2019 03:51:36 UTC
   
 linux-secure-lkcm-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 6b7aba3a07def2007f7a35b224fd518c1857774c936e3d96e0f936baa5346afc , build time : Mon, 16 Dec 2019 03:51:36 UTC
-  
-logstash-6.7.0-5.ph3.x86_64.rpm | size : 170M , sha256 : b15e2f5de4509aa1ab715a8cfe5e66443e12eb61147df7686f1b06b09a9b2e9f , build time : Mon, 16 Dec 2019 03:45:43 UTC
