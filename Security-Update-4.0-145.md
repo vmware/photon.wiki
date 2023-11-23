@@ -18,42 +18,42 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'ImageMagick', 'systemd', 'cryptsetup', 'linux-esx', 'wireshark', 'linux-rt', 'linux-aws', 'aide', 'expat', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['cryptsetup', 'linux-esx', 'systemd', 'wireshark', 'linux', 'ImageMagick', 'linux-rt', 'linux-aws', 'aide', 'expat', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-expat - ['[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)', '[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)']
+expat - ['[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)', '[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)', '[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)']
 
 ### Important
   
-linux - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
+linux-esx - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
-linux-esx - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
+wireshark - ['[CVE-2021-4190](https://nvd.nist.gov/vuln/detail/CVE-2021-4190)', '[CVE-2021-4181](https://nvd.nist.gov/vuln/detail/CVE-2021-4181)', '[CVE-2021-4184](https://nvd.nist.gov/vuln/detail/CVE-2021-4184)', '[CVE-2021-4182](https://nvd.nist.gov/vuln/detail/CVE-2021-4182)', '[CVE-2021-4185](https://nvd.nist.gov/vuln/detail/CVE-2021-4185)']
   
-wireshark - ['[CVE-2021-4181](https://nvd.nist.gov/vuln/detail/CVE-2021-4181)', '[CVE-2021-4184](https://nvd.nist.gov/vuln/detail/CVE-2021-4184)', '[CVE-2021-4185](https://nvd.nist.gov/vuln/detail/CVE-2021-4185)', '[CVE-2021-4190](https://nvd.nist.gov/vuln/detail/CVE-2021-4190)', '[CVE-2021-4182](https://nvd.nist.gov/vuln/detail/CVE-2021-4182)']
+linux - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
-linux-rt - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
+linux-rt - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
-linux-aws - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
+linux-aws - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
 aide - ['[CVE-2021-45417](https://nvd.nist.gov/vuln/detail/CVE-2021-45417)']
   
-expat - ['[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)', '[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)', '[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)', '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)', '[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)']
+expat - ['[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)', '[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)', '[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)', '[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)', '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)']
   
-linux-secure - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
+linux-secure - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
 
 ### Moderate
-  
-linux - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
-  
-systemd - ['[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)']
   
 cryptsetup - ['[CVE-2021-4122](https://nvd.nist.gov/vuln/detail/CVE-2021-4122)']
   
 linux-esx - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
+systemd - ['[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)']
+  
 wireshark - ['[CVE-2021-4183](https://nvd.nist.gov/vuln/detail/CVE-2021-4183)']
+  
+linux - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
 linux-rt - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
@@ -69,8 +69,48 @@ ImageMagick - ['[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'systemd', 'linux-esx', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'systemd', 'linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+cryptsetup-2.4.2-1.ph4.x86_64.rpm | size : 204K , sha256 : 6e194d6295e114ad970552791544262d254441eb99b7642d930bed9d43b03fa3 , build time : Sat, 22 Jan 2022 13:22:46 UTC
+  
+cryptsetup-devel-2.4.2-1.ph4.x86_64.rpm | size : 28K , sha256 : ea14d3c853d7590c8708f3fbca7d84306e42800e35898b8a67ee14f1ee97d707 , build time : Sat, 22 Jan 2022 13:22:46 UTC
+  
+cryptsetup-libs-2.4.2-1.ph4.x86_64.rpm | size : 492K , sha256 : da8085ba64a61b3dbb09f52554be512930bdf7ef1f98525e65f6ef8f10a2519e , build time : Sat, 22 Jan 2022 13:22:46 UTC
+  
+cryptsetup-reencrypt-2.4.2-1.ph4.x86_64.rpm | size : 60K , sha256 : 04501ffba762f9cfb7765f96bf2669f7145002953fa21a01ea7092b5b8208211 , build time : Sat, 22 Jan 2022 13:22:46 UTC
+  
+cryptsetup-ssh-token-2.4.2-1.ph4.x86_64.rpm | size : 44K , sha256 : ded6603f5f80ae2fe082c2786ef433f930eba6788fe232e6cee0c5ebdc17f623 , build time : Sat, 22 Jan 2022 13:22:46 UTC
+  
+linux-esx-5.10.83-8.ph4.x86_64.rpm | size : 12M , sha256 : f18b3af8254f82c9e6194fec796fda57afdcbe12357b9a5d506cdbae24854d5e , build time : Sat, 22 Jan 2022 14:56:48 UTC
+  
+linux-esx-devel-5.10.83-8.ph4.x86_64.rpm | size : 11M , sha256 : 7953d9139e322ad70ef551e5a910d2b91deb100bc7ee253d895bdd02e031f281 , build time : Sat, 22 Jan 2022 13:03:54 UTC
+  
+linux-esx-docs-5.10.83-8.ph4.x86_64.rpm | size : 7.8M , sha256 : b80b2bfc3d33178c2c9610301f660686729b0653f3d8c535ba0255f38fa99760 , build time : Sat, 22 Jan 2022 13:03:54 UTC
+  
+systemd-247.11-1.ph4.x86_64.rpm | size : 7.4M , sha256 : 85650879f7fa7dfda79fa78dd8cb85d05d54c74f2021a36e8b84c151ec713f84 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-container-247.11-1.ph4.x86_64.rpm | size : 220K , sha256 : eb93b05a505ae220b42519e22bece9671e661071c9880c2c7de44c937b36d379 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-devel-247.11-1.ph4.x86_64.rpm | size : 44K , sha256 : 84e47ca7e88540ce78c09c32f0342d2ea6bb6c350877925822f86de6b195ca98 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-journal-remote-247.11-1.ph4.x86_64.rpm | size : 72K , sha256 : f169bb61152535153e222cfb0555204e3e7bc5cec70bcba1b40287b86c1ff075 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-lang-247.11-1.ph4.x86_64.rpm | size : 96K , sha256 : 8a6e09c4fbfcb0e14fe3a693816e585493f5131d343e23918e0328aae2678c97 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-libs-247.11-1.ph4.x86_64.rpm | size : 552K , sha256 : b102a7bcf303926a38a3d0d2d95405d1c05679060010d9b1413e0526f52e0126 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-pam-247.11-1.ph4.x86_64.rpm | size : 208K , sha256 : 7737c64b5c66dc6ca146720371e5cf422449088f2c595163fc080de2a34aa5c4 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-rpm-macros-247.11-1.ph4.noarch.rpm | size : 20K , sha256 : b766c874b025a449e7d3649a14ec0eef38efae30b44e55399a068e5ad4c39900 , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-tests-247.11-1.ph4.x86_64.rpm | size : 4.0M , sha256 : 7dd66061c3143e35089f209b00ba81fdef3200a6c78e139564ffd20d3b07443a , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+systemd-udev-247.11-1.ph4.x86_64.rpm | size : 1.3M , sha256 : a318ea171b7e0ff6a83c4438cc7572c93020a9223a47ebcc7e58b8a87ef3af0c , build time : Sat, 22 Jan 2022 13:03:51 UTC
+  
+wireshark-3.6.1-1.ph4.x86_64.rpm | size : 25M , sha256 : 4bfecbdb5b1e95cbae4c0c405ceb260455b2ffc38c4a0aed12fc1dcd9755ac7b , build time : Sat, 22 Jan 2022 13:23:32 UTC
+  
+wireshark-devel-3.6.1-1.ph4.x86_64.rpm | size : 904K , sha256 : 5423d0dbe761a83dd012b888958ce9c0e4fab5b75c2d6dd0d3d2ea4ec862008c , build time : Sat, 22 Jan 2022 13:23:32 UTC
   
 linux-5.10.83-7.ph4.x86_64.rpm | size : 29M , sha256 : 9fa5c507678ca6e799d2dc18d9cc94766d72c0a4246379c5dcd7115bb9bc66ea , build time : Sat, 22 Jan 2022 14:58:03 UTC
   
@@ -131,46 +171,6 @@ ImageMagick-devel-7.1.0.1-2.ph4.x86_64.rpm | size : 88K , sha256 : 29a6acfcf63cc
 ImageMagick-doc-7.1.0.1-2.ph4.x86_64.rpm | size : 5.6M , sha256 : b8377bdce91eaac7f89f163795d06df033f87bed9c9e315bf2aa014722d3030b , build time : Sat, 22 Jan 2022 13:03:37 UTC
   
 ImageMagick-libs-7.1.0.1-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 3c724644598ea5bc14a7bc3068bae0995677abd05d17dceaabde46311920d20e , build time : Sat, 22 Jan 2022 13:03:37 UTC
-  
-systemd-247.11-1.ph4.x86_64.rpm | size : 7.4M , sha256 : 85650879f7fa7dfda79fa78dd8cb85d05d54c74f2021a36e8b84c151ec713f84 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-container-247.11-1.ph4.x86_64.rpm | size : 220K , sha256 : eb93b05a505ae220b42519e22bece9671e661071c9880c2c7de44c937b36d379 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-devel-247.11-1.ph4.x86_64.rpm | size : 44K , sha256 : 84e47ca7e88540ce78c09c32f0342d2ea6bb6c350877925822f86de6b195ca98 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-journal-remote-247.11-1.ph4.x86_64.rpm | size : 72K , sha256 : f169bb61152535153e222cfb0555204e3e7bc5cec70bcba1b40287b86c1ff075 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-lang-247.11-1.ph4.x86_64.rpm | size : 96K , sha256 : 8a6e09c4fbfcb0e14fe3a693816e585493f5131d343e23918e0328aae2678c97 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-libs-247.11-1.ph4.x86_64.rpm | size : 552K , sha256 : b102a7bcf303926a38a3d0d2d95405d1c05679060010d9b1413e0526f52e0126 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-pam-247.11-1.ph4.x86_64.rpm | size : 208K , sha256 : 7737c64b5c66dc6ca146720371e5cf422449088f2c595163fc080de2a34aa5c4 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-rpm-macros-247.11-1.ph4.noarch.rpm | size : 20K , sha256 : b766c874b025a449e7d3649a14ec0eef38efae30b44e55399a068e5ad4c39900 , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-tests-247.11-1.ph4.x86_64.rpm | size : 4.0M , sha256 : 7dd66061c3143e35089f209b00ba81fdef3200a6c78e139564ffd20d3b07443a , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-systemd-udev-247.11-1.ph4.x86_64.rpm | size : 1.3M , sha256 : a318ea171b7e0ff6a83c4438cc7572c93020a9223a47ebcc7e58b8a87ef3af0c , build time : Sat, 22 Jan 2022 13:03:51 UTC
-  
-cryptsetup-2.4.2-1.ph4.x86_64.rpm | size : 204K , sha256 : 6e194d6295e114ad970552791544262d254441eb99b7642d930bed9d43b03fa3 , build time : Sat, 22 Jan 2022 13:22:46 UTC
-  
-cryptsetup-devel-2.4.2-1.ph4.x86_64.rpm | size : 28K , sha256 : ea14d3c853d7590c8708f3fbca7d84306e42800e35898b8a67ee14f1ee97d707 , build time : Sat, 22 Jan 2022 13:22:46 UTC
-  
-cryptsetup-libs-2.4.2-1.ph4.x86_64.rpm | size : 492K , sha256 : da8085ba64a61b3dbb09f52554be512930bdf7ef1f98525e65f6ef8f10a2519e , build time : Sat, 22 Jan 2022 13:22:46 UTC
-  
-cryptsetup-reencrypt-2.4.2-1.ph4.x86_64.rpm | size : 60K , sha256 : 04501ffba762f9cfb7765f96bf2669f7145002953fa21a01ea7092b5b8208211 , build time : Sat, 22 Jan 2022 13:22:46 UTC
-  
-cryptsetup-ssh-token-2.4.2-1.ph4.x86_64.rpm | size : 44K , sha256 : ded6603f5f80ae2fe082c2786ef433f930eba6788fe232e6cee0c5ebdc17f623 , build time : Sat, 22 Jan 2022 13:22:46 UTC
-  
-linux-esx-5.10.83-8.ph4.x86_64.rpm | size : 12M , sha256 : f18b3af8254f82c9e6194fec796fda57afdcbe12357b9a5d506cdbae24854d5e , build time : Sat, 22 Jan 2022 14:56:48 UTC
-  
-linux-esx-devel-5.10.83-8.ph4.x86_64.rpm | size : 11M , sha256 : 7953d9139e322ad70ef551e5a910d2b91deb100bc7ee253d895bdd02e031f281 , build time : Sat, 22 Jan 2022 13:03:54 UTC
-  
-linux-esx-docs-5.10.83-8.ph4.x86_64.rpm | size : 7.8M , sha256 : b80b2bfc3d33178c2c9610301f660686729b0653f3d8c535ba0255f38fa99760 , build time : Sat, 22 Jan 2022 13:03:54 UTC
-  
-wireshark-3.6.1-1.ph4.x86_64.rpm | size : 25M , sha256 : 4bfecbdb5b1e95cbae4c0c405ceb260455b2ffc38c4a0aed12fc1dcd9755ac7b , build time : Sat, 22 Jan 2022 13:23:32 UTC
-  
-wireshark-devel-3.6.1-1.ph4.x86_64.rpm | size : 904K , sha256 : 5423d0dbe761a83dd012b888958ce9c0e4fab5b75c2d6dd0d3d2ea4ec862008c , build time : Sat, 22 Jan 2022 13:23:32 UTC
   
 linux-rt-5.10.83-7.ph4.x86_64.rpm | size : 28M , sha256 : 60e812a6f8058b4b79442f572dbfeb485e3a97d8146f8b8e13dc16f2baca0f4b , build time : Sat, 22 Jan 2022 14:58:11 UTC
   

@@ -18,30 +18,30 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['gawk', 'linux', 'wireshark', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['wireshark', 'linux', 'linux-rt', 'linux-aws', 'gawk', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
+  
+linux-rt - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
+  
+linux-aws - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
+  
 gawk - ['[CVE-2023-4156](https://nvd.nist.gov/vuln/detail/CVE-2023-4156)']
   
-linux - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
-  
-linux-aws - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
-  
-linux-rt - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
-  
-linux-secure - ['[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
+linux-secure - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)']
 
 ### Moderate
   
-linux - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
-  
 wireshark - ['[CVE-2023-5371](https://nvd.nist.gov/vuln/detail/CVE-2023-5371)']
   
-linux-aws - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
+linux - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
   
 linux-rt - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
+  
+linux-aws - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
   
 linux-secure - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
 
@@ -49,10 +49,12 @@ linux-secure - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-3919
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-gawk-5.1.1-1.ph4.x86_64.rpm | size : 728K , sha256 : 376e55032a2b82ad087f3551f3a330384b8bbdd246d41a2674c7bf2707fc54f8 , build time : Wed, 11 Oct 2023 17:33:31 UTC
+wireshark-4.0.10-1.ph4.x86_64.rpm | size : 26M , sha256 : 06d3fd0718ba95f2412e474f25bcba4c5abe6ea02b361afc2c66ef4264236f72 , build time : Wed, 11 Oct 2023 17:34:42 UTC
+  
+wireshark-devel-4.0.10-1.ph4.x86_64.rpm | size : 920K , sha256 : 7a3b19b44bf8c657c97ce7a0bd4dd4903565a8eba06f755ad0c9bc77274de903 , build time : Wed, 11 Oct 2023 17:34:42 UTC
   
 linux-5.10.197-1.ph4.x86_64.rpm | size : 32M , sha256 : 1181fcb90b335c74d4c3d45cf809c6aed5a28295a8e74c19861318c5718715c9 , build time : Wed, 11 Oct 2023 19:17:44 UTC
   
@@ -102,9 +104,11 @@ linux-secure-docs-5.10.197-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c3f543c1719
   
 linux-tools-5.10.197-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 481132576dc368b8b6b75afac0ead7b93aa0e73f115a54371c8d123445a426c2 , build time : Wed, 11 Oct 2023 17:34:43 UTC
   
-wireshark-4.0.10-1.ph4.x86_64.rpm | size : 26M , sha256 : 06d3fd0718ba95f2412e474f25bcba4c5abe6ea02b361afc2c66ef4264236f72 , build time : Wed, 11 Oct 2023 17:34:42 UTC
+linux-rt-5.10.197-1.ph4.x86_64.rpm | size : 31M , sha256 : 8387e902887c1abaae4ba76f9925ef7336c32224a3f2ee22e53e78f5f0d2136a , build time : Wed, 11 Oct 2023 19:20:14 UTC
   
-wireshark-devel-4.0.10-1.ph4.x86_64.rpm | size : 920K , sha256 : 7a3b19b44bf8c657c97ce7a0bd4dd4903565a8eba06f755ad0c9bc77274de903 , build time : Wed, 11 Oct 2023 17:34:42 UTC
+linux-rt-devel-5.10.197-1.ph4.x86_64.rpm | size : 12M , sha256 : 5f34375eff6eb4d8bd18ddaeaf360e0d8fa0c7b814119677e6ee39d9a428f02d , build time : Wed, 11 Oct 2023 17:34:46 UTC
+  
+linux-rt-docs-5.10.197-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1fc3960b6097353640f89bc9b1e68db5683d99f0982717edf5ba15930bbe706e , build time : Wed, 11 Oct 2023 17:34:46 UTC
   
 linux-aws-5.10.197-1.ph4.x86_64.rpm | size : 25M , sha256 : 5001ab49bfaa9d33de38a39eb0b4e4e614c1c19bfca8d60afe21a3aba09bee0a , build time : Wed, 11 Oct 2023 17:34:43 UTC
   
@@ -118,11 +122,7 @@ linux-aws-oprofile-5.10.197-1.ph4.x86_64.rpm | size : 48K , sha256 : f9e3916dbb1
   
 linux-aws-sound-5.10.197-1.ph4.x86_64.rpm | size : 272K , sha256 : f4a9d29e74d46bfe830db52c2aa5b57953e33c3ce51012e94869277866c60737 , build time : Wed, 11 Oct 2023 17:34:43 UTC
   
-linux-rt-5.10.197-1.ph4.x86_64.rpm | size : 31M , sha256 : 8387e902887c1abaae4ba76f9925ef7336c32224a3f2ee22e53e78f5f0d2136a , build time : Wed, 11 Oct 2023 19:20:14 UTC
-  
-linux-rt-devel-5.10.197-1.ph4.x86_64.rpm | size : 12M , sha256 : 5f34375eff6eb4d8bd18ddaeaf360e0d8fa0c7b814119677e6ee39d9a428f02d , build time : Wed, 11 Oct 2023 17:34:46 UTC
-  
-linux-rt-docs-5.10.197-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1fc3960b6097353640f89bc9b1e68db5683d99f0982717edf5ba15930bbe706e , build time : Wed, 11 Oct 2023 17:34:46 UTC
+gawk-5.1.1-1.ph4.x86_64.rpm | size : 728K , sha256 : 376e55032a2b82ad087f3551f3a330384b8bbdd246d41a2674c7bf2707fc54f8 , build time : Wed, 11 Oct 2023 17:33:31 UTC
   
 linux-secure-5.10.197-1.ph4.x86_64.rpm | size : 26M , sha256 : 57c648ab43d4c4157053b567869b5582c904cfd4517531575fc6d8516e99261f , build time : Wed, 11 Oct 2023 19:19:48 UTC
   
