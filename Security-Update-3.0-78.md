@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python3', 'python2', 'yarn', 'bubblewrap', 'ansible', 'libvirt', 'libtiff', 'haproxy'] packages of Photon OS have been released.
+Updates of ['python3', 'python2', 'yarn', 'ansible', 'haproxy', 'libvirt', 'libtiff', 'bubblewrap'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-bubblewrap - ['[CVE-2020-5291](https://nvd.nist.gov/vuln/detail/CVE-2020-5291)']
-  
 ansible - ['[CVE-2020-10684](https://nvd.nist.gov/vuln/detail/CVE-2020-10684)']
   
 haproxy - ['[CVE-2020-11100](https://nvd.nist.gov/vuln/detail/CVE-2020-11100)']
+  
+bubblewrap - ['[CVE-2020-5291](https://nvd.nist.gov/vuln/detail/CVE-2020-5291)']
 
 ### Moderate
   
@@ -37,7 +37,7 @@ python2 - ['[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)']
   
 yarn - ['[CVE-2019-15608](https://nvd.nist.gov/vuln/detail/CVE-2019-15608)']
   
-ansible - ['[CVE-2020-1740](https://nvd.nist.gov/vuln/detail/CVE-2020-1740)', '[CVE-2019-14856](https://nvd.nist.gov/vuln/detail/CVE-2019-14856)', '[CVE-2019-10206](https://nvd.nist.gov/vuln/detail/CVE-2019-10206)', '[CVE-2020-1735](https://nvd.nist.gov/vuln/detail/CVE-2020-1735)', '[CVE-2019-10217](https://nvd.nist.gov/vuln/detail/CVE-2019-10217)']
+ansible - ['[CVE-2019-14856](https://nvd.nist.gov/vuln/detail/CVE-2019-14856)', '[CVE-2019-10206](https://nvd.nist.gov/vuln/detail/CVE-2019-10206)', '[CVE-2020-1735](https://nvd.nist.gov/vuln/detail/CVE-2020-1735)', '[CVE-2019-10217](https://nvd.nist.gov/vuln/detail/CVE-2019-10217)', '[CVE-2020-1740](https://nvd.nist.gov/vuln/detail/CVE-2020-1740)']
   
 libvirt - ['[CVE-2019-20485](https://nvd.nist.gov/vuln/detail/CVE-2019-20485)']
   
@@ -45,7 +45,7 @@ libtiff - ['[CVE-2019-14973](https://nvd.nist.gov/vuln/detail/CVE-2019-14973)']
 
 ### Low
   
-ansible - ['[CVE-2020-1739](https://nvd.nist.gov/vuln/detail/CVE-2020-1739)', '[CVE-2020-1738](https://nvd.nist.gov/vuln/detail/CVE-2020-1738)']
+ansible - ['[CVE-2020-1738](https://nvd.nist.gov/vuln/detail/CVE-2020-1738)', '[CVE-2020-1739](https://nvd.nist.gov/vuln/detail/CVE-2020-1739)']
 
 ## Solution
   
@@ -89,11 +89,13 @@ python2-tools-2.7.17-4.ph3.x86_64.rpm | size : 12K , sha256 : 0e4b963997109cf795
   
 yarn-1.10.1-8.ph3.noarch.rpm | size : 4.5M , sha256 : 749c2911b687623fa8b41fbff766cc1193f59107d515af8e6a740e7cadb5ec7a , build time : Wed, 08 Apr 2020 02:22:05 UTC
   
-bubblewrap-0.3.0-3.ph3.x86_64.rpm | size : 32K , sha256 : 3ac70f5aca23885b8eac8c5e73c28830daeb94cd637c77aa890705ff5457f009 , build time : Wed, 08 Apr 2020 02:18:57 UTC
-  
-bubblewrap-debuginfo-0.3.0-3.ph3.x86_64.rpm | size : 88K , sha256 : be6a31c92d869b8be583cd0fd64ba581ba3e914bb0dc76bdebf7647d2fda9246 , build time : Wed, 08 Apr 2020 02:18:57 UTC
-  
 ansible-2.8.10-1.ph3.noarch.rpm | size : 21M , sha256 : 526b1ed22c815e1fecc442d6e77707dde38cbb049ead8ee8cc2ca8953a6fc4ae , build time : Wed, 08 Apr 2020 02:28:37 UTC
+  
+haproxy-2.0.10-2.ph3.x86_64.rpm | size : 852K , sha256 : 04eea80d15b713745e8d0a5354c90ba92fc6b40d64ea12e752e07f4430a406a9 , build time : Wed, 08 Apr 2020 02:23:40 UTC
+  
+haproxy-debuginfo-2.0.10-2.ph3.x86_64.rpm | size : 5.9M , sha256 : b2c93beafa4e966a744a2c07616e6696b37418519c9247b46f87b23083234908 , build time : Wed, 08 Apr 2020 02:23:40 UTC
+  
+haproxy-doc-2.0.10-2.ph3.x86_64.rpm | size : 400K , sha256 : 23e395607f2cfb5c2df96843b70aa690607f4155533a85eebb986e73ac48f19d , build time : Wed, 08 Apr 2020 02:23:40 UTC
   
 libvirt-4.7.0-5.ph3.x86_64.rpm | size : 4.8M , sha256 : e5f4b318eb0ee4f3a84faffc6ee0adc5525d29268877fb745b3c3de104739e4d , build time : Wed, 08 Apr 2020 02:27:10 UTC
   
@@ -109,8 +111,6 @@ libtiff-debuginfo-4.1.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 880e2d59947977
   
 libtiff-devel-4.1.0-1.ph3.x86_64.rpm | size : 576K , sha256 : f5557d362816e3faa7c17bcbe973400e5d1f01a1c1df249da91bbb145a0aea13 , build time : Wed, 08 Apr 2020 02:19:35 UTC
   
-haproxy-2.0.10-2.ph3.x86_64.rpm | size : 852K , sha256 : 04eea80d15b713745e8d0a5354c90ba92fc6b40d64ea12e752e07f4430a406a9 , build time : Wed, 08 Apr 2020 02:23:40 UTC
+bubblewrap-0.3.0-3.ph3.x86_64.rpm | size : 32K , sha256 : 3ac70f5aca23885b8eac8c5e73c28830daeb94cd637c77aa890705ff5457f009 , build time : Wed, 08 Apr 2020 02:18:57 UTC
   
-haproxy-debuginfo-2.0.10-2.ph3.x86_64.rpm | size : 5.9M , sha256 : b2c93beafa4e966a744a2c07616e6696b37418519c9247b46f87b23083234908 , build time : Wed, 08 Apr 2020 02:23:40 UTC
-  
-haproxy-doc-2.0.10-2.ph3.x86_64.rpm | size : 400K , sha256 : 23e395607f2cfb5c2df96843b70aa690607f4155533a85eebb986e73ac48f19d , build time : Wed, 08 Apr 2020 02:23:40 UTC
+bubblewrap-debuginfo-0.3.0-3.ph3.x86_64.rpm | size : 88K , sha256 : be6a31c92d869b8be583cd0fd64ba581ba3e914bb0dc76bdebf7647d2fda9246 , build time : Wed, 08 Apr 2020 02:18:57 UTC
