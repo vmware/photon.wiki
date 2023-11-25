@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0106
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-10-01
   
@@ -24,6 +24,10 @@ Updates of ['cups'] packages of Photon OS have been released.
 ### Important
   
 cups - ['[CVE-2023-4504](https://nvd.nist.gov/vuln/detail/CVE-2023-4504)']
+
+### Moderate
+  
+cups - ['[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
 
 ## Solution
   
