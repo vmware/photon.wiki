@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0682
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Moderate']
   
 Issue date      : 2023-11-05
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['traceroute'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Moderate
   
 traceroute - ['[CVE-2023-46316](https://nvd.nist.gov/vuln/detail/CVE-2023-46316)']
 

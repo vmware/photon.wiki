@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0506
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-11-05
   
@@ -21,15 +21,13 @@ Affected Release: 4.0
 Updates of ['traceroute', 'gdk-pixbuf'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-traceroute - ['[CVE-2023-46316](https://nvd.nist.gov/vuln/detail/CVE-2023-46316)']
-
 ### Important
   
 gdk-pixbuf - ['[CVE-2021-44648](https://nvd.nist.gov/vuln/detail/CVE-2021-44648)']
 
 ### Moderate
+  
+traceroute - ['[CVE-2023-46316](https://nvd.nist.gov/vuln/detail/CVE-2023-46316)']
   
 gdk-pixbuf - ['[CVE-2020-29385](https://nvd.nist.gov/vuln/detail/CVE-2020-29385)']
 
