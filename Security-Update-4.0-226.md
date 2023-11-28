@@ -35,15 +35,15 @@ linux-esx - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)']
 
 ### Moderate
   
-linux - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+linux - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
   
-linux-aws - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+linux-aws - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
   
-linux-secure - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+linux-secure - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
   
-linux-rt - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+linux-rt - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
   
-linux-esx - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+linux-esx - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
 
 ## Solution
   

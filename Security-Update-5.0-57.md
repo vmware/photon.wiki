@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['unzip', 'openssl', 'libvirt', 'openssh'] packages of Photon OS have been released.
+Updates of ['openssh', 'openssl', 'libvirt', 'unzip'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -41,7 +41,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-unzip-6.0-16.ph5.x86_64.rpm | size : 104K , sha256 : f633cc146cf7dd4d01fbe37e529e0a05f33bcbcd49f6e2c54e08b1d8c94f08e7 , build time : Wed, 26 Jul 2023 00:02:19 UTC
+openssh-9.3p2-1.ph5.x86_64.rpm | size : 12K , sha256 : 1c04ee7c53e8180de53e87abbf4a3184abdae13c2b15f551737ce9bd18382d83 , build time : Wed, 26 Jul 2023 00:02:28 UTC
+  
+openssh-clients-9.3p2-1.ph5.x86_64.rpm | size : 928K , sha256 : 3c6f6111f195a76c37a40486f60bc88b039c57af3c367bf17b18ce01a12b2f72 , build time : Wed, 26 Jul 2023 00:02:28 UTC
+  
+openssh-server-9.3p2-1.ph5.x86_64.rpm | size : 496K , sha256 : 1bd3c2944a5869d0041ec61b11571d96d4052bc5cb486fb3bdacf7de63a16658 , build time : Wed, 26 Jul 2023 00:02:28 UTC
   
 openssl-3.0.9-3.ph5.x86_64.rpm | size : 344K , sha256 : f7eb6e48c5303ef5cc213fa2c2673efab9912a0bbc322511f2395f3f180faa32 , build time : Tue, 25 Jul 2023 23:58:48 UTC
   
@@ -61,8 +65,4 @@ libvirt-devel-9.3.0-2.ph5.x86_64.rpm | size : 76K , sha256 : 5e26944ba5d0505ffa0
   
 libvirt-docs-9.3.0-2.ph5.x86_64.rpm | size : 3.3M , sha256 : 6bad80fcd4fe70876045143b5098cc64b39b7ff6f636f932941b4802996babf5 , build time : Wed, 26 Jul 2023 00:02:32 UTC
   
-openssh-9.3p2-1.ph5.x86_64.rpm | size : 12K , sha256 : 1c04ee7c53e8180de53e87abbf4a3184abdae13c2b15f551737ce9bd18382d83 , build time : Wed, 26 Jul 2023 00:02:28 UTC
-  
-openssh-clients-9.3p2-1.ph5.x86_64.rpm | size : 928K , sha256 : 3c6f6111f195a76c37a40486f60bc88b039c57af3c367bf17b18ce01a12b2f72 , build time : Wed, 26 Jul 2023 00:02:28 UTC
-  
-openssh-server-9.3p2-1.ph5.x86_64.rpm | size : 496K , sha256 : 1bd3c2944a5869d0041ec61b11571d96d4052bc5cb486fb3bdacf7de63a16658 , build time : Wed, 26 Jul 2023 00:02:28 UTC
+unzip-6.0-16.ph5.x86_64.rpm | size : 104K , sha256 : f633cc146cf7dd4d01fbe37e529e0a05f33bcbcd49f6e2c54e08b1d8c94f08e7 , build time : Wed, 26 Jul 2023 00:02:19 UTC
