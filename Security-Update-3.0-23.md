@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['postgresql', 'sysdig', 'wpa_supplicant', 'bzip2', 'go', 'falco'] packages of Photon OS have been released.
+Updates of ['bzip2', 'wpa_supplicant', 'postgresql', 'sysdig', 'go', 'falco'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,9 +33,9 @@ go - ['[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)', '[CVE
 
 ### Moderate
   
-sysdig - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
+wpa_supplicant - ['[CVE-2019-11555](https://nvd.nist.gov/vuln/detail/CVE-2019-11555)', '[CVE-2019-9494](https://nvd.nist.gov/vuln/detail/CVE-2019-9494)']
   
-wpa_supplicant - ['[CVE-2019-9494](https://nvd.nist.gov/vuln/detail/CVE-2019-9494)', '[CVE-2019-11555](https://nvd.nist.gov/vuln/detail/CVE-2019-11555)']
+sysdig - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
   
 go - ['[CVE-2019-9741](https://nvd.nist.gov/vuln/detail/CVE-2019-9741)']
   
@@ -46,6 +46,18 @@ falco - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+bzip2-1.0.6-10.ph3.x86_64.rpm | size : 72K , sha256 : ce465f0ad51f7d467402034344e569cf10d12c64a69cffc9c0cc8d7c5d4e23b5 , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+bzip2-debuginfo-1.0.6-10.ph3.x86_64.rpm | size : 188K , sha256 : c12dbcb7ad4ad97dc3b28adec1409268c6c04d8bbfe0a3a2f29eb8a3dd945afc , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+bzip2-devel-1.0.6-10.ph3.x86_64.rpm | size : 432K , sha256 : 5c53016cbc5b6272e9636152e65e4755e7bb1e1231c378ce3343d7742879193b , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+bzip2-libs-1.0.6-10.ph3.x86_64.rpm | size : 40K , sha256 : ef0dd37d6fd9b82d2d8f41ee967b70b57ca54aa6367e9d24d6c1899973f1a260 , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
+  
+wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
   
 postgresql-10.9-1.ph3.x86_64.rpm | size : 5.2M , sha256 : 77fcd34040b885070ebaf414ab9b0f7a6c77e112336efb2e0b67e565f9344bff , build time : Wed, 03 Jul 2019 03:44:28 UTC
   
@@ -58,18 +70,6 @@ postgresql-libs-10.9-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 46c85147899218610
 sysdig-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 4.0M , sha256 : 5981057ed8603fb1630e99ccfef1d9e792db484bcff2a0818a76d2a52cad99bf , build time : Wed, 03 Jul 2019 04:20:07 UTC
   
 sysdig-debuginfo-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 38M , sha256 : 90199f5c49a8453daaa68c3acf0f604f70bf7917035931afd435f7ef522d0dd7 , build time : Wed, 03 Jul 2019 04:20:07 UTC
-  
-wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
-  
-wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
-  
-bzip2-1.0.6-10.ph3.x86_64.rpm | size : 72K , sha256 : ce465f0ad51f7d467402034344e569cf10d12c64a69cffc9c0cc8d7c5d4e23b5 , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
-bzip2-debuginfo-1.0.6-10.ph3.x86_64.rpm | size : 188K , sha256 : c12dbcb7ad4ad97dc3b28adec1409268c6c04d8bbfe0a3a2f29eb8a3dd945afc , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
-bzip2-devel-1.0.6-10.ph3.x86_64.rpm | size : 432K , sha256 : 5c53016cbc5b6272e9636152e65e4755e7bb1e1231c378ce3343d7742879193b , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
-bzip2-libs-1.0.6-10.ph3.x86_64.rpm | size : 40K , sha256 : ef0dd37d6fd9b82d2d8f41ee967b70b57ca54aa6367e9d24d6c1899973f1a260 , build time : Wed, 03 Jul 2019 03:39:50 UTC
   
 go-1.10.7-2.ph3.x86_64.rpm | size : 93M , sha256 : 2f9d75bbb3d53ad57afa9c5482be3d90954b3c5592d7cf870046fc69561d9b04 , build time : Wed, 03 Jul 2019 03:47:57 UTC
   
