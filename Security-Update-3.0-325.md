@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
-  
 linux-aws - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
   
 linux-secure - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
+  
+linux-esx - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
   
 linux - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-3760](https://nvd.nist.gov/vuln/detail/CVE-2021-3760)']
   
@@ -35,13 +35,13 @@ linux-rt - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)']
-  
 linux-aws - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)']
   
 linux-secure - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)']
   
-linux - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)', '[CVE-2021-4203](https://nvd.nist.gov/vuln/detail/CVE-2021-4203)', '[CVE-2021-3764](https://nvd.nist.gov/vuln/detail/CVE-2021-3764)', '[CVE-2021-43389](https://nvd.nist.gov/vuln/detail/CVE-2021-43389)', '[CVE-2022-0322](https://nvd.nist.gov/vuln/detail/CVE-2022-0322)', '[CVE-2021-3744](https://nvd.nist.gov/vuln/detail/CVE-2021-3744)', '[CVE-2021-20321](https://nvd.nist.gov/vuln/detail/CVE-2021-20321)']
+linux-esx - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)']
+  
+linux - ['[CVE-2021-3744](https://nvd.nist.gov/vuln/detail/CVE-2021-3744)', '[CVE-2021-20321](https://nvd.nist.gov/vuln/detail/CVE-2021-20321)', '[CVE-2022-0322](https://nvd.nist.gov/vuln/detail/CVE-2022-0322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)', '[CVE-2021-43389](https://nvd.nist.gov/vuln/detail/CVE-2021-43389)', '[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-3764](https://nvd.nist.gov/vuln/detail/CVE-2021-3764)', '[CVE-2021-4203](https://nvd.nist.gov/vuln/detail/CVE-2021-4203)']
   
 linux-rt - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)', '[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)']
 
@@ -49,16 +49,8 @@ linux-rt - ['[CVE-2020-36322](https://nvd.nist.gov/vuln/detail/CVE-2020-36322)',
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-4.19.214-2.ph3.x86_64.rpm | size : 11M , sha256 : 98f41d1a4209a6ccb4466c3ea578cc42bb7f67b1291d99bc09ee0793368ca1c3 , build time : Wed, 03 Nov 2021 03:58:02 UTC
-  
-linux-esx-devel-4.19.214-2.ph3.x86_64.rpm | size : 12M , sha256 : 5f88fefc1d1fb681c131367eeb13204ef564da16801475f1e8b00de7535a7897 , build time : Wed, 03 Nov 2021 02:55:05 UTC
-  
-linux-esx-docs-4.19.214-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 99adcee66e98ec19d7dab85b208c563114097f2ff15d81a077d06fff50e813c1 , build time : Wed, 03 Nov 2021 02:55:05 UTC
-  
-linux-esx-hmacgen-4.19.214-2.ph3.x86_64.rpm | size : 44K , sha256 : 2057228505450805775ae2cf64d78b00de5a866f8ca9b0efca794ba619bac183 , build time : Wed, 03 Nov 2021 02:55:05 UTC
   
 linux-aws-4.19.214-2.ph3.x86_64.rpm | size : 17M , sha256 : 5a8ab68498f14008b0c07106e410735a6d2f275a699cf3c82eaac8375611e0d6 , build time : Wed, 03 Nov 2021 02:57:33 UTC
   
@@ -83,6 +75,14 @@ linux-secure-docs-4.19.214-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 5e3b85de676
 linux-secure-hmacgen-4.19.214-2.ph3.x86_64.rpm | size : 32K , sha256 : 63241cd8639b98e97dc0e6bf3a3f8333abf1f8b7224773e1df97d64d52c39ac9 , build time : Wed, 03 Nov 2021 02:56:13 UTC
   
 linux-secure-lkcm-4.19.214-2.ph3.x86_64.rpm | size : 32K , sha256 : 2641075efd385d95f1c3cf21a87d7a4090dbda9681786303c22faa603f4cf7a0 , build time : Wed, 03 Nov 2021 02:56:13 UTC
+  
+linux-esx-4.19.214-2.ph3.x86_64.rpm | size : 11M , sha256 : 98f41d1a4209a6ccb4466c3ea578cc42bb7f67b1291d99bc09ee0793368ca1c3 , build time : Wed, 03 Nov 2021 03:58:02 UTC
+  
+linux-esx-devel-4.19.214-2.ph3.x86_64.rpm | size : 12M , sha256 : 5f88fefc1d1fb681c131367eeb13204ef564da16801475f1e8b00de7535a7897 , build time : Wed, 03 Nov 2021 02:55:05 UTC
+  
+linux-esx-docs-4.19.214-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 99adcee66e98ec19d7dab85b208c563114097f2ff15d81a077d06fff50e813c1 , build time : Wed, 03 Nov 2021 02:55:05 UTC
+  
+linux-esx-hmacgen-4.19.214-2.ph3.x86_64.rpm | size : 44K , sha256 : 2057228505450805775ae2cf64d78b00de5a866f8ca9b0efca794ba619bac183 , build time : Wed, 03 Nov 2021 02:55:05 UTC
   
 linux-4.19.214-3.ph3.x86_64.rpm | size : 23M , sha256 : a16621c18f31a259808d9d20b3d9c03006065c43ad00fdba88c63f34c47cef91 , build time : Wed, 03 Nov 2021 03:58:07 UTC
   

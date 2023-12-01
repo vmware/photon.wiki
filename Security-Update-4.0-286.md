@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'libtiff', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'linux', 'linux-rt', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ linux-aws - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
   
 linux-secure - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
   
-libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
-  
 linux - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
   
 linux-rt - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
+  
+libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
 
 ## Solution
   
@@ -57,10 +57,6 @@ linux-secure-5.10.152-3.ph4.x86_64.rpm | size : 26M , sha256 : ed9340c8d32c61cc3
 linux-secure-devel-5.10.152-3.ph4.x86_64.rpm | size : 12M , sha256 : 1ce49105636ef66fe10fa578b01a949265e6c3d9b930b33d9474f72b59aa9d5c , build time : Mon, 21 Nov 2022 02:54:12 UTC
   
 linux-secure-docs-5.10.152-3.ph4.x86_64.rpm | size : 7.8M , sha256 : a23c54defd47dd859e7f1880d2b63abfbc2fbcffbe53d8edbd2a989f95530619 , build time : Mon, 21 Nov 2022 02:54:12 UTC
-  
-libtiff-4.4.0-7.ph4.x86_64.rpm | size : 420K , sha256 : a74931031428b88588dac4aba7376af7d72b22544a3e14054f116d9a08e97757 , build time : Mon, 21 Nov 2022 02:54:03 UTC
-  
-libtiff-devel-4.4.0-7.ph4.x86_64.rpm | size : 516K , sha256 : 8313321e24dd1c6d2dbd2ada421d0cf5268099402ea76c7fb6cfb5e5585eae64 , build time : Mon, 21 Nov 2022 02:54:03 UTC
   
 linux-5.10.152-3.ph4.x86_64.rpm | size : 31M , sha256 : 96ae719ad8cd1b0eeaaa9005d4b40b9e24b0c041bd455cd9fc5abdca2b51a99c , build time : Mon, 21 Nov 2022 04:19:01 UTC
   
@@ -115,3 +111,7 @@ linux-rt-5.10.152-3.ph4.x86_64.rpm | size : 30M , sha256 : 96056d50040a74ec2c861
 linux-rt-devel-5.10.152-3.ph4.x86_64.rpm | size : 12M , sha256 : 17546db4e8b398dbc78617aa8c3c7ee9ac1bdc64b870d3b5d874fd55982da9b4 , build time : Mon, 21 Nov 2022 02:54:22 UTC
   
 linux-rt-docs-5.10.152-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 784a3968d8e03aa5e68fa9081ec743bb5c9d6e1787669e0c51b4d8f1ca1c2c52 , build time : Mon, 21 Nov 2022 02:54:22 UTC
+  
+libtiff-4.4.0-7.ph4.x86_64.rpm | size : 420K , sha256 : a74931031428b88588dac4aba7376af7d72b22544a3e14054f116d9a08e97757 , build time : Mon, 21 Nov 2022 02:54:03 UTC
+  
+libtiff-devel-4.4.0-7.ph4.x86_64.rpm | size : 516K , sha256 : 8313321e24dd1c6d2dbd2ada421d0cf5268099402ea76c7fb6cfb5e5585eae64 , build time : Mon, 21 Nov 2022 02:54:03 UTC

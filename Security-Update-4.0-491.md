@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'linux', 'go', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'go', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -59,6 +59,10 @@ linux-secure-5.10.198-1.ph4.x86_64.rpm | size : 26M , sha256 : 2fe37b8fe38883b06
 linux-secure-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 5bad28de0d5319b6d69301bf1dd598cedea0918161e97e47435e7b89832610c4 , build time : Tue, 17 Oct 2023 02:51:59 UTC
   
 linux-secure-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c4689434ceb2212eca5e41415884addfda443f326352f2c3f5d58e760b5b1ca0 , build time : Tue, 17 Oct 2023 02:51:59 UTC
+  
+go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
+  
+go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC
   
 linux-5.10.198-1.ph4.x86_64.rpm | size : 32M , sha256 : e8c213fa9319d3abbcda12783325d1b58cac9960d50956ea95415d013c67241b , build time : Tue, 17 Oct 2023 04:47:06 UTC
   
@@ -107,10 +111,6 @@ linux-secure-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 5bad28de0d5
 linux-secure-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c4689434ceb2212eca5e41415884addfda443f326352f2c3f5d58e760b5b1ca0 , build time : Tue, 17 Oct 2023 02:51:59 UTC
   
 linux-tools-5.10.198-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 29f0cc482766f1a2f3fe8246e42965785c9394b8770a9c36d0c8f58e51e1001e , build time : Tue, 17 Oct 2023 02:53:40 UTC
-  
-go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
-  
-go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC
   
 linux-rt-5.10.198-1.ph4.x86_64.rpm | size : 31M , sha256 : e06581021654c48acfb7fbc7d0d5d997c87e74a22336a80fe3b96d3036ac20b3 , build time : Tue, 17 Oct 2023 04:47:35 UTC
   
