@@ -27,11 +27,11 @@ syslinux - ['[CVE-2017-12652](https://nvd.nist.gov/vuln/detail/CVE-2017-12652)']
 
 ### Important
   
-syslinux - ['[CVE-2016-3751](https://nvd.nist.gov/vuln/detail/CVE-2016-3751)', '[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)', '[CVE-2015-0973](https://nvd.nist.gov/vuln/detail/CVE-2015-0973)']
+syslinux - ['[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)', '[CVE-2016-3751](https://nvd.nist.gov/vuln/detail/CVE-2016-3751)', '[CVE-2015-0973](https://nvd.nist.gov/vuln/detail/CVE-2015-0973)']
 
 ### Moderate
   
-syslinux - ['[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)', '[CVE-2018-13785](https://nvd.nist.gov/vuln/detail/CVE-2018-13785)', '[CVE-2019-6129](https://nvd.nist.gov/vuln/detail/CVE-2019-6129)', '[CVE-2014-9495](https://nvd.nist.gov/vuln/detail/CVE-2014-9495)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)']
+syslinux - ['[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)', '[CVE-2018-13785](https://nvd.nist.gov/vuln/detail/CVE-2018-13785)', '[CVE-2019-6129](https://nvd.nist.gov/vuln/detail/CVE-2019-6129)', '[CVE-2014-9495](https://nvd.nist.gov/vuln/detail/CVE-2014-9495)', '[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)']
 
 ## Solution
   
