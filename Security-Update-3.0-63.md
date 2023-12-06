@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libjpeg-turbo', 'bindutils', 'libgd', 'unzip'] packages of Photon OS have been released.
+Updates of ['bindutils', 'libjpeg-turbo', 'libgd', 'unzip'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,7 +27,7 @@ bindutils - ['[CVE-2019-6477](https://nvd.nist.gov/vuln/detail/CVE-2019-6477)', 
   
 libgd - ['[CVE-2018-14553](https://nvd.nist.gov/vuln/detail/CVE-2018-14553)']
   
-unzip - ['[CVE-2014-8140](https://nvd.nist.gov/vuln/detail/CVE-2014-8140)', '[CVE-2014-8141](https://nvd.nist.gov/vuln/detail/CVE-2014-8141)', '[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)']
+unzip - ['[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)', '[CVE-2014-8141](https://nvd.nist.gov/vuln/detail/CVE-2014-8141)', '[CVE-2014-8140](https://nvd.nist.gov/vuln/detail/CVE-2014-8140)']
 
 ### Moderate
   
@@ -39,15 +39,15 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+bindutils-9.15.6-1.ph3.x86_64.rpm | size : 3.3M , sha256 : 1e2c2078d16448a49f2915ff71c7d42c517421244f5f0f329c7769f3f89a944a , build time : Fri, 28 Feb 2020 03:27:36 UTC
+  
+bindutils-debuginfo-9.15.6-1.ph3.x86_64.rpm | size : 9.3M , sha256 : 44b799fe4f59fc8adfa3a2f851315c25fadd5d5f265252e04d08e4109ad376ee , build time : Fri, 28 Feb 2020 03:27:36 UTC
+  
 libjpeg-turbo-2.0.0-4.ph3.x86_64.rpm | size : 608K , sha256 : 990759d2c6e2b7157fa3e0d553df143ca7fccb0f303eb6dd345685dfd06b1132 , build time : Fri, 28 Feb 2020 03:15:38 UTC
   
 libjpeg-turbo-debuginfo-2.0.0-4.ph3.x86_64.rpm | size : 1.5M , sha256 : fb76a419cdcefb6abdd7b0feb904cbb3c443b69d40b5fcb3879696946a5a0db7 , build time : Fri, 28 Feb 2020 03:15:38 UTC
   
 libjpeg-turbo-devel-2.0.0-4.ph3.x86_64.rpm | size : 44K , sha256 : 135fefbe35d24fe6088da327ce9cd0ab4d29dec27bff54dcbaeb6adf160dc504 , build time : Fri, 28 Feb 2020 03:15:38 UTC
-  
-bindutils-9.15.6-1.ph3.x86_64.rpm | size : 3.3M , sha256 : 1e2c2078d16448a49f2915ff71c7d42c517421244f5f0f329c7769f3f89a944a , build time : Fri, 28 Feb 2020 03:27:36 UTC
-  
-bindutils-debuginfo-9.15.6-1.ph3.x86_64.rpm | size : 9.3M , sha256 : 44b799fe4f59fc8adfa3a2f851315c25fadd5d5f265252e04d08e4109ad376ee , build time : Fri, 28 Feb 2020 03:27:36 UTC
   
 libgd-2.2.5-5.ph3.x86_64.rpm | size : 152K , sha256 : 62624d162ecb4bf4ee5845384669d19228c4c89228c0b6ff3067e655a038c05d , build time : Fri, 28 Feb 2020 03:20:21 UTC
   
