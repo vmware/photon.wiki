@@ -23,7 +23,7 @@ Updates of ['commons-httpclient', 'openssl'] packages of Photon OS have been rel
 
 ### Moderate
   
-commons-httpclient - ['[CVE-2014-3577](https://nvd.nist.gov/vuln/detail/CVE-2014-3577)', '[CVE-2015-5262](https://nvd.nist.gov/vuln/detail/CVE-2015-5262)', '[CVE-2012-5783](https://nvd.nist.gov/vuln/detail/CVE-2012-5783)']
+commons-httpclient - ['[CVE-2014-3577](https://nvd.nist.gov/vuln/detail/CVE-2014-3577)', '[CVE-2012-5783](https://nvd.nist.gov/vuln/detail/CVE-2012-5783)', '[CVE-2015-5262](https://nvd.nist.gov/vuln/detail/CVE-2015-5262)']
 
 ### Low
   
