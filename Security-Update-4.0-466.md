@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'apache-tomcat', 'libssh', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'apache-tomcat', 'libssh', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ linux-secure - ['[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)
   
 apache-tomcat - ['[CVE-2023-34981](https://nvd.nist.gov/vuln/detail/CVE-2023-34981)']
   
-linux - ['[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
-  
 linux-rt - ['[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
+  
+linux - ['[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
 
 ### Moderate
   
@@ -39,7 +39,7 @@ libssh - ['[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)', '[C
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-secure-5.10.190-2.ph4.x86_64.rpm | size : 26M , sha256 : 10d6cc051a40e3f406969cf6886d24e54c531dfe52b5f4da15e6a0c399676748 , build time : Wed, 06 Sep 2023 20:18:06 UTC
@@ -57,6 +57,12 @@ libssh-0.10.5-1.ph4.x86_64.rpm | size : 208K , sha256 : 0ba52b0b61a67e7e2e65efe7
 libssh-config-0.10.5-1.ph4.noarch.rpm | size : 8.0K , sha256 : 48909435c8db4b885aa1a7673d740f0c6b8928fe1b50b53d4085a3b7cd20111b , build time : Wed, 06 Sep 2023 19:04:43 UTC
   
 libssh-devel-0.10.5-1.ph4.x86_64.rpm | size : 40K , sha256 : 1730badf830e0132c6fa0d2658a9f43ef196c46af17e6b88d2596dac5a3414b9 , build time : Wed, 06 Sep 2023 19:04:43 UTC
+  
+linux-rt-5.10.190-2.ph4.x86_64.rpm | size : 31M , sha256 : 5ba3f941519c78d79e2ec80df3d6d55df0b183f9b3ceb6c5f7dc7b89c0221776 , build time : Wed, 06 Sep 2023 20:18:43 UTC
+  
+linux-rt-devel-5.10.190-2.ph4.x86_64.rpm | size : 12M , sha256 : 6adf939e4a5fb34aafec91e37109133958afff1ebf0a5d918b676ea328f6d95c , build time : Wed, 06 Sep 2023 19:04:54 UTC
+  
+linux-rt-docs-5.10.190-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 65f607794886026a69823bfaf21d4a3dece7f35f5a5bd95260ce1ce44c83add1 , build time : Wed, 06 Sep 2023 19:04:54 UTC
   
 linux-5.10.190-2.ph4.x86_64.rpm | size : 32M , sha256 : 9011b477d603f2093e79750d33942cd8411cbf7beaa089e703b0808aeb5c311e , build time : Wed, 06 Sep 2023 20:18:47 UTC
   
@@ -87,9 +93,3 @@ linux-secure-devel-5.10.190-2.ph4.x86_64.rpm | size : 12M , sha256 : a699f7dfa08
 linux-secure-docs-5.10.190-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 7914cc22b83512e03183b167bae8bc7aea8629c5e0b3eb53ad0671f9b1f91f0b , build time : Wed, 06 Sep 2023 19:04:43 UTC
   
 linux-tools-5.10.190-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 0a515d047f633fe215a465a8df7b9dfe4128df5a5fc9336a53ff65c4517a324d , build time : Wed, 06 Sep 2023 19:04:47 UTC
-  
-linux-rt-5.10.190-2.ph4.x86_64.rpm | size : 31M , sha256 : 5ba3f941519c78d79e2ec80df3d6d55df0b183f9b3ceb6c5f7dc7b89c0221776 , build time : Wed, 06 Sep 2023 20:18:43 UTC
-  
-linux-rt-devel-5.10.190-2.ph4.x86_64.rpm | size : 12M , sha256 : 6adf939e4a5fb34aafec91e37109133958afff1ebf0a5d918b676ea328f6d95c , build time : Wed, 06 Sep 2023 19:04:54 UTC
-  
-linux-rt-docs-5.10.190-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 65f607794886026a69823bfaf21d4a3dece7f35f5a5bd95260ce1ce44c83add1 , build time : Wed, 06 Sep 2023 19:04:54 UTC

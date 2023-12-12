@@ -25,7 +25,7 @@ Updates of ['wireshark', 'vim', 'linux'] packages of Photon OS have been release
   
 wireshark - ['[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)', '[CVE-2023-4512](https://nvd.nist.gov/vuln/detail/CVE-2023-4512)', '[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)']
   
-vim - ['[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)']
+vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)']
   
 linux - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
 
