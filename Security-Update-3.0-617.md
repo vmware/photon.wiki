@@ -39,7 +39,7 @@ perl - ['[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)']
   
 grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
   
-mysql - ['[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)']
+mysql - ['[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)']
 
 ### Low
   

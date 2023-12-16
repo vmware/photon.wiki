@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['redis', 'linux-rt', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-aws', 'redis', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
-  
 linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
+  
+redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
   
 linux - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
@@ -39,8 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-rt-5.10.118-19.ph4.x86_64.rpm | size : 29M , sha256 : 3cbd226787d858a1730bd767d22b0d669ddddf043ccdbf2a09c8c1a3298ffee1 , build time : Tue, 16 Aug 2022 18:48:04 UTC
   
@@ -59,6 +57,8 @@ linux-aws-drivers-gpu-5.10.118-10.ph4.x86_64.rpm | size : 2.2M , sha256 : af8691
 linux-aws-oprofile-5.10.118-10.ph4.x86_64.rpm | size : 44K , sha256 : 6acfca7e9ade8c38b23448346781b7fbedfca27c77347128c1b787fcad33c2fa , build time : Tue, 16 Aug 2022 17:00:01 UTC
   
 linux-aws-sound-5.10.118-10.ph4.x86_64.rpm | size : 256K , sha256 : a28024a73a7fa42b20d7c836ad1a4ee53b2d363d2af7f7e9b71307cb3659b964 , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-5.10.118-14.ph4.x86_64.rpm | size : 30M , sha256 : e640ae6d689e90b5a1efc65f91b56774863f49ae37edb38e09351ae850d1f2ea , build time : Tue, 16 Aug 2022 18:47:56 UTC
   
