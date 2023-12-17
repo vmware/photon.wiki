@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0694
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical']
   
 Issue date      : 2023-12-01
   
@@ -24,8 +24,6 @@ Updates of ['samba-client', 'strongswan'] packages of Photon OS have been releas
 ### Critical
   
 samba-client - ['[CVE-2023-3961](https://nvd.nist.gov/vuln/detail/CVE-2023-3961)']
-
-### Important
   
 strongswan - ['[CVE-2023-41913](https://nvd.nist.gov/vuln/detail/CVE-2023-41913)']
 
