@@ -23,11 +23,11 @@ Updates of ['linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been
 
 ### Important
   
-linux-secure - ['[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
+linux-secure - ['[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-rt - ['[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
+linux-rt - ['[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux - ['[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
+linux - ['[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
 
 ### Moderate
   
