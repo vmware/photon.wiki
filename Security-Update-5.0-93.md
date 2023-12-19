@@ -25,7 +25,7 @@ Updates of ['apache-tomcat', 'python3', 'redis', 'syslog-ng', 'openvswitch'] pac
   
 apache-tomcat - ['[CVE-2023-34981](https://nvd.nist.gov/vuln/detail/CVE-2023-34981)']
   
-python3 - ['[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)', '[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)', '[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)']
+python3 - ['[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)', '[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)', '[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)']
   
 syslog-ng - ['[CVE-2022-38725](https://nvd.nist.gov/vuln/detail/CVE-2022-38725)']
   

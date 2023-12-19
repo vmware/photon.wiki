@@ -18,28 +18,34 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python2', 'kubernetes', 'binutils'] packages of Photon OS have been released.
+Updates of ['binutils', 'python2', 'kubernetes'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+binutils - ['[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)', '[CVE-2018-12698](https://nvd.nist.gov/vuln/detail/CVE-2018-12698)', '[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)']
+  
 python2 - ['[CVE-2019-16056](https://nvd.nist.gov/vuln/detail/CVE-2019-16056)']
   
 kubernetes - ['[CVE-2019-11248](https://nvd.nist.gov/vuln/detail/CVE-2019-11248)', '[CVE-2019-11247](https://nvd.nist.gov/vuln/detail/CVE-2019-11247)', '[CVE-2019-11253](https://nvd.nist.gov/vuln/detail/CVE-2019-11253)']
-  
-binutils - ['[CVE-2018-12698](https://nvd.nist.gov/vuln/detail/CVE-2018-12698)', '[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)', '[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)']
 
 ### Moderate
   
-kubernetes - ['[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)', '[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)']
+binutils - ['[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)']
   
-binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)']
+kubernetes - ['[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)', '[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+binutils-2.32-1.ph3.x86_64.rpm | size : 8.4M , sha256 : 58db1aa29f7f74fb3d5233a24927f89c02977c0c1df894f8392448c0abca40e1 , build time : Fri, 27 Sep 2019 21:34:52 UTC
+  
+binutils-debuginfo-2.32-1.ph3.x86_64.rpm | size : 52M , sha256 : 07d5d503e2557a6254422c0fcccb13ccb3e0a9de718708ed0d097c9097c276c7 , build time : Fri, 27 Sep 2019 21:34:52 UTC
+  
+binutils-devel-2.32-1.ph3.x86_64.rpm | size : 932K , sha256 : 56224b77738a635695cdb214a256a6b10e7b03c3edf8cbed79438082076c0559 , build time : Fri, 27 Sep 2019 21:34:52 UTC
   
 python2-2.7.15-10.ph3.x86_64.rpm | size : 764K , sha256 : 87b19cfb33d96dfad2776cba629363fdcdf2d01ca2e7f8d5a52de5083a6428b8 , build time : Fri, 27 Sep 2019 21:37:33 UTC
   
@@ -62,9 +68,3 @@ kubernetes-kubeadm-1.12.10-1.ph3.x86_64.rpm | size : 11M , sha256 : 8d16e4724565
 kubernetes-kubectl-extras-1.12.10-1.ph3.x86_64.rpm | size : 50M , sha256 : 51a440f398afa05d419a0bcc1de7a0b86b3df76cb622a936fc2d6c6cd023170c , build time : Thu, 26 Sep 2019 06:16:12 UTC
   
 kubernetes-pause-1.12.10-1.ph3.x86_64.rpm | size : 284K , sha256 : c1f934e91ce742ef94f97764861ce01d50d326972a730a558bd9d41d1b362531 , build time : Thu, 26 Sep 2019 06:16:12 UTC
-  
-binutils-2.32-1.ph3.x86_64.rpm | size : 8.4M , sha256 : 58db1aa29f7f74fb3d5233a24927f89c02977c0c1df894f8392448c0abca40e1 , build time : Fri, 27 Sep 2019 21:34:52 UTC
-  
-binutils-debuginfo-2.32-1.ph3.x86_64.rpm | size : 52M , sha256 : 07d5d503e2557a6254422c0fcccb13ccb3e0a9de718708ed0d097c9097c276c7 , build time : Fri, 27 Sep 2019 21:34:52 UTC
-  
-binutils-devel-2.32-1.ph3.x86_64.rpm | size : 932K , sha256 : 56224b77738a635695cdb214a256a6b10e7b03c3edf8cbed79438082076c0559 , build time : Fri, 27 Sep 2019 21:34:52 UTC
