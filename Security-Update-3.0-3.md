@@ -18,24 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python3', 'libsolv', 'perl', 'openssh', 'nginx', 'kubernetes'] packages of Photon OS have been released.
+Updates of ['libsolv', 'perl', 'openssh', 'nginx', 'kubernetes', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-perl - ['[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)', '[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)']
+perl - ['[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)', '[CVE-2018-18311](https://nvd.nist.gov/vuln/detail/CVE-2018-18311)']
   
 kubernetes - ['[CVE-2018-1002105](https://nvd.nist.gov/vuln/detail/CVE-2018-1002105)']
 
 ### Important
   
-python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
+nginx - ['[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)', '[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)']
   
-nginx - ['[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)', '[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)']
+python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
 
 ### Moderate
   
-libsolv - ['[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)']
+libsolv - ['[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)']
   
 openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
 
@@ -44,26 +44,6 @@ openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-python3-3.7.0-4.ph3.x86_64.rpm | size : 1.1M , sha256 : bec73a583c99c382e3f1f38ec7ae127c822f028aebfffa9cc4fd543184b32665 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-curses-3.7.0-4.ph3.x86_64.rpm | size : 52K , sha256 : a1af9d7a9fde5ab048007e32a6d14f13aa7cc9277350f8a0a7c3811ec94043d7 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-debuginfo-3.7.0-4.ph3.x86_64.rpm | size : 8.7M , sha256 : 2a2276de6b8703d65d2d7cb250c0a126dddd00892a57d113e0bd179166bfcf84 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-devel-3.7.0-4.ph3.x86_64.rpm | size : 180K , sha256 : 931ef0fe63244543375845ba421cc159b014134fd6bf84afdaf9a320208d7c67 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-libs-3.7.0-4.ph3.x86_64.rpm | size : 7.5M , sha256 : fbdb5474f4967f556687ec2395e39c48b4e46218220a2ca2fecf737e3fdb4d37 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-pip-3.7.0-4.ph3.noarch.rpm | size : 1.2M , sha256 : 137ba0acace8311cfedac4a43b591b0c249974c923c14aac012c5bf967ad4eef , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-setuptools-3.7.0-4.ph3.noarch.rpm | size : 552K , sha256 : 3f0e09bd686ba4156fc4dc3a853747a5494765db5a0915b49eda050c7635dc27 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-test-3.7.0-4.ph3.x86_64.rpm | size : 3.6M , sha256 : 778a30bbd1dfeea3f1581adf9aaca036b846ab99e2ee79e668d2e29b736f8274 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-tools-3.7.0-4.ph3.x86_64.rpm | size : 172K , sha256 : 1e95c82645998db5af20e7fca2806c2c68c13de7fcb2fec01f7033b4c360ca33 , build time : Wed, 06 Mar 2019 14:48:14 UTC
-  
-python3-xml-3.7.0-4.ph3.x86_64.rpm | size : 96K , sha256 : ee3758d435c00d949fdff7297dfc78d507098e26d949ddc8bc42321d028ecc87 , build time : Wed, 06 Mar 2019 14:48:14 UTC
   
 libsolv-0.6.26-5.ph3.x86_64.rpm | size : 332K , sha256 : 27640791d124112f1e74290602cafe5a929c7c5b304f2a0eea3d425c7a56cd49 , build time : Wed, 06 Mar 2019 14:48:51 UTC
   
@@ -96,3 +76,23 @@ kubernetes-kubeadm-1.12.5-2.ph3.x86_64.rpm | size : 9.2M , sha256 : 5e03fc18bc67
 kubernetes-kubectl-extras-1.12.5-2.ph3.x86_64.rpm | size : 37M , sha256 : 266bcaba77fb9599edac80fab80d893dd96a7716ea7d57ca374146b6005e0b95 , build time : Wed, 06 Mar 2019 14:57:07 UTC
   
 kubernetes-pause-1.12.5-2.ph3.x86_64.rpm | size : 284K , sha256 : 3d4b6363149a68728d04a73cc8b24908872aa3fa5238609738940f04ec465f25 , build time : Wed, 06 Mar 2019 14:57:07 UTC
+  
+python3-3.7.0-4.ph3.x86_64.rpm | size : 1.1M , sha256 : bec73a583c99c382e3f1f38ec7ae127c822f028aebfffa9cc4fd543184b32665 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-curses-3.7.0-4.ph3.x86_64.rpm | size : 52K , sha256 : a1af9d7a9fde5ab048007e32a6d14f13aa7cc9277350f8a0a7c3811ec94043d7 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-debuginfo-3.7.0-4.ph3.x86_64.rpm | size : 8.7M , sha256 : 2a2276de6b8703d65d2d7cb250c0a126dddd00892a57d113e0bd179166bfcf84 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-devel-3.7.0-4.ph3.x86_64.rpm | size : 180K , sha256 : 931ef0fe63244543375845ba421cc159b014134fd6bf84afdaf9a320208d7c67 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-libs-3.7.0-4.ph3.x86_64.rpm | size : 7.5M , sha256 : fbdb5474f4967f556687ec2395e39c48b4e46218220a2ca2fecf737e3fdb4d37 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-pip-3.7.0-4.ph3.noarch.rpm | size : 1.2M , sha256 : 137ba0acace8311cfedac4a43b591b0c249974c923c14aac012c5bf967ad4eef , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-setuptools-3.7.0-4.ph3.noarch.rpm | size : 552K , sha256 : 3f0e09bd686ba4156fc4dc3a853747a5494765db5a0915b49eda050c7635dc27 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-test-3.7.0-4.ph3.x86_64.rpm | size : 3.6M , sha256 : 778a30bbd1dfeea3f1581adf9aaca036b846ab99e2ee79e668d2e29b736f8274 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-tools-3.7.0-4.ph3.x86_64.rpm | size : 172K , sha256 : 1e95c82645998db5af20e7fca2806c2c68c13de7fcb2fec01f7033b4c360ca33 , build time : Wed, 06 Mar 2019 14:48:14 UTC
+  
+python3-xml-3.7.0-4.ph3.x86_64.rpm | size : 96K , sha256 : ee3758d435c00d949fdff7297dfc78d507098e26d949ddc8bc42321d028ecc87 , build time : Wed, 06 Mar 2019 14:48:14 UTC

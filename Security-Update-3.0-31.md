@@ -31,7 +31,7 @@ kubernetes - ['[CVE-2019-11248](https://nvd.nist.gov/vuln/detail/CVE-2019-11248)
 
 ### Moderate
   
-binutils - ['[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)']
+binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)']
   
 kubernetes - ['[CVE-2019-11246](https://nvd.nist.gov/vuln/detail/CVE-2019-11246)', '[CVE-2019-11249](https://nvd.nist.gov/vuln/detail/CVE-2019-11249)']
 
