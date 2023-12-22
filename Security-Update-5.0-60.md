@@ -29,7 +29,7 @@ gdb - ['[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)']
   
 xinetd - ['[CVE-2013-4342](https://nvd.nist.gov/vuln/detail/CVE-2013-4342)']
   
-gdb - ['[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)']
+gdb - ['[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)']
 
 ### Moderate
   

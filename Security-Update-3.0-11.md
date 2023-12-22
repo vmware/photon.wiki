@@ -23,7 +23,7 @@ Updates of ['wpa_supplicant', 'apache-tomcat', 'gnutls'] packages of Photon OS h
 
 ### Important
   
-wpa_supplicant - ['[CVE-2019-9498](https://nvd.nist.gov/vuln/detail/CVE-2019-9498)', '[CVE-2019-9496](https://nvd.nist.gov/vuln/detail/CVE-2019-9496)', '[CVE-2019-9499](https://nvd.nist.gov/vuln/detail/CVE-2019-9499)', '[CVE-2019-9497](https://nvd.nist.gov/vuln/detail/CVE-2019-9497)']
+wpa_supplicant - ['[CVE-2019-9496](https://nvd.nist.gov/vuln/detail/CVE-2019-9496)', '[CVE-2019-9499](https://nvd.nist.gov/vuln/detail/CVE-2019-9499)', '[CVE-2019-9497](https://nvd.nist.gov/vuln/detail/CVE-2019-9497)', '[CVE-2019-9498](https://nvd.nist.gov/vuln/detail/CVE-2019-9498)']
   
 apache-tomcat - ['[CVE-2019-0199](https://nvd.nist.gov/vuln/detail/CVE-2019-0199)']
   
