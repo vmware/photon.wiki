@@ -18,47 +18,41 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
-  
-linux-secure - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
   
 linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
   
 linux-rt - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
   
 linux - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
+  
+linux-secure - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
 
 ### Important
-  
-linux-secure - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
   
 linux-rt - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
   
 linux - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+  
+linux-secure - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
 
 ### Moderate
-  
-linux-secure - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
 linux-rt - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
 linux - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
+  
+linux-secure - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-6.1.56-1.ph5.x86_64.rpm | size : 30M , sha256 : 1796cc3a4c6f02f46f41c7f09131d1e443546af7e1630f0efc31e21f6ec80a8c , build time : Tue, 10 Oct 2023 04:18:49 UTC
-  
-linux-secure-devel-6.1.56-1.ph5.x86_64.rpm | size : 12M , sha256 : db4c6c867a4a449da41923dca1fc75b872ab2482f68dbf44d308c1aa5674cdf5 , build time : Tue, 10 Oct 2023 02:41:12 UTC
-  
-linux-secure-docs-6.1.56-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 345c8cec395cd7eb7991b8baa41509f34834fd150ee2d52a3d4549a52a53bbbb , build time : Tue, 10 Oct 2023 02:41:12 UTC
   
 linux-esx-6.1.56-1.ph5.x86_64.rpm | size : 17M , sha256 : 786fd35a12f11d6d1438d6a6209c5784d203b77ffa81ef8fcd0097855be08e4d , build time : Tue, 10 Oct 2023 04:18:36 UTC
   
@@ -103,3 +97,9 @@ linux-secure-devel-6.1.56-1.ph5.x86_64.rpm | size : 12M , sha256 : db4c6c867a4a4
 linux-secure-docs-6.1.56-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 345c8cec395cd7eb7991b8baa41509f34834fd150ee2d52a3d4549a52a53bbbb , build time : Tue, 10 Oct 2023 02:41:12 UTC
   
 linux-tools-6.1.56-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 618c2c9a49a69328487fddc2e5a7bb36b4dfb3771f3ed12cc08197cf3bac4c87 , build time : Tue, 10 Oct 2023 02:41:32 UTC
+  
+linux-secure-6.1.56-1.ph5.x86_64.rpm | size : 30M , sha256 : 1796cc3a4c6f02f46f41c7f09131d1e443546af7e1630f0efc31e21f6ec80a8c , build time : Tue, 10 Oct 2023 04:18:49 UTC
+  
+linux-secure-devel-6.1.56-1.ph5.x86_64.rpm | size : 12M , sha256 : db4c6c867a4a449da41923dca1fc75b872ab2482f68dbf44d308c1aa5674cdf5 , build time : Tue, 10 Oct 2023 02:41:12 UTC
+  
+linux-secure-docs-6.1.56-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 345c8cec395cd7eb7991b8baa41509f34834fd150ee2d52a3d4549a52a53bbbb , build time : Tue, 10 Oct 2023 02:41:12 UTC

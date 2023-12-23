@@ -18,31 +18,25 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
-  
-linux-secure - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
   
 linux-esx - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
   
 linux-rt - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
   
 linux - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
+  
+linux-secure - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-6.1.53-3.ph5.x86_64.rpm | size : 30M , sha256 : 9e3cc9426b79397a793ab8ea33d8a563548c2b25f733b5a9804ef75bcbf583a3 , build time : Thu, 28 Sep 2023 20:50:45 UTC
-  
-linux-secure-devel-6.1.53-3.ph5.x86_64.rpm | size : 12M , sha256 : 27fc15cb527322a1d51e34269cb53d66926f027875d71462ed5ec2900f18813a , build time : Thu, 28 Sep 2023 19:19:03 UTC
-  
-linux-secure-docs-6.1.53-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 9a42026b64328b9726e40e31bb0a11608c9ad12a3c00925d66928a53e7d14bdb , build time : Thu, 28 Sep 2023 19:19:03 UTC
   
 linux-esx-6.1.53-3.ph5.x86_64.rpm | size : 17M , sha256 : 53b5c34e9d1ca8ff770ec0bb9293d2db31303d9902c32cc6564202fd48ac30b2 , build time : Thu, 28 Sep 2023 20:52:45 UTC
   
@@ -87,3 +81,9 @@ linux-secure-devel-6.1.53-3.ph5.x86_64.rpm | size : 12M , sha256 : 27fc15cb52732
 linux-secure-docs-6.1.53-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 9a42026b64328b9726e40e31bb0a11608c9ad12a3c00925d66928a53e7d14bdb , build time : Thu, 28 Sep 2023 19:19:03 UTC
   
 linux-tools-6.1.53-3.ph5.x86_64.rpm | size : 2.2M , sha256 : 8377776f7bf055ef62e20bd28870ebc73432f73380e181aa7015bf3e18589262 , build time : Thu, 28 Sep 2023 19:27:37 UTC
+  
+linux-secure-6.1.53-3.ph5.x86_64.rpm | size : 30M , sha256 : 9e3cc9426b79397a793ab8ea33d8a563548c2b25f733b5a9804ef75bcbf583a3 , build time : Thu, 28 Sep 2023 20:50:45 UTC
+  
+linux-secure-devel-6.1.53-3.ph5.x86_64.rpm | size : 12M , sha256 : 27fc15cb527322a1d51e34269cb53d66926f027875d71462ed5ec2900f18813a , build time : Thu, 28 Sep 2023 19:19:03 UTC
+  
+linux-secure-docs-6.1.53-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 9a42026b64328b9726e40e31bb0a11608c9ad12a3c00925d66928a53e7d14bdb , build time : Thu, 28 Sep 2023 19:19:03 UTC
