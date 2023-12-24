@@ -18,48 +18,32 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['nss', 'openvswitch', 'etcd', 'runc', 'mysql', 'protobuf-c'] packages of Photon OS have been released.
+Updates of ['runc', 'mysql', 'protobuf-c', 'etcd', 'nss', 'openvswitch'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
-  
 etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
+  
+nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
 
 ### Important
   
-openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
-  
-runc - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)']
+runc - ['[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
   
 mysql - ['[CVE-2023-21980](https://nvd.nist.gov/vuln/detail/CVE-2023-21980)']
+  
+openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
 
 ### Moderate
   
-protobuf-c - ['[CVE-2022-48468](https://nvd.nist.gov/vuln/detail/CVE-2022-48468)', '[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)']
+protobuf-c - ['[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)', '[CVE-2022-48468](https://nvd.nist.gov/vuln/detail/CVE-2022-48468)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-nss-3.72-3.ph4.x86_64.rpm | size : 620K , sha256 : 1981c0804e9de3bf5facca5736e20ae3c01ca5cb678f2215ce0c434bc78b6c25 , build time : Thu, 11 May 2023 18:02:45 UTC
-  
-nss-devel-3.72-3.ph4.x86_64.rpm | size : 424K , sha256 : 5775d941c48b70538eb8a8c04425e22b1d9e71f83da485a94c95cba6a2a25fcf , build time : Thu, 11 May 2023 18:02:45 UTC
-  
-nss-libs-3.72-3.ph4.x86_64.rpm | size : 948K , sha256 : d1ce99b598523edd1cf544a1a44cf2bbbc97b9a726db16bdd5a06915ddbff144 , build time : Thu, 11 May 2023 18:02:45 UTC
-  
-openvswitch-2.14.0-13.ph4.x86_64.rpm | size : 1.7M , sha256 : fc0b3462a56335b09d28dbe2a903fa8c7ba5ab135008cd583425c4ffd69020d9 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-openvswitch-devel-2.14.0-13.ph4.x86_64.rpm | size : 128K , sha256 : 9da62128c2282c86e23d9e31d4969655e404f8647338712196597c627b141766 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-openvswitch-devel-static-2.14.0-13.ph4.x86_64.rpm | size : 1.4M , sha256 : ecd6dacfd6519377d144aba8a0c726b5edc16f1383c2cda84b0d0e8cbfdcab97 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-openvswitch-doc-2.14.0-13.ph4.x86_64.rpm | size : 292K , sha256 : 745f3627b09394a9b0e8eb3efda8b53e9a9561f5d809dafc30435cd261e04663 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
   
 runc-1.1.4-7.ph4.x86_64.rpm | size : 3.1M , sha256 : 604f7c38a3c03a360d9e099113ac66caf51e6fedca3827c5d2a623f343317948 , build time : Thu, 11 May 2023 18:08:37 UTC
   
@@ -76,3 +60,19 @@ protobuf-c-1.3.3-5.ph4.x86_64.rpm | size : 104K , sha256 : ee7f96157dfc5cbc3aca5
 protobuf-c-devel-1.3.3-5.ph4.x86_64.rpm | size : 20K , sha256 : ab8d61c45603a75741d7417ead169c3e0eee0f539cbf754d3db1f2fa8ee8b817 , build time : Thu, 11 May 2023 18:08:35 UTC
   
 protobuf-c-static-1.3.3-5.ph4.x86_64.rpm | size : 24K , sha256 : b24d8a54dd7f421d89926746ca43bea9a8453bb6fb6e52275f38c472d75ed4b2 , build time : Thu, 11 May 2023 18:08:35 UTC
+  
+etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+nss-3.72-3.ph4.x86_64.rpm | size : 620K , sha256 : 1981c0804e9de3bf5facca5736e20ae3c01ca5cb678f2215ce0c434bc78b6c25 , build time : Thu, 11 May 2023 18:02:45 UTC
+  
+nss-devel-3.72-3.ph4.x86_64.rpm | size : 424K , sha256 : 5775d941c48b70538eb8a8c04425e22b1d9e71f83da485a94c95cba6a2a25fcf , build time : Thu, 11 May 2023 18:02:45 UTC
+  
+nss-libs-3.72-3.ph4.x86_64.rpm | size : 948K , sha256 : d1ce99b598523edd1cf544a1a44cf2bbbc97b9a726db16bdd5a06915ddbff144 , build time : Thu, 11 May 2023 18:02:45 UTC
+  
+openvswitch-2.14.0-13.ph4.x86_64.rpm | size : 1.7M , sha256 : fc0b3462a56335b09d28dbe2a903fa8c7ba5ab135008cd583425c4ffd69020d9 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+openvswitch-devel-2.14.0-13.ph4.x86_64.rpm | size : 128K , sha256 : 9da62128c2282c86e23d9e31d4969655e404f8647338712196597c627b141766 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+openvswitch-devel-static-2.14.0-13.ph4.x86_64.rpm | size : 1.4M , sha256 : ecd6dacfd6519377d144aba8a0c726b5edc16f1383c2cda84b0d0e8cbfdcab97 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+openvswitch-doc-2.14.0-13.ph4.x86_64.rpm | size : 292K , sha256 : 745f3627b09394a9b0e8eb3efda8b53e9a9561f5d809dafc30435cd261e04663 , build time : Thu, 11 May 2023 18:08:41 UTC
