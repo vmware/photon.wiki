@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['consul', 'libtiff', 'curl', 'openssh', 'wpa_supplicant', 'zookeeper'] packages of Photon OS have been released.
+Updates of ['libtiff', 'consul', 'curl', 'openssh', 'wpa_supplicant', 'zookeeper'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ curl - ['[CVE-2019-5436](https://nvd.nist.gov/vuln/detail/CVE-2019-5436)']
 
 ### Moderate
   
-consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
-  
 libtiff - ['[CVE-2019-7663](https://nvd.nist.gov/vuln/detail/CVE-2019-7663)']
+  
+consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
   
 openssh - ['[CVE-2019-6110](https://nvd.nist.gov/vuln/detail/CVE-2019-6110)']
   
@@ -45,13 +45,13 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
-  
 libtiff-4.0.10-4.ph3.x86_64.rpm | size : 428K , sha256 : 98a892b9a227bc08d82da0cc083a0d1b55d6f5120a140c987991cfdd3ecd6d98 , build time : Wed, 05 Jun 2019 03:45:17 UTC
   
 libtiff-debuginfo-4.0.10-4.ph3.x86_64.rpm | size : 1.2M , sha256 : d39a5f7ff4ad02dbe6051a30b74deeaa524d627d4af9b9e89186a7251bf9c626 , build time : Wed, 05 Jun 2019 03:45:17 UTC
   
 libtiff-devel-4.0.10-4.ph3.x86_64.rpm | size : 564K , sha256 : 602c7b2c1ffe9755fe40e0ec7ba05f4d69fcb22bb43089e40007753401fdfc39 , build time : Wed, 05 Jun 2019 03:45:17 UTC
+  
+consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
   
 curl-7.61.1-4.ph3.x86_64.rpm | size : 180K , sha256 : cf6855c00fbbcb976f931a9011f8d2575c55162f15f3c729d4e48fcf9828e7d8 , build time : Wed, 05 Jun 2019 03:46:43 UTC
   
