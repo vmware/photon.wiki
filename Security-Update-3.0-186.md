@@ -33,7 +33,7 @@ atftp - ['[CVE-2020-6097](https://nvd.nist.gov/vuln/detail/CVE-2020-6097)']
 
 ### Moderate
   
-dnsmasq - ['[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)', '[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)']
+dnsmasq - ['[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)', '[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)']
 
 ### Low
   
