@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['binutils', 'yajl', 'linux', 'libmicrohttpd', 'openssl', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['binutils', 'yajl', 'linux', 'openssl', 'linux-esx', 'libmicrohttpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,15 +27,15 @@ openssl - ['[CVE-2023-4807](https://nvd.nist.gov/vuln/detail/CVE-2023-4807)']
 
 ### Moderate
   
-binutils - ['[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)']
+binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)']
   
 yajl - ['[CVE-2023-33460](https://nvd.nist.gov/vuln/detail/CVE-2023-33460)']
   
 linux - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
   
-libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
-  
 linux-esx - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
+  
+libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
 
 ## Solution
   
@@ -68,10 +68,6 @@ linux-python3-perf-6.1.45-8.ph5.x86_64.rpm | size : 196K , sha256 : 53053d201745
   
 linux-tools-6.1.45-8.ph5.x86_64.rpm | size : 2.2M , sha256 : a96373cd645b252b4a8c756daa0513f543c03ea9649833e322b60775e5636de2 , build time : Wed, 20 Sep 2023 03:02:14 UTC
   
-libmicrohttpd-0.9.76-1.ph5.x86_64.rpm | size : 84K , sha256 : 66dba92d78a3a7747e0f5a0f3df473f2f222408416f1d2223d255ef5a2449627 , build time : Wed, 20 Sep 2023 02:48:34 UTC
-  
-libmicrohttpd-devel-0.9.76-1.ph5.x86_64.rpm | size : 176K , sha256 : 4cde30720882efa57483440e37c052e762e0938728fce074e022d5107334f753 , build time : Wed, 20 Sep 2023 02:48:34 UTC
-  
 openssl-3.0.9-6.ph5.x86_64.rpm | size : 344K , sha256 : 9bcac41a60f3488ea493fd6b838144a9d2a5665a06e1129ae77d7a6b74c8cc4a , build time : Wed, 20 Sep 2023 02:44:47 UTC
   
 openssl-c_rehash-3.0.9-6.ph5.x86_64.rpm | size : 16K , sha256 : 80b2444c764b934b2ab26b2dd34760ea93f1cf630a91688d6107a1e745f4643e , build time : Wed, 20 Sep 2023 02:44:47 UTC
@@ -89,3 +85,7 @@ linux-esx-6.1.45-8.ph5.x86_64.rpm | size : 17M , sha256 : 1bd59d93a17ea60ab0d572
 linux-esx-devel-6.1.45-8.ph5.x86_64.rpm | size : 12M , sha256 : b74b1911f70a39d751bd0800c5a149befddf7408a574274c3345588d36f62773 , build time : Wed, 20 Sep 2023 02:50:57 UTC
   
 linux-esx-docs-6.1.45-8.ph5.x86_64.rpm | size : 9.3M , sha256 : 9782c10c3c522424f895e1b7faca55d2dd29a0be054f812fa2a14af37d3fa2ae , build time : Wed, 20 Sep 2023 02:50:57 UTC
+  
+libmicrohttpd-0.9.76-1.ph5.x86_64.rpm | size : 84K , sha256 : 66dba92d78a3a7747e0f5a0f3df473f2f222408416f1d2223d255ef5a2449627 , build time : Wed, 20 Sep 2023 02:48:34 UTC
+  
+libmicrohttpd-devel-0.9.76-1.ph5.x86_64.rpm | size : 176K , sha256 : 4cde30720882efa57483440e37c052e762e0938728fce074e022d5107334f753 , build time : Wed, 20 Sep 2023 02:48:34 UTC
