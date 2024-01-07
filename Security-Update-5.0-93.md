@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['redis', 'openvswitch', 'python3', 'apache-tomcat', 'syslog-ng'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'redis', 'python3', 'apache-tomcat', 'syslog-ng'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
   
-python3 - ['[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)', '[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)', '[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)']
+python3 - ['[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)', '[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)', '[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)']
   
 apache-tomcat - ['[CVE-2023-34981](https://nvd.nist.gov/vuln/detail/CVE-2023-34981)']
   
@@ -45,8 +45,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
-  
 openvswitch-3.0.2-3.ph5.x86_64.rpm | size : 2.7M , sha256 : 9b6ce3f9ce1f20cc644f2d70c633a9476954ac3639755eab10415b9018d4d3e4 , build time : Tue, 12 Sep 2023 18:31:56 UTC
   
 openvswitch-devel-3.0.2-3.ph5.x86_64.rpm | size : 132K , sha256 : a0708f0805ac90dc0003a25ee44d6813358ce1fe44f660f1cf59c3f4f7fc3e81 , build time : Tue, 12 Sep 2023 18:31:56 UTC
@@ -54,6 +52,8 @@ openvswitch-devel-3.0.2-3.ph5.x86_64.rpm | size : 132K , sha256 : a0708f0805ac90
 openvswitch-devel-static-3.0.2-3.ph5.x86_64.rpm | size : 1.6M , sha256 : 9591ee387c8261ddec8125c39f8e9bc418df52a8db23131d86fba0266ded4353 , build time : Tue, 12 Sep 2023 18:31:56 UTC
   
 openvswitch-doc-3.0.2-3.ph5.x86_64.rpm | size : 276K , sha256 : b948c91e7a60c0790cf83736556536852a72a9454611a8fdc87b2d83918b37f8 , build time : Tue, 12 Sep 2023 18:31:56 UTC
+  
+redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
   
 python3-3.11.0-9.ph5.x86_64.rpm | size : 1.6M , sha256 : 32fedf005e12d68ee4b13e3b78be36e91394016f0648ec6b2f4737a71bae515e , build time : Tue, 12 Sep 2023 18:16:33 UTC
   

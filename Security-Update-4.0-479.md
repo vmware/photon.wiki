@@ -18,26 +18,26 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-esx', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
 linux - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
-linux-aws - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
-  
 linux-secure - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
 linux-esx - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
 linux-rt - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+  
+linux-aws - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-esx', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-5.10.194-3.ph4.x86_64.rpm | size : 32M , sha256 : e2cfedf70b023397a24662cb4a755b148d44c5fd5fcb3be88b91f78fce7e88e7 , build time : Wed, 27 Sep 2023 04:27:58 UTC
@@ -88,18 +88,6 @@ linux-secure-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 715d8eaa801
   
 linux-tools-5.10.194-3.ph4.x86_64.rpm | size : 1.7M , sha256 : b01a6587d342de98f854a333b1891f73acc475cda4a9eb9d1a82fb81c0b29cdc , build time : Wed, 27 Sep 2023 02:52:12 UTC
   
-linux-aws-5.10.194-3.ph4.x86_64.rpm | size : 25M , sha256 : af74837cfba33666cd3d600b309ac209257cbf33eba7c98de89ba44b2be149a8 , build time : Wed, 27 Sep 2023 02:52:11 UTC
-  
-linux-aws-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : 73fdd7265fb4ca588339f21ee3a9d8f61132586a33c804932bf53a891d2fcc96 , build time : Wed, 27 Sep 2023 02:52:11 UTC
-  
-linux-aws-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 043a275f8aa81cba210f869f1b4ad87e143af346dfa146aadef4cf51108bbf12 , build time : Wed, 27 Sep 2023 02:52:11 UTC
-  
-linux-aws-drivers-gpu-5.10.194-3.ph4.x86_64.rpm | size : 2.3M , sha256 : 48dd96dda93d5d891b4f27830522c3bf2f2ef927d094f4f2e0bd3d5ba2847723 , build time : Wed, 27 Sep 2023 02:52:11 UTC
-  
-linux-aws-oprofile-5.10.194-3.ph4.x86_64.rpm | size : 48K , sha256 : bb965ee9447dd62d86c2db0142ab546456960f12ea1803e6610831b3344bf4fd , build time : Wed, 27 Sep 2023 02:52:11 UTC
-  
-linux-aws-sound-5.10.194-3.ph4.x86_64.rpm | size : 272K , sha256 : 07b7c82e8789379bb20b8e44d971f1f936ff6b3cb40ca1ae7a4ef38c7bcc61dc , build time : Wed, 27 Sep 2023 02:52:11 UTC
-  
 linux-secure-5.10.194-3.ph4.x86_64.rpm | size : 26M , sha256 : c11bb895e0fa8fd9efd02bdac0e862fe99f363e6ab4d2a7a0373f730023232da , build time : Wed, 27 Sep 2023 04:28:38 UTC
   
 linux-secure-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : d3b25ad7357fb71eca4ac1fe57d7f2e346a816d1481a9dbc2eb5bdbfab28c336 , build time : Wed, 27 Sep 2023 02:52:08 UTC
@@ -117,3 +105,15 @@ linux-rt-5.10.194-3.ph4.x86_64.rpm | size : 31M , sha256 : 47de0eb6f8a0f131f1faa
 linux-rt-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : e803922a8b3b687c297ef70693ffcf799115a0ba2de26cb1fa8fe27568bec2e2 , build time : Wed, 27 Sep 2023 02:52:16 UTC
   
 linux-rt-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : bee6abad2baedd0d47a9cbc51e926b9cbdfe2c62074cf5a237b863a4a6108c3d , build time : Wed, 27 Sep 2023 02:52:16 UTC
+  
+linux-aws-5.10.194-3.ph4.x86_64.rpm | size : 25M , sha256 : af74837cfba33666cd3d600b309ac209257cbf33eba7c98de89ba44b2be149a8 , build time : Wed, 27 Sep 2023 02:52:11 UTC
+  
+linux-aws-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : 73fdd7265fb4ca588339f21ee3a9d8f61132586a33c804932bf53a891d2fcc96 , build time : Wed, 27 Sep 2023 02:52:11 UTC
+  
+linux-aws-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 043a275f8aa81cba210f869f1b4ad87e143af346dfa146aadef4cf51108bbf12 , build time : Wed, 27 Sep 2023 02:52:11 UTC
+  
+linux-aws-drivers-gpu-5.10.194-3.ph4.x86_64.rpm | size : 2.3M , sha256 : 48dd96dda93d5d891b4f27830522c3bf2f2ef927d094f4f2e0bd3d5ba2847723 , build time : Wed, 27 Sep 2023 02:52:11 UTC
+  
+linux-aws-oprofile-5.10.194-3.ph4.x86_64.rpm | size : 48K , sha256 : bb965ee9447dd62d86c2db0142ab546456960f12ea1803e6610831b3344bf4fd , build time : Wed, 27 Sep 2023 02:52:11 UTC
+  
+linux-aws-sound-5.10.194-3.ph4.x86_64.rpm | size : 272K , sha256 : 07b7c82e8789379bb20b8e44d971f1f936ff6b3cb40ca1ae7a4ef38c7bcc61dc , build time : Wed, 27 Sep 2023 02:52:11 UTC
