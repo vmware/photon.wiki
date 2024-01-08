@@ -1,0 +1,36 @@
+
+
+
+
+# Moderate Photon OS Security Update
+
+## Summary
+  
+Advisory Id     : PHSA-2024-3.0-0708
+  
+Type            : Security
+  
+Severity        : ['Moderate']
+  
+Issue date      : 2024-01-05
+  
+Affected Release: 3.0
+
+## Details
+  
+Updates of ['libtiff'] packages of Photon OS have been released.
+## Affected Packages
+
+### Moderate
+  
+libtiff - ['[CVE-2023-6277](https://nvd.nist.gov/vuln/detail/CVE-2023-6277)']
+
+## Solution
+  
+Update the affected packages (tdnf update package)
+
+## Updated Packages Information
+  
+libtiff-4.5.1-3.ph3.x86_64.rpm | size : 436K , sha256 : 36256af48c852b8b100d27b085a620c77bf3bb6540ef9adc51b627b254d978cc , build time : Thu, 04 Jan 2024 17:57:48 UTC
+  
+libtiff-devel-4.5.1-3.ph3.x86_64.rpm | size : 176K , sha256 : 6f1cd16e390f41da08b3f1f98b781034bf9f6eb2d93726347402779819271caf , build time : Thu, 04 Jan 2024 17:57:48 UTC
