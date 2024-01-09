@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openssh', 'elasticsearch', 'libpng', 'kibana', 'mercurial', 'sqlite', 'openjdk8'] packages of Photon OS have been released.
+Updates of ['openssh', 'elasticsearch', 'libpng', 'sqlite', 'mercurial', 'kibana', 'openjdk8'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-kibana - ['[CVE-2019-7610](https://nvd.nist.gov/vuln/detail/CVE-2019-7610)']
-  
 mercurial - ['[CVE-2018-17983](https://nvd.nist.gov/vuln/detail/CVE-2018-17983)']
+  
+kibana - ['[CVE-2019-7610](https://nvd.nist.gov/vuln/detail/CVE-2019-7610)']
 
 ### Important
   
@@ -67,12 +67,6 @@ libpng-debuginfo-1.6.35-2.ph3.x86_64.rpm | size : 604K , sha256 : 6ae0af9e54e9ff
   
 libpng-devel-1.6.35-2.ph3.x86_64.rpm | size : 264K , sha256 : a1b7af667e8f3788eed13a4d82ffe755832a7a043099aeda9f095f5192a502ba , build time : Fri, 10 May 2019 23:18:16 UTC
   
-kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f , build time : Sat, 11 May 2019 00:34:24 UTC
-  
-mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
-  
-mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
-  
 sqlite-3.27.2-2.ph3.x86_64.rpm | size : 708K , sha256 : 9d17a0b3f002b530dd0ecde764c60bce688c4836f5b27c8a2f538118f2d781fd , build time : Fri, 10 May 2019 23:16:43 UTC
   
 sqlite-debuginfo-3.27.2-2.ph3.x86_64.rpm | size : 5.1M , sha256 : 2c98f8f28dc711721e634d407c09baae7354f8ee72000125c10cee565999e955 , build time : Fri, 10 May 2019 23:16:43 UTC
@@ -80,6 +74,12 @@ sqlite-debuginfo-3.27.2-2.ph3.x86_64.rpm | size : 5.1M , sha256 : 2c98f8f28dc711
 sqlite-devel-3.27.2-2.ph3.x86_64.rpm | size : 156K , sha256 : 6d471d6d77a5c66e654fdb059d1be32d8c40e5520b97773a279dd4c040b53e70 , build time : Fri, 10 May 2019 23:16:43 UTC
   
 sqlite-libs-3.27.2-2.ph3.x86_64.rpm | size : 604K , sha256 : d2e6fab6b314e0a78187cc37b98aadb7b993f8581585918c3f0930c1fabbdc43 , build time : Fri, 10 May 2019 23:16:43 UTC
+  
+mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
+  
+mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
+  
+kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f , build time : Sat, 11 May 2019 00:34:24 UTC
   
 openjdk8-1.8.0.212-1.ph3.x86_64.rpm | size : 12M , sha256 : edee54d78e00f71719477697df556b25bfa99aa3348fed7e34480b8e6843363f , build time : Fri, 10 May 2019 23:31:59 UTC
   
