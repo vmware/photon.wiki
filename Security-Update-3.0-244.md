@@ -23,7 +23,7 @@ Updates of ['libwebp'] packages of Photon OS have been released.
 
 ### Critical
   
-libwebp - ['[CVE-2018-25013](https://nvd.nist.gov/vuln/detail/CVE-2018-25013)', '[CVE-2018-25009](https://nvd.nist.gov/vuln/detail/CVE-2018-25009)', '[CVE-2018-25011](https://nvd.nist.gov/vuln/detail/CVE-2018-25011)', '[CVE-2018-25014](https://nvd.nist.gov/vuln/detail/CVE-2018-25014)', '[CVE-2020-36329](https://nvd.nist.gov/vuln/detail/CVE-2020-36329)', '[CVE-2020-36331](https://nvd.nist.gov/vuln/detail/CVE-2020-36331)', '[CVE-2018-25010](https://nvd.nist.gov/vuln/detail/CVE-2018-25010)', '[CVE-2020-36328](https://nvd.nist.gov/vuln/detail/CVE-2020-36328)', '[CVE-2020-36330](https://nvd.nist.gov/vuln/detail/CVE-2020-36330)', '[CVE-2018-25012](https://nvd.nist.gov/vuln/detail/CVE-2018-25012)']
+libwebp - ['[CVE-2018-25014](https://nvd.nist.gov/vuln/detail/CVE-2018-25014)', '[CVE-2018-25010](https://nvd.nist.gov/vuln/detail/CVE-2018-25010)', '[CVE-2020-36331](https://nvd.nist.gov/vuln/detail/CVE-2020-36331)', '[CVE-2018-25011](https://nvd.nist.gov/vuln/detail/CVE-2018-25011)', '[CVE-2020-36329](https://nvd.nist.gov/vuln/detail/CVE-2020-36329)', '[CVE-2020-36328](https://nvd.nist.gov/vuln/detail/CVE-2020-36328)', '[CVE-2018-25013](https://nvd.nist.gov/vuln/detail/CVE-2018-25013)', '[CVE-2020-36330](https://nvd.nist.gov/vuln/detail/CVE-2020-36330)', '[CVE-2018-25012](https://nvd.nist.gov/vuln/detail/CVE-2018-25012)', '[CVE-2018-25009](https://nvd.nist.gov/vuln/detail/CVE-2018-25009)']
 
 ### Important
   
