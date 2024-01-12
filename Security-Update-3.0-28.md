@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'go', 'linux-secure', 'linux-aws', 'tcpdump', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'go', 'linux-secure', 'tcpdump', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,21 +27,21 @@ go - ['[CVE-2019-14809](https://nvd.nist.gov/vuln/detail/CVE-2019-14809)']
 
 ### Important
   
+linux-aws - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
+  
 linux - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
   
 linux-secure - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
-  
-linux-aws - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
   
 linux-esx - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
 
 ### Moderate
   
+linux-aws - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
+  
 linux - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
   
 linux-secure - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
-  
-linux-aws - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
   
 linux-esx - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
 
@@ -53,8 +53,22 @@ tcpdump - ['[CVE-2019-1010220](https://nvd.nist.gov/vuln/detail/CVE-2019-1010220
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-aws-4.19.69-1.ph3.x86_64.rpm | size : 17M , sha256 : 824693dc573a082461fa66d4a7d5b40e64e4c7c471dd089ddbbcfb0a06542562 , build time : Fri, 06 Sep 2019 00:22:48 UTC
+  
+linux-aws-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 467M , sha256 : 56dd61662e073476dcb8c585ab770a2b95d2189c36e83d2b683d7e970fbcc352 , build time : Fri, 06 Sep 2019 00:22:48 UTC
+  
+linux-aws-devel-4.19.69-1.ph3.x86_64.rpm | size : 16M , sha256 : b0ec65c857d3124f8399cb6d6bfe3d7f6905aee478ac029268e8723aa2526d57 , build time : Fri, 06 Sep 2019 00:22:48 UTC
+  
+linux-aws-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 26b0dca40de325cd2fa36588a6e16df7532d3643cb29ec27b7ce39e598497a73 , build time : Fri, 06 Sep 2019 00:22:48 UTC
+  
+linux-aws-drivers-gpu-4.19.69-1.ph3.x86_64.rpm | size : 1.5M , sha256 : 74b6579273bc95e934904f5e490c3c7c25d2917a76a7b356b27acfc4b6664cb0 , build time : Fri, 06 Sep 2019 00:22:48 UTC
+  
+linux-aws-oprofile-4.19.69-1.ph3.x86_64.rpm | size : 32K , sha256 : dc035dc9f627bb55c0391cc5f9973e7a02b3ede6ef35fd7061f0d8011d143816 , build time : Fri, 06 Sep 2019 00:22:48 UTC
+  
+linux-aws-sound-4.19.69-1.ph3.x86_64.rpm | size : 240K , sha256 : 13aa9033cb04465d599eef62f2c46b94165968268df517710166ecad5c52b688 , build time : Fri, 06 Sep 2019 00:22:48 UTC
   
 linux-4.19.69-1.ph3.x86_64.rpm | size : 21M , sha256 : bf53f0b7f80fd88ca2240a91036c5de56e1e0aec5a2d3e773578187a9d1442dd , build time : Fri, 06 Sep 2019 02:33:01 UTC
   
@@ -127,20 +141,6 @@ linux-secure-devel-4.19.69-1.ph3.x86_64.rpm | size : 13M , sha256 : a8cf12da81b4
 linux-secure-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d228f1c03711c41b1095b16685c6ae3a690f5e4a7b4c0e7296b176dc3d002666 , build time : Thu, 05 Sep 2019 23:59:37 UTC
   
 linux-secure-lkcm-4.19.69-1.ph3.x86_64.rpm | size : 24K , sha256 : b131d74a170fc0c8a262c6fdc1a6184e75ce65146636c3811b83f3df6bad0a23 , build time : Thu, 05 Sep 2019 23:59:37 UTC
-  
-linux-aws-4.19.69-1.ph3.x86_64.rpm | size : 17M , sha256 : 824693dc573a082461fa66d4a7d5b40e64e4c7c471dd089ddbbcfb0a06542562 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-aws-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 467M , sha256 : 56dd61662e073476dcb8c585ab770a2b95d2189c36e83d2b683d7e970fbcc352 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-aws-devel-4.19.69-1.ph3.x86_64.rpm | size : 16M , sha256 : b0ec65c857d3124f8399cb6d6bfe3d7f6905aee478ac029268e8723aa2526d57 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-aws-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 26b0dca40de325cd2fa36588a6e16df7532d3643cb29ec27b7ce39e598497a73 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-aws-drivers-gpu-4.19.69-1.ph3.x86_64.rpm | size : 1.5M , sha256 : 74b6579273bc95e934904f5e490c3c7c25d2917a76a7b356b27acfc4b6664cb0 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-aws-oprofile-4.19.69-1.ph3.x86_64.rpm | size : 32K , sha256 : dc035dc9f627bb55c0391cc5f9973e7a02b3ede6ef35fd7061f0d8011d143816 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-aws-sound-4.19.69-1.ph3.x86_64.rpm | size : 240K , sha256 : 13aa9033cb04465d599eef62f2c46b94165968268df517710166ecad5c52b688 , build time : Fri, 06 Sep 2019 00:22:48 UTC
   
 tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
   
