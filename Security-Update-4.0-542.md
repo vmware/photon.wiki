@@ -18,12 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libssh', 'python3-paramiko'] packages of Photon OS have been released.
+Updates of ['bluez', 'libssh', 'python3-paramiko'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-libssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', '[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)']
+bluez - ['[CVE-2023-45866](https://nvd.nist.gov/vuln/detail/CVE-2023-45866)']
+  
+libssh - ['[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)', '[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
   
 python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
 
@@ -32,6 +34,10 @@ python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+bluez-5.65-5.ph4.x86_64.rpm | size : 1.5M , sha256 : cba38ec9956a286c631909eda4e28877aa71315c12ed92676371af6c11df3655 , build time : Mon, 08 Jan 2024 16:33:30 UTC
+  
+bluez-devel-5.65-5.ph4.x86_64.rpm | size : 36K , sha256 : 0fa86024105e50074b8f545c2e6161b5205c7e703ada1d83cb94dea4fb68ffb6 , build time : Mon, 08 Jan 2024 16:33:30 UTC
   
 libssh-0.10.6-1.ph4.x86_64.rpm | size : 212K , sha256 : e669f0bf1d4ba2b9c95cda7d6f2c1714c29dec2dbfa69517a3d95f83ae793060 , build time : Mon, 08 Jan 2024 16:33:31 UTC
   
