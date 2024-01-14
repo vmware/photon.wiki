@@ -23,7 +23,7 @@ Updates of ['linuxptp'] packages of Photon OS have been released.
 
 ### Important
   
-linuxptp - ['[CVE-2021-3570](https://nvd.nist.gov/vuln/detail/CVE-2021-3570)', '[CVE-2021-3571](https://nvd.nist.gov/vuln/detail/CVE-2021-3571)']
+linuxptp - ['[CVE-2021-3571](https://nvd.nist.gov/vuln/detail/CVE-2021-3571)', '[CVE-2021-3570](https://nvd.nist.gov/vuln/detail/CVE-2021-3570)']
 
 ## Solution
   
