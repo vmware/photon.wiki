@@ -25,7 +25,7 @@ Updates of ['cloud-init', 'wireshark'] packages of Photon OS have been released.
   
 cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
   
-wireshark - ['[CVE-2022-4345](https://nvd.nist.gov/vuln/detail/CVE-2022-4345)', '[CVE-2023-0416](https://nvd.nist.gov/vuln/detail/CVE-2023-0416)', '[CVE-2022-4344](https://nvd.nist.gov/vuln/detail/CVE-2022-4344)', '[CVE-2023-1994](https://nvd.nist.gov/vuln/detail/CVE-2023-1994)', '[CVE-2023-1993](https://nvd.nist.gov/vuln/detail/CVE-2023-1993)']
+wireshark - ['[CVE-2023-1994](https://nvd.nist.gov/vuln/detail/CVE-2023-1994)', '[CVE-2022-4345](https://nvd.nist.gov/vuln/detail/CVE-2022-4345)', '[CVE-2023-1993](https://nvd.nist.gov/vuln/detail/CVE-2023-1993)', '[CVE-2022-4344](https://nvd.nist.gov/vuln/detail/CVE-2022-4344)', '[CVE-2023-0416](https://nvd.nist.gov/vuln/detail/CVE-2023-0416)']
 
 ## Solution
   
