@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0547
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-01-12
   
@@ -24,6 +24,10 @@ Updates of ['ansible'] packages of Photon OS have been released.
 ### Important
   
 ansible - ['[CVE-2023-5764](https://nvd.nist.gov/vuln/detail/CVE-2023-5764)']
+
+### Moderate
+  
+ansible - ['[CVE-2023-5115](https://nvd.nist.gov/vuln/detail/CVE-2023-5115)']
 
 ## Solution
   
