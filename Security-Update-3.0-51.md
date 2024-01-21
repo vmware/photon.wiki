@@ -23,7 +23,7 @@ Updates of ['apache-tomcat', 'sudo', 'dnsmasq'] packages of Photon OS have been 
 
 ### Important
   
-apache-tomcat - ['[CVE-2019-17563](https://nvd.nist.gov/vuln/detail/CVE-2019-17563)', '[CVE-2019-12418](https://nvd.nist.gov/vuln/detail/CVE-2019-12418)']
+apache-tomcat - ['[CVE-2019-12418](https://nvd.nist.gov/vuln/detail/CVE-2019-12418)', '[CVE-2019-17563](https://nvd.nist.gov/vuln/detail/CVE-2019-17563)']
   
 sudo - ['[CVE-2019-19234](https://nvd.nist.gov/vuln/detail/CVE-2019-19234)', '[CVE-2019-19232](https://nvd.nist.gov/vuln/detail/CVE-2019-19232)']
 
