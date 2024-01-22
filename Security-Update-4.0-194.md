@@ -23,7 +23,7 @@ Updates of ['go', 'cifs-utils'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[CVE-2022-28327](https://nvd.nist.gov/vuln/detail/CVE-2022-28327)', '[CVE-2022-24921](https://nvd.nist.gov/vuln/detail/CVE-2022-24921)', '[CVE-2022-24675](https://nvd.nist.gov/vuln/detail/CVE-2022-24675)']
+go - ['[CVE-2022-24675](https://nvd.nist.gov/vuln/detail/CVE-2022-24675)', '[CVE-2022-28327](https://nvd.nist.gov/vuln/detail/CVE-2022-28327)', '[CVE-2022-24921](https://nvd.nist.gov/vuln/detail/CVE-2022-24921)']
   
 cifs-utils - ['[CVE-2022-27239](https://nvd.nist.gov/vuln/detail/CVE-2022-27239)']
 
