@@ -23,15 +23,15 @@ Updates of ['linux-esx', 'wireshark', 'linux', 'linux-aws', 'linux-rt', 'linux-s
 
 ### Important
   
-wireshark - ['[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)']
+wireshark - ['[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)']
   
-linux - ['[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)', '[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)']
+linux - ['[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)', '[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)']
 
 ### Moderate
   
 linux-esx - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux - ['[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
+linux - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)']
   
 linux-aws - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   

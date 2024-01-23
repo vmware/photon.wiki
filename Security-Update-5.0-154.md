@@ -23,7 +23,7 @@ Updates of ['squid', 'vim', 'wireshark', 'linux', 'linux-rt', 'linux-secure'] pa
 
 ### Important
   
-squid - ['[CVE-2023-46847](https://nvd.nist.gov/vuln/detail/CVE-2023-46847)', '[CVE-2023-46724](https://nvd.nist.gov/vuln/detail/CVE-2023-46724)', '[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)', '[CVE-2023-46728](https://nvd.nist.gov/vuln/detail/CVE-2023-46728)', '[CVE-2023-46848](https://nvd.nist.gov/vuln/detail/CVE-2023-46848)']
+squid - ['[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)', '[CVE-2023-46728](https://nvd.nist.gov/vuln/detail/CVE-2023-46728)', '[CVE-2023-46847](https://nvd.nist.gov/vuln/detail/CVE-2023-46847)', '[CVE-2023-46848](https://nvd.nist.gov/vuln/detail/CVE-2023-46848)', '[CVE-2023-46724](https://nvd.nist.gov/vuln/detail/CVE-2023-46724)']
   
 linux - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
   
@@ -35,7 +35,7 @@ linux-secure - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)
   
 squid - ['[CVE-2023-46846](https://nvd.nist.gov/vuln/detail/CVE-2023-46846)']
   
-vim - ['[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48232](https://nvd.nist.gov/vuln/detail/CVE-2023-48232)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)']
+vim - ['[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)', '[CVE-2023-48232](https://nvd.nist.gov/vuln/detail/CVE-2023-48232)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)']
   
 wireshark - ['[CVE-2023-6175](https://nvd.nist.gov/vuln/detail/CVE-2023-6175)', '[CVE-2023-6174](https://nvd.nist.gov/vuln/detail/CVE-2023-6174)']
 

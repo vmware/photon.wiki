@@ -18,30 +18,30 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'libtiff', 'vim', 'zsh', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['libtiff', 'linux-esx', 'zsh', 'vim', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 libtiff - ['[CVE-2022-0891](https://nvd.nist.gov/vuln/detail/CVE-2022-0891)']
   
-vim - ['[CVE-2022-0417](https://nvd.nist.gov/vuln/detail/CVE-2022-0417)']
-  
 zsh - ['[CVE-2021-45444](https://nvd.nist.gov/vuln/detail/CVE-2021-45444)']
+  
+vim - ['[CVE-2022-0417](https://nvd.nist.gov/vuln/detail/CVE-2022-0417)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)', '[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)']
-  
 libtiff - ['[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)', '[CVE-2022-0562](https://nvd.nist.gov/vuln/detail/CVE-2022-0562)']
   
-linux - ['[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)', '[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)']
+linux-esx - ['[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)', '[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)']
   
-linux-aws - ['[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)', '[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)']
+linux - ['[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)', '[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)']
   
-linux-rt - ['[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)', '[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)']
+linux-aws - ['[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)', '[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)']
   
-linux-secure - ['[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)', '[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)']
+linux-rt - ['[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)', '[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)']
+  
+linux-secure - ['[CVE-2022-1015](https://nvd.nist.gov/vuln/detail/CVE-2022-1015)', '[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)']
 
 ## Solution
   
@@ -49,6 +49,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libtiff-4.3.0-1.ph3.x86_64.rpm | size : 464K , sha256 : a4e9d19c3090cdceb840ddbe2626e3a7ddbeabf887a045b49fb886f862fcad31 , build time : Thu, 31 Mar 2022 02:18:39 UTC
+  
+libtiff-devel-4.3.0-1.ph3.x86_64.rpm | size : 592K , sha256 : 25db36307335e1c88b2a5a9818cfaaf3537c920ed1251886a872c89facfc7cdc , build time : Thu, 31 Mar 2022 02:18:39 UTC
   
 linux-esx-4.19.232-2.ph3.x86_64.rpm | size : 11M , sha256 : d6c51bbe5f2a5c8d73e6c50f855f30f8608eecf7f8867a2f84e4e581fe1b7813 , build time : Thu, 31 Mar 2022 03:34:15 UTC
   
@@ -58,17 +62,13 @@ linux-esx-docs-4.19.232-2.ph3.x86_64.rpm | size : 8.3M , sha256 : d9973919361358
   
 linux-esx-hmacgen-4.19.232-2.ph3.x86_64.rpm | size : 44K , sha256 : 9064f7707e86de05eb51708727d00ee3eb24e115d7b33a876784a2005fcb4c64 , build time : Thu, 31 Mar 2022 02:53:44 UTC
   
-libtiff-4.3.0-1.ph3.x86_64.rpm | size : 464K , sha256 : a4e9d19c3090cdceb840ddbe2626e3a7ddbeabf887a045b49fb886f862fcad31 , build time : Thu, 31 Mar 2022 02:18:39 UTC
+zsh-5.8.1-1.ph3.x86_64.rpm | size : 3.3M , sha256 : 93fe7f95f5045a4739db5b0a74be313e48450a1554a170b686a0f7aa69f14375 , build time : Thu, 31 Mar 2022 02:42:25 UTC
   
-libtiff-devel-4.3.0-1.ph3.x86_64.rpm | size : 592K , sha256 : 25db36307335e1c88b2a5a9818cfaaf3537c920ed1251886a872c89facfc7cdc , build time : Thu, 31 Mar 2022 02:18:39 UTC
+zsh-html-5.8.1-1.ph3.x86_64.rpm | size : 604K , sha256 : aebd728e36880d25e1772bdb572c5213a02ec36dae7a62b00e2f40e10b202fa0 , build time : Thu, 31 Mar 2022 02:42:25 UTC
   
 vim-8.2.3408-25.ph3.x86_64.rpm | size : 1.7M , sha256 : 03c331f55a6485912ec3bd05bc8b39490cfea72a6429eb6249ab05bcbbdfc737 , build time : Thu, 31 Mar 2022 02:22:32 UTC
   
 vim-extra-8.2.3408-25.ph3.x86_64.rpm | size : 11M , sha256 : 57aa3256221652a5ce8b5658be1fe6fb5904bea715051f45f16670de11927860 , build time : Thu, 31 Mar 2022 02:22:32 UTC
-  
-zsh-5.8.1-1.ph3.x86_64.rpm | size : 3.3M , sha256 : 93fe7f95f5045a4739db5b0a74be313e48450a1554a170b686a0f7aa69f14375 , build time : Thu, 31 Mar 2022 02:42:25 UTC
-  
-zsh-html-5.8.1-1.ph3.x86_64.rpm | size : 604K , sha256 : aebd728e36880d25e1772bdb572c5213a02ec36dae7a62b00e2f40e10b202fa0 , build time : Thu, 31 Mar 2022 02:42:25 UTC
   
 linux-4.19.232-3.ph3.x86_64.rpm | size : 23M , sha256 : d856d8e8536524a1347e0ef994b56ad7317c18f92822cf34b5e2121bb0deb013 , build time : Thu, 31 Mar 2022 03:35:20 UTC
   

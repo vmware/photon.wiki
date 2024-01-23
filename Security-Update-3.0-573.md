@@ -35,7 +35,7 @@ linux-secure - ['[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)
 
 ### Moderate
   
-linux - ['[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)', '[CVE-2023-1990](https://nvd.nist.gov/vuln/detail/CVE-2023-1990)', '[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)', '[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)']
+linux - ['[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)', '[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)', '[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)', '[CVE-2023-1990](https://nvd.nist.gov/vuln/detail/CVE-2023-1990)']
 
 ## Solution
   

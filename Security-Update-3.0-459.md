@@ -25,7 +25,7 @@ Updates of ['linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packa
   
 linux-esx - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   
-linux - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
+linux - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   
 linux-aws - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   

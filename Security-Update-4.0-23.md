@@ -23,15 +23,15 @@ Updates of ['linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packa
 
 ### Important
   
-linux-esx - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)']
+linux-esx - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
   
-linux - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)']
+linux - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
   
-linux-aws - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)']
+linux-aws - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
   
-linux-rt - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)']
+linux-rt - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
   
-linux-secure - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)']
+linux-secure - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
 
 ## Solution
   

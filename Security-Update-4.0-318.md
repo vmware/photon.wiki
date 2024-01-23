@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure', 'krb5'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'krb5', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
   
 linux - ['[CVE-2022-3545](https://nvd.nist.gov/vuln/detail/CVE-2022-3545)', '[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)', '[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)']
   
@@ -30,20 +32,18 @@ linux-aws - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)']
 linux-rt - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)']
   
 linux-secure - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)']
-  
-krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-esx - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)']
   
 linux - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
   
-linux-aws - ['[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)']
+linux-aws - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
   
-linux-rt - ['[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-rt - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
   
-linux-secure - ['[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)']
+linux-secure - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
 
 ## Solution
   
@@ -57,6 +57,12 @@ linux-esx-5.10.162-1.ph4.x86_64.rpm | size : 14M , sha256 : b211ec5c0d126d99d132
 linux-esx-devel-5.10.162-1.ph4.x86_64.rpm | size : 11M , sha256 : 1890138a5937fd9b824186fbeae90bd4319b40e9f75071c087766946194ed2fb , build time : Sat, 21 Jan 2023 02:56:15 UTC
   
 linux-esx-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c37dc255021e0bdc29cb844d5f853a9d586f70539a7ddb1e893cc69bef11bd52 , build time : Sat, 21 Jan 2023 02:56:15 UTC
+  
+krb5-1.17-9.ph4.x86_64.rpm | size : 1.2M , sha256 : 31f2512d8c92c59926fca9c5668a86a4a2adf2cf701e5dd8e9d0f3d83af52069 , build time : Sat, 21 Jan 2023 02:56:08 UTC
+  
+krb5-devel-1.17-9.ph4.x86_64.rpm | size : 132K , sha256 : c858b33f7119c18d36457d46801b091ac1d77b22d69976e49e12b03f6b9ef078 , build time : Sat, 21 Jan 2023 02:56:08 UTC
+  
+krb5-lang-1.17-9.ph4.x86_64.rpm | size : 64K , sha256 : 70a6da188a44c85d2240c78eb5aadf13ad274b29ec52f7f2c7c5e133cb5967d6 , build time : Sat, 21 Jan 2023 02:56:08 UTC
   
 linux-5.10.162-1.ph4.x86_64.rpm | size : 31M , sha256 : 7bbaec2d25c4bbda766f6acbd7b55c45baad42e3db92d9fe6d3b9aed0cdb1832 , build time : Sat, 21 Jan 2023 04:21:03 UTC
   
@@ -131,9 +137,3 @@ linux-secure-5.10.162-1.ph4.x86_64.rpm | size : 26M , sha256 : c562701275e50a1bc
 linux-secure-devel-5.10.162-1.ph4.x86_64.rpm | size : 12M , sha256 : 00ec1fe03f82a44ec198c23cbb337d630a12ed5044e36d02da839ec448742c0e , build time : Sat, 21 Jan 2023 02:56:14 UTC
   
 linux-secure-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 97aa0bfd3bd01dfe9d9b9771479409383ed601da2da2b0713e12603332d96db8 , build time : Sat, 21 Jan 2023 02:56:14 UTC
-  
-krb5-1.17-9.ph4.x86_64.rpm | size : 1.2M , sha256 : 31f2512d8c92c59926fca9c5668a86a4a2adf2cf701e5dd8e9d0f3d83af52069 , build time : Sat, 21 Jan 2023 02:56:08 UTC
-  
-krb5-devel-1.17-9.ph4.x86_64.rpm | size : 132K , sha256 : c858b33f7119c18d36457d46801b091ac1d77b22d69976e49e12b03f6b9ef078 , build time : Sat, 21 Jan 2023 02:56:08 UTC
-  
-krb5-lang-1.17-9.ph4.x86_64.rpm | size : 64K , sha256 : 70a6da188a44c85d2240c78eb5aadf13ad274b29ec52f7f2c7c5e133cb5967d6 , build time : Sat, 21 Jan 2023 02:56:08 UTC

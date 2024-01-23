@@ -18,34 +18,34 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-esx', 'gawk', 'wireshark', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['gawk', 'linux-esx', 'wireshark', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
-  
 gawk - ['[CVE-2023-4156](https://nvd.nist.gov/vuln/detail/CVE-2023-4156)']
   
-linux - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
+linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
   
-linux-aws - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
+linux - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-rt - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
+linux-aws - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-secure - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
+linux-rt - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
+  
+linux-secure - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
 
 ### Moderate
   
 wireshark - ['[CVE-2023-5371](https://nvd.nist.gov/vuln/detail/CVE-2023-5371)']
   
-linux - ['[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)', '[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)']
+linux - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
   
-linux-aws - ['[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)', '[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)']
+linux-aws - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
   
-linux-rt - ['[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)', '[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)']
+linux-rt - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
   
-linux-secure - ['[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)', '[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)']
+linux-secure - ['[CVE-2023-39192](https://nvd.nist.gov/vuln/detail/CVE-2023-39192)', '[CVE-2023-39193](https://nvd.nist.gov/vuln/detail/CVE-2023-39193)']
 
 ## Solution
   
@@ -54,13 +54,13 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+gawk-5.1.1-1.ph4.x86_64.rpm | size : 728K , sha256 : 376e55032a2b82ad087f3551f3a330384b8bbdd246d41a2674c7bf2707fc54f8 , build time : Wed, 11 Oct 2023 17:33:31 UTC
+  
 linux-esx-5.10.197-1.ph4.x86_64.rpm | size : 15M , sha256 : d4e7852d296048bd10cdade0f6281f5724cf49051ae7729085ce98758030c9d0 , build time : Wed, 11 Oct 2023 19:17:39 UTC
   
 linux-esx-devel-5.10.197-1.ph4.x86_64.rpm | size : 11M , sha256 : eb2963e9618f23d4c280ba82acc59b1398b6cd4b027562ee4e828ae725819ed5 , build time : Wed, 11 Oct 2023 17:34:43 UTC
   
 linux-esx-docs-5.10.197-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 06f4c37f79edcf3a0ccacefdc8a51695ab1f675f7010cc1ae7c1508633e91ac5 , build time : Wed, 11 Oct 2023 17:34:43 UTC
-  
-gawk-5.1.1-1.ph4.x86_64.rpm | size : 728K , sha256 : 376e55032a2b82ad087f3551f3a330384b8bbdd246d41a2674c7bf2707fc54f8 , build time : Wed, 11 Oct 2023 17:33:31 UTC
   
 wireshark-4.0.10-1.ph4.x86_64.rpm | size : 26M , sha256 : 06d3fd0718ba95f2412e474f25bcba4c5abe6ea02b361afc2c66ef4264236f72 , build time : Wed, 11 Oct 2023 17:34:42 UTC
   

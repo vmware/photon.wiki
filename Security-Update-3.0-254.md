@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'zookeeper', 'libjpeg-turbo', 'nss', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['zookeeper', 'libjpeg-turbo', 'nss', 'linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ nss - ['[CVE-2020-12403](https://nvd.nist.gov/vuln/detail/CVE-2020-12403)']
 
 ### Important
   
-linux-esx - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
-  
 libjpeg-turbo - ['[CVE-2020-17541](https://nvd.nist.gov/vuln/detail/CVE-2020-17541)']
   
-linux - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)', '[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)', '[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)']
+linux-esx - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
+  
+linux - ['[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)', '[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
   
 linux-aws - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
   
