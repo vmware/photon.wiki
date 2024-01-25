@@ -23,13 +23,13 @@ Updates of ['linux-secure', 'openssl', 'linux', 'linux-rt'] packages of Photon O
 
 ### Moderate
   
-linux-secure - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+linux-secure - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
   
 openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
   
-linux - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+linux - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
   
-linux-rt - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+linux-rt - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
 
 ## Solution
   
