@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['unzip', 'libjpeg-turbo', 'libgd', 'bindutils'] packages of Photon OS have been released.
+Updates of ['libjpeg-turbo', 'unzip', 'libgd', 'bindutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -39,15 +39,15 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-unzip-6.0-14.ph3.x86_64.rpm | size : 132K , sha256 : fc09720a14c99ec72a305b0954b9c0ae8fd58e2f40ba539d860414eb927f09e7 , build time : Fri, 28 Feb 2020 03:15:17 UTC
-  
-unzip-debuginfo-6.0-14.ph3.x86_64.rpm | size : 488K , sha256 : 4de00cf5f81c4924e82c3cf25a0b5d498b183cbb8299a58416cfec70e551006f , build time : Fri, 28 Feb 2020 03:15:17 UTC
-  
 libjpeg-turbo-2.0.0-4.ph3.x86_64.rpm | size : 608K , sha256 : 990759d2c6e2b7157fa3e0d553df143ca7fccb0f303eb6dd345685dfd06b1132 , build time : Fri, 28 Feb 2020 03:15:38 UTC
   
 libjpeg-turbo-debuginfo-2.0.0-4.ph3.x86_64.rpm | size : 1.5M , sha256 : fb76a419cdcefb6abdd7b0feb904cbb3c443b69d40b5fcb3879696946a5a0db7 , build time : Fri, 28 Feb 2020 03:15:38 UTC
   
 libjpeg-turbo-devel-2.0.0-4.ph3.x86_64.rpm | size : 44K , sha256 : 135fefbe35d24fe6088da327ce9cd0ab4d29dec27bff54dcbaeb6adf160dc504 , build time : Fri, 28 Feb 2020 03:15:38 UTC
+  
+unzip-6.0-14.ph3.x86_64.rpm | size : 132K , sha256 : fc09720a14c99ec72a305b0954b9c0ae8fd58e2f40ba539d860414eb927f09e7 , build time : Fri, 28 Feb 2020 03:15:17 UTC
+  
+unzip-debuginfo-6.0-14.ph3.x86_64.rpm | size : 488K , sha256 : 4de00cf5f81c4924e82c3cf25a0b5d498b183cbb8299a58416cfec70e551006f , build time : Fri, 28 Feb 2020 03:15:17 UTC
   
 libgd-2.2.5-5.ph3.x86_64.rpm | size : 152K , sha256 : 62624d162ecb4bf4ee5845384669d19228c4c89228c0b6ff3067e655a038c05d , build time : Fri, 28 Feb 2020 03:20:21 UTC
   
