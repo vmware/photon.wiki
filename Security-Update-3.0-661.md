@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'linux-secure', 'bindutils', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'linux-secure', 'linux-aws', 'bindutils', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -148,8 +148,6 @@ linux-secure-hmacgen-4.19.295-3.ph3.x86_64.rpm | size : 40K , sha256 : 2e7f00764
   
 linux-secure-lkcm-4.19.295-3.ph3.x86_64.rpm | size : 40K , sha256 : 36b4364339a5d3acd6fe2701259779c7513e8d84733e76fc528c8e3eefce6e1f , build time : Wed, 04 Oct 2023 17:57:49 UTC
   
-bindutils-9.16.42-2.ph3.x86_64.rpm | size : 4.8M , sha256 : d318c0a10d3fab61dbeed196152927188146717b70743c1dc94384c879f69aac , build time : Wed, 04 Oct 2023 17:29:43 UTC
-  
 linux-aws-4.19.295-3.ph3.x86_64.rpm | size : 17M , sha256 : 49b448b0c1f11672908bbda53ba2391e81a0a449820d648a035db9c67e94d839 , build time : Wed, 04 Oct 2023 17:57:32 UTC
   
 linux-aws-devel-4.19.295-3.ph3.x86_64.rpm | size : 13M , sha256 : 318ec1cef83e6f1e678d667a270702f0d0680f261cc75bef6c93af0f9a5f7c71 , build time : Wed, 04 Oct 2023 17:57:32 UTC
@@ -163,6 +161,8 @@ linux-aws-hmacgen-4.19.295-3.ph3.x86_64.rpm | size : 32K , sha256 : 0aef77a926d4
 linux-aws-oprofile-4.19.295-3.ph3.x86_64.rpm | size : 48K , sha256 : 63db518f6886422286b830b644ab6add4b73491862f4b8c943bbadee251fd6f6 , build time : Wed, 04 Oct 2023 17:57:32 UTC
   
 linux-aws-sound-4.19.295-3.ph3.x86_64.rpm | size : 260K , sha256 : 77c623e4951251bc268a116bd44118bf6462fdf2907633634dc4dbe819798552 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+bindutils-9.16.42-2.ph3.x86_64.rpm | size : 4.8M , sha256 : d318c0a10d3fab61dbeed196152927188146717b70743c1dc94384c879f69aac , build time : Wed, 04 Oct 2023 17:29:43 UTC
   
 linux-rt-4.19.295-3.ph3.x86_64.rpm | size : 21M , sha256 : 5ce9743ab75cb2af86affb8444157351bda692e8a0b0f9dc020d599564677831 , build time : Wed, 04 Oct 2023 18:46:37 UTC
   

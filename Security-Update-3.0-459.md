@@ -23,15 +23,15 @@ Updates of ['linux-esx', 'linux', 'linux-secure', 'linux-aws', 'linux-rt'] packa
 
 ### Important
   
-linux-esx - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-esx - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   
-linux - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
+linux - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   
-linux-secure - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-secure - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   
-linux-aws - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-aws - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
   
-linux-rt - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-rt - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
 
 ## Solution
   

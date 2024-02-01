@@ -18,32 +18,36 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'powershell', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'powershell', 'linux', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
+linux-esx - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
   
-powershell - ['[CVE-2022-26788](https://nvd.nist.gov/vuln/detail/CVE-2022-26788)', '[CVE-2022-24512](https://nvd.nist.gov/vuln/detail/CVE-2022-24512)']
+powershell - ['[CVE-2022-24512](https://nvd.nist.gov/vuln/detail/CVE-2022-24512)', '[CVE-2022-26788](https://nvd.nist.gov/vuln/detail/CVE-2022-26788)']
+  
+linux - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
   
 linux-secure - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
   
 linux-aws - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
+  
+linux-rt - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-esx - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)', '[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+powershell - ['[CVE-2020-8927](https://nvd.nist.gov/vuln/detail/CVE-2020-8927)', '[CVE-2021-41355](https://nvd.nist.gov/vuln/detail/CVE-2021-41355)']
   
-powershell - ['[CVE-2021-41355](https://nvd.nist.gov/vuln/detail/CVE-2021-41355)', '[CVE-2020-8927](https://nvd.nist.gov/vuln/detail/CVE-2020-8927)']
+linux - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)', '[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux-secure - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-secure - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)', '[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux-aws - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-aws - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)', '[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
   
-linux-rt - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-rt - ['[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)', '[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)']
 
 ## Solution
   
@@ -59,6 +63,8 @@ linux-esx-devel-4.19.264-2.ph3.x86_64.rpm | size : 13M , sha256 : 03fba2c09e0dd8
 linux-esx-docs-4.19.264-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 61eadb6f7fa7671312377cd8c2a2f438ed88427fdfda528d7bfd04b302e73000 , build time : Tue, 15 Nov 2022 16:39:32 UTC
   
 linux-esx-hmacgen-4.19.264-2.ph3.x86_64.rpm | size : 48K , sha256 : fce0abf509d54976e408e057002007b109c78f6c2c49a19d54a0834acbc0fee1 , build time : Tue, 15 Nov 2022 16:39:32 UTC
+  
+powershell-7.1.7-1.ph3.x86_64.rpm | size : 64M , sha256 : 186202fa6d0122222d9ff196da89f3cd02176e6055ccf76af0663538e3fc3e1b , build time : Tue, 15 Nov 2022 16:43:51 UTC
   
 linux-4.19.264-2.ph3.x86_64.rpm | size : 23M , sha256 : 0a7e9c2fd04988b3b573744adefefd2a6dd67665118b86abb8393041563724f8 , build time : Tue, 15 Nov 2022 17:30:59 UTC
   
@@ -117,8 +123,6 @@ linux-secure-hmacgen-4.19.264-2.ph3.x86_64.rpm | size : 36K , sha256 : c7aa171fe
 linux-secure-lkcm-4.19.264-2.ph3.x86_64.rpm | size : 36K , sha256 : dcada2550039119ffc2d48c7c662c450e4cf93abd945dfc1d72f59d50c0c244a , build time : Tue, 15 Nov 2022 16:44:21 UTC
   
 linux-tools-4.19.264-2.ph3.x86_64.rpm | size : 9.8M , sha256 : 13f73e587c17772f633f26792ea4d493bb7621087c05c5f82aea0d69b239ce3f , build time : Tue, 15 Nov 2022 16:49:20 UTC
-  
-powershell-7.1.7-1.ph3.x86_64.rpm | size : 64M , sha256 : 186202fa6d0122222d9ff196da89f3cd02176e6055ccf76af0663538e3fc3e1b , build time : Tue, 15 Nov 2022 16:43:51 UTC
   
 linux-secure-4.19.264-2.ph3.x86_64.rpm | size : 24M , sha256 : 65005bf01fdfabfdb19b60ebe9530c9318692dcbd47f63e6c12fe1cb29939a63 , build time : Tue, 15 Nov 2022 17:31:49 UTC
   

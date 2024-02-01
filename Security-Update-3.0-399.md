@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libxml2', 'linux-esx', 'linux', 'rubygem-yajl-ruby', 'linux-secure', 'mariadb', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['libxml2', 'linux-esx', 'linux', 'rubygem-yajl-ruby', 'linux-secure', 'linux-aws', 'mariadb', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,9 +31,9 @@ rubygem-yajl-ruby - ['[CVE-2022-24795](https://nvd.nist.gov/vuln/detail/CVE-2022
   
 linux-secure - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
   
-mariadb - ['[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)', '[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)', '[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)', '[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)', '[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)', '[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)', '[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)', '[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)', '[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)', '[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)', '[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)', '[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)', '[CVE-2022-27378](https://nvd.nist.gov/vuln/detail/CVE-2022-27378)', '[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)', '[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)', '[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)', '[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)']
+linux-aws - ['[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)', '[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
   
-linux-aws - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)', '[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)']
+mariadb - ['[CVE-2022-27378](https://nvd.nist.gov/vuln/detail/CVE-2022-27378)', '[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)', '[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)', '[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)', '[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)', '[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)', '[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)', '[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)', '[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)', '[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)', '[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)', '[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)', '[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)', '[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)', '[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)', '[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)', '[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)']
   
 linux-rt - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
 
@@ -43,7 +43,7 @@ libxml2 - ['[CVE-2022-29824](https://nvd.nist.gov/vuln/detail/CVE-2022-29824)']
   
 linux-esx - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
   
-linux - ['[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)', '[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)', '[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)']
+linux - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)', '[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)', '[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)']
   
 linux-secure - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
   
@@ -144,16 +144,6 @@ linux-secure-hmacgen-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : d4fd2f78e
   
 linux-secure-lkcm-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : bb5884bd06f974dbf327e0a8221852dfc2fdfd1008bbebb05072dc213b31ca1f , build time : Thu, 02 Jun 2022 03:11:01 UTC
   
-mariadb-10.3.35-1.ph3.x86_64.rpm | size : 51M , sha256 : 96584a02503179a9403decc2fee8dadf57840ec20d6f4ebe36dbb8d1025984c0 , build time : Thu, 02 Jun 2022 03:14:23 UTC
-  
-mariadb-devel-10.3.35-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 06ee0992515009aeada4ede226daf3a030bdbf00f23b6070d5496c20d93e1087 , build time : Thu, 02 Jun 2022 03:14:23 UTC
-  
-mariadb-errmsg-10.3.35-1.ph3.x86_64.rpm | size : 752K , sha256 : 4725308d340bac1a56902d2e47a271653e4b9c7c1a97e8f8eb6b6da48934f721 , build time : Thu, 02 Jun 2022 03:14:23 UTC
-  
-mariadb-server-10.3.35-1.ph3.x86_64.rpm | size : 38M , sha256 : 80966aa5b929e38cd274de8e08ed6923d1bfeb5f383d7ee7ad82f670d87800b7 , build time : Thu, 02 Jun 2022 03:14:23 UTC
-  
-mariadb-server-galera-10.3.35-1.ph3.x86_64.rpm | size : 16K , sha256 : 051671aaec01409e1dde5c94265b1a52038636e0a1d83ef175298d9cb8e8d300 , build time : Thu, 02 Jun 2022 03:14:23 UTC
-  
 linux-aws-4.19.245-1.ph3.x86_64.rpm | size : 17M , sha256 : 0d79347baf0f10022e7f63fec6764df530011abb776fd6a1590df1b3e29100db , build time : Thu, 02 Jun 2022 03:13:20 UTC
   
 linux-aws-devel-4.19.245-1.ph3.x86_64.rpm | size : 17M , sha256 : a2d28f01c3280d61a4974d6d724d049e5459bc38de6fb635480614f1386fac57 , build time : Thu, 02 Jun 2022 03:13:20 UTC
@@ -167,6 +157,16 @@ linux-aws-hmacgen-4.19.245-1.ph3.x86_64.rpm | size : 28K , sha256 : 6e9e14f13159
 linux-aws-oprofile-4.19.245-1.ph3.x86_64.rpm | size : 40K , sha256 : 5bb933925440baa875bf64f35a51589fc63d53a9f7153087af62e5adf7872dc2 , build time : Thu, 02 Jun 2022 03:13:20 UTC
   
 linux-aws-sound-4.19.245-1.ph3.x86_64.rpm | size : 248K , sha256 : 883d9e2013cad3fdcb0031ee46b9eb900d33312c47281a411c6f01a4f0757ce8 , build time : Thu, 02 Jun 2022 03:13:20 UTC
+  
+mariadb-10.3.35-1.ph3.x86_64.rpm | size : 51M , sha256 : 96584a02503179a9403decc2fee8dadf57840ec20d6f4ebe36dbb8d1025984c0 , build time : Thu, 02 Jun 2022 03:14:23 UTC
+  
+mariadb-devel-10.3.35-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 06ee0992515009aeada4ede226daf3a030bdbf00f23b6070d5496c20d93e1087 , build time : Thu, 02 Jun 2022 03:14:23 UTC
+  
+mariadb-errmsg-10.3.35-1.ph3.x86_64.rpm | size : 752K , sha256 : 4725308d340bac1a56902d2e47a271653e4b9c7c1a97e8f8eb6b6da48934f721 , build time : Thu, 02 Jun 2022 03:14:23 UTC
+  
+mariadb-server-10.3.35-1.ph3.x86_64.rpm | size : 38M , sha256 : 80966aa5b929e38cd274de8e08ed6923d1bfeb5f383d7ee7ad82f670d87800b7 , build time : Thu, 02 Jun 2022 03:14:23 UTC
+  
+mariadb-server-galera-10.3.35-1.ph3.x86_64.rpm | size : 16K , sha256 : 051671aaec01409e1dde5c94265b1a52038636e0a1d83ef175298d9cb8e8d300 , build time : Thu, 02 Jun 2022 03:14:23 UTC
   
 linux-rt-4.19.245-1.ph3.x86_64.rpm | size : 22M , sha256 : d47e3cdf9fa5ad7e75dde8eb28094a7fe0e3e94217d324b1871d36bf351a6372 , build time : Thu, 02 Jun 2022 03:52:22 UTC
   

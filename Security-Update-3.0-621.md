@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'openldap', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'linux-secure', 'linux-aws', 'linux-rt', 'openldap'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
   
-openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
-  
 linux-aws - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
+  
+openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
 
 ### Moderate
   
@@ -138,8 +138,6 @@ linux-secure-lkcm-4.19.288-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d2b7ec63f63
   
 linux-tools-4.19.288-1.ph3.x86_64.rpm | size : 9.8M , sha256 : bf767cd494591ee9305bb90b0141ec41a8643b464cc799a755ff8d3427f02d08 , build time : Fri, 28 Jul 2023 20:30:38 UTC
   
-openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC
-  
 linux-secure-4.19.288-1.ph3.x86_64.rpm | size : 24M , sha256 : 512366393f3a014d09c317c55702794fbe06dcb3af919d604ae16b0e5b8964e3 , build time : Fri, 28 Jul 2023 21:15:12 UTC
   
 linux-secure-devel-4.19.288-1.ph3.x86_64.rpm | size : 13M , sha256 : 179616c790ef3830d73979502c1fe783cff54a97cc470bc63c374c172010adce , build time : Fri, 28 Jul 2023 20:22:19 UTC
@@ -191,3 +189,5 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.288-1.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.288-1.ph3.x86_64.rpm | size : 368K , sha256 : d848ef371b96282d00bdc2058a5b4925f2937b844ce78fdcd62929f37aa38bfa , build time : Fri, 28 Jul 2023 20:30:33 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.288-1.ph3.x86_64.rpm | size : 380K , sha256 : 1f5a22cb7b5b14ed0b26cb63441b1a1a0bbd14be6d0395f761a271740cff3a4f , build time : Fri, 28 Jul 2023 20:30:33 UTC
+  
+openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC

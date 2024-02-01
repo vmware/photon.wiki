@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'apr-util', 'linux-secure', 'linux-aws', 'vim', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'vim', 'linux-secure', 'linux-aws', 'apr-util', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,9 +35,9 @@ linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
 
 ### Moderate
   
-apr-util - ['[CVE-2022-25147](https://nvd.nist.gov/vuln/detail/CVE-2022-25147)']
-  
 vim - ['[CVE-2023-46246](https://nvd.nist.gov/vuln/detail/CVE-2023-46246)']
+  
+apr-util - ['[CVE-2022-25147](https://nvd.nist.gov/vuln/detail/CVE-2022-25147)']
 
 ## Solution
   
@@ -142,15 +142,9 @@ linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a
   
 linux-tools-4.19.297-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 47096669bd9cbdd21e7c1e801f5f7fc9608a02a2ab0a7c777a0659d3dfc85854 , build time : Thu, 09 Nov 2023 02:55:57 UTC
   
-apr-util-1.6.1-5.ph3.x86_64.rpm | size : 120K , sha256 : a64deada30c6482584b8a28fe94662176368ed1ae6f1629baefe5ca034c3ab1b , build time : Thu, 09 Nov 2023 02:19:02 UTC
+vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
   
-apr-util-devel-1.6.1-5.ph3.x86_64.rpm | size : 172K , sha256 : 6699a69e54f08902a9ef98693bc912b5218e8df38e45eff3dc3fe44dba56b394 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-ldap-1.6.1-5.ph3.x86_64.rpm | size : 16K , sha256 : b9f943a4400497bb76acee8cda1bfe05b7482a9f71fb682b1627f4e6fd1910e0 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-pgsql-1.6.1-5.ph3.x86_64.rpm | size : 24K , sha256 : c037069579d97d46547542b7a1af7bf8366f4b011145ab2ae3d1160bf9cd0a49 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-sqlite-1.6.1-5.ph3.x86_64.rpm | size : 20K , sha256 : 8171e2f51ca5ae2ddfff685e5876308ef476ac22e66c849b4c9c886860a59112 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
   
 linux-secure-4.19.297-1.ph3.x86_64.rpm | size : 24M , sha256 : b75fc8fdfc4c54ac2d7690ba63a5c6f57235c04c3872af5aa4d841685fa526bd , build time : Thu, 09 Nov 2023 03:35:18 UTC
   
@@ -176,9 +170,15 @@ linux-aws-oprofile-4.19.297-1.ph3.x86_64.rpm | size : 48K , sha256 : 057e16286fc
   
 linux-aws-sound-4.19.297-1.ph3.x86_64.rpm | size : 260K , sha256 : ee00e33294b45155d9ab4cf6d16572563b86bed550ceb35907a702dbfa8797f1 , build time : Thu, 09 Nov 2023 02:52:14 UTC
   
-vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
+apr-util-1.6.1-5.ph3.x86_64.rpm | size : 120K , sha256 : a64deada30c6482584b8a28fe94662176368ed1ae6f1629baefe5ca034c3ab1b , build time : Thu, 09 Nov 2023 02:19:02 UTC
   
-vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
+apr-util-devel-1.6.1-5.ph3.x86_64.rpm | size : 172K , sha256 : 6699a69e54f08902a9ef98693bc912b5218e8df38e45eff3dc3fe44dba56b394 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-ldap-1.6.1-5.ph3.x86_64.rpm | size : 16K , sha256 : b9f943a4400497bb76acee8cda1bfe05b7482a9f71fb682b1627f4e6fd1910e0 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-pgsql-1.6.1-5.ph3.x86_64.rpm | size : 24K , sha256 : c037069579d97d46547542b7a1af7bf8366f4b011145ab2ae3d1160bf9cd0a49 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-sqlite-1.6.1-5.ph3.x86_64.rpm | size : 20K , sha256 : 8171e2f51ca5ae2ddfff685e5876308ef476ac22e66c849b4c9c886860a59112 , build time : Thu, 09 Nov 2023 02:19:02 UTC
   
 linux-rt-4.19.297-1.ph3.x86_64.rpm | size : 21M , sha256 : 0ccf7de93c96f75027ba35d3a3cd59b3c6c9eefbea7cc3df2e4c2338035c05f5 , build time : Thu, 09 Nov 2023 03:36:20 UTC
   

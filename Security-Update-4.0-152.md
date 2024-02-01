@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['strongswan', 'linux-esx', 'linux', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'strongswan', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -43,8 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux', 'linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-strongswan-5.9.0-4.ph4.x86_64.rpm | size : 1012K , sha256 : 2e6fb4f0981edf8e9c3d70c3334094c56d08d0575b307c0855b8ca306ac236b1 , build time : Fri, 11 Feb 2022 02:53:52 UTC
   
 linux-esx-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 35af3c5d429156021e7ff4be5a46def497b000f0c2c2e53f7212fe062bd9955d , build time : Fri, 11 Feb 2022 04:42:03 UTC
   
@@ -99,6 +97,8 @@ linux-secure-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 754e94c1e003
 linux-secure-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : ac0da4f8ce14518f87bf4eacc7fbdc8c46f1f1b8a9c887bf502f48ce000d0b65 , build time : Fri, 11 Feb 2022 02:53:59 UTC
   
 linux-tools-5.10.93-5.ph4.x86_64.rpm | size : 1.7M , sha256 : dbd36934b2c6a33e172505f38e00f07a14fb0d7e962fe6a2dddcd6cd6538113e , build time : Fri, 11 Feb 2022 02:55:53 UTC
+  
+strongswan-5.9.0-4.ph4.x86_64.rpm | size : 1012K , sha256 : 2e6fb4f0981edf8e9c3d70c3334094c56d08d0575b307c0855b8ca306ac236b1 , build time : Fri, 11 Feb 2022 02:53:52 UTC
   
 linux-secure-5.10.93-5.ph4.x86_64.rpm | size : 26M , sha256 : e42d2c885f5c055e25a1da690ee13304ebb7c81910c042c7af352a615543dfed , build time : Fri, 11 Feb 2022 04:41:58 UTC
   

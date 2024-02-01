@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'runc', 'linux-secure', 'linux-aws', 'vim'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'runc', 'vim', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -106,6 +106,10 @@ runc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 3.2M , sha256 : 1de2404ae56192341ccbe43
   
 runc-doc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 16K , sha256 : 45760f8c1b655637d5327fd5adb5ccde3a1ba5e7e91bfbbc8b65d75b0dcca65b , build time : Sat, 06 Jun 2020 02:16:37 UTC
   
+vim-8.1.1365-1.ph3.x86_64.rpm | size : 1.4M , sha256 : 4afd99e98e04c453c6e36132e733b1c5f71f1eedb6c48c2cd87e64eb95a44bb6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
+  
+vim-extra-8.1.1365-1.ph3.x86_64.rpm | size : 9.6M , sha256 : 9c62872f4837e0c718f1e58701b86a416bc282e3796b813e1e3083b4eb33a0e6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
+  
 linux-secure-4.19.124-2.ph3.x86_64.rpm | size : 23M , sha256 : ed80fb15276e53b60468cf0fb6f1bfdcfda087ae0be2d9e433c51e882a1fd568 , build time : Sat, 06 Jun 2020 03:32:21 UTC
   
 linux-secure-devel-4.19.124-2.ph3.x86_64.rpm | size : 13M , sha256 : 499df3f2ee2f1fa6e1b683e0be09c3b1d6e2e6e6ca37e83bcf52c73ccb60a123 , build time : Sat, 06 Jun 2020 02:48:07 UTC
@@ -129,7 +133,3 @@ linux-aws-hmacgen-4.19.124-2.ph3.x86_64.rpm | size : 20K , sha256 : 98589c54037f
 linux-aws-oprofile-4.19.124-2.ph3.x86_64.rpm | size : 36K , sha256 : 4508fb86f420a1283c8132d9031353faf604a7099cd483b3e70c015f1d3105c9 , build time : Sat, 06 Jun 2020 02:50:14 UTC
   
 linux-aws-sound-4.19.124-2.ph3.x86_64.rpm | size : 244K , sha256 : 210be539c44567c06caf46638d479a0f376cdca952d0ffe3856fe49e223aafce , build time : Sat, 06 Jun 2020 02:50:14 UTC
-  
-vim-8.1.1365-1.ph3.x86_64.rpm | size : 1.4M , sha256 : 4afd99e98e04c453c6e36132e733b1c5f71f1eedb6c48c2cd87e64eb95a44bb6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
-  
-vim-extra-8.1.1365-1.ph3.x86_64.rpm | size : 9.6M , sha256 : 9c62872f4837e0c718f1e58701b86a416bc282e3796b813e1e3083b4eb33a0e6 , build time : Sat, 06 Jun 2020 02:18:55 UTC

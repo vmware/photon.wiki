@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'nginx', 'linux-rt', 'curl'] packages of Photon OS have been released.
+Updates of ['curl', 'linux', 'nginx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-nginx - ['[CVE-2021-23017](https://nvd.nist.gov/vuln/detail/CVE-2021-23017)']
-  
 curl - ['[CVE-2021-22901](https://nvd.nist.gov/vuln/detail/CVE-2021-22901)']
+  
+nginx - ['[CVE-2021-23017](https://nvd.nist.gov/vuln/detail/CVE-2021-23017)']
 
 ### Moderate
   
@@ -43,6 +43,12 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+curl-7.75.0-2.ph3.x86_64.rpm | size : 148K , sha256 : e097a6881ab1c1707dcfa5eb466e5e963dfc6b7361f35f212f66ed350787a4f1 , build time : Wed, 26 May 2021 15:54:09 UTC
+  
+curl-devel-7.75.0-2.ph3.x86_64.rpm | size : 764K , sha256 : 82c666900fd9c3fd0340b3d7253f51c59c72b1007e8f087b22ad6bad4d5d3088 , build time : Wed, 26 May 2021 15:54:09 UTC
+  
+curl-libs-7.75.0-2.ph3.x86_64.rpm | size : 292K , sha256 : ce0bbff48c2f7e5e49f1f7b1f26cff6d041ad3288a34799f45a96938e3badb24 , build time : Wed, 26 May 2021 15:54:09 UTC
   
 linux-4.19.190-2.ph3.x86_64.rpm | size : 22M , sha256 : 9cd6899a15ad90cce4e0794c2a30fc89ec6f2ec12842cca937cfbbf5cc682c8d , build time : Wed, 26 May 2021 17:15:10 UTC
   
@@ -77,9 +83,3 @@ linux-rt-4.19.190-2.ph3.x86_64.rpm | size : 22M , sha256 : 02ed47633f7d7a1148489
 linux-rt-devel-4.19.190-2.ph3.x86_64.rpm | size : 13M , sha256 : 841fed6d7207d55ddc771f45f70b82d7f689ec572e42acb9a7856d89fbd0b3ad , build time : Wed, 26 May 2021 16:16:52 UTC
   
 linux-rt-docs-4.19.190-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6253fa41249124a944b4ab1b5386b4ad68cebcd469cb4cc745bbb7085885cd4a , build time : Wed, 26 May 2021 16:16:52 UTC
-  
-curl-7.75.0-2.ph3.x86_64.rpm | size : 148K , sha256 : e097a6881ab1c1707dcfa5eb466e5e963dfc6b7361f35f212f66ed350787a4f1 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-devel-7.75.0-2.ph3.x86_64.rpm | size : 764K , sha256 : 82c666900fd9c3fd0340b3d7253f51c59c72b1007e8f087b22ad6bad4d5d3088 , build time : Wed, 26 May 2021 15:54:09 UTC
-  
-curl-libs-7.75.0-2.ph3.x86_64.rpm | size : 292K , sha256 : ce0bbff48c2f7e5e49f1f7b1f26cff6d041ad3288a34799f45a96938e3badb24 , build time : Wed, 26 May 2021 15:54:09 UTC
