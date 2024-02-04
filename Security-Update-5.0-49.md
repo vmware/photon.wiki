@@ -18,42 +18,42 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['redis', 'curl', 'flannel', 'podman', 'calico', 'kubernetes'] packages of Photon OS have been released.
+Updates of ['redis', 'curl', 'podman', 'calico', 'flannel', 'kubernetes'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-flannel - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
 calico - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)', '[CVE-2022-1996](https://nvd.nist.gov/vuln/detail/CVE-2022-1996)']
+  
+flannel - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
   
 kubernetes - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
-redis - ['[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)', '[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)']
+redis - ['[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)', '[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)']
   
 curl - ['[CVE-2023-28319](https://nvd.nist.gov/vuln/detail/CVE-2023-28319)']
   
 podman - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
-calico - ['[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
+calico - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)']
   
-kubernetes - ['[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
+kubernetes - ['[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
 
 ### Moderate
   
 redis - ['[CVE-2023-28425](https://nvd.nist.gov/vuln/detail/CVE-2023-28425)']
   
-curl - ['[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)']
+curl - ['[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)', '[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)']
+  
+podman - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+  
+calico - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
   
 flannel - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
   
-podman - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
-  
-calico - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
-  
-kubernetes - ['[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)', '[CVE-2023-2431](https://nvd.nist.gov/vuln/detail/CVE-2023-2431)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)']
+kubernetes - ['[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2023-2431](https://nvd.nist.gov/vuln/detail/CVE-2023-2431)', '[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
 
 ### Low
   
@@ -73,8 +73,6 @@ curl-devel-8.1.2-1.ph5.x86_64.rpm | size : 808K , sha256 : ca4cd7fe7fb9bd2648662
   
 curl-libs-8.1.2-1.ph5.x86_64.rpm | size : 304K , sha256 : 99d6140ab24bb17d105531fbd35c4e2c697717beb8a3a36caac3e20469727c58 , build time : Fri, 14 Jul 2023 00:07:10 UTC
   
-flannel-0.22.0-1.ph5.x86_64.rpm | size : 8.8M , sha256 : 620c26a0fb191f8b1a3b102eac8e388819a3fca96d2f36a3f2f100286b4d6f82 , build time : Fri, 14 Jul 2023 00:07:13 UTC
-  
 podman-4.5.1-1.ph5.x86_64.rpm | size : 15M , sha256 : 07f34271a70abda19bb549e5f3171c731390532dbf5dff7190c8926f8b0fbde7 , build time : Fri, 14 Jul 2023 00:10:44 UTC
   
 podman-gvproxy-4.5.1-1.ph5.x86_64.rpm | size : 3.4M , sha256 : 50c2bec1dddeec5353ab20aaf43b9e23e0cf85b654aaddf983d88f4217fc71a2 , build time : Fri, 14 Jul 2023 00:10:44 UTC
@@ -92,6 +90,8 @@ calico-cni-3.26.1-1.ph5.x86_64.rpm | size : 28M , sha256 : bc5646b123277ccbe77f6
 calico-felix-3.26.1-1.ph5.x86_64.rpm | size : 15M , sha256 : 05e4dffd7222f03275bb942fa3c62a47232fe67ffbbb42d3e34e3a8297494218 , build time : Fri, 14 Jul 2023 00:08:39 UTC
   
 calico-k8s-policy-3.26.1-1.ph5.x86_64.rpm | size : 11M , sha256 : 670f3606a2595c5cbe93da9bda7952ebdc4e35f62e629ac3bb5e66397a6aaf14 , build time : Fri, 14 Jul 2023 00:08:39 UTC
+  
+flannel-0.22.0-1.ph5.x86_64.rpm | size : 8.8M , sha256 : 620c26a0fb191f8b1a3b102eac8e388819a3fca96d2f36a3f2f100286b4d6f82 , build time : Fri, 14 Jul 2023 00:07:13 UTC
   
 kubernetes-1.27.3-1.ph5.x86_64.rpm | size : 111M , sha256 : b6e2357b6ad089d1cff0ab14b200506ab22eb36f1860a81059b32079e4e7d287 , build time : Fri, 14 Jul 2023 00:08:50 UTC
   
