@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssl', 'openssh', 'libvirt', 'unzip'] packages of Photon OS have been released.
+Updates of ['openssl', 'openssh', 'unzip', 'libvirt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -59,10 +59,10 @@ openssh-clients-9.3p2-1.ph5.x86_64.rpm | size : 928K , sha256 : 3c6f6111f195a76c
   
 openssh-server-9.3p2-1.ph5.x86_64.rpm | size : 496K , sha256 : 1bd3c2944a5869d0041ec61b11571d96d4052bc5cb486fb3bdacf7de63a16658 , build time : Wed, 26 Jul 2023 00:02:28 UTC
   
+unzip-6.0-16.ph5.x86_64.rpm | size : 104K , sha256 : f633cc146cf7dd4d01fbe37e529e0a05f33bcbcd49f6e2c54e08b1d8c94f08e7 , build time : Wed, 26 Jul 2023 00:02:19 UTC
+  
 libvirt-9.3.0-2.ph5.x86_64.rpm | size : 2.8M , sha256 : 450cf883ada5c40a318a86b69d0de443322c05adcb5d4de40be06894433ccdde , build time : Wed, 26 Jul 2023 00:02:32 UTC
   
 libvirt-devel-9.3.0-2.ph5.x86_64.rpm | size : 76K , sha256 : 5e26944ba5d0505ffa0b88e0d311399fcb39271a1a89d0983fbbccc8b1c7ce66 , build time : Wed, 26 Jul 2023 00:02:32 UTC
   
 libvirt-docs-9.3.0-2.ph5.x86_64.rpm | size : 3.3M , sha256 : 6bad80fcd4fe70876045143b5098cc64b39b7ff6f636f932941b4802996babf5 , build time : Wed, 26 Jul 2023 00:02:32 UTC
-  
-unzip-6.0-16.ph5.x86_64.rpm | size : 104K , sha256 : f633cc146cf7dd4d01fbe37e529e0a05f33bcbcd49f6e2c54e08b1d8c94f08e7 , build time : Wed, 26 Jul 2023 00:02:19 UTC

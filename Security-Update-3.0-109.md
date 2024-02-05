@@ -23,7 +23,7 @@ Updates of ['python-Twisted'] packages of Photon OS have been released.
 
 ### Critical
   
-python-Twisted - ['[CVE-2020-10109](https://nvd.nist.gov/vuln/detail/CVE-2020-10109)', '[CVE-2020-10108](https://nvd.nist.gov/vuln/detail/CVE-2020-10108)']
+python-Twisted - ['[CVE-2020-10108](https://nvd.nist.gov/vuln/detail/CVE-2020-10108)', '[CVE-2020-10109](https://nvd.nist.gov/vuln/detail/CVE-2020-10109)']
 
 ## Solution
   
