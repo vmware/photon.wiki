@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0523
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2023-12-01
   
@@ -28,6 +28,10 @@ samba-client - ['[CVE-2023-3961](https://nvd.nist.gov/vuln/detail/CVE-2023-3961)
 ### Important
   
 gstreamer - ['[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)', '[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)']
+
+### Moderate
+  
+gstreamer - ['[CVE-2024-0444](https://nvd.nist.gov/vuln/detail/CVE-2024-0444)']
 
 ## Solution
   
