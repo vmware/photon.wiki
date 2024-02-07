@@ -23,7 +23,7 @@ Updates of ['nmap', 'squid'] packages of Photon OS have been released.
 
 ### Important
   
-nmap - ['[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)', '[CVE-2019-6706](https://nvd.nist.gov/vuln/detail/CVE-2019-6706)', '[CVE-2020-24369](https://nvd.nist.gov/vuln/detail/CVE-2020-24369)', '[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']
+nmap - ['[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)', '[CVE-2019-6706](https://nvd.nist.gov/vuln/detail/CVE-2019-6706)', '[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)', '[CVE-2020-24369](https://nvd.nist.gov/vuln/detail/CVE-2020-24369)']
   
 squid - ['[CVE-2023-46847](https://nvd.nist.gov/vuln/detail/CVE-2023-46847)', '[CVE-2023-46724](https://nvd.nist.gov/vuln/detail/CVE-2023-46724)']
 
