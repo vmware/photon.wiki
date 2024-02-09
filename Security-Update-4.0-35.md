@@ -18,12 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'runc', 'gnutls'] packages of Photon OS have been released.
+Updates of ['libxml2', 'gnutls', 'runc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-gnutls - ['[CVE-2021-20231](https://nvd.nist.gov/vuln/detail/CVE-2021-20231)', '[CVE-2021-20232](https://nvd.nist.gov/vuln/detail/CVE-2021-20232)']
+gnutls - ['[CVE-2021-20232](https://nvd.nist.gov/vuln/detail/CVE-2021-20232)', '[CVE-2021-20231](https://nvd.nist.gov/vuln/detail/CVE-2021-20231)']
 
 ### Important
   
