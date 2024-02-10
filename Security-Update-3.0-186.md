@@ -33,11 +33,11 @@ sudo - ['[CVE-2021-23240](https://nvd.nist.gov/vuln/detail/CVE-2021-23240)']
 
 ### Moderate
   
-dnsmasq - ['[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)', '[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)']
+dnsmasq - ['[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)', '[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)']
 
 ### Low
   
-dnsmasq - ['[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)', '[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)']
+dnsmasq - ['[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)', '[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)']
 
 ## Solution
   
