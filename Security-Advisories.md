@@ -7,5 +7,5 @@ Release | Advisories | Status
 2.0| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-2)| EOL 
 1.0| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-1)| EOL 
 ## License
-The Photon OS Security Advisories files are distributed under license of CC BY-SA 4.0 LEGAL CODE.   
+The Photon OS Security Advisories files are distributed under license of CC BY-SA 4.0.   
 To know terms and conditions, please visit [URL](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en)  
