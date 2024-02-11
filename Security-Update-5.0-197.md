@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0197
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2024-01-31
   
@@ -21,13 +21,13 @@ Affected Release: 5.0
 Updates of ['glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+glibc - ['[CVE-2023-6780](https://nvd.nist.gov/vuln/detail/CVE-2023-6780)']
+
 ### Important
   
 glibc - ['[CVE-2023-6246](https://nvd.nist.gov/vuln/detail/CVE-2023-6246)', '[CVE-2023-6779](https://nvd.nist.gov/vuln/detail/CVE-2023-6779)']
-
-### Moderate
-  
-glibc - ['[CVE-2023-6780](https://nvd.nist.gov/vuln/detail/CVE-2023-6780)']
 
 ## Solution
   
