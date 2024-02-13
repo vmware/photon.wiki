@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'ntpsec', 'powershell', 'gnutls', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'powershell', 'gnutls', 'linux-secure', 'linux', 'ntpsec'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,7 +33,7 @@ ntpsec - ['[CVE-2023-4012](https://nvd.nist.gov/vuln/detail/CVE-2023-4012)']
   
 linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
-gnutls - ['[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)', '[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)']
+gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
   
 linux-secure - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
@@ -83,8 +83,6 @@ linux-rt-drivers-intel-ice-docs-1.11.14-1.0601070003.ph5.x86_64.rpm | size : 12K
 linux-rt-drivers-intel-ice-docs-1.12.7-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : c1bf1c3fd13dc7ca8beebd47000f5f48e15632a491fff14b870faf47223e9a19 , build time : Thu, 25 Jan 2024 04:02:24 UTC
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : d417e4571cf91f01922d8d3985ae0eede0ad5770a3a894b5661309193da043f5 , build time : Thu, 25 Jan 2024 04:03:21 UTC
-  
-ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
   
 powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
@@ -161,3 +159,5 @@ linux-secure-devel-6.1.70-3.ph5.x86_64.rpm | size : 12M , sha256 : 3851de8d7b8cf
 linux-secure-docs-6.1.70-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 65cfe38ff6295891bae8c0dd004ade2a082c33cb56039479add01cbeb3e4d19d , build time : Thu, 25 Jan 2024 02:42:50 UTC
   
 linux-tools-6.1.70-2.ph5.x86_64.rpm | size : 2.2M , sha256 : a299b8b35faa866cd767493d716ff49bc64daf9e0a59cc28f67ed4529085bd3b , build time : Thu, 25 Jan 2024 02:51:46 UTC
+  
+ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
