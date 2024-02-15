@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-rt', 'grub2'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'linux-rt', 'grub2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
-  
 linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
+  
+linux - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
 linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
@@ -33,9 +33,9 @@ grub2 - ['[CVE-2023-4692](https://nvd.nist.gov/vuln/detail/CVE-2023-4692)']
 
 ### Moderate
   
-linux - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
-  
 linux-secure - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
+  
+linux - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
   
 linux-rt - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
   
@@ -45,8 +45,14 @@ grub2 - ['[CVE-2023-4693](https://nvd.nist.gov/vuln/detail/CVE-2023-4693)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-6.1.60-2.ph5.x86_64.rpm | size : 30M , sha256 : 12edfb42da4eadac8d4151a10b7738addfd9cfc755b5d869fe8f01389ca23579 , build time : Mon, 30 Oct 2023 16:28:16 UTC
+  
+linux-secure-devel-6.1.60-2.ph5.x86_64.rpm | size : 12M , sha256 : 42f48e7037eb94141f8c30a769199611b7154c1e8afd4022d2598760f6e6dd96 , build time : Mon, 30 Oct 2023 14:46:03 UTC
+  
+linux-secure-docs-6.1.60-2.ph5.x86_64.rpm | size : 9.3M , sha256 : a89091ce371bdbfb374682d1d428421cbad09d24fd69f804c7890787cc35a745 , build time : Mon, 30 Oct 2023 14:46:03 UTC
   
 linux-6.1.60-2.ph5.x86_64.rpm | size : 36M , sha256 : da950937e4bf3875c6693a4b392c9e4d7d63e046b01c9b2d9fc7c653436d104a , build time : Mon, 30 Oct 2023 16:29:02 UTC
   
@@ -79,12 +85,6 @@ linux-secure-devel-6.1.60-2.ph5.x86_64.rpm | size : 12M , sha256 : 42f48e7037eb9
 linux-secure-docs-6.1.60-2.ph5.x86_64.rpm | size : 9.3M , sha256 : a89091ce371bdbfb374682d1d428421cbad09d24fd69f804c7890787cc35a745 , build time : Mon, 30 Oct 2023 14:46:03 UTC
   
 linux-tools-6.1.60-2.ph5.x86_64.rpm | size : 2.2M , sha256 : 96ae8f5b0b6d0f418c3ba144d08b5de81c0e855f9f6febb2ab2d153a76c8a861 , build time : Mon, 30 Oct 2023 14:46:10 UTC
-  
-linux-secure-6.1.60-2.ph5.x86_64.rpm | size : 30M , sha256 : 12edfb42da4eadac8d4151a10b7738addfd9cfc755b5d869fe8f01389ca23579 , build time : Mon, 30 Oct 2023 16:28:16 UTC
-  
-linux-secure-devel-6.1.60-2.ph5.x86_64.rpm | size : 12M , sha256 : 42f48e7037eb94141f8c30a769199611b7154c1e8afd4022d2598760f6e6dd96 , build time : Mon, 30 Oct 2023 14:46:03 UTC
-  
-linux-secure-docs-6.1.60-2.ph5.x86_64.rpm | size : 9.3M , sha256 : a89091ce371bdbfb374682d1d428421cbad09d24fd69f804c7890787cc35a745 , build time : Mon, 30 Oct 2023 14:46:03 UTC
   
 linux-rt-6.1.60-2.ph5.x86_64.rpm | size : 34M , sha256 : 7aea7da93c3c056868d563dca81f205419d488bef1a03dbf67c21a32ec7daf4a , build time : Mon, 30 Oct 2023 16:28:29 UTC
   
