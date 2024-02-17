@@ -27,7 +27,7 @@ ImageMagick - ['[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152
 
 ### Important
   
-ImageMagick - ['[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)', '[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463)']
+ImageMagick - ['[CVE-2022-28463](https://nvd.nist.gov/vuln/detail/CVE-2022-28463)', '[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153)']
 
 ### Moderate
   
