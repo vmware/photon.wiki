@@ -23,7 +23,7 @@ Updates of ['nginx'] packages of Photon OS have been released.
 
 ### Important
   
-nginx - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)', '[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)']
+nginx - ['[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)', '[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)']
 
 ## Solution
   
