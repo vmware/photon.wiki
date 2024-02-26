@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0181
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical']
   
 Issue date      : 2023-12-28
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Critical
   
 openssh - ['[CVE-2023-51385](https://nvd.nist.gov/vuln/detail/CVE-2023-51385)']
 

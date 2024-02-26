@@ -27,7 +27,7 @@ git-lfs - ['[CVE-2020-27955](https://nvd.nist.gov/vuln/detail/CVE-2020-27955)']
 
 ### Important
   
-binutils-aarch64-linux-gnu - ['[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)', '[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)']
+binutils-aarch64-linux-gnu - ['[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)', '[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)']
 
 ### Moderate
   
