@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libmicrohttpd', 'linux', 'binutils', 'linux-esx', 'openssl', 'yajl'] packages of Photon OS have been released.
+Updates of ['libmicrohttpd', 'linux', 'binutils', 'yajl', 'linux-esx', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,11 +31,11 @@ libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-273
   
 linux - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
   
-binutils - ['[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)']
-  
-linux-esx - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
+binutils - ['[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)']
   
 yajl - ['[CVE-2023-33460](https://nvd.nist.gov/vuln/detail/CVE-2023-33460)']
+  
+linux-esx - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
 
 ## Solution
   
@@ -68,6 +68,10 @@ binutils-devel-2.39-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 31d2e1ad5bbf08ce48
   
 binutils-libs-2.39-7.ph5.x86_64.rpm | size : 956K , sha256 : a9633db5ba44d15138c2cd88a35a42e383be33a0e577398c1ab89fc30b83449e , build time : Wed, 20 Sep 2023 02:41:19 UTC
   
+yajl-2.1.0-2.ph5.x86_64.rpm | size : 40K , sha256 : 497025fb3313eba8411fcc390c1d55c37cbc68dfca2ba6b153ca9e8e9928d817 , build time : Wed, 20 Sep 2023 02:50:48 UTC
+  
+yajl-devel-2.1.0-2.ph5.x86_64.rpm | size : 32K , sha256 : 5cf81cc83de37349393ef3b8bfcee000c6e25a91e2cc7a9eb7631c4b25fbc220 , build time : Wed, 20 Sep 2023 02:50:48 UTC
+  
 linux-esx-6.1.45-8.ph5.x86_64.rpm | size : 17M , sha256 : 1bd59d93a17ea60ab0d57291114e0c3c6bfa1bf01e396df372460f15beb294e1 , build time : Wed, 20 Sep 2023 04:34:26 UTC
   
 linux-esx-devel-6.1.45-8.ph5.x86_64.rpm | size : 12M , sha256 : b74b1911f70a39d751bd0800c5a149befddf7408a574274c3345588d36f62773 , build time : Wed, 20 Sep 2023 02:50:57 UTC
@@ -85,7 +89,3 @@ openssl-docs-3.0.9-6.ph5.x86_64.rpm | size : 2.0M , sha256 : c685c2b5686776d74bd
 openssl-libs-3.0.9-6.ph5.x86_64.rpm | size : 1.9M , sha256 : 173bd01bf23e420106dfb26d75923d1213a17b0fdce82d64d8e13be1e2e01e14 , build time : Wed, 20 Sep 2023 02:44:47 UTC
   
 openssl-perl-3.0.9-6.ph5.x86_64.rpm | size : 20K , sha256 : a7d28bd1ca8b994e946efe67afcd1379f9b66adbf99278820c60e20e9beee9c1 , build time : Wed, 20 Sep 2023 02:44:47 UTC
-  
-yajl-2.1.0-2.ph5.x86_64.rpm | size : 40K , sha256 : 497025fb3313eba8411fcc390c1d55c37cbc68dfca2ba6b153ca9e8e9928d817 , build time : Wed, 20 Sep 2023 02:50:48 UTC
-  
-yajl-devel-2.1.0-2.ph5.x86_64.rpm | size : 32K , sha256 : 5cf81cc83de37349393ef3b8bfcee000c6e25a91e2cc7a9eb7631c4b25fbc220 , build time : Wed, 20 Sep 2023 02:50:48 UTC

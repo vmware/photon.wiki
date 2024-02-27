@@ -31,7 +31,7 @@ nodejs - ['[CVE-2024-22017](https://nvd.nist.gov/vuln/detail/CVE-2024-22017)', '
 
 ### Moderate
   
-nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)', '[CVE-2024-21890](https://nvd.nist.gov/vuln/detail/CVE-2024-21890)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)']
+nodejs - ['[CVE-2024-21890](https://nvd.nist.gov/vuln/detail/CVE-2024-21890)', '[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)']
 
 ## Solution
   

@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux-rt - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
-  
 linux-aws - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
+  
+linux-rt - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
   
 linux - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
   
@@ -35,14 +35,8 @@ linux-secure - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-4326
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.78-1.ph4.x86_64.rpm | size : 28M , sha256 : fe9df337c3c823e236d2f9869efec085ca6b67f7637d75a219ded67ea5716b29 , build time : Thu, 11 Nov 2021 04:45:14 UTC
-  
-linux-rt-devel-5.10.78-1.ph4.x86_64.rpm | size : 12M , sha256 : 720962558719a667728877e9a6a47410b1893c7996babe206f10fe43c4f5e4d2 , build time : Thu, 11 Nov 2021 02:53:51 UTC
-  
-linux-rt-docs-5.10.78-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 645f573e487ae799762227478b8dda74223859308f7c3b9bf2e50a96a0796383 , build time : Thu, 11 Nov 2021 02:53:51 UTC
   
 linux-aws-5.10.78-1.ph4.x86_64.rpm | size : 23M , sha256 : 9febba15831248a3dc147785a576b3e459c3488cdcab86ef1c0b692c648911cf , build time : Thu, 11 Nov 2021 02:53:42 UTC
   
@@ -55,6 +49,12 @@ linux-aws-drivers-gpu-5.10.78-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 03910806
 linux-aws-oprofile-5.10.78-1.ph4.x86_64.rpm | size : 40K , sha256 : 8b6262d49a754f09bfbf9a54e39c58d94390a299048dce65afcd85c618c458ac , build time : Thu, 11 Nov 2021 02:53:42 UTC
   
 linux-aws-sound-5.10.78-1.ph4.x86_64.rpm | size : 252K , sha256 : 746658eba28fc6e3f5799d01443bf7743aa42957fb9acb03595c220e88014ab1 , build time : Thu, 11 Nov 2021 02:53:42 UTC
+  
+linux-rt-5.10.78-1.ph4.x86_64.rpm | size : 28M , sha256 : fe9df337c3c823e236d2f9869efec085ca6b67f7637d75a219ded67ea5716b29 , build time : Thu, 11 Nov 2021 04:45:14 UTC
+  
+linux-rt-devel-5.10.78-1.ph4.x86_64.rpm | size : 12M , sha256 : 720962558719a667728877e9a6a47410b1893c7996babe206f10fe43c4f5e4d2 , build time : Thu, 11 Nov 2021 02:53:51 UTC
+  
+linux-rt-docs-5.10.78-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 645f573e487ae799762227478b8dda74223859308f7c3b9bf2e50a96a0796383 , build time : Thu, 11 Nov 2021 02:53:51 UTC
   
 linux-5.10.78-1.ph4.x86_64.rpm | size : 29M , sha256 : 076e7c0f28b7ad877de36cb93e1124e0dfadaa5751fee552b7c7257851906aed , build time : Thu, 11 Nov 2021 04:44:48 UTC
   
