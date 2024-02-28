@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'linux-rt', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-secure - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
+  
 linux - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
 linux-rt - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
-  
-linux-secure - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
 linux-aws - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
@@ -35,13 +35,13 @@ linux-esx - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)'
 
 ### Moderate
   
-linux - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+linux-secure - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
+  
+linux - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
   
 linux-rt - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
   
-linux-secure - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
-  
-linux-aws - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+linux-aws - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
   
 linux-esx - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
 
@@ -49,8 +49,18 @@ linux-esx - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-rt', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.145-4.ph3.x86_64.rpm | size : 23M , sha256 : 9d5fd5407a1ab07ae2279e255280f8f33d9288b0ad66d26d6469dff978cbb9fb , build time : Sat, 26 Sep 2020 03:42:06 UTC
+  
+linux-secure-devel-4.19.145-4.ph3.x86_64.rpm | size : 13M , sha256 : 8f872f84eda6e0efc846fb2c7fac6291bc448888263a4bae0f821559dffac500 , build time : Sat, 26 Sep 2020 02:54:26 UTC
+  
+linux-secure-docs-4.19.145-4.ph3.x86_64.rpm | size : 8.2M , sha256 : cc6180755e1582d87cc79c9bb1f4cb9fb531a30d8fb25adf90c5f5bf3b4d4625 , build time : Sat, 26 Sep 2020 02:54:26 UTC
+  
+linux-secure-hmacgen-4.19.145-4.ph3.x86_64.rpm | size : 28K , sha256 : 5cff4e6de4b375cc847dc5ea450c685e55c0b2b04e0c55ad8197e9529b3de304 , build time : Sat, 26 Sep 2020 02:54:26 UTC
+  
+linux-secure-lkcm-4.19.145-4.ph3.x86_64.rpm | size : 28K , sha256 : 05c2ace764db334f312bc5aab25532439568181c52b96fe2816001bad0ffefb3 , build time : Sat, 26 Sep 2020 02:54:26 UTC
   
 linux-4.19.145-4.ph3.x86_64.rpm | size : 22M , sha256 : fbf1637abfcf33096aec8c1156893e7c93e8da22fb2a96cad8ff643ca6ce3ff6 , build time : Sat, 26 Sep 2020 03:43:10 UTC
   
@@ -115,16 +125,6 @@ linux-rt-4.19.145-4.ph3.x86_64.rpm | size : 21M , sha256 : 2c230a404f3c68f2b977d
 linux-rt-devel-4.19.145-4.ph3.x86_64.rpm | size : 13M , sha256 : b275194a34fb50968a46543a192831c5889058041fd3bd25512c62bba3262ffc , build time : Sat, 26 Sep 2020 02:55:03 UTC
   
 linux-rt-docs-4.19.145-4.ph3.x86_64.rpm | size : 8.2M , sha256 : b9f8df0a674c5521431bdc6aca34775f5a27c245530601db7f3347baed513b36 , build time : Sat, 26 Sep 2020 02:55:03 UTC
-  
-linux-secure-4.19.145-4.ph3.x86_64.rpm | size : 23M , sha256 : 9d5fd5407a1ab07ae2279e255280f8f33d9288b0ad66d26d6469dff978cbb9fb , build time : Sat, 26 Sep 2020 03:42:06 UTC
-  
-linux-secure-devel-4.19.145-4.ph3.x86_64.rpm | size : 13M , sha256 : 8f872f84eda6e0efc846fb2c7fac6291bc448888263a4bae0f821559dffac500 , build time : Sat, 26 Sep 2020 02:54:26 UTC
-  
-linux-secure-docs-4.19.145-4.ph3.x86_64.rpm | size : 8.2M , sha256 : cc6180755e1582d87cc79c9bb1f4cb9fb531a30d8fb25adf90c5f5bf3b4d4625 , build time : Sat, 26 Sep 2020 02:54:26 UTC
-  
-linux-secure-hmacgen-4.19.145-4.ph3.x86_64.rpm | size : 28K , sha256 : 5cff4e6de4b375cc847dc5ea450c685e55c0b2b04e0c55ad8197e9529b3de304 , build time : Sat, 26 Sep 2020 02:54:26 UTC
-  
-linux-secure-lkcm-4.19.145-4.ph3.x86_64.rpm | size : 28K , sha256 : 05c2ace764db334f312bc5aab25532439568181c52b96fe2816001bad0ffefb3 , build time : Sat, 26 Sep 2020 02:54:26 UTC
   
 linux-aws-4.19.145-4.ph3.x86_64.rpm | size : 17M , sha256 : a241dcf534cd6d679552cebda04b8f24ae1b384e2108019ac9989c6cfde7e69d , build time : Sat, 26 Sep 2020 02:55:51 UTC
   

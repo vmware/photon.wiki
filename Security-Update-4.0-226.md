@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'linux-rt', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-secure - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+  
 linux - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
 linux-rt - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
-  
-linux-secure - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
 linux-aws - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
@@ -37,8 +37,14 @@ linux-esx - ['[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', 
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-rt', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-5.10.118-8.ph4.x86_64.rpm | size : 26M , sha256 : d94f1558987471aa121d321cec6b90ae60465d4ab3f6c947694950ca37f62868 , build time : Wed, 10 Aug 2022 11:07:56 UTC
+  
+linux-secure-devel-5.10.118-8.ph4.x86_64.rpm | size : 12M , sha256 : d5b046ed9d717a62bc1347321ba394fd496a777409e3b88b69943b902164982e , build time : Wed, 10 Aug 2022 09:22:06 UTC
+  
+linux-secure-docs-5.10.118-8.ph4.x86_64.rpm | size : 7.8M , sha256 : 844bf700d452d95b0415349ec938d149a765ad8df3710d81b43e210ecd79c3b6 , build time : Wed, 10 Aug 2022 09:22:06 UTC
   
 linux-5.10.118-12.ph4.x86_64.rpm | size : 30M , sha256 : 6ddd85d1649170fe868508d191c5dd09e675e2aa360c87adbd9c3e7473adb70c , build time : Wed, 10 Aug 2022 11:06:33 UTC
   
@@ -93,12 +99,6 @@ linux-rt-5.10.118-17.ph4.x86_64.rpm | size : 29M , sha256 : da2adb48ae08350d240b
 linux-rt-devel-5.10.118-17.ph4.x86_64.rpm | size : 12M , sha256 : 2270ea53b4e3bac848c60689301324611a933f73d0a03666a2445c11cc85cc19 , build time : Wed, 10 Aug 2022 09:22:16 UTC
   
 linux-rt-docs-5.10.118-17.ph4.x86_64.rpm | size : 7.8M , sha256 : 0fb30768c4469b80c1412b92d6e18779e09fcd5a9fa4a60e6820b77f3401ec71 , build time : Wed, 10 Aug 2022 09:22:16 UTC
-  
-linux-secure-5.10.118-8.ph4.x86_64.rpm | size : 26M , sha256 : d94f1558987471aa121d321cec6b90ae60465d4ab3f6c947694950ca37f62868 , build time : Wed, 10 Aug 2022 11:07:56 UTC
-  
-linux-secure-devel-5.10.118-8.ph4.x86_64.rpm | size : 12M , sha256 : d5b046ed9d717a62bc1347321ba394fd496a777409e3b88b69943b902164982e , build time : Wed, 10 Aug 2022 09:22:06 UTC
-  
-linux-secure-docs-5.10.118-8.ph4.x86_64.rpm | size : 7.8M , sha256 : 844bf700d452d95b0415349ec938d149a765ad8df3710d81b43e210ecd79c3b6 , build time : Wed, 10 Aug 2022 09:22:06 UTC
   
 linux-aws-5.10.118-8.ph4.x86_64.rpm | size : 23M , sha256 : 5366f6c21d6c2736a9f403e2d42a11a7d08f0588fc3b83ed768df081e6bb3856 , build time : Wed, 10 Aug 2022 09:22:07 UTC
   
