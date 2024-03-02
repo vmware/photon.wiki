@@ -27,7 +27,7 @@ samba-client - ['[CVE-2023-3961](https://nvd.nist.gov/vuln/detail/CVE-2023-3961)
 
 ### Important
   
-gstreamer - ['[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)', '[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)']
+gstreamer - ['[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)', '[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)']
 
 ### Moderate
   
