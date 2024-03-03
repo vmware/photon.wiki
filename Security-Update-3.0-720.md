@@ -18,10 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-aws - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
 linux-rt - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
@@ -29,16 +31,28 @@ linux - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
 linux-secure - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
-linux-aws - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
-  
 linux-esx - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-aws-4.19.305-2.ph3.x86_64.rpm | size : 17M , sha256 : e97d23215cf8070608b3d19e5d369d85c9e6b6596af0374d6acb98938651717a , build time : Wed, 31 Jan 2024 08:50:45 UTC
+  
+linux-aws-devel-4.19.305-2.ph3.x86_64.rpm | size : 13M , sha256 : 54cba2fd5cc67bc46f455814562e7d742f821e53b4a29bab11512f4636cb09f5 , build time : Wed, 31 Jan 2024 08:50:45 UTC
+  
+linux-aws-docs-4.19.305-2.ph3.x86_64.rpm | size : 8.2M , sha256 : dd3083e99ec945ee1167583c2aa4b061328d35054eae811c5679af09df754367 , build time : Wed, 31 Jan 2024 08:50:45 UTC
+  
+linux-aws-drivers-gpu-4.19.305-2.ph3.x86_64.rpm | size : 1.6M , sha256 : 2d5c7b4ac98c5546d835f727dc6948afc05c60ce1c223f6b6cbcecd38eb34d90 , build time : Wed, 31 Jan 2024 08:50:45 UTC
+  
+linux-aws-hmacgen-4.19.305-2.ph3.x86_64.rpm | size : 32K , sha256 : f2903f53484385f0c7297c79a77081ff9cbba99231f120a47ad914cf00bc3768 , build time : Wed, 31 Jan 2024 08:50:45 UTC
+  
+linux-aws-oprofile-4.19.305-2.ph3.x86_64.rpm | size : 48K , sha256 : e658f43c2f559f3b6622c995269cd58f533347eb4f2bbe365d301490e3bda708 , build time : Wed, 31 Jan 2024 08:50:45 UTC
+  
+linux-aws-sound-4.19.305-2.ph3.x86_64.rpm | size : 260K , sha256 : ec748b4edafc4f67459c7ce6fa50c1547be9a1faf5476b86876f7d186b7ba3ef , build time : Wed, 31 Jan 2024 08:50:45 UTC
   
 linux-rt-4.19.305-2.ph3.x86_64.rpm | size : 21M , sha256 : ea3468b0586dbfcace5dd75869463cbf3255fab33487ac50c55b1e0943bac4ac , build time : Wed, 31 Jan 2024 10:41:46 UTC
   
@@ -169,20 +183,6 @@ linux-secure-docs-4.19.305-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 20cb79e2565
 linux-secure-hmacgen-4.19.305-2.ph3.x86_64.rpm | size : 40K , sha256 : 3ba80ff5473edc30eb5d3f570de9cc9fe3648a97259fd48495d45c9c86c8b18c , build time : Wed, 31 Jan 2024 08:51:19 UTC
   
 linux-secure-lkcm-4.19.305-2.ph3.x86_64.rpm | size : 40K , sha256 : 3fe9fa11ef4013526df4702a4d41cba325fa087e1c6a0c5c90c73fe48dae53db , build time : Wed, 31 Jan 2024 08:51:19 UTC
-  
-linux-aws-4.19.305-2.ph3.x86_64.rpm | size : 17M , sha256 : e97d23215cf8070608b3d19e5d369d85c9e6b6596af0374d6acb98938651717a , build time : Wed, 31 Jan 2024 08:50:45 UTC
-  
-linux-aws-devel-4.19.305-2.ph3.x86_64.rpm | size : 13M , sha256 : 54cba2fd5cc67bc46f455814562e7d742f821e53b4a29bab11512f4636cb09f5 , build time : Wed, 31 Jan 2024 08:50:45 UTC
-  
-linux-aws-docs-4.19.305-2.ph3.x86_64.rpm | size : 8.2M , sha256 : dd3083e99ec945ee1167583c2aa4b061328d35054eae811c5679af09df754367 , build time : Wed, 31 Jan 2024 08:50:45 UTC
-  
-linux-aws-drivers-gpu-4.19.305-2.ph3.x86_64.rpm | size : 1.6M , sha256 : 2d5c7b4ac98c5546d835f727dc6948afc05c60ce1c223f6b6cbcecd38eb34d90 , build time : Wed, 31 Jan 2024 08:50:45 UTC
-  
-linux-aws-hmacgen-4.19.305-2.ph3.x86_64.rpm | size : 32K , sha256 : f2903f53484385f0c7297c79a77081ff9cbba99231f120a47ad914cf00bc3768 , build time : Wed, 31 Jan 2024 08:50:45 UTC
-  
-linux-aws-oprofile-4.19.305-2.ph3.x86_64.rpm | size : 48K , sha256 : e658f43c2f559f3b6622c995269cd58f533347eb4f2bbe365d301490e3bda708 , build time : Wed, 31 Jan 2024 08:50:45 UTC
-  
-linux-aws-sound-4.19.305-2.ph3.x86_64.rpm | size : 260K , sha256 : ec748b4edafc4f67459c7ce6fa50c1547be9a1faf5476b86876f7d186b7ba3ef , build time : Wed, 31 Jan 2024 08:50:45 UTC
   
 linux-esx-4.19.305-2.ph3.x86_64.rpm | size : 12M , sha256 : 99414a1b8386a8f5212d298e8c99ef5cf3582fd3680e736f01894a25a67c4880 , build time : Wed, 31 Jan 2024 10:43:40 UTC
   

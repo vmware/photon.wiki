@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0536
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2023-12-28
   
@@ -21,13 +21,11 @@ Affected Release: 4.0
 Updates of ['shadow', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-openssh - ['[CVE-2023-51385](https://nvd.nist.gov/vuln/detail/CVE-2023-51385)']
-
 ### Moderate
   
 shadow - ['[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)']
+  
+openssh - ['[CVE-2023-51385](https://nvd.nist.gov/vuln/detail/CVE-2023-51385)']
 
 ## Solution
   
