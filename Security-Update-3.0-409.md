@@ -18,57 +18,71 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['httpd', 'linux', 'linux-aws', 'linux-rt', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-esx', 'linux-rt', 'linux', 'linux-aws', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2022-31813](https://nvd.nist.gov/vuln/detail/CVE-2022-31813)', '[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)']
+httpd - ['[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)', '[CVE-2022-31813](https://nvd.nist.gov/vuln/detail/CVE-2022-31813)']
 
 ### Important
   
-httpd - ['[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)']
+linux-secure - ['[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
-linux - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
+linux-esx - ['[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
-linux-aws - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
+linux-rt - ['[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
-linux-rt - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
+linux - ['[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)']
   
-linux-esx - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
+linux-aws - ['[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
-linux-secure - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
+httpd - ['[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)']
 
 ### Moderate
   
+linux-secure - ['[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)']
+  
+linux-esx - ['[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)']
+  
+linux-rt - ['[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)']
+  
+linux - ['[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)', '[CVE-2022-2503](https://nvd.nist.gov/vuln/detail/CVE-2022-2503)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)']
+  
+linux-aws - ['[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)']
+  
 httpd - ['[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)', '[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)']
-  
-linux - ['[CVE-2022-2503](https://nvd.nist.gov/vuln/detail/CVE-2022-2503)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)']
-  
-linux-aws - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
-  
-linux-rt - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
-  
-linux-esx - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
-  
-linux-secure - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-rt', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-rt', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-httpd-2.4.54-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 116b1e3569c56baf948c41d28ccd78b08f14de7bd99932b7bcc2dc0742bf4a19 , build time : Thu, 23 Jun 2022 02:44:10 UTC
+linux-secure-4.19.247-1.ph3.x86_64.rpm | size : 24M , sha256 : d519d96d31562f3ca72d8a356303a6725a3a5c5e29613044c93865a9513dab3c , build time : Thu, 23 Jun 2022 03:52:06 UTC
   
-httpd-devel-2.4.54-1.ph3.x86_64.rpm | size : 208K , sha256 : dea5e29f6618fa3a4d2268a3d9040fa9b1c9b769ed40636e83d89cb2c46c0683 , build time : Thu, 23 Jun 2022 02:44:10 UTC
+linux-secure-devel-4.19.247-1.ph3.x86_64.rpm | size : 13M , sha256 : f1174644334aafe1543a7ab039a9c66e283ec636e86fa324692e47c5dd7d4506 , build time : Thu, 23 Jun 2022 03:05:21 UTC
   
-httpd-docs-2.4.54-1.ph3.x86_64.rpm | size : 5.5M , sha256 : 1cc896fb5a0633cfe4e417adafa28db639960e15a9b427d12a7f85121121654a , build time : Thu, 23 Jun 2022 02:44:10 UTC
+linux-secure-docs-4.19.247-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 6949f1566bb072230cdbd24b77b6258d1d2525f9b0e4dd3888e59c45791b9b44 , build time : Thu, 23 Jun 2022 03:05:21 UTC
   
-httpd-mod_jk-1.2.48-3.ph3.x86_64.rpm | size : 204K , sha256 : 99d02c8ea94bfd43676091f62ae390ce1f704e8e450d1e3c91c8e77e1a2c1130 , build time : Thu, 23 Jun 2022 02:52:38 UTC
+linux-secure-hmacgen-4.19.247-1.ph3.x86_64.rpm | size : 36K , sha256 : ecb1373fc4b907d31d4d63af5a8349307372e07dd5b548c1372f20a2f23fd195 , build time : Thu, 23 Jun 2022 03:05:21 UTC
   
-httpd-tools-2.4.54-1.ph3.x86_64.rpm | size : 24K , sha256 : 4db0602ad6c3e965c3df8b93d49597a10bff13325bc7911d91c6f5e1c2587723 , build time : Thu, 23 Jun 2022 02:44:10 UTC
+linux-secure-lkcm-4.19.247-1.ph3.x86_64.rpm | size : 36K , sha256 : 787211c5b4ac3c913b128193f20442b48bd2fa7464e9302c222f4b0015494888 , build time : Thu, 23 Jun 2022 03:05:21 UTC
+  
+linux-esx-4.19.247-1.ph3.x86_64.rpm | size : 11M , sha256 : d847a83157d152be635719bf7be95baa5f5668eda96d6c1a851a65cd0c23d6bd , build time : Thu, 23 Jun 2022 03:52:33 UTC
+  
+linux-esx-devel-4.19.247-1.ph3.x86_64.rpm | size : 13M , sha256 : ace24580b0eeca5ac622ac3c437c9d45c875d70db75244153ac55ac0dbddf850 , build time : Thu, 23 Jun 2022 03:04:43 UTC
+  
+linux-esx-docs-4.19.247-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 676b8e2b70c4d357cbc6309987d19b19a5dae2460dcbae926e88be9a14d47c29 , build time : Thu, 23 Jun 2022 03:04:43 UTC
+  
+linux-esx-hmacgen-4.19.247-1.ph3.x86_64.rpm | size : 44K , sha256 : 94dcec781e98a6eb3d07430946a4f84361656d01c885aeaefa22e15ab111925f , build time : Thu, 23 Jun 2022 03:04:43 UTC
+  
+linux-rt-4.19.247-2.ph3.x86_64.rpm | size : 22M , sha256 : 83263bb25d91695259a472be3fc497101573644a8fe90e0bd3ee16087976126a , build time : Thu, 23 Jun 2022 03:52:10 UTC
+  
+linux-rt-devel-4.19.247-2.ph3.x86_64.rpm | size : 13M , sha256 : 6e0f1feb86acedb701f30978c4e3e77ea8ccf41309891f44a32ecadb6f32fb42 , build time : Thu, 23 Jun 2022 03:08:29 UTC
+  
+linux-rt-docs-4.19.247-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7ba5aeb34e47a61bcf4841375fed4f2c0be653d2fd0692183b14dfc630fa8921 , build time : Thu, 23 Jun 2022 03:08:29 UTC
   
 linux-4.19.247-2.ph3.x86_64.rpm | size : 23M , sha256 : 31aac9d68375b9d846e5c77ad7c9ff927be2abfb5530ddb1632dd77303338f5d , build time : Thu, 23 Jun 2022 03:52:27 UTC
   
@@ -144,26 +158,12 @@ linux-aws-oprofile-4.19.247-2.ph3.x86_64.rpm | size : 44K , sha256 : 7abd0a82511
   
 linux-aws-sound-4.19.247-2.ph3.x86_64.rpm | size : 256K , sha256 : bea4cdcce110867590220a93825eff29fc01313c1287410b9667ece251823343 , build time : Thu, 23 Jun 2022 03:08:40 UTC
   
-linux-rt-4.19.247-2.ph3.x86_64.rpm | size : 22M , sha256 : 83263bb25d91695259a472be3fc497101573644a8fe90e0bd3ee16087976126a , build time : Thu, 23 Jun 2022 03:52:10 UTC
+httpd-2.4.54-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 116b1e3569c56baf948c41d28ccd78b08f14de7bd99932b7bcc2dc0742bf4a19 , build time : Thu, 23 Jun 2022 02:44:10 UTC
   
-linux-rt-devel-4.19.247-2.ph3.x86_64.rpm | size : 13M , sha256 : 6e0f1feb86acedb701f30978c4e3e77ea8ccf41309891f44a32ecadb6f32fb42 , build time : Thu, 23 Jun 2022 03:08:29 UTC
+httpd-devel-2.4.54-1.ph3.x86_64.rpm | size : 208K , sha256 : dea5e29f6618fa3a4d2268a3d9040fa9b1c9b769ed40636e83d89cb2c46c0683 , build time : Thu, 23 Jun 2022 02:44:10 UTC
   
-linux-rt-docs-4.19.247-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7ba5aeb34e47a61bcf4841375fed4f2c0be653d2fd0692183b14dfc630fa8921 , build time : Thu, 23 Jun 2022 03:08:29 UTC
+httpd-docs-2.4.54-1.ph3.x86_64.rpm | size : 5.5M , sha256 : 1cc896fb5a0633cfe4e417adafa28db639960e15a9b427d12a7f85121121654a , build time : Thu, 23 Jun 2022 02:44:10 UTC
   
-linux-esx-4.19.247-1.ph3.x86_64.rpm | size : 11M , sha256 : d847a83157d152be635719bf7be95baa5f5668eda96d6c1a851a65cd0c23d6bd , build time : Thu, 23 Jun 2022 03:52:33 UTC
+httpd-mod_jk-1.2.48-3.ph3.x86_64.rpm | size : 204K , sha256 : 99d02c8ea94bfd43676091f62ae390ce1f704e8e450d1e3c91c8e77e1a2c1130 , build time : Thu, 23 Jun 2022 02:52:38 UTC
   
-linux-esx-devel-4.19.247-1.ph3.x86_64.rpm | size : 13M , sha256 : ace24580b0eeca5ac622ac3c437c9d45c875d70db75244153ac55ac0dbddf850 , build time : Thu, 23 Jun 2022 03:04:43 UTC
-  
-linux-esx-docs-4.19.247-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 676b8e2b70c4d357cbc6309987d19b19a5dae2460dcbae926e88be9a14d47c29 , build time : Thu, 23 Jun 2022 03:04:43 UTC
-  
-linux-esx-hmacgen-4.19.247-1.ph3.x86_64.rpm | size : 44K , sha256 : 94dcec781e98a6eb3d07430946a4f84361656d01c885aeaefa22e15ab111925f , build time : Thu, 23 Jun 2022 03:04:43 UTC
-  
-linux-secure-4.19.247-1.ph3.x86_64.rpm | size : 24M , sha256 : d519d96d31562f3ca72d8a356303a6725a3a5c5e29613044c93865a9513dab3c , build time : Thu, 23 Jun 2022 03:52:06 UTC
-  
-linux-secure-devel-4.19.247-1.ph3.x86_64.rpm | size : 13M , sha256 : f1174644334aafe1543a7ab039a9c66e283ec636e86fa324692e47c5dd7d4506 , build time : Thu, 23 Jun 2022 03:05:21 UTC
-  
-linux-secure-docs-4.19.247-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 6949f1566bb072230cdbd24b77b6258d1d2525f9b0e4dd3888e59c45791b9b44 , build time : Thu, 23 Jun 2022 03:05:21 UTC
-  
-linux-secure-hmacgen-4.19.247-1.ph3.x86_64.rpm | size : 36K , sha256 : ecb1373fc4b907d31d4d63af5a8349307372e07dd5b548c1372f20a2f23fd195 , build time : Thu, 23 Jun 2022 03:05:21 UTC
-  
-linux-secure-lkcm-4.19.247-1.ph3.x86_64.rpm | size : 36K , sha256 : 787211c5b4ac3c913b128193f20442b48bd2fa7464e9302c222f4b0015494888 , build time : Thu, 23 Jun 2022 03:05:21 UTC
+httpd-tools-2.4.54-1.ph3.x86_64.rpm | size : 24K , sha256 : 4db0602ad6c3e965c3df8b93d49597a10bff13325bc7911d91c6f5e1c2587723 , build time : Thu, 23 Jun 2022 02:44:10 UTC
