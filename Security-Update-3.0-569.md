@@ -23,7 +23,7 @@ Updates of ['libxml2'] packages of Photon OS have been released.
 
 ### Moderate
   
-libxml2 - ['[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)', '[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)']
+libxml2 - ['[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)', '[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)']
 
 ## Solution
   
