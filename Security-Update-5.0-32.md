@@ -23,17 +23,17 @@ Updates of ['openjdk11', 'sysstat'] packages of Photon OS have been released.
 
 ### Important
   
-openjdk11 - ['[CVE-2020-14152](https://nvd.nist.gov/vuln/detail/CVE-2020-14152)', '[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)', '[CVE-2020-14153](https://nvd.nist.gov/vuln/detail/CVE-2020-14153)']
+openjdk11 - ['[CVE-2020-14152](https://nvd.nist.gov/vuln/detail/CVE-2020-14152)', '[CVE-2020-14153](https://nvd.nist.gov/vuln/detail/CVE-2020-14153)', '[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)']
   
-sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)', '[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
+sysstat - ['[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)', '[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
 
 ### Moderate
   
-openjdk11 - ['[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)']
+openjdk11 - ['[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)']
 
 ### Low
   
-openjdk11 - ['[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
+openjdk11 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
 
 ## Solution
   
