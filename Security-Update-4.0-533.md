@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['glibc', 'python3-cryptography'] packages of Photon OS have been released.
+Updates of ['python3-cryptography', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -36,6 +36,8 @@ Update the affected packages (tdnf update package)
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+python3-cryptography-41.0.7-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 029687c2b4490a96efd3d0407b95de3c69241a40b1315f02a8e27d30484657bc , build time : Sat, 23 Dec 2023 02:55:43 UTC
+  
 glibc-2.32-13.ph4.x86_64.rpm | size : 2.7M , sha256 : 07572c66bf925565ca2dd84dea950c582752ac8ac45820079991816ca3579693 , build time : Sat, 23 Dec 2023 02:51:58 UTC
   
 glibc-devel-2.32-13.ph4.x86_64.rpm | size : 1.9M , sha256 : e62a64278088e842d96a8c044f661d508e45214eacd452e577a93e578af8ecd8 , build time : Sat, 23 Dec 2023 02:51:58 UTC
@@ -49,5 +51,3 @@ glibc-lang-2.32-13.ph4.x86_64.rpm | size : 720K , sha256 : ebef69c14c954bba84e06
 glibc-nscd-2.32-13.ph4.x86_64.rpm | size : 80K , sha256 : 7f2c42037aa1093aa1f89a8ac31ff5743b843b8fb57a1d3e3d85718ddd6476b6 , build time : Sat, 23 Dec 2023 02:51:58 UTC
   
 glibc-tools-2.32-13.ph4.x86_64.rpm | size : 332K , sha256 : 4d9d5b6572d419a09edf28e70bc9d26374a2108f712cb9ef499803e19fc76447 , build time : Sat, 23 Dec 2023 02:51:58 UTC
-  
-python3-cryptography-41.0.7-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 029687c2b4490a96efd3d0407b95de3c69241a40b1315f02a8e27d30484657bc , build time : Sat, 23 Dec 2023 02:55:43 UTC
