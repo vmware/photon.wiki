@@ -23,11 +23,11 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[CVE-2021-33196](https://nvd.nist.gov/vuln/detail/CVE-2021-33196)', '[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-33198](https://nvd.nist.gov/vuln/detail/CVE-2021-33198)', '[CVE-2021-33195](https://nvd.nist.gov/vuln/detail/CVE-2021-33195)']
+go - ['[CVE-2021-33198](https://nvd.nist.gov/vuln/detail/CVE-2021-33198)', '[CVE-2021-33196](https://nvd.nist.gov/vuln/detail/CVE-2021-33196)', '[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-33195](https://nvd.nist.gov/vuln/detail/CVE-2021-33195)']
 
 ### Moderate
   
-go - ['[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)', '[CVE-2021-33197](https://nvd.nist.gov/vuln/detail/CVE-2021-33197)', '[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)']
+go - ['[CVE-2021-33197](https://nvd.nist.gov/vuln/detail/CVE-2021-33197)', '[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)', '[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)']
 
 ## Solution
   
