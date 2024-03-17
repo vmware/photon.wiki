@@ -27,7 +27,7 @@ go - ['[CVE-2021-38297](https://nvd.nist.gov/vuln/detail/CVE-2021-38297)']
 
 ### Important
   
-go - ['[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)']
+go - ['[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)', '[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)']
 
 ### Moderate
   

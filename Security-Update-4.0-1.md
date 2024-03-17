@@ -27,7 +27,7 @@ glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[C
   
 openvswitch - ['[CVE-2020-35498](https://nvd.nist.gov/vuln/detail/CVE-2020-35498)']
   
-grub2 - ['[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)', '[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)', '[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)']
+grub2 - ['[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)', '[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)']
 
 ### Moderate
   
