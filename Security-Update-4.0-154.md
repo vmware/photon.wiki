@@ -25,7 +25,7 @@ Updates of ['polkit', 'go', 'vim', 'apache-tomcat'] packages of Photon OS have b
   
 go - ['[CVE-2021-44716](https://nvd.nist.gov/vuln/detail/CVE-2021-44716)']
   
-vim - ['[CVE-2022-0359](https://nvd.nist.gov/vuln/detail/CVE-2022-0359)', '[CVE-2022-0408](https://nvd.nist.gov/vuln/detail/CVE-2022-0408)', '[CVE-2022-0361](https://nvd.nist.gov/vuln/detail/CVE-2022-0361)']
+vim - ['[CVE-2022-0361](https://nvd.nist.gov/vuln/detail/CVE-2022-0361)', '[CVE-2022-0359](https://nvd.nist.gov/vuln/detail/CVE-2022-0359)', '[CVE-2022-0408](https://nvd.nist.gov/vuln/detail/CVE-2022-0408)']
   
 apache-tomcat - ['[CVE-2022-23181](https://nvd.nist.gov/vuln/detail/CVE-2022-23181)']
 
