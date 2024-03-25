@@ -25,7 +25,7 @@ Updates of ['aide', 'ImageMagick', 'expat', 'ruby'] packages of Photon OS have b
   
 aide - ['[CVE-2021-45417](https://nvd.nist.gov/vuln/detail/CVE-2021-45417)']
   
-expat - ['[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)', '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)']
+expat - ['[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)', '[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)']
   
 ruby - ['[CVE-2021-31799](https://nvd.nist.gov/vuln/detail/CVE-2021-31799)']
 

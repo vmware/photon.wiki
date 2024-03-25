@@ -35,7 +35,7 @@ openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)'
 
 ### Moderate
   
-python3 - ['[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)', '[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)']
+python3 - ['[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)', '[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)']
 
 ## Solution
   
