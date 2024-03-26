@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['postgresql14', 'openssl', 'vim', 'postgresql13'] packages of Photon OS have been released.
+Updates of ['postgresql14', 'vim', 'openssl', 'postgresql13'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,9 +29,9 @@ postgresql13 - ['[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-3941
 
 ### Moderate
   
-openssl - ['[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)']
-  
 vim - ['[CVE-2023-3896](https://nvd.nist.gov/vuln/detail/CVE-2023-3896)']
+  
+openssl - ['[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)']
 
 ## Solution
   
@@ -45,6 +45,10 @@ postgresql14-devel-14.9-1.ph4.x86_64.rpm | size : 1.3M , sha256 : 1b06379b14ef88
   
 postgresql14-libs-14.9-1.ph4.x86_64.rpm | size : 872K , sha256 : 1c5a5142386080b03f3419189c3b334ef8bf5a68d44d5990b680642c70fbfca1 , build time : Mon, 14 Aug 2023 03:00:13 UTC
   
+vim-9.0.1664-1.ph4.x86_64.rpm | size : 1.6M , sha256 : c6ea998373af8ae0955ee36f294596205034689c710cd8693a12508398881cdd , build time : Mon, 14 Aug 2023 03:00:05 UTC
+  
+vim-extra-9.0.1664-1.ph4.x86_64.rpm | size : 7.4M , sha256 : 6763e36f084ee836d1de0655065f944276e91c227445ceb1df9f35968d226530 , build time : Mon, 14 Aug 2023 03:00:05 UTC
+  
 openssl-3.0.9-4.ph4.x86_64.rpm | size : 2.3M , sha256 : 1b344c4d03f860bb3b53046dd74df4ac9e9553f490965896df46b9e0f768b511 , build time : Mon, 14 Aug 2023 02:56:00 UTC
   
 openssl-c_rehash-3.0.9-4.ph4.x86_64.rpm | size : 16K , sha256 : abbfb1dffbcc513bf6724b585ecf659a91de2bb1a6b32ebee3335b8f88a7f0d4 , build time : Mon, 14 Aug 2023 02:56:00 UTC
@@ -54,10 +58,6 @@ openssl-devel-3.0.9-4.ph4.x86_64.rpm | size : 4.8M , sha256 : 0b4e72eae9ea9222fb
 openssl-docs-3.0.9-4.ph4.x86_64.rpm | size : 2.0M , sha256 : ab05f28b7935d9b00e3d8bfecc1c5778eaf129cecab51d6cc289e8be9df41ac1 , build time : Mon, 14 Aug 2023 02:56:00 UTC
   
 openssl-perl-3.0.9-4.ph4.x86_64.rpm | size : 20K , sha256 : fa89adc66bc7be996c1654b0f83b3f0507629995b324ddcb49ae02b65464d63f , build time : Mon, 14 Aug 2023 02:56:00 UTC
-  
-vim-9.0.1664-1.ph4.x86_64.rpm | size : 1.6M , sha256 : c6ea998373af8ae0955ee36f294596205034689c710cd8693a12508398881cdd , build time : Mon, 14 Aug 2023 03:00:05 UTC
-  
-vim-extra-9.0.1664-1.ph4.x86_64.rpm | size : 7.4M , sha256 : 6763e36f084ee836d1de0655065f944276e91c227445ceb1df9f35968d226530 , build time : Mon, 14 Aug 2023 03:00:05 UTC
   
 postgresql13-13.12-1.ph4.x86_64.rpm | size : 5.1M , sha256 : 2783c2024495e13eca15fad80d87ec5081a424c1b7d43bc375f5111a98e865ca , build time : Mon, 14 Aug 2023 03:00:13 UTC
   
