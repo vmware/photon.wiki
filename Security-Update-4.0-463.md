@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['hwloc', 'sqlite', 'open-vm-tools'] packages of Photon OS have been released.
+Updates of ['hwloc', 'open-vm-tools', 'sqlite'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -43,12 +43,6 @@ hwloc-devel-2.3.0-2.ph4.x86_64.rpm | size : 72K , sha256 : 1a73f97ace1c87f112d4d
   
 hwloc-docs-2.3.0-2.ph4.x86_64.rpm | size : 64K , sha256 : dc36fd430fd27a022f1dec7c88f65f60557dfd41ab298d33a8deaa584aefed04 , build time : Fri, 01 Sep 2023 02:59:06 UTC
   
-sqlite-3.38.5-3.ph4.x86_64.rpm | size : 788K , sha256 : ebde7edce97ed1a0c36e2015b107c2fcb9ad4dbcea701cbf14d1e3ede97f8a0f , build time : Fri, 01 Sep 2023 02:57:42 UTC
-  
-sqlite-devel-3.38.5-3.ph4.x86_64.rpm | size : 144K , sha256 : 32abe79a6396fc23fff2ac9452368f7489686e5de870b17cd66a54c42355a29b , build time : Fri, 01 Sep 2023 02:57:42 UTC
-  
-sqlite-libs-3.38.5-3.ph4.x86_64.rpm | size : 644K , sha256 : da574957cf492d0a8bb5ddd53cb2a4b7bf6e41ea95e1d57ca869ed66a8924c64 , build time : Fri, 01 Sep 2023 02:57:42 UTC
-  
 open-vm-tools-12.2.5-2.ph4.x86_64.rpm | size : 828K , sha256 : 555d1122fa5562a3281be6e994e28d98392c75986b71913320c19c70f46f1625 , build time : Fri, 01 Sep 2023 02:59:14 UTC
   
 open-vm-tools-devel-12.2.5-2.ph4.x86_64.rpm | size : 40K , sha256 : 00e6a0473d2d4401399c51feb85766930db5476be88d02ae842f3ba1c6a12268 , build time : Fri, 01 Sep 2023 02:59:14 UTC
@@ -56,3 +50,9 @@ open-vm-tools-devel-12.2.5-2.ph4.x86_64.rpm | size : 40K , sha256 : 00e6a0473d2d
 open-vm-tools-gosc-12.2.5-2.ph4.x86_64.rpm | size : 36K , sha256 : 66c83609a18e1bb93854851a718dfe2c2f3682a8b2ce53bb5b4be52fb32b3d4b , build time : Fri, 01 Sep 2023 02:59:14 UTC
   
 open-vm-tools-sdmp-12.2.5-2.ph4.x86_64.rpm | size : 32K , sha256 : ff02959da9b6390375165ece2ce39516ed06d58283272f09a9f440bdb654fca4 , build time : Fri, 01 Sep 2023 02:59:14 UTC
+  
+sqlite-3.38.5-3.ph4.x86_64.rpm | size : 788K , sha256 : ebde7edce97ed1a0c36e2015b107c2fcb9ad4dbcea701cbf14d1e3ede97f8a0f , build time : Fri, 01 Sep 2023 02:57:42 UTC
+  
+sqlite-devel-3.38.5-3.ph4.x86_64.rpm | size : 144K , sha256 : 32abe79a6396fc23fff2ac9452368f7489686e5de870b17cd66a54c42355a29b , build time : Fri, 01 Sep 2023 02:57:42 UTC
+  
+sqlite-libs-3.38.5-3.ph4.x86_64.rpm | size : 644K , sha256 : da574957cf492d0a8bb5ddd53cb2a4b7bf6e41ea95e1d57ca869ed66a8924c64 , build time : Fri, 01 Sep 2023 02:57:42 UTC

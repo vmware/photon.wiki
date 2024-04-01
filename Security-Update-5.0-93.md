@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openvswitch', 'python3', 'redis', 'apache-tomcat', 'syslog-ng'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'redis', 'python3', 'apache-tomcat', 'syslog-ng'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -53,6 +53,8 @@ openvswitch-devel-static-3.0.2-3.ph5.x86_64.rpm | size : 1.6M , sha256 : 9591ee3
   
 openvswitch-doc-3.0.2-3.ph5.x86_64.rpm | size : 276K , sha256 : b948c91e7a60c0790cf83736556536852a72a9454611a8fdc87b2d83918b37f8 , build time : Tue, 12 Sep 2023 18:31:56 UTC
   
+redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
+  
 python3-3.11.0-9.ph5.x86_64.rpm | size : 1.6M , sha256 : 32fedf005e12d68ee4b13e3b78be36e91394016f0648ec6b2f4737a71bae515e , build time : Tue, 12 Sep 2023 18:16:33 UTC
   
 python3-curses-3.11.0-9.ph5.x86_64.rpm | size : 60K , sha256 : def1f489a6484662e7eb56c6f61be19881875dafe5865a3ff1834e0bcdd74dd9 , build time : Tue, 12 Sep 2023 18:16:33 UTC
@@ -76,8 +78,6 @@ python3-test-3.11.0-9.ph5.x86_64.rpm | size : 3.3M , sha256 : e95074f54b9c0e0ec8
 python3-tools-3.11.0-9.ph5.x86_64.rpm | size : 148K , sha256 : 054fef723805d3c0575a3ee3613e951f9d0a4fc6db9407634143273d8b6b600a , build time : Tue, 12 Sep 2023 18:16:33 UTC
   
 python3-xml-3.11.0-9.ph5.x86_64.rpm | size : 96K , sha256 : f4c3e9df267573be26f90fc73fcaca11d2b2d65e049139830316f7812b95c69a , build time : Tue, 12 Sep 2023 18:16:33 UTC
-  
-redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
   
 apache-tomcat-10.1.13-1.ph5.noarch.rpm | size : 9.5M , sha256 : 79d6f43209446bd6c19966caf3426a2e046ad4317986402f37a7e4436b6b1dcb , build time : Tue, 12 Sep 2023 19:39:50 UTC
   
