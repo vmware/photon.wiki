@@ -23,7 +23,7 @@ Updates of ['unzip', 'libvirt'] packages of Photon OS have been released.
 
 ### Moderate
   
-unzip - ['[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)', '[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)']
+unzip - ['[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)', '[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)']
   
 libvirt - ['[CVE-2023-2700](https://nvd.nist.gov/vuln/detail/CVE-2023-2700)']
 
