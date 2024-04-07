@@ -18,28 +18,28 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'libtiff', 'linux-secure', 'linux-esx', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'libtiff', 'linux-secure', 'linux-aws', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
 libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
   
-linux-secure - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux-secure - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
-linux-esx - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux-aws - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
-linux-aws - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux-rt - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
-linux-rt - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux-esx - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-esx', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.305-1.ph3.x86_64.rpm | size : 23M , sha256 : a3c82e71c1f4b277cc3ba352bd7d13ca91b7f9b62311675c7fbdad7dfdb93547 , build time : Tue, 30 Jan 2024 11:54:43 UTC
@@ -144,14 +144,6 @@ linux-secure-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 40K , sha256 : 62ec309b5
   
 linux-secure-lkcm-4.19.305-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d7588628e605e32df5942d50fff48a5496fd1ca81d7c79201926a6f949ec7ad , build time : Tue, 30 Jan 2024 08:50:04 UTC
   
-linux-esx-4.19.305-1.ph3.x86_64.rpm | size : 12M , sha256 : 60ea96c5ee21910f7ae1451a0636a55b34eedad3e38f234f67fbf16b5016faf0 , build time : Tue, 30 Jan 2024 11:55:15 UTC
-  
-linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f1d0461cdace049b122e147bea7ec9478c80ec3eeb7131cfa7a , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
-linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
-linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
 linux-aws-4.19.305-1.ph3.x86_64.rpm | size : 17M , sha256 : e854a924bd067360526ce22093f6367f5d22fff3b2cb53f1db95fd9a68d1cf56 , build time : Tue, 30 Jan 2024 08:49:21 UTC
   
 linux-aws-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : b2674340d4283b966cec5aef180c1dbd8a607de6a7bd7274851aead0bdce1092 , build time : Tue, 30 Jan 2024 08:49:21 UTC
@@ -199,3 +191,11 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.305-1.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.305-1.ph3.x86_64.rpm | size : 372K , sha256 : 72ce0b6dea1639647cd6c183a295179377e5d0081d3ce8bc086a693aeaa0f7d9 , build time : Tue, 30 Jan 2024 08:52:35 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.305-1.ph3.x86_64.rpm | size : 380K , sha256 : f2f7359e1ffb6f50b50ba3a211b4ae7b04eb6b3cb569644f1231585fd896e37b , build time : Tue, 30 Jan 2024 08:52:35 UTC
+  
+linux-esx-4.19.305-1.ph3.x86_64.rpm | size : 12M , sha256 : 60ea96c5ee21910f7ae1451a0636a55b34eedad3e38f234f67fbf16b5016faf0 , build time : Tue, 30 Jan 2024 11:55:15 UTC
+  
+linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f1d0461cdace049b122e147bea7ec9478c80ec3eeb7131cfa7a , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC

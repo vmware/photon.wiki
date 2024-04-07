@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'c-ares', 'linux-secure', 'apache-tomcat', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['apache-tomcat', 'linux', 'c-ares', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -43,6 +43,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+apache-tomcat-8.5.96-1.ph4.noarch.rpm | size : 8.0M , sha256 : 83ca5dd875ba5315e44c8288790a02a6c96109c199dcdacc6cbc71e0d612a23d , build time : Thu, 29 Feb 2024 11:20:30 UTC
+  
+apache-tomcat-webapps-8.5.96-1.ph4.noarch.rpm | size : 104K , sha256 : 81a328214b53a069eda3502d502bbca0855f8376ad408a4d809767e25f7c6858 , build time : Thu, 29 Feb 2024 11:20:30 UTC
   
 linux-5.10.210-1.ph4.x86_64.rpm | size : 32M , sha256 : f404c3945efd9030ac0b6394423dff01ed820722a1209784dc2ab8aa6cfd9606 , build time : Thu, 29 Feb 2024 16:06:14 UTC
   
@@ -103,10 +107,6 @@ linux-secure-5.10.210-1.ph4.x86_64.rpm | size : 26M , sha256 : f2429aaf66deac6ca
 linux-secure-devel-5.10.210-1.ph4.x86_64.rpm | size : 12M , sha256 : fea6ff552852dfeb6b5d2a639d6441f1ed3d9feddce7c2d9b2381b8890ec54f8 , build time : Thu, 29 Feb 2024 11:13:35 UTC
   
 linux-secure-docs-5.10.210-1.ph4.x86_64.rpm | size : 7.8M , sha256 : ff3dccaa2e7fb428adb0ec354d224e8c3b636cd56d1a7882aebea94b46f6f758 , build time : Thu, 29 Feb 2024 11:13:35 UTC
-  
-apache-tomcat-8.5.96-1.ph4.noarch.rpm | size : 8.0M , sha256 : 83ca5dd875ba5315e44c8288790a02a6c96109c199dcdacc6cbc71e0d612a23d , build time : Thu, 29 Feb 2024 11:20:30 UTC
-  
-apache-tomcat-webapps-8.5.96-1.ph4.noarch.rpm | size : 104K , sha256 : 81a328214b53a069eda3502d502bbca0855f8376ad408a4d809767e25f7c6858 , build time : Thu, 29 Feb 2024 11:20:30 UTC
   
 linux-aws-5.10.210-1.ph4.x86_64.rpm | size : 25M , sha256 : 2481dc11a4ecf69236e0d25f422752c2d1f216e6dfb9e59dda69ad929bcd1648 , build time : Thu, 29 Feb 2024 11:20:31 UTC
   

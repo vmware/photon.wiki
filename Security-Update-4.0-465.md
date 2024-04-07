@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'libssh2', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['libssh2', 'linux', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
-  
 libssh2 - ['[CVE-2020-22218](https://nvd.nist.gov/vuln/detail/CVE-2020-22218)']
+  
+linux - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
   
 linux-secure - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
   
@@ -49,6 +49,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libssh2-1.11.0-1.ph4.x86_64.rpm | size : 124K , sha256 : 8774f9e31e510841b831910b0061d1d11e4fcb9e33e9b5530e89f18bd2b534a0 , build time : Tue, 05 Sep 2023 15:24:03 UTC
+  
+libssh2-devel-1.11.0-1.ph4.x86_64.rpm | size : 148K , sha256 : 940fa2365ad121b0ac99edbfefe6bd78302b39b42f698e1d2f5e75e4804e3a68 , build time : Tue, 05 Sep 2023 15:24:03 UTC
   
 linux-5.10.190-1.ph4.x86_64.rpm | size : 32M , sha256 : 70b6467fc697d880b779c82afa135ad8a45aa6e25afd93284abe3e6d46cbf146 , build time : Tue, 05 Sep 2023 17:13:54 UTC
   
@@ -99,10 +103,6 @@ linux-secure-devel-5.10.190-1.ph4.x86_64.rpm | size : 12M , sha256 : b507ba83e29
 linux-secure-docs-5.10.190-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 81dc23454db54fabcd97e35fb6ab0ee07bfec945a55a7ec40db9391f5c5fdf2b , build time : Tue, 05 Sep 2023 15:24:09 UTC
   
 linux-tools-5.10.190-1.ph4.x86_64.rpm | size : 1.7M , sha256 : d2216f301e0c903f2895979ac53878ea17e6ad466dd98d7f43616cda55aa9ada , build time : Tue, 05 Sep 2023 15:31:07 UTC
-  
-libssh2-1.11.0-1.ph4.x86_64.rpm | size : 124K , sha256 : 8774f9e31e510841b831910b0061d1d11e4fcb9e33e9b5530e89f18bd2b534a0 , build time : Tue, 05 Sep 2023 15:24:03 UTC
-  
-libssh2-devel-1.11.0-1.ph4.x86_64.rpm | size : 148K , sha256 : 940fa2365ad121b0ac99edbfefe6bd78302b39b42f698e1d2f5e75e4804e3a68 , build time : Tue, 05 Sep 2023 15:24:03 UTC
   
 linux-secure-5.10.190-1.ph4.x86_64.rpm | size : 26M , sha256 : 061cc3c7580478e891052f4bcac75c19da03962502346fa866da55784cfe07a5 , build time : Tue, 05 Sep 2023 17:12:35 UTC
   

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['powershell', 'linux', 'ntpsec', 'linux-secure', 'gnutls', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'ntpsec', 'linux-secure', 'gnutls', 'linux-rt', 'powershell'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -45,8 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 linux-6.1.70-2.ph5.x86_64.rpm | size : 36M , sha256 : 629344bab09aa50edc714c4f5100cd8e9b441347b90ee0635863679d808a4dac , build time : Thu, 25 Jan 2024 05:29:25 UTC
   
@@ -161,3 +159,5 @@ linux-rt-drivers-intel-ice-docs-1.11.14-1.0601070003.ph5.x86_64.rpm | size : 12K
 linux-rt-drivers-intel-ice-docs-1.12.7-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : c1bf1c3fd13dc7ca8beebd47000f5f48e15632a491fff14b870faf47223e9a19 , build time : Thu, 25 Jan 2024 04:02:24 UTC
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : d417e4571cf91f01922d8d3985ae0eede0ad5770a3a894b5661309193da043f5 , build time : Thu, 25 Jan 2024 04:03:21 UTC
+  
+powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['file', 'linux', 'linux-secure', 'nss', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['file', 'linux', 'linux-secure', 'linux-aws', 'linux-rt', 'nss'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -114,12 +114,6 @@ linux-secure-devel-5.10.212-1.ph4.x86_64.rpm | size : 12M , sha256 : 76670cf1d8e
   
 linux-secure-docs-5.10.212-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1beb5bc4acfe5eb08c91a614bc82460ca72aa4df4aef0e5126e3b04e1eb5db37 , build time : Sat, 23 Mar 2024 02:51:06 UTC
   
-nss-3.72-5.ph4.x86_64.rpm | size : 620K , sha256 : f5513ead79f4ee8a82f22664cb1d96e0e07add7541123f5b3f7008a9c1b9c814 , build time : Sat, 23 Mar 2024 02:44:22 UTC
-  
-nss-devel-3.72-5.ph4.x86_64.rpm | size : 428K , sha256 : 9f3d04a699b7c272fd60e78d4a48c056de865f96e60bbcd52e9e8faf45438e27 , build time : Sat, 23 Mar 2024 02:44:22 UTC
-  
-nss-libs-3.72-5.ph4.x86_64.rpm | size : 948K , sha256 : 5dcf7b2b683e57aba7029f4547052be05bb827616e64f230490e625b21dc7674 , build time : Sat, 23 Mar 2024 02:44:22 UTC
-  
 linux-aws-5.10.212-1.ph4.x86_64.rpm | size : 25M , sha256 : 7b97962d1945fd34f156e5aec2996c31d57dae4aa8bb44633981ce75e258fe70 , build time : Sat, 23 Mar 2024 02:51:13 UTC
   
 linux-aws-devel-5.10.212-1.ph4.x86_64.rpm | size : 12M , sha256 : eb8218a931fbbf9ceda778df4d2f5c0df6a3eb0472f61ce5535b4efaa73dbd9b , build time : Sat, 23 Mar 2024 02:51:13 UTC
@@ -137,3 +131,9 @@ linux-rt-5.10.212-1.ph4.x86_64.rpm | size : 31M , sha256 : 2ba8f2fb6cf9e1704ff0c
 linux-rt-devel-5.10.212-1.ph4.x86_64.rpm | size : 12M , sha256 : d2f914ab6e707b2f8fc484d07956acf8675564470a714a54d2d8e577f2018422 , build time : Sat, 23 Mar 2024 02:51:16 UTC
   
 linux-rt-docs-5.10.212-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 076b7fd957ed627e67daacf0a510aecb183ae4b3aac9d144d586351ed2bb1c61 , build time : Sat, 23 Mar 2024 02:51:16 UTC
+  
+nss-3.72-5.ph4.x86_64.rpm | size : 620K , sha256 : f5513ead79f4ee8a82f22664cb1d96e0e07add7541123f5b3f7008a9c1b9c814 , build time : Sat, 23 Mar 2024 02:44:22 UTC
+  
+nss-devel-3.72-5.ph4.x86_64.rpm | size : 428K , sha256 : 9f3d04a699b7c272fd60e78d4a48c056de865f96e60bbcd52e9e8faf45438e27 , build time : Sat, 23 Mar 2024 02:44:22 UTC
+  
+nss-libs-3.72-5.ph4.x86_64.rpm | size : 948K , sha256 : 5dcf7b2b683e57aba7029f4547052be05bb827616e64f230490e625b21dc7674 , build time : Sat, 23 Mar 2024 02:44:22 UTC
