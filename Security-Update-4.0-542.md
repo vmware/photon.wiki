@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libssh', 'net-snmp', 'bluez', 'python3-paramiko'] packages of Photon OS have been released.
+Updates of ['python3-paramiko', 'libssh', 'net-snmp', 'bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,17 +27,19 @@ net-snmp - ['[CVE-2020-15862](https://nvd.nist.gov/vuln/detail/CVE-2020-15862)']
 
 ### Moderate
   
+python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
+  
 libssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', '[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)']
   
 bluez - ['[CVE-2023-45866](https://nvd.nist.gov/vuln/detail/CVE-2023-45866)']
-  
-python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+python3-paramiko-2.10.3-5.ph4.noarch.rpm | size : 284K , sha256 : e02335f7776725d6d432af33bb75a9414b16910c3abd1c10a9d594f321f4f7e1 , build time : Mon, 08 Jan 2024 16:33:25 UTC
   
 libssh-0.10.6-1.ph4.x86_64.rpm | size : 212K , sha256 : e669f0bf1d4ba2b9c95cda7d6f2c1714c29dec2dbfa69517a3d95f83ae793060 , build time : Mon, 08 Jan 2024 16:33:31 UTC
   
@@ -54,5 +56,3 @@ net-snmp-perl-5.8-12.ph4.x86_64.rpm | size : 132K , sha256 : 8b4c9ba530f0ca73ef2
 bluez-5.65-5.ph4.x86_64.rpm | size : 1.5M , sha256 : cba38ec9956a286c631909eda4e28877aa71315c12ed92676371af6c11df3655 , build time : Mon, 08 Jan 2024 16:33:30 UTC
   
 bluez-devel-5.65-5.ph4.x86_64.rpm | size : 36K , sha256 : 0fa86024105e50074b8f545c2e6161b5205c7e703ada1d83cb94dea4fb68ffb6 , build time : Mon, 08 Jan 2024 16:33:30 UTC
-  
-python3-paramiko-2.10.3-5.ph4.noarch.rpm | size : 284K , sha256 : e02335f7776725d6d432af33bb75a9414b16910c3abd1c10a9d594f321f4f7e1 , build time : Mon, 08 Jan 2024 16:33:25 UTC
