@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['httpd', 'openjdk8', 'subversion', 'unbound', 'python2', 'sudo'] packages of Photon OS have been released.
+Updates of ['httpd', 'openjdk8', 'python2', 'subversion', 'unbound', 'sudo'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,17 +37,17 @@ sudo - ['[CVE-2019-14287](https://nvd.nist.gov/vuln/detail/CVE-2019-14287)']
 
 ### Moderate
   
-httpd - ['[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)', '[CVE-2019-10092](https://nvd.nist.gov/vuln/detail/CVE-2019-10092)']
+httpd - ['[CVE-2019-10092](https://nvd.nist.gov/vuln/detail/CVE-2019-10092)', '[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)']
   
-openjdk8 - ['[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)']
-  
-subversion - ['[CVE-2018-11782](https://nvd.nist.gov/vuln/detail/CVE-2018-11782)']
+openjdk8 - ['[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)']
   
 python2 - ['[CVE-2019-16935](https://nvd.nist.gov/vuln/detail/CVE-2019-16935)']
+  
+subversion - ['[CVE-2018-11782](https://nvd.nist.gov/vuln/detail/CVE-2018-11782)']
 
 ### Low
   
-openjdk8 - ['[CVE-2019-2786](https://nvd.nist.gov/vuln/detail/CVE-2019-2786)', '[CVE-2019-2766](https://nvd.nist.gov/vuln/detail/CVE-2019-2766)', '[CVE-2019-2842](https://nvd.nist.gov/vuln/detail/CVE-2019-2842)', '[CVE-2019-2818](https://nvd.nist.gov/vuln/detail/CVE-2019-2818)']
+openjdk8 - ['[CVE-2019-2766](https://nvd.nist.gov/vuln/detail/CVE-2019-2766)', '[CVE-2019-2818](https://nvd.nist.gov/vuln/detail/CVE-2019-2818)', '[CVE-2019-2786](https://nvd.nist.gov/vuln/detail/CVE-2019-2786)', '[CVE-2019-2842](https://nvd.nist.gov/vuln/detail/CVE-2019-2842)']
 
 ## Solution
   
@@ -75,6 +75,18 @@ openjdk8-sample-1.8.0.222-1.ph3.x86_64.rpm | size : 464K , sha256 : e02b266594c6
   
 openjdk8-src-1.8.0.222-1.ph3.x86_64.rpm | size : 47M , sha256 : 38cce5a145f9813617417ae07329ebb9574318cff28255146b6c345018babbac , build time : Thu, 17 Oct 2019 18:45:56 UTC
   
+python2-2.7.15-11.ph3.x86_64.rpm | size : 764K , sha256 : 3c86917d424c9610092c25ea149e8e3cd01abfbd7cbbba464edb13be5f4ae3f9 , build time : Thu, 17 Oct 2019 18:22:52 UTC
+  
+python2-debuginfo-2.7.15-11.ph3.x86_64.rpm | size : 6.0M , sha256 : 66498bd1b6f16499ac6920b1912cf2d600bf4c36ef3e5456b2ee547e86166560 , build time : Thu, 17 Oct 2019 18:22:52 UTC
+  
+python2-devel-2.7.15-11.ph3.x86_64.rpm | size : 1.1M , sha256 : cca2d25608aae8808af055152d7f43e72bff9e454ff7905c58773fbc484db11f , build time : Thu, 17 Oct 2019 18:22:52 UTC
+  
+python2-libs-2.7.15-11.ph3.x86_64.rpm | size : 5.7M , sha256 : 44fd07abbacd1469ca7ee7ae6273f821fbde2e4edcd32aa027a87f7566e95499 , build time : Thu, 17 Oct 2019 18:22:52 UTC
+  
+python2-test-2.7.15-11.ph3.x86_64.rpm | size : 2.6M , sha256 : 22ec84d52434f5f0bd9f9c04c0d09239320f83d8e8a39007d3594da86adff965 , build time : Thu, 17 Oct 2019 18:22:52 UTC
+  
+python2-tools-2.7.15-11.ph3.x86_64.rpm | size : 12K , sha256 : 5a3d9571195ea6bb44a981be82438f98cd24a79261df45dcabf3479d8278750e , build time : Thu, 17 Oct 2019 18:22:52 UTC
+  
 subversion-1.10.2-5.ph3.x86_64.rpm | size : 2.9M , sha256 : 1fd0e2b617f3e3f1a87d801e29382ee7b09e000e8ff4dc588a3a10dd03da8e46 , build time : Thu, 17 Oct 2019 18:35:44 UTC
   
 subversion-debuginfo-1.10.2-5.ph3.x86_64.rpm | size : 13M , sha256 : 55dc7c0584e676aaa4278abe13e832a0b2fa4663de327070bc475d3018aff1e4 , build time : Thu, 17 Oct 2019 18:35:44 UTC
@@ -90,18 +102,6 @@ unbound-debuginfo-1.8.0-2.ph3.x86_64.rpm | size : 5.4M , sha256 : fc9e13c2616dd2
 unbound-devel-1.8.0-2.ph3.x86_64.rpm | size : 20K , sha256 : 8e6b4f11359d9ae1ad138160202b5e04de8fffbfd504df217abcda45096f427b , build time : Thu, 17 Oct 2019 18:32:46 UTC
   
 unbound-docs-1.8.0-2.ph3.x86_64.rpm | size : 64K , sha256 : f454757c75ac619709af277565fac086660c9b7901ba1878f7ac7df198480428 , build time : Thu, 17 Oct 2019 18:32:46 UTC
-  
-python2-2.7.15-11.ph3.x86_64.rpm | size : 764K , sha256 : 3c86917d424c9610092c25ea149e8e3cd01abfbd7cbbba464edb13be5f4ae3f9 , build time : Thu, 17 Oct 2019 18:22:52 UTC
-  
-python2-debuginfo-2.7.15-11.ph3.x86_64.rpm | size : 6.0M , sha256 : 66498bd1b6f16499ac6920b1912cf2d600bf4c36ef3e5456b2ee547e86166560 , build time : Thu, 17 Oct 2019 18:22:52 UTC
-  
-python2-devel-2.7.15-11.ph3.x86_64.rpm | size : 1.1M , sha256 : cca2d25608aae8808af055152d7f43e72bff9e454ff7905c58773fbc484db11f , build time : Thu, 17 Oct 2019 18:22:52 UTC
-  
-python2-libs-2.7.15-11.ph3.x86_64.rpm | size : 5.7M , sha256 : 44fd07abbacd1469ca7ee7ae6273f821fbde2e4edcd32aa027a87f7566e95499 , build time : Thu, 17 Oct 2019 18:22:52 UTC
-  
-python2-test-2.7.15-11.ph3.x86_64.rpm | size : 2.6M , sha256 : 22ec84d52434f5f0bd9f9c04c0d09239320f83d8e8a39007d3594da86adff965 , build time : Thu, 17 Oct 2019 18:22:52 UTC
-  
-python2-tools-2.7.15-11.ph3.x86_64.rpm | size : 12K , sha256 : 5a3d9571195ea6bb44a981be82438f98cd24a79261df45dcabf3479d8278750e , build time : Thu, 17 Oct 2019 18:22:52 UTC
   
 sudo-1.8.23-2.ph3.x86_64.rpm | size : 1.3M , sha256 : 027aa4e856612a1642a85309d78847cec9848fb3d908ebcc19ddbb051b2bd683 , build time : Thu, 17 Oct 2019 18:36:37 UTC
   
