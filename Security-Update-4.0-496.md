@@ -23,7 +23,7 @@ Updates of ['nghttp2', 'openssl'] packages of Photon OS have been released.
 
 ### Important
   
-nghttp2 - ['[CVE-2023-35945](https://nvd.nist.gov/vuln/detail/CVE-2023-35945)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
+nghttp2 - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)', '[CVE-2023-35945](https://nvd.nist.gov/vuln/detail/CVE-2023-35945)']
   
 openssl - ['[CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)']
 

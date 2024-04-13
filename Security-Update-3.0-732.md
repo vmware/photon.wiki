@@ -25,7 +25,7 @@ Updates of ['apache-tomcat', 'ruby'] packages of Photon OS have been released.
   
 apache-tomcat - ['[CVE-2023-46589](https://nvd.nist.gov/vuln/detail/CVE-2023-46589)']
   
-ruby - ['[CVE-2021-41819](https://nvd.nist.gov/vuln/detail/CVE-2021-41819)', '[CVE-2021-41817](https://nvd.nist.gov/vuln/detail/CVE-2021-41817)', '[CVE-2021-33621](https://nvd.nist.gov/vuln/detail/CVE-2021-33621)']
+ruby - ['[CVE-2021-33621](https://nvd.nist.gov/vuln/detail/CVE-2021-33621)', '[CVE-2021-41817](https://nvd.nist.gov/vuln/detail/CVE-2021-41817)', '[CVE-2021-41819](https://nvd.nist.gov/vuln/detail/CVE-2021-41819)']
 
 ### Moderate
   
