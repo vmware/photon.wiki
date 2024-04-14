@@ -27,7 +27,7 @@ util-linux - ['[CVE-2024-28085](https://nvd.nist.gov/vuln/detail/CVE-2024-28085)
 
 ### Moderate
   
-bluez - ['[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)']
+bluez - ['[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)']
 
 ## Solution
   
