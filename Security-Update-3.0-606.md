@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nginx-ingress', 'nodejs', 'linux-aws', 'linux-rt', 'kube-bench', 'ntp', 'linux', 'nxtgn-openssl', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['nodejs', 'linux-aws', 'linux-rt', 'kube-bench', 'linux-secure', 'linux', 'nxtgn-openssl', 'nginx-ingress', 'linux-esx', 'ntp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,38 +27,36 @@ kube-bench - ['[CVE-2019-15562](https://nvd.nist.gov/vuln/detail/CVE-2019-15562)
 
 ### Important
   
-nodejs - ['[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)']
+nodejs - ['[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)']
   
 linux - ['[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)']
 
 ### Moderate
   
-nginx-ingress - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
-  
-nodejs - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)', '[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)', '[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)']
+nodejs - ['[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)', '[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)', '[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)']
   
 linux-aws - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
 linux-rt - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
-ntp - ['[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)']
+linux-secure - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
 linux - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
 nxtgn-openssl - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)']
   
+nginx-ingress - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
+  
 linux-esx - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
-linux-secure - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
+ntp - ['[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-nginx-ingress-3.2.0-1.ph3.x86_64.rpm | size : 15M , sha256 : ff129beb67e879d27939f88a2ed0190a13eae1303bbd30c5c7e5d910a1f33eee , build time : Sat, 01 Jul 2023 02:51:38 UTC
   
 nodejs-16.20.1-1.ph3.x86_64.rpm | size : 31M , sha256 : 8f631b0e33c14c032e56067a2be7d2b7e3416641df464aaed459ed0c908a40d4 , build time : Sat, 01 Jul 2023 03:36:07 UTC
   
@@ -108,9 +106,15 @@ linux-rt-drivers-intel-ice-1.9.11-4.19.283-5.ph3.x86_64.rpm | size : 376K , sha2
   
 kube-bench-0.6.12-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 75fab46ca41385d16d0372ddec1c53f233623b82b4b6fc10112a331d37c90c2c , build time : Sat, 01 Jul 2023 02:56:25 UTC
   
-ntp-4.2.8p16-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8f408bd06c66921a0e3a8414b8afd26f2a53fb314444f51d5dc8160b76ca3c8a , build time : Sat, 01 Jul 2023 02:59:55 UTC
+linux-secure-4.19.283-5.ph3.x86_64.rpm | size : 24M , sha256 : 1b7c4d1e95bfd717052926f067807991b37f9e0dd71bd7ac2cc953e3ac081282 , build time : Sat, 01 Jul 2023 04:21:10 UTC
   
-ntp-perl-4.2.8p16-1.ph3.x86_64.rpm | size : 28K , sha256 : 92fb378faee26f0423e6bfd45c6ec5997ea3acaa355e7b7b405a38e6648b4042 , build time : Sat, 01 Jul 2023 02:59:55 UTC
+linux-secure-devel-4.19.283-5.ph3.x86_64.rpm | size : 13M , sha256 : d6f6634bf2d23bceb795b613a34ff054acd4b9e96a8be75da0dc79853992efaa , build time : Sat, 01 Jul 2023 03:36:56 UTC
+  
+linux-secure-docs-4.19.283-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 236b8e2026f1635cd4e844bc9701d56466ab0d7c088654b5e2889b1defbc7aa8 , build time : Sat, 01 Jul 2023 03:36:56 UTC
+  
+linux-secure-hmacgen-4.19.283-5.ph3.x86_64.rpm | size : 36K , sha256 : 119924d2a7ff8ad876de2b0824fffe82dce25042172764e9d5759dc94b52f060 , build time : Sat, 01 Jul 2023 03:36:56 UTC
+  
+linux-secure-lkcm-4.19.283-5.ph3.x86_64.rpm | size : 40K , sha256 : cc1c2c29e371d9a5bffd4b8393df03221c6becd6288b783ead2a682fc2969cdc , build time : Sat, 01 Jul 2023 03:36:56 UTC
   
 linux-4.19.283-4.ph3.x86_64.rpm | size : 23M , sha256 : fdd09d925def6accd55c076ec5d250ea07639d6dc8d4552d8c5bc5d0adfa90b0 , build time : Sat, 01 Jul 2023 04:21:03 UTC
   
@@ -200,6 +204,8 @@ nxtgn-openssl-devel-1.1.1o-6.ph3.x86_64.rpm | size : 2.1M , sha256 : 9afb3b40cae
   
 nxtgn-openssl-perl-1.1.1o-6.ph3.x86_64.rpm | size : 16K , sha256 : 414ddf9da899ff06c57705449738fbd1ecedad54a91ffbb44edc0e746a610395 , build time : Sat, 01 Jul 2023 03:34:47 UTC
   
+nginx-ingress-3.2.0-1.ph3.x86_64.rpm | size : 15M , sha256 : ff129beb67e879d27939f88a2ed0190a13eae1303bbd30c5c7e5d910a1f33eee , build time : Sat, 01 Jul 2023 02:51:38 UTC
+  
 linux-esx-4.19.283-4.ph3.x86_64.rpm | size : 11M , sha256 : b79079daf8e99a6e09aac3b31b0050ec4defacf84060628cda27ef952286c305 , build time : Sat, 01 Jul 2023 04:19:00 UTC
   
 linux-esx-devel-4.19.283-4.ph3.x86_64.rpm | size : 13M , sha256 : 9282b0b1e4d5065577dd9b0d2d480207ccb872ed0db0eb0a60e02d619f594702 , build time : Sat, 01 Jul 2023 03:33:50 UTC
@@ -208,12 +214,6 @@ linux-esx-docs-4.19.283-4.ph3.x86_64.rpm | size : 8.3M , sha256 : 1df7a8420a98dc
   
 linux-esx-hmacgen-4.19.283-4.ph3.x86_64.rpm | size : 48K , sha256 : 1a7f9f09d4241a910e0f290c3e6881583de6c8db692b9bfd8e8fdaebffc3f339 , build time : Sat, 01 Jul 2023 03:33:50 UTC
   
-linux-secure-4.19.283-5.ph3.x86_64.rpm | size : 24M , sha256 : 1b7c4d1e95bfd717052926f067807991b37f9e0dd71bd7ac2cc953e3ac081282 , build time : Sat, 01 Jul 2023 04:21:10 UTC
+ntp-4.2.8p16-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8f408bd06c66921a0e3a8414b8afd26f2a53fb314444f51d5dc8160b76ca3c8a , build time : Sat, 01 Jul 2023 02:59:55 UTC
   
-linux-secure-devel-4.19.283-5.ph3.x86_64.rpm | size : 13M , sha256 : d6f6634bf2d23bceb795b613a34ff054acd4b9e96a8be75da0dc79853992efaa , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-linux-secure-docs-4.19.283-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 236b8e2026f1635cd4e844bc9701d56466ab0d7c088654b5e2889b1defbc7aa8 , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-linux-secure-hmacgen-4.19.283-5.ph3.x86_64.rpm | size : 36K , sha256 : 119924d2a7ff8ad876de2b0824fffe82dce25042172764e9d5759dc94b52f060 , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-linux-secure-lkcm-4.19.283-5.ph3.x86_64.rpm | size : 40K , sha256 : cc1c2c29e371d9a5bffd4b8393df03221c6becd6288b783ead2a682fc2969cdc , build time : Sat, 01 Jul 2023 03:36:56 UTC
+ntp-perl-4.2.8p16-1.ph3.x86_64.rpm | size : 28K , sha256 : 92fb378faee26f0423e6bfd45c6ec5997ea3acaa355e7b7b405a38e6648b4042 , build time : Sat, 01 Jul 2023 02:59:55 UTC
