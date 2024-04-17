@@ -18,44 +18,46 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['flannel', 'calico', 'redis', 'kubernetes-dns', 'kubernetes', 'python3'] packages of Photon OS have been released.
+Updates of ['kubernetes-dns', 'flannel', 'calico', 'kubernetes', 'python3', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
+kubernetes-dns - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
+  
 flannel - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
   
 calico - ['[CVE-2022-1996](https://nvd.nist.gov/vuln/detail/CVE-2022-1996)', '[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
-kubernetes-dns - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
-flannel - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)']
+flannel - ['[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
   
-calico - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)']
-  
-redis - ['[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)', '[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)']
+calico - ['[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
   
 kubernetes - ['[CVE-2022-3172](https://nvd.nist.gov/vuln/detail/CVE-2022-3172)']
+  
+redis - ['[CVE-2022-24834](https://nvd.nist.gov/vuln/detail/CVE-2022-24834)', '[CVE-2023-36824](https://nvd.nist.gov/vuln/detail/CVE-2023-36824)']
 
 ### Moderate
   
-flannel - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)']
+kubernetes-dns - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
   
-calico - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)']
+flannel - ['[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
   
-kubernetes-dns - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
+calico - ['[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
   
-kubernetes - ['[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)', '[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)', '[CVE-2023-2431](https://nvd.nist.gov/vuln/detail/CVE-2023-2431)']
+kubernetes - ['[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)', '[CVE-2023-2431](https://nvd.nist.gov/vuln/detail/CVE-2023-2431)', '[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)']
   
-python3 - ['[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)', '[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)']
+python3 - ['[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)', '[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+kubernetes-dns-1.22.20-1.ph4.x86_64.rpm | size : 25M , sha256 : da70557e6398f5dcaedeba3ddd3152c042a05d15bd7c5e0460e63e253f3950f8 , build time : Fri, 14 Jul 2023 00:06:42 UTC
   
 flannel-0.22.0-1.ph4.x86_64.rpm | size : 8.8M , sha256 : b169e8a5b44c1f65e099e8a422bdc61978aedb40eeaa962fd8a3f257d794f6c2 , build time : Fri, 14 Jul 2023 00:17:20 UTC
   
@@ -66,10 +68,6 @@ calico-cni-3.26.1-1.ph4.x86_64.rpm | size : 28M , sha256 : b3d09b6f2e7a7a57b2052
 calico-felix-3.26.1-1.ph4.x86_64.rpm | size : 15M , sha256 : 182272d559d9a89acf4167871779a2f15093afe802146e1d9d366e4f06cd3f46 , build time : Fri, 14 Jul 2023 00:06:42 UTC
   
 calico-k8s-policy-3.26.1-1.ph4.x86_64.rpm | size : 11M , sha256 : c2143e5e026f4283278edee976552771cbbbff0cbc1bb300529adc00e797bc7f , build time : Fri, 14 Jul 2023 00:06:42 UTC
-  
-redis-7.0.12-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 399e7450ed3ea40bed6598342fa55a58a53282b12342e0fff4c25190d82d8a62 , build time : Fri, 14 Jul 2023 00:15:53 UTC
-  
-kubernetes-dns-1.22.20-1.ph4.x86_64.rpm | size : 25M , sha256 : da70557e6398f5dcaedeba3ddd3152c042a05d15bd7c5e0460e63e253f3950f8 , build time : Fri, 14 Jul 2023 00:06:42 UTC
   
 kubernetes-1.27.3-1.ph4.x86_64.rpm | size : 111M , sha256 : c4d7193747720ea42948194813a154fe4dffa3a30d126204c95056f735dc5bfe , build time : Fri, 14 Jul 2023 00:17:22 UTC
   
@@ -104,3 +102,5 @@ python3-test-3.10.11-1.ph4.x86_64.rpm | size : 3.2M , sha256 : 9cdd4c9566b2938fa
 python3-tools-3.10.11-1.ph4.x86_64.rpm | size : 148K , sha256 : 12b528d53ecef50af965e2ea3789939ddac08e814e5e15a7ff4d169cd836fb20 , build time : Fri, 14 Jul 2023 00:06:33 UTC
   
 python3-xml-3.10.11-1.ph4.x86_64.rpm | size : 96K , sha256 : 4c0b9b2882e490b257d4d8730c7092a551f59bb16538dd6cf3104ea8a0ce723c , build time : Fri, 14 Jul 2023 00:06:33 UTC
+  
+redis-7.0.12-1.ph4.x86_64.rpm | size : 1.4M , sha256 : 399e7450ed3ea40bed6598342fa55a58a53282b12342e0fff4c25190d82d8a62 , build time : Fri, 14 Jul 2023 00:15:53 UTC

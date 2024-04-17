@@ -18,46 +18,46 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-rt', 'openvswitch', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'openvswitch', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
 linux-aws - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
   
-linux-rt - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
-  
 linux-secure - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
   
 linux - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
+  
+linux-rt - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
 
 ### Important
   
-linux-aws - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux-aws - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
-linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux-secure - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
-linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
-linux - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux-rt - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2023-45863](https://nvd.nist.gov/vuln/detail/CVE-2023-45863)']
-  
-linux-rt - ['[CVE-2023-45863](https://nvd.nist.gov/vuln/detail/CVE-2023-45863)']
   
 openvswitch - ['[CVE-2023-5366](https://nvd.nist.gov/vuln/detail/CVE-2023-5366)']
   
 linux-secure - ['[CVE-2023-45863](https://nvd.nist.gov/vuln/detail/CVE-2023-45863)']
   
 linux - ['[CVE-2023-45863](https://nvd.nist.gov/vuln/detail/CVE-2023-45863)']
+  
+linux-rt - ['[CVE-2023-45863](https://nvd.nist.gov/vuln/detail/CVE-2023-45863)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.200-1.ph4.x86_64.rpm | size : 25M , sha256 : 51152c74bb2ef38cc42995fcb57f3a4677644d41ac5cd9faaa77732f8631480c , build time : Sun, 12 Nov 2023 02:54:18 UTC
@@ -71,12 +71,6 @@ linux-aws-drivers-gpu-5.10.200-1.ph4.x86_64.rpm | size : 2.3M , sha256 : a0faa15
 linux-aws-oprofile-5.10.200-1.ph4.x86_64.rpm | size : 48K , sha256 : 7383c21be3c31df8519938b79ea3e6f1af1e587cab65238ceaa4016724f06b3f , build time : Sun, 12 Nov 2023 02:54:18 UTC
   
 linux-aws-sound-5.10.200-1.ph4.x86_64.rpm | size : 272K , sha256 : 3fbf20e9b5bedbd935a352fd086349bb64acc4622b598fc1c00e328aa08f47a1 , build time : Sun, 12 Nov 2023 02:54:18 UTC
-  
-linux-rt-5.10.200-1.ph4.x86_64.rpm | size : 31M , sha256 : 02f59d4b0c4ec9575fc4cd5b382f163996022548f58d2224fc0550e168eed68c , build time : Sun, 12 Nov 2023 04:34:46 UTC
-  
-linux-rt-devel-5.10.200-1.ph4.x86_64.rpm | size : 12M , sha256 : 98d090b9f866e6865ca6d54d91a91683b2f8bcfcfaac7637f99e07983cae9c9d , build time : Sun, 12 Nov 2023 02:54:25 UTC
-  
-linux-rt-docs-5.10.200-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 2ee03d36f661a31490c5abe25dd1f0f86b1faaa31f66ebc26cfa6c56c0bbebd9 , build time : Sun, 12 Nov 2023 02:54:25 UTC
   
 openvswitch-2.14.0-14.ph4.x86_64.rpm | size : 1.7M , sha256 : 1f4a5ca753e9ff1403f6c079707865ca9350e633536027df7ab93cabb44dcdde , build time : Sun, 12 Nov 2023 02:54:15 UTC
   
@@ -141,3 +135,9 @@ linux-secure-devel-5.10.200-1.ph4.x86_64.rpm | size : 12M , sha256 : 3d8ed9d9047
 linux-secure-docs-5.10.200-1.ph4.x86_64.rpm | size : 7.8M , sha256 : bf16fa634cd6429917ba9f62fc63d33304d896e38c7bef36ec02b187ec4b51ae , build time : Sun, 12 Nov 2023 02:54:13 UTC
   
 linux-tools-5.10.200-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 89489bdd38015a6a06a3e28832438848a9f1ae092414dc3038e5b20fd8ed4904 , build time : Sun, 12 Nov 2023 02:54:18 UTC
+  
+linux-rt-5.10.200-1.ph4.x86_64.rpm | size : 31M , sha256 : 02f59d4b0c4ec9575fc4cd5b382f163996022548f58d2224fc0550e168eed68c , build time : Sun, 12 Nov 2023 04:34:46 UTC
+  
+linux-rt-devel-5.10.200-1.ph4.x86_64.rpm | size : 12M , sha256 : 98d090b9f866e6865ca6d54d91a91683b2f8bcfcfaac7637f99e07983cae9c9d , build time : Sun, 12 Nov 2023 02:54:25 UTC
+  
+linux-rt-docs-5.10.200-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 2ee03d36f661a31490c5abe25dd1f0f86b1faaa31f66ebc26cfa6c56c0bbebd9 , build time : Sun, 12 Nov 2023 02:54:25 UTC
