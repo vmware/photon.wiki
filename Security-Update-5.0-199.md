@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0199
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-02-07
   
@@ -18,8 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['ansible'] packages of Photon OS have been released.
+Updates of ['runc', 'ansible'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Important
+  
+runc - ['[CVE-2024-21626](https://nvd.nist.gov/vuln/detail/CVE-2024-21626)']
 
 ### Moderate
   
