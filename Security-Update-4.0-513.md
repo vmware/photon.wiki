@@ -23,7 +23,7 @@ Updates of ['gst-plugins-bad', 'postgresql14'] packages of Photon OS have been r
 
 ### Important
   
-gst-plugins-bad - ['[CVE-2023-40475](https://nvd.nist.gov/vuln/detail/CVE-2023-40475)', '[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)']
+gst-plugins-bad - ['[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)', '[CVE-2023-40475](https://nvd.nist.gov/vuln/detail/CVE-2023-40475)']
   
 postgresql14 - ['[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)']
 
