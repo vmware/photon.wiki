@@ -29,7 +29,7 @@ postgresql14 - ['[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)
 
 ### Moderate
   
-postgresql14 - ['[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)', '[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)']
+postgresql14 - ['[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)', '[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)']
 
 ## Solution
   
