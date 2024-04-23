@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['powershell', 'ntpsec', 'linux-secure', 'linux', 'gnutls', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['ntpsec', 'linux-secure', 'linux', 'gnutls', 'powershell', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,7 +35,7 @@ linux-secure - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)
   
 linux - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
-gnutls - ['[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)', '[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)']
+gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
   
 linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
 
@@ -45,8 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
   
@@ -123,6 +121,8 @@ linux-tools-6.1.70-2.ph5.x86_64.rpm | size : 2.2M , sha256 : a299b8b35faa866cd76
 gnutls-3.7.10-2.ph5.x86_64.rpm | size : 1.5M , sha256 : 9cf44e2c273f590ff96bb7a0a42c3d58bebdb074606013357fbdd7851469ef95 , build time : Thu, 25 Jan 2024 02:42:43 UTC
   
 gnutls-devel-3.7.10-2.ph5.x86_64.rpm | size : 1.2M , sha256 : c65c996191320492a8903008b90b562ccd8f579af5de1e7f6efadd85f895d6a7 , build time : Thu, 25 Jan 2024 02:42:43 UTC
+  
+powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 linux-rt-6.1.70-3.ph5.x86_64.rpm | size : 33M , sha256 : 43e75896f52a34145c26ce0e821c76b5e6344d637cf3adf8be98ad95d9ccaf19 , build time : Thu, 25 Jan 2024 05:29:07 UTC
   

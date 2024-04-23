@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libtiff', 'linux-secure', 'wireshark', 'linux', 'procps-ng', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['libtiff', 'linux-secure', 'linux', 'procps-ng', 'wireshark', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -55,10 +55,6 @@ linux-secure-6.1.70-5.ph5.x86_64.rpm | size : 30M , sha256 : cb0cc810e28fef668bf
 linux-secure-devel-6.1.70-5.ph5.x86_64.rpm | size : 12M , sha256 : 05e578eb34a9b01331f2f122be572cbe3fbcf4242a282847b218728c9be94da9 , build time : Tue, 30 Jan 2024 17:42:39 UTC
   
 linux-secure-docs-6.1.70-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 77bce38fc6ee0f19eaa416d60f362b379a2095ed5b256a906368d0cbed64e952 , build time : Tue, 30 Jan 2024 17:42:39 UTC
-  
-wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
-  
-wireshark-devel-4.0.12-1.ph5.x86_64.rpm | size : 928K , sha256 : 60b05bd7f6e9114ada91b7cb87b0348d60b741df6aa5d4d7eb3d069781cc3fa5 , build time : Tue, 30 Jan 2024 17:43:38 UTC
   
 linux-6.1.70-4.ph5.x86_64.rpm | size : 36M , sha256 : a3ea4ee1f99257b3c3d00c6e0791c310ead12bf6e8b000f22468a629984364fe , build time : Tue, 30 Jan 2024 19:56:11 UTC
   
@@ -129,6 +125,10 @@ procps-ng-4.0.0-4.ph5.x86_64.rpm | size : 424K , sha256 : bc0e2ac1618a1bbd2264ec
 procps-ng-devel-4.0.0-4.ph5.x86_64.rpm | size : 28K , sha256 : 84c6b1b4a552ecc938b75520e370c5b20a8a4f210bcfba7ae119494873c813da , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
 procps-ng-lang-4.0.0-4.ph5.x86_64.rpm | size : 116K , sha256 : 5d4ffba67c7904ef8199e6c79b74094247bfdc181de4324dbfa1b8e813b8ba26 , build time : Tue, 30 Jan 2024 17:41:48 UTC
+  
+wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
+  
+wireshark-devel-4.0.12-1.ph5.x86_64.rpm | size : 928K , sha256 : 60b05bd7f6e9114ada91b7cb87b0348d60b741df6aa5d4d7eb3d069781cc3fa5 , build time : Tue, 30 Jan 2024 17:43:38 UTC
   
 linux-rt-6.1.70-5.ph5.x86_64.rpm | size : 33M , sha256 : e15259d94463dd4b8864eaba9253830e1dd7294231da0b3168fd8fe225383162 , build time : Tue, 30 Jan 2024 19:56:20 UTC
   
