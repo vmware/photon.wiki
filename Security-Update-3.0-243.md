@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nginx', 'linux-rt', 'curl', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'nginx', 'curl', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -44,13 +44,13 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-nginx-1.16.1-4.ph3.x86_64.rpm | size : 620K , sha256 : 55ca4f39a360227411b76ff088f64ca6c12b8861e5e40513417c78a4b7c105fa , build time : Wed, 26 May 2021 15:53:00 UTC
-  
 linux-rt-4.19.190-2.ph3.x86_64.rpm | size : 22M , sha256 : 02ed47633f7d7a11484896f1545221a1bc41a94247c49d86195d44d5fe83f4b2 , build time : Wed, 26 May 2021 17:15:10 UTC
   
 linux-rt-devel-4.19.190-2.ph3.x86_64.rpm | size : 13M , sha256 : 841fed6d7207d55ddc771f45f70b82d7f689ec572e42acb9a7856d89fbd0b3ad , build time : Wed, 26 May 2021 16:16:52 UTC
   
 linux-rt-docs-4.19.190-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6253fa41249124a944b4ab1b5386b4ad68cebcd469cb4cc745bbb7085885cd4a , build time : Wed, 26 May 2021 16:16:52 UTC
+  
+nginx-1.16.1-4.ph3.x86_64.rpm | size : 620K , sha256 : 55ca4f39a360227411b76ff088f64ca6c12b8861e5e40513417c78a4b7c105fa , build time : Wed, 26 May 2021 15:53:00 UTC
   
 curl-7.75.0-2.ph3.x86_64.rpm | size : 148K , sha256 : e097a6881ab1c1707dcfa5eb466e5e963dfc6b7361f35f212f66ed350787a4f1 , build time : Wed, 26 May 2021 15:54:09 UTC
   

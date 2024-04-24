@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libpng', 'openssh', 'mercurial', 'kibana', 'sqlite', 'openjdk8', 'elasticsearch'] packages of Photon OS have been released.
+Updates of ['libpng', 'elasticsearch', 'mercurial', 'openssh', 'kibana', 'sqlite', 'openjdk8'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,11 +29,11 @@ kibana - ['[CVE-2019-7610](https://nvd.nist.gov/vuln/detail/CVE-2019-7610)']
 
 ### Important
   
+elasticsearch - ['[CVE-2019-7611](https://nvd.nist.gov/vuln/detail/CVE-2019-7611)']
+  
 sqlite - ['[CVE-2019-9937](https://nvd.nist.gov/vuln/detail/CVE-2019-9937)']
   
-openjdk8 - ['[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)', '[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)', '[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)']
-  
-elasticsearch - ['[CVE-2019-7611](https://nvd.nist.gov/vuln/detail/CVE-2019-7611)']
+openjdk8 - ['[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)', '[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)', '[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)']
 
 ### Moderate
   
@@ -57,6 +57,12 @@ libpng-debuginfo-1.6.35-2.ph3.x86_64.rpm | size : 604K , sha256 : 6ae0af9e54e9ff
   
 libpng-devel-1.6.35-2.ph3.x86_64.rpm | size : 264K , sha256 : a1b7af667e8f3788eed13a4d82ffe755832a7a043099aeda9f095f5192a502ba , build time : Fri, 10 May 2019 23:18:16 UTC
   
+elasticsearch-6.7.0-1.ph3.x86_64.rpm | size : 65M , sha256 : 5f3d17d0a70906eebce526ee65235db533b5ecab1dfa9fa2e91a78a25b8eccad , build time : Fri, 10 May 2019 23:50:25 UTC
+  
+mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
+  
+mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
+  
 openssh-7.8p1-3.ph3.x86_64.rpm | size : 12K , sha256 : aa2a1e8e44c997bc1c47b8175438d1948841c8aafd909452fb83d4c8081fae93 , build time : Fri, 10 May 2019 23:22:59 UTC
   
 openssh-clients-7.8p1-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 9abc6b0fa4d15a6caa0202c843e0824c61ab37761aec64d3433667127ac0c9a3 , build time : Fri, 10 May 2019 23:22:59 UTC
@@ -64,10 +70,6 @@ openssh-clients-7.8p1-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 9abc6b0fa4d15a6c
 openssh-debuginfo-7.8p1-3.ph3.x86_64.rpm | size : 4.4M , sha256 : 8d22c98304e7291f6a11895ca06cd9b1b5576168f850742e98af93b7c3e57d79 , build time : Fri, 10 May 2019 23:22:59 UTC
   
 openssh-server-7.8p1-3.ph3.x86_64.rpm | size : 432K , sha256 : 03c3d40f718afb9dbc4ac6005e0ab62eac9c6a4029997ea124f2950f4ed1f6e9 , build time : Fri, 10 May 2019 23:22:59 UTC
-  
-mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
-  
-mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
   
 kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f , build time : Sat, 11 May 2019 00:34:24 UTC
   
@@ -88,5 +90,3 @@ openjdk8-doc-1.8.0.212-1.ph3.x86_64.rpm | size : 2.4M , sha256 : 91860916038fd28
 openjdk8-sample-1.8.0.212-1.ph3.x86_64.rpm | size : 464K , sha256 : cf17efde6e14041c6db0e0f5767cce09334984155b4143633ec39404be57067c , build time : Fri, 10 May 2019 23:31:59 UTC
   
 openjdk8-src-1.8.0.212-1.ph3.x86_64.rpm | size : 47M , sha256 : 1cdc6e65b22edf0dbaa49acfb84557d32ea841b431828de9f913b5cff0ba0dd3 , build time : Fri, 10 May 2019 23:31:59 UTC
-  
-elasticsearch-6.7.0-1.ph3.x86_64.rpm | size : 65M , sha256 : 5f3d17d0a70906eebce526ee65235db533b5ecab1dfa9fa2e91a78a25b8eccad , build time : Fri, 10 May 2019 23:50:25 UTC
