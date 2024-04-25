@@ -18,32 +18,32 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'haproxy', 'linux-secure', 'tcpdump', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'tcpdump', 'linux-esx', 'haproxy', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)']
+linux - ['[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)']
   
-haproxy - ['[CVE-2018-20102](https://nvd.nist.gov/vuln/detail/CVE-2018-20102)', '[CVE-2018-20103](https://nvd.nist.gov/vuln/detail/CVE-2018-20103)']
+linux-secure - ['[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)']
   
-linux-secure - ['[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)']
+linux-esx - ['[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)']
   
-linux-esx - ['[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)']
+haproxy - ['[CVE-2018-20103](https://nvd.nist.gov/vuln/detail/CVE-2018-20103)', '[CVE-2018-20102](https://nvd.nist.gov/vuln/detail/CVE-2018-20102)']
   
-linux-aws - ['[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)']
+linux-aws - ['[CVE-2019-8980](https://nvd.nist.gov/vuln/detail/CVE-2019-8980)', '[CVE-2019-9162](https://nvd.nist.gov/vuln/detail/CVE-2019-9162)', '[CVE-2019-12818](https://nvd.nist.gov/vuln/detail/CVE-2019-12818)', '[CVE-2019-6974](https://nvd.nist.gov/vuln/detail/CVE-2019-6974)', '[CVE-2019-9003](https://nvd.nist.gov/vuln/detail/CVE-2019-9003)', '[CVE-2019-7221](https://nvd.nist.gov/vuln/detail/CVE-2019-7221)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-15916](https://nvd.nist.gov/vuln/detail/CVE-2019-15916)', '[CVE-2019-8956](https://nvd.nist.gov/vuln/detail/CVE-2019-8956)']
 
 ### Moderate
   
-linux - ['[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)', '[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)']
+linux - ['[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)', '[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)']
   
-linux-secure - ['[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)', '[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)']
+linux-secure - ['[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)', '[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)']
   
 tcpdump - ['[CVE-2017-16808](https://nvd.nist.gov/vuln/detail/CVE-2017-16808)', '[CVE-2018-19519](https://nvd.nist.gov/vuln/detail/CVE-2018-19519)']
   
-linux-esx - ['[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)', '[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)']
+linux-esx - ['[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)', '[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)']
   
-linux-aws - ['[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)', '[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)']
+linux-aws - ['[CVE-2019-3819](https://nvd.nist.gov/vuln/detail/CVE-2019-3819)', '[CVE-2019-7222](https://nvd.nist.gov/vuln/detail/CVE-2019-7222)', '[CVE-2019-9213](https://nvd.nist.gov/vuln/detail/CVE-2019-9213)']
 
 ## Solution
   
