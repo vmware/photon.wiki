@@ -25,7 +25,7 @@ Updates of ['xerces-c', 'vim', 'libssh'] packages of Photon OS have been release
   
 xerces-c - ['[CVE-2012-0880](https://nvd.nist.gov/vuln/detail/CVE-2012-0880)']
   
-vim - ['[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4751](https://nvd.nist.gov/vuln/detail/CVE-2023-4751)']
+vim - ['[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4751](https://nvd.nist.gov/vuln/detail/CVE-2023-4751)']
 
 ### Moderate
   
