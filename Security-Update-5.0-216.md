@@ -33,13 +33,13 @@ linux - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)']
+linux-secure - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
   
 expat - ['[CVE-2023-52426](https://nvd.nist.gov/vuln/detail/CVE-2023-52426)']
   
-linux-rt - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)']
+linux-rt - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
   
-linux - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)']
+linux - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
 
 ## Solution
   

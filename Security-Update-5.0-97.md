@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openldap', 'linux-secure', 'linux-rt', 'libwebp'] packages of Photon OS have been released.
+Updates of ['openldap', 'linux-secure', 'libwebp', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -50,12 +50,12 @@ linux-secure-devel-6.1.45-10.ph5.x86_64.rpm | size : 12M , sha256 : dd7d7a6605e4
   
 linux-secure-docs-6.1.45-10.ph5.x86_64.rpm | size : 9.3M , sha256 : ad7b2e2af2967a2bc56c3445e3890e72a7e08ae8cb54ff39f7022790c74c8e11 , build time : Thu, 21 Sep 2023 15:18:06 UTC
   
+libwebp-1.3.2-1.ph5.x86_64.rpm | size : 344K , sha256 : 66a61a4df1b9f1ca14e37b80ff58038432d4cf96da132302af2eef25c1e2dbb4 , build time : Thu, 21 Sep 2023 15:17:59 UTC
+  
+libwebp-devel-1.3.2-1.ph5.x86_64.rpm | size : 36K , sha256 : 6a43fb703672ed61f193df9cfc4d51b9eb4b0e23e46ac9843301f71cc43c2a6b , build time : Thu, 21 Sep 2023 15:17:59 UTC
+  
 linux-rt-6.1.45-9.ph5.x86_64.rpm | size : 34M , sha256 : 5dbaa423320112d313256ada4533612fabc4b5a6025f1dd77de242272c6a83c1 , build time : Thu, 21 Sep 2023 16:21:56 UTC
   
 linux-rt-devel-6.1.45-9.ph5.x86_64.rpm | size : 12M , sha256 : 04e143c254f359cf1fcc821e5584f747c238b1c4d77035f0339b620fe8db6523 , build time : Thu, 21 Sep 2023 15:23:58 UTC
   
 linux-rt-docs-6.1.45-9.ph5.x86_64.rpm | size : 9.2M , sha256 : c1f43473532ac66b3cd220143ba2c0af8a12f43ec7c4f90f1c5d9379f3de204c , build time : Thu, 21 Sep 2023 15:23:58 UTC
-  
-libwebp-1.3.2-1.ph5.x86_64.rpm | size : 344K , sha256 : 66a61a4df1b9f1ca14e37b80ff58038432d4cf96da132302af2eef25c1e2dbb4 , build time : Thu, 21 Sep 2023 15:17:59 UTC
-  
-libwebp-devel-1.3.2-1.ph5.x86_64.rpm | size : 36K , sha256 : 6a43fb703672ed61f193df9cfc4d51b9eb4b0e23e46ac9843301f71cc43c2a6b , build time : Thu, 21 Sep 2023 15:17:59 UTC
