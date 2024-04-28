@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openjdk11', 'linux-esx', 'linux', 'openjdk8', 'nodejs', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['openjdk11', 'linux-esx', 'linux-aws', 'linux', 'openjdk8', 'linux-secure', 'linux-rt', 'nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,15 +31,15 @@ nodejs - ['[CVE-2020-8172](https://nvd.nist.gov/vuln/detail/CVE-2020-8172)']
 
 ### Moderate
   
-openjdk11 - ['[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)', '[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)', '[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)']
+openjdk11 - ['[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)', '[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)', '[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)']
   
 linux-esx - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
   
+linux-aws - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
+  
 linux - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
   
-openjdk8 - ['[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)', '[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)', '[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)']
-  
-linux-aws - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
+openjdk8 - ['[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)', '[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)', '[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)']
   
 linux-secure - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
   
@@ -55,7 +55,7 @@ openjdk8 - ['[CVE-2020-14577](https://nvd.nist.gov/vuln/detail/CVE-2020-14577)',
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 openjdk11-11.0.8-1.ph3.x86_64.rpm | size : 182M , sha256 : 1a7dbaaf36627d3eb852bde58403771e4dc703163f072f24a130e9da0e99fe5d , build time : Tue, 28 Jul 2020 19:15:02 UTC
@@ -71,6 +71,20 @@ linux-esx-devel-4.19.132-2.ph3.x86_64.rpm | size : 12M , sha256 : 65b8293343678f
 linux-esx-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 03966d789ccb136c4c0c475d3760e5251c2172369f61a2139cf957aa215e1be6 , build time : Tue, 28 Jul 2020 19:18:49 UTC
   
 linux-esx-hmacgen-4.19.132-2.ph3.x86_64.rpm | size : 32K , sha256 : 673f29feb6d07ea4a817cd1c27f4ee98b58615a6368d69fbfac7c66c29d53d5c , build time : Tue, 28 Jul 2020 19:18:49 UTC
+  
+linux-aws-4.19.132-2.ph3.x86_64.rpm | size : 17M , sha256 : 375d3d053a9f7b3ab257869f3e9104cad9a6d7691f46481bdaad61a5229683e9 , build time : Tue, 28 Jul 2020 19:20:40 UTC
+  
+linux-aws-devel-4.19.132-2.ph3.x86_64.rpm | size : 16M , sha256 : 8227ca636932ace49236bc4b4391938b884e1cd67120a1e4ec6147d0bf814200 , build time : Tue, 28 Jul 2020 19:20:40 UTC
+  
+linux-aws-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6359719224d4e0aa374c39af926740705f37eea3704642a9510497fe56241231 , build time : Tue, 28 Jul 2020 19:20:40 UTC
+  
+linux-aws-drivers-gpu-4.19.132-2.ph3.x86_64.rpm | size : 1.5M , sha256 : a20d925b2a0cd09bfe2da3a0aa0c3f038d2d1c9c18241896d86885b2377227fb , build time : Tue, 28 Jul 2020 19:20:40 UTC
+  
+linux-aws-hmacgen-4.19.132-2.ph3.x86_64.rpm | size : 20K , sha256 : fab58f569be67ab9e8901ca0276f9e0653df2efb75e1abc4cd7ad112bb4ca678 , build time : Tue, 28 Jul 2020 19:20:40 UTC
+  
+linux-aws-oprofile-4.19.132-2.ph3.x86_64.rpm | size : 36K , sha256 : a264a9c361459b061de0d1cf6029d5946c30041243dace7d920d0f1e3365b52f , build time : Tue, 28 Jul 2020 19:20:40 UTC
+  
+linux-aws-sound-4.19.132-2.ph3.x86_64.rpm | size : 244K , sha256 : 586fd05aeae7a65d840864fc61d98481d8b0439d314a2ae1f5dc48870fa77e7f , build time : Tue, 28 Jul 2020 19:20:40 UTC
   
 linux-4.19.132-2.ph3.x86_64.rpm | size : 22M , sha256 : dba23dac9207a77c1d774336c28a1ed230e06437a3e8b1d637fc5b069e62e7f2 , build time : Tue, 28 Jul 2020 20:39:23 UTC
   
@@ -138,24 +152,6 @@ openjdk8-sample-1.8.0.262-1.ph3.x86_64.rpm | size : 464K , sha256 : c9e0ce8eacf2
   
 openjdk8-src-1.8.0.262-1.ph3.x86_64.rpm | size : 47M , sha256 : 9a3d36944cd6a7e7a1c5cf84acc98739bb4318de69ef2cb6a0ff37291af83b67 , build time : Tue, 28 Jul 2020 19:03:10 UTC
   
-nodejs-13.8.0-4.ph3.x86_64.rpm | size : 31M , sha256 : b25c98052ad5255784ee5308f4003ec63e259a5bbd51d3008c1728dd887999db , build time : Tue, 28 Jul 2020 19:05:39 UTC
-  
-nodejs-devel-13.8.0-4.ph3.x86_64.rpm | size : 600K , sha256 : fba3d3141a92dc9d4190ff9bb17bef184b80ff3daa95bf1739343641215f2c66 , build time : Tue, 28 Jul 2020 19:05:39 UTC
-  
-linux-aws-4.19.132-2.ph3.x86_64.rpm | size : 17M , sha256 : 375d3d053a9f7b3ab257869f3e9104cad9a6d7691f46481bdaad61a5229683e9 , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
-linux-aws-devel-4.19.132-2.ph3.x86_64.rpm | size : 16M , sha256 : 8227ca636932ace49236bc4b4391938b884e1cd67120a1e4ec6147d0bf814200 , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
-linux-aws-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6359719224d4e0aa374c39af926740705f37eea3704642a9510497fe56241231 , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
-linux-aws-drivers-gpu-4.19.132-2.ph3.x86_64.rpm | size : 1.5M , sha256 : a20d925b2a0cd09bfe2da3a0aa0c3f038d2d1c9c18241896d86885b2377227fb , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
-linux-aws-hmacgen-4.19.132-2.ph3.x86_64.rpm | size : 20K , sha256 : fab58f569be67ab9e8901ca0276f9e0653df2efb75e1abc4cd7ad112bb4ca678 , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
-linux-aws-oprofile-4.19.132-2.ph3.x86_64.rpm | size : 36K , sha256 : a264a9c361459b061de0d1cf6029d5946c30041243dace7d920d0f1e3365b52f , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
-linux-aws-sound-4.19.132-2.ph3.x86_64.rpm | size : 244K , sha256 : 586fd05aeae7a65d840864fc61d98481d8b0439d314a2ae1f5dc48870fa77e7f , build time : Tue, 28 Jul 2020 19:20:40 UTC
-  
 linux-secure-4.19.132-2.ph3.x86_64.rpm | size : 23M , sha256 : e28b118b6823c43e55c4c180bf423e711090061f24925af342efd2c354b3e2db , build time : Tue, 28 Jul 2020 20:38:56 UTC
   
 linux-secure-devel-4.19.132-2.ph3.x86_64.rpm | size : 13M , sha256 : 430394765447d2c70f8bc176e1825311651bf6e68929a63ec8f8e88ba867f08d , build time : Tue, 28 Jul 2020 19:18:58 UTC
@@ -171,3 +167,7 @@ linux-rt-4.19.132-2.ph3.x86_64.rpm | size : 21M , sha256 : a3a0678d19e6bb3981b6b
 linux-rt-devel-4.19.132-2.ph3.x86_64.rpm | size : 13M , sha256 : e46295592467b0c388aabc3fdca15d8287d52916029384a9506eff8a726f3a22 , build time : Tue, 28 Jul 2020 19:19:45 UTC
   
 linux-rt-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6e814e95e0c09933be9a54d7c55d7d73ddaf814359ea661493610e39e4f69c3c , build time : Tue, 28 Jul 2020 19:19:45 UTC
+  
+nodejs-13.8.0-4.ph3.x86_64.rpm | size : 31M , sha256 : b25c98052ad5255784ee5308f4003ec63e259a5bbd51d3008c1728dd887999db , build time : Tue, 28 Jul 2020 19:05:39 UTC
+  
+nodejs-devel-13.8.0-4.ph3.x86_64.rpm | size : 600K , sha256 : fba3d3141a92dc9d4190ff9bb17bef184b80ff3daa95bf1739343641215f2c66 , build time : Tue, 28 Jul 2020 19:05:39 UTC

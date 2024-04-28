@@ -23,7 +23,7 @@ Updates of ['powershell', 'strongswan', 'sudo', 'pixman'] packages of Photon OS 
 
 ### Important
   
-powershell - ['[CVE-2022-24512](https://nvd.nist.gov/vuln/detail/CVE-2022-24512)', '[CVE-2022-26788](https://nvd.nist.gov/vuln/detail/CVE-2022-26788)']
+powershell - ['[CVE-2022-26788](https://nvd.nist.gov/vuln/detail/CVE-2022-26788)', '[CVE-2022-24512](https://nvd.nist.gov/vuln/detail/CVE-2022-24512)']
   
 strongswan - ['[CVE-2022-40617](https://nvd.nist.gov/vuln/detail/CVE-2022-40617)']
   

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['sqlite', 'open-vm-tools', 'hwloc'] packages of Photon OS have been released.
+Updates of ['sqlite', 'hwloc', 'open-vm-tools'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -43,6 +43,12 @@ sqlite-devel-3.38.5-3.ph4.x86_64.rpm | size : 144K , sha256 : 32abe79a6396fc23ff
   
 sqlite-libs-3.38.5-3.ph4.x86_64.rpm | size : 644K , sha256 : da574957cf492d0a8bb5ddd53cb2a4b7bf6e41ea95e1d57ca869ed66a8924c64 , build time : Fri, 01 Sep 2023 02:57:42 UTC
   
+hwloc-2.3.0-2.ph4.x86_64.rpm | size : 276K , sha256 : 4ec66bc759fefaa5b435d8c757a3e51730bd72f36fd380fe0d414c784d57a3a9 , build time : Fri, 01 Sep 2023 02:59:06 UTC
+  
+hwloc-devel-2.3.0-2.ph4.x86_64.rpm | size : 72K , sha256 : 1a73f97ace1c87f112d4d0401d844d82f86e84b93e3b27cf0ab62776b2a2f99e , build time : Fri, 01 Sep 2023 02:59:06 UTC
+  
+hwloc-docs-2.3.0-2.ph4.x86_64.rpm | size : 64K , sha256 : dc36fd430fd27a022f1dec7c88f65f60557dfd41ab298d33a8deaa584aefed04 , build time : Fri, 01 Sep 2023 02:59:06 UTC
+  
 open-vm-tools-12.2.5-2.ph4.x86_64.rpm | size : 828K , sha256 : 555d1122fa5562a3281be6e994e28d98392c75986b71913320c19c70f46f1625 , build time : Fri, 01 Sep 2023 02:59:14 UTC
   
 open-vm-tools-devel-12.2.5-2.ph4.x86_64.rpm | size : 40K , sha256 : 00e6a0473d2d4401399c51feb85766930db5476be88d02ae842f3ba1c6a12268 , build time : Fri, 01 Sep 2023 02:59:14 UTC
@@ -50,9 +56,3 @@ open-vm-tools-devel-12.2.5-2.ph4.x86_64.rpm | size : 40K , sha256 : 00e6a0473d2d
 open-vm-tools-gosc-12.2.5-2.ph4.x86_64.rpm | size : 36K , sha256 : 66c83609a18e1bb93854851a718dfe2c2f3682a8b2ce53bb5b4be52fb32b3d4b , build time : Fri, 01 Sep 2023 02:59:14 UTC
   
 open-vm-tools-sdmp-12.2.5-2.ph4.x86_64.rpm | size : 32K , sha256 : ff02959da9b6390375165ece2ce39516ed06d58283272f09a9f440bdb654fca4 , build time : Fri, 01 Sep 2023 02:59:14 UTC
-  
-hwloc-2.3.0-2.ph4.x86_64.rpm | size : 276K , sha256 : 4ec66bc759fefaa5b435d8c757a3e51730bd72f36fd380fe0d414c784d57a3a9 , build time : Fri, 01 Sep 2023 02:59:06 UTC
-  
-hwloc-devel-2.3.0-2.ph4.x86_64.rpm | size : 72K , sha256 : 1a73f97ace1c87f112d4d0401d844d82f86e84b93e3b27cf0ab62776b2a2f99e , build time : Fri, 01 Sep 2023 02:59:06 UTC
-  
-hwloc-docs-2.3.0-2.ph4.x86_64.rpm | size : 64K , sha256 : dc36fd430fd27a022f1dec7c88f65f60557dfd41ab298d33a8deaa584aefed04 , build time : Fri, 01 Sep 2023 02:59:06 UTC

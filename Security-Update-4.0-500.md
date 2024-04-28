@@ -23,11 +23,11 @@ Updates of ['glib'] packages of Photon OS have been released.
 
 ### Important
   
-glib - ['[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)', '[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)']
+glib - ['[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)', '[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)', '[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)']
 
 ### Moderate
   
-glib - ['[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)']
+glib - ['[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)']
 
 ## Solution
   
