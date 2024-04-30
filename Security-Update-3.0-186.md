@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nodejs', 'dnsmasq', 'atftp', 'sudo'] packages of Photon OS have been released.
+Updates of ['nodejs', 'dnsmasq', 'sudo', 'atftp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,13 +27,13 @@ nodejs - ['[CVE-2020-8265](https://nvd.nist.gov/vuln/detail/CVE-2020-8265)']
   
 dnsmasq - ['[CVE-2020-25681](https://nvd.nist.gov/vuln/detail/CVE-2020-25681)', '[CVE-2020-25682](https://nvd.nist.gov/vuln/detail/CVE-2020-25682)']
   
-atftp - ['[CVE-2020-6097](https://nvd.nist.gov/vuln/detail/CVE-2020-6097)']
-  
 sudo - ['[CVE-2021-23240](https://nvd.nist.gov/vuln/detail/CVE-2021-23240)']
+  
+atftp - ['[CVE-2020-6097](https://nvd.nist.gov/vuln/detail/CVE-2020-6097)']
 
 ### Moderate
   
-dnsmasq - ['[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)', '[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)']
+dnsmasq - ['[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)', '[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)']
 
 ### Low
   
@@ -53,8 +53,8 @@ dnsmasq-2.82-1.ph3.x86_64.rpm | size : 268K , sha256 : 7f8416b9f5fed9697310e662e
   
 dnsmasq-utils-2.82-1.ph3.x86_64.rpm | size : 24K , sha256 : efe612a9cef4d6fdf97d231778382e0a989fcf3ed19c019540a24a7e08970a2b , build time : Thu, 21 Jan 2021 17:49:14 UTC
   
+sudo-1.9.5-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 49ca46f9367ba9adb68c1964ee48cbcf91d0613d279bb8f73d5c5e0c936b466d , build time : Thu, 21 Jan 2021 17:50:56 UTC
+  
 atftp-0.7.2-2.ph3.x86_64.rpm | size : 48K , sha256 : 8e9a17ec060bcfd7bcc5c0cdd828eb18f4c048e33c42b495c350f92b87fef88a , build time : Thu, 21 Jan 2021 17:53:13 UTC
   
 atftp-client-0.7.2-2.ph3.x86_64.rpm | size : 40K , sha256 : d879eb5988d52d582630bffcd5e6f06d3a9324724ec527e8087ebbe3d4958aa7 , build time : Thu, 21 Jan 2021 17:53:13 UTC
-  
-sudo-1.9.5-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 49ca46f9367ba9adb68c1964ee48cbcf91d0613d279bb8f73d5c5e0c936b466d , build time : Thu, 21 Jan 2021 17:50:56 UTC
