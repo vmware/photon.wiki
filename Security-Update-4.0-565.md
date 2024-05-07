@@ -18,51 +18,27 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'unbound', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'unbound', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
-  
-linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 unbound - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
   
-linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+linux-aws - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-rt - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+  
+linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-5.10.209-2.ph4.x86_64.rpm | size : 25M , sha256 : 2f9906cda6fca719b035fae396598c6e2c378733aaa88cbe9845b87b74370988 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-aws-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : 7a321f9b306890ac3a0c597a3da197a68e61d226ab301dfc411d9b34662591f6 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-aws-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : c4721d4f04b1dba6c82ca3014644b5f0044805e43e2d3dfe95f5d718b7afb69f , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-aws-drivers-gpu-5.10.209-2.ph4.x86_64.rpm | size : 2.3M , sha256 : 0e55b8c44dc03f91a61f4531388e49f9f3ab320fcafde07f3129f8b68b329704 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-aws-oprofile-5.10.209-2.ph4.x86_64.rpm | size : 48K , sha256 : 5f598c6b6882b469fdadca3ab0ff1fc03e36bb3b7b7839c6efda6537e761509c , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-aws-sound-5.10.209-2.ph4.x86_64.rpm | size : 272K , sha256 : 7eda936683ff72db0a0bdba4071ffccc5225683dd34e16b53de46d200672f2c8 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-secure-5.10.209-2.ph4.x86_64.rpm | size : 26M , sha256 : 96823670e801e9627c3311a45cb8f3d3f1e6b2a12c43875f9dd72d3c9b8f1b0b , build time : Wed, 14 Feb 2024 20:29:38 UTC
-  
-linux-secure-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : b96052f3c208795b772c05e2ff793db34aed0bda572999e5d90b6e74704865f7 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-secure-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bd73f956b883b10ce5b01e6da92dfe209d7cdd1a5f227e8babb05f840b695d83 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-unbound-1.16.3-1.ph4.x86_64.rpm | size : 828K , sha256 : 98bbdd1f08f20a091a0ba2f0ed3b346edbad77adfc470bb35b51659f3c48b715 , build time : Wed, 14 Feb 2024 17:33:22 UTC
-  
-unbound-devel-1.16.3-1.ph4.x86_64.rpm | size : 20K , sha256 : 2518426cf37b86ab27135ce3d78da33ba1387addb8235f1f0c33517a720ff4e2 , build time : Wed, 14 Feb 2024 17:33:22 UTC
-  
-unbound-docs-1.16.3-1.ph4.x86_64.rpm | size : 76K , sha256 : d6845cc444bca34ed06acc8ed8b4d5edfabc4cbc02fd65ec3a2994fcbea826c3 , build time : Wed, 14 Feb 2024 17:33:22 UTC
   
 linux-5.10.209-2.ph4.x86_64.rpm | size : 32M , sha256 : 7a943f718790a48eb5a86591714d5fcbc7faa7c57cad7e800ce0449d2aae7e55 , build time : Wed, 14 Feb 2024 20:25:38 UTC
   
@@ -112,8 +88,32 @@ linux-secure-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bd73f956b88
   
 linux-tools-5.10.209-2.ph4.x86_64.rpm | size : 1.7M , sha256 : cb654c17eaf3380d917296f20899bc2bb5858b3b83d42e2f46d88241126964a5 , build time : Wed, 14 Feb 2024 17:33:29 UTC
   
+unbound-1.16.3-1.ph4.x86_64.rpm | size : 828K , sha256 : 98bbdd1f08f20a091a0ba2f0ed3b346edbad77adfc470bb35b51659f3c48b715 , build time : Wed, 14 Feb 2024 17:33:22 UTC
+  
+unbound-devel-1.16.3-1.ph4.x86_64.rpm | size : 20K , sha256 : 2518426cf37b86ab27135ce3d78da33ba1387addb8235f1f0c33517a720ff4e2 , build time : Wed, 14 Feb 2024 17:33:22 UTC
+  
+unbound-docs-1.16.3-1.ph4.x86_64.rpm | size : 76K , sha256 : d6845cc444bca34ed06acc8ed8b4d5edfabc4cbc02fd65ec3a2994fcbea826c3 , build time : Wed, 14 Feb 2024 17:33:22 UTC
+  
+linux-aws-5.10.209-2.ph4.x86_64.rpm | size : 25M , sha256 : 2f9906cda6fca719b035fae396598c6e2c378733aaa88cbe9845b87b74370988 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-aws-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : 7a321f9b306890ac3a0c597a3da197a68e61d226ab301dfc411d9b34662591f6 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-aws-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : c4721d4f04b1dba6c82ca3014644b5f0044805e43e2d3dfe95f5d718b7afb69f , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-aws-drivers-gpu-5.10.209-2.ph4.x86_64.rpm | size : 2.3M , sha256 : 0e55b8c44dc03f91a61f4531388e49f9f3ab320fcafde07f3129f8b68b329704 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-aws-oprofile-5.10.209-2.ph4.x86_64.rpm | size : 48K , sha256 : 5f598c6b6882b469fdadca3ab0ff1fc03e36bb3b7b7839c6efda6537e761509c , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-aws-sound-5.10.209-2.ph4.x86_64.rpm | size : 272K , sha256 : 7eda936683ff72db0a0bdba4071ffccc5225683dd34e16b53de46d200672f2c8 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
 linux-rt-5.10.209-2.ph4.x86_64.rpm | size : 31M , sha256 : 99f78b13628108e7a94fcebd3227ee9def904b7c34f4773fa739b97d8dc6c5df , build time : Wed, 14 Feb 2024 20:29:22 UTC
   
 linux-rt-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : 49ea0a9f85262541cb40d2408e0f679a3b09dce0e093aea8a2fbe02c7a84ebd9 , build time : Wed, 14 Feb 2024 17:33:32 UTC
   
 linux-rt-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a7ed9288f0cc3b51d3d8f8ed20f444678abddeff4c37f46a003f408ef2f2238 , build time : Wed, 14 Feb 2024 17:33:32 UTC
+  
+linux-secure-5.10.209-2.ph4.x86_64.rpm | size : 26M , sha256 : 96823670e801e9627c3311a45cb8f3d3f1e6b2a12c43875f9dd72d3c9b8f1b0b , build time : Wed, 14 Feb 2024 20:29:38 UTC
+  
+linux-secure-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : b96052f3c208795b772c05e2ff793db34aed0bda572999e5d90b6e74704865f7 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-secure-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bd73f956b883b10ce5b01e6da92dfe209d7cdd1a5f227e8babb05f840b695d83 , build time : Wed, 14 Feb 2024 17:33:29 UTC
