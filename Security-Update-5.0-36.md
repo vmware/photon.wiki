@@ -31,13 +31,13 @@ lua - ['[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']
   
 libXi - ['[CVE-2016-7945](https://nvd.nist.gov/vuln/detail/CVE-2016-7945)', '[CVE-2016-7946](https://nvd.nist.gov/vuln/detail/CVE-2016-7946)']
   
-nmap - ['[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)', '[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2020-24369](https://nvd.nist.gov/vuln/detail/CVE-2020-24369)', '[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)']
+nmap - ['[CVE-2020-15888](https://nvd.nist.gov/vuln/detail/CVE-2020-15888)', '[CVE-2020-24369](https://nvd.nist.gov/vuln/detail/CVE-2020-24369)', '[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)', '[CVE-2020-24342](https://nvd.nist.gov/vuln/detail/CVE-2020-24342)']
 
 ### Moderate
   
 binutils - ['[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
   
-nmap - ['[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)', '[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)']
+nmap - ['[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)', '[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)']
 
 ## Solution
   

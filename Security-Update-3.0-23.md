@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bzip2', 'postgresql', 'sysdig', 'go', 'wpa_supplicant', 'falco'] packages of Photon OS have been released.
+Updates of ['postgresql', 'sysdig', 'go', 'bzip2', 'wpa_supplicant', 'falco'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -47,14 +47,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-bzip2-1.0.6-10.ph3.x86_64.rpm | size : 72K , sha256 : ce465f0ad51f7d467402034344e569cf10d12c64a69cffc9c0cc8d7c5d4e23b5 , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
-bzip2-debuginfo-1.0.6-10.ph3.x86_64.rpm | size : 188K , sha256 : c12dbcb7ad4ad97dc3b28adec1409268c6c04d8bbfe0a3a2f29eb8a3dd945afc , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
-bzip2-devel-1.0.6-10.ph3.x86_64.rpm | size : 432K , sha256 : 5c53016cbc5b6272e9636152e65e4755e7bb1e1231c378ce3343d7742879193b , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
-bzip2-libs-1.0.6-10.ph3.x86_64.rpm | size : 40K , sha256 : ef0dd37d6fd9b82d2d8f41ee967b70b57ca54aa6367e9d24d6c1899973f1a260 , build time : Wed, 03 Jul 2019 03:39:50 UTC
-  
 postgresql-10.9-1.ph3.x86_64.rpm | size : 5.2M , sha256 : 77fcd34040b885070ebaf414ab9b0f7a6c77e112336efb2e0b67e565f9344bff , build time : Wed, 03 Jul 2019 03:44:28 UTC
   
 postgresql-debuginfo-10.9-1.ph3.x86_64.rpm | size : 29M , sha256 : f88b5a05ab2efaa84dd6193d3e972b10aa059c94774b258bf7db246b0416d71a , build time : Wed, 03 Jul 2019 03:44:28 UTC
@@ -74,6 +66,14 @@ go-1.9.7-5.ph3.x86_64.rpm | size : 67M , sha256 : 2c40549db137665e1f49b96c8b407f
 go-debuginfo-1.10.7-2.ph3.x86_64.rpm | size : 16M , sha256 : d52b7e3c92b37b4304666fe951af5c674d296c35b6d4ac15a72fbb76e2b332fb , build time : Wed, 03 Jul 2019 03:47:57 UTC
   
 go-debuginfo-1.9.7-5.ph3.x86_64.rpm | size : 11M , sha256 : 5a1569cf94e33916ab2bc33a0520ef66ad8f2e1968a1f66b152d112a6c219f4a , build time : Wed, 03 Jul 2019 03:46:46 UTC
+  
+bzip2-1.0.6-10.ph3.x86_64.rpm | size : 72K , sha256 : ce465f0ad51f7d467402034344e569cf10d12c64a69cffc9c0cc8d7c5d4e23b5 , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+bzip2-debuginfo-1.0.6-10.ph3.x86_64.rpm | size : 188K , sha256 : c12dbcb7ad4ad97dc3b28adec1409268c6c04d8bbfe0a3a2f29eb8a3dd945afc , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+bzip2-devel-1.0.6-10.ph3.x86_64.rpm | size : 432K , sha256 : 5c53016cbc5b6272e9636152e65e4755e7bb1e1231c378ce3343d7742879193b , build time : Wed, 03 Jul 2019 03:39:50 UTC
+  
+bzip2-libs-1.0.6-10.ph3.x86_64.rpm | size : 40K , sha256 : ef0dd37d6fd9b82d2d8f41ee967b70b57ca54aa6367e9d24d6c1899973f1a260 , build time : Wed, 03 Jul 2019 03:39:50 UTC
   
 wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
   
