@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['runc', 'protobuf-c', 'openvswitch', 'mysql', 'etcd', 'nss'] packages of Photon OS have been released.
+Updates of ['runc', 'protobuf-c', 'openvswitch', 'mysql', 'nss', 'etcd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
 nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
+  
+etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
@@ -37,7 +37,7 @@ mysql - ['[CVE-2023-21980](https://nvd.nist.gov/vuln/detail/CVE-2023-21980)']
 
 ### Moderate
   
-protobuf-c - ['[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)', '[CVE-2022-48468](https://nvd.nist.gov/vuln/detail/CVE-2022-48468)']
+protobuf-c - ['[CVE-2022-48468](https://nvd.nist.gov/vuln/detail/CVE-2022-48468)', '[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)']
 
 ## Solution
   
@@ -69,10 +69,10 @@ mysql-devel-8.0.33-1.ph4.x86_64.rpm | size : 2.0M , sha256 : c5feb595916ed45fadf
   
 mysql-icu-data-files-8.0.33-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 8e36aed675af10735a7647d9731e690258c250536ae2300154d0735786a8a87f , build time : Thu, 11 May 2023 18:08:47 UTC
   
-etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
-  
 nss-3.72-3.ph4.x86_64.rpm | size : 620K , sha256 : 1981c0804e9de3bf5facca5736e20ae3c01ca5cb678f2215ce0c434bc78b6c25 , build time : Thu, 11 May 2023 18:02:45 UTC
   
 nss-devel-3.72-3.ph4.x86_64.rpm | size : 424K , sha256 : 5775d941c48b70538eb8a8c04425e22b1d9e71f83da485a94c95cba6a2a25fcf , build time : Thu, 11 May 2023 18:02:45 UTC
   
 nss-libs-3.72-3.ph4.x86_64.rpm | size : 948K , sha256 : d1ce99b598523edd1cf544a1a44cf2bbbc97b9a726db16bdd5a06915ddbff144 , build time : Thu, 11 May 2023 18:02:45 UTC
+  
+etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
