@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'util-linux', 'linux', 'linux-aws', 'linux-secure', 'bluez'] packages of Photon OS have been released.
+Updates of ['linux', 'util-linux', 'linux-rt', 'bluez', 'linux-esx', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
-  
-linux-rt - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+linux - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
 util-linux - ['[CVE-2024-28085](https://nvd.nist.gov/vuln/detail/CVE-2024-28085)']
   
-linux - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+linux-rt - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+  
+linux-esx - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
 linux-aws - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
@@ -37,13 +37,13 @@ linux-secure - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-5262
 
 ### Moderate
   
-bluez - ['[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)']
+bluez - ['[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-esx', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 util-linux-2.32.1-6.ph3.x86_64.rpm | size : 2.4M , sha256 : d03325aac17e52909f74fc21ed0bb3cdfe9b2c7f0df7891b10f37f227bcc9f80 , build time : Sat, 06 Apr 2024 14:22:16 UTC

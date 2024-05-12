@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,15 +27,15 @@ linux - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
   
 linux-secure - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
   
-linux-rt - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
-  
 linux-aws - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
+  
+linux-rt - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-5.10.152-9.ph4.x86_64.rpm | size : 31M , sha256 : c4beb41b103e740fb1a3a0f78a1915447762bd6065bf2df022b5f55d5273116c , build time : Tue, 13 Dec 2022 02:55:18 UTC
@@ -92,12 +92,6 @@ linux-secure-devel-5.10.152-9.ph4.x86_64.rpm | size : 12M , sha256 : 8efc736fc16
   
 linux-secure-docs-5.10.152-9.ph4.x86_64.rpm | size : 7.8M , sha256 : 5abb824752ecbe1fd3fc121b3dc3e4f67d331c68a6fe71ee989614d26d3a2c16 , build time : Tue, 13 Dec 2022 01:02:16 UTC
   
-linux-rt-5.10.152-9.ph4.x86_64.rpm | size : 30M , sha256 : da0c040905b761634e7b6a919a4d0ab2ccc091defd2ed3210d01eb4a0cf2107d , build time : Tue, 13 Dec 2022 02:58:51 UTC
-  
-linux-rt-devel-5.10.152-9.ph4.x86_64.rpm | size : 12M , sha256 : e9925ca446649202d18335ff9f58e9e5d356ea55b90d571d15f3821dbeffcd4b , build time : Tue, 13 Dec 2022 01:02:25 UTC
-  
-linux-rt-docs-5.10.152-9.ph4.x86_64.rpm | size : 7.8M , sha256 : 4725b4c59b51c3094fe1c9bf76ac876379748d48e769cb94454cc4447cd3bcf2 , build time : Tue, 13 Dec 2022 01:02:25 UTC
-  
 linux-aws-5.10.152-8.ph4.x86_64.rpm | size : 24M , sha256 : 1fffb4ab29812eab392b7238f4aa0f8013fcb0e814157944edfdffb8df45940c , build time : Tue, 13 Dec 2022 01:02:18 UTC
   
 linux-aws-devel-5.10.152-8.ph4.x86_64.rpm | size : 12M , sha256 : 154b4205b469ee1829922b5c6df9b6a0b371abff087cc38b417aa7c0fb49e175 , build time : Tue, 13 Dec 2022 01:02:18 UTC
@@ -109,3 +103,9 @@ linux-aws-drivers-gpu-5.10.152-8.ph4.x86_64.rpm | size : 2.3M , sha256 : 8381368
 linux-aws-oprofile-5.10.152-8.ph4.x86_64.rpm | size : 44K , sha256 : 1dab8e5e6fb7d07afb968c9597076906b0c535be66584c752ea31e2f63491c5c , build time : Tue, 13 Dec 2022 01:02:18 UTC
   
 linux-aws-sound-5.10.152-8.ph4.x86_64.rpm | size : 268K , sha256 : 164bb5f2403df13f4f7b8689fdd40474fe8407a0479598227924be63b4152796 , build time : Tue, 13 Dec 2022 01:02:18 UTC
+  
+linux-rt-5.10.152-9.ph4.x86_64.rpm | size : 30M , sha256 : da0c040905b761634e7b6a919a4d0ab2ccc091defd2ed3210d01eb4a0cf2107d , build time : Tue, 13 Dec 2022 02:58:51 UTC
+  
+linux-rt-devel-5.10.152-9.ph4.x86_64.rpm | size : 12M , sha256 : e9925ca446649202d18335ff9f58e9e5d356ea55b90d571d15f3821dbeffcd4b , build time : Tue, 13 Dec 2022 01:02:25 UTC
+  
+linux-rt-docs-5.10.152-9.ph4.x86_64.rpm | size : 7.8M , sha256 : 4725b4c59b51c3094fe1c9bf76ac876379748d48e769cb94454cc4447cd3bcf2 , build time : Tue, 13 Dec 2022 01:02:25 UTC
