@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['salt3', 'openldap', 'nxtgn-openssl', 'openssl', 'go'] packages of Photon OS have been released.
+Updates of ['openldap', 'salt3', 'nxtgn-openssl', 'openssl', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-salt3 - ['[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)']
+salt3 - ['[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)']
 
 ### Important
   
-salt3 - ['[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)']
+openldap - ['[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)']
   
-openldap - ['[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)']
+salt3 - ['[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)']
   
 nxtgn-openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   
@@ -55,6 +55,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+openldap-2.4.57-1.ph3.x86_64.rpm | size : 888K , sha256 : 7230957a2eaae1c56adf81fc5f343ebf62503ab980057e003c20d7e246c4dd6d , build time : Fri, 26 Feb 2021 12:04:22 UTC
+  
 salt3-2019.2.8-3.ph3.noarch.rpm | size : 14M , sha256 : 39d51931f65657428c2374725033190c3e3a3a5909d6b23dade4a5c811041c9b , build time : Fri, 26 Feb 2021 12:04:50 UTC
   
 salt3-api-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : 1c67624dfbe3047309a7fe7c9503fb1dd1c4539be9f1b5cc062f2d3e981e3013 , build time : Fri, 26 Feb 2021 12:04:50 UTC
@@ -72,8 +74,6 @@ salt3-spm-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : 84bf00d04887add82439
 salt3-ssh-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : 0c94ea594ff2d35364e7b75376995ea3315bee537013bf6edeb060501c206828 , build time : Fri, 26 Feb 2021 12:04:50 UTC
   
 salt3-syndic-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : c752a79a798a0af9d4e0202db306431f74a089c142a8175eaf5dac341e84113e , build time : Fri, 26 Feb 2021 12:04:50 UTC
-  
-openldap-2.4.57-1.ph3.x86_64.rpm | size : 888K , sha256 : 7230957a2eaae1c56adf81fc5f343ebf62503ab980057e003c20d7e246c4dd6d , build time : Fri, 26 Feb 2021 12:04:22 UTC
   
 nxtgn-openssl-1.1.1j-1.ph3.x86_64.rpm | size : 1.9M , sha256 : cc7aeabeae68a1bb82ed3a08bed0c92026f426fc6673d0ede7f9c4dbf80efc59 , build time : Fri, 26 Feb 2021 12:08:57 UTC
   
