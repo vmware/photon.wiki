@@ -23,7 +23,7 @@ Updates of ['squid'] packages of Photon OS have been released.
 
 ### Important
   
-squid - ['[CVE-2023-49285](https://nvd.nist.gov/vuln/detail/CVE-2023-49285)', '[CVE-2023-49286](https://nvd.nist.gov/vuln/detail/CVE-2023-49286)']
+squid - ['[CVE-2023-49286](https://nvd.nist.gov/vuln/detail/CVE-2023-49286)', '[CVE-2023-49285](https://nvd.nist.gov/vuln/detail/CVE-2023-49285)']
 
 ## Solution
   
