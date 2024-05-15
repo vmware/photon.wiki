@@ -18,26 +18,26 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'apache-tomcat', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'apache-tomcat', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux-aws - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
   
-linux-secure - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
   
 apache-tomcat - ['[CVE-2021-42340](https://nvd.nist.gov/vuln/detail/CVE-2021-42340)']
   
-linux - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux-rt - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
   
-linux-rt - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux-secure - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.75-1.ph4.x86_64.rpm | size : 23M , sha256 : a8d55410798cf35465df63eccdc09613add0d5acd9d4771fcae812be375826ea , build time : Wed, 10 Nov 2021 02:53:35 UTC
@@ -51,14 +51,6 @@ linux-aws-drivers-gpu-5.10.75-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 0a74f3c1
 linux-aws-oprofile-5.10.75-1.ph4.x86_64.rpm | size : 40K , sha256 : 4bb74bc731411df58e4987ad46af5ca7a3e0eff536d7eacf999cff22178b7487 , build time : Wed, 10 Nov 2021 02:53:35 UTC
   
 linux-aws-sound-5.10.75-1.ph4.x86_64.rpm | size : 252K , sha256 : 5e7d210ed83490518d66ac77a389a72bd0253d974fe3ee36b5d5618a54d9547f , build time : Wed, 10 Nov 2021 02:53:35 UTC
-  
-linux-secure-5.10.75-1.ph4.x86_64.rpm | size : 26M , sha256 : 7589fa59b4758b302390b3a870838ddcacbfab877798bdb4aecbb7a6754b037c , build time : Wed, 10 Nov 2021 04:35:45 UTC
-  
-linux-secure-devel-5.10.75-1.ph4.x86_64.rpm | size : 12M , sha256 : d0e66e81aa3cfb0a6fb7844276a885919392c101bb7be65121df1ea1d6dcb962 , build time : Wed, 10 Nov 2021 02:53:22 UTC
-  
-linux-secure-docs-5.10.75-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d574aa817072597423af9e7b32c00701a24dc57591116ef054370d321ca3e935 , build time : Wed, 10 Nov 2021 02:53:22 UTC
-  
-apache-tomcat-8.5.72-1.ph4.noarch.rpm | size : 8.0M , sha256 : 1705cc2d91247e23440df8d2562c2b8403e54eeb36c6bfb0c3fe3adad699cb24 , build time : Wed, 10 Nov 2021 02:53:16 UTC
   
 linux-5.10.75-1.ph4.x86_64.rpm | size : 29M , sha256 : 4e5407f9ba429ff5e0de2813ec0841f99bea36e6f0367841cb5be6b5c43f507b , build time : Wed, 10 Nov 2021 04:36:39 UTC
   
@@ -110,8 +102,16 @@ linux-secure-docs-5.10.75-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d574aa817072
   
 linux-tools-5.10.75-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 8115426f3015f15f9dda9589cb8ee09ad968f5fa017772508a104801bf2f65db , build time : Wed, 10 Nov 2021 02:53:50 UTC
   
+apache-tomcat-8.5.72-1.ph4.noarch.rpm | size : 8.0M , sha256 : 1705cc2d91247e23440df8d2562c2b8403e54eeb36c6bfb0c3fe3adad699cb24 , build time : Wed, 10 Nov 2021 02:53:16 UTC
+  
 linux-rt-5.10.75-1.ph4.x86_64.rpm | size : 28M , sha256 : 75fa6b3077f64d874a00f4104f8c1a7068cab2cc1d84720b2ff1399ef01b190c , build time : Wed, 10 Nov 2021 04:35:16 UTC
   
 linux-rt-devel-5.10.75-1.ph4.x86_64.rpm | size : 12M , sha256 : 6aba34133c257ae504ebcde177cf887a0207c209475a37c258e1146a1bf4a121 , build time : Wed, 10 Nov 2021 02:54:08 UTC
   
 linux-rt-docs-5.10.75-1.ph4.x86_64.rpm | size : 7.8M , sha256 : fc0fc05c2b406bfe040ae149143f8d8db4c23079181242acedeb21d855a9cd97 , build time : Wed, 10 Nov 2021 02:54:08 UTC
+  
+linux-secure-5.10.75-1.ph4.x86_64.rpm | size : 26M , sha256 : 7589fa59b4758b302390b3a870838ddcacbfab877798bdb4aecbb7a6754b037c , build time : Wed, 10 Nov 2021 04:35:45 UTC
+  
+linux-secure-devel-5.10.75-1.ph4.x86_64.rpm | size : 12M , sha256 : d0e66e81aa3cfb0a6fb7844276a885919392c101bb7be65121df1ea1d6dcb962 , build time : Wed, 10 Nov 2021 02:53:22 UTC
+  
+linux-secure-docs-5.10.75-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d574aa817072597423af9e7b32c00701a24dc57591116ef054370d321ca3e935 , build time : Wed, 10 Nov 2021 02:53:22 UTC
