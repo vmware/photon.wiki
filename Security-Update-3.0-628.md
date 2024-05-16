@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'openssh', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-esx', 'openssh', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,15 +31,15 @@ linux-aws - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
   
 linux-esx - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
   
-linux-rt - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
-  
 linux-secure - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
+  
+linux-rt - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-esx', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-4.19.288-3.ph3.x86_64.rpm | size : 17M , sha256 : 678ccd3c81e907c0b7a7239d9e01fec784b083e8bcf6e01318bbdfad087158cd , build time : Fri, 04 Aug 2023 19:27:30 UTC
@@ -70,6 +70,16 @@ openssh-clients-7.8p1-16.ph3.x86_64.rpm | size : 1.5M , sha256 : 3bbc1574b50c70a
   
 openssh-server-7.8p1-16.ph3.x86_64.rpm | size : 452K , sha256 : 2fdd7336316fe5f863ddc968d0b15c5d5e07755cf0b0dfdb521877932ccc1bc8 , build time : Fri, 04 Aug 2023 18:58:18 UTC
   
+linux-secure-4.19.288-3.ph3.x86_64.rpm | size : 24M , sha256 : 05ea53d34711734f4b8f97b1809305fae4f7d1f42df1d3cd8bb9743a1360e24e , build time : Fri, 04 Aug 2023 20:06:50 UTC
+  
+linux-secure-devel-4.19.288-3.ph3.x86_64.rpm | size : 13M , sha256 : 5060fe833e93ea00dfe616d6562fb72258a0ad347fe13c82ecf0216c1d75510c , build time : Fri, 04 Aug 2023 19:27:21 UTC
+  
+linux-secure-docs-4.19.288-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 90899565f8d949c916a9e1fd8a8c19018c549f59921bb2e2ab2d46c0f3848dd1 , build time : Fri, 04 Aug 2023 19:27:21 UTC
+  
+linux-secure-hmacgen-4.19.288-3.ph3.x86_64.rpm | size : 36K , sha256 : ae770d1a57e4a8b7764ff5ccd9563a912bd42a5bf94943cbde1734771615470c , build time : Fri, 04 Aug 2023 19:27:21 UTC
+  
+linux-secure-lkcm-4.19.288-3.ph3.x86_64.rpm | size : 40K , sha256 : 89a7c56bc88c67cf8c6649f6ec9ae4a137dbbbcabbcbf228668c2abd5dae3610 , build time : Fri, 04 Aug 2023 19:27:21 UTC
+  
 linux-rt-4.19.288-3.ph3.x86_64.rpm | size : 22M , sha256 : 3e9644917dd0a44b5bd38fc6c198288e06fb190b4c12652f0f4fbeff65695a53 , build time : Fri, 04 Aug 2023 20:08:05 UTC
   
 linux-rt-devel-4.19.288-3.ph3.x86_64.rpm | size : 13M , sha256 : e2c2b1790b09c4c539071eab576907684335a2dbb0675844d857b1c188f1ef88 , build time : Fri, 04 Aug 2023 19:30:03 UTC
@@ -97,13 +107,3 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.288-3.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.288-3.ph3.x86_64.rpm | size : 372K , sha256 : 65f6f35bad6a873fcc1fb773b3ae98273f1a17fdb3fa6969be99ab7cc138b3da , build time : Fri, 04 Aug 2023 19:30:03 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.288-3.ph3.x86_64.rpm | size : 380K , sha256 : 1731c06a0d7da73b3602e322a8a0b71cda48d00c28793c20641af78f85932a6d , build time : Fri, 04 Aug 2023 19:30:03 UTC
-  
-linux-secure-4.19.288-3.ph3.x86_64.rpm | size : 24M , sha256 : 05ea53d34711734f4b8f97b1809305fae4f7d1f42df1d3cd8bb9743a1360e24e , build time : Fri, 04 Aug 2023 20:06:50 UTC
-  
-linux-secure-devel-4.19.288-3.ph3.x86_64.rpm | size : 13M , sha256 : 5060fe833e93ea00dfe616d6562fb72258a0ad347fe13c82ecf0216c1d75510c , build time : Fri, 04 Aug 2023 19:27:21 UTC
-  
-linux-secure-docs-4.19.288-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 90899565f8d949c916a9e1fd8a8c19018c549f59921bb2e2ab2d46c0f3848dd1 , build time : Fri, 04 Aug 2023 19:27:21 UTC
-  
-linux-secure-hmacgen-4.19.288-3.ph3.x86_64.rpm | size : 36K , sha256 : ae770d1a57e4a8b7764ff5ccd9563a912bd42a5bf94943cbde1734771615470c , build time : Fri, 04 Aug 2023 19:27:21 UTC
-  
-linux-secure-lkcm-4.19.288-3.ph3.x86_64.rpm | size : 40K , sha256 : 89a7c56bc88c67cf8c6649f6ec9ae4a137dbbbcabbcbf228668c2abd5dae3610 , build time : Fri, 04 Aug 2023 19:27:21 UTC
