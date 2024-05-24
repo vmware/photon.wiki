@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-aws - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux-esx - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-esx - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-rt - ['[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux-secure - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux-rt - ['[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)']
+linux-secure - ['[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
 
 ### Moderate
   
@@ -39,11 +39,11 @@ linux-aws - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)'
   
 linux-esx - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)', '[CVE-2020-24490](https://nvd.nist.gov/vuln/detail/CVE-2020-24490)', '[CVE-2020-10781](https://nvd.nist.gov/vuln/detail/CVE-2020-10781)']
   
+linux-rt - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-16230](https://nvd.nist.gov/vuln/detail/CVE-2019-16230)', '[CVE-2020-10781](https://nvd.nist.gov/vuln/detail/CVE-2020-10781)', '[CVE-2020-24490](https://nvd.nist.gov/vuln/detail/CVE-2020-24490)']
+  
 linux - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)', '[CVE-2020-24490](https://nvd.nist.gov/vuln/detail/CVE-2020-24490)', '[CVE-2020-10781](https://nvd.nist.gov/vuln/detail/CVE-2020-10781)']
   
-linux-secure - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)', '[CVE-2020-24490](https://nvd.nist.gov/vuln/detail/CVE-2020-24490)', '[CVE-2019-16230](https://nvd.nist.gov/vuln/detail/CVE-2019-16230)', '[CVE-2020-10781](https://nvd.nist.gov/vuln/detail/CVE-2020-10781)']
-  
-linux-rt - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)', '[CVE-2020-24490](https://nvd.nist.gov/vuln/detail/CVE-2020-24490)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-16230](https://nvd.nist.gov/vuln/detail/CVE-2019-16230)', '[CVE-2020-10781](https://nvd.nist.gov/vuln/detail/CVE-2020-10781)']
+linux-secure - ['[CVE-2020-15437](https://nvd.nist.gov/vuln/detail/CVE-2020-15437)', '[CVE-2019-16230](https://nvd.nist.gov/vuln/detail/CVE-2019-16230)', '[CVE-2020-24490](https://nvd.nist.gov/vuln/detail/CVE-2020-24490)', '[CVE-2020-10781](https://nvd.nist.gov/vuln/detail/CVE-2020-10781)']
 
 ### Low
   
@@ -51,17 +51,17 @@ linux-aws - ['[CVE-2020-16166](https://nvd.nist.gov/vuln/detail/CVE-2020-16166)'
   
 linux-esx - ['[CVE-2020-16166](https://nvd.nist.gov/vuln/detail/CVE-2020-16166)']
   
+linux-rt - ['[CVE-2020-16166](https://nvd.nist.gov/vuln/detail/CVE-2020-16166)']
+  
 linux - ['[CVE-2020-16166](https://nvd.nist.gov/vuln/detail/CVE-2020-16166)']
   
 linux-secure - ['[CVE-2020-16166](https://nvd.nist.gov/vuln/detail/CVE-2020-16166)']
-  
-linux-rt - ['[CVE-2020-16166](https://nvd.nist.gov/vuln/detail/CVE-2020-16166)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-4.19.138-1.ph3.x86_64.rpm | size : 17M , sha256 : aa078f158d35aba57aa16ad4c6c8b84ea8ced51c53e80208965d3c8d73896d7e , build time : Fri, 14 Aug 2020 02:59:00 UTC
@@ -85,6 +85,12 @@ linux-esx-devel-4.19.138-1.ph3.x86_64.rpm | size : 12M , sha256 : 33eeaf600932a4
 linux-esx-docs-4.19.138-1.ph3.x86_64.rpm | size : 8.2M , sha256 : f37b3a6eec9a3648487d1470bdfc56e62f9ea21a987677cb0ed993d4753a9d65 , build time : Fri, 14 Aug 2020 02:54:06 UTC
   
 linux-esx-hmacgen-4.19.138-1.ph3.x86_64.rpm | size : 32K , sha256 : 0aad30f6316b78e9246b459f715fac2369cea3c0f0b441f7392d3898ad6902e6 , build time : Fri, 14 Aug 2020 02:54:06 UTC
+  
+linux-rt-4.19.138-1.ph3.x86_64.rpm | size : 21M , sha256 : d300eec01711f627315177baf09639edf5731627a6a2459175461c96d04c2d4b , build time : Fri, 14 Aug 2020 03:51:42 UTC
+  
+linux-rt-devel-4.19.138-1.ph3.x86_64.rpm | size : 13M , sha256 : 195853a1d5dc28bde26520f612b0f40d0793d710c9f1dc3eb4ffd1398137bb22 , build time : Fri, 14 Aug 2020 02:56:35 UTC
+  
+linux-rt-docs-4.19.138-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e2b651d4566f2cc04ab87614e62d3ab835cf9936e707e5625be83c6a0047be78 , build time : Fri, 14 Aug 2020 02:56:35 UTC
   
 linux-4.19.138-1.ph3.x86_64.rpm | size : 22M , sha256 : 960a2baaa0265fd49c65ae0dbf682bc977eef3a761391fa2d5ef2bb3214ab3a3 , build time : Fri, 14 Aug 2020 03:52:25 UTC
   
@@ -155,9 +161,3 @@ linux-secure-docs-4.19.138-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d75038e5d02
 linux-secure-hmacgen-4.19.138-1.ph3.x86_64.rpm | size : 28K , sha256 : 8a5bf0dec0678f1b1a609be5d82261f9b62ad91afd70556cc8fa76c6e2515f01 , build time : Fri, 14 Aug 2020 02:54:54 UTC
   
 linux-secure-lkcm-4.19.138-1.ph3.x86_64.rpm | size : 28K , sha256 : 9d877906a14e9c5313fe779c35a439491d9e5bd74468a297df0f259d397afd1b , build time : Fri, 14 Aug 2020 02:54:54 UTC
-  
-linux-rt-4.19.138-1.ph3.x86_64.rpm | size : 21M , sha256 : d300eec01711f627315177baf09639edf5731627a6a2459175461c96d04c2d4b , build time : Fri, 14 Aug 2020 03:51:42 UTC
-  
-linux-rt-devel-4.19.138-1.ph3.x86_64.rpm | size : 13M , sha256 : 195853a1d5dc28bde26520f612b0f40d0793d710c9f1dc3eb4ffd1398137bb22 , build time : Fri, 14 Aug 2020 02:56:35 UTC
-  
-linux-rt-docs-4.19.138-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e2b651d4566f2cc04ab87614e62d3ab835cf9936e707e5625be83c6a0047be78 , build time : Fri, 14 Aug 2020 02:56:35 UTC

@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'httpd', 'iperf', 'util-linux', 'linux', 'bluez', 'nghttp2', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'httpd', 'util-linux', 'iperf', 'linux-rt', 'bluez', 'linux', 'linux-secure', 'nghttp2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
+linux-aws - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
 httpd - ['[CVE-2024-27316](https://nvd.nist.gov/vuln/detail/CVE-2024-27316)']
   
 util-linux - ['[CVE-2024-28085](https://nvd.nist.gov/vuln/detail/CVE-2024-28085)']
   
-linux - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
+linux-rt - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
-linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
+linux - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
-linux-rt - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
+linux-secure - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
 
 ### Moderate
   
@@ -41,21 +41,21 @@ linux-aws - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
   
 iperf - ['[CVE-2023-7250](https://nvd.nist.gov/vuln/detail/CVE-2023-7250)']
   
+linux-rt - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
+  
+bluez - ['[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)']
+  
 linux - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
-  
-bluez - ['[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)']
-  
-nghttp2 - ['[CVE-2024-28182](https://nvd.nist.gov/vuln/detail/CVE-2024-28182)']
   
 linux-secure - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
   
-linux-rt - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
+nghttp2 - ['[CVE-2024-28182](https://nvd.nist.gov/vuln/detail/CVE-2024-28182)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.214-1.ph4.x86_64.rpm | size : 25M , sha256 : a3db1bdd7c48ffd00169bbe92f225a63a66ab2712c8d8bcd6887ea7338579339 , build time : Wed, 10 Apr 2024 13:37:10 UTC
@@ -87,6 +87,18 @@ util-linux-devel-2.37.4-2.ph4.x86_64.rpm | size : 48K , sha256 : ae77cf08be7c8ae
 util-linux-lang-2.37.4-2.ph4.x86_64.rpm | size : 1.3M , sha256 : 2ab51b38aff7c5d79364dd4ef4c43186f107739112e105c60d3f4e5a327a356a , build time : Wed, 10 Apr 2024 13:34:48 UTC
   
 util-linux-libs-2.37.4-2.ph4.x86_64.rpm | size : 280K , sha256 : cc5058c520a6acf5c005c0e5b6bb4000bbaafee44d24d04647aa630d1dd08913 , build time : Wed, 10 Apr 2024 13:34:48 UTC
+  
+linux-rt-5.10.214-1.ph4.x86_64.rpm | size : 31M , sha256 : 63e7ac88ceff03242262cc65b9ec64afaa3634efbf567ac9f97c88939632912b , build time : Wed, 10 Apr 2024 17:29:00 UTC
+  
+linux-rt-devel-5.10.214-1.ph4.x86_64.rpm | size : 12M , sha256 : 941ccb59c13f557855aeff3ecbb5dc1c907343478dbac1cac22de30929d85e4c , build time : Wed, 10 Apr 2024 13:37:13 UTC
+  
+linux-rt-docs-5.10.214-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1892b17b274970e70a7f142e68e3cf9654036c34aaae729a10678f79f894f2c8 , build time : Wed, 10 Apr 2024 13:37:13 UTC
+  
+bluez-5.71-1.ph4.x86_64.rpm | size : 1.6M , sha256 : c15b66581c660ff13b6283aef16f68e51e6606486433de1f6598f074e8ed254e , build time : Wed, 10 Apr 2024 13:39:01 UTC
+  
+bluez-devel-5.71-1.ph4.x86_64.rpm | size : 40K , sha256 : 5b8ec8265957d78602a2cb3cf3e8919e763637e0a64d3895ba915a2daf7de9f7 , build time : Wed, 10 Apr 2024 13:39:01 UTC
+  
+bluez-tools-0.2.0.20140808-4.ph4.x86_64.rpm | size : 204K , sha256 : fdd4e4f6ff07db6a9bcea44ebd3bee57117fa90926fdf303112f6516a1ec6537 , build time : Wed, 10 Apr 2024 13:59:07 UTC
   
 linux-5.10.214-1.ph4.x86_64.rpm | size : 32M , sha256 : 5581b31008e065d5503ff2a6e9139d2d532af91c23d6900cf98025a00af7aa9d , build time : Wed, 10 Apr 2024 17:29:13 UTC
   
@@ -136,24 +148,12 @@ linux-secure-docs-5.10.214-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 677549a5bcc
   
 linux-tools-5.10.214-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 506b6d9e226f2495a3c340ceb9d5184cd38bafaa7209c0c799ad89a354270108 , build time : Wed, 10 Apr 2024 13:37:11 UTC
   
-bluez-5.71-1.ph4.x86_64.rpm | size : 1.6M , sha256 : c15b66581c660ff13b6283aef16f68e51e6606486433de1f6598f074e8ed254e , build time : Wed, 10 Apr 2024 13:39:01 UTC
-  
-bluez-devel-5.71-1.ph4.x86_64.rpm | size : 40K , sha256 : 5b8ec8265957d78602a2cb3cf3e8919e763637e0a64d3895ba915a2daf7de9f7 , build time : Wed, 10 Apr 2024 13:39:01 UTC
-  
-bluez-tools-0.2.0.20140808-4.ph4.x86_64.rpm | size : 204K , sha256 : fdd4e4f6ff07db6a9bcea44ebd3bee57117fa90926fdf303112f6516a1ec6537 , build time : Wed, 10 Apr 2024 13:59:07 UTC
-  
-nghttp2-1.57.0-2.ph4.x86_64.rpm | size : 100K , sha256 : 10cb782e2f780674c3c466c0e22765178eb4b1794b24f0e2ffddc019ff296148 , build time : Wed, 10 Apr 2024 13:37:03 UTC
-  
-nghttp2-devel-1.57.0-2.ph4.x86_64.rpm | size : 80K , sha256 : 643ec38f94feef1e1c6f1ac8acd35949e09fee071d9f2ee89184927e55ba118b , build time : Wed, 10 Apr 2024 13:37:03 UTC
-  
 linux-secure-5.10.214-1.ph4.x86_64.rpm | size : 26M , sha256 : a5e17fd93f34240fd6ce018f7d26eec7d66820e6d55c82882eec1ec39724ccd3 , build time : Wed, 10 Apr 2024 17:29:02 UTC
   
 linux-secure-devel-5.10.214-1.ph4.x86_64.rpm | size : 12M , sha256 : d957d26dc3920b52a2865171e99cdfdd344ee370f9eccb0e15354f9849f92546 , build time : Wed, 10 Apr 2024 13:37:08 UTC
   
 linux-secure-docs-5.10.214-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 677549a5bcc9b5ae6268c1e8e17deb9e31a904392be4e6d7d5e93e94a377876c , build time : Wed, 10 Apr 2024 13:37:08 UTC
   
-linux-rt-5.10.214-1.ph4.x86_64.rpm | size : 31M , sha256 : 63e7ac88ceff03242262cc65b9ec64afaa3634efbf567ac9f97c88939632912b , build time : Wed, 10 Apr 2024 17:29:00 UTC
+nghttp2-1.57.0-2.ph4.x86_64.rpm | size : 100K , sha256 : 10cb782e2f780674c3c466c0e22765178eb4b1794b24f0e2ffddc019ff296148 , build time : Wed, 10 Apr 2024 13:37:03 UTC
   
-linux-rt-devel-5.10.214-1.ph4.x86_64.rpm | size : 12M , sha256 : 941ccb59c13f557855aeff3ecbb5dc1c907343478dbac1cac22de30929d85e4c , build time : Wed, 10 Apr 2024 13:37:13 UTC
-  
-linux-rt-docs-5.10.214-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1892b17b274970e70a7f142e68e3cf9654036c34aaae729a10678f79f894f2c8 , build time : Wed, 10 Apr 2024 13:37:13 UTC
+nghttp2-devel-1.57.0-2.ph4.x86_64.rpm | size : 80K , sha256 : 643ec38f94feef1e1c6f1ac8acd35949e09fee071d9f2ee89184927e55ba118b , build time : Wed, 10 Apr 2024 13:37:03 UTC

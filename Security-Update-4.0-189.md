@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'subversion', 'linux-esx', 'linux', 'linux-secure', 'linux-rt', 'vim'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'subversion', 'vim', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 subversion - ['[CVE-2022-24070](https://nvd.nist.gov/vuln/detail/CVE-2022-24070)']
   
-vim - ['[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)', '[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)', '[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)', '[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)', '[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)']
+vim - ['[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)', '[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)', '[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)', '[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)', '[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)']
 
 ### Moderate
   
@@ -35,17 +35,17 @@ subversion - ['[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)
   
 linux-esx - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
   
+linux-rt - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
+  
 linux - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
   
 linux-secure - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
-  
-linux-rt - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.109-3.ph4.x86_64.rpm | size : 23M , sha256 : c15060c4620a4dfaa57ecbb2a9c1780af39650040beb72ceee312b4d6661a87a , build time : Fri, 27 May 2022 02:19:21 UTC
@@ -66,11 +66,21 @@ subversion-devel-1.14.2-1.ph4.x86_64.rpm | size : 296K , sha256 : 7f20d3ad782c19
   
 subversion-perl-1.14.2-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 5bccb59c8f0228b70c6d032dc9f122c12e9ae23ba9484cd78ac0f01726099f55 , build time : Fri, 27 May 2022 02:19:01 UTC
   
+vim-8.2.4925-1.ph4.x86_64.rpm | size : 1.6M , sha256 : cba62804487fe87baebc093a3bca3f499ac1a7d81e0e0363fe9047442c278594 , build time : Fri, 27 May 2022 02:18:44 UTC
+  
+vim-extra-8.2.4925-1.ph4.x86_64.rpm | size : 7.2M , sha256 : f504d055e0710894820625c1bc9aa8556a2fd039acb9de3422998d63ccc385da , build time : Fri, 27 May 2022 02:18:44 UTC
+  
 linux-esx-5.10.109-3.ph4.x86_64.rpm | size : 13M , sha256 : 12c24a37863b6f327a6aeb9af0c8a6688c5727303697f8d7af361d8f1f0eea82 , build time : Fri, 27 May 2022 04:08:49 UTC
   
 linux-esx-devel-5.10.109-3.ph4.x86_64.rpm | size : 11M , sha256 : 85b42e0ed53d8bbb0c05d2ff35cb512da77990c192c3892b6d398e56edc03f38 , build time : Fri, 27 May 2022 02:19:17 UTC
   
 linux-esx-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 45df4c8bc6f9e5be7857e39232943c6c0c8083e74e916171803924d86e692014 , build time : Fri, 27 May 2022 02:19:17 UTC
+  
+linux-rt-5.10.109-3.ph4.x86_64.rpm | size : 28M , sha256 : a5271ec25a263225dd9132b52675c4bc49565692e63864847be3ffb1e9a146f2 , build time : Fri, 27 May 2022 04:09:01 UTC
+  
+linux-rt-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : d21fc2e119258626528d18a821f2c2ae590eeffd58f22b769e0161d376ee55d6 , build time : Fri, 27 May 2022 02:19:34 UTC
+  
+linux-rt-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : fc4e7b7c1dbc0586e2fcd8f710df7e3cebfc64f531293ae1b60d4231ab10f19e , build time : Fri, 27 May 2022 02:19:34 UTC
   
 linux-5.10.109-3.ph4.x86_64.rpm | size : 29M , sha256 : e232159351a7608048d78fd0c6730f0fb07d75c2862895d44486cd80379db49f , build time : Fri, 27 May 2022 04:06:14 UTC
   
@@ -125,13 +135,3 @@ linux-secure-5.10.109-3.ph4.x86_64.rpm | size : 26M , sha256 : cb244236adeb9406e
 linux-secure-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : 266550b34b1df69b4ead2d80b2e6d93bfb8190764ceb02d188a5b9826d289dc9 , build time : Fri, 27 May 2022 02:19:10 UTC
   
 linux-secure-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c21f73e77c83e00ecfe0398f6db99b8b6827a750d740aa43db0959d8f951b57a , build time : Fri, 27 May 2022 02:19:10 UTC
-  
-linux-rt-5.10.109-3.ph4.x86_64.rpm | size : 28M , sha256 : a5271ec25a263225dd9132b52675c4bc49565692e63864847be3ffb1e9a146f2 , build time : Fri, 27 May 2022 04:09:01 UTC
-  
-linux-rt-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : d21fc2e119258626528d18a821f2c2ae590eeffd58f22b769e0161d376ee55d6 , build time : Fri, 27 May 2022 02:19:34 UTC
-  
-linux-rt-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : fc4e7b7c1dbc0586e2fcd8f710df7e3cebfc64f531293ae1b60d4231ab10f19e , build time : Fri, 27 May 2022 02:19:34 UTC
-  
-vim-8.2.4925-1.ph4.x86_64.rpm | size : 1.6M , sha256 : cba62804487fe87baebc093a3bca3f499ac1a7d81e0e0363fe9047442c278594 , build time : Fri, 27 May 2022 02:18:44 UTC
-  
-vim-extra-8.2.4925-1.ph4.x86_64.rpm | size : 7.2M , sha256 : f504d055e0710894820625c1bc9aa8556a2fd039acb9de3422998d63ccc385da , build time : Fri, 27 May 2022 02:18:44 UTC

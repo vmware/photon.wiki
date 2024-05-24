@@ -18,37 +18,31 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-rt - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux-rt - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-secure - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
 
 ### Moderate
-  
-linux-secure - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
   
 linux-rt - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
   
 linux - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
+  
+linux-secure - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-6.1.90-1.ph5.x86_64.rpm | size : 30M , sha256 : f6bf2b6535037bca9ecbd12ff42a0fc8100bf72442482ff0f41b1a21bc5b04cb , build time : Sat, 18 May 2024 09:18:23 UTC
-  
-linux-secure-devel-6.1.90-1.ph5.x86_64.rpm | size : 12M , sha256 : 71eb26a7550633d1279a588a21725762f63219949075e007a30cd9ade4ecbd03 , build time : Sat, 18 May 2024 07:38:16 UTC
-  
-linux-secure-docs-6.1.90-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 297c381afd91da56c71f9a832423394c455eccdf3b26a23c2651cf3b7eb9d428 , build time : Sat, 18 May 2024 07:38:16 UTC
   
 linux-rt-6.1.90-1.ph5.x86_64.rpm | size : 33M , sha256 : b8ea66098ba6cede9f22159eb8a74414cc1f1c2d1ffd573d1816c7336d98dafa , build time : Sat, 18 May 2024 09:19:22 UTC
   
@@ -187,3 +181,9 @@ linux-secure-devel-6.1.90-1.ph5.x86_64.rpm | size : 12M , sha256 : 71eb26a755063
 linux-secure-docs-6.1.90-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 297c381afd91da56c71f9a832423394c455eccdf3b26a23c2651cf3b7eb9d428 , build time : Sat, 18 May 2024 07:38:16 UTC
   
 linux-tools-6.1.90-2.ph5.x86_64.rpm | size : 2.2M , sha256 : fbe47b94733fae640a43c763b82be75f6458a0ded5c8a0a5d06845f6e1bd952d , build time : Sat, 18 May 2024 07:38:28 UTC
+  
+linux-secure-6.1.90-1.ph5.x86_64.rpm | size : 30M , sha256 : f6bf2b6535037bca9ecbd12ff42a0fc8100bf72442482ff0f41b1a21bc5b04cb , build time : Sat, 18 May 2024 09:18:23 UTC
+  
+linux-secure-devel-6.1.90-1.ph5.x86_64.rpm | size : 12M , sha256 : 71eb26a7550633d1279a588a21725762f63219949075e007a30cd9ade4ecbd03 , build time : Sat, 18 May 2024 07:38:16 UTC
+  
+linux-secure-docs-6.1.90-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 297c381afd91da56c71f9a832423394c455eccdf3b26a23c2651cf3b7eb9d428 , build time : Sat, 18 May 2024 07:38:16 UTC
