@@ -27,7 +27,7 @@ nodejs - ['[CVE-2023-32002](https://nvd.nist.gov/vuln/detail/CVE-2023-32002)']
 
 ### Important
   
-nodejs - ['[CVE-2023-32559](https://nvd.nist.gov/vuln/detail/CVE-2023-32559)', '[CVE-2023-32006](https://nvd.nist.gov/vuln/detail/CVE-2023-32006)']
+nodejs - ['[CVE-2023-32006](https://nvd.nist.gov/vuln/detail/CVE-2023-32006)', '[CVE-2023-32559](https://nvd.nist.gov/vuln/detail/CVE-2023-32559)']
   
 open-vm-tools - ['[CVE-2023-20900](https://nvd.nist.gov/vuln/detail/CVE-2023-20900)']
 
