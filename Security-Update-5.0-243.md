@@ -27,7 +27,7 @@ openssl - ['[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)']
 
 ### Moderate
   
-nodejs - ['[CVE-2024-27982](https://nvd.nist.gov/vuln/detail/CVE-2024-27982)', '[CVE-2024-27983](https://nvd.nist.gov/vuln/detail/CVE-2024-27983)']
+nodejs - ['[CVE-2024-27983](https://nvd.nist.gov/vuln/detail/CVE-2024-27983)', '[CVE-2024-27982](https://nvd.nist.gov/vuln/detail/CVE-2024-27982)']
 
 ## Solution
   

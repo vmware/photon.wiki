@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)']
-  
 linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
-linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
-  
 linux-esx - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+  
+linux - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)']
+  
+linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
 linux-aws - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
 
@@ -41,8 +41,54 @@ linux - ['[CVE-2023-52443](https://nvd.nist.gov/vuln/detail/CVE-2023-52443)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-4.19.306-1.ph3.x86_64.rpm | size : 21M , sha256 : 6cf84154d92422771f104b7da77282d44e9092049bf431f84eaa52af38b3d5d7 , build time : Wed, 21 Feb 2024 21:30:52 UTC
+  
+linux-rt-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : c8ea49edae24d3da1bc912d67abfbef91e93ef12670b8ad86a2b9ddec6e15d8f , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : f49cff8b008fc89ed5e2263bae145fc133b87514c908fd3ac61380b2ea8ba06a , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-i40e-2.15.9-4.19.306-1.ph3.x86_64.rpm | size : 220K , sha256 : e3520c94e53048658495e57c7f07388b109a79e58cceddf7d5697cb8f681b20b , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-i40e-2.16.11-4.19.306-1.ph3.x86_64.rpm | size : 224K , sha256 : 84545bd7d295bcaf1e1e52c45e58646d9dcaa6d5f38686643401bfd91b6b9834 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-i40e-2.22.18-4.19.306-1.ph3.x86_64.rpm | size : 228K , sha256 : 873822e2377aef43e77a43bfc11390b54f5b3ba73c6b7006b4b8afda4840608d , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-i40e-2.23.17-4.19.306-1.ph3.x86_64.rpm | size : 228K , sha256 : c2c92369290ed82fb5f56ca1bfd4f492583e3a52a3a44930e531270178439ef3 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-iavf-4.2.7-4.19.306-1.ph3.x86_64.rpm | size : 84K , sha256 : b2a985710d4ca7e8dd248e5935a323c9c835dcf5bd4b1cb88a45f796b6544662 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-iavf-4.4.2-4.19.306-1.ph3.x86_64.rpm | size : 92K , sha256 : f88dc6f6d6a294394be7b6cb6cff78dc1822fe2c4205c85a4d4677da0f01afae , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-iavf-4.5.3-4.19.306-1.ph3.x86_64.rpm | size : 92K , sha256 : d6a6f7ff914ef862d238004ef96a5c9a76d28c12c51332cdc229309282c93984 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-iavf-4.8.2-4.19.306-1.ph3.x86_64.rpm | size : 100K , sha256 : ca95a34184163683afad0474d98b811d469a1a268c48341f3c06ab5258e83dec , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-iavf-4.9.1-4.19.306-1.ph3.x86_64.rpm | size : 104K , sha256 : 613835772e9ce03bb78005982c8c69ddb8230484ad6bd39b8dcfc9bb160bfc37 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-iavf-4.9.5-4.19.306-1.ph3.x86_64.rpm | size : 104K , sha256 : d65cedfd1ff93b431dc45a50a61a16ae2384853df8f120c6b95acc5e575b6d3a , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-ice-1.11.14-4.19.306-1.ph3.x86_64.rpm | size : 416K , sha256 : c14fa4830b3d69a2a149d55074b6481427d9dff0a6ebe0ab36a9843016d63a0d , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-ice-1.12.7-4.19.306-1.ph3.x86_64.rpm | size : 432K , sha256 : d5dc7331bd174f55f66bf39b4631f31ef183b6c684ad9bb2c732f5c71ecbc22c , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-ice-1.13.7-4.19.306-1.ph3.x86_64.rpm | size : 440K , sha256 : c97609bd75d37094cfe9e1acebfb3bbe179dfc10584f02135f29b42891c11d3e , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-ice-1.6.4-4.19.306-1.ph3.x86_64.rpm | size : 348K , sha256 : 4a8f1a25eecf8ee4c3bd5e876b4ee937b8b6322d2870fcc7086c2182bb69c639 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-ice-1.8.3-4.19.306-1.ph3.x86_64.rpm | size : 372K , sha256 : fab861e48535131fb00dee79ee3db67431e1fd8e9a7a790b3173a3318b7e34e2 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-rt-drivers-intel-ice-1.9.11-4.19.306-1.ph3.x86_64.rpm | size : 380K , sha256 : a5e4c4e0b6e450daebe74f228c684b29b8e77aeac79f41dc1acac39fc4f97df9 , build time : Wed, 21 Feb 2024 19:05:03 UTC
+  
+linux-esx-4.19.306-1.ph3.x86_64.rpm | size : 12M , sha256 : 0a142a29f5577b2fba1bea754fe57f5626b5d46e5b6f21b1cf886767d153578d , build time : Wed, 21 Feb 2024 21:30:58 UTC
+  
+linux-esx-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 3e2c24fd6eefa06c07ad76b668963f088ca609889c0b3db73a0831c0e0c12cee , build time : Wed, 21 Feb 2024 19:00:34 UTC
+  
+linux-esx-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 0fbc60cdd2a1150634fb60af0ded06cbca0e6e342c64437cf2f6521668b5ca9f , build time : Wed, 21 Feb 2024 19:00:34 UTC
+  
+linux-esx-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 52K , sha256 : 7d99106f82bd3a980994b48d880eb94983691910f70ae6fa2d03fab3a38c4afa , build time : Wed, 21 Feb 2024 19:00:34 UTC
   
 linux-4.19.306-1.ph3.x86_64.rpm | size : 23M , sha256 : 4589578a7a69d442956c0fa595134843920a0de47fc47129207d48fa06ee8bd6 , build time : Wed, 21 Feb 2024 21:30:54 UTC
   
@@ -136,44 +182,6 @@ linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216ae
   
 linux-tools-4.19.306-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 5eb36b818aef14604754137ce9fb33530affbc1bab7139068adea7b993bc3b38 , build time : Wed, 21 Feb 2024 19:04:35 UTC
   
-linux-rt-4.19.306-1.ph3.x86_64.rpm | size : 21M , sha256 : 6cf84154d92422771f104b7da77282d44e9092049bf431f84eaa52af38b3d5d7 , build time : Wed, 21 Feb 2024 21:30:52 UTC
-  
-linux-rt-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : c8ea49edae24d3da1bc912d67abfbef91e93ef12670b8ad86a2b9ddec6e15d8f , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : f49cff8b008fc89ed5e2263bae145fc133b87514c908fd3ac61380b2ea8ba06a , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-i40e-2.15.9-4.19.306-1.ph3.x86_64.rpm | size : 220K , sha256 : e3520c94e53048658495e57c7f07388b109a79e58cceddf7d5697cb8f681b20b , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-i40e-2.16.11-4.19.306-1.ph3.x86_64.rpm | size : 224K , sha256 : 84545bd7d295bcaf1e1e52c45e58646d9dcaa6d5f38686643401bfd91b6b9834 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-i40e-2.22.18-4.19.306-1.ph3.x86_64.rpm | size : 228K , sha256 : 873822e2377aef43e77a43bfc11390b54f5b3ba73c6b7006b4b8afda4840608d , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-i40e-2.23.17-4.19.306-1.ph3.x86_64.rpm | size : 228K , sha256 : c2c92369290ed82fb5f56ca1bfd4f492583e3a52a3a44930e531270178439ef3 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-iavf-4.2.7-4.19.306-1.ph3.x86_64.rpm | size : 84K , sha256 : b2a985710d4ca7e8dd248e5935a323c9c835dcf5bd4b1cb88a45f796b6544662 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-iavf-4.4.2-4.19.306-1.ph3.x86_64.rpm | size : 92K , sha256 : f88dc6f6d6a294394be7b6cb6cff78dc1822fe2c4205c85a4d4677da0f01afae , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-iavf-4.5.3-4.19.306-1.ph3.x86_64.rpm | size : 92K , sha256 : d6a6f7ff914ef862d238004ef96a5c9a76d28c12c51332cdc229309282c93984 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-iavf-4.8.2-4.19.306-1.ph3.x86_64.rpm | size : 100K , sha256 : ca95a34184163683afad0474d98b811d469a1a268c48341f3c06ab5258e83dec , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-iavf-4.9.1-4.19.306-1.ph3.x86_64.rpm | size : 104K , sha256 : 613835772e9ce03bb78005982c8c69ddb8230484ad6bd39b8dcfc9bb160bfc37 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-iavf-4.9.5-4.19.306-1.ph3.x86_64.rpm | size : 104K , sha256 : d65cedfd1ff93b431dc45a50a61a16ae2384853df8f120c6b95acc5e575b6d3a , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-ice-1.11.14-4.19.306-1.ph3.x86_64.rpm | size : 416K , sha256 : c14fa4830b3d69a2a149d55074b6481427d9dff0a6ebe0ab36a9843016d63a0d , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-ice-1.12.7-4.19.306-1.ph3.x86_64.rpm | size : 432K , sha256 : d5dc7331bd174f55f66bf39b4631f31ef183b6c684ad9bb2c732f5c71ecbc22c , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-ice-1.13.7-4.19.306-1.ph3.x86_64.rpm | size : 440K , sha256 : c97609bd75d37094cfe9e1acebfb3bbe179dfc10584f02135f29b42891c11d3e , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-ice-1.6.4-4.19.306-1.ph3.x86_64.rpm | size : 348K , sha256 : 4a8f1a25eecf8ee4c3bd5e876b4ee937b8b6322d2870fcc7086c2182bb69c639 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-ice-1.8.3-4.19.306-1.ph3.x86_64.rpm | size : 372K , sha256 : fab861e48535131fb00dee79ee3db67431e1fd8e9a7a790b3173a3318b7e34e2 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-rt-drivers-intel-ice-1.9.11-4.19.306-1.ph3.x86_64.rpm | size : 380K , sha256 : a5e4c4e0b6e450daebe74f228c684b29b8e77aeac79f41dc1acac39fc4f97df9 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
 linux-secure-4.19.306-1.ph3.x86_64.rpm | size : 24M , sha256 : 55a7674e74ed11a11d4c96f2d6b0ef8384a0de762b21dbead76e981cac4e2eab , build time : Wed, 21 Feb 2024 21:31:41 UTC
   
 linux-secure-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 94f1ed1b7e91339039a232a835099a3e5491d922b62694ee7926345e7727f4ff , build time : Wed, 21 Feb 2024 19:02:04 UTC
@@ -183,14 +191,6 @@ linux-secure-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : fec89516e42
 linux-secure-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 642a6f26449aaa22235a6c2dabc798a0b249b6a02746aea1773ea35dca892b67 , build time : Wed, 21 Feb 2024 19:02:04 UTC
   
 linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216aeea44198194a21cdb589fe9484a210bf66fa3ba93c9ff8e2bebde , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-esx-4.19.306-1.ph3.x86_64.rpm | size : 12M , sha256 : 0a142a29f5577b2fba1bea754fe57f5626b5d46e5b6f21b1cf886767d153578d , build time : Wed, 21 Feb 2024 21:30:58 UTC
-  
-linux-esx-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 3e2c24fd6eefa06c07ad76b668963f088ca609889c0b3db73a0831c0e0c12cee , build time : Wed, 21 Feb 2024 19:00:34 UTC
-  
-linux-esx-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 0fbc60cdd2a1150634fb60af0ded06cbca0e6e342c64437cf2f6521668b5ca9f , build time : Wed, 21 Feb 2024 19:00:34 UTC
-  
-linux-esx-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 52K , sha256 : 7d99106f82bd3a980994b48d880eb94983691910f70ae6fa2d03fab3a38c4afa , build time : Wed, 21 Feb 2024 19:00:34 UTC
   
 linux-aws-4.19.306-1.ph3.x86_64.rpm | size : 17M , sha256 : 2be551f7d14c03d85737e43ecc14853d3d30938c05deb0bcbfe88ef0976d8361 , build time : Wed, 21 Feb 2024 19:01:27 UTC
   
