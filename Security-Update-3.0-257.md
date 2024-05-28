@@ -29,7 +29,7 @@ libgcrypt - ['[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)'
 
 ### Moderate
   
-httpd - ['[CVE-2019-17567](https://nvd.nist.gov/vuln/detail/CVE-2019-17567)', '[CVE-2021-30641](https://nvd.nist.gov/vuln/detail/CVE-2021-30641)']
+httpd - ['[CVE-2021-30641](https://nvd.nist.gov/vuln/detail/CVE-2021-30641)', '[CVE-2019-17567](https://nvd.nist.gov/vuln/detail/CVE-2019-17567)']
 
 ## Solution
   

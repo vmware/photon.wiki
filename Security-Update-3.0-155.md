@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['apache-ant', 'python3', 'containerd', 'oniguruma'] packages of Photon OS have been released.
+Updates of ['apache-ant', 'oniguruma', 'python3', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 apache-ant - ['[CVE-2020-11979](https://nvd.nist.gov/vuln/detail/CVE-2020-11979)']
   
-python3 - ['[CVE-2020-26116](https://nvd.nist.gov/vuln/detail/CVE-2020-26116)']
-  
 oniguruma - ['[CVE-2020-26159](https://nvd.nist.gov/vuln/detail/CVE-2020-26159)']
+  
+python3 - ['[CVE-2020-26116](https://nvd.nist.gov/vuln/detail/CVE-2020-26116)']
 
 ### Moderate
   
@@ -40,6 +40,10 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
   
 apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC
+  
+oniguruma-6.9.3-3.ph3.x86_64.rpm | size : 204K , sha256 : 9aa1f5809afaab66762b6f3eb195e8714cacddeeef72ceb48e71fb04d732ea7f , build time : Fri, 23 Oct 2020 02:20:22 UTC
+  
+oniguruma-devel-6.9.3-3.ph3.x86_64.rpm | size : 32K , sha256 : 5fbeba0e8435add4c1445ed733186cec6ee5c3d21e740542201d046e427bcd36 , build time : Fri, 23 Oct 2020 02:20:22 UTC
   
 python3-3.7.5-7.ph3.x86_64.rpm | size : 1.2M , sha256 : e3c07ad4bba320ac021c94513953226ed4bf49b9b7e2f9431827bcf459d6f581 , build time : Fri, 23 Oct 2020 02:23:35 UTC
   
@@ -64,7 +68,3 @@ containerd-1.2.14-1.ph3.x86_64.rpm | size : 24M , sha256 : 619e7015c35e9eb9fc9a2
 containerd-doc-1.2.14-1.ph3.x86_64.rpm | size : 16K , sha256 : 466ab6689df53fdc556d00f5259de7e416e85e9952700f9e005b8448ff425b8a , build time : Fri, 23 Oct 2020 02:25:11 UTC
   
 containerd-extras-1.2.14-1.ph3.x86_64.rpm | size : 9.5M , sha256 : ea35461fd216e349333e6994317ff7aa89fa08058e5e157d6af9dd532285b028 , build time : Fri, 23 Oct 2020 02:25:11 UTC
-  
-oniguruma-6.9.3-3.ph3.x86_64.rpm | size : 204K , sha256 : 9aa1f5809afaab66762b6f3eb195e8714cacddeeef72ceb48e71fb04d732ea7f , build time : Fri, 23 Oct 2020 02:20:22 UTC
-  
-oniguruma-devel-6.9.3-3.ph3.x86_64.rpm | size : 32K , sha256 : 5fbeba0e8435add4c1445ed733186cec6ee5c3d21e740542201d046e427bcd36 , build time : Fri, 23 Oct 2020 02:20:22 UTC
