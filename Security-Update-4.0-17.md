@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'binutils', 'rust', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'binutils', 'rust', 'linux-secure', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,17 +27,17 @@ rust - ['[CVE-2021-28879](https://nvd.nist.gov/vuln/detail/CVE-2021-28879)']
 
 ### Important
   
-linux-secure - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
-  
 linux-rt - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
   
 rust - ['[CVE-2021-28878](https://nvd.nist.gov/vuln/detail/CVE-2021-28878)']
+  
+linux-secure - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
   
 linux - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
 
 ### Moderate
   
-binutils - ['[CVE-2020-16591](https://nvd.nist.gov/vuln/detail/CVE-2020-16591)', '[CVE-2020-16590](https://nvd.nist.gov/vuln/detail/CVE-2020-16590)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)']
+binutils - ['[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)', '[CVE-2020-16590](https://nvd.nist.gov/vuln/detail/CVE-2020-16590)', '[CVE-2020-16591](https://nvd.nist.gov/vuln/detail/CVE-2020-16591)']
   
 rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
 
@@ -45,14 +45,8 @@ rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.25-5.ph4.x86_64.rpm | size : 26M , sha256 : 6726f222031dfd8b409b990d981c6b2d115c3bf21b58af3b0a3d12459ad98034 , build time : Mon, 03 May 2021 23:18:06 UTC
-  
-linux-secure-devel-5.10.25-5.ph4.x86_64.rpm | size : 12M , sha256 : eaa3d56511be8ee19d806d5f031c59ad9094d1383d7666d6b70dbe01142cc773 , build time : Mon, 03 May 2021 21:18:55 UTC
-  
-linux-secure-docs-5.10.25-5.ph4.x86_64.rpm | size : 7.8M , sha256 : bc3a3cbadf29117c3306a2cdab375097f7e3de4d8581325983c9bfef69c2f336 , build time : Mon, 03 May 2021 21:18:55 UTC
   
 linux-rt-5.10.25-5.ph4.x86_64.rpm | size : 28M , sha256 : 9eb19a5134efef2199d00e2cbc33643d35398270d32fdecc2a7aab138c3de489 , build time : Mon, 03 May 2021 23:16:08 UTC
   
@@ -67,6 +61,12 @@ binutils-devel-2.35-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 6c46d5f496b0b80788
 binutils-libs-2.35-2.ph4.x86_64.rpm | size : 884K , sha256 : 78e517b33d298b8474422f1257ed830208ac9c39372914d72aace519e1d148c4 , build time : Mon, 03 May 2021 21:16:18 UTC
   
 rust-1.51.0-2.ph4.x86_64.rpm | size : 105M , sha256 : a183f1499e61f6da91b5e5e11c3a43c2b1e41abc574ffd94b8748a93ec053563 , build time : Mon, 03 May 2021 21:21:04 UTC
+  
+linux-secure-5.10.25-5.ph4.x86_64.rpm | size : 26M , sha256 : 6726f222031dfd8b409b990d981c6b2d115c3bf21b58af3b0a3d12459ad98034 , build time : Mon, 03 May 2021 23:18:06 UTC
+  
+linux-secure-devel-5.10.25-5.ph4.x86_64.rpm | size : 12M , sha256 : eaa3d56511be8ee19d806d5f031c59ad9094d1383d7666d6b70dbe01142cc773 , build time : Mon, 03 May 2021 21:18:55 UTC
+  
+linux-secure-docs-5.10.25-5.ph4.x86_64.rpm | size : 7.8M , sha256 : bc3a3cbadf29117c3306a2cdab375097f7e3de4d8581325983c9bfef69c2f336 , build time : Mon, 03 May 2021 21:18:55 UTC
   
 linux-5.10.25-5.ph4.x86_64.rpm | size : 29M , sha256 : fac2c59bb1f7bd6b5b25e385cabbb0f797c32dff93d25efbae6077ee25efcec3 , build time : Mon, 03 May 2021 23:16:57 UTC
   
