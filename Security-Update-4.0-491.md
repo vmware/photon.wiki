@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux', 'linux-secure', 'linux-rt', 'go'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'go', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -102,6 +102,10 @@ linux-secure-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c4689434ceb
   
 linux-tools-5.10.198-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 29f0cc482766f1a2f3fe8246e42965785c9394b8770a9c36d0c8f58e51e1001e , build time : Tue, 17 Oct 2023 02:53:40 UTC
   
+go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
+  
+go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC
+  
 linux-secure-5.10.198-1.ph4.x86_64.rpm | size : 26M , sha256 : 2fe37b8fe38883b069123f51a4ec2471061f717684f7d00d735edbd4b67ae99c , build time : Tue, 17 Oct 2023 04:45:40 UTC
   
 linux-secure-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 5bad28de0d5319b6d69301bf1dd598cedea0918161e97e47435e7b89832610c4 , build time : Tue, 17 Oct 2023 02:51:59 UTC
@@ -113,7 +117,3 @@ linux-rt-5.10.198-1.ph4.x86_64.rpm | size : 31M , sha256 : e06581021654c48acfb7f
 linux-rt-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 9eb2f8fe8f5d66a59ef4aae157f3f9fa28762de39149225be1b5342125e22c35 , build time : Tue, 17 Oct 2023 02:53:53 UTC
   
 linux-rt-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 18ec6d1349507a6a1118a697b5bc8f577aad6c9282966aac1d31940156212f27 , build time : Tue, 17 Oct 2023 02:53:53 UTC
-  
-go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
-  
-go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC

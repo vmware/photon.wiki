@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openldap', 'linux-aws', 'ruby', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['ruby', 'linux-aws', 'openldap', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-openldap - ['[CVE-2020-12243](https://nvd.nist.gov/vuln/detail/CVE-2020-12243)']
-  
 ruby - ['[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663)']
+  
+openldap - ['[CVE-2020-12243](https://nvd.nist.gov/vuln/detail/CVE-2020-12243)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
-  
 ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
+  
+linux-aws - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
 linux - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
@@ -46,7 +46,7 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC
   
 linux-aws-4.19.115-3.ph3.x86_64.rpm | size : 17M , sha256 : 22dcdcbd3b1ceaddf4460e8727f40df2ef1240b46590be90abc17229e4c37695 , build time : Tue, 12 May 2020 21:01:11 UTC
   
@@ -62,7 +62,7 @@ linux-aws-oprofile-4.19.115-3.ph3.x86_64.rpm | size : 36K , sha256 : ca9f3c0de41
   
 linux-aws-sound-4.19.115-3.ph3.x86_64.rpm | size : 240K , sha256 : c485500d37e17d56fef178574809352e2aa4b109b20e8ff27a3d77d2c5db55a0 , build time : Tue, 12 May 2020 21:01:11 UTC
   
-ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC
+openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC
   
 linux-4.19.115-5.ph3.x86_64.rpm | size : 22M , sha256 : ba7ac1339b5143165d3b3dffb88bf05530e5ff603a0b255ece30263c8281307f , build time : Tue, 12 May 2020 21:42:47 UTC
   

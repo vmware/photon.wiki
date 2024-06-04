@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'netkit-telnet', 'linux', 'linux-secure', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'netkit-telnet', 'linux', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -33,15 +33,15 @@ linux - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux-secure - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
-linux-rt - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
-  
 linux-esx - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
+  
+linux-rt - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.194-5.ph4.x86_64.rpm | size : 25M , sha256 : cd515cd0d7541b985d6cfa42b9861054b3b9501b8a50510bebca3df18c7236ba , build time : Thu, 05 Oct 2023 04:04:47 UTC
@@ -114,14 +114,14 @@ linux-secure-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 39bdf161da0
   
 linux-secure-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 298489642e62852080090bf8cdb2dd75e7ead76642fe9a1113fc8dbefd348c2e , build time : Thu, 05 Oct 2023 04:04:46 UTC
   
-linux-rt-5.10.194-5.ph4.x86_64.rpm | size : 31M , sha256 : dcb3ab291febe27689be75e0ebe054d7354431786a4b4ccb938ace1f58ae466a , build time : Thu, 05 Oct 2023 05:41:06 UTC
-  
-linux-rt-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 2afb6d9ecdb2f63d92ad32826407fa344d0de26637d571a219201d80028b1b72 , build time : Thu, 05 Oct 2023 04:04:51 UTC
-  
-linux-rt-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 3f34d306267df26954b4263d1d0e444359eb30be953dd2c2a324716b06dcb41a , build time : Thu, 05 Oct 2023 04:04:51 UTC
-  
 linux-esx-5.10.194-5.ph4.x86_64.rpm | size : 15M , sha256 : f03848778a879a62d1aba01fb20dd0505934778c5b3798b19e7f977a9545411b , build time : Thu, 05 Oct 2023 05:41:39 UTC
   
 linux-esx-devel-5.10.194-5.ph4.x86_64.rpm | size : 11M , sha256 : 16494221533a2dcf3106579bf5ef542c6580acccdc7ad892579b047006ca059a , build time : Thu, 05 Oct 2023 04:04:46 UTC
   
 linux-esx-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.9M , sha256 : dfb7485ce74dba865e02a863514a8cb7bce9402400262e41fb179704852468af , build time : Thu, 05 Oct 2023 04:04:46 UTC
+  
+linux-rt-5.10.194-5.ph4.x86_64.rpm | size : 31M , sha256 : dcb3ab291febe27689be75e0ebe054d7354431786a4b4ccb938ace1f58ae466a , build time : Thu, 05 Oct 2023 05:41:06 UTC
+  
+linux-rt-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 2afb6d9ecdb2f63d92ad32826407fa344d0de26637d571a219201d80028b1b72 , build time : Thu, 05 Oct 2023 04:04:51 UTC
+  
+linux-rt-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 3f34d306267df26954b4263d1d0e444359eb30be953dd2c2a324716b06dcb41a , build time : Thu, 05 Oct 2023 04:04:51 UTC

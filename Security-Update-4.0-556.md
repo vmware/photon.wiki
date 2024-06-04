@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['powershell', 'gnutls', 'linux-aws', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['gnutls', 'linux-aws', 'powershell', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,7 +37,7 @@ linux-rt - ['[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)']
 
 ### Moderate
   
-gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
+gnutls - ['[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)', '[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)']
   
 linux-aws - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
@@ -54,8 +54,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-powershell-7.2.18-1.ph4.x86_64.rpm | size : 54M , sha256 : d1fc8635c517934b11cad1567371adc20e9d74d39e0ae7c644badec748c31ffb , build time : Thu, 25 Jan 2024 03:16:15 UTC
-  
 gnutls-3.7.10-2.ph4.x86_64.rpm | size : 1.5M , sha256 : f414caba5d387a6227ff34ee08825218004d536a6eb6cc27bf3e40a03ef009be , build time : Thu, 25 Jan 2024 02:52:57 UTC
   
 gnutls-devel-3.7.10-2.ph4.x86_64.rpm | size : 1.2M , sha256 : f01f112ba152c5f48e67a5ad93f075f488fdb0177fbf71d09e49b152e45c9a43 , build time : Thu, 25 Jan 2024 02:52:57 UTC
@@ -71,6 +69,8 @@ linux-aws-drivers-gpu-5.10.206-4.ph4.x86_64.rpm | size : 2.3M , sha256 : dd10f66
 linux-aws-oprofile-5.10.206-4.ph4.x86_64.rpm | size : 48K , sha256 : a18d0548ffc8e68b7b9bf9b92af96402bcdb21eeb132be702170b4b46a194956 , build time : Thu, 25 Jan 2024 03:01:34 UTC
   
 linux-aws-sound-5.10.206-4.ph4.x86_64.rpm | size : 272K , sha256 : 3d3679df177889084e1bf4bd3f5f8c776b9f1f4b27594c4fb048b71b62373886 , build time : Thu, 25 Jan 2024 03:01:34 UTC
+  
+powershell-7.2.18-1.ph4.x86_64.rpm | size : 54M , sha256 : d1fc8635c517934b11cad1567371adc20e9d74d39e0ae7c644badec748c31ffb , build time : Thu, 25 Jan 2024 03:16:15 UTC
   
 linux-5.10.206-4.ph4.x86_64.rpm | size : 32M , sha256 : eda05e6059345389be4fe90b793b25103d3a0350030960fadf9620dd7261bdc4 , build time : Thu, 25 Jan 2024 06:37:14 UTC
   

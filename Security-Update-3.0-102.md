@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['runc', 'vim', 'linux-aws', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['vim', 'linux-aws', 'runc', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-runc - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
-  
 linux-aws - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
+  
+runc - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
   
 linux - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
   
@@ -44,10 +44,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-runc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 3.2M , sha256 : 1de2404ae56192341ccbe436f1a36c48209fca49d755bc042d3543f1a6352ea3 , build time : Sat, 06 Jun 2020 02:16:37 UTC
-  
-runc-doc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 16K , sha256 : 45760f8c1b655637d5327fd5adb5ccde3a1ba5e7e91bfbbc8b65d75b0dcca65b , build time : Sat, 06 Jun 2020 02:16:37 UTC
-  
 vim-8.1.1365-1.ph3.x86_64.rpm | size : 1.4M , sha256 : 4afd99e98e04c453c6e36132e733b1c5f71f1eedb6c48c2cd87e64eb95a44bb6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
   
 vim-extra-8.1.1365-1.ph3.x86_64.rpm | size : 9.6M , sha256 : 9c62872f4837e0c718f1e58701b86a416bc282e3796b813e1e3083b4eb33a0e6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
@@ -65,6 +61,10 @@ linux-aws-hmacgen-4.19.124-2.ph3.x86_64.rpm | size : 20K , sha256 : 98589c54037f
 linux-aws-oprofile-4.19.124-2.ph3.x86_64.rpm | size : 36K , sha256 : 4508fb86f420a1283c8132d9031353faf604a7099cd483b3e70c015f1d3105c9 , build time : Sat, 06 Jun 2020 02:50:14 UTC
   
 linux-aws-sound-4.19.124-2.ph3.x86_64.rpm | size : 244K , sha256 : 210be539c44567c06caf46638d479a0f376cdca952d0ffe3856fe49e223aafce , build time : Sat, 06 Jun 2020 02:50:14 UTC
+  
+runc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 3.2M , sha256 : 1de2404ae56192341ccbe436f1a36c48209fca49d755bc042d3543f1a6352ea3 , build time : Sat, 06 Jun 2020 02:16:37 UTC
+  
+runc-doc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 16K , sha256 : 45760f8c1b655637d5327fd5adb5ccde3a1ba5e7e91bfbbc8b65d75b0dcca65b , build time : Sat, 06 Jun 2020 02:16:37 UTC
   
 linux-4.19.124-2.ph3.x86_64.rpm | size : 22M , sha256 : 3555640ac4c58b53a991fb523d931519fa2dca88b69e1ea2db0b3ddae38065e8 , build time : Sat, 06 Jun 2020 03:32:21 UTC
   
