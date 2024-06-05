@@ -18,37 +18,33 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['wireshark', 'linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-rt', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-wireshark - ['[CVE-2024-2955](https://nvd.nist.gov/vuln/detail/CVE-2024-2955)']
-  
 linux - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+  
+linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
 linux-rt - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
-linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+wireshark - ['[CVE-2024-2955](https://nvd.nist.gov/vuln/detail/CVE-2024-2955)']
 
 ### Moderate
   
-linux - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
+linux - ['[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
   
-linux-rt - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
+linux-secure - ['[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
   
-linux-secure - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
+linux-rt - ['[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-wireshark-4.0.14-1.ph5.x86_64.rpm | size : 26M , sha256 : 8ef3a0ca22a08d9fd1d37630c1b1382190dc4b4372f1de90a7f5bb5067b044fc , build time : Fri, 12 Apr 2024 14:44:27 UTC
-  
-wireshark-devel-4.0.14-1.ph5.x86_64.rpm | size : 928K , sha256 : 71eb5eb5f69d063c720e617757c54a33aa7ba263b40bb91f83aeed54b513696a , build time : Fri, 12 Apr 2024 14:44:27 UTC
   
 linux-6.1.83-1.ph5.x86_64.rpm | size : 35M , sha256 : 8a4a968be85b73b8e5c4d6bf54e32793a7b0a147a2b345018df5ba05d59a777e , build time : Fri, 12 Apr 2024 19:04:57 UTC
   
@@ -144,6 +140,12 @@ linux-secure-docs-6.1.83-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d13fd033139f2
   
 linux-tools-6.1.83-1.ph5.x86_64.rpm | size : 2.2M , sha256 : e76e70ad896d446c1049d4ed04bc84135dcc9d7e23d12b6451395c53a9bef4fc , build time : Fri, 12 Apr 2024 14:44:28 UTC
   
+linux-secure-6.1.83-1.ph5.x86_64.rpm | size : 30M , sha256 : 0bfb3a887281438c8b32beddf9ed404a9b1f7914ae712f056dd9766b885e94e0 , build time : Fri, 12 Apr 2024 19:03:23 UTC
+  
+linux-secure-devel-6.1.83-1.ph5.x86_64.rpm | size : 12M , sha256 : 3b86da6657ca40119842229aad61d3686b06155982c842e2730ebcecddb74900 , build time : Fri, 12 Apr 2024 14:44:17 UTC
+  
+linux-secure-docs-6.1.83-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d13fd033139f236dda7b9404855ef963b10065a81d5d0441d0798f1abd46d921 , build time : Fri, 12 Apr 2024 14:44:17 UTC
+  
 linux-rt-6.1.83-1.ph5.x86_64.rpm | size : 33M , sha256 : 0ca954a9077bc53d08dd9ef7f05f2b718283e45cce638bdf36b2ce726f432e7b , build time : Fri, 12 Apr 2024 19:03:27 UTC
   
 linux-rt-devel-6.1.83-1.ph5.x86_64.rpm | size : 12M , sha256 : f3e026b045b3d4bcbbb275360928eced13602a8b91e7a8848703c5ecb2fee5f0 , build time : Fri, 12 Apr 2024 14:45:51 UTC
@@ -188,8 +190,6 @@ linux-rt-drivers-intel-ice-docs-1.9.11-3.0601083001.ph5.x86_64.rpm | size : 12K 
   
 linux-rt-stalld-ebpf-plugin-6.1.83-1.ph5.x86_64.rpm | size : 96K , sha256 : e50998840be16669e192341b57bde2043ac1555550def5b9bf49ae17a33620e8 , build time : Fri, 12 Apr 2024 14:45:51 UTC
   
-linux-secure-6.1.83-1.ph5.x86_64.rpm | size : 30M , sha256 : 0bfb3a887281438c8b32beddf9ed404a9b1f7914ae712f056dd9766b885e94e0 , build time : Fri, 12 Apr 2024 19:03:23 UTC
+wireshark-4.0.14-1.ph5.x86_64.rpm | size : 26M , sha256 : 8ef3a0ca22a08d9fd1d37630c1b1382190dc4b4372f1de90a7f5bb5067b044fc , build time : Fri, 12 Apr 2024 14:44:27 UTC
   
-linux-secure-devel-6.1.83-1.ph5.x86_64.rpm | size : 12M , sha256 : 3b86da6657ca40119842229aad61d3686b06155982c842e2730ebcecddb74900 , build time : Fri, 12 Apr 2024 14:44:17 UTC
-  
-linux-secure-docs-6.1.83-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d13fd033139f236dda7b9404855ef963b10065a81d5d0441d0798f1abd46d921 , build time : Fri, 12 Apr 2024 14:44:17 UTC
+wireshark-devel-4.0.14-1.ph5.x86_64.rpm | size : 928K , sha256 : 71eb5eb5f69d063c720e617757c54a33aa7ba263b40bb91f83aeed54b513696a , build time : Fri, 12 Apr 2024 14:44:27 UTC
