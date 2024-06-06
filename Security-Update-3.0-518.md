@@ -25,7 +25,7 @@ Updates of ['krb5', 'apache-tomcat', 'e2fsprogs', 'sudo'] packages of Photon OS 
   
 krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
   
-apache-tomcat - ['[CVE-2022-45143](https://nvd.nist.gov/vuln/detail/CVE-2022-45143)', '[CVE-2022-42252](https://nvd.nist.gov/vuln/detail/CVE-2022-42252)']
+apache-tomcat - ['[CVE-2022-42252](https://nvd.nist.gov/vuln/detail/CVE-2022-42252)', '[CVE-2022-45143](https://nvd.nist.gov/vuln/detail/CVE-2022-45143)']
   
 e2fsprogs - ['[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)']
   
