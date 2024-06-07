@@ -23,7 +23,7 @@ Updates of ['expat', 'cassandra'] packages of Photon OS have been released.
 
 ### Critical
   
-expat - ['[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)', '[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)']
+expat - ['[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)', '[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)']
   
 cassandra - ['[CVE-2021-44521](https://nvd.nist.gov/vuln/detail/CVE-2021-44521)']
 
