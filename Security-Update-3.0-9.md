@@ -18,67 +18,55 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python2', 'libseccomp', 'linux-aws', 'linux-esx', 'python-requests', 'libssh2', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['libseccomp', 'linux-aws', 'linux-secure', 'linux', 'python2', 'libssh2', 'linux-esx', 'python-requests'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
-  
-python2 - ['[CVE-2019-9948](https://nvd.nist.gov/vuln/detail/CVE-2019-9948)']
   
 libseccomp - ['[CVE-2019-9893](https://nvd.nist.gov/vuln/detail/CVE-2019-9893)']
   
 linux-aws - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
   
-linux-esx - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
-  
-libssh2 - ['[CVE-2019-3860](https://nvd.nist.gov/vuln/detail/CVE-2019-3860)', '[CVE-2019-3858](https://nvd.nist.gov/vuln/detail/CVE-2019-3858)', '[CVE-2019-3859](https://nvd.nist.gov/vuln/detail/CVE-2019-3859)', '[CVE-2019-3861](https://nvd.nist.gov/vuln/detail/CVE-2019-3861)', '[CVE-2019-3862](https://nvd.nist.gov/vuln/detail/CVE-2019-3862)']
-  
 linux-secure - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
   
 linux - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
+  
+python2 - ['[CVE-2019-9948](https://nvd.nist.gov/vuln/detail/CVE-2019-9948)']
+  
+libssh2 - ['[CVE-2019-3858](https://nvd.nist.gov/vuln/detail/CVE-2019-3858)', '[CVE-2019-3862](https://nvd.nist.gov/vuln/detail/CVE-2019-3862)', '[CVE-2019-3860](https://nvd.nist.gov/vuln/detail/CVE-2019-3860)', '[CVE-2019-3859](https://nvd.nist.gov/vuln/detail/CVE-2019-3859)', '[CVE-2019-3861](https://nvd.nist.gov/vuln/detail/CVE-2019-3861)']
+  
+linux-esx - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
 
 ### Important
   
-linux-aws - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)']
+linux-aws - ['[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
   
-linux-esx - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)']
+linux-secure - ['[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
+  
+linux - ['[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
+  
+libssh2 - ['[CVE-2019-3856](https://nvd.nist.gov/vuln/detail/CVE-2019-3856)', '[CVE-2019-3863](https://nvd.nist.gov/vuln/detail/CVE-2019-3863)', '[CVE-2019-3857](https://nvd.nist.gov/vuln/detail/CVE-2019-3857)']
+  
+linux-esx - ['[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
   
 python-requests - ['[CVE-2018-18074](https://nvd.nist.gov/vuln/detail/CVE-2018-18074)']
-  
-libssh2 - ['[CVE-2019-3863](https://nvd.nist.gov/vuln/detail/CVE-2019-3863)', '[CVE-2019-3856](https://nvd.nist.gov/vuln/detail/CVE-2019-3856)', '[CVE-2019-3857](https://nvd.nist.gov/vuln/detail/CVE-2019-3857)']
-  
-linux-secure - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)']
-  
-linux - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2019-12819](https://nvd.nist.gov/vuln/detail/CVE-2019-12819)']
   
-linux-esx - ['[CVE-2019-12819](https://nvd.nist.gov/vuln/detail/CVE-2019-12819)']
-  
 linux-secure - ['[CVE-2019-12819](https://nvd.nist.gov/vuln/detail/CVE-2019-12819)']
   
 linux - ['[CVE-2019-12819](https://nvd.nist.gov/vuln/detail/CVE-2019-12819)']
+  
+linux-esx - ['[CVE-2019-12819](https://nvd.nist.gov/vuln/detail/CVE-2019-12819)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-python2-2.7.15-5.ph3.x86_64.rpm | size : 764K , sha256 : cad20ffaf7fc6726027545c5f751fa4d58c96405f7b6b0fad7e63602d2cb39d4 , build time : Thu, 11 Apr 2019 22:07:54 UTC
-  
-python2-debuginfo-2.7.15-5.ph3.x86_64.rpm | size : 6.0M , sha256 : 6ea5d2bc45c46c49f7e346ef50c11e36038857e2f7f5ee1f9964f387795403e0 , build time : Thu, 11 Apr 2019 22:07:54 UTC
-  
-python2-devel-2.7.15-5.ph3.x86_64.rpm | size : 1.1M , sha256 : 98943fd858440c22d7ed3a09c411d59aea774cebe00323ebae030d0e8be8f2b5 , build time : Thu, 11 Apr 2019 22:07:54 UTC
-  
-python2-libs-2.7.15-5.ph3.x86_64.rpm | size : 5.7M , sha256 : 96c6758c387c86d6093e68480d6bd0ae7a64af764a3c34b9c1ca33ac94f0c0e5 , build time : Thu, 11 Apr 2019 22:07:54 UTC
-  
-python2-test-2.7.15-5.ph3.x86_64.rpm | size : 2.6M , sha256 : 184d8a6381697f988b8a0764d64766e4ac5b80616a10dc50c0d6177dad82394c , build time : Thu, 11 Apr 2019 22:07:54 UTC
-  
-python2-tools-2.7.15-5.ph3.x86_64.rpm | size : 12K , sha256 : 6660aeaf7a1aef19df2c762b8a9afd622149ccc50ebc3162b0dbe37ea91e05fe , build time : Thu, 11 Apr 2019 22:07:54 UTC
   
 libseccomp-2.4.0-1.ph3.x86_64.rpm | size : 88K , sha256 : 094dab0f890b1543fd6e651a58589d47e53de5924ce12f7a325a5fc189d1bb6e , build time : Thu, 11 Apr 2019 22:09:39 UTC
   
@@ -101,22 +89,6 @@ linux-aws-oprofile-4.19.32-2.ph3.x86_64.rpm | size : 32K , sha256 : f618c898b3c6
 linux-aws-sound-4.19.32-2.ph3.x86_64.rpm | size : 236K , sha256 : 95e95459dc96f5a299b154cc6767a914471a9adf56680a150555a6d7414b888b , build time : Thu, 11 Apr 2019 22:39:15 UTC
   
 linux-aws-tools-4.19.32-2.ph3.x86_64.rpm | size : 9.6M , sha256 : dc45de681456a642adba5f437d3adfa01b8ff0fbc7f13ee8ed2c9857259f3e56 , build time : Thu, 11 Apr 2019 22:39:15 UTC
-  
-linux-esx-4.19.32-2.ph3.x86_64.rpm | size : 8.5M , sha256 : b08673ceb8e47ff3e83b4513963e5465b0e3bd08ff5b18a9b0e18b849d5ce9bf , build time : Fri, 12 Apr 2019 00:10:36 UTC
-  
-linux-esx-debuginfo-4.19.32-2.ph3.x86_64.rpm | size : 242M , sha256 : a462055748594d187a6d7a4102f25f88e6381ea0056f5a38f116a29e81b44d1d , build time : Thu, 11 Apr 2019 22:37:08 UTC
-  
-linux-esx-devel-4.19.32-2.ph3.x86_64.rpm | size : 12M , sha256 : 66fcdc16495713140e7ce7374f765b4bcfe78651933a3686be783601083df532 , build time : Thu, 11 Apr 2019 22:37:08 UTC
-  
-linux-esx-docs-4.19.32-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 827581a30662edccf7b970a32fb92278fd06deb4b0e6baee194fbfdb83e153a9 , build time : Thu, 11 Apr 2019 22:37:08 UTC
-  
-python-requests-2.19.1-4.ph3.noarch.rpm | size : 144K , sha256 : 866b8496c6a8768581a4008ccf4e093756064cd344c8c719db7c72279c2de7a0 , build time : Thu, 11 Apr 2019 22:09:55 UTC
-  
-libssh2-1.8.2-1.ph3.x86_64.rpm | size : 88K , sha256 : a227341341e0374d93e77073a238135d6d43f247d824a42b7843d9503d289eb2 , build time : Thu, 11 Apr 2019 22:09:52 UTC
-  
-libssh2-debuginfo-1.8.2-1.ph3.x86_64.rpm | size : 432K , sha256 : e3d1ae2864b8a0c63fcd1217b1c4a45d529974c56bba34901e2240be08089c52 , build time : Thu, 11 Apr 2019 22:09:52 UTC
-  
-libssh2-devel-1.8.2-1.ph3.x86_64.rpm | size : 136K , sha256 : 27ec4dbb2b063acd4973efff7b3a9c6b35da7179d6041d4359bb50a15bb33225 , build time : Thu, 11 Apr 2019 22:09:52 UTC
   
 linux-secure-4.19.32-2.ph3.x86_64.rpm | size : 23M , sha256 : fca4568c824de8bbf23b13a9b880903fda218f02b98359e50b51a0d6dc8d9e1a , build time : Fri, 12 Apr 2019 00:10:44 UTC
   
@@ -179,3 +151,31 @@ linux-secure-docs-4.19.32-2.ph3.x86_64.rpm | size : 8.2M , sha256 : f656d52fde71
 linux-secure-lkcm-4.19.32-2.ph3.x86_64.rpm | size : 24K , sha256 : 4708869bd6802f973825ffc6001a03d6ffd36e299a45772da490957fa62130db , build time : Thu, 11 Apr 2019 22:37:11 UTC
   
 linux-tools-4.19.32-3.ph3.x86_64.rpm | size : 9.6M , sha256 : 520eb72d6bbd36a562d71701b8b0b990e9c589cfadf0557b75decee11b9cb91f , build time : Thu, 11 Apr 2019 22:41:28 UTC
+  
+python2-2.7.15-5.ph3.x86_64.rpm | size : 764K , sha256 : cad20ffaf7fc6726027545c5f751fa4d58c96405f7b6b0fad7e63602d2cb39d4 , build time : Thu, 11 Apr 2019 22:07:54 UTC
+  
+python2-debuginfo-2.7.15-5.ph3.x86_64.rpm | size : 6.0M , sha256 : 6ea5d2bc45c46c49f7e346ef50c11e36038857e2f7f5ee1f9964f387795403e0 , build time : Thu, 11 Apr 2019 22:07:54 UTC
+  
+python2-devel-2.7.15-5.ph3.x86_64.rpm | size : 1.1M , sha256 : 98943fd858440c22d7ed3a09c411d59aea774cebe00323ebae030d0e8be8f2b5 , build time : Thu, 11 Apr 2019 22:07:54 UTC
+  
+python2-libs-2.7.15-5.ph3.x86_64.rpm | size : 5.7M , sha256 : 96c6758c387c86d6093e68480d6bd0ae7a64af764a3c34b9c1ca33ac94f0c0e5 , build time : Thu, 11 Apr 2019 22:07:54 UTC
+  
+python2-test-2.7.15-5.ph3.x86_64.rpm | size : 2.6M , sha256 : 184d8a6381697f988b8a0764d64766e4ac5b80616a10dc50c0d6177dad82394c , build time : Thu, 11 Apr 2019 22:07:54 UTC
+  
+python2-tools-2.7.15-5.ph3.x86_64.rpm | size : 12K , sha256 : 6660aeaf7a1aef19df2c762b8a9afd622149ccc50ebc3162b0dbe37ea91e05fe , build time : Thu, 11 Apr 2019 22:07:54 UTC
+  
+libssh2-1.8.2-1.ph3.x86_64.rpm | size : 88K , sha256 : a227341341e0374d93e77073a238135d6d43f247d824a42b7843d9503d289eb2 , build time : Thu, 11 Apr 2019 22:09:52 UTC
+  
+libssh2-debuginfo-1.8.2-1.ph3.x86_64.rpm | size : 432K , sha256 : e3d1ae2864b8a0c63fcd1217b1c4a45d529974c56bba34901e2240be08089c52 , build time : Thu, 11 Apr 2019 22:09:52 UTC
+  
+libssh2-devel-1.8.2-1.ph3.x86_64.rpm | size : 136K , sha256 : 27ec4dbb2b063acd4973efff7b3a9c6b35da7179d6041d4359bb50a15bb33225 , build time : Thu, 11 Apr 2019 22:09:52 UTC
+  
+linux-esx-4.19.32-2.ph3.x86_64.rpm | size : 8.5M , sha256 : b08673ceb8e47ff3e83b4513963e5465b0e3bd08ff5b18a9b0e18b849d5ce9bf , build time : Fri, 12 Apr 2019 00:10:36 UTC
+  
+linux-esx-debuginfo-4.19.32-2.ph3.x86_64.rpm | size : 242M , sha256 : a462055748594d187a6d7a4102f25f88e6381ea0056f5a38f116a29e81b44d1d , build time : Thu, 11 Apr 2019 22:37:08 UTC
+  
+linux-esx-devel-4.19.32-2.ph3.x86_64.rpm | size : 12M , sha256 : 66fcdc16495713140e7ce7374f765b4bcfe78651933a3686be783601083df532 , build time : Thu, 11 Apr 2019 22:37:08 UTC
+  
+linux-esx-docs-4.19.32-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 827581a30662edccf7b970a32fb92278fd06deb4b0e6baee194fbfdb83e153a9 , build time : Thu, 11 Apr 2019 22:37:08 UTC
+  
+python-requests-2.19.1-4.ph3.noarch.rpm | size : 144K , sha256 : 866b8496c6a8768581a4008ccf4e093756064cd344c8c719db7c72279c2de7a0 , build time : Thu, 11 Apr 2019 22:09:55 UTC
