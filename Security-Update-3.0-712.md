@@ -27,7 +27,7 @@ sqlite - ['[CVE-2023-7104](https://nvd.nist.gov/vuln/detail/CVE-2023-7104)']
 
 ### Moderate
   
-libssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', '[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)', '[CVE-2023-6004](https://nvd.nist.gov/vuln/detail/CVE-2023-6004)']
+libssh - ['[CVE-2023-6004](https://nvd.nist.gov/vuln/detail/CVE-2023-6004)', '[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)', '[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
 
 ## Solution
   
