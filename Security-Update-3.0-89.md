@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'ruby', 'linux-esx', 'linux-secure', 'linux-aws', 'openldap'] packages of Photon OS have been released.
+Updates of ['openldap', 'linux', 'ruby', 'linux-esx', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-ruby - ['[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663)']
-  
 openldap - ['[CVE-2020-12243](https://nvd.nist.gov/vuln/detail/CVE-2020-12243)']
+  
+ruby - ['[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663)']
 
 ### Moderate
   
@@ -45,6 +45,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC
   
 linux-4.19.115-5.ph3.x86_64.rpm | size : 22M , sha256 : ba7ac1339b5143165d3b3dffb88bf05530e5ff603a0b255ece30263c8281307f , build time : Tue, 12 May 2020 21:42:47 UTC
   
@@ -127,5 +129,3 @@ linux-aws-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 20K , sha256 : d6b5b7a44f34
 linux-aws-oprofile-4.19.115-3.ph3.x86_64.rpm | size : 36K , sha256 : ca9f3c0de41c89a83a9b573bd92c52d178f8daf986a171dda49c5a5da9448f9a , build time : Tue, 12 May 2020 21:01:11 UTC
   
 linux-aws-sound-4.19.115-3.ph3.x86_64.rpm | size : 240K , sha256 : c485500d37e17d56fef178574809352e2aa4b109b20e8ff27a3d77d2c5db55a0 , build time : Tue, 12 May 2020 21:01:11 UTC
-  
-openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC

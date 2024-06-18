@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['tcpdump', 'linux', 'linux-esx', 'go', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux', 'go', 'linux-esx', 'linux-secure', 'tcpdump', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -55,10 +55,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
-  
-tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC
   
 linux-4.19.69-1.ph3.x86_64.rpm | size : 21M , sha256 : bf53f0b7f80fd88ca2240a91036c5de56e1e0aec5a2d3e773578187a9d1442dd , build time : Fri, 06 Sep 2019 02:33:01 UTC
   
@@ -112,14 +108,6 @@ linux-secure-lkcm-4.19.69-1.ph3.x86_64.rpm | size : 24K , sha256 : b131d74a170fc
   
 linux-tools-4.19.69-1.ph3.x86_64.rpm | size : 9.6M , sha256 : a2209d4ba6fb4083de6775c35834b8f9ad73119a0f2048311fa4945f9bdca195 , build time : Fri, 06 Sep 2019 00:24:33 UTC
   
-linux-esx-4.19.69-1.ph3.x86_64.rpm | size : 9.7M , sha256 : f31f812137b43543d3a9680c66184307bf29d9cc4050ee561baf72630ecce54a , build time : Fri, 06 Sep 2019 02:33:10 UTC
-  
-linux-esx-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 246M , sha256 : 5aef9a9074063c00bc90e3028d67e377d8ff46ea205e74bfa1cfeee312c681f9 , build time : Thu, 05 Sep 2019 23:54:59 UTC
-  
-linux-esx-devel-4.19.69-1.ph3.x86_64.rpm | size : 12M , sha256 : 1ed3381c77d87ccdcb7a6b5be7269e329a9156696a0a2ab741c714fc3627483c , build time : Thu, 05 Sep 2019 23:54:59 UTC
-  
-linux-esx-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 19ab08092cab369396f6f89191908e3d0941b60bf4e571a964186fbdcf2ed82e , build time : Thu, 05 Sep 2019 23:54:59 UTC
-  
 go-1.10.7-3.ph3.x86_64.rpm | size : 93M , sha256 : aeb2daeace399350898131358bf765b713de78be9288539e49f9f6ab32252d78 , build time : Thu, 05 Sep 2019 23:49:57 UTC
   
 go-1.11.13-1.ph3.x86_64.rpm | size : 149M , sha256 : 3d5705ecdfff5a5d8f399b72346f3361cca58db67011d591368f8b93ac2fd098 , build time : Thu, 05 Sep 2019 23:50:34 UTC
@@ -130,6 +118,14 @@ go-debuginfo-1.10.7-3.ph3.x86_64.rpm | size : 16M , sha256 : 1149414a14c48e4ecf0
   
 go-debuginfo-1.9.7-6.ph3.x86_64.rpm | size : 11M , sha256 : 3b64c0dec791e0eebe8f404eba4fc36a5d622c3a47a8dba44562140c39906107 , build time : Thu, 05 Sep 2019 23:48:34 UTC
   
+linux-esx-4.19.69-1.ph3.x86_64.rpm | size : 9.7M , sha256 : f31f812137b43543d3a9680c66184307bf29d9cc4050ee561baf72630ecce54a , build time : Fri, 06 Sep 2019 02:33:10 UTC
+  
+linux-esx-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 246M , sha256 : 5aef9a9074063c00bc90e3028d67e377d8ff46ea205e74bfa1cfeee312c681f9 , build time : Thu, 05 Sep 2019 23:54:59 UTC
+  
+linux-esx-devel-4.19.69-1.ph3.x86_64.rpm | size : 12M , sha256 : 1ed3381c77d87ccdcb7a6b5be7269e329a9156696a0a2ab741c714fc3627483c , build time : Thu, 05 Sep 2019 23:54:59 UTC
+  
+linux-esx-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 19ab08092cab369396f6f89191908e3d0941b60bf4e571a964186fbdcf2ed82e , build time : Thu, 05 Sep 2019 23:54:59 UTC
+  
 linux-secure-4.19.69-1.ph3.x86_64.rpm | size : 23M , sha256 : d045bfca8307fae2f02406e0ebd191e9d1d7f52745080a352c287c112e1860cf , build time : Fri, 06 Sep 2019 02:33:18 UTC
   
 linux-secure-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 204M , sha256 : 09b141c163559a653b2645266a95ac1df3c675d96b7a19ba69fbf4fad31d1b3f , build time : Thu, 05 Sep 2019 23:59:37 UTC
@@ -139,6 +135,10 @@ linux-secure-devel-4.19.69-1.ph3.x86_64.rpm | size : 13M , sha256 : a8cf12da81b4
 linux-secure-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d228f1c03711c41b1095b16685c6ae3a690f5e4a7b4c0e7296b176dc3d002666 , build time : Thu, 05 Sep 2019 23:59:37 UTC
   
 linux-secure-lkcm-4.19.69-1.ph3.x86_64.rpm | size : 24K , sha256 : b131d74a170fc0c8a262c6fdc1a6184e75ce65146636c3811b83f3df6bad0a23 , build time : Thu, 05 Sep 2019 23:59:37 UTC
+  
+tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
+  
+tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC
   
 linux-aws-4.19.69-1.ph3.x86_64.rpm | size : 17M , sha256 : 824693dc573a082461fa66d4a7d5b40e64e4c7c471dd089ddbbcfb0a06542562 , build time : Fri, 06 Sep 2019 00:22:48 UTC
   

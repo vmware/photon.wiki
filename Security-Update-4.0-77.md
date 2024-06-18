@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['glibc', 'mysql', 'falco'] packages of Photon OS have been released.
+Updates of ['glibc', 'falco', 'mysql'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,7 +31,7 @@ falco - ['[CVE-2021-33505](https://nvd.nist.gov/vuln/detail/CVE-2021-33505)']
 
 ### Moderate
   
-mysql - ['[CVE-2021-2339](https://nvd.nist.gov/vuln/detail/CVE-2021-2339)', '[CVE-2021-2356](https://nvd.nist.gov/vuln/detail/CVE-2021-2356)', '[CVE-2021-2354](https://nvd.nist.gov/vuln/detail/CVE-2021-2354)', '[CVE-2021-2357](https://nvd.nist.gov/vuln/detail/CVE-2021-2357)', '[CVE-2021-2352](https://nvd.nist.gov/vuln/detail/CVE-2021-2352)']
+mysql - ['[CVE-2021-2339](https://nvd.nist.gov/vuln/detail/CVE-2021-2339)', '[CVE-2021-2352](https://nvd.nist.gov/vuln/detail/CVE-2021-2352)', '[CVE-2021-2354](https://nvd.nist.gov/vuln/detail/CVE-2021-2354)', '[CVE-2021-2356](https://nvd.nist.gov/vuln/detail/CVE-2021-2356)', '[CVE-2021-2357](https://nvd.nist.gov/vuln/detail/CVE-2021-2357)']
 
 ## Solution
   
@@ -54,8 +54,8 @@ glibc-nscd-2.32-8.ph4.x86_64.rpm | size : 80K , sha256 : 143632b28f19be80d2333bc
   
 glibc-tools-2.32-8.ph4.x86_64.rpm | size : 332K , sha256 : 5eaf3b35521153ae8869cc01685222a1953e14e0261b4d68cf43445049140f35 , build time : Mon, 09 Aug 2021 17:07:20 UTC
   
+falco-0.25.0-5.0510046002.ph4.x86_64.rpm | size : 2.0M , sha256 : 73d2857e555f9258251ff0c98750b0a75a144f60f2bc744bb936ec485f6e9647 , build time : Mon, 09 Aug 2021 17:14:56 UTC
+  
 mysql-8.0.26-2.ph4.x86_64.rpm | size : 30M , sha256 : 9c02260784fadffa17643e9865e2f31e94fc87c8390db1eda34c20b0b7c6dba5 , build time : Mon, 09 Aug 2021 17:14:37 UTC
   
 mysql-devel-8.0.26-2.ph4.x86_64.rpm | size : 1.9M , sha256 : e4a30f6af1f8d1327f7eaa5c9be1b5ef62b52071b09fed15c3e8c46a8f03823a , build time : Mon, 09 Aug 2021 17:14:37 UTC
-  
-falco-0.25.0-5.0510046002.ph4.x86_64.rpm | size : 2.0M , sha256 : 73d2857e555f9258251ff0c98750b0a75a144f60f2bc744bb936ec485f6e9647 , build time : Mon, 09 Aug 2021 17:14:56 UTC
