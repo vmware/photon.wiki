@@ -31,7 +31,7 @@ perl - ['[CVE-2018-18312](https://nvd.nist.gov/vuln/detail/CVE-2018-18312)', '[C
   
 python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
   
-nginx - ['[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)', '[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)']
+nginx - ['[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)', '[CVE-2018-16844](https://nvd.nist.gov/vuln/detail/CVE-2018-16844)']
 
 ### Moderate
   
