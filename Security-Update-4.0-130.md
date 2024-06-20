@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['librdkafka', 'kafka', 'lua', 'go'] packages of Photon OS have been released.
+Updates of ['kafka', 'librdkafka', 'lua', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,7 +29,7 @@ go - ['[CVE-2021-38297](https://nvd.nist.gov/vuln/detail/CVE-2021-38297)']
 
 ### Important
   
-go - ['[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)', '[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)']
+go - ['[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', '[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)']
 
 ### Moderate
   
@@ -37,7 +37,7 @@ kafka - ['[CVE-2021-38153](https://nvd.nist.gov/vuln/detail/CVE-2021-38153)']
   
 lua - ['[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)']
   
-go - ['[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)', '[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)']
+go - ['[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)', '[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)']
 
 ## Solution
   
@@ -45,11 +45,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+kafka-3.0.0-1.ph4.x86_64.rpm | size : 83M , sha256 : 330bb1826a9765a8c395e165a622e7954931188aceca4554fb9f42b6a2b4b5f9 , build time : Wed, 24 Nov 2021 01:54:22 UTC
+  
 librdkafka-1.5.0-2.ph4.x86_64.rpm | size : 636K , sha256 : 941d7006b99c911114687d2dd94721c4e1411796f3f3a659297c1e4286f7c01c , build time : Wed, 24 Nov 2021 01:54:06 UTC
   
 librdkafka-devel-1.5.0-2.ph4.x86_64.rpm | size : 72K , sha256 : 8d0ed6770a1c451df81ec5726ddbc9393150408cd1baac200162306f561f60d4 , build time : Wed, 24 Nov 2021 01:54:06 UTC
-  
-kafka-3.0.0-1.ph4.x86_64.rpm | size : 83M , sha256 : 330bb1826a9765a8c395e165a622e7954931188aceca4554fb9f42b6a2b4b5f9 , build time : Wed, 24 Nov 2021 01:54:22 UTC
   
 lua-5.4.3-2.ph4.x86_64.rpm | size : 200K , sha256 : abda2703623e90a414bf5bd3c230487e0782cc89b58b00279dd63b03429c25d9 , build time : Wed, 24 Nov 2021 00:49:51 UTC
   
