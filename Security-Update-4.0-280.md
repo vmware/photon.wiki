@@ -18,43 +18,31 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-secure - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
-  
-linux-aws - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-rt - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
   
 linux - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
   
-linux-rt - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+linux-aws - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
+  
+linux-secure - ['[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)', '[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-linux-secure-5.10.152-2.ph4.x86_64.rpm | size : 26M , sha256 : a00e799e6adf87c945939b7b5fb3581c0bca5a369674be155721987dc0c4e94c , build time : Fri, 11 Nov 2022 04:19:26 UTC
+linux-rt-5.10.152-2.ph4.x86_64.rpm | size : 30M , sha256 : efcfb81a9e7b20813eee571ad95aad8e85a14d701f8329b987aed931b87cc7c7 , build time : Fri, 11 Nov 2022 04:19:18 UTC
   
-linux-secure-devel-5.10.152-2.ph4.x86_64.rpm | size : 12M , sha256 : ef3a18f43dc0f1490aa3269f5f43acd1f2541417422fc11a7246f56401d013d6 , build time : Fri, 11 Nov 2022 02:55:04 UTC
+linux-rt-devel-5.10.152-2.ph4.x86_64.rpm | size : 12M , sha256 : d9e85cb4196c3f4d805720e05a4162420e405349b05563504585fd946fe1f335 , build time : Fri, 11 Nov 2022 02:55:16 UTC
   
-linux-secure-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 2f0a92c67af110bc9becf6dd44dfe9c279c4d2538af07dd2d6cfbf25d397ee26 , build time : Fri, 11 Nov 2022 02:55:04 UTC
-  
-linux-aws-5.10.152-2.ph4.x86_64.rpm | size : 24M , sha256 : f1275d94c1f4cdbf6bf300502cfcc97e962fee12bc869d3ddafbae16d0245a3c , build time : Fri, 11 Nov 2022 02:55:06 UTC
-  
-linux-aws-devel-5.10.152-2.ph4.x86_64.rpm | size : 12M , sha256 : 77e5e03a4af429a8c700d936599983d267dc9371545e89c7eeb74c13667ac5e8 , build time : Fri, 11 Nov 2022 02:55:06 UTC
-  
-linux-aws-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 71345fe8f3cba72b0f41c36264164037f9b5c7f56451e88ac0a5ce410c5e3a77 , build time : Fri, 11 Nov 2022 02:55:06 UTC
-  
-linux-aws-drivers-gpu-5.10.152-2.ph4.x86_64.rpm | size : 2.3M , sha256 : edf13075664fb52037ba945fe100c9c8e78bebaf2c5cf2815d986d9e8f7b25b9 , build time : Fri, 11 Nov 2022 02:55:06 UTC
-  
-linux-aws-oprofile-5.10.152-2.ph4.x86_64.rpm | size : 44K , sha256 : 7f7fa21701cefd2b84c463cb07343515074d1c69aa4e283e610f35aec3d83cdc , build time : Fri, 11 Nov 2022 02:55:06 UTC
-  
-linux-aws-sound-5.10.152-2.ph4.x86_64.rpm | size : 268K , sha256 : 4f1f71018f0da9c4f1bef6767d165f5f4aa6eed95f428413eba21ff4f9b9cab1 , build time : Fri, 11 Nov 2022 02:55:06 UTC
+linux-rt-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 4fae7d74f6397b8de6443d45be5fbb50426a7e414c735479bcc6846ce5dc6faa , build time : Fri, 11 Nov 2022 02:55:16 UTC
   
 linux-5.10.152-2.ph4.x86_64.rpm | size : 31M , sha256 : 7e3e82f23babb9b8a8e641f05063929808a934fdcb83c6c5aa7a49e25edefaeb , build time : Fri, 11 Nov 2022 04:20:24 UTC
   
@@ -104,8 +92,20 @@ linux-secure-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 2f0a92c67af
   
 linux-tools-5.10.152-2.ph4.x86_64.rpm | size : 1.7M , sha256 : aefeb97c1e642edf06892124ae8c54132ec5b429d10237abb6319e3d20ad499e , build time : Fri, 11 Nov 2022 02:55:08 UTC
   
-linux-rt-5.10.152-2.ph4.x86_64.rpm | size : 30M , sha256 : efcfb81a9e7b20813eee571ad95aad8e85a14d701f8329b987aed931b87cc7c7 , build time : Fri, 11 Nov 2022 04:19:18 UTC
+linux-aws-5.10.152-2.ph4.x86_64.rpm | size : 24M , sha256 : f1275d94c1f4cdbf6bf300502cfcc97e962fee12bc869d3ddafbae16d0245a3c , build time : Fri, 11 Nov 2022 02:55:06 UTC
   
-linux-rt-devel-5.10.152-2.ph4.x86_64.rpm | size : 12M , sha256 : d9e85cb4196c3f4d805720e05a4162420e405349b05563504585fd946fe1f335 , build time : Fri, 11 Nov 2022 02:55:16 UTC
+linux-aws-devel-5.10.152-2.ph4.x86_64.rpm | size : 12M , sha256 : 77e5e03a4af429a8c700d936599983d267dc9371545e89c7eeb74c13667ac5e8 , build time : Fri, 11 Nov 2022 02:55:06 UTC
   
-linux-rt-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 4fae7d74f6397b8de6443d45be5fbb50426a7e414c735479bcc6846ce5dc6faa , build time : Fri, 11 Nov 2022 02:55:16 UTC
+linux-aws-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 71345fe8f3cba72b0f41c36264164037f9b5c7f56451e88ac0a5ce410c5e3a77 , build time : Fri, 11 Nov 2022 02:55:06 UTC
+  
+linux-aws-drivers-gpu-5.10.152-2.ph4.x86_64.rpm | size : 2.3M , sha256 : edf13075664fb52037ba945fe100c9c8e78bebaf2c5cf2815d986d9e8f7b25b9 , build time : Fri, 11 Nov 2022 02:55:06 UTC
+  
+linux-aws-oprofile-5.10.152-2.ph4.x86_64.rpm | size : 44K , sha256 : 7f7fa21701cefd2b84c463cb07343515074d1c69aa4e283e610f35aec3d83cdc , build time : Fri, 11 Nov 2022 02:55:06 UTC
+  
+linux-aws-sound-5.10.152-2.ph4.x86_64.rpm | size : 268K , sha256 : 4f1f71018f0da9c4f1bef6767d165f5f4aa6eed95f428413eba21ff4f9b9cab1 , build time : Fri, 11 Nov 2022 02:55:06 UTC
+  
+linux-secure-5.10.152-2.ph4.x86_64.rpm | size : 26M , sha256 : a00e799e6adf87c945939b7b5fb3581c0bca5a369674be155721987dc0c4e94c , build time : Fri, 11 Nov 2022 04:19:26 UTC
+  
+linux-secure-devel-5.10.152-2.ph4.x86_64.rpm | size : 12M , sha256 : ef3a18f43dc0f1490aa3269f5f43acd1f2541417422fc11a7246f56401d013d6 , build time : Fri, 11 Nov 2022 02:55:04 UTC
+  
+linux-secure-docs-5.10.152-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 2f0a92c67af110bc9becf6dd44dfe9c279c4d2538af07dd2d6cfbf25d397ee26 , build time : Fri, 11 Nov 2022 02:55:04 UTC
