@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'linux-aws', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-secure - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
+  
 linux - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
 linux-aws - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
-  
-linux-secure - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
 linux-rt - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
   
@@ -37,8 +37,18 @@ linux-esx - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', 
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-aws', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.256-3.ph3.x86_64.rpm | size : 24M , sha256 : 57c91851f381d274a6e0edf952277b7111da99ea780ccbdb70a5da9f6cba85ca , build time : Sat, 01 Oct 2022 04:34:55 UTC
+  
+linux-secure-devel-4.19.256-3.ph3.x86_64.rpm | size : 13M , sha256 : 9a6084926335a9e15131fe90f65004db97bf98526f07a3c3ae90cca88e22714a , build time : Sat, 01 Oct 2022 03:02:24 UTC
+  
+linux-secure-docs-4.19.256-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 7c6a2493954d5959c1fb9c82209e7d7e479957dcec06e8e234db829b27f60f27 , build time : Sat, 01 Oct 2022 03:02:24 UTC
+  
+linux-secure-hmacgen-4.19.256-3.ph3.x86_64.rpm | size : 36K , sha256 : b78a4e7191ecff322fd0ccadd938bb6cb9c4224657bda77701a67dd97ce5a874 , build time : Sat, 01 Oct 2022 03:02:24 UTC
+  
+linux-secure-lkcm-4.19.256-3.ph3.x86_64.rpm | size : 36K , sha256 : 95568b4eccc6acbe0aa1d6a1e515c3ea75dce9337f9c2cc8735a84166d1bc12f , build time : Sat, 01 Oct 2022 03:02:24 UTC
   
 linux-4.19.256-3.ph3.x86_64.rpm | size : 23M , sha256 : 79fa45d2964980908f93c72dc0d42367979e240964f039f4dcaccf7fbb5926f8 , build time : Sat, 01 Oct 2022 04:32:19 UTC
   
@@ -111,16 +121,6 @@ linux-aws-hmacgen-4.19.256-3.ph3.x86_64.rpm | size : 28K , sha256 : fc6d1e0965e2
 linux-aws-oprofile-4.19.256-3.ph3.x86_64.rpm | size : 44K , sha256 : c60310d57f4c597eee43daadc2a88d85cfba2deb6208ced9a16c383777c9695d , build time : Sat, 01 Oct 2022 03:03:31 UTC
   
 linux-aws-sound-4.19.256-3.ph3.x86_64.rpm | size : 256K , sha256 : 6ac9545a974985f1fd4da92c94e13de1c526dcce55ce9638241593033ffeddbe , build time : Sat, 01 Oct 2022 03:03:31 UTC
-  
-linux-secure-4.19.256-3.ph3.x86_64.rpm | size : 24M , sha256 : 57c91851f381d274a6e0edf952277b7111da99ea780ccbdb70a5da9f6cba85ca , build time : Sat, 01 Oct 2022 04:34:55 UTC
-  
-linux-secure-devel-4.19.256-3.ph3.x86_64.rpm | size : 13M , sha256 : 9a6084926335a9e15131fe90f65004db97bf98526f07a3c3ae90cca88e22714a , build time : Sat, 01 Oct 2022 03:02:24 UTC
-  
-linux-secure-docs-4.19.256-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 7c6a2493954d5959c1fb9c82209e7d7e479957dcec06e8e234db829b27f60f27 , build time : Sat, 01 Oct 2022 03:02:24 UTC
-  
-linux-secure-hmacgen-4.19.256-3.ph3.x86_64.rpm | size : 36K , sha256 : b78a4e7191ecff322fd0ccadd938bb6cb9c4224657bda77701a67dd97ce5a874 , build time : Sat, 01 Oct 2022 03:02:24 UTC
-  
-linux-secure-lkcm-4.19.256-3.ph3.x86_64.rpm | size : 36K , sha256 : 95568b4eccc6acbe0aa1d6a1e515c3ea75dce9337f9c2cc8735a84166d1bc12f , build time : Sat, 01 Oct 2022 03:02:24 UTC
   
 linux-rt-4.19.256-4.ph3.x86_64.rpm | size : 22M , sha256 : c76ff00e755f11f7e4e9abfd49bae45b28829c1505ef423aac03e8a9947f4db4 , build time : Sat, 01 Oct 2022 04:32:34 UTC
   

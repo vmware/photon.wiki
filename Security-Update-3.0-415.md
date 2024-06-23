@@ -23,13 +23,13 @@ Updates of ['vim', 'nxtgn-openssl', 'mysql'] packages of Photon OS have been rel
 
 ### Important
   
-vim - ['[CVE-2022-2175](https://nvd.nist.gov/vuln/detail/CVE-2022-2175)', '[CVE-2022-2124](https://nvd.nist.gov/vuln/detail/CVE-2022-2124)', '[CVE-2022-2129](https://nvd.nist.gov/vuln/detail/CVE-2022-2129)', '[CVE-2022-2125](https://nvd.nist.gov/vuln/detail/CVE-2022-2125)', '[CVE-2022-2183](https://nvd.nist.gov/vuln/detail/CVE-2022-2183)', '[CVE-2022-2182](https://nvd.nist.gov/vuln/detail/CVE-2022-2182)', '[CVE-2022-2126](https://nvd.nist.gov/vuln/detail/CVE-2022-2126)']
+vim - ['[CVE-2022-2129](https://nvd.nist.gov/vuln/detail/CVE-2022-2129)', '[CVE-2022-2175](https://nvd.nist.gov/vuln/detail/CVE-2022-2175)', '[CVE-2022-2183](https://nvd.nist.gov/vuln/detail/CVE-2022-2183)', '[CVE-2022-2124](https://nvd.nist.gov/vuln/detail/CVE-2022-2124)', '[CVE-2022-2125](https://nvd.nist.gov/vuln/detail/CVE-2022-2125)', '[CVE-2022-2182](https://nvd.nist.gov/vuln/detail/CVE-2022-2182)', '[CVE-2022-2126](https://nvd.nist.gov/vuln/detail/CVE-2022-2126)']
 
 ### Moderate
   
 nxtgn-openssl - ['[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)']
   
-mysql - ['[CVE-2022-21451](https://nvd.nist.gov/vuln/detail/CVE-2022-21451)', '[CVE-2022-21478](https://nvd.nist.gov/vuln/detail/CVE-2022-21478)', '[CVE-2022-21412](https://nvd.nist.gov/vuln/detail/CVE-2022-21412)', '[CVE-2022-21479](https://nvd.nist.gov/vuln/detail/CVE-2022-21479)', '[CVE-2022-21425](https://nvd.nist.gov/vuln/detail/CVE-2022-21425)', '[CVE-2022-21483](https://nvd.nist.gov/vuln/detail/CVE-2022-21483)', '[CVE-2022-21460](https://nvd.nist.gov/vuln/detail/CVE-2022-21460)', '[CVE-2022-21489](https://nvd.nist.gov/vuln/detail/CVE-2022-21489)', '[CVE-2022-21482](https://nvd.nist.gov/vuln/detail/CVE-2022-21482)', '[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)', '[CVE-2022-21454](https://nvd.nist.gov/vuln/detail/CVE-2022-21454)', '[CVE-2021-22570](https://nvd.nist.gov/vuln/detail/CVE-2021-22570)', '[CVE-2022-21417](https://nvd.nist.gov/vuln/detail/CVE-2022-21417)', '[CVE-2022-21444](https://nvd.nist.gov/vuln/detail/CVE-2022-21444)']
+mysql - ['[CVE-2022-21425](https://nvd.nist.gov/vuln/detail/CVE-2022-21425)', '[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)', '[CVE-2022-21489](https://nvd.nist.gov/vuln/detail/CVE-2022-21489)', '[CVE-2022-21483](https://nvd.nist.gov/vuln/detail/CVE-2022-21483)', '[CVE-2022-21412](https://nvd.nist.gov/vuln/detail/CVE-2022-21412)', '[CVE-2022-21444](https://nvd.nist.gov/vuln/detail/CVE-2022-21444)', '[CVE-2022-21454](https://nvd.nist.gov/vuln/detail/CVE-2022-21454)', '[CVE-2022-21451](https://nvd.nist.gov/vuln/detail/CVE-2022-21451)', '[CVE-2022-21478](https://nvd.nist.gov/vuln/detail/CVE-2022-21478)', '[CVE-2021-22570](https://nvd.nist.gov/vuln/detail/CVE-2021-22570)', '[CVE-2022-21460](https://nvd.nist.gov/vuln/detail/CVE-2022-21460)', '[CVE-2022-21417](https://nvd.nist.gov/vuln/detail/CVE-2022-21417)', '[CVE-2022-21479](https://nvd.nist.gov/vuln/detail/CVE-2022-21479)', '[CVE-2022-21482](https://nvd.nist.gov/vuln/detail/CVE-2022-21482)']
 
 ## Solution
   

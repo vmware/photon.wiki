@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-rt', 'openldap', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'linux-aws', 'linux-rt', 'openldap', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,11 +31,11 @@ openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
 
 ### Moderate
   
+linux-secure - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
+  
 linux - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
   
 linux-aws - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
-  
-linux-secure - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
   
 linux-rt - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
   
@@ -45,8 +45,18 @@ linux-esx - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-aws', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.288-1.ph3.x86_64.rpm | size : 24M , sha256 : 512366393f3a014d09c317c55702794fbe06dcb3af919d604ae16b0e5b8964e3 , build time : Fri, 28 Jul 2023 21:15:12 UTC
+  
+linux-secure-devel-4.19.288-1.ph3.x86_64.rpm | size : 13M , sha256 : 179616c790ef3830d73979502c1fe783cff54a97cc470bc63c374c172010adce , build time : Fri, 28 Jul 2023 20:22:19 UTC
+  
+linux-secure-docs-4.19.288-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 9c825de435385592bcbe36c603857fc485499a4e5152e38c974579274b1da698 , build time : Fri, 28 Jul 2023 20:22:19 UTC
+  
+linux-secure-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 36K , sha256 : 13fa223aa02af3e5a42ed3f87cb0c06ae8622904dd4c0c6fc1e246a183c5b26a , build time : Fri, 28 Jul 2023 20:22:19 UTC
+  
+linux-secure-lkcm-4.19.288-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d2b7ec63f63698dbcb44fc06b33cd7ba6fb3ed6f38af941ddc278ff62edf127 , build time : Fri, 28 Jul 2023 20:22:19 UTC
   
 linux-4.19.288-1.ph3.x86_64.rpm | size : 23M , sha256 : 46decb6adc29c94965eb42cc19bb081d9753c347cc48ccaae9ca1d273ff6b9a8 , build time : Fri, 28 Jul 2023 21:15:17 UTC
   
@@ -143,16 +153,6 @@ linux-aws-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 32K , sha256 : 35cacf0ec689
 linux-aws-oprofile-4.19.288-1.ph3.x86_64.rpm | size : 44K , sha256 : d6e7492020e8772e58837e3777a572c8df666f19572b3e058aea03252d889845 , build time : Fri, 28 Jul 2023 20:27:34 UTC
   
 linux-aws-sound-4.19.288-1.ph3.x86_64.rpm | size : 260K , sha256 : d8d74f2ee646ff6399805b33af4e9757ddcdc7a78d728e193d3feefb711e820f , build time : Fri, 28 Jul 2023 20:27:34 UTC
-  
-linux-secure-4.19.288-1.ph3.x86_64.rpm | size : 24M , sha256 : 512366393f3a014d09c317c55702794fbe06dcb3af919d604ae16b0e5b8964e3 , build time : Fri, 28 Jul 2023 21:15:12 UTC
-  
-linux-secure-devel-4.19.288-1.ph3.x86_64.rpm | size : 13M , sha256 : 179616c790ef3830d73979502c1fe783cff54a97cc470bc63c374c172010adce , build time : Fri, 28 Jul 2023 20:22:19 UTC
-  
-linux-secure-docs-4.19.288-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 9c825de435385592bcbe36c603857fc485499a4e5152e38c974579274b1da698 , build time : Fri, 28 Jul 2023 20:22:19 UTC
-  
-linux-secure-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 36K , sha256 : 13fa223aa02af3e5a42ed3f87cb0c06ae8622904dd4c0c6fc1e246a183c5b26a , build time : Fri, 28 Jul 2023 20:22:19 UTC
-  
-linux-secure-lkcm-4.19.288-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d2b7ec63f63698dbcb44fc06b33cd7ba6fb3ed6f38af941ddc278ff62edf127 , build time : Fri, 28 Jul 2023 20:22:19 UTC
   
 linux-rt-4.19.288-1.ph3.x86_64.rpm | size : 22M , sha256 : 005ba39af8f09dc5a725529b017b6bbfafdea280461350b9931acbed58f08620 , build time : Fri, 28 Jul 2023 21:15:47 UTC
   
