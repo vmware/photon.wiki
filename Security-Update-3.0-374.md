@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bluez', 'kubernetes', 'libtiff', 'vim', 'consul', 'haproxy'] packages of Photon OS have been released.
+Updates of ['consul', 'bluez', 'kubernetes', 'libtiff', 'haproxy', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,6 +27,8 @@ haproxy - ['[CVE-2022-0711](https://nvd.nist.gov/vuln/detail/CVE-2022-0711)']
 
 ### Moderate
   
+consul - ['[CVE-2022-24687](https://nvd.nist.gov/vuln/detail/CVE-2022-24687)']
+  
 bluez - ['[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)']
   
 kubernetes - ['[CVE-2020-8554](https://nvd.nist.gov/vuln/detail/CVE-2020-8554)']
@@ -34,14 +36,14 @@ kubernetes - ['[CVE-2020-8554](https://nvd.nist.gov/vuln/detail/CVE-2020-8554)']
 libtiff - ['[CVE-2022-0561](https://nvd.nist.gov/vuln/detail/CVE-2022-0561)']
   
 vim - ['[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)', '[CVE-2022-0714](https://nvd.nist.gov/vuln/detail/CVE-2022-0714)', '[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)']
-  
-consul - ['[CVE-2022-24687](https://nvd.nist.gov/vuln/detail/CVE-2022-24687)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
   
 bluez-5.58-3.ph3.x86_64.rpm | size : 2.4M , sha256 : 66f59d9e5ab8f94bf86290404543058d51d9396548d547cc5e93eda7af95e955 , build time : Mon, 21 Mar 2022 19:00:02 UTC
   
@@ -59,12 +61,10 @@ libtiff-4.1.0-4.ph3.x86_64.rpm | size : 464K , sha256 : efa5fac9612ff0461cf78943
   
 libtiff-devel-4.1.0-4.ph3.x86_64.rpm | size : 576K , sha256 : bf217668c8bc662fb194398a9bcf87940cd6a159264c4c48e790881423c59521 , build time : Mon, 21 Mar 2022 18:59:53 UTC
   
-vim-8.2.3408-24.ph3.x86_64.rpm | size : 1.7M , sha256 : 2e0911ba89d5ca320bf8cd0b94fffd85d3f59f1d0515208cdeac9210d1f0d7b8 , build time : Mon, 21 Mar 2022 19:02:13 UTC
-  
-vim-extra-8.2.3408-24.ph3.x86_64.rpm | size : 11M , sha256 : dfee701dea1b0a82dc61a34d1b3dd157f3e7baed0d3b9f3f1dbbec7cb8be0156 , build time : Mon, 21 Mar 2022 19:02:13 UTC
-  
-consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
-  
 haproxy-2.2.6-4.ph3.x86_64.rpm | size : 1.1M , sha256 : d0534e36219d1f26980f8cfa0d4adb793f3ba119f1d57ad991bcbe8b27eccf92 , build time : Mon, 21 Mar 2022 18:59:47 UTC
   
 haproxy-doc-2.2.6-4.ph3.x86_64.rpm | size : 436K , sha256 : ce77443c60d718c86c1a6befa5e14612efe96ab406d8b5e013d2ba9b2e24d774 , build time : Mon, 21 Mar 2022 18:59:47 UTC
+  
+vim-8.2.3408-24.ph3.x86_64.rpm | size : 1.7M , sha256 : 2e0911ba89d5ca320bf8cd0b94fffd85d3f59f1d0515208cdeac9210d1f0d7b8 , build time : Mon, 21 Mar 2022 19:02:13 UTC
+  
+vim-extra-8.2.3408-24.ph3.x86_64.rpm | size : 11M , sha256 : dfee701dea1b0a82dc61a34d1b3dd157f3e7baed0d3b9f3f1dbbec7cb8be0156 , build time : Mon, 21 Mar 2022 19:02:13 UTC
