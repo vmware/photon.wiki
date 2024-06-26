@@ -18,28 +18,26 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'expat', 'linux-secure', 'tcpdump', 'linux-esx', 'linux-aws', 'linux', 'vim'] packages of Photon OS have been released.
+Updates of ['expat', 'linux-secure', 'tcpdump', 'linux-esx', 'linux-aws', 'linux', 'vim', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)']
-  
-linux-secure - ['[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)']
+linux-secure - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
   
 tcpdump - ['[CVE-2018-16301](https://nvd.nist.gov/vuln/detail/CVE-2018-16301)']
   
 linux-esx - ['[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
   
-linux-aws - ['[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)']
+linux-aws - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
   
-linux - ['[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)']
+linux - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)']
   
-vim - ['[CVE-2022-0629](https://nvd.nist.gov/vuln/detail/CVE-2022-0629)', '[CVE-2022-0685](https://nvd.nist.gov/vuln/detail/CVE-2022-0685)']
+vim - ['[CVE-2022-0685](https://nvd.nist.gov/vuln/detail/CVE-2022-0685)', '[CVE-2022-0629](https://nvd.nist.gov/vuln/detail/CVE-2022-0629)']
+  
+linux-rt - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
 
 ### Moderate
-  
-linux-rt - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
   
 expat - ['[CVE-2022-25313](https://nvd.nist.gov/vuln/detail/CVE-2022-25313)']
   
@@ -47,20 +45,16 @@ linux-secure - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)
   
 linux-aws - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
   
-linux - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2023-1582](https://nvd.nist.gov/vuln/detail/CVE-2023-1582)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
+linux - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2023-1582](https://nvd.nist.gov/vuln/detail/CVE-2023-1582)']
+  
+linux-rt - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.103-1.ph4.x86_64.rpm | size : 28M , sha256 : c53ea806ff327da0f1cde795e276f09f0da1d72f8fbd5843868f347d2becae5d , build time : Thu, 10 Mar 2022 06:36:06 UTC
-  
-linux-rt-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : a35b68793d68d45d02b4e56a07791eaa38d9a685e8b4e97ccd2f61679b4d2764 , build time : Thu, 10 Mar 2022 05:06:19 UTC
-  
-linux-rt-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 74c08931239ac87bcb772e3498f91a2f148131c96b6bac82d663ae2bb9e73041 , build time : Thu, 10 Mar 2022 05:06:19 UTC
   
 expat-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : 6aff2a9e5f08675b915d6e10ecdb9aa7bb38a421436dd0f1ba0599f1f876d2b7 , build time : Thu, 10 Mar 2022 05:04:35 UTC
   
@@ -149,3 +143,9 @@ linux-tools-5.10.103-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 096caf7d8600bb857
 vim-8.2.3428-11.ph4.x86_64.rpm | size : 1.5M , sha256 : 0bae6022e6f83bb92b6cf35f963c679acdd6619a9fbece5847d0d82e08066421 , build time : Thu, 10 Mar 2022 05:05:25 UTC
   
 vim-extra-8.2.3428-11.ph4.x86_64.rpm | size : 6.9M , sha256 : 3dbfc885c715ed6fa89bac6f12e444479c82432e2e0ca1ee5bfab68b5a2a6195 , build time : Thu, 10 Mar 2022 05:05:25 UTC
+  
+linux-rt-5.10.103-1.ph4.x86_64.rpm | size : 28M , sha256 : c53ea806ff327da0f1cde795e276f09f0da1d72f8fbd5843868f347d2becae5d , build time : Thu, 10 Mar 2022 06:36:06 UTC
+  
+linux-rt-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : a35b68793d68d45d02b4e56a07791eaa38d9a685e8b4e97ccd2f61679b4d2764 , build time : Thu, 10 Mar 2022 05:06:19 UTC
+  
+linux-rt-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 74c08931239ac87bcb772e3498f91a2f148131c96b6bac82d663ae2bb9e73041 , build time : Thu, 10 Mar 2022 05:06:19 UTC

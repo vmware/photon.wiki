@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['apache-tomcat', 'linux-rt', 'strongswan', 'linux-secure', 'mariadb', 'go', 'linux-esx', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'mariadb', 'strongswan', 'apache-tomcat', 'linux-esx', 'linux-aws', 'linux', 'go', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,25 +27,25 @@ strongswan - ['[CVE-2021-45079](https://nvd.nist.gov/vuln/detail/CVE-2021-45079)
 
 ### Important
   
-apache-tomcat - ['[CVE-2022-23181](https://nvd.nist.gov/vuln/detail/CVE-2022-23181)']
-  
-linux-rt - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
-  
 linux-secure - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
-mariadb - ['[CVE-2022-24050](https://nvd.nist.gov/vuln/detail/CVE-2022-24050)', '[CVE-2022-24048](https://nvd.nist.gov/vuln/detail/CVE-2022-24048)', '[CVE-2022-24052](https://nvd.nist.gov/vuln/detail/CVE-2022-24052)', '[CVE-2022-24051](https://nvd.nist.gov/vuln/detail/CVE-2022-24051)']
+mariadb - ['[CVE-2022-24051](https://nvd.nist.gov/vuln/detail/CVE-2022-24051)', '[CVE-2022-24052](https://nvd.nist.gov/vuln/detail/CVE-2022-24052)', '[CVE-2022-24050](https://nvd.nist.gov/vuln/detail/CVE-2022-24050)', '[CVE-2022-24048](https://nvd.nist.gov/vuln/detail/CVE-2022-24048)']
   
-go - ['[CVE-2021-44716](https://nvd.nist.gov/vuln/detail/CVE-2021-44716)']
+apache-tomcat - ['[CVE-2022-23181](https://nvd.nist.gov/vuln/detail/CVE-2022-23181)']
   
 linux-esx - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux-aws - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
+  
+go - ['[CVE-2021-44716](https://nvd.nist.gov/vuln/detail/CVE-2021-44716)']
+  
+linux-rt - ['[CVE-2022-0492](https://nvd.nist.gov/vuln/detail/CVE-2022-0492)', '[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
 
 ### Moderate
   
-mariadb - ['[CVE-2021-46658](https://nvd.nist.gov/vuln/detail/CVE-2021-46658)', '[CVE-2021-46666](https://nvd.nist.gov/vuln/detail/CVE-2021-46666)', '[CVE-2021-46659](https://nvd.nist.gov/vuln/detail/CVE-2021-46659)', '[CVE-2021-46657](https://nvd.nist.gov/vuln/detail/CVE-2021-46657)', '[CVE-2021-46662](https://nvd.nist.gov/vuln/detail/CVE-2021-46662)', '[CVE-2021-46667](https://nvd.nist.gov/vuln/detail/CVE-2021-46667)']
+mariadb - ['[CVE-2021-46662](https://nvd.nist.gov/vuln/detail/CVE-2021-46662)', '[CVE-2021-46667](https://nvd.nist.gov/vuln/detail/CVE-2021-46667)', '[CVE-2021-46658](https://nvd.nist.gov/vuln/detail/CVE-2021-46658)', '[CVE-2021-46666](https://nvd.nist.gov/vuln/detail/CVE-2021-46666)', '[CVE-2021-46659](https://nvd.nist.gov/vuln/detail/CVE-2021-46659)', '[CVE-2021-46657](https://nvd.nist.gov/vuln/detail/CVE-2021-46657)']
   
 go - ['[CVE-2021-44717](https://nvd.nist.gov/vuln/detail/CVE-2021-44717)']
 
@@ -53,18 +53,8 @@ go - ['[CVE-2021-44717](https://nvd.nist.gov/vuln/detail/CVE-2021-44717)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-apache-tomcat-8.5.72-2.ph3.noarch.rpm | size : 8.3M , sha256 : 5c6788446054cc57c328bd6d778eb778ecc0a8e864d73421532792b19c9a59d5 , build time : Sun, 13 Feb 2022 15:37:07 UTC
-  
-linux-rt-4.19.225-7.ph3.x86_64.rpm | size : 22M , sha256 : fb0346db28bd6bfee33e23d9438e76fe0ab90aacc7c7bac277f9006895627f56 , build time : Sun, 13 Feb 2022 17:31:07 UTC
-  
-linux-rt-devel-4.19.225-7.ph3.x86_64.rpm | size : 13M , sha256 : ed8c1c1239ae809b26a5739aa84b90440ea1d697f282b600b6a7dae37f3675f8 , build time : Sun, 13 Feb 2022 16:45:44 UTC
-  
-linux-rt-docs-4.19.225-7.ph3.x86_64.rpm | size : 8.2M , sha256 : b53756845a68423aa5472b535bd16825540dfc5837fbbaffdb75a6d44a55f6e8 , build time : Sun, 13 Feb 2022 16:45:44 UTC
-  
-strongswan-5.6.3-6.ph3.x86_64.rpm | size : 1.2M , sha256 : cac69994fd07b995f1f47ac71de1cb602228e50465c7979d2195c0839dc07fd8 , build time : Sun, 13 Feb 2022 15:39:33 UTC
   
 linux-secure-4.19.225-5.ph3.x86_64.rpm | size : 24M , sha256 : 2d69d60f3a3e63f306409814b9ed58ed321ff40c7a41b88de0c9acb38e031cc4 , build time : Sun, 13 Feb 2022 17:30:10 UTC
   
@@ -86,9 +76,9 @@ mariadb-server-10.3.33-1.ph3.x86_64.rpm | size : 38M , sha256 : 636f78712870cf6c
   
 mariadb-server-galera-10.3.33-1.ph3.x86_64.rpm | size : 16K , sha256 : 4dfb34c4185cd9b24deb68028b1717c5d1850267d415263cf23467654fe9ecd5 , build time : Sun, 13 Feb 2022 16:08:11 UTC
   
-go-1.17.2-3.ph3.x86_64.rpm | size : 136M , sha256 : d765628832d543ca4b2c8cc2272a9b8b6021a00bc8e18f89d7f62438ee9c2735 , build time : Sun, 13 Feb 2022 15:54:00 UTC
+strongswan-5.6.3-6.ph3.x86_64.rpm | size : 1.2M , sha256 : cac69994fd07b995f1f47ac71de1cb602228e50465c7979d2195c0839dc07fd8 , build time : Sun, 13 Feb 2022 15:39:33 UTC
   
-go-md2man-2.0.0-10.ph3.x86_64.rpm | size : 764K , sha256 : c4549f3ee3375a390bd3007cbe87aca44dbeb0945aa1a53b0e793db5c391e54e , build time : Sun, 13 Feb 2022 15:56:25 UTC
+apache-tomcat-8.5.72-2.ph3.noarch.rpm | size : 8.3M , sha256 : 5c6788446054cc57c328bd6d778eb778ecc0a8e864d73421532792b19c9a59d5 , build time : Sun, 13 Feb 2022 15:37:07 UTC
   
 linux-esx-4.19.225-5.ph3.x86_64.rpm | size : 11M , sha256 : 877299a75798fdf8a6bae829a07c5e706cd78dc3e0efb6867982193cc379f66c , build time : Sun, 13 Feb 2022 17:28:50 UTC
   
@@ -169,3 +159,13 @@ linux-secure-hmacgen-4.19.225-5.ph3.x86_64.rpm | size : 32K , sha256 : 36bfb6b71
 linux-secure-lkcm-4.19.225-5.ph3.x86_64.rpm | size : 36K , sha256 : 4cf0d2009f37f9e839abf116b1abd870f8a5ef423427d4f0a4220dd0977b39bd , build time : Sun, 13 Feb 2022 16:05:15 UTC
   
 linux-tools-4.19.225-6.ph3.x86_64.rpm | size : 11M , sha256 : 855b8cd3657d53007f6198b263663aba43d7dc9d3d5b36feb5ebd1c7662c47b4 , build time : Sun, 13 Feb 2022 16:50:23 UTC
+  
+go-1.17.2-3.ph3.x86_64.rpm | size : 136M , sha256 : d765628832d543ca4b2c8cc2272a9b8b6021a00bc8e18f89d7f62438ee9c2735 , build time : Sun, 13 Feb 2022 15:54:00 UTC
+  
+go-md2man-2.0.0-10.ph3.x86_64.rpm | size : 764K , sha256 : c4549f3ee3375a390bd3007cbe87aca44dbeb0945aa1a53b0e793db5c391e54e , build time : Sun, 13 Feb 2022 15:56:25 UTC
+  
+linux-rt-4.19.225-7.ph3.x86_64.rpm | size : 22M , sha256 : fb0346db28bd6bfee33e23d9438e76fe0ab90aacc7c7bac277f9006895627f56 , build time : Sun, 13 Feb 2022 17:31:07 UTC
+  
+linux-rt-devel-4.19.225-7.ph3.x86_64.rpm | size : 13M , sha256 : ed8c1c1239ae809b26a5739aa84b90440ea1d697f282b600b6a7dae37f3675f8 , build time : Sun, 13 Feb 2022 16:45:44 UTC
+  
+linux-rt-docs-4.19.225-7.ph3.x86_64.rpm | size : 8.2M , sha256 : b53756845a68423aa5472b535bd16825540dfc5837fbbaffdb75a6d44a55f6e8 , build time : Sun, 13 Feb 2022 16:45:44 UTC
