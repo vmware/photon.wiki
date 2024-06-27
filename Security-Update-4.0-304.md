@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux', 'systemd', 'linux-rt', 'curl'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'linux-secure', 'systemd', 'linux-rt', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
-  
 linux-aws - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
   
-linux - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+linux - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)']
+  
+linux-secure - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
   
 linux-rt - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)']
   
@@ -35,11 +35,11 @@ curl - ['[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
-  
 linux-aws - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
 linux - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)', '[CVE-2023-28327](https://nvd.nist.gov/vuln/detail/CVE-2023-28327)']
+  
+linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
 systemd - ['[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)']
   
@@ -51,14 +51,8 @@ curl - ['[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux', 'systemd', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-secure', 'systemd', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.159-1.ph4.x86_64.rpm | size : 26M , sha256 : e26cfe38c57c59579e60d5ae45e02776877189db2faee59bc6e9d415b01a671f , build time : Wed, 21 Dec 2022 15:59:13 UTC
-  
-linux-secure-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 71f5231216f358b66069dbd900ea88e3af67f2b076f2ea5e82447384ca7e80ed , build time : Wed, 21 Dec 2022 13:54:23 UTC
-  
-linux-secure-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d38b75dae514ada4f9339a77d098b015638eef28fd8d36788d4d2c1ef2b81543 , build time : Wed, 21 Dec 2022 13:54:23 UTC
   
 linux-aws-5.10.159-1.ph4.x86_64.rpm | size : 24M , sha256 : b3e4d98b37c43d81f5d806b52068405377a3e104624968eb313af798dc356622 , build time : Wed, 21 Dec 2022 14:12:34 UTC
   
@@ -121,6 +115,12 @@ linux-secure-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 71f5231216f
 linux-secure-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d38b75dae514ada4f9339a77d098b015638eef28fd8d36788d4d2c1ef2b81543 , build time : Wed, 21 Dec 2022 13:54:23 UTC
   
 linux-tools-5.10.159-1.ph4.x86_64.rpm | size : 1.7M , sha256 : a5c4dcb2ecae8a4c5d8c4f176df35c933d3571ac9de78b34450f57a8835bbf34 , build time : Wed, 21 Dec 2022 14:12:45 UTC
+  
+linux-secure-5.10.159-1.ph4.x86_64.rpm | size : 26M , sha256 : e26cfe38c57c59579e60d5ae45e02776877189db2faee59bc6e9d415b01a671f , build time : Wed, 21 Dec 2022 15:59:13 UTC
+  
+linux-secure-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 71f5231216f358b66069dbd900ea88e3af67f2b076f2ea5e82447384ca7e80ed , build time : Wed, 21 Dec 2022 13:54:23 UTC
+  
+linux-secure-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d38b75dae514ada4f9339a77d098b015638eef28fd8d36788d4d2c1ef2b81543 , build time : Wed, 21 Dec 2022 13:54:23 UTC
   
 systemd-247.11-6.ph4.x86_64.rpm | size : 7.3M , sha256 : 29f655a78deadfa8c11305fa5fe4b85ea969a952e9d9b0f30e766d1bef86e0f6 , build time : Wed, 21 Dec 2022 07:48:44 UTC
   
