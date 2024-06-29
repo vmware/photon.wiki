@@ -37,7 +37,7 @@ linux - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
 
 ### Moderate
   
-binutils - ['[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2020-16590](https://nvd.nist.gov/vuln/detail/CVE-2020-16590)', '[CVE-2020-16591](https://nvd.nist.gov/vuln/detail/CVE-2020-16591)', '[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)']
+binutils - ['[CVE-2020-16591](https://nvd.nist.gov/vuln/detail/CVE-2020-16591)', '[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2020-16590](https://nvd.nist.gov/vuln/detail/CVE-2020-16590)']
   
 rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
 

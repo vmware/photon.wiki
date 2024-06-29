@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['powershell', 'gnutls', 'linux-rt', 'ntpsec', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['gnutls', 'linux-rt', 'powershell', 'ntpsec', 'linux-secure', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,7 +31,7 @@ ntpsec - ['[CVE-2023-4012](https://nvd.nist.gov/vuln/detail/CVE-2023-4012)']
 
 ### Moderate
   
-gnutls - ['[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)', '[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)']
+gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
   
 linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
@@ -45,8 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 gnutls-3.7.10-2.ph5.x86_64.rpm | size : 1.5M , sha256 : 9cf44e2c273f590ff96bb7a0a42c3d58bebdb074606013357fbdd7851469ef95 , build time : Thu, 25 Jan 2024 02:42:43 UTC
   
@@ -89,6 +87,8 @@ linux-rt-drivers-intel-ice-docs-1.11.14-1.0601070003.ph5.x86_64.rpm | size : 12K
 linux-rt-drivers-intel-ice-docs-1.12.7-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : c1bf1c3fd13dc7ca8beebd47000f5f48e15632a491fff14b870faf47223e9a19 , build time : Thu, 25 Jan 2024 04:02:24 UTC
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : d417e4571cf91f01922d8d3985ae0eede0ad5770a3a894b5661309193da043f5 , build time : Thu, 25 Jan 2024 04:03:21 UTC
+  
+powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
   
