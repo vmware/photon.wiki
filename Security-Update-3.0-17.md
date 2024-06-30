@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['zookeeper', 'libtiff', 'curl', 'wpa_supplicant', 'openssh', 'consul'] packages of Photon OS have been released.
+Updates of ['zookeeper', 'libtiff', 'curl', 'openssh', 'wpa_supplicant', 'consul'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -61,10 +61,6 @@ curl-devel-7.61.1-4.ph3.x86_64.rpm | size : 688K , sha256 : 30d526500e9fbe703080
   
 curl-libs-7.61.1-4.ph3.x86_64.rpm | size : 252K , sha256 : 5ba704a45fb6360fdecee67e31b0156acc320d3d319a01e73ba72b84223c85ab , build time : Wed, 05 Jun 2019 03:46:43 UTC
   
-wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
-  
-wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
-  
 openssh-7.8p1-4.ph3.x86_64.rpm | size : 12K , sha256 : c1ac2dbef4604d856fae084fbaa2d623d1dfbcffc1318b4fd41e7568da984358 , build time : Wed, 05 Jun 2019 03:48:02 UTC
   
 openssh-clients-7.8p1-4.ph3.x86_64.rpm | size : 1.4M , sha256 : 34e33021edd559373e2e2ffde628ce318b55d68599d8d10093d3176901908d32 , build time : Wed, 05 Jun 2019 03:48:02 UTC
@@ -72,5 +68,9 @@ openssh-clients-7.8p1-4.ph3.x86_64.rpm | size : 1.4M , sha256 : 34e33021edd55937
 openssh-debuginfo-7.8p1-4.ph3.x86_64.rpm | size : 4.4M , sha256 : f8a326593b36a960e04a55019a9481911789987a0bde620c5a8b30311ac24145 , build time : Wed, 05 Jun 2019 03:48:02 UTC
   
 openssh-server-7.8p1-4.ph3.x86_64.rpm | size : 432K , sha256 : 99abcfc54e5ba30407a96220c5025c95fa7928f5c87a1f873cd45a66a115d0bd , build time : Wed, 05 Jun 2019 03:48:02 UTC
+  
+wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
+  
+wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
   
 consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
