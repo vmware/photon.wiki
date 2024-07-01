@@ -25,7 +25,7 @@ Updates of ['open-vm-tools', 'net-snmp'] packages of Photon OS have been release
   
 open-vm-tools - ['[CVE-2023-20867](https://nvd.nist.gov/vuln/detail/CVE-2023-20867)']
   
-net-snmp - ['[CVE-2022-44792](https://nvd.nist.gov/vuln/detail/CVE-2022-44792)', '[CVE-2022-44793](https://nvd.nist.gov/vuln/detail/CVE-2022-44793)']
+net-snmp - ['[CVE-2022-44793](https://nvd.nist.gov/vuln/detail/CVE-2022-44793)', '[CVE-2022-44792](https://nvd.nist.gov/vuln/detail/CVE-2022-44792)']
 
 ## Solution
   
