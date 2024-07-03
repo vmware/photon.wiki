@@ -27,15 +27,15 @@ sqlite - ['[CVE-2019-19646](https://nvd.nist.gov/vuln/detail/CVE-2019-19646)', '
 
 ### Important
   
-sqlite - ['[CVE-2019-19925](https://nvd.nist.gov/vuln/detail/CVE-2019-19925)', '[CVE-2019-20218](https://nvd.nist.gov/vuln/detail/CVE-2019-20218)', '[CVE-2019-19880](https://nvd.nist.gov/vuln/detail/CVE-2019-19880)', '[CVE-2019-19603](https://nvd.nist.gov/vuln/detail/CVE-2019-19603)']
+sqlite - ['[CVE-2019-20218](https://nvd.nist.gov/vuln/detail/CVE-2019-20218)', '[CVE-2019-19925](https://nvd.nist.gov/vuln/detail/CVE-2019-19925)', '[CVE-2019-19603](https://nvd.nist.gov/vuln/detail/CVE-2019-19603)', '[CVE-2019-19880](https://nvd.nist.gov/vuln/detail/CVE-2019-19880)']
   
-bindutils - ['[CVE-2018-5744](https://nvd.nist.gov/vuln/detail/CVE-2018-5744)', '[CVE-2019-6467](https://nvd.nist.gov/vuln/detail/CVE-2019-6467)', '[CVE-2018-5743](https://nvd.nist.gov/vuln/detail/CVE-2018-5743)']
+bindutils - ['[CVE-2018-5744](https://nvd.nist.gov/vuln/detail/CVE-2018-5744)', '[CVE-2018-5743](https://nvd.nist.gov/vuln/detail/CVE-2018-5743)', '[CVE-2019-6467](https://nvd.nist.gov/vuln/detail/CVE-2019-6467)']
 
 ### Moderate
   
 sqlite - ['[CVE-2019-19645](https://nvd.nist.gov/vuln/detail/CVE-2019-19645)']
   
-bindutils - ['[CVE-2018-5745](https://nvd.nist.gov/vuln/detail/CVE-2018-5745)', '[CVE-2019-6465](https://nvd.nist.gov/vuln/detail/CVE-2019-6465)', '[CVE-2019-6471](https://nvd.nist.gov/vuln/detail/CVE-2019-6471)']
+bindutils - ['[CVE-2018-5745](https://nvd.nist.gov/vuln/detail/CVE-2018-5745)', '[CVE-2019-6471](https://nvd.nist.gov/vuln/detail/CVE-2019-6471)', '[CVE-2019-6465](https://nvd.nist.gov/vuln/detail/CVE-2019-6465)']
 
 ## Solution
   
