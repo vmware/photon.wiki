@@ -25,7 +25,7 @@ Updates of ['linux', 'redis', 'libxml2', 'mozjs', 'libvirt'] packages of Photon 
   
 linux - ['[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)']
   
-mozjs - ['[CVE-2021-23954](https://nvd.nist.gov/vuln/detail/CVE-2021-23954)', '[CVE-2021-23960](https://nvd.nist.gov/vuln/detail/CVE-2021-23960)', '[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)']
+mozjs - ['[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)', '[CVE-2021-23954](https://nvd.nist.gov/vuln/detail/CVE-2021-23954)', '[CVE-2021-23960](https://nvd.nist.gov/vuln/detail/CVE-2021-23960)']
 
 ### Moderate
   
