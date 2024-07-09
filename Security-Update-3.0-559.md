@@ -18,36 +18,36 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'kubernetes', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'kubernetes', 'linux', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
-  
 linux-aws - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
+  
+linux-secure - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
 kubernetes - ['[CVE-2022-3294](https://nvd.nist.gov/vuln/detail/CVE-2022-3294)']
   
-linux - ['[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)', '[CVE-2023-1118](https://nvd.nist.gov/vuln/detail/CVE-2023-1118)']
+linux - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)', '[CVE-2023-1118](https://nvd.nist.gov/vuln/detail/CVE-2023-1118)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)']
   
-linux-secure - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
+linux-esx - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
   
 linux-rt - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-aws - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)']
   
-linux-aws - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-secure - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)']
   
 kubernetes - ['[CVE-2022-3162](https://nvd.nist.gov/vuln/detail/CVE-2022-3162)']
   
-linux - ['[CVE-2023-1079](https://nvd.nist.gov/vuln/detail/CVE-2023-1079)', '[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)', '[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)', '[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)', '[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux - ['[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)', '[CVE-2023-1079](https://nvd.nist.gov/vuln/detail/CVE-2023-1079)', '[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)', '[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)']
   
-linux-secure - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-esx - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)']
   
-linux-rt - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
+linux-rt - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)']
 
 ### Low
   
@@ -57,16 +57,8 @@ linux - ['[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-4.19.277-1.ph3.x86_64.rpm | size : 11M , sha256 : 5adb033936a384603e543baf46a726e7e2bc573eee93fe9cd5e893ad46b2cf9f , build time : Wed, 29 Mar 2023 17:53:23 UTC
-  
-linux-esx-devel-4.19.277-1.ph3.x86_64.rpm | size : 13M , sha256 : 8eb3b9cf8cb4157ed813befa28f1a91c592fd4580d57804ec1a0ebdf75f7b766 , build time : Wed, 29 Mar 2023 16:59:08 UTC
-  
-linux-esx-docs-4.19.277-1.ph3.x86_64.rpm | size : 8.3M , sha256 : ac0f6faf2624da64544c9b48f33f7bc78c5b59e9977ad8aa58aac39e55e1244a , build time : Wed, 29 Mar 2023 16:59:08 UTC
-  
-linux-esx-hmacgen-4.19.277-1.ph3.x86_64.rpm | size : 48K , sha256 : ad710bdf8819aba58252b4efd062c1f1651c308c35969b5d6d8b4fa6c379ddf0 , build time : Wed, 29 Mar 2023 16:59:08 UTC
   
 linux-aws-4.19.277-1.ph3.x86_64.rpm | size : 17M , sha256 : 78aa6b014c1977d03573e8be4d538b402d9e2927fdcd03481b2bf9fb7a5bafe1 , build time : Wed, 29 Mar 2023 17:02:02 UTC
   
@@ -81,6 +73,16 @@ linux-aws-hmacgen-4.19.277-1.ph3.x86_64.rpm | size : 28K , sha256 : 66349a5e959e
 linux-aws-oprofile-4.19.277-1.ph3.x86_64.rpm | size : 44K , sha256 : 2db1a9bd54cdd5c90b9c022397f3aea96eba5aaad8680c8f746f47a7af565082 , build time : Wed, 29 Mar 2023 17:02:02 UTC
   
 linux-aws-sound-4.19.277-1.ph3.x86_64.rpm | size : 260K , sha256 : 6dfa0f1cfbc5c1f0319d33861dc4e9719a49f76588e9cca85acdd50771728864 , build time : Wed, 29 Mar 2023 17:02:02 UTC
+  
+linux-secure-4.19.277-1.ph3.x86_64.rpm | size : 24M , sha256 : 28fafcdc73cddb7b84333bbb5331d984f6bf10ef23eeec31d59583d2ee573b15 , build time : Wed, 29 Mar 2023 17:54:37 UTC
+  
+linux-secure-devel-4.19.277-1.ph3.x86_64.rpm | size : 13M , sha256 : 2b2b0134bf7e45ac1ccc0393f147000c714686b98d335e4a8b78dc311004824a , build time : Wed, 29 Mar 2023 17:02:01 UTC
+  
+linux-secure-docs-4.19.277-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e8ae4fd1a692c0b6f52f0a3eb7758bc67b904db35f074cd0ada1c2fd921c98b5 , build time : Wed, 29 Mar 2023 17:02:01 UTC
+  
+linux-secure-hmacgen-4.19.277-1.ph3.x86_64.rpm | size : 36K , sha256 : 3ae5b8774ce961263106f677a8931883f582686df384a51109e9b8988ebfc695 , build time : Wed, 29 Mar 2023 17:02:01 UTC
+  
+linux-secure-lkcm-4.19.277-1.ph3.x86_64.rpm | size : 40K , sha256 : 26f69b103b9d08180ac795463c08643c8c3f7770f6c8f20d3005199b8022f1a7 , build time : Wed, 29 Mar 2023 17:02:01 UTC
   
 kubernetes-1.23.2-9.ph3.x86_64.rpm | size : 149M , sha256 : fc131d200631a97d30da14434380aa1a8fe672aced50918fa6ec1c4d8ac4ddb0 , build time : Wed, 29 Mar 2023 16:47:02 UTC
   
@@ -170,15 +172,13 @@ linux-secure-lkcm-4.19.277-1.ph3.x86_64.rpm | size : 40K , sha256 : 26f69b103b9d
   
 linux-tools-4.19.277-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 2468d57b6c27877f84656c67dfb3e54af2112107e58900be56d2ed2814dd960a , build time : Wed, 29 Mar 2023 17:05:10 UTC
   
-linux-secure-4.19.277-1.ph3.x86_64.rpm | size : 24M , sha256 : 28fafcdc73cddb7b84333bbb5331d984f6bf10ef23eeec31d59583d2ee573b15 , build time : Wed, 29 Mar 2023 17:54:37 UTC
+linux-esx-4.19.277-1.ph3.x86_64.rpm | size : 11M , sha256 : 5adb033936a384603e543baf46a726e7e2bc573eee93fe9cd5e893ad46b2cf9f , build time : Wed, 29 Mar 2023 17:53:23 UTC
   
-linux-secure-devel-4.19.277-1.ph3.x86_64.rpm | size : 13M , sha256 : 2b2b0134bf7e45ac1ccc0393f147000c714686b98d335e4a8b78dc311004824a , build time : Wed, 29 Mar 2023 17:02:01 UTC
+linux-esx-devel-4.19.277-1.ph3.x86_64.rpm | size : 13M , sha256 : 8eb3b9cf8cb4157ed813befa28f1a91c592fd4580d57804ec1a0ebdf75f7b766 , build time : Wed, 29 Mar 2023 16:59:08 UTC
   
-linux-secure-docs-4.19.277-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e8ae4fd1a692c0b6f52f0a3eb7758bc67b904db35f074cd0ada1c2fd921c98b5 , build time : Wed, 29 Mar 2023 17:02:01 UTC
+linux-esx-docs-4.19.277-1.ph3.x86_64.rpm | size : 8.3M , sha256 : ac0f6faf2624da64544c9b48f33f7bc78c5b59e9977ad8aa58aac39e55e1244a , build time : Wed, 29 Mar 2023 16:59:08 UTC
   
-linux-secure-hmacgen-4.19.277-1.ph3.x86_64.rpm | size : 36K , sha256 : 3ae5b8774ce961263106f677a8931883f582686df384a51109e9b8988ebfc695 , build time : Wed, 29 Mar 2023 17:02:01 UTC
-  
-linux-secure-lkcm-4.19.277-1.ph3.x86_64.rpm | size : 40K , sha256 : 26f69b103b9d08180ac795463c08643c8c3f7770f6c8f20d3005199b8022f1a7 , build time : Wed, 29 Mar 2023 17:02:01 UTC
+linux-esx-hmacgen-4.19.277-1.ph3.x86_64.rpm | size : 48K , sha256 : ad710bdf8819aba58252b4efd062c1f1651c308c35969b5d6d8b4fa6c379ddf0 , build time : Wed, 29 Mar 2023 16:59:08 UTC
   
 linux-rt-4.19.277-1.ph3.x86_64.rpm | size : 22M , sha256 : a29c7f267611381ef16a77ca15b6019ae11f38943625f139479b9340e76be94e , build time : Wed, 29 Mar 2023 17:55:53 UTC
   
