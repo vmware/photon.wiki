@@ -18,36 +18,36 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'linux', 'libssh2', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'libssh2', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-aws - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
   
-linux-secure - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
-  
 linux - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
   
 libssh2 - ['[CVE-2020-22218](https://nvd.nist.gov/vuln/detail/CVE-2020-22218)']
   
 linux-rt - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+  
+linux-secure - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
   
-linux-secure - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
-  
 linux - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
   
 linux-rt - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
+  
+linux-secure - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.190-1.ph4.x86_64.rpm | size : 25M , sha256 : 9fde4987b9abe3d623300259fb1e3e085e1a9360365225596f21c5a26f41a6be , build time : Tue, 05 Sep 2023 15:31:02 UTC
@@ -61,12 +61,6 @@ linux-aws-drivers-gpu-5.10.190-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 53a93c0
 linux-aws-oprofile-5.10.190-1.ph4.x86_64.rpm | size : 48K , sha256 : 2fddce893b902d27db7cc1eed0b11c9e68a436f2aa99b7c60c919bf79bf899d9 , build time : Tue, 05 Sep 2023 15:31:02 UTC
   
 linux-aws-sound-5.10.190-1.ph4.x86_64.rpm | size : 272K , sha256 : 365ea591ca90d82f71792dc272b7c57ca08ef3f2c368c007c10bf2514b6fc1d8 , build time : Tue, 05 Sep 2023 15:31:02 UTC
-  
-linux-secure-5.10.190-1.ph4.x86_64.rpm | size : 26M , sha256 : 061cc3c7580478e891052f4bcac75c19da03962502346fa866da55784cfe07a5 , build time : Tue, 05 Sep 2023 17:12:35 UTC
-  
-linux-secure-devel-5.10.190-1.ph4.x86_64.rpm | size : 12M , sha256 : b507ba83e29519093779a4ab9cf4572940abe60e6fd6be10754876d56ff7de45 , build time : Tue, 05 Sep 2023 15:24:09 UTC
-  
-linux-secure-docs-5.10.190-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 81dc23454db54fabcd97e35fb6ab0ee07bfec945a55a7ec40db9391f5c5fdf2b , build time : Tue, 05 Sep 2023 15:24:09 UTC
   
 linux-5.10.190-1.ph4.x86_64.rpm | size : 32M , sha256 : 70b6467fc697d880b779c82afa135ad8a45aa6e25afd93284abe3e6d46cbf146 , build time : Tue, 05 Sep 2023 17:13:54 UTC
   
@@ -127,3 +121,9 @@ linux-rt-5.10.190-1.ph4.x86_64.rpm | size : 31M , sha256 : 3c2137b5b27a7c2b915c1
 linux-rt-devel-5.10.190-1.ph4.x86_64.rpm | size : 12M , sha256 : 2b1058d5b42cfa60f5d55ef35e4c12f46287b675650761ad4d932c9abc576fd9 , build time : Tue, 05 Sep 2023 15:31:37 UTC
   
 linux-rt-docs-5.10.190-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a5e407d6f4928f485c24b5db15eeeb54f4b5d43f768f7a0be2206034328f466 , build time : Tue, 05 Sep 2023 15:31:37 UTC
+  
+linux-secure-5.10.190-1.ph4.x86_64.rpm | size : 26M , sha256 : 061cc3c7580478e891052f4bcac75c19da03962502346fa866da55784cfe07a5 , build time : Tue, 05 Sep 2023 17:12:35 UTC
+  
+linux-secure-devel-5.10.190-1.ph4.x86_64.rpm | size : 12M , sha256 : b507ba83e29519093779a4ab9cf4572940abe60e6fd6be10754876d56ff7de45 , build time : Tue, 05 Sep 2023 15:24:09 UTC
+  
+linux-secure-docs-5.10.190-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 81dc23454db54fabcd97e35fb6ab0ee07bfec945a55a7ec40db9391f5c5fdf2b , build time : Tue, 05 Sep 2023 15:24:09 UTC
