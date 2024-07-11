@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['protobuf-c', 'etcd', 'runc', 'mysql', 'nss', 'openvswitch'] packages of Photon OS have been released.
+Updates of ['nss', 'protobuf-c', 'etcd', 'runc', 'mysql', 'openvswitch'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
 nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
+  
+etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
@@ -45,6 +45,12 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+nss-3.72-3.ph4.x86_64.rpm | size : 620K , sha256 : 1981c0804e9de3bf5facca5736e20ae3c01ca5cb678f2215ce0c434bc78b6c25 , build time : Thu, 11 May 2023 18:02:45 UTC
+  
+nss-devel-3.72-3.ph4.x86_64.rpm | size : 424K , sha256 : 5775d941c48b70538eb8a8c04425e22b1d9e71f83da485a94c95cba6a2a25fcf , build time : Thu, 11 May 2023 18:02:45 UTC
+  
+nss-libs-3.72-3.ph4.x86_64.rpm | size : 948K , sha256 : d1ce99b598523edd1cf544a1a44cf2bbbc97b9a726db16bdd5a06915ddbff144 , build time : Thu, 11 May 2023 18:02:45 UTC
+  
 protobuf-c-1.3.3-5.ph4.x86_64.rpm | size : 104K , sha256 : ee7f96157dfc5cbc3aca56c6dec8fb9f634d2320e45c5b332ca8459a52e58f8b , build time : Thu, 11 May 2023 18:08:35 UTC
   
 protobuf-c-devel-1.3.3-5.ph4.x86_64.rpm | size : 20K , sha256 : ab8d61c45603a75741d7417ead169c3e0eee0f539cbf754d3db1f2fa8ee8b817 , build time : Thu, 11 May 2023 18:08:35 UTC
@@ -62,12 +68,6 @@ mysql-8.0.33-1.ph4.x86_64.rpm | size : 51M , sha256 : 26af7767a0f46b14f8aca14207
 mysql-devel-8.0.33-1.ph4.x86_64.rpm | size : 2.0M , sha256 : c5feb595916ed45fadfd73c5ccdf00b45905e2f1fa22f802fbd3d6601972ab0c , build time : Thu, 11 May 2023 18:08:47 UTC
   
 mysql-icu-data-files-8.0.33-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 8e36aed675af10735a7647d9731e690258c250536ae2300154d0735786a8a87f , build time : Thu, 11 May 2023 18:08:47 UTC
-  
-nss-3.72-3.ph4.x86_64.rpm | size : 620K , sha256 : 1981c0804e9de3bf5facca5736e20ae3c01ca5cb678f2215ce0c434bc78b6c25 , build time : Thu, 11 May 2023 18:02:45 UTC
-  
-nss-devel-3.72-3.ph4.x86_64.rpm | size : 424K , sha256 : 5775d941c48b70538eb8a8c04425e22b1d9e71f83da485a94c95cba6a2a25fcf , build time : Thu, 11 May 2023 18:02:45 UTC
-  
-nss-libs-3.72-3.ph4.x86_64.rpm | size : 948K , sha256 : d1ce99b598523edd1cf544a1a44cf2bbbc97b9a726db16bdd5a06915ddbff144 , build time : Thu, 11 May 2023 18:02:45 UTC
   
 openvswitch-2.14.0-13.ph4.x86_64.rpm | size : 1.7M , sha256 : fc0b3462a56335b09d28dbe2a903fa8c7ba5ab135008cd583425c4ffd69020d9 , build time : Thu, 11 May 2023 18:08:41 UTC
   

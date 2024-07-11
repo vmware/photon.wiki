@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux', 'linux-rt', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'linux', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-secure - ['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']
   
 linux-aws - ['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']
   
@@ -30,15 +32,19 @@ linux - ['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']
 linux-rt - ['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']
   
 linux-esx - ['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']
-  
-linux-secure - ['[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-5.10.152-6.ph4.x86_64.rpm | size : 26M , sha256 : ce08ba64da38f5f5a6947d99a409350b41a0db42862e4aa92947f3e0c783ff1b , build time : Thu, 01 Dec 2022 10:38:46 UTC
+  
+linux-secure-devel-5.10.152-6.ph4.x86_64.rpm | size : 12M , sha256 : ccfbd148e3dcc99098ef1c38e394bf0b2a91ac91b2da0c8ff2aa0b12ca8dd91e , build time : Thu, 01 Dec 2022 09:08:30 UTC
+  
+linux-secure-docs-5.10.152-6.ph4.x86_64.rpm | size : 7.8M , sha256 : 598d029ea7f4520630ac2dd1781338ba57a0944a7c735fc381df7bbc6193cd75 , build time : Thu, 01 Dec 2022 09:08:30 UTC
   
 linux-aws-5.10.152-6.ph4.x86_64.rpm | size : 24M , sha256 : 0c7c4e31ee686e280c0dd5ffa7b2128418c4d89fd0ef7e3322f290e4b27a3428 , build time : Thu, 01 Dec 2022 09:09:38 UTC
   
@@ -111,9 +117,3 @@ linux-esx-5.10.152-7.ph4.x86_64.rpm | size : 14M , sha256 : adc2137e463b11234d69
 linux-esx-devel-5.10.152-7.ph4.x86_64.rpm | size : 11M , sha256 : 9a8152162a7c4aab6f5c59b0b2a545d5388936eea7599c7f1f3e38623b33e04d , build time : Thu, 01 Dec 2022 09:08:32 UTC
   
 linux-esx-docs-5.10.152-7.ph4.x86_64.rpm | size : 7.8M , sha256 : 6473c51a8245d75bb073a29349cfc43d971f72a90995f8ec2b9c5ba2ef4e08aa , build time : Thu, 01 Dec 2022 09:08:32 UTC
-  
-linux-secure-5.10.152-6.ph4.x86_64.rpm | size : 26M , sha256 : ce08ba64da38f5f5a6947d99a409350b41a0db42862e4aa92947f3e0c783ff1b , build time : Thu, 01 Dec 2022 10:38:46 UTC
-  
-linux-secure-devel-5.10.152-6.ph4.x86_64.rpm | size : 12M , sha256 : ccfbd148e3dcc99098ef1c38e394bf0b2a91ac91b2da0c8ff2aa0b12ca8dd91e , build time : Thu, 01 Dec 2022 09:08:30 UTC
-  
-linux-secure-docs-5.10.152-6.ph4.x86_64.rpm | size : 7.8M , sha256 : 598d029ea7f4520630ac2dd1781338ba57a0944a7c735fc381df7bbc6193cd75 , build time : Thu, 01 Dec 2022 09:08:30 UTC

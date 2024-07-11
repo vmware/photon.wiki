@@ -23,13 +23,13 @@ Updates of ['vim', 'cyrus-sasl'] packages of Photon OS have been released.
 
 ### Important
   
-vim - ['[CVE-2022-0393](https://nvd.nist.gov/vuln/detail/CVE-2022-0393)', '[CVE-2022-0417](https://nvd.nist.gov/vuln/detail/CVE-2022-0417)', '[CVE-2021-4173](https://nvd.nist.gov/vuln/detail/CVE-2021-4173)', '[CVE-2022-0368](https://nvd.nist.gov/vuln/detail/CVE-2022-0368)']
+vim - ['[CVE-2022-0368](https://nvd.nist.gov/vuln/detail/CVE-2022-0368)', '[CVE-2022-0417](https://nvd.nist.gov/vuln/detail/CVE-2022-0417)', '[CVE-2022-0393](https://nvd.nist.gov/vuln/detail/CVE-2022-0393)', '[CVE-2021-4173](https://nvd.nist.gov/vuln/detail/CVE-2021-4173)']
   
 cyrus-sasl - ['[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)']
 
 ### Moderate
   
-vim - ['[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)', '[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)', '[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', '[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)']
+vim - ['[CVE-2022-0696](https://nvd.nist.gov/vuln/detail/CVE-2022-0696)', '[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)', '[CVE-2022-0156](https://nvd.nist.gov/vuln/detail/CVE-2022-0156)', '[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)']
 
 ### Low
   
