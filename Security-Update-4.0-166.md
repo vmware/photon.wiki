@@ -18,12 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['squashfs-tools', 'httpd', 'bluez', 'consul'] packages of Photon OS have been released.
+Updates of ['squashfs-tools', 'httpd', 'consul', 'bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2022-23943](https://nvd.nist.gov/vuln/detail/CVE-2022-23943)', '[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)', '[CVE-2022-22720](https://nvd.nist.gov/vuln/detail/CVE-2022-22720)']
+httpd - ['[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)', '[CVE-2022-22720](https://nvd.nist.gov/vuln/detail/CVE-2022-22720)', '[CVE-2022-23943](https://nvd.nist.gov/vuln/detail/CVE-2022-23943)']
 
 ### Important
   
@@ -53,8 +53,8 @@ httpd-docs-2.4.53-1.ph4.x86_64.rpm | size : 3.8M , sha256 : a50c16a0f1045d4b2655
   
 httpd-tools-2.4.53-1.ph4.x86_64.rpm | size : 20K , sha256 : 8e643fc20c3e9ff35e16de142a99d3e1fcfeff19bfc9db140d98ada1175017db , build time : Fri, 25 Mar 2022 03:07:01 UTC
   
+consul-1.9.15-1.ph4.x86_64.rpm | size : 15M , sha256 : 0de6a461ebfd5d024c9c3c9f187711ea8814e9b462f1dd3022ff0c5f6fa8cc30 , build time : Fri, 25 Mar 2022 02:59:19 UTC
+  
 bluez-5.58-4.ph4.x86_64.rpm | size : 1.4M , sha256 : 6e2204d9fb54f97340468f04b7bddb3afeafcad71876632f9a5daf0c7ea5695f , build time : Fri, 25 Mar 2022 03:00:44 UTC
   
 bluez-devel-5.58-4.ph4.x86_64.rpm | size : 52K , sha256 : c3378d535c91f88b6c5bbf6aa6bc76808fa8eb0d87158362573fc38db082376c , build time : Fri, 25 Mar 2022 03:00:44 UTC
-  
-consul-1.9.15-1.ph4.x86_64.rpm | size : 15M , sha256 : 0de6a461ebfd5d024c9c3c9f187711ea8814e9b462f1dd3022ff0c5f6fa8cc30 , build time : Fri, 25 Mar 2022 02:59:19 UTC
