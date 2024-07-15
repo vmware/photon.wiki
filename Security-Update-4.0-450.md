@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['postgresql14', 'openssl', 'postgresql13', 'vim'] packages of Photon OS have been released.
+Updates of ['postgresql14', 'openssl', 'vim', 'postgresql13'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -55,12 +55,12 @@ openssl-docs-3.0.9-4.ph4.x86_64.rpm | size : 2.0M , sha256 : ab05f28b7935d9b00e3
   
 openssl-perl-3.0.9-4.ph4.x86_64.rpm | size : 20K , sha256 : fa89adc66bc7be996c1654b0f83b3f0507629995b324ddcb49ae02b65464d63f , build time : Mon, 14 Aug 2023 02:56:00 UTC
   
+vim-9.0.1664-1.ph4.x86_64.rpm | size : 1.6M , sha256 : c6ea998373af8ae0955ee36f294596205034689c710cd8693a12508398881cdd , build time : Mon, 14 Aug 2023 03:00:05 UTC
+  
+vim-extra-9.0.1664-1.ph4.x86_64.rpm | size : 7.4M , sha256 : 6763e36f084ee836d1de0655065f944276e91c227445ceb1df9f35968d226530 , build time : Mon, 14 Aug 2023 03:00:05 UTC
+  
 postgresql13-13.12-1.ph4.x86_64.rpm | size : 5.1M , sha256 : 2783c2024495e13eca15fad80d87ec5081a424c1b7d43bc375f5111a98e865ca , build time : Mon, 14 Aug 2023 03:00:13 UTC
   
 postgresql13-devel-13.12-1.ph4.x86_64.rpm | size : 1.2M , sha256 : a5481c1e9c6f4ecfc193d995c00177c5c5a0da6b3268cce82d5c15760ddaea05 , build time : Mon, 14 Aug 2023 03:00:13 UTC
   
 postgresql13-libs-13.12-1.ph4.x86_64.rpm | size : 852K , sha256 : 0d9efb6eec3956d4923f3f43c8a1fb04682af1d74b8989a0b9d9dc3d7480b279 , build time : Mon, 14 Aug 2023 03:00:13 UTC
-  
-vim-9.0.1664-1.ph4.x86_64.rpm | size : 1.6M , sha256 : c6ea998373af8ae0955ee36f294596205034689c710cd8693a12508398881cdd , build time : Mon, 14 Aug 2023 03:00:05 UTC
-  
-vim-extra-9.0.1664-1.ph4.x86_64.rpm | size : 7.4M , sha256 : 6763e36f084ee836d1de0655065f944276e91c227445ceb1df9f35968d226530 , build time : Mon, 14 Aug 2023 03:00:05 UTC
