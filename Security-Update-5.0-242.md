@@ -18,10 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['nghttp2', 'util-linux', 'httpd', 'linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'util-linux', 'httpd', 'linux', 'nghttp2', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-secure - ['[CVE-2023-52452](https://nvd.nist.gov/vuln/detail/CVE-2023-52452)']
   
 util-linux - ['[CVE-2024-28085](https://nvd.nist.gov/vuln/detail/CVE-2024-28085)']
   
@@ -30,8 +32,6 @@ httpd - ['[CVE-2024-27316](https://nvd.nist.gov/vuln/detail/CVE-2024-27316)']
 linux - ['[CVE-2023-52452](https://nvd.nist.gov/vuln/detail/CVE-2023-52452)']
   
 linux-rt - ['[CVE-2023-52452](https://nvd.nist.gov/vuln/detail/CVE-2023-52452)']
-  
-linux-secure - ['[CVE-2023-52452](https://nvd.nist.gov/vuln/detail/CVE-2023-52452)']
 
 ### Moderate
   
@@ -41,12 +41,14 @@ nghttp2 - ['[CVE-2024-28182](https://nvd.nist.gov/vuln/detail/CVE-2024-28182)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
+linux-secure-6.1.81-4.ph5.x86_64.rpm | size : 30M , sha256 : de134292bc79d2c9b5235d51dca6bbe6349c2ddab95a6b92f2e6c568202dfc39 , build time : Tue, 09 Apr 2024 17:20:49 UTC
   
-nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
+linux-secure-devel-6.1.81-4.ph5.x86_64.rpm | size : 12M , sha256 : a77bdd46a77dffb9e6dde02723d131b231f116752f9b8e4f5ee4d894de43676d , build time : Tue, 09 Apr 2024 13:47:31 UTC
+  
+linux-secure-docs-6.1.81-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 2562339992e45c52a1b6a78c5723c1c33d15e1c1a34c548e8559943ba65261d7 , build time : Tue, 09 Apr 2024 13:47:31 UTC
   
 util-linux-2.38-4.ph5.x86_64.rpm | size : 1.8M , sha256 : d321f6df87035917a8019c2253c13372ceebd303a9c1ab152e6831ad589a9d2c , build time : Tue, 09 Apr 2024 13:44:30 UTC
   
@@ -160,6 +162,10 @@ linux-secure-docs-6.1.81-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 2562339992e45
   
 linux-tools-6.1.81-4.ph5.x86_64.rpm | size : 2.2M , sha256 : 5c53bbcea4f734cff340aa5f7c87a7613ad1138000459a9a9e90ff4d613acdbe , build time : Tue, 09 Apr 2024 13:47:46 UTC
   
+nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
+  
+nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
+  
 linux-rt-6.1.81-5.ph5.x86_64.rpm | size : 33M , sha256 : 7c2f4bb388c03fa0fb9f237cd79e27913bce81ed74369825d6d9510f153894d5 , build time : Tue, 09 Apr 2024 17:20:49 UTC
   
 linux-rt-devel-6.1.81-5.ph5.x86_64.rpm | size : 12M , sha256 : a92f09556e7166f1885bf5dc8ef003572af6bb28ca66fd40729475489700c48a , build time : Tue, 09 Apr 2024 13:48:21 UTC
@@ -203,9 +209,3 @@ linux-rt-drivers-intel-ice-docs-1.13.7-3.0601081005.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-3.0601081005.ph5.x86_64.rpm | size : 12K , sha256 : c0e787e795ffd4ef1645b89d78b5a89e60d435be9af029fbc2b1be3b363ed501 , build time : Tue, 09 Apr 2024 15:03:52 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.81-5.ph5.x86_64.rpm | size : 96K , sha256 : 18453c98024068d9308d341ea79c90a744f62d11d23272b63344775c0f365e8f , build time : Tue, 09 Apr 2024 13:48:21 UTC
-  
-linux-secure-6.1.81-4.ph5.x86_64.rpm | size : 30M , sha256 : de134292bc79d2c9b5235d51dca6bbe6349c2ddab95a6b92f2e6c568202dfc39 , build time : Tue, 09 Apr 2024 17:20:49 UTC
-  
-linux-secure-devel-6.1.81-4.ph5.x86_64.rpm | size : 12M , sha256 : a77bdd46a77dffb9e6dde02723d131b231f116752f9b8e4f5ee4d894de43676d , build time : Tue, 09 Apr 2024 13:47:31 UTC
-  
-linux-secure-docs-6.1.81-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 2562339992e45c52a1b6a78c5723c1c33d15e1c1a34c548e8559943ba65261d7 , build time : Tue, 09 Apr 2024 13:47:31 UTC

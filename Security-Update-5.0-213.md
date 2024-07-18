@@ -27,11 +27,11 @@ libuv - ['[CVE-2024-24806](https://nvd.nist.gov/vuln/detail/CVE-2024-24806)']
 
 ### Important
   
-nodejs - ['[CVE-2024-21896](https://nvd.nist.gov/vuln/detail/CVE-2024-21896)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)', '[CVE-2024-21891](https://nvd.nist.gov/vuln/detail/CVE-2024-21891)', '[CVE-2024-22017](https://nvd.nist.gov/vuln/detail/CVE-2024-22017)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)']
+nodejs - ['[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2024-21891](https://nvd.nist.gov/vuln/detail/CVE-2024-21891)', '[CVE-2024-22017](https://nvd.nist.gov/vuln/detail/CVE-2024-22017)', '[CVE-2024-21896](https://nvd.nist.gov/vuln/detail/CVE-2024-21896)']
 
 ### Moderate
   
-nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)', '[CVE-2024-21890](https://nvd.nist.gov/vuln/detail/CVE-2024-21890)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)']
+nodejs - ['[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)', '[CVE-2024-21890](https://nvd.nist.gov/vuln/detail/CVE-2024-21890)']
 
 ## Solution
   
