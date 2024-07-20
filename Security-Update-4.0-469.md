@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'redis', 'linux', 'libvirt', 'mozjs'] packages of Photon OS have been released.
+Updates of ['libxml2', 'linux', 'libvirt', 'mozjs', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -47,8 +47,6 @@ Note: For packages ['linux'] after updating, a reboot is required for taking eff
 libxml2-2.9.12-11.ph4.x86_64.rpm | size : 640K , sha256 : a468ac82bdb6f9ff3c767cd364892d032abbb084d57cb188922431206bb92eec , build time : Tue, 12 Sep 2023 21:27:59 UTC
   
 libxml2-devel-2.9.12-11.ph4.x86_64.rpm | size : 628K , sha256 : 0cfe265f406dcec60417a2324a3ab9ac2dc648b0a165ab160119daf8c79760c2 , build time : Tue, 12 Sep 2023 21:27:59 UTC
-  
-redis-7.0.12-2.ph4.x86_64.rpm | size : 1.4M , sha256 : 1eed12cf68df9338523ad415f44be24ae39517d59d6da23b6622d8c47f10ce4c , build time : Tue, 12 Sep 2023 21:29:54 UTC
   
 linux-5.10.190-4.ph4.x86_64.rpm | size : 32M , sha256 : 4a9bcdc6349a71ce37c8a87ff7df63778abe691e5b7fb73e8b15c996d868ee0b , build time : Tue, 12 Sep 2023 23:28:35 UTC
   
@@ -107,3 +105,5 @@ libvirt-docs-7.10.0-6.ph4.x86_64.rpm | size : 2.9M , sha256 : 503eb48277cbca05ac
 mozjs-78.15.0-1.ph4.x86_64.rpm | size : 8.0M , sha256 : 36e013fac1e2b78e188c14fe6ca2417b2bee2b6339508b7f10a382ea71e8913c , build time : Tue, 12 Sep 2023 22:32:03 UTC
   
 mozjs-devel-78.15.0-1.ph4.x86_64.rpm | size : 552K , sha256 : 15987e87c1a74634e5a845f57019ba37eb9cb4ac9250e4be79d71f7ec580ffca , build time : Tue, 12 Sep 2023 22:32:03 UTC
+  
+redis-7.0.12-2.ph4.x86_64.rpm | size : 1.4M , sha256 : 1eed12cf68df9338523ad415f44be24ae39517d59d6da23b6622d8c47f10ce4c , build time : Tue, 12 Sep 2023 21:29:54 UTC
