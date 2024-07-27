@@ -1,0 +1,36 @@
+
+
+
+
+# Important Photon OS Security Update
+
+## Summary
+  
+Advisory Id     : PHSA-2024-5.0-0332
+  
+Type            : Security
+  
+Severity        : ['Important']
+  
+Issue date      : 2024-07-25
+  
+Affected Release: 5.0
+
+## Details
+  
+Updates of ['python3-setuptools'] packages of Photon OS have been released.
+## Affected Packages
+
+### Important
+  
+python3-setuptools - ['[CVE-2024-6345](https://nvd.nist.gov/vuln/detail/CVE-2024-6345)']
+
+## Solution
+  
+Update the affected packages (tdnf update package)
+
+## Updated Packages Information
+  
+python3-setuptools-69.0.3-4.ph5.noarch.rpm | size : 1.3M , sha256 : 8cf1706d71fe653328b5e073881dfee0916d47764a729cc390778f6527ff233d , build time : Thu, 25 Jul 2024 14:59:59 UTC
+  
+python3-setuptools-wheel-69.0.3-4.ph5.noarch.rpm | size : 716K , sha256 : 02763e9a0a340796a1884bf300c82d1f587e3b97a7e740412ca9ea77877f45c4 , build time : Thu, 25 Jul 2024 14:59:59 UTC
