@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux', 'containerd', 'linux-secure', 'ImageMagick', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-aws', 'linux-esx', 'linux', 'containerd', 'ImageMagick', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-rt - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
 linux-aws - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
@@ -29,11 +31,9 @@ linux-esx - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)'
   
 linux - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
   
-linux-secure - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
-  
 ImageMagick - ['[CVE-2022-1114](https://nvd.nist.gov/vuln/detail/CVE-2022-1114)']
   
-linux-rt - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
+linux-secure - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
 
 ### Moderate
   
@@ -43,8 +43,14 @@ containerd - ['[CVE-2022-31030](https://nvd.nist.gov/vuln/detail/CVE-2022-31030)
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-aws', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-5.10.109-4.ph4.x86_64.rpm | size : 28M , sha256 : cc0350c86319f08f6f958195e067e7ff4414a2a4278f6474e6adab53f9c3eb26 , build time : Tue, 07 Jun 2022 13:43:26 UTC
+  
+linux-rt-devel-5.10.109-4.ph4.x86_64.rpm | size : 12M , sha256 : fa364111535ce4e003c3681fb291f7ab582760d39e82c5b817141776d7810362 , build time : Tue, 07 Jun 2022 11:53:02 UTC
+  
+linux-rt-docs-5.10.109-4.ph4.x86_64.rpm | size : 7.8M , sha256 : a29c7804fae93c07114900b46ee1642b1740959c09efbf828624f90701625b13 , build time : Tue, 07 Jun 2022 11:53:02 UTC
   
 linux-aws-5.10.109-4.ph4.x86_64.rpm | size : 23M , sha256 : 4ec7e295a9e26346d20eb59efc74ffbe0573b5b1e81a3307a88b20db85a5c19d , build time : Tue, 07 Jun 2022 11:52:53 UTC
   
@@ -118,12 +124,6 @@ containerd-doc-1.4.13-1.ph4.x86_64.rpm | size : 20K , sha256 : 1b173929ab4af6bb8
   
 containerd-extras-1.4.13-1.ph4.x86_64.rpm | size : 8.4M , sha256 : cb1201762836b8241c07308eebee1447bafdd2d238281c4834c108ec0cfd014d , build time : Tue, 07 Jun 2022 11:54:58 UTC
   
-linux-secure-5.10.109-4.ph4.x86_64.rpm | size : 26M , sha256 : af2b4a6adf3654c6e06e21daf4cc827b8eb2b867ae45f92ba2e9d7731451ebde , build time : Tue, 07 Jun 2022 13:45:09 UTC
-  
-linux-secure-devel-5.10.109-4.ph4.x86_64.rpm | size : 12M , sha256 : 7a4aa32c2915a5867c569163cabc60f417e98a13669c4e98d175e967be5cb941 , build time : Tue, 07 Jun 2022 11:52:43 UTC
-  
-linux-secure-docs-5.10.109-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 50439ee4cdb25ff40728fb201791958a87b7726842dc24296a76e06d54cd3619 , build time : Tue, 07 Jun 2022 11:52:43 UTC
-  
 ImageMagick-7.1.0.19-2.ph4.x86_64.rpm | size : 96K , sha256 : ccbbf91ddb26d54e4f1cb70ca3d33913baaacb0c20bcf583104dbe019a8be276 , build time : Tue, 07 Jun 2022 11:52:31 UTC
   
 ImageMagick-c++-7.1.0.19-2.ph4.x86_64.rpm | size : 208K , sha256 : 604465b2dac9d1df6263d01b1a3f57f54a5f9bb0e839b1c2e856cdf6fd23a000 , build time : Tue, 07 Jun 2022 11:52:31 UTC
@@ -136,8 +136,8 @@ ImageMagick-doc-7.1.0.19-2.ph4.x86_64.rpm | size : 5.6M , sha256 : 9dde0e0d9e4cc
   
 ImageMagick-libs-7.1.0.19-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 7ca8c71aead38e06ce19e3a70455fdfd9087d4c11a480178e4de8bfbb2f84a40 , build time : Tue, 07 Jun 2022 11:52:31 UTC
   
-linux-rt-5.10.109-4.ph4.x86_64.rpm | size : 28M , sha256 : cc0350c86319f08f6f958195e067e7ff4414a2a4278f6474e6adab53f9c3eb26 , build time : Tue, 07 Jun 2022 13:43:26 UTC
+linux-secure-5.10.109-4.ph4.x86_64.rpm | size : 26M , sha256 : af2b4a6adf3654c6e06e21daf4cc827b8eb2b867ae45f92ba2e9d7731451ebde , build time : Tue, 07 Jun 2022 13:45:09 UTC
   
-linux-rt-devel-5.10.109-4.ph4.x86_64.rpm | size : 12M , sha256 : fa364111535ce4e003c3681fb291f7ab582760d39e82c5b817141776d7810362 , build time : Tue, 07 Jun 2022 11:53:02 UTC
+linux-secure-devel-5.10.109-4.ph4.x86_64.rpm | size : 12M , sha256 : 7a4aa32c2915a5867c569163cabc60f417e98a13669c4e98d175e967be5cb941 , build time : Tue, 07 Jun 2022 11:52:43 UTC
   
-linux-rt-docs-5.10.109-4.ph4.x86_64.rpm | size : 7.8M , sha256 : a29c7804fae93c07114900b46ee1642b1740959c09efbf828624f90701625b13 , build time : Tue, 07 Jun 2022 11:53:02 UTC
+linux-secure-docs-5.10.109-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 50439ee4cdb25ff40728fb201791958a87b7726842dc24296a76e06d54cd3619 , build time : Tue, 07 Jun 2022 11:52:43 UTC

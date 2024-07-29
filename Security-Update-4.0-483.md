@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'netkit-telnet', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'netkit-telnet', 'linux-aws', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,6 +27,8 @@ netkit-telnet - ['[CVE-2022-39028](https://nvd.nist.gov/vuln/detail/CVE-2022-390
 
 ### Moderate
   
+linux-rt - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
+  
 linux-aws - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux-esx - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
@@ -34,15 +36,23 @@ linux-esx - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)'
 linux - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux-secure - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
-  
-linux-rt - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-aws', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-5.10.194-5.ph4.x86_64.rpm | size : 31M , sha256 : dcb3ab291febe27689be75e0ebe054d7354431786a4b4ccb938ace1f58ae466a , build time : Thu, 05 Oct 2023 05:41:06 UTC
+  
+linux-rt-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 2afb6d9ecdb2f63d92ad32826407fa344d0de26637d571a219201d80028b1b72 , build time : Thu, 05 Oct 2023 04:04:51 UTC
+  
+linux-rt-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 3f34d306267df26954b4263d1d0e444359eb30be953dd2c2a324716b06dcb41a , build time : Thu, 05 Oct 2023 04:04:51 UTC
+  
+netkit-telnet-0.17-4.ph4.x86_64.rpm | size : 60K , sha256 : eceb1036036cde1001bcdb5987e8e3087e1913fe7cc2dd197eef9a812c5f3058 , build time : Thu, 05 Oct 2023 04:04:33 UTC
+  
+netkit-telnet-server-0.17-4.ph4.x86_64.rpm | size : 36K , sha256 : 6be07e31d64dff52950f7f4be6dbc6d662197860379771e7a23b7c7e7033a546 , build time : Thu, 05 Oct 2023 04:04:33 UTC
   
 linux-aws-5.10.194-5.ph4.x86_64.rpm | size : 25M , sha256 : cd515cd0d7541b985d6cfa42b9861054b3b9501b8a50510bebca3df18c7236ba , build time : Thu, 05 Oct 2023 04:04:47 UTC
   
@@ -115,13 +125,3 @@ linux-secure-5.10.194-5.ph4.x86_64.rpm | size : 26M , sha256 : fd1c4adf4f50ff751
 linux-secure-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 39bdf161da0323239f3f1afa262ab14611a06b4f90a1706b9b131029fa009353 , build time : Thu, 05 Oct 2023 04:04:46 UTC
   
 linux-secure-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 298489642e62852080090bf8cdb2dd75e7ead76642fe9a1113fc8dbefd348c2e , build time : Thu, 05 Oct 2023 04:04:46 UTC
-  
-netkit-telnet-0.17-4.ph4.x86_64.rpm | size : 60K , sha256 : eceb1036036cde1001bcdb5987e8e3087e1913fe7cc2dd197eef9a812c5f3058 , build time : Thu, 05 Oct 2023 04:04:33 UTC
-  
-netkit-telnet-server-0.17-4.ph4.x86_64.rpm | size : 36K , sha256 : 6be07e31d64dff52950f7f4be6dbc6d662197860379771e7a23b7c7e7033a546 , build time : Thu, 05 Oct 2023 04:04:33 UTC
-  
-linux-rt-5.10.194-5.ph4.x86_64.rpm | size : 31M , sha256 : dcb3ab291febe27689be75e0ebe054d7354431786a4b4ccb938ace1f58ae466a , build time : Thu, 05 Oct 2023 05:41:06 UTC
-  
-linux-rt-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 2afb6d9ecdb2f63d92ad32826407fa344d0de26637d571a219201d80028b1b72 , build time : Thu, 05 Oct 2023 04:04:51 UTC
-  
-linux-rt-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 3f34d306267df26954b4263d1d0e444359eb30be953dd2c2a324716b06dcb41a , build time : Thu, 05 Oct 2023 04:04:51 UTC
