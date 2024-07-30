@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['etcd', 'cloud-init', 'gnuplot', 'mysql', 'open-iscsi', 'runc'] packages of Photon OS have been released.
+Updates of ['gnuplot', 'cloud-init', 'etcd', 'mysql', 'open-iscsi', 'runc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
 gnuplot - ['[CVE-2020-25412](https://nvd.nist.gov/vuln/detail/CVE-2020-25412)']
+  
+etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
@@ -39,9 +39,9 @@ runc - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
 
 ### Moderate
   
-cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
-  
 gnuplot - ['[CVE-2021-44917](https://nvd.nist.gov/vuln/detail/CVE-2021-44917)']
+  
+cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
 
 ## Solution
   
@@ -49,11 +49,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-etcd-3.5.1-10.ph3.x86_64.rpm | size : 14M , sha256 : 549e68fad94f93a98150a56ff46b36f00002db15028ab9d0ed256a0087e279db , build time : Thu, 11 May 2023 20:39:12 UTC
+gnuplot-5.4.6-1.ph3.x86_64.rpm | size : 1012K , sha256 : 3c849971970e33bb18aca23b172a067fef75c5f41ffb7a793e336ab04d5cf0d9 , build time : Thu, 11 May 2023 20:38:33 UTC
   
 cloud-init-22.4.2-5.ph3.noarch.rpm | size : 1.6M , sha256 : 4312a5fc56755635bbbfb0bd31b550dcc0f017e047507f47a97dff771409c06e , build time : Thu, 11 May 2023 20:38:39 UTC
   
-gnuplot-5.4.6-1.ph3.x86_64.rpm | size : 1012K , sha256 : 3c849971970e33bb18aca23b172a067fef75c5f41ffb7a793e336ab04d5cf0d9 , build time : Thu, 11 May 2023 20:38:33 UTC
+etcd-3.5.1-10.ph3.x86_64.rpm | size : 14M , sha256 : 549e68fad94f93a98150a56ff46b36f00002db15028ab9d0ed256a0087e279db , build time : Thu, 11 May 2023 20:39:12 UTC
   
 mysql-8.0.33-1.ph3.x86_64.rpm | size : 88M , sha256 : 8494517c8df06c0869486b3a02ba000d3a1899db65453cd069373d52c0021dc6 , build time : Thu, 11 May 2023 20:55:34 UTC
   

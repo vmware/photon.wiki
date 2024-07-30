@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['util-linux', 'linux-rt', 'httpd', 'nghttp2', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['nghttp2', 'util-linux', 'linux-rt', 'httpd', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -43,6 +43,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
+  
+nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
   
 util-linux-2.38-4.ph5.x86_64.rpm | size : 1.8M , sha256 : d321f6df87035917a8019c2253c13372ceebd303a9c1ab152e6831ad589a9d2c , build time : Tue, 09 Apr 2024 13:44:30 UTC
   
@@ -105,10 +109,6 @@ httpd-docs-2.4.59-1.ph5.x86_64.rpm | size : 3.8M , sha256 : 2f3e72e5b5ae16fac373
 httpd-mod_jk-1.2.48-11.ph5.x86_64.rpm | size : 188K , sha256 : 0f448df547fbdd92bc07934ca9261d1164f3882c88a7e49668c15ba5c6e2930f , build time : Tue, 09 Apr 2024 14:00:12 UTC
   
 httpd-tools-2.4.59-1.ph5.x86_64.rpm | size : 24K , sha256 : 715be6d0186b2cd510eb13d47aaf0553676bda6967a6786e28b93982309e1f68 , build time : Tue, 09 Apr 2024 13:47:45 UTC
-  
-nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
-  
-nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
   
 linux-6.1.81-4.ph5.x86_64.rpm | size : 35M , sha256 : 4a53d1ab142b8f7a8895f5676249e7216f10fdc5b0c0f4ea203aa586618f5975 , build time : Tue, 09 Apr 2024 17:21:14 UTC
   
