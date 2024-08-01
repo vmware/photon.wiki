@@ -31,7 +31,7 @@ binutils-aarch64-linux-gnu - ['[CVE-2021-45078](https://nvd.nist.gov/vuln/detail
 
 ### Moderate
   
-binutils-aarch64-linux-gnu - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
+binutils-aarch64-linux-gnu - ['[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)']
   
 binutils - ['[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)']
   
