@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openjdk8', 'sudo', 'unbound', 'subversion', 'python2', 'httpd'] packages of Photon OS have been released.
+Updates of ['openjdk8', 'sudo', 'unbound', 'subversion', 'httpd', 'python2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,13 +37,13 @@ httpd - ['[CVE-2019-10081](https://nvd.nist.gov/vuln/detail/CVE-2019-10081)']
 
 ### Moderate
   
-openjdk8 - ['[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)']
+openjdk8 - ['[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)']
   
 subversion - ['[CVE-2018-11782](https://nvd.nist.gov/vuln/detail/CVE-2018-11782)']
   
-python2 - ['[CVE-2019-16935](https://nvd.nist.gov/vuln/detail/CVE-2019-16935)']
+httpd - ['[CVE-2019-10092](https://nvd.nist.gov/vuln/detail/CVE-2019-10092)', '[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)']
   
-httpd - ['[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)', '[CVE-2019-10092](https://nvd.nist.gov/vuln/detail/CVE-2019-10092)']
+python2 - ['[CVE-2019-16935](https://nvd.nist.gov/vuln/detail/CVE-2019-16935)']
 
 ### Low
   
@@ -85,6 +85,16 @@ subversion-devel-1.10.2-5.ph3.x86_64.rpm | size : 396K , sha256 : 293f9d42e7f116
   
 subversion-perl-1.10.2-5.ph3.x86_64.rpm | size : 1.4M , sha256 : 95416016f95d0c63772f60d7e92583140ce64ca19b20d5666dd92a29caa82381 , build time : Thu, 17 Oct 2019 18:35:44 UTC
   
+httpd-2.4.41-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 1df619a49c96b70e102c1ed92206eb7a4c840008b3b1647c3ca66844af7fb677 , build time : Thu, 17 Oct 2019 18:32:35 UTC
+  
+httpd-debuginfo-2.4.41-1.ph3.x86_64.rpm | size : 5.3M , sha256 : 46014fa23743d2162ec9a41d18ce59087da444ecbc4e0aeb35f3b64d7d0ddb5a , build time : Thu, 17 Oct 2019 18:32:35 UTC
+  
+httpd-devel-2.4.41-1.ph3.x86_64.rpm | size : 196K , sha256 : 88170c23dcfddac5a8a9ac38a309e9464d6d643fc83536e69fccb7b860478e8b , build time : Thu, 17 Oct 2019 18:32:35 UTC
+  
+httpd-docs-2.4.41-1.ph3.x86_64.rpm | size : 5.4M , sha256 : 4e98350e320ae77f15736d02f65d2e0294d31380f1e61d7335b9dee5c0db0fb6 , build time : Thu, 17 Oct 2019 18:32:35 UTC
+  
+httpd-tools-2.4.41-1.ph3.x86_64.rpm | size : 20K , sha256 : 6abd482ccc1c7d326e1093f78ffb9402599846bf3eac99bb3b4204dbd7075b73 , build time : Thu, 17 Oct 2019 18:32:35 UTC
+  
 python2-2.7.15-11.ph3.x86_64.rpm | size : 764K , sha256 : 3c86917d424c9610092c25ea149e8e3cd01abfbd7cbbba464edb13be5f4ae3f9 , build time : Thu, 17 Oct 2019 18:22:52 UTC
   
 python2-debuginfo-2.7.15-11.ph3.x86_64.rpm | size : 6.0M , sha256 : 66498bd1b6f16499ac6920b1912cf2d600bf4c36ef3e5456b2ee547e86166560 , build time : Thu, 17 Oct 2019 18:22:52 UTC
@@ -96,13 +106,3 @@ python2-libs-2.7.15-11.ph3.x86_64.rpm | size : 5.7M , sha256 : 44fd07abbacd1469c
 python2-test-2.7.15-11.ph3.x86_64.rpm | size : 2.6M , sha256 : 22ec84d52434f5f0bd9f9c04c0d09239320f83d8e8a39007d3594da86adff965 , build time : Thu, 17 Oct 2019 18:22:52 UTC
   
 python2-tools-2.7.15-11.ph3.x86_64.rpm | size : 12K , sha256 : 5a3d9571195ea6bb44a981be82438f98cd24a79261df45dcabf3479d8278750e , build time : Thu, 17 Oct 2019 18:22:52 UTC
-  
-httpd-2.4.41-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 1df619a49c96b70e102c1ed92206eb7a4c840008b3b1647c3ca66844af7fb677 , build time : Thu, 17 Oct 2019 18:32:35 UTC
-  
-httpd-debuginfo-2.4.41-1.ph3.x86_64.rpm | size : 5.3M , sha256 : 46014fa23743d2162ec9a41d18ce59087da444ecbc4e0aeb35f3b64d7d0ddb5a , build time : Thu, 17 Oct 2019 18:32:35 UTC
-  
-httpd-devel-2.4.41-1.ph3.x86_64.rpm | size : 196K , sha256 : 88170c23dcfddac5a8a9ac38a309e9464d6d643fc83536e69fccb7b860478e8b , build time : Thu, 17 Oct 2019 18:32:35 UTC
-  
-httpd-docs-2.4.41-1.ph3.x86_64.rpm | size : 5.4M , sha256 : 4e98350e320ae77f15736d02f65d2e0294d31380f1e61d7335b9dee5c0db0fb6 , build time : Thu, 17 Oct 2019 18:32:35 UTC
-  
-httpd-tools-2.4.41-1.ph3.x86_64.rpm | size : 20K , sha256 : 6abd482ccc1c7d326e1093f78ffb9402599846bf3eac99bb3b4204dbd7075b73 , build time : Thu, 17 Oct 2019 18:32:35 UTC
