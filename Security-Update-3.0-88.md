@@ -27,7 +27,7 @@ docker - ['[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)']
 
 ### Moderate
   
-kibana - ['[CVE-2019-7621](https://nvd.nist.gov/vuln/detail/CVE-2019-7621)', '[CVE-2019-7616](https://nvd.nist.gov/vuln/detail/CVE-2019-7616)']
+kibana - ['[CVE-2019-7616](https://nvd.nist.gov/vuln/detail/CVE-2019-7616)', '[CVE-2019-7621](https://nvd.nist.gov/vuln/detail/CVE-2019-7621)']
   
 elasticsearch - ['[CVE-2019-7614](https://nvd.nist.gov/vuln/detail/CVE-2019-7614)']
 
