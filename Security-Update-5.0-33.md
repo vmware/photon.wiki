@@ -27,7 +27,7 @@ syslinux - ['[CVE-2017-12652](https://nvd.nist.gov/vuln/detail/CVE-2017-12652)']
 
 ### Important
   
-syslinux - ['[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)', '[CVE-2015-0973](https://nvd.nist.gov/vuln/detail/CVE-2015-0973)', '[CVE-2016-3751](https://nvd.nist.gov/vuln/detail/CVE-2016-3751)']
+syslinux - ['[CVE-2016-3751](https://nvd.nist.gov/vuln/detail/CVE-2016-3751)', '[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)', '[CVE-2015-0973](https://nvd.nist.gov/vuln/detail/CVE-2015-0973)']
 
 ### Moderate
   
