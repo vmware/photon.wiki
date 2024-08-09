@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'tcpdump', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-secure', 'tcpdump'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -134,8 +134,6 @@ linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd1
   
 linux-tools-6.1.81-3.ph5.x86_64.rpm | size : 2.2M , sha256 : cd5be98849bec279ec1714cb5400b9db2cfbef78bd0ffadb415eec7995e191d6 , build time : Tue, 02 Apr 2024 11:32:26 UTC
   
-tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
-  
 linux-rt-6.1.81-4.ph5.x86_64.rpm | size : 33M , sha256 : 7e5582e91511ec9e77e5a313c9b733d3bef3fedd86bdfc6bfa018bfa578bb38d , build time : Tue, 02 Apr 2024 15:16:40 UTC
   
 linux-rt-devel-6.1.81-4.ph5.x86_64.rpm | size : 12M , sha256 : 09cd895d061f6f97ebdf26a2c59aadf9760964376a7ecdab48f8da34e6b66592 , build time : Tue, 02 Apr 2024 11:36:22 UTC
@@ -185,3 +183,5 @@ linux-secure-6.1.81-3.ph5.x86_64.rpm | size : 30M , sha256 : fec53c7c006ae261806
 linux-secure-devel-6.1.81-3.ph5.x86_64.rpm | size : 12M , sha256 : aade213af1555c89446f78793d41e25aa4327225326e1fdab707f583aa419de6 , build time : Tue, 02 Apr 2024 11:32:07 UTC
   
 linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd19382ad034127f00ec46ee2c4dd6c4b5a33c684e146f538841a1 , build time : Tue, 02 Apr 2024 11:32:07 UTC
+  
+tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC

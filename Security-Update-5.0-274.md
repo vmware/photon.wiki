@@ -31,11 +31,11 @@ linux-secure - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-2739
 
 ### Moderate
   
-linux - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-27393](https://nvd.nist.gov/vuln/detail/CVE-2024-27393)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-24857](https://nvd.nist.gov/vuln/detail/CVE-2024-24857)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)']
+linux - ['[CVE-2024-27393](https://nvd.nist.gov/vuln/detail/CVE-2024-27393)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2024-24857](https://nvd.nist.gov/vuln/detail/CVE-2024-24857)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)']
   
-linux-rt - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-27393](https://nvd.nist.gov/vuln/detail/CVE-2024-27393)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-24857](https://nvd.nist.gov/vuln/detail/CVE-2024-24857)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)']
+linux-rt - ['[CVE-2024-27393](https://nvd.nist.gov/vuln/detail/CVE-2024-27393)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2024-24857](https://nvd.nist.gov/vuln/detail/CVE-2024-24857)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)']
   
-linux-secure - ['[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
+linux-secure - ['[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)']
 
 ## Solution
   

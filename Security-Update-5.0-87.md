@@ -18,30 +18,30 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['binutils', 'linux-esx', 'linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'binutils', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)']
+linux - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
   
-linux - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+binutils - ['[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)']
   
-linux-rt - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+linux-rt - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
   
-linux-secure - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+linux-secure - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
 
 ### Moderate
   
-binutils - ['[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)']
-  
 linux-esx - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)']
   
-linux - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
+linux - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
   
-linux-rt - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
+binutils - ['[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)']
   
-linux-secure - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
+linux-rt - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
+  
+linux-secure - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
 
 ## Solution
   
@@ -49,12 +49,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-binutils-2.39-6.ph5.x86_64.rpm | size : 4.6M , sha256 : dfb4dcca12a7a87450f00139114e528a3d94c100a80de5a76ac081fa0bd89794 , build time : Tue, 05 Sep 2023 15:24:27 UTC
-  
-binutils-devel-2.39-6.ph5.x86_64.rpm | size : 1.2M , sha256 : 3a00dcee14804fc16dd2f627add58672a5260e179515ca5ad559d8b4906b8df8 , build time : Tue, 05 Sep 2023 15:24:27 UTC
-  
-binutils-libs-2.39-6.ph5.x86_64.rpm | size : 952K , sha256 : 469c9a237c21f15fcabdddadbc5749dbfa49e1d48078e3714012cdcb11529ee7 , build time : Tue, 05 Sep 2023 15:24:27 UTC
   
 linux-esx-6.1.45-1.ph5.x86_64.rpm | size : 17M , sha256 : 1a77eb798e3cb3af27661564f62f8989df0b72a9a3c436554691426acaf68acf , build time : Tue, 05 Sep 2023 17:08:56 UTC
   
@@ -95,6 +89,12 @@ linux-secure-devel-6.1.45-1.ph5.x86_64.rpm | size : 12M , sha256 : 7b1e2aa500ba4
 linux-secure-docs-6.1.45-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 850aa83bd0c2b513236f2b2c103d07076e50c0df56f62a88474b888c8eb3e8fa , build time : Tue, 05 Sep 2023 15:28:13 UTC
   
 linux-tools-6.1.45-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 18b038eccbeb79ddb07cdbd254a0002c6d7e24382c7297f1899e16cd297096c4 , build time : Tue, 05 Sep 2023 15:37:57 UTC
+  
+binutils-2.39-6.ph5.x86_64.rpm | size : 4.6M , sha256 : dfb4dcca12a7a87450f00139114e528a3d94c100a80de5a76ac081fa0bd89794 , build time : Tue, 05 Sep 2023 15:24:27 UTC
+  
+binutils-devel-2.39-6.ph5.x86_64.rpm | size : 1.2M , sha256 : 3a00dcee14804fc16dd2f627add58672a5260e179515ca5ad559d8b4906b8df8 , build time : Tue, 05 Sep 2023 15:24:27 UTC
+  
+binutils-libs-2.39-6.ph5.x86_64.rpm | size : 952K , sha256 : 469c9a237c21f15fcabdddadbc5749dbfa49e1d48078e3714012cdcb11529ee7 , build time : Tue, 05 Sep 2023 15:24:27 UTC
   
 linux-rt-6.1.45-1.ph5.x86_64.rpm | size : 34M , sha256 : 1c261e739bdc07ce5218ae58e6452e56bb58934254bc38caa6d60b9771692b8f , build time : Tue, 05 Sep 2023 17:09:09 UTC
   

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'apr-util', 'linux', 'linux-rt', 'linux-secure', 'vim', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'apr-util', 'linux', 'linux-aws', 'vim', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ linux-esx - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
 linux - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
+linux-aws - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
+  
 linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
 linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
-  
-linux-aws - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
 
 ### Moderate
   
@@ -45,7 +45,7 @@ vim - ['[CVE-2023-46246](https://nvd.nist.gov/vuln/detail/CVE-2023-46246)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-esx-4.19.297-1.ph3.x86_64.rpm | size : 12M , sha256 : be2254d3db8c04bf72951d4e24abde7d9aa74c8fd66d20e61e272a369a810aff , build time : Thu, 09 Nov 2023 03:36:14 UTC
@@ -154,6 +154,24 @@ linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a
   
 linux-tools-4.19.297-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 47096669bd9cbdd21e7c1e801f5f7fc9608a02a2ab0a7c777a0659d3dfc85854 , build time : Thu, 09 Nov 2023 02:55:57 UTC
   
+linux-aws-4.19.297-1.ph3.x86_64.rpm | size : 17M , sha256 : 8522725e0d70a9d3fdeaa62be5cf9641052b76391f9c3d22a5dcfc727d84780e , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+linux-aws-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 2548a26194df81b7d7691fde1fa92fa88095f7bbc2a395a05294203aac59beab , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+linux-aws-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.2M , sha256 : df64a73487efe66eba1e662268ca542b490d5351044856adce2000c6da4b08cb , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+linux-aws-drivers-gpu-4.19.297-1.ph3.x86_64.rpm | size : 1.6M , sha256 : e78f92cc11e35ba1a50eb12cfd52023d05fbb0d36e9937d4c987eb6b8e3eb43c , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+linux-aws-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 32K , sha256 : 969c76ab91d87b664c37b872ada0949d0537a887e00fac6f5a45862f5f86b87f , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+linux-aws-oprofile-4.19.297-1.ph3.x86_64.rpm | size : 48K , sha256 : 057e16286fc1c873c111636056658ba928fa3b907e1e164e5bbf19b29874cc8c , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+linux-aws-sound-4.19.297-1.ph3.x86_64.rpm | size : 260K , sha256 : ee00e33294b45155d9ab4cf6d16572563b86bed550ceb35907a702dbfa8797f1 , build time : Thu, 09 Nov 2023 02:52:14 UTC
+  
+vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
+  
+vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
+  
 linux-rt-4.19.297-1.ph3.x86_64.rpm | size : 21M , sha256 : 0ccf7de93c96f75027ba35d3a3cd59b3c6c9eefbea7cc3df2e4c2338035c05f5 , build time : Thu, 09 Nov 2023 03:36:20 UTC
   
 linux-rt-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 6f71afac9afdb143aa33d35f0e575fdf65162d0e7b296c44a817e4e8791646ff , build time : Thu, 09 Nov 2023 02:56:27 UTC
@@ -197,21 +215,3 @@ linux-secure-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.2M , sha256 : a38b0c3ffed
 linux-secure-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 12cfd1a4fe1c4517aceb86162ff29e48fb70b3a95daccb6faffcdfd469b672e9 , build time : Thu, 09 Nov 2023 02:52:41 UTC
   
 linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a9d95946dca5684ff4247b72d7dbecba1ab5587612539b40b8232 , build time : Thu, 09 Nov 2023 02:52:41 UTC
-  
-vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
-  
-vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
-  
-linux-aws-4.19.297-1.ph3.x86_64.rpm | size : 17M , sha256 : 8522725e0d70a9d3fdeaa62be5cf9641052b76391f9c3d22a5dcfc727d84780e , build time : Thu, 09 Nov 2023 02:52:14 UTC
-  
-linux-aws-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 2548a26194df81b7d7691fde1fa92fa88095f7bbc2a395a05294203aac59beab , build time : Thu, 09 Nov 2023 02:52:14 UTC
-  
-linux-aws-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.2M , sha256 : df64a73487efe66eba1e662268ca542b490d5351044856adce2000c6da4b08cb , build time : Thu, 09 Nov 2023 02:52:14 UTC
-  
-linux-aws-drivers-gpu-4.19.297-1.ph3.x86_64.rpm | size : 1.6M , sha256 : e78f92cc11e35ba1a50eb12cfd52023d05fbb0d36e9937d4c987eb6b8e3eb43c , build time : Thu, 09 Nov 2023 02:52:14 UTC
-  
-linux-aws-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 32K , sha256 : 969c76ab91d87b664c37b872ada0949d0537a887e00fac6f5a45862f5f86b87f , build time : Thu, 09 Nov 2023 02:52:14 UTC
-  
-linux-aws-oprofile-4.19.297-1.ph3.x86_64.rpm | size : 48K , sha256 : 057e16286fc1c873c111636056658ba928fa3b907e1e164e5bbf19b29874cc8c , build time : Thu, 09 Nov 2023 02:52:14 UTC
-  
-linux-aws-sound-4.19.297-1.ph3.x86_64.rpm | size : 260K , sha256 : ee00e33294b45155d9ab4cf6d16572563b86bed550ceb35907a702dbfa8797f1 , build time : Thu, 09 Nov 2023 02:52:14 UTC
