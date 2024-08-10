@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0659
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Critical']
   
 Issue date      : 2024-07-25
   
@@ -23,11 +23,9 @@ Updates of ['wget', 'httpd'] packages of Photon OS have been released.
 
 ### Critical
   
-httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)']
-
-### Moderate
-  
 wget - ['[CVE-2024-38428](https://nvd.nist.gov/vuln/detail/CVE-2024-38428)']
+  
+httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)']
 
 ## Solution
   

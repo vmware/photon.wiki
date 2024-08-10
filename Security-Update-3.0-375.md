@@ -18,34 +18,34 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bluez', 'squashfs-tools', 'util-linux', 'bindutils', 'httpd', 'go', 'nodejs', 'python3'] packages of Photon OS have been released.
+Updates of ['squashfs-tools', 'bindutils', 'util-linux', 'bluez', 'httpd', 'nodejs', 'python3', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)', '[CVE-2022-22720](https://nvd.nist.gov/vuln/detail/CVE-2022-22720)', '[CVE-2022-23943](https://nvd.nist.gov/vuln/detail/CVE-2022-23943)']
+httpd - ['[CVE-2022-22720](https://nvd.nist.gov/vuln/detail/CVE-2022-22720)', '[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)', '[CVE-2022-23943](https://nvd.nist.gov/vuln/detail/CVE-2022-23943)']
 
 ### Important
-  
-bluez - ['[CVE-2022-0204](https://nvd.nist.gov/vuln/detail/CVE-2022-0204)']
   
 squashfs-tools - ['[CVE-2021-40153](https://nvd.nist.gov/vuln/detail/CVE-2021-40153)', '[CVE-2021-41072](https://nvd.nist.gov/vuln/detail/CVE-2021-41072)']
   
 bindutils - ['[CVE-2021-25220](https://nvd.nist.gov/vuln/detail/CVE-2021-25220)']
   
-httpd - ['[CVE-2022-22719](https://nvd.nist.gov/vuln/detail/CVE-2022-22719)']
+bluez - ['[CVE-2022-0204](https://nvd.nist.gov/vuln/detail/CVE-2022-0204)']
   
-go - ['[CVE-2022-24921](https://nvd.nist.gov/vuln/detail/CVE-2022-24921)']
+httpd - ['[CVE-2022-22719](https://nvd.nist.gov/vuln/detail/CVE-2022-22719)']
   
 nodejs - ['[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)']
   
 python3 - ['[CVE-2021-3737](https://nvd.nist.gov/vuln/detail/CVE-2021-3737)']
+  
+go - ['[CVE-2022-24921](https://nvd.nist.gov/vuln/detail/CVE-2022-24921)']
 
 ### Moderate
   
-util-linux - ['[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)']
-  
 bindutils - ['[CVE-2022-0396](https://nvd.nist.gov/vuln/detail/CVE-2022-0396)']
+  
+util-linux - ['[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)']
 
 ## Solution
   
@@ -53,11 +53,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-bluez-5.58-4.ph3.x86_64.rpm | size : 2.4M , sha256 : e54cdc5681c2d04ca177ae439489a406dd4fdd6c736fb045db7fc69e3aec1ae9 , build time : Fri, 25 Mar 2022 06:23:19 UTC
-  
-bluez-devel-5.58-4.ph3.x86_64.rpm | size : 52K , sha256 : ebd5625c116721fe609d1f6ab78322ccbceed531490e5fb696971106bc3168f8 , build time : Fri, 25 Mar 2022 06:23:19 UTC
-  
 squashfs-tools-4.5.1-1.ph3.x86_64.rpm | size : 184K , sha256 : 5f9c4bb697c4f35d4250fa069bfc18acfc1462b467573a5ba5b12efffaa40096 , build time : Fri, 25 Mar 2022 06:14:23 UTC
+  
+bindutils-9.16.27-1.ph3.x86_64.rpm | size : 3.6M , sha256 : dc6c4ff5d4402a3259ff41c4a5eda084cea217452ce595b8c4a3bd469b599bb0 , build time : Fri, 25 Mar 2022 06:22:57 UTC
   
 util-linux-2.32.1-5.ph3.x86_64.rpm | size : 2.4M , sha256 : e39a1c062bd62668951c268c7e36a5294bc4d617741d021d8f59ba53f1ba245f , build time : Fri, 25 Mar 2022 06:13:52 UTC
   
@@ -67,7 +65,9 @@ util-linux-lang-2.32.1-5.ph3.x86_64.rpm | size : 2.2M , sha256 : a5ce6cf2c000c9c
   
 util-linux-libs-2.32.1-5.ph3.x86_64.rpm | size : 344K , sha256 : f09ff6fa52b4288f8eae88e3bea1443929a6d1590aea555e0966a41b73d47e9a , build time : Fri, 25 Mar 2022 06:13:52 UTC
   
-bindutils-9.16.27-1.ph3.x86_64.rpm | size : 3.6M , sha256 : dc6c4ff5d4402a3259ff41c4a5eda084cea217452ce595b8c4a3bd469b599bb0 , build time : Fri, 25 Mar 2022 06:22:57 UTC
+bluez-5.58-4.ph3.x86_64.rpm | size : 2.4M , sha256 : e54cdc5681c2d04ca177ae439489a406dd4fdd6c736fb045db7fc69e3aec1ae9 , build time : Fri, 25 Mar 2022 06:23:19 UTC
+  
+bluez-devel-5.58-4.ph3.x86_64.rpm | size : 52K , sha256 : ebd5625c116721fe609d1f6ab78322ccbceed531490e5fb696971106bc3168f8 , build time : Fri, 25 Mar 2022 06:23:19 UTC
   
 httpd-2.4.53-1.ph3.x86_64.rpm | size : 2.1M , sha256 : fcbd4c74cd6b9074f719fb91dcfb44ac7ccc7a27c9db3b0bfdd2fb2f464c07bf , build time : Fri, 25 Mar 2022 06:32:37 UTC
   
@@ -76,10 +76,6 @@ httpd-devel-2.4.53-1.ph3.x86_64.rpm | size : 208K , sha256 : 41b568e35010ddf2720
 httpd-docs-2.4.53-1.ph3.x86_64.rpm | size : 5.5M , sha256 : ce26fd57dba07d6acdc8747562c26c256967ba78b30ed385d7ecfd29bf30c825 , build time : Fri, 25 Mar 2022 06:32:37 UTC
   
 httpd-tools-2.4.53-1.ph3.x86_64.rpm | size : 20K , sha256 : 8a76b86b789eff390e007f3508a120572da8ba8b44fd1061fcd6fc79bec1d632 , build time : Fri, 25 Mar 2022 06:32:37 UTC
-  
-go-1.17.2-5.ph3.x86_64.rpm | size : 136M , sha256 : f801ecf7c460454709d6ec29d85a96b0d903da7f293f7d56ce2ea8d5eec823e7 , build time : Fri, 25 Mar 2022 06:22:00 UTC
-  
-go-md2man-2.0.0-12.ph3.x86_64.rpm | size : 768K , sha256 : 3debd6f00f71c15ee20a7702e7a714111521eb46bb53d92ed6f04e1f7e0baa42 , build time : Fri, 25 Mar 2022 06:25:53 UTC
   
 nodejs-16.14.2-1.ph3.x86_64.rpm | size : 31M , sha256 : 179eb40dca1386ba60cb07e62e7a9cfa0f372c65276c01fe4ffdf23fa29beb9c , build time : Fri, 25 Mar 2022 06:52:48 UTC
   
@@ -104,3 +100,7 @@ python3-test-3.7.5-18.ph3.x86_64.rpm | size : 3.7M , sha256 : 11a3479701c05b9dd8
 python3-tools-3.7.5-18.ph3.x86_64.rpm | size : 16K , sha256 : 068ffef5d103441274f3ef64d2c7a7ecb39b552b6156ab31d8e93e71e2098cfd , build time : Fri, 25 Mar 2022 06:18:33 UTC
   
 python3-xml-3.7.5-18.ph3.x86_64.rpm | size : 100K , sha256 : 649a21984f352cbb9dba763c00e3c959ae9e3f34f62812e8e36e7ff99031031c , build time : Fri, 25 Mar 2022 06:18:33 UTC
+  
+go-1.17.2-5.ph3.x86_64.rpm | size : 136M , sha256 : f801ecf7c460454709d6ec29d85a96b0d903da7f293f7d56ce2ea8d5eec823e7 , build time : Fri, 25 Mar 2022 06:22:00 UTC
+  
+go-md2man-2.0.0-12.ph3.x86_64.rpm | size : 768K , sha256 : 3debd6f00f71c15ee20a7702e7a714111521eb46bb53d92ed6f04e1f7e0baa42 , build time : Fri, 25 Mar 2022 06:25:53 UTC

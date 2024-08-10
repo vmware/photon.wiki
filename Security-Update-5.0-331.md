@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0331
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical']
   
 Issue date      : 2024-07-25
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['wget'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Critical
   
 wget - ['[CVE-2024-38428](https://nvd.nist.gov/vuln/detail/CVE-2024-38428)']
 
