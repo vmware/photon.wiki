@@ -37,9 +37,9 @@ subversion - ['[CVE-2018-11803](https://nvd.nist.gov/vuln/detail/CVE-2018-11803)
 
 ### Moderate
   
-openjdk8 - ['[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)', '[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)']
+openjdk8 - ['[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)']
   
-httpd - ['[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)', '[CVE-2019-10092](https://nvd.nist.gov/vuln/detail/CVE-2019-10092)']
+httpd - ['[CVE-2019-10092](https://nvd.nist.gov/vuln/detail/CVE-2019-10092)', '[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)']
   
 python2 - ['[CVE-2019-16935](https://nvd.nist.gov/vuln/detail/CVE-2019-16935)']
   
