@@ -18,31 +18,25 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-rt - ['[CVE-2022-3522](https://nvd.nist.gov/vuln/detail/CVE-2022-3522)']
   
 linux - ['[CVE-2022-3522](https://nvd.nist.gov/vuln/detail/CVE-2022-3522)']
   
 linux-aws - ['[CVE-2022-3522](https://nvd.nist.gov/vuln/detail/CVE-2022-3522)']
   
 linux-secure - ['[CVE-2022-3522](https://nvd.nist.gov/vuln/detail/CVE-2022-3522)']
+  
+linux-rt - ['[CVE-2022-3522](https://nvd.nist.gov/vuln/detail/CVE-2022-3522)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.152-5.ph4.x86_64.rpm | size : 30M , sha256 : 493d58b29de20c503588e5e3d2537848a279b6e0edf2998dae0fdd9c4705881d , build time : Thu, 01 Dec 2022 00:06:51 UTC
-  
-linux-rt-devel-5.10.152-5.ph4.x86_64.rpm | size : 12M , sha256 : c933044dbba5a24b1097b26a9e5df37d3cda02ab0497ddb96d347b5ad6797ecb , build time : Wed, 30 Nov 2022 19:47:39 UTC
-  
-linux-rt-docs-5.10.152-5.ph4.x86_64.rpm | size : 7.8M , sha256 : be685dc7e6f400541052ea287e0e27536a4ed6a3888e9eb6093dd48c2fcfc45d , build time : Wed, 30 Nov 2022 19:47:39 UTC
   
 linux-5.10.152-5.ph4.x86_64.rpm | size : 31M , sha256 : 41e890f9bb3a6b9ce20617d596a8cb6e176441faf689ab531b35c1513fc6a53e , build time : Thu, 01 Dec 2022 00:12:05 UTC
   
@@ -109,3 +103,9 @@ linux-secure-5.10.152-5.ph4.x86_64.rpm | size : 26M , sha256 : 1f9506f166e2c0733
 linux-secure-devel-5.10.152-5.ph4.x86_64.rpm | size : 12M , sha256 : 27264997198a5b0b811ee26534726d874b58e34d02854d9581c1cf23897f92bf , build time : Wed, 30 Nov 2022 19:43:47 UTC
   
 linux-secure-docs-5.10.152-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 00f43a68133dc24d909be440e7dad6dfc4602fc5276fb09dc17288f5dd893ae2 , build time : Wed, 30 Nov 2022 19:43:47 UTC
+  
+linux-rt-5.10.152-5.ph4.x86_64.rpm | size : 30M , sha256 : 493d58b29de20c503588e5e3d2537848a279b6e0edf2998dae0fdd9c4705881d , build time : Thu, 01 Dec 2022 00:06:51 UTC
+  
+linux-rt-devel-5.10.152-5.ph4.x86_64.rpm | size : 12M , sha256 : c933044dbba5a24b1097b26a9e5df37d3cda02ab0497ddb96d347b5ad6797ecb , build time : Wed, 30 Nov 2022 19:47:39 UTC
+  
+linux-rt-docs-5.10.152-5.ph4.x86_64.rpm | size : 7.8M , sha256 : be685dc7e6f400541052ea287e0e27536a4ed6a3888e9eb6093dd48c2fcfc45d , build time : Wed, 30 Nov 2022 19:47:39 UTC
