@@ -18,41 +18,35 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-secure - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
   
 linux-aws - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
   
 linux-rt - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
   
 linux - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
+  
+linux-secure - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
 
 ### Moderate
-  
-linux-secure - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)']
   
 linux-aws - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)']
   
 linux-rt - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)']
   
 linux - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)']
+  
+linux-secure - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.52-1.ph4.x86_64.rpm | size : 26M , sha256 : 694ff86cdedbf2c7c11ebccfa850d8f63fc09a3dfeb771650e0d79629b269445 , build time : Tue, 10 Aug 2021 04:40:09 UTC
-  
-linux-secure-devel-5.10.52-1.ph4.x86_64.rpm | size : 12M , sha256 : 1808ec4342df9b719f442989dba10814c677966d3bf13316651823fe37fd661b , build time : Tue, 10 Aug 2021 02:54:05 UTC
-  
-linux-secure-docs-5.10.52-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 181107889212f284ffb91915438a55016f0fd68e4962ff02714cf0e2ce69ef8b , build time : Tue, 10 Aug 2021 02:54:05 UTC
   
 linux-aws-5.10.52-1.ph4.x86_64.rpm | size : 23M , sha256 : 8978c9513e647e00ce729b96c015669e871eea2590cdfd3fd2ac1a492f68cb0f , build time : Tue, 10 Aug 2021 02:54:19 UTC
   
@@ -121,3 +115,9 @@ linux-secure-devel-5.10.52-1.ph4.x86_64.rpm | size : 12M , sha256 : 1808ec4342df
 linux-secure-docs-5.10.52-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 181107889212f284ffb91915438a55016f0fd68e4962ff02714cf0e2ce69ef8b , build time : Tue, 10 Aug 2021 02:54:05 UTC
   
 linux-tools-5.10.52-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 4126b0a1dcb40304e619daedc2a4f36fafbd1811f35cf4c86a762d5665b6e2c8 , build time : Tue, 10 Aug 2021 02:54:44 UTC
+  
+linux-secure-5.10.52-1.ph4.x86_64.rpm | size : 26M , sha256 : 694ff86cdedbf2c7c11ebccfa850d8f63fc09a3dfeb771650e0d79629b269445 , build time : Tue, 10 Aug 2021 04:40:09 UTC
+  
+linux-secure-devel-5.10.52-1.ph4.x86_64.rpm | size : 12M , sha256 : 1808ec4342df9b719f442989dba10814c677966d3bf13316651823fe37fd661b , build time : Tue, 10 Aug 2021 02:54:05 UTC
+  
+linux-secure-docs-5.10.52-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 181107889212f284ffb91915438a55016f0fd68e4962ff02714cf0e2ce69ef8b , build time : Tue, 10 Aug 2021 02:54:05 UTC

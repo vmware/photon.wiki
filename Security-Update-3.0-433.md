@@ -18,35 +18,33 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['squid', 'linux', 'linux-esx', 'python3', 'linux-rt', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux', 'python3', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'squid'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
-linux-esx - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
-  
 linux-rt - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
 linux-secure - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
 linux-aws - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
+  
+linux-esx - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
 
 ### Moderate
   
-squid - ['[CVE-2021-46784](https://nvd.nist.gov/vuln/detail/CVE-2021-46784)']
-  
 python3 - ['[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)']
+  
+squid - ['[CVE-2021-46784](https://nvd.nist.gov/vuln/detail/CVE-2021-46784)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-squid-4.17-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 72d13eedc01bfdcfc2134234ebb5e49d65d3e20a8f69868fec92ad6f045bbc85 , build time : Thu, 11 Aug 2022 03:07:35 UTC
   
 linux-4.19.247-13.ph3.x86_64.rpm | size : 23M , sha256 : 1c9e63e65a072c46cad9264453d57c3b919d2f16596bb30a57f38f8f250238f0 , build time : Thu, 11 Aug 2022 04:01:02 UTC
   
@@ -106,14 +104,6 @@ linux-secure-lkcm-4.19.247-12.ph3.x86_64.rpm | size : 36K , sha256 : 0815ed03ec3
   
 linux-tools-4.19.247-13.ph3.x86_64.rpm | size : 9.8M , sha256 : 3e1217cab2d234a98aa6debf5779692f444b02b2796a55e0fe6dcbee4cd9e67b , build time : Thu, 11 Aug 2022 03:21:33 UTC
   
-linux-esx-4.19.247-14.ph3.x86_64.rpm | size : 11M , sha256 : a00c9be7b037cc2a45fd3317183dc731f75f5ca0dc88a9d2bf2be2a708330ea3 , build time : Thu, 11 Aug 2022 04:01:49 UTC
-  
-linux-esx-devel-4.19.247-14.ph3.x86_64.rpm | size : 13M , sha256 : b280f5a7c4a6dbcd814d2007041d329ba8304b50d501139895f1b1473ffa3d48 , build time : Thu, 11 Aug 2022 03:14:54 UTC
-  
-linux-esx-docs-4.19.247-14.ph3.x86_64.rpm | size : 8.3M , sha256 : 2d55a6be97ec2d9340d1516af84fabd98135df1a642013f62c67851989dfaf65 , build time : Thu, 11 Aug 2022 03:14:54 UTC
-  
-linux-esx-hmacgen-4.19.247-14.ph3.x86_64.rpm | size : 44K , sha256 : 4a928b1237797ec5a9a879ce493cc22b3d300461021d2b420078bce6ea350950 , build time : Thu, 11 Aug 2022 03:14:54 UTC
-  
 python3-3.7.5-19.ph3.x86_64.rpm | size : 1.2M , sha256 : 57d4812f48a1bc006a4915d83c19dc4dbf0bf00c139934676900bd5dc7aa43ab , build time : Thu, 11 Aug 2022 02:37:17 UTC
   
 python3-curses-3.7.5-19.ph3.x86_64.rpm | size : 60K , sha256 : cd8561c50da6f5fee0e0e9c7150a821de90c4152289be0705fade917adb61176 , build time : Thu, 11 Aug 2022 02:37:17 UTC
@@ -161,3 +151,13 @@ linux-aws-hmacgen-4.19.247-13.ph3.x86_64.rpm | size : 28K , sha256 : bed96f15c59
 linux-aws-oprofile-4.19.247-13.ph3.x86_64.rpm | size : 44K , sha256 : 91d5693a178b8a0a3246dc5112354eefaa017e4d5d0f4ee5160c92b3aabd2161 , build time : Thu, 11 Aug 2022 03:18:34 UTC
   
 linux-aws-sound-4.19.247-13.ph3.x86_64.rpm | size : 256K , sha256 : 0ac69077b2809b8a959c97a2ee0a479b6dbbd4e784c7af7f1a3fa6bfe9e0a548 , build time : Thu, 11 Aug 2022 03:18:34 UTC
+  
+linux-esx-4.19.247-14.ph3.x86_64.rpm | size : 11M , sha256 : a00c9be7b037cc2a45fd3317183dc731f75f5ca0dc88a9d2bf2be2a708330ea3 , build time : Thu, 11 Aug 2022 04:01:49 UTC
+  
+linux-esx-devel-4.19.247-14.ph3.x86_64.rpm | size : 13M , sha256 : b280f5a7c4a6dbcd814d2007041d329ba8304b50d501139895f1b1473ffa3d48 , build time : Thu, 11 Aug 2022 03:14:54 UTC
+  
+linux-esx-docs-4.19.247-14.ph3.x86_64.rpm | size : 8.3M , sha256 : 2d55a6be97ec2d9340d1516af84fabd98135df1a642013f62c67851989dfaf65 , build time : Thu, 11 Aug 2022 03:14:54 UTC
+  
+linux-esx-hmacgen-4.19.247-14.ph3.x86_64.rpm | size : 44K , sha256 : 4a928b1237797ec5a9a879ce493cc22b3d300461021d2b420078bce6ea350950 , build time : Thu, 11 Aug 2022 03:14:54 UTC
+  
+squid-4.17-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 72d13eedc01bfdcfc2134234ebb5e49d65d3e20a8f69868fec92ad6f045bbc85 , build time : Thu, 11 Aug 2022 03:07:35 UTC

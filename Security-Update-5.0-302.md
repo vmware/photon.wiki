@@ -27,7 +27,7 @@ go - ['[CVE-2024-24790](https://nvd.nist.gov/vuln/detail/CVE-2024-24790)']
 
 ### Moderate
   
-nginx - ['[CVE-2024-35200](https://nvd.nist.gov/vuln/detail/CVE-2024-35200)', '[CVE-2024-31079](https://nvd.nist.gov/vuln/detail/CVE-2024-31079)', '[CVE-2024-34161](https://nvd.nist.gov/vuln/detail/CVE-2024-34161)', '[CVE-2024-32760](https://nvd.nist.gov/vuln/detail/CVE-2024-32760)']
+nginx - ['[CVE-2024-32760](https://nvd.nist.gov/vuln/detail/CVE-2024-32760)', '[CVE-2024-35200](https://nvd.nist.gov/vuln/detail/CVE-2024-35200)', '[CVE-2024-31079](https://nvd.nist.gov/vuln/detail/CVE-2024-31079)', '[CVE-2024-34161](https://nvd.nist.gov/vuln/detail/CVE-2024-34161)']
   
 go - ['[CVE-2024-24789](https://nvd.nist.gov/vuln/detail/CVE-2024-24789)']
 

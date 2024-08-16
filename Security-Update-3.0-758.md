@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
   
-linux-esx - ['[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
-  
 linux-rt - ['[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
   
 linux-secure - ['[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
   
 linux-aws - ['[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
+  
+linux-esx - ['[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.311-4.ph3.x86_64.rpm | size : 23M , sha256 : 65760a07c630f31273bf841bf908d408c5cbb1444c99b8c99e0882ac60539798 , build time : Wed, 08 May 2024 12:37:24 UTC
@@ -130,14 +130,6 @@ linux-secure-lkcm-4.19.311-4.ph3.x86_64.rpm | size : 44K , sha256 : 06f1ca91dcde
   
 linux-tools-4.19.311-4.ph3.x86_64.rpm | size : 9.8M , sha256 : ba3d97727d7d90f68b0124c3a4d296ecea0b728e885e2adf0708a22800485fa6 , build time : Wed, 08 May 2024 11:52:47 UTC
   
-linux-esx-4.19.311-4.ph3.x86_64.rpm | size : 12M , sha256 : e24511e14327be2c3d15a13679f400e722b973e868c8d40f0a013f1ad5e80963 , build time : Wed, 08 May 2024 12:38:44 UTC
-  
-linux-esx-devel-4.19.311-4.ph3.x86_64.rpm | size : 13M , sha256 : 9974670b4f473e345f0f0c59ef0f714ac66470e52361456d0c3b9b54cb5dd994 , build time : Wed, 08 May 2024 11:48:29 UTC
-  
-linux-esx-docs-4.19.311-4.ph3.x86_64.rpm | size : 8.3M , sha256 : 446826d3cba4edf72781f793857cb2167d006345571006dff91bd2796eaf9d5d , build time : Wed, 08 May 2024 11:48:29 UTC
-  
-linux-esx-hmacgen-4.19.311-4.ph3.x86_64.rpm | size : 52K , sha256 : 4f90bb34b2bdbafc556281e9547a15e57f625a8aa124c083060c8ef574c0d3e6 , build time : Wed, 08 May 2024 11:48:29 UTC
-  
 linux-rt-4.19.311-4.ph3.x86_64.rpm | size : 21M , sha256 : 409ba00624a43e06094bc0f6133451a82166eb001e3893add248fb4dcc77286c , build time : Wed, 08 May 2024 12:38:28 UTC
   
 linux-rt-devel-4.19.311-4.ph3.x86_64.rpm | size : 13M , sha256 : 4ce11ad980003f8940abad407f6712bd3c5bc79b42f58e9db02981b12543752e , build time : Wed, 08 May 2024 11:52:53 UTC
@@ -199,3 +191,11 @@ linux-aws-hmacgen-4.19.311-4.ph3.x86_64.rpm | size : 32K , sha256 : 2cde53129541
 linux-aws-oprofile-4.19.311-4.ph3.x86_64.rpm | size : 48K , sha256 : 522c91aa16615007f72fe3306793578207ffd8b0ed04bcdd52e5d5520c08297e , build time : Wed, 08 May 2024 11:49:14 UTC
   
 linux-aws-sound-4.19.311-4.ph3.x86_64.rpm | size : 264K , sha256 : 48f2770f51440d3559c8d1b38065afa8edc3e898e900d57c7463bd363bafaa64 , build time : Wed, 08 May 2024 11:49:14 UTC
+  
+linux-esx-4.19.311-4.ph3.x86_64.rpm | size : 12M , sha256 : e24511e14327be2c3d15a13679f400e722b973e868c8d40f0a013f1ad5e80963 , build time : Wed, 08 May 2024 12:38:44 UTC
+  
+linux-esx-devel-4.19.311-4.ph3.x86_64.rpm | size : 13M , sha256 : 9974670b4f473e345f0f0c59ef0f714ac66470e52361456d0c3b9b54cb5dd994 , build time : Wed, 08 May 2024 11:48:29 UTC
+  
+linux-esx-docs-4.19.311-4.ph3.x86_64.rpm | size : 8.3M , sha256 : 446826d3cba4edf72781f793857cb2167d006345571006dff91bd2796eaf9d5d , build time : Wed, 08 May 2024 11:48:29 UTC
+  
+linux-esx-hmacgen-4.19.311-4.ph3.x86_64.rpm | size : 52K , sha256 : 4f90bb34b2bdbafc556281e9547a15e57f625a8aa124c083060c8ef574c0d3e6 , build time : Wed, 08 May 2024 11:48:29 UTC
