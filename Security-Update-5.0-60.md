@@ -27,13 +27,13 @@ gdb - ['[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)']
 
 ### Important
   
-gdb - ['[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)']
+gdb - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)']
   
 xinetd - ['[CVE-2013-4342](https://nvd.nist.gov/vuln/detail/CVE-2013-4342)']
 
 ### Moderate
   
-gdb - ['[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2023-25586](https://nvd.nist.gov/vuln/detail/CVE-2023-25586)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)']
+gdb - ['[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2023-25586](https://nvd.nist.gov/vuln/detail/CVE-2023-25586)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
 
 ## Solution
   
