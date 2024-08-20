@@ -23,13 +23,13 @@ Updates of ['libssh', 'vim', 'xerces-c'] packages of Photon OS have been release
 
 ### Important
   
-vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4751](https://nvd.nist.gov/vuln/detail/CVE-2023-4751)']
+vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4751](https://nvd.nist.gov/vuln/detail/CVE-2023-4751)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)']
   
 xerces-c - ['[CVE-2012-0880](https://nvd.nist.gov/vuln/detail/CVE-2012-0880)']
 
 ### Moderate
   
-libssh - ['[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)', '[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)']
+libssh - ['[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)', '[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)']
 
 ## Solution
   

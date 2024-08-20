@@ -29,9 +29,9 @@ linux-aws - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)'
 
 ### Moderate
   
-linux - ['[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)']
+linux - ['[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)']
   
-linux-aws - ['[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)']
+linux-aws - ['[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)']
   
 libxml2 - ['[CVE-2024-34459](https://nvd.nist.gov/vuln/detail/CVE-2024-34459)']
 
