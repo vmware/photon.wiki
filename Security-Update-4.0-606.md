@@ -27,7 +27,7 @@ suricata - ['[CVE-2024-32663](https://nvd.nist.gov/vuln/detail/CVE-2024-32663)']
 
 ### Moderate
   
-suricata - ['[CVE-2024-32664](https://nvd.nist.gov/vuln/detail/CVE-2024-32664)', '[CVE-2024-32867](https://nvd.nist.gov/vuln/detail/CVE-2024-32867)']
+suricata - ['[CVE-2024-32867](https://nvd.nist.gov/vuln/detail/CVE-2024-32867)', '[CVE-2024-32664](https://nvd.nist.gov/vuln/detail/CVE-2024-32664)']
 
 ## Solution
   

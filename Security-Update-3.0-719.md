@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'linux-rt', 'libtiff', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-rt', 'libtiff', 'linux', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-aws - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
   
 linux-secure - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
   
@@ -31,30 +29,18 @@ linux-rt - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '
   
 libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
   
-linux - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)']
+linux - ['[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
   
 linux-esx - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+  
+linux-aws - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux-rt', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.305-1.ph3.x86_64.rpm | size : 17M , sha256 : e854a924bd067360526ce22093f6367f5d22fff3b2cb53f1db95fd9a68d1cf56 , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-linux-aws-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : b2674340d4283b966cec5aef180c1dbd8a607de6a7bd7274851aead0bdce1092 , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-linux-aws-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 32bd739a4be50634bd95a54172cfea18c2db3e5ca1b86296f9646c181b4a7a05 , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-linux-aws-drivers-gpu-4.19.305-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 6caacacf362c52b73678902da03dd863f6bb8572e88f3dc5ca290e4cc6c41b37 , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-linux-aws-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 32K , sha256 : ebbb1a4b2d77de709da537a0e0d3b7d481d7e5c32efa2ab1bd3e5ec85de5913e , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-linux-aws-oprofile-4.19.305-1.ph3.x86_64.rpm | size : 48K , sha256 : 1118dce334c9b69841204c8ad20a0e0dfbd71f9a9146d5fa83f8d167ef09ba02 , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-linux-aws-sound-4.19.305-1.ph3.x86_64.rpm | size : 260K , sha256 : 9f127f81337245f18e71be8b9968b669d0ab9125720ca8e8f20e4c945bc9c355 , build time : Tue, 30 Jan 2024 08:49:21 UTC
   
 linux-secure-4.19.305-1.ph3.x86_64.rpm | size : 24M , sha256 : e0cd548cc99a66cb36215c6a2bb6e27a895cf4cabe00d9acd7b23974fa91bb79 , build time : Tue, 30 Jan 2024 11:54:42 UTC
   
@@ -199,3 +185,17 @@ linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f
 linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
   
 linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-aws-4.19.305-1.ph3.x86_64.rpm | size : 17M , sha256 : e854a924bd067360526ce22093f6367f5d22fff3b2cb53f1db95fd9a68d1cf56 , build time : Tue, 30 Jan 2024 08:49:21 UTC
+  
+linux-aws-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : b2674340d4283b966cec5aef180c1dbd8a607de6a7bd7274851aead0bdce1092 , build time : Tue, 30 Jan 2024 08:49:21 UTC
+  
+linux-aws-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 32bd739a4be50634bd95a54172cfea18c2db3e5ca1b86296f9646c181b4a7a05 , build time : Tue, 30 Jan 2024 08:49:21 UTC
+  
+linux-aws-drivers-gpu-4.19.305-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 6caacacf362c52b73678902da03dd863f6bb8572e88f3dc5ca290e4cc6c41b37 , build time : Tue, 30 Jan 2024 08:49:21 UTC
+  
+linux-aws-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 32K , sha256 : ebbb1a4b2d77de709da537a0e0d3b7d481d7e5c32efa2ab1bd3e5ec85de5913e , build time : Tue, 30 Jan 2024 08:49:21 UTC
+  
+linux-aws-oprofile-4.19.305-1.ph3.x86_64.rpm | size : 48K , sha256 : 1118dce334c9b69841204c8ad20a0e0dfbd71f9a9146d5fa83f8d167ef09ba02 , build time : Tue, 30 Jan 2024 08:49:21 UTC
+  
+linux-aws-sound-4.19.305-1.ph3.x86_64.rpm | size : 260K , sha256 : 9f127f81337245f18e71be8b9968b669d0ab9125720ca8e8f20e4c945bc9c355 , build time : Tue, 30 Jan 2024 08:49:21 UTC
