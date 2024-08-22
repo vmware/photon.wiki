@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['strongswan', 'linux-secure', 'linux-rt', 'linux', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-secure', 'strongswan', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ strongswan - ['[CVE-2021-45079](https://nvd.nist.gov/vuln/detail/CVE-2021-45079)
 
 ### Important
   
-linux-secure - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
+linux - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux-rt - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
-linux - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
+linux-secure - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux-esx - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
@@ -41,22 +41,8 @@ linux-aws - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-strongswan-5.9.0-4.ph4.x86_64.rpm | size : 1012K , sha256 : 2e6fb4f0981edf8e9c3d70c3334094c56d08d0575b307c0855b8ca306ac236b1 , build time : Fri, 11 Feb 2022 02:53:52 UTC
-  
-linux-secure-5.10.93-5.ph4.x86_64.rpm | size : 26M , sha256 : e42d2c885f5c055e25a1da690ee13304ebb7c81910c042c7af352a615543dfed , build time : Fri, 11 Feb 2022 04:41:58 UTC
-  
-linux-secure-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 754e94c1e00370ab49b8a938487181de60a0bd123109ddb62eabfceb16377065 , build time : Fri, 11 Feb 2022 02:53:59 UTC
-  
-linux-secure-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : ac0da4f8ce14518f87bf4eacc7fbdc8c46f1f1b8a9c887bf502f48ce000d0b65 , build time : Fri, 11 Feb 2022 02:53:59 UTC
-  
-linux-rt-5.10.93-5.ph4.x86_64.rpm | size : 28M , sha256 : a33a6a6d29c42c1008cd7bcab52946cc72706668ac8c5bf05fa97ab8424705bf , build time : Fri, 11 Feb 2022 04:42:53 UTC
-  
-linux-rt-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 09d83bce2830a3dfe1c23b0ea2dbc2a1bf852edef65b7a2b640f743b3d6155bd , build time : Fri, 11 Feb 2022 02:56:23 UTC
-  
-linux-rt-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 05eb8a65ecad0d9552526a1fc8b1616b519f145eb27065ef32a63f0ced25b23b , build time : Fri, 11 Feb 2022 02:56:23 UTC
   
 linux-5.10.93-5.ph4.x86_64.rpm | size : 29M , sha256 : 1a5f140bd3f7fdae249897165a90658a17f45b36246f74d4cb1ba2cb52b8b53f , build time : Fri, 11 Feb 2022 04:41:37 UTC
   
@@ -105,6 +91,20 @@ linux-secure-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 754e94c1e003
 linux-secure-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : ac0da4f8ce14518f87bf4eacc7fbdc8c46f1f1b8a9c887bf502f48ce000d0b65 , build time : Fri, 11 Feb 2022 02:53:59 UTC
   
 linux-tools-5.10.93-5.ph4.x86_64.rpm | size : 1.7M , sha256 : dbd36934b2c6a33e172505f38e00f07a14fb0d7e962fe6a2dddcd6cd6538113e , build time : Fri, 11 Feb 2022 02:55:53 UTC
+  
+linux-rt-5.10.93-5.ph4.x86_64.rpm | size : 28M , sha256 : a33a6a6d29c42c1008cd7bcab52946cc72706668ac8c5bf05fa97ab8424705bf , build time : Fri, 11 Feb 2022 04:42:53 UTC
+  
+linux-rt-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 09d83bce2830a3dfe1c23b0ea2dbc2a1bf852edef65b7a2b640f743b3d6155bd , build time : Fri, 11 Feb 2022 02:56:23 UTC
+  
+linux-rt-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 05eb8a65ecad0d9552526a1fc8b1616b519f145eb27065ef32a63f0ced25b23b , build time : Fri, 11 Feb 2022 02:56:23 UTC
+  
+linux-secure-5.10.93-5.ph4.x86_64.rpm | size : 26M , sha256 : e42d2c885f5c055e25a1da690ee13304ebb7c81910c042c7af352a615543dfed , build time : Fri, 11 Feb 2022 04:41:58 UTC
+  
+linux-secure-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 754e94c1e00370ab49b8a938487181de60a0bd123109ddb62eabfceb16377065 , build time : Fri, 11 Feb 2022 02:53:59 UTC
+  
+linux-secure-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : ac0da4f8ce14518f87bf4eacc7fbdc8c46f1f1b8a9c887bf502f48ce000d0b65 , build time : Fri, 11 Feb 2022 02:53:59 UTC
+  
+strongswan-5.9.0-4.ph4.x86_64.rpm | size : 1012K , sha256 : 2e6fb4f0981edf8e9c3d70c3334094c56d08d0575b307c0855b8ca306ac236b1 , build time : Fri, 11 Feb 2022 02:53:52 UTC
   
 linux-esx-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 35af3c5d429156021e7ff4be5a46def497b000f0c2c2e53f7212fe062bd9955d , build time : Fri, 11 Feb 2022 04:42:03 UTC
   
