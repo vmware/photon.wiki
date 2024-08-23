@@ -23,7 +23,7 @@ Updates of ['binutils'] packages of Photon OS have been released.
 
 ### Moderate
   
-binutils - ['[CVE-2019-9074](https://nvd.nist.gov/vuln/detail/CVE-2019-9074)', '[CVE-2019-9071](https://nvd.nist.gov/vuln/detail/CVE-2019-9071)', '[CVE-2018-20671](https://nvd.nist.gov/vuln/detail/CVE-2018-20671)', '[CVE-2019-9073](https://nvd.nist.gov/vuln/detail/CVE-2019-9073)', '[CVE-2018-20623](https://nvd.nist.gov/vuln/detail/CVE-2018-20623)', '[CVE-2018-20651](https://nvd.nist.gov/vuln/detail/CVE-2018-20651)']
+binutils - ['[CVE-2018-20671](https://nvd.nist.gov/vuln/detail/CVE-2018-20671)', '[CVE-2018-20651](https://nvd.nist.gov/vuln/detail/CVE-2018-20651)', '[CVE-2019-9071](https://nvd.nist.gov/vuln/detail/CVE-2019-9071)', '[CVE-2018-20623](https://nvd.nist.gov/vuln/detail/CVE-2018-20623)', '[CVE-2019-9073](https://nvd.nist.gov/vuln/detail/CVE-2019-9073)', '[CVE-2019-9074](https://nvd.nist.gov/vuln/detail/CVE-2019-9074)']
 
 ## Solution
   
