@@ -18,34 +18,40 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['calico', 'go', 'pmd-ng', 'samba-client', 'bindutils'] packages of Photon OS have been released.
+Updates of ['bindutils', 'calico', 'go', 'pmd-ng', 'samba-client'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-calico - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
+calico - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
   
-go - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
+go - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
   
-pmd-ng - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)']
+pmd-ng - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)']
 
 ### Important
+  
+bindutils - ['[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)', '[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)']
   
 calico - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
   
 go - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
   
-pmd-ng - ['[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)']
+pmd-ng - ['[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)']
   
 samba-client - ['[CVE-2020-25720](https://nvd.nist.gov/vuln/detail/CVE-2020-25720)']
-  
-bindutils - ['[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)', '[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+bindutils-9.19.14-1.ph5.x86_64.rpm | size : 540K , sha256 : 6d500c46a1564386beb364f030b8c7bf5deef22c17c83da85df5fe0e00bd2bf3 , build time : Fri, 23 Jun 2023 11:38:58 UTC
+  
+bindutils-devel-9.19.14-1.ph5.x86_64.rpm | size : 320K , sha256 : 729c5cc4f9c53f145c9e307220936b0b4dfeab5a398a27ac26a3260a3a60554c , build time : Fri, 23 Jun 2023 11:38:58 UTC
+  
+bindutils-libs-9.19.14-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 9e0b04d5a398fa67b73b822745a8fc6d4a4db271eb241e979eabf22212a7f468 , build time : Fri, 23 Jun 2023 11:38:58 UTC
   
 calico-3.25.0-5.ph5.x86_64.rpm | size : 15M , sha256 : b79233970d882fe71cf734f9ad783e524b8d78a7b9a5c4ca05dc7da12524dc3d , build time : Fri, 23 Jun 2023 11:44:24 UTC
   
@@ -72,9 +78,3 @@ samba-client-4.18.3-1.ph5.x86_64.rpm | size : 1.2M , sha256 : f45f8293311bad022c
 samba-client-devel-4.18.3-1.ph5.x86_64.rpm | size : 212K , sha256 : 27384e4da63525e4bcd38827c691c1fa4f51d5d4df8241daa1d51ed4637d8649 , build time : Fri, 23 Jun 2023 11:41:58 UTC
   
 samba-client-libs-4.18.3-1.ph5.x86_64.rpm | size : 6.2M , sha256 : ed6bbc6e1c46c7520fb8c056c90e03f242e69624ac6d89501e56874757dcc7ef , build time : Fri, 23 Jun 2023 11:41:58 UTC
-  
-bindutils-9.19.14-1.ph5.x86_64.rpm | size : 540K , sha256 : 6d500c46a1564386beb364f030b8c7bf5deef22c17c83da85df5fe0e00bd2bf3 , build time : Fri, 23 Jun 2023 11:38:58 UTC
-  
-bindutils-devel-9.19.14-1.ph5.x86_64.rpm | size : 320K , sha256 : 729c5cc4f9c53f145c9e307220936b0b4dfeab5a398a27ac26a3260a3a60554c , build time : Fri, 23 Jun 2023 11:38:58 UTC
-  
-bindutils-libs-9.19.14-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 9e0b04d5a398fa67b73b822745a8fc6d4a4db271eb241e979eabf22212a7f468 , build time : Fri, 23 Jun 2023 11:38:58 UTC

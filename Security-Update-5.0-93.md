@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['syslog-ng', 'redis', 'openvswitch', 'python3', 'apache-tomcat'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'python3', 'redis', 'syslog-ng', 'apache-tomcat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-syslog-ng - ['[CVE-2022-38725](https://nvd.nist.gov/vuln/detail/CVE-2022-38725)']
-  
 openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
   
 python3 - ['[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)', '[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)', '[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)']
+  
+syslog-ng - ['[CVE-2022-38725](https://nvd.nist.gov/vuln/detail/CVE-2022-38725)']
   
 apache-tomcat - ['[CVE-2023-34981](https://nvd.nist.gov/vuln/detail/CVE-2023-34981)']
 
@@ -44,12 +44,6 @@ redis - ['[CVE-2023-41053](https://nvd.nist.gov/vuln/detail/CVE-2023-41053)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-syslog-ng-3.37.1-3.ph5.x86_64.rpm | size : 996K , sha256 : b7fa37062cd1a0357973d5c999634f60f32a065453bdb7cfc5e32ab885ba16f9 , build time : Tue, 12 Sep 2023 18:32:07 UTC
-  
-syslog-ng-devel-3.37.1-3.ph5.x86_64.rpm | size : 136K , sha256 : 726b3008027d43b3b7eeba37a83a1e40e0864952ce99b794518f614dc0c75374 , build time : Tue, 12 Sep 2023 18:32:07 UTC
-  
-redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
   
 openvswitch-3.0.2-3.ph5.x86_64.rpm | size : 2.7M , sha256 : 9b6ce3f9ce1f20cc644f2d70c633a9476954ac3639755eab10415b9018d4d3e4 , build time : Tue, 12 Sep 2023 18:31:56 UTC
   
@@ -82,6 +76,12 @@ python3-test-3.11.0-9.ph5.x86_64.rpm | size : 3.3M , sha256 : e95074f54b9c0e0ec8
 python3-tools-3.11.0-9.ph5.x86_64.rpm | size : 148K , sha256 : 054fef723805d3c0575a3ee3613e951f9d0a4fc6db9407634143273d8b6b600a , build time : Tue, 12 Sep 2023 18:16:33 UTC
   
 python3-xml-3.11.0-9.ph5.x86_64.rpm | size : 96K , sha256 : f4c3e9df267573be26f90fc73fcaca11d2b2d65e049139830316f7812b95c69a , build time : Tue, 12 Sep 2023 18:16:33 UTC
+  
+redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
+  
+syslog-ng-3.37.1-3.ph5.x86_64.rpm | size : 996K , sha256 : b7fa37062cd1a0357973d5c999634f60f32a065453bdb7cfc5e32ab885ba16f9 , build time : Tue, 12 Sep 2023 18:32:07 UTC
+  
+syslog-ng-devel-3.37.1-3.ph5.x86_64.rpm | size : 136K , sha256 : 726b3008027d43b3b7eeba37a83a1e40e0864952ce99b794518f614dc0c75374 , build time : Tue, 12 Sep 2023 18:32:07 UTC
   
 apache-tomcat-10.1.13-1.ph5.noarch.rpm | size : 9.5M , sha256 : 79d6f43209446bd6c19966caf3426a2e046ad4317986402f37a7e4436b6b1dcb , build time : Tue, 12 Sep 2023 19:39:50 UTC
   
