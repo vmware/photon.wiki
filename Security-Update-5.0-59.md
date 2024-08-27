@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['wireshark', 'linux-rt', 'pcre2', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'pcre2', 'linux-secure', 'linux', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -33,13 +33,13 @@ linux - ['[CVE-2022-48502](https://nvd.nist.gov/vuln/detail/CVE-2022-48502)', '[
 
 ### Moderate
   
-wireshark - ['[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)', '[CVE-2023-2952](https://nvd.nist.gov/vuln/detail/CVE-2023-2952)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
+linux-rt - ['[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)']
   
-linux-rt - ['[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)']
+linux-secure - ['[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)']
   
-linux-secure - ['[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)']
+linux - ['[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)']
   
-linux - ['[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)']
+wireshark - ['[CVE-2023-2952](https://nvd.nist.gov/vuln/detail/CVE-2023-2952)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)', '[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)']
 
 ## Solution
   
@@ -47,10 +47,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-wireshark-4.0.7-1.ph5.x86_64.rpm | size : 26M , sha256 : 7046d1bf635dafd93ca23291a9bdcf198b018fe2f831dfb89814f3e5e45538b9 , build time : Thu, 27 Jul 2023 21:35:27 UTC
-  
-wireshark-devel-4.0.7-1.ph5.x86_64.rpm | size : 928K , sha256 : 405887c4df77670c02bf763826efd123556e92b26226d3c11a299d57384d89e4 , build time : Thu, 27 Jul 2023 21:35:27 UTC
   
 linux-rt-6.1.41-1.ph5.x86_64.rpm | size : 32M , sha256 : ff39f50cb0ad82895cf633daa0257fe4eac5fec022804292e2cd70f064e9b14a , build time : Thu, 27 Jul 2023 23:13:22 UTC
   
@@ -103,3 +99,7 @@ linux-secure-devel-6.1.41-1.ph5.x86_64.rpm | size : 12M , sha256 : 5ac42668c3e4b
 linux-secure-docs-6.1.41-1.ph5.x86_64.rpm | size : 9.3M , sha256 : f033a737a21f388745cd251faa5dce74313b167e77e2c11fbb9713594237c636 , build time : Thu, 27 Jul 2023 21:43:39 UTC
   
 linux-tools-6.1.41-1.ph5.x86_64.rpm | size : 2.2M , sha256 : d7365ccd25ef495e3c9d0189508031e6b9a8e8fb091e28fc7971055dbe7b0915 , build time : Thu, 27 Jul 2023 21:43:58 UTC
+  
+wireshark-4.0.7-1.ph5.x86_64.rpm | size : 26M , sha256 : 7046d1bf635dafd93ca23291a9bdcf198b018fe2f831dfb89814f3e5e45538b9 , build time : Thu, 27 Jul 2023 21:35:27 UTC
+  
+wireshark-devel-4.0.7-1.ph5.x86_64.rpm | size : 928K , sha256 : 405887c4df77670c02bf763826efd123556e92b26226d3c11a299d57384d89e4 , build time : Thu, 27 Jul 2023 21:35:27 UTC
