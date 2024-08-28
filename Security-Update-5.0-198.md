@@ -18,32 +18,32 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssl', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['openssl', 'linux-rt', 'linux-secure', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux-rt - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
-linux - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux-secure - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
-linux-secure - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
 
 ### Moderate
   
 openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
   
-linux-rt - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
+linux-rt - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
-linux - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
+linux-secure - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
-linux-secure - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
+linux - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 openssl-3.0.9-10.ph5.x86_64.rpm | size : 344K , sha256 : 180a86a770fa5c0d115e98e98bb44a3eed94d57426ad110a32c3a308901580e0 , build time : Sun, 04 Feb 2024 21:33:23 UTC
@@ -95,6 +95,12 @@ linux-rt-drivers-intel-ice-docs-1.11.14-1.0601075001.ph5.x86_64.rpm | size : 12K
 linux-rt-drivers-intel-ice-docs-1.12.7-1.0601075001.ph5.x86_64.rpm | size : 12K , sha256 : b4a2f40e5a88a3e8ebd5fc0a29867c25421ff6abb12fd4de3458cf12bc88becd , build time : Sun, 04 Feb 2024 22:46:38 UTC
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601075001.ph5.x86_64.rpm | size : 12K , sha256 : 183ede66fb3a0cbca60152b7c2b0a97f82d6895c3a604d64b0eedbf1ab20808c , build time : Sun, 04 Feb 2024 22:47:33 UTC
+  
+linux-secure-6.1.75-1.ph5.x86_64.rpm | size : 30M , sha256 : e4d6b559f3a420da8205484dcb7fe55701965ced8e2031784a97834a694e7db7 , build time : Sun, 04 Feb 2024 23:37:02 UTC
+  
+linux-secure-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : ab3cfa73c06627990c56f1e02083941051dd22481c54fb0c116489fc671d41e9 , build time : Sun, 04 Feb 2024 21:35:58 UTC
+  
+linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e6138e39f83f8f8b4973ca6c7dfc1b23ffb47e48318ca4014f7fc1 , build time : Sun, 04 Feb 2024 21:35:58 UTC
   
 linux-6.1.75-1.ph5.x86_64.rpm | size : 36M , sha256 : a19c2d9b779e48eeab91a56176782e3e29fc3e3ae39199dbb10d8fa970e216dc , build time : Sun, 04 Feb 2024 23:36:26 UTC
   
@@ -161,9 +167,3 @@ linux-secure-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : ab3cfa73c0662
 linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e6138e39f83f8f8b4973ca6c7dfc1b23ffb47e48318ca4014f7fc1 , build time : Sun, 04 Feb 2024 21:35:58 UTC
   
 linux-tools-6.1.75-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 34d2957088ed2c6308ba5b84125ae25acd9d685d2cd5541b4e0279d9a7681674 , build time : Sun, 04 Feb 2024 21:36:04 UTC
-  
-linux-secure-6.1.75-1.ph5.x86_64.rpm | size : 30M , sha256 : e4d6b559f3a420da8205484dcb7fe55701965ced8e2031784a97834a694e7db7 , build time : Sun, 04 Feb 2024 23:37:02 UTC
-  
-linux-secure-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : ab3cfa73c06627990c56f1e02083941051dd22481c54fb0c116489fc671d41e9 , build time : Sun, 04 Feb 2024 21:35:58 UTC
-  
-linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e6138e39f83f8f8b4973ca6c7dfc1b23ffb47e48318ca4014f7fc1 , build time : Sun, 04 Feb 2024 21:35:58 UTC
