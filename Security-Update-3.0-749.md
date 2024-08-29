@@ -25,7 +25,7 @@ Updates of ['libvirt', 'linux'] packages of Photon OS have been released.
   
 libvirt - ['[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)', '[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)']
   
-linux - ['[CVE-2023-52429](https://nvd.nist.gov/vuln/detail/CVE-2023-52429)', '[CVE-2024-23851](https://nvd.nist.gov/vuln/detail/CVE-2024-23851)']
+linux - ['[CVE-2024-23851](https://nvd.nist.gov/vuln/detail/CVE-2024-23851)', '[CVE-2023-52429](https://nvd.nist.gov/vuln/detail/CVE-2023-52429)']
 
 ## Solution
   
