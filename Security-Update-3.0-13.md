@@ -23,7 +23,7 @@ Updates of ['httpd', 'tar'] packages of Photon OS have been released.
 
 ### Important
   
-httpd - ['[CVE-2019-0190](https://nvd.nist.gov/vuln/detail/CVE-2019-0190)', '[CVE-2019-0217](https://nvd.nist.gov/vuln/detail/CVE-2019-0217)', '[CVE-2018-17199](https://nvd.nist.gov/vuln/detail/CVE-2018-17199)', '[CVE-2019-0215](https://nvd.nist.gov/vuln/detail/CVE-2019-0215)', '[CVE-2019-0211](https://nvd.nist.gov/vuln/detail/CVE-2019-0211)']
+httpd - ['[CVE-2019-0217](https://nvd.nist.gov/vuln/detail/CVE-2019-0217)', '[CVE-2018-17199](https://nvd.nist.gov/vuln/detail/CVE-2018-17199)', '[CVE-2019-0211](https://nvd.nist.gov/vuln/detail/CVE-2019-0211)', '[CVE-2019-0215](https://nvd.nist.gov/vuln/detail/CVE-2019-0215)', '[CVE-2019-0190](https://nvd.nist.gov/vuln/detail/CVE-2019-0190)']
   
 tar - ['[CVE-2019-9923](https://nvd.nist.gov/vuln/detail/CVE-2019-9923)']
 
