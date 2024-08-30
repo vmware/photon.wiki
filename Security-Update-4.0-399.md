@@ -27,7 +27,7 @@ libuv - ['[CVE-2020-8252](https://nvd.nist.gov/vuln/detail/CVE-2020-8252)']
 
 ### Moderate
   
-binutils - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
+binutils - ['[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)']
 
 ### Low
   
