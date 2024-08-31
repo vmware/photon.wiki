@@ -33,11 +33,11 @@ openresty - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)'
 
 ### Moderate
   
-mysql - ['[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)']
+mysql - ['[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)']
 
 ### Low
   
-mysql - ['[CVE-2023-22048](https://nvd.nist.gov/vuln/detail/CVE-2023-22048)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22038](https://nvd.nist.gov/vuln/detail/CVE-2023-22038)', '[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)']
+mysql - ['[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22048](https://nvd.nist.gov/vuln/detail/CVE-2023-22048)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)', '[CVE-2023-22038](https://nvd.nist.gov/vuln/detail/CVE-2023-22038)']
 
 ## Solution
   

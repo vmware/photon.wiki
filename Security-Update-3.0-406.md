@@ -29,9 +29,9 @@ curl - ['[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[C
 
 ### Moderate
   
-python-lxml - ['[CVE-2021-28957](https://nvd.nist.gov/vuln/detail/CVE-2021-28957)', '[CVE-2018-19787](https://nvd.nist.gov/vuln/detail/CVE-2018-19787)']
+python-lxml - ['[CVE-2018-19787](https://nvd.nist.gov/vuln/detail/CVE-2018-19787)', '[CVE-2021-28957](https://nvd.nist.gov/vuln/detail/CVE-2021-28957)']
   
-curl - ['[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)', '[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)']
+curl - ['[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)']
 
 ## Solution
   

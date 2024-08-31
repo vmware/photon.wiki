@@ -31,7 +31,7 @@ redis - ['[CVE-2021-32761](https://nvd.nist.gov/vuln/detail/CVE-2021-32761)']
 
 ### Moderate
   
-mysql - ['[CVE-2021-2356](https://nvd.nist.gov/vuln/detail/CVE-2021-2356)', '[CVE-2021-2339](https://nvd.nist.gov/vuln/detail/CVE-2021-2339)', '[CVE-2021-2354](https://nvd.nist.gov/vuln/detail/CVE-2021-2354)', '[CVE-2021-2352](https://nvd.nist.gov/vuln/detail/CVE-2021-2352)', '[CVE-2021-2357](https://nvd.nist.gov/vuln/detail/CVE-2021-2357)']
+mysql - ['[CVE-2021-2357](https://nvd.nist.gov/vuln/detail/CVE-2021-2357)', '[CVE-2021-2356](https://nvd.nist.gov/vuln/detail/CVE-2021-2356)', '[CVE-2021-2339](https://nvd.nist.gov/vuln/detail/CVE-2021-2339)', '[CVE-2021-2354](https://nvd.nist.gov/vuln/detail/CVE-2021-2354)', '[CVE-2021-2352](https://nvd.nist.gov/vuln/detail/CVE-2021-2352)']
 
 ## Solution
   
