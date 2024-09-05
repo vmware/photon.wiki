@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0679
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2024-09-02
   
@@ -24,6 +24,10 @@ Updates of ['krb5'] packages of Photon OS have been released.
 ### Critical
   
 krb5 - ['[CVE-2024-37371](https://nvd.nist.gov/vuln/detail/CVE-2024-37371)']
+
+### Important
+  
+krb5 - ['[CVE-2024-37370](https://nvd.nist.gov/vuln/detail/CVE-2024-37370)']
 
 ## Solution
   
