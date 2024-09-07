@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'tcpdump', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['tcpdump', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -39,6 +39,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
   
 linux-6.1.81-3.ph5.x86_64.rpm | size : 35M , sha256 : 1c3e965514c7f7bca70e0e2b57ace402af5fa62f49db6caaab8c35e74a7e5a46 , build time : Tue, 02 Apr 2024 15:18:00 UTC
   
@@ -133,8 +135,6 @@ linux-secure-devel-6.1.81-3.ph5.x86_64.rpm | size : 12M , sha256 : aade213af1555
 linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd19382ad034127f00ec46ee2c4dd6c4b5a33c684e146f538841a1 , build time : Tue, 02 Apr 2024 11:32:07 UTC
   
 linux-tools-6.1.81-3.ph5.x86_64.rpm | size : 2.2M , sha256 : cd5be98849bec279ec1714cb5400b9db2cfbef78bd0ffadb415eec7995e191d6 , build time : Tue, 02 Apr 2024 11:32:26 UTC
-  
-tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
   
 linux-secure-6.1.81-3.ph5.x86_64.rpm | size : 30M , sha256 : fec53c7c006ae261806baa7f7b7e6a33a4e53325247e734a4f9bc7364461dc57 , build time : Tue, 02 Apr 2024 15:16:35 UTC
   
