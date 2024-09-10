@@ -18,33 +18,27 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-aws', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
+linux-aws - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)']
   
-linux-aws - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
+linux-esx - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)']
   
-linux - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
+linux - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)']
   
-linux-secure - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
+linux-secure - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)']
   
-linux-rt - ['[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)', '[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)']
+linux-rt - ['[CVE-2021-3490](https://nvd.nist.gov/vuln/detail/CVE-2021-3490)', '[CVE-2021-3489](https://nvd.nist.gov/vuln/detail/CVE-2021-3489)', '[CVE-2021-3491](https://nvd.nist.gov/vuln/detail/CVE-2021-3491)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-5.10.25-7.ph4.x86_64.rpm | size : 12M , sha256 : c254faa10f9e0e43f22ae4c943366ac98e0e3311fe60949bdf320cb4190198ae , build time : Tue, 11 May 2021 20:33:05 UTC
-  
-linux-esx-devel-5.10.25-7.ph4.x86_64.rpm | size : 11M , sha256 : cdc04a0edeedb79b35727896f5d4495271e4793dd3c6679232dd02d801967e3d , build time : Tue, 11 May 2021 18:50:25 UTC
-  
-linux-esx-docs-5.10.25-7.ph4.x86_64.rpm | size : 7.8M , sha256 : 4660d12d567c428ecd1d4e63d1d40beb08b0f7a05fee8bd176c43af64bc84d5c , build time : Tue, 11 May 2021 18:50:25 UTC
   
 linux-aws-5.10.25-5.ph4.x86_64.rpm | size : 23M , sha256 : 9fbb91bc466299bdc322468e9c3afb916542251e239b61f913fee33cbbfaf474 , build time : Tue, 11 May 2021 18:50:27 UTC
   
@@ -57,6 +51,12 @@ linux-aws-drivers-gpu-5.10.25-5.ph4.x86_64.rpm | size : 2.2M , sha256 : d0597344
 linux-aws-oprofile-5.10.25-5.ph4.x86_64.rpm | size : 40K , sha256 : 8173c0f85e08dd5b2efa5c38781a15cc1c217dd14cfc5f35182a19d1ba3e73e5 , build time : Tue, 11 May 2021 18:50:27 UTC
   
 linux-aws-sound-5.10.25-5.ph4.x86_64.rpm | size : 252K , sha256 : 1d7f1a5541123cee2c5918b551882e857b3cdc2991ad4d04238ad66ec81d560f , build time : Tue, 11 May 2021 18:50:27 UTC
+  
+linux-esx-5.10.25-7.ph4.x86_64.rpm | size : 12M , sha256 : c254faa10f9e0e43f22ae4c943366ac98e0e3311fe60949bdf320cb4190198ae , build time : Tue, 11 May 2021 20:33:05 UTC
+  
+linux-esx-devel-5.10.25-7.ph4.x86_64.rpm | size : 11M , sha256 : cdc04a0edeedb79b35727896f5d4495271e4793dd3c6679232dd02d801967e3d , build time : Tue, 11 May 2021 18:50:25 UTC
+  
+linux-esx-docs-5.10.25-7.ph4.x86_64.rpm | size : 7.8M , sha256 : 4660d12d567c428ecd1d4e63d1d40beb08b0f7a05fee8bd176c43af64bc84d5c , build time : Tue, 11 May 2021 18:50:25 UTC
   
 linux-5.10.25-7.ph4.x86_64.rpm | size : 29M , sha256 : 4ed3d6becc89401921a20211cd07e3604fb919a2dbe756ec23bc1a8e8af72f25 , build time : Tue, 11 May 2021 20:34:46 UTC
   

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'vim', 'linux-aws', 'polkit', 'openssh', 'linux', 'glibc', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'polkit', 'vim', 'linux', 'glibc', 'linux-rt', 'linux-secure', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,11 +29,11 @@ glibc - ['[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)', '[
   
 linux-esx - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
   
-vim - ['[CVE-2021-4136](https://nvd.nist.gov/vuln/detail/CVE-2021-4136)']
-  
 linux-aws - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
   
 polkit - ['[CVE-2021-4034](https://nvd.nist.gov/vuln/detail/CVE-2021-4034)']
+  
+vim - ['[CVE-2021-4136](https://nvd.nist.gov/vuln/detail/CVE-2021-4136)']
   
 linux - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
   
@@ -47,13 +47,13 @@ linux-esx - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)'
   
 linux-aws - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
-openssh - ['[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)']
-  
 linux - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
 linux-rt - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
 linux-secure - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+  
+openssh - ['[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)']
 
 ## Solution
   
@@ -69,10 +69,6 @@ linux-esx-devel-4.19.225-3.ph3.x86_64.rpm | size : 12M , sha256 : 82bc0ca22b121d
 linux-esx-docs-4.19.225-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 5435278e5b9152c91e176e4a1831c7d7f66160259eb1b5d749be6382139b649d , build time : Thu, 27 Jan 2022 21:14:17 UTC
   
 linux-esx-hmacgen-4.19.225-3.ph3.x86_64.rpm | size : 44K , sha256 : 3992b2e7dfd381cbbcffe9dabbc33d8e4de8728938b60488034cff6003f5347c , build time : Thu, 27 Jan 2022 21:14:17 UTC
-  
-vim-8.2.3408-12.ph3.x86_64.rpm | size : 1.7M , sha256 : 79446c916d2b98280b97be056f5795e183504f9a14b63d07c08e73b4d4ae93af , build time : Thu, 27 Jan 2022 20:42:49 UTC
-  
-vim-extra-8.2.3408-12.ph3.x86_64.rpm | size : 11M , sha256 : ea4d027261dea48fe49aabebb31d373f08c6523a28f449a9e1297c1fc8a48e80 , build time : Thu, 27 Jan 2022 20:42:49 UTC
   
 linux-aws-4.19.225-3.ph3.x86_64.rpm | size : 17M , sha256 : a4740f6b931a12e7c6951140fb21d902a6328366cb59ac6df8addd9c16062f75 , build time : Thu, 27 Jan 2022 21:16:46 UTC
   
@@ -92,11 +88,9 @@ polkit-0.116-3.ph3.x86_64.rpm | size : 188K , sha256 : fee211a42088843fe1f32c1a6
   
 polkit-devel-0.116-3.ph3.x86_64.rpm | size : 92K , sha256 : 5baf555f581793df7e68a89dbd51470ca6b25f507e1c85a09c36c7f11eaa2749 , build time : Thu, 27 Jan 2022 20:46:03 UTC
   
-openssh-7.8p1-11.ph3.x86_64.rpm | size : 12K , sha256 : 9a689ffcdbd1151da67661ab0a969addc0ab6f5f50ad70fc3f42d24abc0227e6 , build time : Thu, 27 Jan 2022 20:48:58 UTC
+vim-8.2.3408-12.ph3.x86_64.rpm | size : 1.7M , sha256 : 79446c916d2b98280b97be056f5795e183504f9a14b63d07c08e73b4d4ae93af , build time : Thu, 27 Jan 2022 20:42:49 UTC
   
-openssh-clients-7.8p1-11.ph3.x86_64.rpm | size : 1.5M , sha256 : 5c265c7e365c44c8ff8e2f036a7a562f806ddf8c83d637c5814e76e4363bcca9 , build time : Thu, 27 Jan 2022 20:48:58 UTC
-  
-openssh-server-7.8p1-11.ph3.x86_64.rpm | size : 452K , sha256 : 31e4ea0d2332753cabe0b6eadc6046a293b78027d432737dc85eb4e5cd7fe70d , build time : Thu, 27 Jan 2022 20:48:58 UTC
+vim-extra-8.2.3408-12.ph3.x86_64.rpm | size : 11M , sha256 : ea4d027261dea48fe49aabebb31d373f08c6523a28f449a9e1297c1fc8a48e80 , build time : Thu, 27 Jan 2022 20:42:49 UTC
   
 linux-4.19.225-3.ph3.x86_64.rpm | size : 23M , sha256 : 3096bd89ed45b2c9aae61d4448a01ada61290626edc929109f41b6915780d3e5 , build time : Thu, 27 Jan 2022 22:09:28 UTC
   
@@ -187,3 +181,9 @@ linux-secure-docs-4.19.225-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 833239ad3a1
 linux-secure-hmacgen-4.19.225-3.ph3.x86_64.rpm | size : 32K , sha256 : 7da273f929d46786358718378e43f2579c99f54f7bc01cccb575ed23a03e99b7 , build time : Thu, 27 Jan 2022 21:15:34 UTC
   
 linux-secure-lkcm-4.19.225-3.ph3.x86_64.rpm | size : 36K , sha256 : ef9081a5f12d3d86687e3d62a35ff8188837d39e604ae82f503f276cd9fe4838 , build time : Thu, 27 Jan 2022 21:15:34 UTC
+  
+openssh-7.8p1-11.ph3.x86_64.rpm | size : 12K , sha256 : 9a689ffcdbd1151da67661ab0a969addc0ab6f5f50ad70fc3f42d24abc0227e6 , build time : Thu, 27 Jan 2022 20:48:58 UTC
+  
+openssh-clients-7.8p1-11.ph3.x86_64.rpm | size : 1.5M , sha256 : 5c265c7e365c44c8ff8e2f036a7a562f806ddf8c83d637c5814e76e4363bcca9 , build time : Thu, 27 Jan 2022 20:48:58 UTC
+  
+openssh-server-7.8p1-11.ph3.x86_64.rpm | size : 452K , sha256 : 31e4ea0d2332753cabe0b6eadc6046a293b78027d432737dc85eb4e5cd7fe70d , build time : Thu, 27 Jan 2022 20:48:58 UTC
