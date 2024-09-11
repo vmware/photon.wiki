@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libarchive', 'linux-aws', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'linux-secure', 'linux-esx', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,8 +33,6 @@ linux-esx - ['[CVE-2019-18814](https://nvd.nist.gov/vuln/detail/CVE-2019-18814)'
 
 ### Important
   
-libarchive - ['[CVE-2019-18408](https://nvd.nist.gov/vuln/detail/CVE-2019-18408)']
-  
 linux-aws - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
   
 linux - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
@@ -42,6 +40,8 @@ linux - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
 linux-secure - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
   
 linux-esx - ['[CVE-2019-18813](https://nvd.nist.gov/vuln/detail/CVE-2019-18813)']
+  
+libarchive - ['[CVE-2019-18408](https://nvd.nist.gov/vuln/detail/CVE-2019-18408)']
 
 ### Moderate
   
