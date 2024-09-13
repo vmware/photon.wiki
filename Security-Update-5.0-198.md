@@ -18,32 +18,32 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'openssl', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-rt', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
   
-linux-rt - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux-secure - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
   
-linux-secure - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux-rt - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
 
 ### Moderate
   
 linux - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
+linux-secure - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
+  
 linux-rt - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
 openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
-  
-linux-secure - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-6.1.75-1.ph5.x86_64.rpm | size : 36M , sha256 : a19c2d9b779e48eeab91a56176782e3e29fc3e3ae39199dbb10d8fa970e216dc , build time : Sun, 04 Feb 2024 23:36:26 UTC
@@ -112,6 +112,12 @@ linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e61
   
 linux-tools-6.1.75-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 34d2957088ed2c6308ba5b84125ae25acd9d685d2cd5541b4e0279d9a7681674 , build time : Sun, 04 Feb 2024 21:36:04 UTC
   
+linux-secure-6.1.75-1.ph5.x86_64.rpm | size : 30M , sha256 : e4d6b559f3a420da8205484dcb7fe55701965ced8e2031784a97834a694e7db7 , build time : Sun, 04 Feb 2024 23:37:02 UTC
+  
+linux-secure-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : ab3cfa73c06627990c56f1e02083941051dd22481c54fb0c116489fc671d41e9 , build time : Sun, 04 Feb 2024 21:35:58 UTC
+  
+linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e6138e39f83f8f8b4973ca6c7dfc1b23ffb47e48318ca4014f7fc1 , build time : Sun, 04 Feb 2024 21:35:58 UTC
+  
 linux-rt-6.1.75-1.ph5.x86_64.rpm | size : 33M , sha256 : b1df139ce1860042f026e861fc5ff92706c87fff67fc12a0b2f80fa3e724c05c , build time : Sun, 04 Feb 2024 23:36:25 UTC
   
 linux-rt-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : 23f4eef7834f1c21fc55a2c4d6d27e43b2a7581fccef1f989940ce77d62e8fa9 , build time : Sun, 04 Feb 2024 21:36:03 UTC
@@ -161,9 +167,3 @@ openssl-docs-3.0.9-10.ph5.x86_64.rpm | size : 2.0M , sha256 : fb9f39633e4edda43d
 openssl-libs-3.0.9-10.ph5.x86_64.rpm | size : 1.9M , sha256 : 7094535d6d03fd8416311e6bad1b3411e72bb23a4c86c07de36343f3365413f1 , build time : Sun, 04 Feb 2024 21:33:23 UTC
   
 openssl-perl-3.0.9-10.ph5.x86_64.rpm | size : 20K , sha256 : 06a8293b66cf1c9dff55dad0ba89af6d2c87f0ade0328ca1b31b614684f72d44 , build time : Sun, 04 Feb 2024 21:33:23 UTC
-  
-linux-secure-6.1.75-1.ph5.x86_64.rpm | size : 30M , sha256 : e4d6b559f3a420da8205484dcb7fe55701965ced8e2031784a97834a694e7db7 , build time : Sun, 04 Feb 2024 23:37:02 UTC
-  
-linux-secure-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : ab3cfa73c06627990c56f1e02083941051dd22481c54fb0c116489fc671d41e9 , build time : Sun, 04 Feb 2024 21:35:58 UTC
-  
-linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e6138e39f83f8f8b4973ca6c7dfc1b23ffb47e48318ca4014f7fc1 , build time : Sun, 04 Feb 2024 21:35:58 UTC

@@ -25,7 +25,7 @@ Updates of ['wireshark', 'procps-ng', 'libtiff', 'linux-rt', 'linux', 'linux-sec
   
 wireshark - ['[CVE-2024-0208](https://nvd.nist.gov/vuln/detail/CVE-2024-0208)', '[CVE-2024-0209](https://nvd.nist.gov/vuln/detail/CVE-2024-0209)']
   
-libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
+libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
 
 ### Moderate
   
