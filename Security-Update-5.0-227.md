@@ -18,30 +18,30 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
-linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
-  
 linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
+  
+linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
 
 ### Moderate
   
 linux - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
-linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
-  
 linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+  
+linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-6.1.79-2.ph5.x86_64.rpm | size : 36M , sha256 : 27340c4c95a885402c95ca569d8648dbcb82ae34e45fedd03ec297172a7a36b9 , build time : Sat, 16 Mar 2024 03:19:13 UTC
@@ -118,12 +118,6 @@ linux-secure-docs-6.1.79-3.ph5.x86_64.rpm | size : 9.3M , sha256 : d3028defdc12c
   
 linux-tools-6.1.79-2.ph5.x86_64.rpm | size : 2.2M , sha256 : 7abb6c81d35694d7b21e58bfdd603cac6861dba04553803fccca77b7a4218725 , build time : Fri, 15 Mar 2024 19:18:49 UTC
   
-linux-secure-6.1.79-3.ph5.x86_64.rpm | size : 30M , sha256 : a46a7100296ed397a85f39ebf48c125bb77c3446574b9459f5b8d6165c0e77b0 , build time : Sat, 16 Mar 2024 03:19:45 UTC
-  
-linux-secure-devel-6.1.79-3.ph5.x86_64.rpm | size : 12M , sha256 : a565380d7e7bec44ec7fb3d5e50e23af512bd3357e6f7d0e8aaf4376ca7f8a12 , build time : Fri, 15 Mar 2024 19:17:40 UTC
-  
-linux-secure-docs-6.1.79-3.ph5.x86_64.rpm | size : 9.3M , sha256 : d3028defdc12cf677fe92732e1cb5952277f5cacb639212f121654ed41a24fb4 , build time : Fri, 15 Mar 2024 19:17:40 UTC
-  
 linux-rt-6.1.79-3.ph5.x86_64.rpm | size : 33M , sha256 : 1bcfee6f73d40748768cd94e3ff01966246efbb10f0c738072ddfdd0668c0a3b , build time : Sat, 16 Mar 2024 03:19:44 UTC
   
 linux-rt-devel-6.1.79-3.ph5.x86_64.rpm | size : 12M , sha256 : 4a31dc4e54b11cecd344c333921c168b682730016f5f8e0b9bcb037a31f5218c , build time : Fri, 15 Mar 2024 19:18:54 UTC
@@ -171,3 +165,9 @@ linux-rt-drivers-intel-ice-docs-1.13.7-1.0601079003.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601079003.ph5.x86_64.rpm | size : 12K , sha256 : 5c5892544aa27ec66985af5d9c1b7e7ef89f56c95d604bc26a74ec2dfd60577a , build time : Fri, 15 Mar 2024 20:37:59 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.79-3.ph5.x86_64.rpm | size : 92K , sha256 : 2f73a0914ddf0d4901eb0fe822e08df2179da6e7615b0748a03f68eb8213a8a5 , build time : Fri, 15 Mar 2024 19:18:54 UTC
+  
+linux-secure-6.1.79-3.ph5.x86_64.rpm | size : 30M , sha256 : a46a7100296ed397a85f39ebf48c125bb77c3446574b9459f5b8d6165c0e77b0 , build time : Sat, 16 Mar 2024 03:19:45 UTC
+  
+linux-secure-devel-6.1.79-3.ph5.x86_64.rpm | size : 12M , sha256 : a565380d7e7bec44ec7fb3d5e50e23af512bd3357e6f7d0e8aaf4376ca7f8a12 , build time : Fri, 15 Mar 2024 19:17:40 UTC
+  
+linux-secure-docs-6.1.79-3.ph5.x86_64.rpm | size : 9.3M , sha256 : d3028defdc12cf677fe92732e1cb5952277f5cacb639212f121654ed41a24fb4 , build time : Fri, 15 Mar 2024 19:17:40 UTC

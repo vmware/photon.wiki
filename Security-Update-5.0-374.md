@@ -23,13 +23,13 @@ Updates of ['linux', 'linux-rt'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44985](https://nvd.nist.gov/vuln/detail/CVE-2024-44985)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
+linux - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)', '[CVE-2024-44985](https://nvd.nist.gov/vuln/detail/CVE-2024-44985)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)']
   
-linux-rt - ['[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44985](https://nvd.nist.gov/vuln/detail/CVE-2024-44985)', '[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
+linux-rt - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)', '[CVE-2024-44985](https://nvd.nist.gov/vuln/detail/CVE-2024-44985)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)']
 
 ### Moderate
   
-linux - ['[CVE-2024-44947](https://nvd.nist.gov/vuln/detail/CVE-2024-44947)', '[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)']
+linux - ['[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)', '[CVE-2024-44947](https://nvd.nist.gov/vuln/detail/CVE-2024-44947)']
   
 linux-rt - ['[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)']
 
