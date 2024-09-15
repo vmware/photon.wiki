@@ -27,7 +27,7 @@ python3-cryptography - ['[CVE-2024-26130](https://nvd.nist.gov/vuln/detail/CVE-2
 
 ### Moderate
   
-bluez - ['[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)', '[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)']
+bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)', '[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
 
 ## Solution
   
