@@ -27,7 +27,7 @@ linux-rt - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
   
 linux-esx - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
   
-linux - ['[CVE-2024-39480](https://nvd.nist.gov/vuln/detail/CVE-2024-39480)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
+linux - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-39480](https://nvd.nist.gov/vuln/detail/CVE-2024-39480)']
   
 linux-aws - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
 
