@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0693
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-09-13
   
@@ -21,11 +21,17 @@ Affected Release: 4.0
 Updates of ['linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+linux - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-45026](https://nvd.nist.gov/vuln/detail/CVE-2024-45026)']
+  
+linux-aws - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)']
+
 ### Moderate
   
-linux - ['[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)']
+linux - ['[CVE-2024-45025](https://nvd.nist.gov/vuln/detail/CVE-2024-45025)', '[CVE-2024-44995](https://nvd.nist.gov/vuln/detail/CVE-2024-44995)', '[CVE-2024-45008](https://nvd.nist.gov/vuln/detail/CVE-2024-45008)', '[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)', '[CVE-2024-41098](https://nvd.nist.gov/vuln/detail/CVE-2024-41098)', '[CVE-2024-45016](https://nvd.nist.gov/vuln/detail/CVE-2024-45016)', '[CVE-2024-45003](https://nvd.nist.gov/vuln/detail/CVE-2024-45003)', '[CVE-2024-44990](https://nvd.nist.gov/vuln/detail/CVE-2024-44990)']
   
-linux-aws - ['[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)']
+linux-aws - ['[CVE-2024-44995](https://nvd.nist.gov/vuln/detail/CVE-2024-44995)', '[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)', '[CVE-2024-41098](https://nvd.nist.gov/vuln/detail/CVE-2024-41098)', '[CVE-2024-44990](https://nvd.nist.gov/vuln/detail/CVE-2024-44990)']
 
 ## Solution
   
