@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['coredns', 'linux-secure', 'linux', 'linux-rt', 'traceroute', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'coredns', 'linux', 'linux-rt', 'traceroute', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,9 +27,9 @@ coredns - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Moderate
   
-coredns - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
-  
 linux-secure - ['[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)']
+  
+coredns - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
   
 linux - ['[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)']
   
@@ -46,13 +46,13 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-secure', 'linux', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-coredns-1.11.1-1.ph5.x86_64.rpm | size : 12M , sha256 : f3e27880fda31b004d471c74d2b2cb07f0f365608771644b2175ab54875842ab , build time : Fri, 03 Nov 2023 15:58:49 UTC
-  
 linux-secure-6.1.60-5.ph5.x86_64.rpm | size : 30M , sha256 : 988c1ea3c617a24baf11535ccee4aaf112cbd87746598b3f0ae8752064013a60 , build time : Fri, 03 Nov 2023 17:41:48 UTC
   
 linux-secure-devel-6.1.60-5.ph5.x86_64.rpm | size : 12M , sha256 : 463e8c48bf0bfa31b6a1c7831964ba39bd76dea1419d62724299a75090b55ab7 , build time : Fri, 03 Nov 2023 15:58:46 UTC
   
 linux-secure-docs-6.1.60-5.ph5.x86_64.rpm | size : 9.3M , sha256 : b006eb5e0a211b9976711a9263f5af17898a48a76e66f032d8f406ec67345df5 , build time : Fri, 03 Nov 2023 15:58:46 UTC
+  
+coredns-1.11.1-1.ph5.x86_64.rpm | size : 12M , sha256 : f3e27880fda31b004d471c74d2b2cb07f0f365608771644b2175ab54875842ab , build time : Fri, 03 Nov 2023 15:58:49 UTC
   
 linux-6.1.60-4.ph5.x86_64.rpm | size : 36M , sha256 : 0858b28a7e7d2e3a24319320ab01e1c4e95fc13c3e91215c4de8dd9990198bd4 , build time : Fri, 03 Nov 2023 17:41:53 UTC
   
