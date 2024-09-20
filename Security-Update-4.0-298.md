@@ -23,7 +23,7 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Important
   
-nodejs - ['[CVE-2019-9512](https://nvd.nist.gov/vuln/detail/CVE-2019-9512)', '[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)']
+nodejs - ['[CVE-2019-9512](https://nvd.nist.gov/vuln/detail/CVE-2019-9512)', '[CVE-2019-9514](https://nvd.nist.gov/vuln/detail/CVE-2019-9514)', '[CVE-2019-9515](https://nvd.nist.gov/vuln/detail/CVE-2019-9515)', '[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)']
 
 ## Solution
   
