@@ -25,7 +25,7 @@ Updates of ['openssl', 'nginx'] packages of Photon OS have been released.
   
 openssl - ['[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)', '[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)']
   
-nginx - ['[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)', '[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)']
+nginx - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)', '[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)']
 
 ## Solution
   
