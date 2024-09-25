@@ -27,7 +27,7 @@ go - ['[CVE-2022-23806](https://nvd.nist.gov/vuln/detail/CVE-2022-23806)']
 
 ### Important
   
-go - ['[CVE-2022-23773](https://nvd.nist.gov/vuln/detail/CVE-2022-23773)', '[CVE-2022-23772](https://nvd.nist.gov/vuln/detail/CVE-2022-23772)']
+go - ['[CVE-2022-23772](https://nvd.nist.gov/vuln/detail/CVE-2022-23772)', '[CVE-2022-23773](https://nvd.nist.gov/vuln/detail/CVE-2022-23773)']
   
 containerd - ['[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)']
 

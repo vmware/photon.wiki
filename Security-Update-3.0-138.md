@@ -23,7 +23,7 @@ Updates of ['net-snmp'] packages of Photon OS have been released.
 
 ### Important
   
-net-snmp - ['[CVE-2020-15862](https://nvd.nist.gov/vuln/detail/CVE-2020-15862)', '[CVE-2020-15861](https://nvd.nist.gov/vuln/detail/CVE-2020-15861)']
+net-snmp - ['[CVE-2020-15861](https://nvd.nist.gov/vuln/detail/CVE-2020-15861)', '[CVE-2020-15862](https://nvd.nist.gov/vuln/detail/CVE-2020-15862)']
 
 ## Solution
   
