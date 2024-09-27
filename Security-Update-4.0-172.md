@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['nginx', 'gzip', 'xz'] packages of Photon OS have been released.
+Updates of ['gzip', 'nginx', 'xz'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-nginx - ['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']
-  
 gzip - ['[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)']
+  
+nginx - ['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']
   
 xz - ['[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)']
 
@@ -35,9 +35,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-nginx-1.19.3-5.ph4.x86_64.rpm | size : 640K , sha256 : 7598f22015573c3485c382d7a6d588f55f1b245f23a0344d881f437c24b42b0a , build time : Fri, 15 Apr 2022 06:19:52 UTC
-  
 gzip-1.12-1.ph4.x86_64.rpm | size : 76K , sha256 : 46b0cb6c7a59bcdf0ef92b37dc6ba326c8c81a222c281fdfcfa16628a5b8edcf , build time : Fri, 15 Apr 2022 06:18:51 UTC
+  
+nginx-1.19.3-5.ph4.x86_64.rpm | size : 640K , sha256 : 7598f22015573c3485c382d7a6d588f55f1b245f23a0344d881f437c24b42b0a , build time : Fri, 15 Apr 2022 06:19:52 UTC
   
 xz-5.2.5-2.ph4.x86_64.rpm | size : 88K , sha256 : 930decf9a9cf3216d3be796741ebfc9f9e6289b3efe0216c0a16d9b5b7c46628 , build time : Fri, 15 Apr 2022 06:18:51 UTC
   
