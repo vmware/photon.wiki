@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['git-lfs', 'binutils-aarch64-linux-gnu', 'curl', 'binutils'] packages of Photon OS have been released.
+Updates of ['binutils-aarch64-linux-gnu', 'git-lfs', 'curl', 'binutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,7 +31,7 @@ binutils-aarch64-linux-gnu - ['[CVE-2021-45078](https://nvd.nist.gov/vuln/detail
 
 ### Moderate
   
-binutils-aarch64-linux-gnu - ['[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)', '[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)']
+binutils-aarch64-linux-gnu - ['[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
   
 curl - ['[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)']
   
@@ -43,9 +43,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-git-lfs-3.2.0-1.ph4.x86_64.rpm | size : 3.7M , sha256 : 4b06329e6b2ab7459be0168b2d40c6297ebee56a5815f531dcfbd3554b1e49f1 , build time : Wed, 12 Jul 2023 21:42:15 UTC
-  
 binutils-aarch64-linux-gnu-2.35-4.ph4.x86_64.rpm | size : 2.8M , sha256 : 9291d4c9746e33280f0b3d34c0dc455bceffc4e8d562819e3e006eea257ff591 , build time : Wed, 12 Jul 2023 21:40:58 UTC
+  
+git-lfs-3.2.0-1.ph4.x86_64.rpm | size : 3.7M , sha256 : 4b06329e6b2ab7459be0168b2d40c6297ebee56a5815f531dcfbd3554b1e49f1 , build time : Wed, 12 Jul 2023 21:42:15 UTC
   
 curl-8.1.2-1.ph4.x86_64.rpm | size : 160K , sha256 : 8a1d8de814e15df7c194d73272764cb4608ab5502dc97608ab860f3c356335c3 , build time : Wed, 12 Jul 2023 21:41:01 UTC
   
