@@ -25,7 +25,7 @@ Updates of ['redis', 'libxml2', 'cloud-init'] packages of Photon OS have been re
   
 redis - ['[CVE-2023-28856](https://nvd.nist.gov/vuln/detail/CVE-2023-28856)']
   
-libxml2 - ['[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)', '[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)']
+libxml2 - ['[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)', '[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)']
   
 cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
 
