@@ -23,17 +23,17 @@ Updates of ['linux', 'linux-aws', 'libxml2'] packages of Photon OS have been rel
 
 ### Important
   
-linux - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
+linux - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
   
-linux-aws - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
+linux-aws - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
   
 libxml2 - ['[CVE-2024-34459](https://nvd.nist.gov/vuln/detail/CVE-2024-34459)']
 
 ### Moderate
   
-linux - ['[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)']
+linux - ['[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)']
   
-linux-aws - ['[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)']
+linux-aws - ['[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)']
 
 ## Solution
   
