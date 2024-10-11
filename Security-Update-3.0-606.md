@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'nodejs', 'nxtgn-openssl', 'linux-aws', 'linux-rt', 'nginx-ingress', 'linux-secure', 'ntp', 'kube-bench', 'linux'] packages of Photon OS have been released.
+Updates of ['ntp', 'nginx-ingress', 'linux-secure', 'linux-esx', 'nodejs', 'nxtgn-openssl', 'linux-aws', 'kube-bench', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,15 +27,21 @@ kube-bench - ['[CVE-2019-15562](https://nvd.nist.gov/vuln/detail/CVE-2019-15562)
 
 ### Important
   
-nodejs - ['[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)', '[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)']
+nodejs - ['[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)']
   
 linux - ['[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)']
 
 ### Moderate
   
+ntp - ['[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)']
+  
+nginx-ingress - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
+  
+linux-secure - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
+  
 linux-esx - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
-nodejs - ['[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)', '[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)', '[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)']
+nodejs - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)', '[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)', '[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)']
   
 nxtgn-openssl - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)']
   
@@ -43,20 +49,30 @@ linux-aws - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
 linux-rt - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
   
-nginx-ingress - ['[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
-  
-linux-secure - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
-  
-ntp - ['[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)']
-  
 linux - ['[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+ntp-4.2.8p16-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8f408bd06c66921a0e3a8414b8afd26f2a53fb314444f51d5dc8160b76ca3c8a , build time : Sat, 01 Jul 2023 02:59:55 UTC
+  
+ntp-perl-4.2.8p16-1.ph3.x86_64.rpm | size : 28K , sha256 : 92fb378faee26f0423e6bfd45c6ec5997ea3acaa355e7b7b405a38e6648b4042 , build time : Sat, 01 Jul 2023 02:59:55 UTC
+  
+nginx-ingress-3.2.0-1.ph3.x86_64.rpm | size : 15M , sha256 : ff129beb67e879d27939f88a2ed0190a13eae1303bbd30c5c7e5d910a1f33eee , build time : Sat, 01 Jul 2023 02:51:38 UTC
+  
+linux-secure-4.19.283-5.ph3.x86_64.rpm | size : 24M , sha256 : 1b7c4d1e95bfd717052926f067807991b37f9e0dd71bd7ac2cc953e3ac081282 , build time : Sat, 01 Jul 2023 04:21:10 UTC
+  
+linux-secure-devel-4.19.283-5.ph3.x86_64.rpm | size : 13M , sha256 : d6f6634bf2d23bceb795b613a34ff054acd4b9e96a8be75da0dc79853992efaa , build time : Sat, 01 Jul 2023 03:36:56 UTC
+  
+linux-secure-docs-4.19.283-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 236b8e2026f1635cd4e844bc9701d56466ab0d7c088654b5e2889b1defbc7aa8 , build time : Sat, 01 Jul 2023 03:36:56 UTC
+  
+linux-secure-hmacgen-4.19.283-5.ph3.x86_64.rpm | size : 36K , sha256 : 119924d2a7ff8ad876de2b0824fffe82dce25042172764e9d5759dc94b52f060 , build time : Sat, 01 Jul 2023 03:36:56 UTC
+  
+linux-secure-lkcm-4.19.283-5.ph3.x86_64.rpm | size : 40K , sha256 : cc1c2c29e371d9a5bffd4b8393df03221c6becd6288b783ead2a682fc2969cdc , build time : Sat, 01 Jul 2023 03:36:56 UTC
   
 linux-esx-4.19.283-4.ph3.x86_64.rpm | size : 11M , sha256 : b79079daf8e99a6e09aac3b31b0050ec4defacf84060628cda27ef952286c305 , build time : Sat, 01 Jul 2023 04:19:00 UTC
   
@@ -92,6 +108,8 @@ linux-aws-oprofile-4.19.283-5.ph3.x86_64.rpm | size : 44K , sha256 : 8c2bce1321c
   
 linux-aws-sound-4.19.283-5.ph3.x86_64.rpm | size : 260K , sha256 : e94c0cfb63c716610618da4debd387566f94165279c13c646520098f872ea852 , build time : Sat, 01 Jul 2023 03:36:51 UTC
   
+kube-bench-0.6.12-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 75fab46ca41385d16d0372ddec1c53f233623b82b4b6fc10112a331d37c90c2c , build time : Sat, 01 Jul 2023 02:56:25 UTC
+  
 linux-rt-4.19.283-5.ph3.x86_64.rpm | size : 22M , sha256 : 0ffcb9489d6ec598d15dc8d02621b82fa39819bb05d749abdeb03a7dbcdc61bf , build time : Sat, 01 Jul 2023 04:18:42 UTC
   
 linux-rt-devel-4.19.283-5.ph3.x86_64.rpm | size : 13M , sha256 : 4edb0fc273c83dfc332bd1dda589e096c6b916ad080078cdf0f1abfcaa945d02 , build time : Sat, 01 Jul 2023 03:40:05 UTC
@@ -119,24 +137,6 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.283-5.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.283-5.ph3.x86_64.rpm | size : 368K , sha256 : 8f1a167b4ca1d9f018e712b381880d8fc0e88eb88c5e8a6dc83d98ee7ee9a911 , build time : Sat, 01 Jul 2023 03:40:05 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.283-5.ph3.x86_64.rpm | size : 376K , sha256 : ecd666525bdacbaa55310ce1312a75b5a51e69d54125327b7cf5294dc61a916a , build time : Sat, 01 Jul 2023 03:40:05 UTC
-  
-nginx-ingress-3.2.0-1.ph3.x86_64.rpm | size : 15M , sha256 : ff129beb67e879d27939f88a2ed0190a13eae1303bbd30c5c7e5d910a1f33eee , build time : Sat, 01 Jul 2023 02:51:38 UTC
-  
-linux-secure-4.19.283-5.ph3.x86_64.rpm | size : 24M , sha256 : 1b7c4d1e95bfd717052926f067807991b37f9e0dd71bd7ac2cc953e3ac081282 , build time : Sat, 01 Jul 2023 04:21:10 UTC
-  
-linux-secure-devel-4.19.283-5.ph3.x86_64.rpm | size : 13M , sha256 : d6f6634bf2d23bceb795b613a34ff054acd4b9e96a8be75da0dc79853992efaa , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-linux-secure-docs-4.19.283-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 236b8e2026f1635cd4e844bc9701d56466ab0d7c088654b5e2889b1defbc7aa8 , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-linux-secure-hmacgen-4.19.283-5.ph3.x86_64.rpm | size : 36K , sha256 : 119924d2a7ff8ad876de2b0824fffe82dce25042172764e9d5759dc94b52f060 , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-linux-secure-lkcm-4.19.283-5.ph3.x86_64.rpm | size : 40K , sha256 : cc1c2c29e371d9a5bffd4b8393df03221c6becd6288b783ead2a682fc2969cdc , build time : Sat, 01 Jul 2023 03:36:56 UTC
-  
-ntp-4.2.8p16-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8f408bd06c66921a0e3a8414b8afd26f2a53fb314444f51d5dc8160b76ca3c8a , build time : Sat, 01 Jul 2023 02:59:55 UTC
-  
-ntp-perl-4.2.8p16-1.ph3.x86_64.rpm | size : 28K , sha256 : 92fb378faee26f0423e6bfd45c6ec5997ea3acaa355e7b7b405a38e6648b4042 , build time : Sat, 01 Jul 2023 02:59:55 UTC
-  
-kube-bench-0.6.12-1.ph3.x86_64.rpm | size : 6.1M , sha256 : 75fab46ca41385d16d0372ddec1c53f233623b82b4b6fc10112a331d37c90c2c , build time : Sat, 01 Jul 2023 02:56:25 UTC
   
 linux-4.19.283-4.ph3.x86_64.rpm | size : 23M , sha256 : fdd09d925def6accd55c076ec5d250ea07639d6dc8d4552d8c5bc5d0adfa90b0 , build time : Sat, 01 Jul 2023 04:21:03 UTC
   

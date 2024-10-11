@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'tcpdump', 'linux-aws', 'linux-rt', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-esx', 'tcpdump', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-secure - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
 linux-esx - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
 linux-aws - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
 linux-rt - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
-  
-linux-secure - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
 linux - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
 
@@ -41,8 +41,18 @@ tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.307-4.ph3.x86_64.rpm | size : 24M , sha256 : 550710fba53a8d8fe094a01107ee6e9c19ccfdb64a82fe58b43f0199068f4638 , build time : Sun, 31 Mar 2024 19:24:57 UTC
+  
+linux-secure-devel-4.19.307-4.ph3.x86_64.rpm | size : 13M , sha256 : 476a872407eaedac755ddb7a3540011b62caaec20c93df4d09971399ed7e9705 , build time : Sun, 31 Mar 2024 16:54:12 UTC
+  
+linux-secure-docs-4.19.307-4.ph3.x86_64.rpm | size : 8.2M , sha256 : ce0251bfef7970ff5660522e5a5bd397bf8a02f3122dc047bb6547f373e1fd54 , build time : Sun, 31 Mar 2024 16:54:12 UTC
+  
+linux-secure-hmacgen-4.19.307-4.ph3.x86_64.rpm | size : 40K , sha256 : 1270f40429ab9d529ce1069dc7856e5183108a16c2903de1262e3ef7191e2c42 , build time : Sun, 31 Mar 2024 16:54:12 UTC
+  
+linux-secure-lkcm-4.19.307-4.ph3.x86_64.rpm | size : 44K , sha256 : d521d30bf07c8eabe5fccda6c9ea73d8d63a5d44e94f766be10b1c391f6f1944 , build time : Sun, 31 Mar 2024 16:54:12 UTC
   
 linux-esx-4.19.307-4.ph3.x86_64.rpm | size : 12M , sha256 : d871a6e8354a0ed778799996691cf76744cbe10e4ddfe97791ad9e98a1faeeb0 , build time : Sun, 31 Mar 2024 19:26:43 UTC
   
@@ -105,16 +115,6 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.307-4.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.307-4.ph3.x86_64.rpm | size : 376K , sha256 : 55d974836e917ee6425ad8755fc99a58cc6fa5e3ff30dfeb7bfbcaa1729ca92c , build time : Sun, 31 Mar 2024 16:57:21 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.307-4.ph3.x86_64.rpm | size : 380K , sha256 : fd0ec61163748fd018171bc49c77d92e36674d50236575823fe8b2fd69c9126b , build time : Sun, 31 Mar 2024 16:57:21 UTC
-  
-linux-secure-4.19.307-4.ph3.x86_64.rpm | size : 24M , sha256 : 550710fba53a8d8fe094a01107ee6e9c19ccfdb64a82fe58b43f0199068f4638 , build time : Sun, 31 Mar 2024 19:24:57 UTC
-  
-linux-secure-devel-4.19.307-4.ph3.x86_64.rpm | size : 13M , sha256 : 476a872407eaedac755ddb7a3540011b62caaec20c93df4d09971399ed7e9705 , build time : Sun, 31 Mar 2024 16:54:12 UTC
-  
-linux-secure-docs-4.19.307-4.ph3.x86_64.rpm | size : 8.2M , sha256 : ce0251bfef7970ff5660522e5a5bd397bf8a02f3122dc047bb6547f373e1fd54 , build time : Sun, 31 Mar 2024 16:54:12 UTC
-  
-linux-secure-hmacgen-4.19.307-4.ph3.x86_64.rpm | size : 40K , sha256 : 1270f40429ab9d529ce1069dc7856e5183108a16c2903de1262e3ef7191e2c42 , build time : Sun, 31 Mar 2024 16:54:12 UTC
-  
-linux-secure-lkcm-4.19.307-4.ph3.x86_64.rpm | size : 44K , sha256 : d521d30bf07c8eabe5fccda6c9ea73d8d63a5d44e94f766be10b1c391f6f1944 , build time : Sun, 31 Mar 2024 16:54:12 UTC
   
 linux-4.19.307-4.ph3.x86_64.rpm | size : 23M , sha256 : e9be4f4587e12b5e56e5aa285c3dc33bb81373d025d8ba7ba9af238f0f3e2860 , build time : Sun, 31 Mar 2024 19:25:23 UTC
   
