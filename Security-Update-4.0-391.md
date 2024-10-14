@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['etcd', 'mysql', 'openvswitch', 'protobuf-c', 'nss', 'runc'] packages of Photon OS have been released.
+Updates of ['mysql', 'openvswitch', 'protobuf-c', 'nss', 'runc', 'etcd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
 nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
+  
+etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
@@ -44,8 +44,6 @@ protobuf-c - ['[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
   
 mysql-8.0.33-1.ph4.x86_64.rpm | size : 51M , sha256 : 26af7767a0f46b14f8aca14207e93e477ab9aeeffe22a358acb9cc037b1c7ba4 , build time : Thu, 11 May 2023 18:08:47 UTC
   
@@ -76,3 +74,5 @@ nss-libs-3.72-3.ph4.x86_64.rpm | size : 948K , sha256 : d1ce99b598523edd1cf544a1
 runc-1.1.4-7.ph4.x86_64.rpm | size : 3.1M , sha256 : 604f7c38a3c03a360d9e099113ac66caf51e6fedca3827c5d2a623f343317948 , build time : Thu, 11 May 2023 18:08:37 UTC
   
 runc-doc-1.1.4-7.ph4.x86_64.rpm | size : 20K , sha256 : 07a402acfb579dfda10ed541aa022aa9a1adc0876274db29b4a3cf9c0e37e326 , build time : Thu, 11 May 2023 18:08:37 UTC
+  
+etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
