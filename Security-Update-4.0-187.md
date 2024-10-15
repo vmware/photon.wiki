@@ -23,7 +23,7 @@ Updates of ['mysql'] packages of Photon OS have been released.
 
 ### Moderate
   
-mysql - ['[CVE-2022-21412](https://nvd.nist.gov/vuln/detail/CVE-2022-21412)', '[CVE-2022-21460](https://nvd.nist.gov/vuln/detail/CVE-2022-21460)', '[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)', '[CVE-2022-21425](https://nvd.nist.gov/vuln/detail/CVE-2022-21425)', '[CVE-2022-21451](https://nvd.nist.gov/vuln/detail/CVE-2022-21451)', '[CVE-2022-21417](https://nvd.nist.gov/vuln/detail/CVE-2022-21417)', '[CVE-2022-21483](https://nvd.nist.gov/vuln/detail/CVE-2022-21483)', '[CVE-2022-21482](https://nvd.nist.gov/vuln/detail/CVE-2022-21482)', '[CVE-2022-21489](https://nvd.nist.gov/vuln/detail/CVE-2022-21489)', '[CVE-2022-21454](https://nvd.nist.gov/vuln/detail/CVE-2022-21454)', '[CVE-2022-21478](https://nvd.nist.gov/vuln/detail/CVE-2022-21478)', '[CVE-2022-21479](https://nvd.nist.gov/vuln/detail/CVE-2022-21479)']
+mysql - ['[CVE-2022-21479](https://nvd.nist.gov/vuln/detail/CVE-2022-21479)', '[CVE-2022-21489](https://nvd.nist.gov/vuln/detail/CVE-2022-21489)', '[CVE-2022-21483](https://nvd.nist.gov/vuln/detail/CVE-2022-21483)', '[CVE-2022-21478](https://nvd.nist.gov/vuln/detail/CVE-2022-21478)', '[CVE-2022-21425](https://nvd.nist.gov/vuln/detail/CVE-2022-21425)', '[CVE-2022-21482](https://nvd.nist.gov/vuln/detail/CVE-2022-21482)', '[CVE-2022-21460](https://nvd.nist.gov/vuln/detail/CVE-2022-21460)', '[CVE-2022-21451](https://nvd.nist.gov/vuln/detail/CVE-2022-21451)', '[CVE-2022-21454](https://nvd.nist.gov/vuln/detail/CVE-2022-21454)', '[CVE-2022-21412](https://nvd.nist.gov/vuln/detail/CVE-2022-21412)', '[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)', '[CVE-2022-21417](https://nvd.nist.gov/vuln/detail/CVE-2022-21417)']
 
 ## Solution
   

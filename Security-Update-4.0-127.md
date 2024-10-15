@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
-  
 linux-rt - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
+  
+linux - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
   
 linux-secure - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)']
   
@@ -35,8 +35,14 @@ linux-aws - ['[CVE-2021-43267](https://nvd.nist.gov/vuln/detail/CVE-2021-43267)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-5.10.78-1.ph4.x86_64.rpm | size : 28M , sha256 : fe9df337c3c823e236d2f9869efec085ca6b67f7637d75a219ded67ea5716b29 , build time : Thu, 11 Nov 2021 04:45:14 UTC
+  
+linux-rt-devel-5.10.78-1.ph4.x86_64.rpm | size : 12M , sha256 : 720962558719a667728877e9a6a47410b1893c7996babe206f10fe43c4f5e4d2 , build time : Thu, 11 Nov 2021 02:53:51 UTC
+  
+linux-rt-docs-5.10.78-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 645f573e487ae799762227478b8dda74223859308f7c3b9bf2e50a96a0796383 , build time : Thu, 11 Nov 2021 02:53:51 UTC
   
 linux-5.10.78-1.ph4.x86_64.rpm | size : 29M , sha256 : 076e7c0f28b7ad877de36cb93e1124e0dfadaa5751fee552b7c7257851906aed , build time : Thu, 11 Nov 2021 04:44:48 UTC
   
@@ -87,12 +93,6 @@ linux-secure-devel-5.10.78-1.ph4.x86_64.rpm | size : 12M , sha256 : bedd07a3dc22
 linux-secure-docs-5.10.78-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 27880d4292d16826e90e41de42ecdeb9ca579fd99907a6bc8fa7ab5b578b039c , build time : Thu, 11 Nov 2021 02:53:26 UTC
   
 linux-tools-5.10.78-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 9fc77dc804cd67dcb17a133e38bf4e7db5c2ccc8e627a08d7f8d296e8c0f1752 , build time : Thu, 11 Nov 2021 02:53:45 UTC
-  
-linux-rt-5.10.78-1.ph4.x86_64.rpm | size : 28M , sha256 : fe9df337c3c823e236d2f9869efec085ca6b67f7637d75a219ded67ea5716b29 , build time : Thu, 11 Nov 2021 04:45:14 UTC
-  
-linux-rt-devel-5.10.78-1.ph4.x86_64.rpm | size : 12M , sha256 : 720962558719a667728877e9a6a47410b1893c7996babe206f10fe43c4f5e4d2 , build time : Thu, 11 Nov 2021 02:53:51 UTC
-  
-linux-rt-docs-5.10.78-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 645f573e487ae799762227478b8dda74223859308f7c3b9bf2e50a96a0796383 , build time : Thu, 11 Nov 2021 02:53:51 UTC
   
 linux-secure-5.10.78-1.ph4.x86_64.rpm | size : 26M , sha256 : b69510f9fa2dabb9ebebb91f74cb288b5020fc7bc6b27ff0b30a96711380b00c , build time : Thu, 11 Nov 2021 04:45:18 UTC
   
