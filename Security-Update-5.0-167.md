@@ -23,7 +23,7 @@ Updates of ['gstreamer', 'haproxy'] packages of Photon OS have been released.
 
 ### Important
   
-gstreamer - ['[CVE-2023-40475](https://nvd.nist.gov/vuln/detail/CVE-2023-40475)', '[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)', '[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)', '[CVE-2023-40476](https://nvd.nist.gov/vuln/detail/CVE-2023-40476)', '[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)']
+gstreamer - ['[CVE-2023-40476](https://nvd.nist.gov/vuln/detail/CVE-2023-40476)', '[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)', '[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)', '[CVE-2023-40475](https://nvd.nist.gov/vuln/detail/CVE-2023-40475)', '[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)']
   
 haproxy - ['[CVE-2023-45539](https://nvd.nist.gov/vuln/detail/CVE-2023-45539)']
 

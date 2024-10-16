@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0397
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-05-24
   
@@ -21,11 +21,15 @@ Affected Release: 4.0
 Updates of ['libvirt', 'unzip'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+unzip - ['[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)', '[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)']
+
 ### Moderate
   
 libvirt - ['[CVE-2023-2700](https://nvd.nist.gov/vuln/detail/CVE-2023-2700)']
   
-unzip - ['[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)', '[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)']
+unzip - ['[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)', '[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)']
 
 ## Solution
   
