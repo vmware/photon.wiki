@@ -12,7 +12,7 @@ Type            : Security
   
 Severity        : ['Important', 'Moderate', 'Low']
   
-Issue date      : 2024-10-15
+Issue date      : 2024-10-16
   
 Affected Release: 5.0
 
@@ -27,7 +27,7 @@ redis - ['[CVE-2024-31449](https://nvd.nist.gov/vuln/detail/CVE-2024-31449)']
 
 ### Moderate
   
-redis - ['[CVE-2024-31227](https://nvd.nist.gov/vuln/detail/CVE-2024-31227)', '[CVE-2024-31228](https://nvd.nist.gov/vuln/detail/CVE-2024-31228)']
+redis - ['[CVE-2024-31228](https://nvd.nist.gov/vuln/detail/CVE-2024-31228)', '[CVE-2024-31227](https://nvd.nist.gov/vuln/detail/CVE-2024-31227)']
 
 ### Low
   

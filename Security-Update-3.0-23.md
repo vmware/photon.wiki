@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['go', 'bzip2', 'sysdig', 'wpa_supplicant', 'falco', 'postgresql'] packages of Photon OS have been released.
+Updates of ['go', 'bzip2', 'sysdig', 'wpa_supplicant', 'postgresql', 'falco'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,7 +27,7 @@ bzip2 - ['[CVE-2019-12900](https://nvd.nist.gov/vuln/detail/CVE-2019-12900)']
 
 ### Important
   
-go - ['[CVE-2018-16873](https://nvd.nist.gov/vuln/detail/CVE-2018-16873)', '[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)']
+go - ['[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)', '[CVE-2018-16873](https://nvd.nist.gov/vuln/detail/CVE-2018-16873)']
   
 postgresql - ['[CVE-2019-10164](https://nvd.nist.gov/vuln/detail/CVE-2019-10164)']
 
@@ -71,10 +71,6 @@ wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb9427
   
 wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
   
-falco-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 2.7M , sha256 : 604ec56bc4c01b12560c95b7df7aa6c8d51bf34f4b65a952402c26849afc2047 , build time : Wed, 03 Jul 2019 04:34:09 UTC
-  
-falco-debuginfo-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 20M , sha256 : 107f440fec5a93d9ed2a25cd095b31c179841707c231290215ec13a970bf9bc0 , build time : Wed, 03 Jul 2019 04:34:09 UTC
-  
 postgresql-10.9-1.ph3.x86_64.rpm | size : 5.2M , sha256 : 77fcd34040b885070ebaf414ab9b0f7a6c77e112336efb2e0b67e565f9344bff , build time : Wed, 03 Jul 2019 03:44:28 UTC
   
 postgresql-debuginfo-10.9-1.ph3.x86_64.rpm | size : 29M , sha256 : f88b5a05ab2efaa84dd6193d3e972b10aa059c94774b258bf7db246b0416d71a , build time : Wed, 03 Jul 2019 03:44:28 UTC
@@ -82,3 +78,7 @@ postgresql-debuginfo-10.9-1.ph3.x86_64.rpm | size : 29M , sha256 : f88b5a05ab2ef
 postgresql-devel-10.9-1.ph3.x86_64.rpm | size : 1.5M , sha256 : d087f213aa30fa5f1a1fdbede4f43248c65fdbd8b8e43abc3b36ca105d0db65e , build time : Wed, 03 Jul 2019 03:44:28 UTC
   
 postgresql-libs-10.9-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 46c8514789921861044efde203bd407d0787a599eccb312aaa856eaa50e18c4e , build time : Wed, 03 Jul 2019 03:44:28 UTC
+  
+falco-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 2.7M , sha256 : 604ec56bc4c01b12560c95b7df7aa6c8d51bf34f4b65a952402c26849afc2047 , build time : Wed, 03 Jul 2019 04:34:09 UTC
+  
+falco-debuginfo-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 20M , sha256 : 107f440fec5a93d9ed2a25cd095b31c179841707c231290215ec13a970bf9bc0 , build time : Wed, 03 Jul 2019 04:34:09 UTC
