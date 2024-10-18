@@ -23,13 +23,13 @@ Updates of ['curl', 'python-lxml', 'vim'] packages of Photon OS have been releas
 
 ### Important
   
-curl - ['[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[CVE-2022-27780](https://nvd.nist.gov/vuln/detail/CVE-2022-27780)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)']
+curl - ['[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[CVE-2022-27780](https://nvd.nist.gov/vuln/detail/CVE-2022-27780)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)']
   
 vim - ['[CVE-2022-1927](https://nvd.nist.gov/vuln/detail/CVE-2022-1927)']
 
 ### Moderate
   
-curl - ['[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)']
+curl - ['[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)', '[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)']
   
 python-lxml - ['[CVE-2021-28957](https://nvd.nist.gov/vuln/detail/CVE-2021-28957)', '[CVE-2018-19787](https://nvd.nist.gov/vuln/detail/CVE-2018-19787)']
 

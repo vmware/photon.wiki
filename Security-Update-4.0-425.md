@@ -27,9 +27,9 @@ falco - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[
 
 ### Important
   
-falco - ['[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)']
+falco - ['[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)']
   
-cups - ['[CVE-2018-4183](https://nvd.nist.gov/vuln/detail/CVE-2018-4183)', '[CVE-2018-4180](https://nvd.nist.gov/vuln/detail/CVE-2018-4180)', '[CVE-2018-6553](https://nvd.nist.gov/vuln/detail/CVE-2018-6553)', '[CVE-2018-4182](https://nvd.nist.gov/vuln/detail/CVE-2018-4182)']
+cups - ['[CVE-2018-4180](https://nvd.nist.gov/vuln/detail/CVE-2018-4180)', '[CVE-2018-4183](https://nvd.nist.gov/vuln/detail/CVE-2018-4183)', '[CVE-2018-4182](https://nvd.nist.gov/vuln/detail/CVE-2018-4182)', '[CVE-2018-6553](https://nvd.nist.gov/vuln/detail/CVE-2018-6553)']
 
 ### Moderate
   
