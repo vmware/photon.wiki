@@ -23,7 +23,7 @@ Updates of ['expat', 'wireshark'] packages of Photon OS have been released.
 
 ### Critical
   
-expat - ['[CVE-2024-45490](https://nvd.nist.gov/vuln/detail/CVE-2024-45490)', '[CVE-2024-45492](https://nvd.nist.gov/vuln/detail/CVE-2024-45492)', '[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)']
+expat - ['[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)', '[CVE-2024-45490](https://nvd.nist.gov/vuln/detail/CVE-2024-45490)', '[CVE-2024-45492](https://nvd.nist.gov/vuln/detail/CVE-2024-45492)']
 
 ### Important
   
