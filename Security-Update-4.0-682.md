@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0682
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2024-09-04
   
@@ -23,7 +23,11 @@ Updates of ['expat', 'curl'] packages of Photon OS have been released.
 
 ### Critical
   
-expat - ['[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)', '[CVE-2024-45490](https://nvd.nist.gov/vuln/detail/CVE-2024-45490)', '[CVE-2024-45492](https://nvd.nist.gov/vuln/detail/CVE-2024-45492)']
+expat - ['[CVE-2024-45492](https://nvd.nist.gov/vuln/detail/CVE-2024-45492)', '[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)']
+
+### Important
+  
+expat - ['[CVE-2024-45490](https://nvd.nist.gov/vuln/detail/CVE-2024-45490)']
 
 ### Moderate
   
