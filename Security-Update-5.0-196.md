@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'libtiff', 'wireshark', 'linux', 'procps-ng'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'libtiff', 'linux-secure', 'wireshark', 'linux', 'procps-ng'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -84,15 +84,15 @@ linux-rt-drivers-intel-ice-docs-1.12.7-1.0601070005.ph5.x86_64.rpm | size : 12K 
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601070005.ph5.x86_64.rpm | size : 12K , sha256 : e6076e7064c176a4069ca23127ce6843e21d8650f2379e89472edae0a32efd9b , build time : Tue, 30 Jan 2024 19:02:00 UTC
   
+libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
+  
+libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC
+  
 linux-secure-6.1.70-5.ph5.x86_64.rpm | size : 30M , sha256 : cb0cc810e28fef668bfcfc2aaa7fa9b9c914e451559bd6923f00b3a8260504a1 , build time : Tue, 30 Jan 2024 19:56:32 UTC
   
 linux-secure-devel-6.1.70-5.ph5.x86_64.rpm | size : 12M , sha256 : 05e578eb34a9b01331f2f122be572cbe3fbcf4242a282847b218728c9be94da9 , build time : Tue, 30 Jan 2024 17:42:39 UTC
   
 linux-secure-docs-6.1.70-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 77bce38fc6ee0f19eaa416d60f362b379a2095ed5b256a906368d0cbed64e952 , build time : Tue, 30 Jan 2024 17:42:39 UTC
-  
-libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
-  
-libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC
   
 wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
   

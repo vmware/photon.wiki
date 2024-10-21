@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['oniguruma', 'containerd', 'python3', 'apache-ant'] packages of Photon OS have been released.
+Updates of ['apache-ant', 'oniguruma', 'containerd', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+apache-ant - ['[CVE-2020-11979](https://nvd.nist.gov/vuln/detail/CVE-2020-11979)']
+  
 oniguruma - ['[CVE-2020-26159](https://nvd.nist.gov/vuln/detail/CVE-2020-26159)']
   
 python3 - ['[CVE-2020-26116](https://nvd.nist.gov/vuln/detail/CVE-2020-26116)']
-  
-apache-ant - ['[CVE-2020-11979](https://nvd.nist.gov/vuln/detail/CVE-2020-11979)']
 
 ### Moderate
   
@@ -38,6 +38,8 @@ containerd - ['[CVE-2020-15157](https://nvd.nist.gov/vuln/detail/CVE-2020-15157)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC
   
 oniguruma-6.9.3-3.ph3.x86_64.rpm | size : 204K , sha256 : 9aa1f5809afaab66762b6f3eb195e8714cacddeeef72ceb48e71fb04d732ea7f , build time : Fri, 23 Oct 2020 02:20:22 UTC
   
@@ -66,5 +68,3 @@ python3-test-3.7.5-7.ph3.x86_64.rpm | size : 3.7M , sha256 : 17facc883300a6b4f41
 python3-tools-3.7.5-7.ph3.x86_64.rpm | size : 12K , sha256 : 77b94ef439a93f8303d6371667d5e7613d8d3e238aec74c3e3cc86b47aacb8e5 , build time : Fri, 23 Oct 2020 02:23:35 UTC
   
 python3-xml-3.7.5-7.ph3.x86_64.rpm | size : 96K , sha256 : 868462e81babf0e46c67374a0fcf7e7f1ec9da0384601ae6feff73298fac2105 , build time : Fri, 23 Oct 2020 02:23:35 UTC
-  
-apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC
