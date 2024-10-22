@@ -31,13 +31,13 @@ linux-secure - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)
 
 ### Moderate
   
-linux - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
+linux - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
-linux-rt - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
+linux-rt - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
 openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
   
-linux-secure - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
+linux-secure - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
 
 ## Solution
   
