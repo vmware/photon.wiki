@@ -29,7 +29,7 @@ binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)',
 
 ### Moderate
   
-docker-compose - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+docker-compose - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)']
   
 binutils - ['[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)']
 

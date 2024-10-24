@@ -35,9 +35,9 @@ bindutils - ['[CVE-2023-2829](https://nvd.nist.gov/vuln/detail/CVE-2023-2829)']
 
 ### Moderate
   
-fuse-overlayfs-snapshotter - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2022-31030](https://nvd.nist.gov/vuln/detail/CVE-2022-31030)']
+fuse-overlayfs-snapshotter - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2022-31030](https://nvd.nist.gov/vuln/detail/CVE-2022-31030)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
   
-podman - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+podman - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)']
 
 ## Solution
   
