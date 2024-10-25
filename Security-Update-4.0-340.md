@@ -27,7 +27,7 @@ bindutils - ['[CVE-2022-3736](https://nvd.nist.gov/vuln/detail/CVE-2022-3736)']
 
 ### Moderate
   
-bindutils - ['[CVE-2022-3924](https://nvd.nist.gov/vuln/detail/CVE-2022-3924)', '[CVE-2022-3094](https://nvd.nist.gov/vuln/detail/CVE-2022-3094)']
+bindutils - ['[CVE-2022-3094](https://nvd.nist.gov/vuln/detail/CVE-2022-3094)', '[CVE-2022-3924](https://nvd.nist.gov/vuln/detail/CVE-2022-3924)']
 
 ## Solution
   
