@@ -25,7 +25,7 @@ Updates of ['vim', 'curl', 'python-lxml'] packages of Photon OS have been releas
   
 vim - ['[CVE-2022-1927](https://nvd.nist.gov/vuln/detail/CVE-2022-1927)']
   
-curl - ['[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)', '[CVE-2022-27780](https://nvd.nist.gov/vuln/detail/CVE-2022-27780)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)']
+curl - ['[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[CVE-2022-27780](https://nvd.nist.gov/vuln/detail/CVE-2022-27780)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)']
 
 ### Moderate
   

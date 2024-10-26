@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2021-4.0-0010
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Low']
   
 Issue date      : 2021-04-15
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['tar'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Low
   
 tar - ['[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)']
 
