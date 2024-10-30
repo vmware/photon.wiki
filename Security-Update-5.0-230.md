@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
-  
 linux-rt - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
+  
+linux - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
   
 linux-secure - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
 
@@ -33,8 +33,56 @@ linux-secure - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-2658
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-6.1.81-1.ph5.x86_64.rpm | size : 33M , sha256 : a1e4fe71726923b12954862ae21c397523817a1cc60330a500c8798c54c9bb7a , build time : Sat, 23 Mar 2024 04:13:59 UTC
+  
+linux-rt-devel-6.1.81-1.ph5.x86_64.rpm | size : 12M , sha256 : c616a7b665c5c063d930a092c609c0b1a516cc3d7fdbb0caa0fd2b5d05d2b3a1 , build time : Fri, 22 Mar 2024 16:14:01 UTC
+  
+linux-rt-docs-6.1.81-1.ph5.x86_64.rpm | size : 9.3M , sha256 : a26927699588c697d34d2d852be657def2f98b076e7fb342f8189897a2a5c631 , build time : Fri, 22 Mar 2024 16:14:01 UTC
+  
+linux-rt-drivers-intel-i40e-2.22.18-1.0601081001.ph5.x86_64.rpm | size : 2.6M , sha256 : 289df2d0822d74ff7942b186c64a07cda424fe074461f42b84aa191b4109eb3a , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-i40e-2.23.17-1.0601081001.ph5.x86_64.rpm | size : 2.5M , sha256 : 61f01a5f36d68918ab476f943832e40e2fdcd6a93aea9ddd9e602908337bff3d , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-i40e-docs-2.22.18-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : c1b3b50aee3a0363446840a8dd578436b4b818f5a69014c7a6b1e57a81ca98ee , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-i40e-docs-2.23.17-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 04cd58f77f0646c0732d9cc0233f529c12c8174d0e9f0182659b9a7b3bf4a6e1 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-4.5.3-1.0601081001.ph5.x86_64.rpm | size : 1.1M , sha256 : 665bb50122c9ebee3579d431f74c0204649b4966e393e741a7e3603df78dbfb9 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-4.8.2-1.0601081001.ph5.x86_64.rpm | size : 1.2M , sha256 : 4167564358ad504b43cee42ad5b6e2deca8ad4b8b21fe4c746cd4150e2313a4e , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-4.9.1-1.0601081001.ph5.x86_64.rpm | size : 1.3M , sha256 : 97604a1f20a151c7997102742b9af359d73297d241953d4f2e671f627db59af6 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-4.9.5-1.0601081001.ph5.x86_64.rpm | size : 1.3M , sha256 : dd15ba3120d056e7d9df9a3d0f47e13bf27166583a4b0173ce3a09685ab66574 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.5.3-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 357a7cd6c0a445685898c1e977ef49428ae11d084d8d45adffae270e1223a470 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.8.2-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 95d57fcc4f6bc677fe3555235df24b6a5f622b0346df5fb6cc30819b72fa36ac , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.9.1-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 6c29dc1dee8f40b7b84c13d68b82588a4ec890b78009eec2ed02e246d27e2d31 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.9.5-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 25f531195ed46ad68bea773e869c41ac27042c9c840dada74404f4b26de82949 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-ice-1.11.14-1.0601081001.ph5.x86_64.rpm | size : 6.9M , sha256 : 56783501b03c1053334770614bab56a151953498a55fbabd0b5484ec95a9f0fb , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-ice-1.12.7-1.0601081001.ph5.x86_64.rpm | size : 7.6M , sha256 : 46b61e762852152cfe6427b3be4410a99ca9e129aa18d2b42b8db9186aa4136c , build time : Fri, 22 Mar 2024 17:26:31 UTC
+  
+linux-rt-drivers-intel-ice-1.13.7-1.0601081001.ph5.x86_64.rpm | size : 7.7M , sha256 : 6e3a7c1e87b2a3e0f648f405b76d79b0439175c0225ffdf8e21e7fd9d7e2f485 , build time : Fri, 22 Mar 2024 17:26:39 UTC
+  
+linux-rt-drivers-intel-ice-1.9.11-1.0601081001.ph5.x86_64.rpm | size : 6.2M , sha256 : 28a34ab805d24f000237fcd310e500a88f640ee1c2833f31f9777512da15c8c8 , build time : Fri, 22 Mar 2024 17:26:39 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.11.14-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 5377db5b282bb8992375b4d31d1a68651c464517dd7c97449592d47769849a23 , build time : Fri, 22 Mar 2024 17:25:38 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.12.7-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 3b7bc712bd6d8d06ba5a0bc189957beb5d617d7879381bcf4128f51b69bebf89 , build time : Fri, 22 Mar 2024 17:26:31 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.13.7-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : a105bcc7f2b3af9a874f47f59eed4aadc5d19d2fc88a4776fef75c2b1ce894ae , build time : Fri, 22 Mar 2024 17:26:39 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.9.11-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : ecd301f8f5a199ee6aa309a9f325f5031d0ec581a1b3cd543e4b9298fa60668f , build time : Fri, 22 Mar 2024 17:26:39 UTC
+  
+linux-rt-stalld-ebpf-plugin-6.1.81-1.ph5.x86_64.rpm | size : 92K , sha256 : 729e4eb3d950d6c5e499cebb4c33ac4fed20bf169677308cbba02e70efcff5aa , build time : Fri, 22 Mar 2024 16:14:01 UTC
   
 linux-6.1.81-1.ph5.x86_64.rpm | size : 36M , sha256 : 8db3214699230cd4540a238035406e17c0c9c19ea9639ea9f98896f9e1dae120 , build time : Sat, 23 Mar 2024 04:14:11 UTC
   
@@ -109,54 +157,6 @@ linux-secure-devel-6.1.81-1.ph5.x86_64.rpm | size : 12M , sha256 : e8ff9c52f7f65
 linux-secure-docs-6.1.81-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 2c50a200659dc9e78dd6aabf5f5f14b8ca0026d62caad327fa8f15411023aca6 , build time : Fri, 22 Mar 2024 16:09:44 UTC
   
 linux-tools-6.1.81-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 0c7628411c4568047646a9dd7566b596a77cf49e19bafa5ebf0335d7680d75c3 , build time : Fri, 22 Mar 2024 16:09:50 UTC
-  
-linux-rt-6.1.81-1.ph5.x86_64.rpm | size : 33M , sha256 : a1e4fe71726923b12954862ae21c397523817a1cc60330a500c8798c54c9bb7a , build time : Sat, 23 Mar 2024 04:13:59 UTC
-  
-linux-rt-devel-6.1.81-1.ph5.x86_64.rpm | size : 12M , sha256 : c616a7b665c5c063d930a092c609c0b1a516cc3d7fdbb0caa0fd2b5d05d2b3a1 , build time : Fri, 22 Mar 2024 16:14:01 UTC
-  
-linux-rt-docs-6.1.81-1.ph5.x86_64.rpm | size : 9.3M , sha256 : a26927699588c697d34d2d852be657def2f98b076e7fb342f8189897a2a5c631 , build time : Fri, 22 Mar 2024 16:14:01 UTC
-  
-linux-rt-drivers-intel-i40e-2.22.18-1.0601081001.ph5.x86_64.rpm | size : 2.6M , sha256 : 289df2d0822d74ff7942b186c64a07cda424fe074461f42b84aa191b4109eb3a , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-i40e-2.23.17-1.0601081001.ph5.x86_64.rpm | size : 2.5M , sha256 : 61f01a5f36d68918ab476f943832e40e2fdcd6a93aea9ddd9e602908337bff3d , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-i40e-docs-2.22.18-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : c1b3b50aee3a0363446840a8dd578436b4b818f5a69014c7a6b1e57a81ca98ee , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-i40e-docs-2.23.17-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 04cd58f77f0646c0732d9cc0233f529c12c8174d0e9f0182659b9a7b3bf4a6e1 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-4.5.3-1.0601081001.ph5.x86_64.rpm | size : 1.1M , sha256 : 665bb50122c9ebee3579d431f74c0204649b4966e393e741a7e3603df78dbfb9 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-4.8.2-1.0601081001.ph5.x86_64.rpm | size : 1.2M , sha256 : 4167564358ad504b43cee42ad5b6e2deca8ad4b8b21fe4c746cd4150e2313a4e , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-4.9.1-1.0601081001.ph5.x86_64.rpm | size : 1.3M , sha256 : 97604a1f20a151c7997102742b9af359d73297d241953d4f2e671f627db59af6 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-4.9.5-1.0601081001.ph5.x86_64.rpm | size : 1.3M , sha256 : dd15ba3120d056e7d9df9a3d0f47e13bf27166583a4b0173ce3a09685ab66574 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.5.3-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 357a7cd6c0a445685898c1e977ef49428ae11d084d8d45adffae270e1223a470 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.8.2-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 95d57fcc4f6bc677fe3555235df24b6a5f622b0346df5fb6cc30819b72fa36ac , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.9.1-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 6c29dc1dee8f40b7b84c13d68b82588a4ec890b78009eec2ed02e246d27e2d31 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.9.5-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 25f531195ed46ad68bea773e869c41ac27042c9c840dada74404f4b26de82949 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-ice-1.11.14-1.0601081001.ph5.x86_64.rpm | size : 6.9M , sha256 : 56783501b03c1053334770614bab56a151953498a55fbabd0b5484ec95a9f0fb , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-ice-1.12.7-1.0601081001.ph5.x86_64.rpm | size : 7.6M , sha256 : 46b61e762852152cfe6427b3be4410a99ca9e129aa18d2b42b8db9186aa4136c , build time : Fri, 22 Mar 2024 17:26:31 UTC
-  
-linux-rt-drivers-intel-ice-1.13.7-1.0601081001.ph5.x86_64.rpm | size : 7.7M , sha256 : 6e3a7c1e87b2a3e0f648f405b76d79b0439175c0225ffdf8e21e7fd9d7e2f485 , build time : Fri, 22 Mar 2024 17:26:39 UTC
-  
-linux-rt-drivers-intel-ice-1.9.11-1.0601081001.ph5.x86_64.rpm | size : 6.2M , sha256 : 28a34ab805d24f000237fcd310e500a88f640ee1c2833f31f9777512da15c8c8 , build time : Fri, 22 Mar 2024 17:26:39 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.11.14-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 5377db5b282bb8992375b4d31d1a68651c464517dd7c97449592d47769849a23 , build time : Fri, 22 Mar 2024 17:25:38 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.12.7-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : 3b7bc712bd6d8d06ba5a0bc189957beb5d617d7879381bcf4128f51b69bebf89 , build time : Fri, 22 Mar 2024 17:26:31 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.13.7-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : a105bcc7f2b3af9a874f47f59eed4aadc5d19d2fc88a4776fef75c2b1ce894ae , build time : Fri, 22 Mar 2024 17:26:39 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.9.11-1.0601081001.ph5.x86_64.rpm | size : 12K , sha256 : ecd301f8f5a199ee6aa309a9f325f5031d0ec581a1b3cd543e4b9298fa60668f , build time : Fri, 22 Mar 2024 17:26:39 UTC
-  
-linux-rt-stalld-ebpf-plugin-6.1.81-1.ph5.x86_64.rpm | size : 92K , sha256 : 729e4eb3d950d6c5e499cebb4c33ac4fed20bf169677308cbba02e70efcff5aa , build time : Fri, 22 Mar 2024 16:14:01 UTC
   
 linux-secure-6.1.81-1.ph5.x86_64.rpm | size : 30M , sha256 : 23131eeb173afa0f5386b2520cfc286c8236df684819f91d87feffeedfbe6b88 , build time : Sat, 23 Mar 2024 04:12:39 UTC
   
