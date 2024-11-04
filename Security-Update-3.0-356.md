@@ -18,16 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openssh', 'linux-aws', 'linux-esx', 'linux-secure', 'linux-rt', 'polkit', 'vim', 'linux', 'glibc'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-secure', 'linux-rt', 'polkit', 'vim', 'linux-aws', 'linux', 'glibc', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-glibc - ['[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)', '[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)']
+glibc - ['[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)', '[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)']
 
 ### Important
-  
-linux-aws - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
   
 linux-esx - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
   
@@ -39,13 +37,11 @@ polkit - ['[CVE-2021-4034](https://nvd.nist.gov/vuln/detail/CVE-2021-4034)']
   
 vim - ['[CVE-2021-4136](https://nvd.nist.gov/vuln/detail/CVE-2021-4136)']
   
+linux-aws - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
+  
 linux - ['[CVE-2022-0330](https://nvd.nist.gov/vuln/detail/CVE-2022-0330)', '[CVE-2022-22942](https://nvd.nist.gov/vuln/detail/CVE-2022-22942)']
 
 ### Moderate
-  
-openssh - ['[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)']
-  
-linux-aws - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
 linux-esx - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
@@ -53,34 +49,18 @@ linux-secure - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-4509
   
 linux-rt - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
+linux-aws - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+  
 linux - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
+  
+openssh - ['[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-secure', 'linux-rt', 'linux', 'glibc'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-secure', 'linux-rt', 'linux-aws', 'linux', 'glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openssh-7.8p1-11.ph3.x86_64.rpm | size : 12K , sha256 : 9a689ffcdbd1151da67661ab0a969addc0ab6f5f50ad70fc3f42d24abc0227e6 , build time : Thu, 27 Jan 2022 20:48:58 UTC
-  
-openssh-clients-7.8p1-11.ph3.x86_64.rpm | size : 1.5M , sha256 : 5c265c7e365c44c8ff8e2f036a7a562f806ddf8c83d637c5814e76e4363bcca9 , build time : Thu, 27 Jan 2022 20:48:58 UTC
-  
-openssh-server-7.8p1-11.ph3.x86_64.rpm | size : 452K , sha256 : 31e4ea0d2332753cabe0b6eadc6046a293b78027d432737dc85eb4e5cd7fe70d , build time : Thu, 27 Jan 2022 20:48:58 UTC
-  
-linux-aws-4.19.225-3.ph3.x86_64.rpm | size : 17M , sha256 : a4740f6b931a12e7c6951140fb21d902a6328366cb59ac6df8addd9c16062f75 , build time : Thu, 27 Jan 2022 21:16:46 UTC
-  
-linux-aws-devel-4.19.225-3.ph3.x86_64.rpm | size : 17M , sha256 : 3bf05ef65a7e3d6a3ee00b3b319d1574b5570c0ab1ec3fabca884b45a898140a , build time : Thu, 27 Jan 2022 21:16:46 UTC
-  
-linux-aws-docs-4.19.225-3.ph3.x86_64.rpm | size : 8.2M , sha256 : f4775ba1efce5732d6986618f7ac013da538f7a0d08ba4663baf6d0137ad92d1 , build time : Thu, 27 Jan 2022 21:16:46 UTC
-  
-linux-aws-drivers-gpu-4.19.225-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 08aa9635a4a1111ce13e4f5851bc5b7c8d7319dbe7fe4e593673060e3a4e52c7 , build time : Thu, 27 Jan 2022 21:16:46 UTC
-  
-linux-aws-hmacgen-4.19.225-3.ph3.x86_64.rpm | size : 24K , sha256 : dbfc7fd398e1fe6237aac5f2b4bbb34161dcc87ba24c832b0527305bccf607af , build time : Thu, 27 Jan 2022 21:16:46 UTC
-  
-linux-aws-oprofile-4.19.225-3.ph3.x86_64.rpm | size : 40K , sha256 : 63a07191fba241c23942bccdf8e5e2f8262883f98c178f26c51e95bb7c740fdd , build time : Thu, 27 Jan 2022 21:16:46 UTC
-  
-linux-aws-sound-4.19.225-3.ph3.x86_64.rpm | size : 248K , sha256 : f883099698e4e4b7181d280024e35889b57b61bca61f7e22b57e4935ce917d4d , build time : Thu, 27 Jan 2022 21:16:46 UTC
   
 linux-esx-4.19.225-3.ph3.x86_64.rpm | size : 11M , sha256 : 6095ff25e620479b4a6cee2578f7842a9cc58120705604635792aa46fa196df9 , build time : Thu, 27 Jan 2022 22:09:25 UTC
   
@@ -113,6 +93,20 @@ polkit-devel-0.116-3.ph3.x86_64.rpm | size : 92K , sha256 : 5baf555f581793df7e68
 vim-8.2.3408-12.ph3.x86_64.rpm | size : 1.7M , sha256 : 79446c916d2b98280b97be056f5795e183504f9a14b63d07c08e73b4d4ae93af , build time : Thu, 27 Jan 2022 20:42:49 UTC
   
 vim-extra-8.2.3408-12.ph3.x86_64.rpm | size : 11M , sha256 : ea4d027261dea48fe49aabebb31d373f08c6523a28f449a9e1297c1fc8a48e80 , build time : Thu, 27 Jan 2022 20:42:49 UTC
+  
+linux-aws-4.19.225-3.ph3.x86_64.rpm | size : 17M , sha256 : a4740f6b931a12e7c6951140fb21d902a6328366cb59ac6df8addd9c16062f75 , build time : Thu, 27 Jan 2022 21:16:46 UTC
+  
+linux-aws-devel-4.19.225-3.ph3.x86_64.rpm | size : 17M , sha256 : 3bf05ef65a7e3d6a3ee00b3b319d1574b5570c0ab1ec3fabca884b45a898140a , build time : Thu, 27 Jan 2022 21:16:46 UTC
+  
+linux-aws-docs-4.19.225-3.ph3.x86_64.rpm | size : 8.2M , sha256 : f4775ba1efce5732d6986618f7ac013da538f7a0d08ba4663baf6d0137ad92d1 , build time : Thu, 27 Jan 2022 21:16:46 UTC
+  
+linux-aws-drivers-gpu-4.19.225-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 08aa9635a4a1111ce13e4f5851bc5b7c8d7319dbe7fe4e593673060e3a4e52c7 , build time : Thu, 27 Jan 2022 21:16:46 UTC
+  
+linux-aws-hmacgen-4.19.225-3.ph3.x86_64.rpm | size : 24K , sha256 : dbfc7fd398e1fe6237aac5f2b4bbb34161dcc87ba24c832b0527305bccf607af , build time : Thu, 27 Jan 2022 21:16:46 UTC
+  
+linux-aws-oprofile-4.19.225-3.ph3.x86_64.rpm | size : 40K , sha256 : 63a07191fba241c23942bccdf8e5e2f8262883f98c178f26c51e95bb7c740fdd , build time : Thu, 27 Jan 2022 21:16:46 UTC
+  
+linux-aws-sound-4.19.225-3.ph3.x86_64.rpm | size : 248K , sha256 : f883099698e4e4b7181d280024e35889b57b61bca61f7e22b57e4935ce917d4d , build time : Thu, 27 Jan 2022 21:16:46 UTC
   
 linux-4.19.225-3.ph3.x86_64.rpm | size : 23M , sha256 : 3096bd89ed45b2c9aae61d4448a01ada61290626edc929109f41b6915780d3e5 , build time : Thu, 27 Jan 2022 22:09:28 UTC
   
@@ -187,3 +181,9 @@ glibc-lang-2.28-18.ph3.x86_64.rpm | size : 1.4M , sha256 : 14136b43b3eec60db6c56
 glibc-nscd-2.28-18.ph3.x86_64.rpm | size : 80K , sha256 : 1ee3766da102fe710c9a1692f7de1faa38733f7a6c0bfede2bc04c484d87fd6d , build time : Thu, 27 Jan 2022 20:37:38 UTC
   
 glibc-tools-2.28-18.ph3.x86_64.rpm | size : 356K , sha256 : edae3f52fc39f0fe8495faa68ab8df53e982f99f3f510977ca6b9c89510e35c9 , build time : Thu, 27 Jan 2022 20:37:38 UTC
+  
+openssh-7.8p1-11.ph3.x86_64.rpm | size : 12K , sha256 : 9a689ffcdbd1151da67661ab0a969addc0ab6f5f50ad70fc3f42d24abc0227e6 , build time : Thu, 27 Jan 2022 20:48:58 UTC
+  
+openssh-clients-7.8p1-11.ph3.x86_64.rpm | size : 1.5M , sha256 : 5c265c7e365c44c8ff8e2f036a7a562f806ddf8c83d637c5814e76e4363bcca9 , build time : Thu, 27 Jan 2022 20:48:58 UTC
+  
+openssh-server-7.8p1-11.ph3.x86_64.rpm | size : 452K , sha256 : 31e4ea0d2332753cabe0b6eadc6046a293b78027d432737dc85eb4e5cd7fe70d , build time : Thu, 27 Jan 2022 20:48:58 UTC

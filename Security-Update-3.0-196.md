@@ -29,7 +29,7 @@ binutils - ['[CVE-2020-35342](https://nvd.nist.gov/vuln/detail/CVE-2020-35342)']
   
 kubernetes - ['[CVE-2020-8564](https://nvd.nist.gov/vuln/detail/CVE-2020-8564)', '[CVE-2020-8566](https://nvd.nist.gov/vuln/detail/CVE-2020-8566)']
   
-binutils - ['[CVE-2020-35496](https://nvd.nist.gov/vuln/detail/CVE-2020-35496)', '[CVE-2020-35493](https://nvd.nist.gov/vuln/detail/CVE-2020-35493)', '[CVE-2020-35495](https://nvd.nist.gov/vuln/detail/CVE-2020-35495)', '[CVE-2020-35494](https://nvd.nist.gov/vuln/detail/CVE-2020-35494)', '[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)']
+binutils - ['[CVE-2020-35493](https://nvd.nist.gov/vuln/detail/CVE-2020-35493)', '[CVE-2020-35496](https://nvd.nist.gov/vuln/detail/CVE-2020-35496)', '[CVE-2020-35494](https://nvd.nist.gov/vuln/detail/CVE-2020-35494)', '[CVE-2020-35495](https://nvd.nist.gov/vuln/detail/CVE-2020-35495)', '[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)']
 
 ## Solution
   

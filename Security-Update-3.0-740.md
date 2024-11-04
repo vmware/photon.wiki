@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-secure', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-aws - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
 linux-esx - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
@@ -31,11 +29,11 @@ linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-2330
   
 linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
+linux-aws - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
+  
 linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
 
 ### Moderate
-  
-linux-aws - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
 linux-esx - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
@@ -43,28 +41,16 @@ linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-2209
   
 linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
+linux-aws - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+  
 linux - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-secure', 'linux-rt', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.307-2.ph3.x86_64.rpm | size : 17M , sha256 : c2d13b69c0e3c4a8dfdb378461c4a4838c787201ed464281ad089aa728f1775e , build time : Fri, 22 Mar 2024 01:52:37 UTC
-  
-linux-aws-devel-4.19.307-2.ph3.x86_64.rpm | size : 13M , sha256 : 4900e63e1bfe129bd719d1c70f1c65f2a9352e82cbb651809f0fa28edf7c510f , build time : Fri, 22 Mar 2024 01:52:37 UTC
-  
-linux-aws-docs-4.19.307-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 477222bb9d4271f54ec3416af138d0325da49ffc7f7c6dcbc7820f0727cd9168 , build time : Fri, 22 Mar 2024 01:52:37 UTC
-  
-linux-aws-drivers-gpu-4.19.307-2.ph3.x86_64.rpm | size : 1.6M , sha256 : e88cf9332b22a6c945d1656c44190b15cb2e03f93e4d1833769fde8278fb995a , build time : Fri, 22 Mar 2024 01:52:37 UTC
-  
-linux-aws-hmacgen-4.19.307-2.ph3.x86_64.rpm | size : 32K , sha256 : c58b7cb373d8430527fd3c1884aad7c56b13402a25c7380d73484da0fc9f1d03 , build time : Fri, 22 Mar 2024 01:52:37 UTC
-  
-linux-aws-oprofile-4.19.307-2.ph3.x86_64.rpm | size : 48K , sha256 : 41453adcf97a058cb3c960fc0c07887d794dd9de3cf792ed9f777473c09030ee , build time : Fri, 22 Mar 2024 01:52:37 UTC
-  
-linux-aws-sound-4.19.307-2.ph3.x86_64.rpm | size : 264K , sha256 : 7922f93f1ffdea420e63fa0b6e606805e60e3826c711d2542b059dc7ab8bd445 , build time : Fri, 22 Mar 2024 01:52:37 UTC
   
 linux-esx-4.19.307-2.ph3.x86_64.rpm | size : 12M , sha256 : 9950297ac5492e7c91c17ed8b03515f8f43407ef6cef71327df3060a45103d31 , build time : Fri, 22 Mar 2024 04:09:30 UTC
   
@@ -121,6 +107,20 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.307-2.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.307-2.ph3.x86_64.rpm | size : 372K , sha256 : 63497df021bef0e2d5eb5f9b5c75313c2549c0a6306a86cdbeace7a02206ea91 , build time : Fri, 22 Mar 2024 01:56:34 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.307-2.ph3.x86_64.rpm | size : 380K , sha256 : 92ce59a75cb143125857a959d82298baee1c0dfb5f68af97abe7fca284d07826 , build time : Fri, 22 Mar 2024 01:56:34 UTC
+  
+linux-aws-4.19.307-2.ph3.x86_64.rpm | size : 17M , sha256 : c2d13b69c0e3c4a8dfdb378461c4a4838c787201ed464281ad089aa728f1775e , build time : Fri, 22 Mar 2024 01:52:37 UTC
+  
+linux-aws-devel-4.19.307-2.ph3.x86_64.rpm | size : 13M , sha256 : 4900e63e1bfe129bd719d1c70f1c65f2a9352e82cbb651809f0fa28edf7c510f , build time : Fri, 22 Mar 2024 01:52:37 UTC
+  
+linux-aws-docs-4.19.307-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 477222bb9d4271f54ec3416af138d0325da49ffc7f7c6dcbc7820f0727cd9168 , build time : Fri, 22 Mar 2024 01:52:37 UTC
+  
+linux-aws-drivers-gpu-4.19.307-2.ph3.x86_64.rpm | size : 1.6M , sha256 : e88cf9332b22a6c945d1656c44190b15cb2e03f93e4d1833769fde8278fb995a , build time : Fri, 22 Mar 2024 01:52:37 UTC
+  
+linux-aws-hmacgen-4.19.307-2.ph3.x86_64.rpm | size : 32K , sha256 : c58b7cb373d8430527fd3c1884aad7c56b13402a25c7380d73484da0fc9f1d03 , build time : Fri, 22 Mar 2024 01:52:37 UTC
+  
+linux-aws-oprofile-4.19.307-2.ph3.x86_64.rpm | size : 48K , sha256 : 41453adcf97a058cb3c960fc0c07887d794dd9de3cf792ed9f777473c09030ee , build time : Fri, 22 Mar 2024 01:52:37 UTC
+  
+linux-aws-sound-4.19.307-2.ph3.x86_64.rpm | size : 264K , sha256 : 7922f93f1ffdea420e63fa0b6e606805e60e3826c711d2542b059dc7ab8bd445 , build time : Fri, 22 Mar 2024 01:52:37 UTC
   
 linux-4.19.307-2.ph3.x86_64.rpm | size : 23M , sha256 : c032523cbb830313b8931e5c57f7d51e15fe818e20ac6a8e3c2939513d3b8545 , build time : Fri, 22 Mar 2024 04:08:00 UTC
   
