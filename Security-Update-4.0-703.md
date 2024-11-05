@@ -29,7 +29,7 @@ linux-aws - ['[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)'
 
 ### Moderate
   
-linux - ['[CVE-2024-42322](https://nvd.nist.gov/vuln/detail/CVE-2024-42322)', '[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
+linux - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)', '[CVE-2024-42322](https://nvd.nist.gov/vuln/detail/CVE-2024-42322)']
   
 linux-aws - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
 

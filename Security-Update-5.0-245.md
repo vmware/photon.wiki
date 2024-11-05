@@ -25,7 +25,7 @@ Updates of ['linux-secure', 'linux', 'linux-rt', 'wireshark'] packages of Photon
   
 linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
-linux - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)', '[CVE-2024-26907](https://nvd.nist.gov/vuln/detail/CVE-2024-26907)']
+linux - ['[CVE-2024-26907](https://nvd.nist.gov/vuln/detail/CVE-2024-26907)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
   
 linux-rt - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   

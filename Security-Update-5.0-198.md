@@ -23,19 +23,19 @@ Updates of ['linux-secure', 'linux', 'linux-rt', 'openssl'] packages of Photon O
 
 ### Important
   
-linux-secure - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
+linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)']
   
-linux - ['[CVE-2023-52438](https://nvd.nist.gov/vuln/detail/CVE-2023-52438)', '[CVE-2023-52469](https://nvd.nist.gov/vuln/detail/CVE-2023-52469)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52436](https://nvd.nist.gov/vuln/detail/CVE-2023-52436)', '[CVE-2024-26597](https://nvd.nist.gov/vuln/detail/CVE-2024-26597)', '[CVE-2023-52464](https://nvd.nist.gov/vuln/detail/CVE-2023-52464)', '[CVE-2023-52444](https://nvd.nist.gov/vuln/detail/CVE-2023-52444)', '[CVE-2024-26592](https://nvd.nist.gov/vuln/detail/CVE-2024-26592)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-52445](https://nvd.nist.gov/vuln/detail/CVE-2023-52445)', '[CVE-2024-26599](https://nvd.nist.gov/vuln/detail/CVE-2024-26599)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2024-26594](https://nvd.nist.gov/vuln/detail/CVE-2024-26594)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)']
+linux - ['[CVE-2023-52445](https://nvd.nist.gov/vuln/detail/CVE-2023-52445)', '[CVE-2023-52464](https://nvd.nist.gov/vuln/detail/CVE-2023-52464)', '[CVE-2024-26599](https://nvd.nist.gov/vuln/detail/CVE-2024-26599)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)', '[CVE-2024-26594](https://nvd.nist.gov/vuln/detail/CVE-2024-26594)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2023-52444](https://nvd.nist.gov/vuln/detail/CVE-2023-52444)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-52436](https://nvd.nist.gov/vuln/detail/CVE-2023-52436)', '[CVE-2024-26597](https://nvd.nist.gov/vuln/detail/CVE-2024-26597)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-52438](https://nvd.nist.gov/vuln/detail/CVE-2023-52438)', '[CVE-2024-26592](https://nvd.nist.gov/vuln/detail/CVE-2024-26592)', '[CVE-2023-52469](https://nvd.nist.gov/vuln/detail/CVE-2023-52469)']
   
-linux-rt - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
+linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
+linux-secure - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
   
-linux - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
+linux - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
   
-linux-rt - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
+linux-rt - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)']
   
 openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
 
