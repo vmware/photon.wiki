@@ -29,7 +29,7 @@ binutils - ['[CVE-2019-9077](https://nvd.nist.gov/vuln/detail/CVE-2019-9077)', '
 
 ### Moderate
   
-cairo - ['[CVE-2018-18064](https://nvd.nist.gov/vuln/detail/CVE-2018-18064)', '[CVE-2019-6462](https://nvd.nist.gov/vuln/detail/CVE-2019-6462)', '[CVE-2019-6461](https://nvd.nist.gov/vuln/detail/CVE-2019-6461)', '[CVE-2018-19876](https://nvd.nist.gov/vuln/detail/CVE-2018-19876)']
+cairo - ['[CVE-2018-18064](https://nvd.nist.gov/vuln/detail/CVE-2018-18064)', '[CVE-2019-6462](https://nvd.nist.gov/vuln/detail/CVE-2019-6462)', '[CVE-2018-19876](https://nvd.nist.gov/vuln/detail/CVE-2018-19876)', '[CVE-2019-6461](https://nvd.nist.gov/vuln/detail/CVE-2019-6461)']
 
 ## Solution
   

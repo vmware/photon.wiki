@@ -31,7 +31,7 @@ git - ['[CVE-2024-32004](https://nvd.nist.gov/vuln/detail/CVE-2024-32004)', '[CV
 
 ### Low
   
-git - ['[CVE-2024-32021](https://nvd.nist.gov/vuln/detail/CVE-2024-32021)', '[CVE-2024-32020](https://nvd.nist.gov/vuln/detail/CVE-2024-32020)']
+git - ['[CVE-2024-32020](https://nvd.nist.gov/vuln/detail/CVE-2024-32020)', '[CVE-2024-32021](https://nvd.nist.gov/vuln/detail/CVE-2024-32021)']
 
 ## Solution
   

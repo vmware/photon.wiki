@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0167
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-12-12
   
@@ -25,11 +25,7 @@ Updates of ['haproxy', 'gstreamer'] packages of Photon OS have been released.
   
 haproxy - ['[CVE-2023-45539](https://nvd.nist.gov/vuln/detail/CVE-2023-45539)']
   
-gstreamer - ['[CVE-2023-40476](https://nvd.nist.gov/vuln/detail/CVE-2023-40476)', '[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)', '[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)', '[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)', '[CVE-2023-40475](https://nvd.nist.gov/vuln/detail/CVE-2023-40475)']
-
-### Moderate
-  
-gstreamer - ['[CVE-2024-0444](https://nvd.nist.gov/vuln/detail/CVE-2024-0444)']
+gstreamer - ['[CVE-2024-0444](https://nvd.nist.gov/vuln/detail/CVE-2024-0444)', '[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-40474)', '[CVE-2023-40476](https://nvd.nist.gov/vuln/detail/CVE-2023-40476)', '[CVE-2023-44446](https://nvd.nist.gov/vuln/detail/CVE-2023-44446)', '[CVE-2023-44429](https://nvd.nist.gov/vuln/detail/CVE-2023-44429)', '[CVE-2023-40475](https://nvd.nist.gov/vuln/detail/CVE-2023-40475)']
 
 ## Solution
   
