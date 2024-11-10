@@ -18,40 +18,40 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['cassandra', 'glibc', 'linux-secure', 'linux-aws', 'linux-esx', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-rt', 'cassandra', 'linux-aws', 'glibc', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-cassandra - ['[CVE-2020-17516](https://nvd.nist.gov/vuln/detail/CVE-2020-17516)']
-  
-glibc - ['[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)']
-  
 linux-secure - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
-  
-linux-aws - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
-  
-linux-esx - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
   
 linux-rt - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
   
+cassandra - ['[CVE-2020-17516](https://nvd.nist.gov/vuln/detail/CVE-2020-17516)']
+  
+linux-aws - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
+  
+glibc - ['[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)']
+  
 linux - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
+  
+linux-esx - ['[CVE-2021-3347](https://nvd.nist.gov/vuln/detail/CVE-2021-3347)', '[CVE-2021-3348](https://nvd.nist.gov/vuln/detail/CVE-2021-3348)']
 
 ### Moderate
   
 linux-secure - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
   
-linux-aws - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
-  
-linux-esx - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
-  
 linux-rt - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
   
-linux - ['[CVE-2021-39648](https://nvd.nist.gov/vuln/detail/CVE-2021-39648)', '[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-39657](https://nvd.nist.gov/vuln/detail/CVE-2021-39657)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
+linux-aws - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
+  
+linux - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-39648](https://nvd.nist.gov/vuln/detail/CVE-2021-39648)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)', '[CVE-2021-39657](https://nvd.nist.gov/vuln/detail/CVE-2021-39657)']
+  
+linux-esx - ['[CVE-2020-27825](https://nvd.nist.gov/vuln/detail/CVE-2020-27825)', '[CVE-2021-3178](https://nvd.nist.gov/vuln/detail/CVE-2021-3178)', '[CVE-2020-36158](https://nvd.nist.gov/vuln/detail/CVE-2020-36158)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['glibc', 'linux-secure', 'linux-aws', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux-aws', 'glibc', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information

@@ -18,29 +18,23 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-secure - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
-  
 linux-rt - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
   
-linux - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)', '[CVE-2023-52645](https://nvd.nist.gov/vuln/detail/CVE-2023-52645)']
+linux - ['[CVE-2023-52645](https://nvd.nist.gov/vuln/detail/CVE-2023-52645)', '[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
+  
+linux-secure - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-6.1.81-1.ph5.x86_64.rpm | size : 30M , sha256 : 23131eeb173afa0f5386b2520cfc286c8236df684819f91d87feffeedfbe6b88 , build time : Sat, 23 Mar 2024 04:12:39 UTC
-  
-linux-secure-devel-6.1.81-1.ph5.x86_64.rpm | size : 12M , sha256 : e8ff9c52f7f655c5bf6ac5dd6ebc83f3b57647a5571c8232cf47a810e59be620 , build time : Fri, 22 Mar 2024 16:09:44 UTC
-  
-linux-secure-docs-6.1.81-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 2c50a200659dc9e78dd6aabf5f5f14b8ca0026d62caad327fa8f15411023aca6 , build time : Fri, 22 Mar 2024 16:09:44 UTC
   
 linux-rt-6.1.81-1.ph5.x86_64.rpm | size : 33M , sha256 : a1e4fe71726923b12954862ae21c397523817a1cc60330a500c8798c54c9bb7a , build time : Sat, 23 Mar 2024 04:13:59 UTC
   
@@ -163,3 +157,9 @@ linux-secure-devel-6.1.81-1.ph5.x86_64.rpm | size : 12M , sha256 : e8ff9c52f7f65
 linux-secure-docs-6.1.81-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 2c50a200659dc9e78dd6aabf5f5f14b8ca0026d62caad327fa8f15411023aca6 , build time : Fri, 22 Mar 2024 16:09:44 UTC
   
 linux-tools-6.1.81-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 0c7628411c4568047646a9dd7566b596a77cf49e19bafa5ebf0335d7680d75c3 , build time : Fri, 22 Mar 2024 16:09:50 UTC
+  
+linux-secure-6.1.81-1.ph5.x86_64.rpm | size : 30M , sha256 : 23131eeb173afa0f5386b2520cfc286c8236df684819f91d87feffeedfbe6b88 , build time : Sat, 23 Mar 2024 04:12:39 UTC
+  
+linux-secure-devel-6.1.81-1.ph5.x86_64.rpm | size : 12M , sha256 : e8ff9c52f7f655c5bf6ac5dd6ebc83f3b57647a5571c8232cf47a810e59be620 , build time : Fri, 22 Mar 2024 16:09:44 UTC
+  
+linux-secure-docs-6.1.81-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 2c50a200659dc9e78dd6aabf5f5f14b8ca0026d62caad327fa8f15411023aca6 , build time : Fri, 22 Mar 2024 16:09:44 UTC
