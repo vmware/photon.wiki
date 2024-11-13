@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'logstash', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'logstash', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
   
-logstash - ['[CVE-2019-7620](https://nvd.nist.gov/vuln/detail/CVE-2019-7620)']
-  
 linux-aws - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
+  
+logstash - ['[CVE-2019-7620](https://nvd.nist.gov/vuln/detail/CVE-2019-7620)']
   
 linux-secure - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
   
@@ -35,13 +35,13 @@ linux-esx - ['[CVE-2019-19074](https://nvd.nist.gov/vuln/detail/CVE-2019-19074)'
 
 ### Moderate
   
-linux - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
+linux - ['[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)']
   
-linux-aws - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
+linux-aws - ['[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)']
   
-linux-secure - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
+linux-secure - ['[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)']
   
-linux-esx - ['[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)']
+linux-esx - ['[CVE-2019-15291](https://nvd.nist.gov/vuln/detail/CVE-2019-15291)', '[CVE-2019-19062](https://nvd.nist.gov/vuln/detail/CVE-2019-19062)', '[CVE-2019-19066](https://nvd.nist.gov/vuln/detail/CVE-2019-19066)', '[CVE-2019-19072](https://nvd.nist.gov/vuln/detail/CVE-2019-19072)', '[CVE-2019-19073](https://nvd.nist.gov/vuln/detail/CVE-2019-19073)', '[CVE-2019-19524](https://nvd.nist.gov/vuln/detail/CVE-2019-19524)']
 
 ## Solution
   
@@ -100,8 +100,6 @@ linux-secure-lkcm-4.19.87-1.ph3.x86_64.rpm | size : 28K , sha256 : 6b7aba3a07def
   
 linux-tools-4.19.87-1.ph3.x86_64.rpm | size : 9.7M , sha256 : 6f57c98efa0061cff5131561718d5fa3d0758b6cf072b5c869a3b4c6dcf76891 , build time : Mon, 16 Dec 2019 03:55:57 UTC
   
-logstash-6.7.0-5.ph3.x86_64.rpm | size : 170M , sha256 : b15e2f5de4509aa1ab715a8cfe5e66443e12eb61147df7686f1b06b09a9b2e9f , build time : Mon, 16 Dec 2019 03:45:43 UTC
-  
 linux-aws-4.19.87-1.ph3.x86_64.rpm | size : 17M , sha256 : c2862a78fc045058b48b9fc3300a9a1ba3c75873a6231827d2d4ad5f87ca6846 , build time : Mon, 16 Dec 2019 03:54:23 UTC
   
 linux-aws-devel-4.19.87-1.ph3.x86_64.rpm | size : 16M , sha256 : 75bc760ad66946c18e8db6e66d9c91997d5b5fc6967bc32f8d2fe6db09a9ba77 , build time : Mon, 16 Dec 2019 03:54:23 UTC
@@ -115,6 +113,8 @@ linux-aws-hmacgen-4.19.87-1.ph3.x86_64.rpm | size : 16K , sha256 : 1ff79cccf827c
 linux-aws-oprofile-4.19.87-1.ph3.x86_64.rpm | size : 32K , sha256 : 41783ceeac2be90b9cb10fb65029ffe4a9f75a06a2df301a7e4831b040dc441f , build time : Mon, 16 Dec 2019 03:54:23 UTC
   
 linux-aws-sound-4.19.87-1.ph3.x86_64.rpm | size : 240K , sha256 : 7651ca85b082e9f8df29c69e9785f938fdba2a774dadb60485b0455710ba0d81 , build time : Mon, 16 Dec 2019 03:54:23 UTC
+  
+logstash-6.7.0-5.ph3.x86_64.rpm | size : 170M , sha256 : b15e2f5de4509aa1ab715a8cfe5e66443e12eb61147df7686f1b06b09a9b2e9f , build time : Mon, 16 Dec 2019 03:45:43 UTC
   
 linux-secure-4.19.87-1.ph3.x86_64.rpm | size : 23M , sha256 : da6f36f58dd9b6fa92ddfef0596384ffe478f194dfa066244b776b7932050e9c , build time : Mon, 16 Dec 2019 04:41:14 UTC
   

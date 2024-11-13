@@ -18,12 +18,10 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-rt - ['[CVE-2021-23133](https://nvd.nist.gov/vuln/detail/CVE-2021-23133)']
   
 linux - ['[CVE-2021-23133](https://nvd.nist.gov/vuln/detail/CVE-2021-23133)']
   
@@ -32,19 +30,15 @@ linux-aws - ['[CVE-2021-23133](https://nvd.nist.gov/vuln/detail/CVE-2021-23133)'
 linux-secure - ['[CVE-2021-23133](https://nvd.nist.gov/vuln/detail/CVE-2021-23133)']
   
 linux-esx - ['[CVE-2021-23133](https://nvd.nist.gov/vuln/detail/CVE-2021-23133)']
+  
+linux-rt - ['[CVE-2021-23133](https://nvd.nist.gov/vuln/detail/CVE-2021-23133)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.25-10.ph4.x86_64.rpm | size : 28M , sha256 : 1732b60e19e07f1d90d0b0ae608ccfa9fcdfcc9809116426c1d2e23069f902b7 , build time : Wed, 19 May 2021 21:06:21 UTC
-  
-linux-rt-devel-5.10.25-10.ph4.x86_64.rpm | size : 12M , sha256 : 6d74550d2a0d5dabbb17c4d92f5cdb612121272e0ba2b5fc49f8800ae64abec7 , build time : Wed, 19 May 2021 19:26:09 UTC
-  
-linux-rt-docs-5.10.25-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 795824186b0bbbf5a27e0473fae4a496c03a290077889f226b368e6454f485a5 , build time : Wed, 19 May 2021 19:26:09 UTC
   
 linux-5.10.25-10.ph4.x86_64.rpm | size : 29M , sha256 : 5abf1de40ae07ca92bada1154b72837649da601871b94615349bb9c03d219fe9 , build time : Wed, 19 May 2021 21:07:58 UTC
   
@@ -117,3 +111,9 @@ linux-esx-5.10.25-10.ph4.x86_64.rpm | size : 12M , sha256 : f2b5726189fb265be62b
 linux-esx-devel-5.10.25-10.ph4.x86_64.rpm | size : 11M , sha256 : 411eb30c52988df8d8a0f609d3711b66eba5fe700dd4417b8769779f3ab74a2d , build time : Wed, 19 May 2021 19:26:02 UTC
   
 linux-esx-docs-5.10.25-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 24a5479d9ed707c7012f3277a77c95f84494d5b458e81f17c61e32c5b29acaf1 , build time : Wed, 19 May 2021 19:26:02 UTC
+  
+linux-rt-5.10.25-10.ph4.x86_64.rpm | size : 28M , sha256 : 1732b60e19e07f1d90d0b0ae608ccfa9fcdfcc9809116426c1d2e23069f902b7 , build time : Wed, 19 May 2021 21:06:21 UTC
+  
+linux-rt-devel-5.10.25-10.ph4.x86_64.rpm | size : 12M , sha256 : 6d74550d2a0d5dabbb17c4d92f5cdb612121272e0ba2b5fc49f8800ae64abec7 , build time : Wed, 19 May 2021 19:26:09 UTC
+  
+linux-rt-docs-5.10.25-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 795824186b0bbbf5a27e0473fae4a496c03a290077889f226b368e6454f485a5 , build time : Wed, 19 May 2021 19:26:09 UTC

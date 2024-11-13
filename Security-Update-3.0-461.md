@@ -18,33 +18,27 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
+linux - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
   
-linux - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
+linux-aws - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
   
-linux-aws - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
+linux-secure - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
   
-linux-secure - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
+linux-esx - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
   
-linux-esx - ['[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)', '[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)']
+linux-rt - ['[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)', '[CVE-2022-3028](https://nvd.nist.gov/vuln/detail/CVE-2022-3028)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-4.19.256-4.ph3.x86_64.rpm | size : 22M , sha256 : c76ff00e755f11f7e4e9abfd49bae45b28829c1505ef423aac03e8a9947f4db4 , build time : Sat, 01 Oct 2022 04:32:34 UTC
-  
-linux-rt-devel-4.19.256-4.ph3.x86_64.rpm | size : 13M , sha256 : 054942e0ac0566d8627178204bc62e74b77ebc8a5aa485e680a296395ce7be71 , build time : Sat, 01 Oct 2022 03:03:48 UTC
-  
-linux-rt-docs-4.19.256-4.ph3.x86_64.rpm | size : 8.2M , sha256 : d3c6b2097b752abfdf5a503408b75e6d4c8c4dcfb4f793d83530ddda6bc1008a , build time : Sat, 01 Oct 2022 03:03:48 UTC
   
 linux-4.19.256-3.ph3.x86_64.rpm | size : 23M , sha256 : 79fa45d2964980908f93c72dc0d42367979e240964f039f4dcaccf7fbb5926f8 , build time : Sat, 01 Oct 2022 04:32:19 UTC
   
@@ -135,3 +129,9 @@ linux-esx-devel-4.19.256-3.ph3.x86_64.rpm | size : 13M , sha256 : 820ca072813f42
 linux-esx-docs-4.19.256-3.ph3.x86_64.rpm | size : 8.3M , sha256 : d614c836ae65897922cf4aa8645316c548b0763b8fde0fcf1e7938f0d2dd5181 , build time : Sat, 01 Oct 2022 02:59:51 UTC
   
 linux-esx-hmacgen-4.19.256-3.ph3.x86_64.rpm | size : 44K , sha256 : e216d1fa066694a29379268595fb76fcb8494354d79572c14e7614267b6247d9 , build time : Sat, 01 Oct 2022 02:59:51 UTC
+  
+linux-rt-4.19.256-4.ph3.x86_64.rpm | size : 22M , sha256 : c76ff00e755f11f7e4e9abfd49bae45b28829c1505ef423aac03e8a9947f4db4 , build time : Sat, 01 Oct 2022 04:32:34 UTC
+  
+linux-rt-devel-4.19.256-4.ph3.x86_64.rpm | size : 13M , sha256 : 054942e0ac0566d8627178204bc62e74b77ebc8a5aa485e680a296395ce7be71 , build time : Sat, 01 Oct 2022 03:03:48 UTC
+  
+linux-rt-docs-4.19.256-4.ph3.x86_64.rpm | size : 8.2M , sha256 : d3c6b2097b752abfdf5a503408b75e6d4c8c4dcfb4f793d83530ddda6bc1008a , build time : Sat, 01 Oct 2022 03:03:48 UTC
