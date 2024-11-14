@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['glib', 'openvswitch', 'grub2'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'grub2', 'glib'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)']
-  
 openvswitch - ['[CVE-2020-35498](https://nvd.nist.gov/vuln/detail/CVE-2020-35498)']
   
-grub2 - ['[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)', '[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)', '[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)']
+grub2 - ['[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)', '[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)']
+  
+glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)']
 
 ### Moderate
   
@@ -38,14 +38,6 @@ grub2 - ['[CVE-2021-3418](https://nvd.nist.gov/vuln/detail/CVE-2021-3418)', '[CV
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-glib-2.66.7-1.ph4.x86_64.rpm | size : 1.3M , sha256 : 458763954d3d417f2cd1dec728d3613814cc2429e6096fca6e1c7c4ea6a7b12f , build time : Tue, 02 Mar 2021 18:21:14 UTC
-  
-glib-devel-2.66.7-1.ph4.x86_64.rpm | size : 1.7M , sha256 : bc9637f5624db10fd4bd8ad8463386c983bf660d34ea17c76c21bf40a604f5d4 , build time : Tue, 02 Mar 2021 18:21:14 UTC
-  
-glib-doc-2.66.7-1.ph4.noarch.rpm | size : 1.4M , sha256 : 5985eeb4705c2132e338619b0af867429b627a324f93f279a3e7be8e513a6d46 , build time : Tue, 02 Mar 2021 18:21:14 UTC
-  
-glib-schemas-2.66.7-1.ph4.x86_64.rpm | size : 40K , sha256 : 8100320a26513c7f2817c0258cdc9cfe88585c5f603985c9f933207c6475bfe0 , build time : Tue, 02 Mar 2021 18:21:14 UTC
   
 openvswitch-2.14.0-4.ph4.x86_64.rpm | size : 2.5M , sha256 : 6030bf32f84abfb9f5af4e4f177eeebfb7362e49a695751786affb96bd8ad3d3 , build time : Tue, 02 Mar 2021 18:27:24 UTC
   
@@ -64,3 +56,11 @@ grub2-efi-image-2.04-3.ph4.x86_64.rpm | size : 304K , sha256 : f95aee4a95e3c717e
 grub2-lang-2.04-3.ph4.x86_64.rpm | size : 732K , sha256 : 22cf57f6d32dfad3c0d7c6113930f8b9650675f79421227546df402f86ebd01b , build time : Tue, 02 Mar 2021 18:27:24 UTC
   
 grub2-pc-2.04-3.ph4.x86_64.rpm | size : 3.5M , sha256 : cba3acaf1697fce6938e6247425dfa52868cf23ad0b453a7d37cd8ee4f2b9232 , build time : Tue, 02 Mar 2021 18:27:24 UTC
+  
+glib-2.66.7-1.ph4.x86_64.rpm | size : 1.3M , sha256 : 458763954d3d417f2cd1dec728d3613814cc2429e6096fca6e1c7c4ea6a7b12f , build time : Tue, 02 Mar 2021 18:21:14 UTC
+  
+glib-devel-2.66.7-1.ph4.x86_64.rpm | size : 1.7M , sha256 : bc9637f5624db10fd4bd8ad8463386c983bf660d34ea17c76c21bf40a604f5d4 , build time : Tue, 02 Mar 2021 18:21:14 UTC
+  
+glib-doc-2.66.7-1.ph4.noarch.rpm | size : 1.4M , sha256 : 5985eeb4705c2132e338619b0af867429b627a324f93f279a3e7be8e513a6d46 , build time : Tue, 02 Mar 2021 18:21:14 UTC
+  
+glib-schemas-2.66.7-1.ph4.x86_64.rpm | size : 40K , sha256 : 8100320a26513c7f2817c0258cdc9cfe88585c5f603985c9f933207c6475bfe0 , build time : Tue, 02 Mar 2021 18:21:14 UTC

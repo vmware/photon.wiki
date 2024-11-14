@@ -18,26 +18,26 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['sysstat', 'linux', 'openjdk11'] packages of Photon OS have been released.
+Updates of ['sysstat', 'openjdk11', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[CVE-2023-38428](https://nvd.nist.gov/vuln/detail/CVE-2023-38428)', '[CVE-2023-38429](https://nvd.nist.gov/vuln/detail/CVE-2023-38429)', '[CVE-2023-38426](https://nvd.nist.gov/vuln/detail/CVE-2023-38426)']
+linux - ['[CVE-2023-38426](https://nvd.nist.gov/vuln/detail/CVE-2023-38426)', '[CVE-2023-38428](https://nvd.nist.gov/vuln/detail/CVE-2023-38428)', '[CVE-2023-38429](https://nvd.nist.gov/vuln/detail/CVE-2023-38429)']
 
 ### Important
   
-sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)', '[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
+sysstat - ['[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)', '[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
+  
+openjdk11 - ['[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)', '[CVE-2020-14152](https://nvd.nist.gov/vuln/detail/CVE-2020-14152)', '[CVE-2020-14153](https://nvd.nist.gov/vuln/detail/CVE-2020-14153)']
   
 linux - ['[CVE-2024-0775](https://nvd.nist.gov/vuln/detail/CVE-2024-0775)']
-  
-openjdk11 - ['[CVE-2020-14153](https://nvd.nist.gov/vuln/detail/CVE-2020-14153)', '[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)', '[CVE-2020-14152](https://nvd.nist.gov/vuln/detail/CVE-2020-14152)']
 
 ### Moderate
   
-linux - ['[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
+openjdk11 - ['[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)']
   
-openjdk11 - ['[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)']
+linux - ['[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
 
 ### Low
   
@@ -51,6 +51,12 @@ Note: For packages ['linux'] after updating, a reboot is required for taking eff
 ## Updated Packages Information
   
 sysstat-12.7.2-1.ph5.x86_64.rpm | size : 480K , sha256 : a0d994fa673334c67adfd15760e20576bbca141d4c5a5659c9ba3082f785af5b , build time : Mon, 19 Jun 2023 18:47:31 UTC
+  
+openjdk11-11.0.20-1.ph5.x86_64.rpm | size : 163M , sha256 : 67e73e7f18f01807f45175a1a9ebda62ca0fe5aea9a3e673c8de712c642dfa38 , build time : Mon, 19 Jun 2023 18:48:16 UTC
+  
+openjdk11-doc-11.0.20-1.ph5.x86_64.rpm | size : 4.3M , sha256 : 7fb220b20d19a5094eafe5d1daa362ae29f7ba818dc07974a419b5e1c026d90d , build time : Mon, 19 Jun 2023 18:48:16 UTC
+  
+openjdk11-src-11.0.20-1.ph5.x86_64.rpm | size : 50M , sha256 : babaa5b151dfb57d14195bd2b0ef0e9045c4615bd753b4149eacf3fb47e06063 , build time : Mon, 19 Jun 2023 18:48:16 UTC
   
 linux-6.1.32-1.ph5.x86_64.rpm | size : 34M , sha256 : 8c9b7639b672196525d56dfddc385c8b7274a3ad87ea572bd11e3f06c69fcbb3 , build time : Mon, 19 Jun 2023 20:23:52 UTC
   
@@ -85,9 +91,3 @@ linux-secure-devel-6.1.32-1.ph5.x86_64.rpm | size : 12M , sha256 : aebb96b6dbbd8
 linux-secure-docs-6.1.32-1.ph5.x86_64.rpm | size : 9.2M , sha256 : 8f265439fd79f49f8a9ab0c4cb11ac3c7d3e8ed1f538008c3147c65f56bb5905 , build time : Mon, 19 Jun 2023 18:47:32 UTC
   
 linux-tools-6.1.32-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 16f0c528c5d98c7eff2bbd7975d56585254302537ec7858fb9a6b0c9084fc000 , build time : Mon, 19 Jun 2023 18:47:53 UTC
-  
-openjdk11-11.0.20-1.ph5.x86_64.rpm | size : 163M , sha256 : 67e73e7f18f01807f45175a1a9ebda62ca0fe5aea9a3e673c8de712c642dfa38 , build time : Mon, 19 Jun 2023 18:48:16 UTC
-  
-openjdk11-doc-11.0.20-1.ph5.x86_64.rpm | size : 4.3M , sha256 : 7fb220b20d19a5094eafe5d1daa362ae29f7ba818dc07974a419b5e1c026d90d , build time : Mon, 19 Jun 2023 18:48:16 UTC
-  
-openjdk11-src-11.0.20-1.ph5.x86_64.rpm | size : 50M , sha256 : babaa5b151dfb57d14195bd2b0ef0e9045c4615bd753b4149eacf3fb47e06063 , build time : Mon, 19 Jun 2023 18:48:16 UTC
