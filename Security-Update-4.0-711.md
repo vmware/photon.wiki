@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'apr', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'apr'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-aws - ['[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)']
   
-linux - ['[CVE-2024-50228](https://nvd.nist.gov/vuln/detail/CVE-2024-50228)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-50262](https://nvd.nist.gov/vuln/detail/CVE-2024-50262)', '[CVE-2024-50083](https://nvd.nist.gov/vuln/detail/CVE-2024-50083)', '[CVE-2024-49967](https://nvd.nist.gov/vuln/detail/CVE-2024-49967)']
+linux - ['[CVE-2024-49967](https://nvd.nist.gov/vuln/detail/CVE-2024-49967)', '[CVE-2024-50083](https://nvd.nist.gov/vuln/detail/CVE-2024-50083)', '[CVE-2024-50228](https://nvd.nist.gov/vuln/detail/CVE-2024-50228)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-50262](https://nvd.nist.gov/vuln/detail/CVE-2024-50262)']
 
 ### Moderate
   
-apr - ['[CVE-2023-49582](https://nvd.nist.gov/vuln/detail/CVE-2023-49582)']
+linux - ['[CVE-2024-50095](https://nvd.nist.gov/vuln/detail/CVE-2024-50095)', '[CVE-2024-50045](https://nvd.nist.gov/vuln/detail/CVE-2024-50045)', '[CVE-2024-50024](https://nvd.nist.gov/vuln/detail/CVE-2024-50024)', '[CVE-2024-50010](https://nvd.nist.gov/vuln/detail/CVE-2024-50010)', '[CVE-2024-50082](https://nvd.nist.gov/vuln/detail/CVE-2024-50082)', '[CVE-2024-50001](https://nvd.nist.gov/vuln/detail/CVE-2024-50001)', '[CVE-2024-50039](https://nvd.nist.gov/vuln/detail/CVE-2024-50039)', '[CVE-2024-50046](https://nvd.nist.gov/vuln/detail/CVE-2024-50046)', '[CVE-2024-50237](https://nvd.nist.gov/vuln/detail/CVE-2024-50237)', '[CVE-2024-50179](https://nvd.nist.gov/vuln/detail/CVE-2024-50179)', '[CVE-2024-50006](https://nvd.nist.gov/vuln/detail/CVE-2024-50006)', '[CVE-2024-50049](https://nvd.nist.gov/vuln/detail/CVE-2024-50049)', '[CVE-2024-50185](https://nvd.nist.gov/vuln/detail/CVE-2024-50185)', '[CVE-2024-50251](https://nvd.nist.gov/vuln/detail/CVE-2024-50251)', '[CVE-2024-50201](https://nvd.nist.gov/vuln/detail/CVE-2024-50201)', '[CVE-2024-50202](https://nvd.nist.gov/vuln/detail/CVE-2024-50202)', '[CVE-2024-50015](https://nvd.nist.gov/vuln/detail/CVE-2024-50015)', '[CVE-2024-46695](https://nvd.nist.gov/vuln/detail/CVE-2024-46695)', '[CVE-2024-50008](https://nvd.nist.gov/vuln/detail/CVE-2024-50008)', '[CVE-2024-50040](https://nvd.nist.gov/vuln/detail/CVE-2024-50040)']
   
-linux - ['[CVE-2024-50008](https://nvd.nist.gov/vuln/detail/CVE-2024-50008)', '[CVE-2024-50015](https://nvd.nist.gov/vuln/detail/CVE-2024-50015)', '[CVE-2024-50251](https://nvd.nist.gov/vuln/detail/CVE-2024-50251)', '[CVE-2024-50202](https://nvd.nist.gov/vuln/detail/CVE-2024-50202)', '[CVE-2024-50001](https://nvd.nist.gov/vuln/detail/CVE-2024-50001)', '[CVE-2024-50095](https://nvd.nist.gov/vuln/detail/CVE-2024-50095)', '[CVE-2024-50082](https://nvd.nist.gov/vuln/detail/CVE-2024-50082)', '[CVE-2024-50201](https://nvd.nist.gov/vuln/detail/CVE-2024-50201)', '[CVE-2024-46695](https://nvd.nist.gov/vuln/detail/CVE-2024-46695)', '[CVE-2024-50024](https://nvd.nist.gov/vuln/detail/CVE-2024-50024)', '[CVE-2024-50045](https://nvd.nist.gov/vuln/detail/CVE-2024-50045)', '[CVE-2024-50046](https://nvd.nist.gov/vuln/detail/CVE-2024-50046)', '[CVE-2024-50185](https://nvd.nist.gov/vuln/detail/CVE-2024-50185)', '[CVE-2024-50179](https://nvd.nist.gov/vuln/detail/CVE-2024-50179)', '[CVE-2024-50006](https://nvd.nist.gov/vuln/detail/CVE-2024-50006)', '[CVE-2024-50039](https://nvd.nist.gov/vuln/detail/CVE-2024-50039)', '[CVE-2024-50040](https://nvd.nist.gov/vuln/detail/CVE-2024-50040)', '[CVE-2024-50049](https://nvd.nist.gov/vuln/detail/CVE-2024-50049)', '[CVE-2024-50010](https://nvd.nist.gov/vuln/detail/CVE-2024-50010)', '[CVE-2024-50237](https://nvd.nist.gov/vuln/detail/CVE-2024-50237)']
+apr - ['[CVE-2023-49582](https://nvd.nist.gov/vuln/detail/CVE-2023-49582)']
 
 ### Low
   
@@ -55,10 +55,6 @@ linux-aws-drivers-gpu-5.10.229-1.ph4.x86_64.rpm | size : 2.3M , sha256 : c6ce9bd
 linux-aws-oprofile-5.10.229-1.ph4.x86_64.rpm | size : 52K , sha256 : 95f27f83eeea2974f292a3f0b5f3d5a4a3717abb2b6ba7a35791296efec65425 , build time : Thu, 14 Nov 2024 14:50:11 UTC
   
 linux-aws-sound-5.10.229-1.ph4.x86_64.rpm | size : 276K , sha256 : b386d7d558561457abf8ee806886fb1a6bda0053e7394cc2f142d9866dc5d062 , build time : Thu, 14 Nov 2024 14:50:11 UTC
-  
-apr-1.7.2-3.ph4.x86_64.rpm | size : 200K , sha256 : f86b6b7120944aa57c07ec30e7ba8c703b47dd3fb81c1b46b5c30c33b3d6ca9d , build time : Thu, 14 Nov 2024 14:49:35 UTC
-  
-apr-devel-1.7.2-3.ph4.x86_64.rpm | size : 208K , sha256 : 14f572e7438c1b7ac722d5bcdbb0f4ebe7e23f75d0ea4bb08e08a39208dedf62 , build time : Thu, 14 Nov 2024 14:49:35 UTC
   
 linux-5.10.229-1.ph4.x86_64.rpm | size : 32M , sha256 : 66c6e2b5a1addedea0e307ddeaf7f6d1b6200c3b25beeb3ff1261bdddb4ec95c , build time : Thu, 14 Nov 2024 16:08:51 UTC
   
@@ -101,3 +97,7 @@ linux-secure-devel-5.10.229-1.ph4.x86_64.rpm | size : 12M , sha256 : 73c8155c09b
 linux-secure-docs-5.10.229-1.ph4.x86_64.rpm | size : 7.8M , sha256 : b9bb855699a3892031b0039c39b5ab14002039d197b71adde269be984eea9b3c , build time : Thu, 14 Nov 2024 14:49:45 UTC
   
 linux-tools-5.10.229-1.ph4.x86_64.rpm | size : 1.7M , sha256 : a38d78123bd8764bf5406351ecb181c51295d21ef3d624938f3d5354e4a59f86 , build time : Thu, 14 Nov 2024 14:50:13 UTC
+  
+apr-1.7.2-3.ph4.x86_64.rpm | size : 200K , sha256 : f86b6b7120944aa57c07ec30e7ba8c703b47dd3fb81c1b46b5c30c33b3d6ca9d , build time : Thu, 14 Nov 2024 14:49:35 UTC
+  
+apr-devel-1.7.2-3.ph4.x86_64.rpm | size : 208K , sha256 : 14f572e7438c1b7ac722d5bcdbb0f4ebe7e23f75d0ea4bb08e08a39208dedf62 , build time : Thu, 14 Nov 2024 14:49:35 UTC
