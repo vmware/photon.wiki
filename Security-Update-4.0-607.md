@@ -23,13 +23,13 @@ Updates of ['linux-secure', 'linux-aws', 'linux', 'linux-rt'] packages of Photon
 
 ### Moderate
   
-linux-secure - ['[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)']
+linux-secure - ['[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
   
-linux-aws - ['[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)']
+linux-aws - ['[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
   
-linux - ['[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)']
+linux - ['[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
   
-linux-rt - ['[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)']
+linux-rt - ['[CVE-2024-26904](https://nvd.nist.gov/vuln/detail/CVE-2024-26904)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-24858](https://nvd.nist.gov/vuln/detail/CVE-2024-24858)', '[CVE-2024-24859](https://nvd.nist.gov/vuln/detail/CVE-2024-24859)', '[CVE-2024-24861](https://nvd.nist.gov/vuln/detail/CVE-2024-24861)']
 
 ## Solution
   
