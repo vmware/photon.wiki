@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['sudo', 'atftp', 'nodejs', 'dnsmasq'] packages of Photon OS have been released.
+Updates of ['atftp', 'sudo', 'nodejs', 'dnsmasq'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-sudo - ['[CVE-2021-23240](https://nvd.nist.gov/vuln/detail/CVE-2021-23240)']
-  
 atftp - ['[CVE-2020-6097](https://nvd.nist.gov/vuln/detail/CVE-2020-6097)']
+  
+sudo - ['[CVE-2021-23240](https://nvd.nist.gov/vuln/detail/CVE-2021-23240)']
   
 nodejs - ['[CVE-2020-8265](https://nvd.nist.gov/vuln/detail/CVE-2020-8265)']
   
@@ -37,7 +37,7 @@ dnsmasq - ['[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)', 
 
 ### Low
   
-dnsmasq - ['[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)', '[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)', '[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)']
+dnsmasq - ['[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)', '[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)']
 
 ## Solution
   
@@ -45,11 +45,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-sudo-1.9.5-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 49ca46f9367ba9adb68c1964ee48cbcf91d0613d279bb8f73d5c5e0c936b466d , build time : Thu, 21 Jan 2021 17:50:56 UTC
-  
 atftp-0.7.2-2.ph3.x86_64.rpm | size : 48K , sha256 : 8e9a17ec060bcfd7bcc5c0cdd828eb18f4c048e33c42b495c350f92b87fef88a , build time : Thu, 21 Jan 2021 17:53:13 UTC
   
 atftp-client-0.7.2-2.ph3.x86_64.rpm | size : 40K , sha256 : d879eb5988d52d582630bffcd5e6f06d3a9324724ec527e8087ebbe3d4958aa7 , build time : Thu, 21 Jan 2021 17:53:13 UTC
+  
+sudo-1.9.5-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 49ca46f9367ba9adb68c1964ee48cbcf91d0613d279bb8f73d5c5e0c936b466d , build time : Thu, 21 Jan 2021 17:50:56 UTC
   
 nodejs-10.22.1-2.ph3.x86_64.rpm | size : 20M , sha256 : 53dcc68e240f651c8ef2e13c05f72a7789f3f971ac903b190bcc04b516ca37f4 , build time : Thu, 21 Jan 2021 17:57:58 UTC
   
