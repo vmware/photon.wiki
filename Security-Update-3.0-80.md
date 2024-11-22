@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['PyYAML', 'gnutls', 'postgresql', 'file', 'gnupg'] packages of Photon OS have been released.
+Updates of ['gnutls', 'postgresql', 'file', 'gnupg', 'PyYAML'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,7 +29,7 @@ PyYAML - ['[CVE-2020-1747](https://nvd.nist.gov/vuln/detail/CVE-2020-1747)']
   
 gnutls - ['[CVE-2020-11501](https://nvd.nist.gov/vuln/detail/CVE-2020-11501)']
   
-file - ['[CVE-2019-8907](https://nvd.nist.gov/vuln/detail/CVE-2019-8907)', '[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)']
+file - ['[CVE-2019-8904](https://nvd.nist.gov/vuln/detail/CVE-2019-8904)', '[CVE-2019-8907](https://nvd.nist.gov/vuln/detail/CVE-2019-8907)']
   
 gnupg - ['[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)']
 
@@ -37,17 +37,13 @@ gnupg - ['[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)']
   
 postgresql - ['[CVE-2020-1720](https://nvd.nist.gov/vuln/detail/CVE-2020-1720)']
   
-file - ['[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)', '[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)']
+file - ['[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)', '[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 , build time : Tue, 14 Apr 2020 09:04:35 UTC
-  
-PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC
   
 gnutls-3.6.13-1.ph3.x86_64.rpm | size : 1.6M , sha256 : e4dfcb00da894fb29ccb844365ceff2387a6f2d014d459533c87455d16e9c873 , build time : Tue, 14 Apr 2020 09:17:20 UTC
   
@@ -74,3 +70,7 @@ file-libs-5.38-1.ph3.x86_64.rpm | size : 368K , sha256 : 8d5cc52016813b89921795e
 gnupg-2.2.18-1.ph3.x86_64.rpm | size : 4.1M , sha256 : 13facbc1dbfb6f3092e9aa0b16ac696704143317f3b6ca40b51d044ec70ed474 , build time : Tue, 14 Apr 2020 09:09:26 UTC
   
 gnupg-debuginfo-2.2.18-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 93de2efc230dde2c7ecf18cf09fb3d6048695500acdedb2e6964e6828aedbed9 , build time : Tue, 14 Apr 2020 09:09:26 UTC
+  
+PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 , build time : Tue, 14 Apr 2020 09:04:35 UTC
+  
+PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC
