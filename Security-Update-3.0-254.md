@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libjpeg-turbo', 'linux-aws', 'linux-secure', 'nss', 'linux-esx', 'linux-rt', 'zookeeper', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'libjpeg-turbo', 'linux-aws', 'linux-rt', 'nss', 'linux-secure', 'zookeeper', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,17 +27,17 @@ nss - ['[CVE-2020-12403](https://nvd.nist.gov/vuln/detail/CVE-2020-12403)']
 
 ### Important
   
+linux-esx - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
+  
 libjpeg-turbo - ['[CVE-2020-17541](https://nvd.nist.gov/vuln/detail/CVE-2020-17541)']
   
-linux-aws - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-aws - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
   
-linux-secure - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-rt - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
   
-linux-esx - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-secure - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
   
-linux-rt - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
-  
-linux - ['[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)', '[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)', '[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux - ['[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)', '[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
 
 ### Moderate
   
@@ -47,7 +47,7 @@ zookeeper - ['[CVE-2021-21409](https://nvd.nist.gov/vuln/detail/CVE-2021-21409)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 libjpeg-turbo-2.1.0-1.ph3.x86_64.rpm | size : 656K , sha256 : d25df1cfc99656fe845c64913cc6860a443fa3142893e13464ef7e536012fbce , build time : Wed, 16 Jun 2021 22:03:00 UTC
