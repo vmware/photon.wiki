@@ -25,7 +25,7 @@ Updates of ['linux-secure', 'linux', 'grub2', 'linux-rt'] packages of Photon OS 
   
 linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
-linux - ['[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
   
 grub2 - ['[CVE-2023-4692](https://nvd.nist.gov/vuln/detail/CVE-2023-4692)']
   
