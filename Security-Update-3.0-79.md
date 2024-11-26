@@ -23,7 +23,7 @@ Updates of ['httpd'] packages of Photon OS have been released.
 
 ### Moderate
   
-httpd - ['[CVE-2020-1934](https://nvd.nist.gov/vuln/detail/CVE-2020-1934)', '[CVE-2020-1927](https://nvd.nist.gov/vuln/detail/CVE-2020-1927)']
+httpd - ['[CVE-2020-1927](https://nvd.nist.gov/vuln/detail/CVE-2020-1927)', '[CVE-2020-1934](https://nvd.nist.gov/vuln/detail/CVE-2020-1934)']
 
 ## Solution
   
