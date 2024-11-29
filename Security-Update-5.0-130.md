@@ -37,7 +37,7 @@ grub2 - ['[CVE-2023-4693](https://nvd.nist.gov/vuln/detail/CVE-2023-4693)']
   
 linux-rt - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
   
-linux - ['[CVE-2024-0641](https://nvd.nist.gov/vuln/detail/CVE-2024-0641)', '[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)', '[CVE-2023-46343](https://nvd.nist.gov/vuln/detail/CVE-2023-46343)']
+linux - ['[CVE-2024-0641](https://nvd.nist.gov/vuln/detail/CVE-2024-0641)', '[CVE-2023-46343](https://nvd.nist.gov/vuln/detail/CVE-2023-46343)', '[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
   
 linux-secure - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
 
