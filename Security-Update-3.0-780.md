@@ -23,13 +23,13 @@ Updates of ['linux-aws', 'linux-rt', 'linux', 'linux-esx'] packages of Photon OS
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)', '[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)']
+linux-aws - ['[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)', '[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)']
   
-linux-rt - ['[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)', '[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)']
+linux-rt - ['[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)', '[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)']
   
-linux - ['[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)', '[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)']
+linux - ['[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)', '[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)']
   
-linux-esx - ['[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)', '[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)']
+linux-esx - ['[CVE-2024-42154](https://nvd.nist.gov/vuln/detail/CVE-2024-42154)', '[CVE-2024-42224](https://nvd.nist.gov/vuln/detail/CVE-2024-42224)']
 
 ## Solution
   
