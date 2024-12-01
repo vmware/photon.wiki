@@ -25,7 +25,7 @@ Updates of ['linux-rt', 'linux'] packages of Photon OS have been released.
   
 linux-rt - ['[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)']
   
-linux - ['[CVE-2024-43835](https://nvd.nist.gov/vuln/detail/CVE-2024-43835)', '[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)']
+linux - ['[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)', '[CVE-2024-43835](https://nvd.nist.gov/vuln/detail/CVE-2024-43835)']
 
 ## Solution
   

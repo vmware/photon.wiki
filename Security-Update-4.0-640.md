@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'libxml2', 'linux'] packages of Photon OS have been released.
+Updates of ['libxml2', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
-  
 libxml2 - ['[CVE-2024-34459](https://nvd.nist.gov/vuln/detail/CVE-2024-34459)']
+  
+linux-aws - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
   
 linux - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)']
+linux-aws - ['[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)']
   
-linux - ['[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)']
+linux - ['[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)']
 
 ## Solution
   
@@ -41,6 +41,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libxml2-2.9.12-14.ph4.x86_64.rpm | size : 640K , sha256 : a8620664dff13ce1a1c1ebd33a9012dab8585da5f4f1ca57a6bc778a06958d18 , build time : Wed, 26 Jun 2024 09:47:58 UTC
+  
+libxml2-devel-2.9.12-14.ph4.x86_64.rpm | size : 628K , sha256 : 1b927bfe34f59014e1da4c2ab0b1efd09a9b66d82dfd2a232115d581fefa2d23 , build time : Wed, 26 Jun 2024 09:47:58 UTC
   
 linux-aws-5.10.219-1.ph4.x86_64.rpm | size : 25M , sha256 : 25e8ac23403bff8ba097f4be374a6107d5757da59351003291f8eea4ce7fb8c3 , build time : Wed, 26 Jun 2024 09:48:11 UTC
   
@@ -53,10 +57,6 @@ linux-aws-drivers-gpu-5.10.219-1.ph4.x86_64.rpm | size : 2.3M , sha256 : c9cc261
 linux-aws-oprofile-5.10.219-1.ph4.x86_64.rpm | size : 52K , sha256 : 70181af8f34115cb01d78e2c24e2aeea9610cf5fe8d14a11a2d782434e229845 , build time : Wed, 26 Jun 2024 09:48:11 UTC
   
 linux-aws-sound-5.10.219-1.ph4.x86_64.rpm | size : 276K , sha256 : 2324eca31dade2d11239527c7ee9ede7798805ee657202e9e4230954eb6608e0 , build time : Wed, 26 Jun 2024 09:48:11 UTC
-  
-libxml2-2.9.12-14.ph4.x86_64.rpm | size : 640K , sha256 : a8620664dff13ce1a1c1ebd33a9012dab8585da5f4f1ca57a6bc778a06958d18 , build time : Wed, 26 Jun 2024 09:47:58 UTC
-  
-libxml2-devel-2.9.12-14.ph4.x86_64.rpm | size : 628K , sha256 : 1b927bfe34f59014e1da4c2ab0b1efd09a9b66d82dfd2a232115d581fefa2d23 , build time : Wed, 26 Jun 2024 09:47:58 UTC
   
 linux-5.10.219-1.ph4.x86_64.rpm | size : 32M , sha256 : 89180a9c240357a03ce0c5ec85b110e64b0e1f4bd4dc0ea01ee459736f1c1c56 , build time : Wed, 26 Jun 2024 11:08:41 UTC
   
