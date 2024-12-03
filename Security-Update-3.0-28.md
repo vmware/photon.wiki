@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'go', 'linux-esx', 'tcpdump', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'go', 'linux-esx', 'tcpdump', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,23 +27,23 @@ go - ['[CVE-2019-14809](https://nvd.nist.gov/vuln/detail/CVE-2019-14809)']
 
 ### Important
   
+linux-secure - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
+  
 linux - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
   
 linux-esx - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
   
 linux-aws - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
-  
-linux-secure - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)']
 
 ### Moderate
+  
+linux-secure - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
   
 linux - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
   
 linux-esx - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
   
 linux-aws - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
-  
-linux-secure - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
 
 ### Low
   
@@ -53,8 +53,18 @@ tcpdump - ['[CVE-2019-1010220](https://nvd.nist.gov/vuln/detail/CVE-2019-1010220
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.69-1.ph3.x86_64.rpm | size : 23M , sha256 : d045bfca8307fae2f02406e0ebd191e9d1d7f52745080a352c287c112e1860cf , build time : Fri, 06 Sep 2019 02:33:18 UTC
+  
+linux-secure-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 204M , sha256 : 09b141c163559a653b2645266a95ac1df3c675d96b7a19ba69fbf4fad31d1b3f , build time : Thu, 05 Sep 2019 23:59:37 UTC
+  
+linux-secure-devel-4.19.69-1.ph3.x86_64.rpm | size : 13M , sha256 : a8cf12da81b44e252d06a2e73e66ad985565d6dfffbbb169d94a84facbd99619 , build time : Thu, 05 Sep 2019 23:59:37 UTC
+  
+linux-secure-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d228f1c03711c41b1095b16685c6ae3a690f5e4a7b4c0e7296b176dc3d002666 , build time : Thu, 05 Sep 2019 23:59:37 UTC
+  
+linux-secure-lkcm-4.19.69-1.ph3.x86_64.rpm | size : 24K , sha256 : b131d74a170fc0c8a262c6fdc1a6184e75ce65146636c3811b83f3df6bad0a23 , build time : Thu, 05 Sep 2019 23:59:37 UTC
   
 linux-4.19.69-1.ph3.x86_64.rpm | size : 21M , sha256 : bf53f0b7f80fd88ca2240a91036c5de56e1e0aec5a2d3e773578187a9d1442dd , build time : Fri, 06 Sep 2019 02:33:01 UTC
   
@@ -143,13 +153,3 @@ linux-aws-drivers-gpu-4.19.69-1.ph3.x86_64.rpm | size : 1.5M , sha256 : 74b65792
 linux-aws-oprofile-4.19.69-1.ph3.x86_64.rpm | size : 32K , sha256 : dc035dc9f627bb55c0391cc5f9973e7a02b3ede6ef35fd7061f0d8011d143816 , build time : Fri, 06 Sep 2019 00:22:48 UTC
   
 linux-aws-sound-4.19.69-1.ph3.x86_64.rpm | size : 240K , sha256 : 13aa9033cb04465d599eef62f2c46b94165968268df517710166ecad5c52b688 , build time : Fri, 06 Sep 2019 00:22:48 UTC
-  
-linux-secure-4.19.69-1.ph3.x86_64.rpm | size : 23M , sha256 : d045bfca8307fae2f02406e0ebd191e9d1d7f52745080a352c287c112e1860cf , build time : Fri, 06 Sep 2019 02:33:18 UTC
-  
-linux-secure-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 204M , sha256 : 09b141c163559a653b2645266a95ac1df3c675d96b7a19ba69fbf4fad31d1b3f , build time : Thu, 05 Sep 2019 23:59:37 UTC
-  
-linux-secure-devel-4.19.69-1.ph3.x86_64.rpm | size : 13M , sha256 : a8cf12da81b44e252d06a2e73e66ad985565d6dfffbbb169d94a84facbd99619 , build time : Thu, 05 Sep 2019 23:59:37 UTC
-  
-linux-secure-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d228f1c03711c41b1095b16685c6ae3a690f5e4a7b4c0e7296b176dc3d002666 , build time : Thu, 05 Sep 2019 23:59:37 UTC
-  
-linux-secure-lkcm-4.19.69-1.ph3.x86_64.rpm | size : 24K , sha256 : b131d74a170fc0c8a262c6fdc1a6184e75ce65146636c3811b83f3df6bad0a23 , build time : Thu, 05 Sep 2019 23:59:37 UTC
