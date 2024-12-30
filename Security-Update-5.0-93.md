@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openvswitch', 'python3', 'apache-tomcat', 'syslog-ng', 'redis'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'python3', 'apache-tomcat', 'redis', 'syslog-ng'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -85,8 +85,8 @@ apache-tomcat-9-webapps-9.0.80-1.ph5.noarch.rpm | size : 100K , sha256 : 4160d38
   
 apache-tomcat-webapps-10.1.13-1.ph5.noarch.rpm | size : 100K , sha256 : ff5c98eb69a910f32dfe6ef5124ae7ab6c3d8785a1ae9368411dc800d7013b01 , build time : Tue, 12 Sep 2023 19:39:50 UTC
   
+redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
+  
 syslog-ng-3.37.1-3.ph5.x86_64.rpm | size : 996K , sha256 : b7fa37062cd1a0357973d5c999634f60f32a065453bdb7cfc5e32ab885ba16f9 , build time : Tue, 12 Sep 2023 18:32:07 UTC
   
 syslog-ng-devel-3.37.1-3.ph5.x86_64.rpm | size : 136K , sha256 : 726b3008027d43b3b7eeba37a83a1e40e0864952ce99b794518f614dc0c75374 , build time : Tue, 12 Sep 2023 18:32:07 UTC
-  
-redis-7.0.13-1.ph5.x86_64.rpm | size : 1.4M , sha256 : bde046eafcfd3591554cb088e227c1e2e0bbcc73cdf76ab3a1049d5a4cad0de9 , build time : Tue, 12 Sep 2023 18:37:37 UTC
