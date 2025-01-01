@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['grpc', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'grpc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-grpc - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
+linux - ['[CVE-2024-50055](https://nvd.nist.gov/vuln/detail/CVE-2024-50055)', '[CVE-2024-50143](https://nvd.nist.gov/vuln/detail/CVE-2024-50143)', '[CVE-2024-50154](https://nvd.nist.gov/vuln/detail/CVE-2024-50154)']
   
-linux - ['[CVE-2024-50154](https://nvd.nist.gov/vuln/detail/CVE-2024-50154)', '[CVE-2024-50143](https://nvd.nist.gov/vuln/detail/CVE-2024-50143)', '[CVE-2024-50055](https://nvd.nist.gov/vuln/detail/CVE-2024-50055)']
+grpc - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
 
 ### Moderate
   
-linux - ['[CVE-2024-50014](https://nvd.nist.gov/vuln/detail/CVE-2024-50014)', '[CVE-2024-50018](https://nvd.nist.gov/vuln/detail/CVE-2024-50018)', '[CVE-2024-50038](https://nvd.nist.gov/vuln/detail/CVE-2024-50038)']
+linux - ['[CVE-2024-50018](https://nvd.nist.gov/vuln/detail/CVE-2024-50018)', '[CVE-2024-50038](https://nvd.nist.gov/vuln/detail/CVE-2024-50038)', '[CVE-2024-50014](https://nvd.nist.gov/vuln/detail/CVE-2024-50014)']
 
 ## Solution
   
@@ -37,10 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-grpc-1.59.3-1.ph4.x86_64.rpm | size : 5.5M , sha256 : 8d350ee1905f9224d21fb891798cc5defbe209b6aa2a9b05c27d1e41d1d2a4c6 , build time : Thu, 05 Dec 2024 10:20:11 UTC
-  
-grpc-devel-1.59.3-1.ph4.x86_64.rpm | size : 220K , sha256 : 3858be450335d21bd9a815c6dbf9106ec05dfb3b77d35fe8210d70e707fb28ef , build time : Thu, 05 Dec 2024 10:20:11 UTC
   
 linux-5.10.229-5.ph4.x86_64.rpm | size : 32M , sha256 : 74e20bb760abaa7427c76d73b1e4dac145525c7fbbf4da1a2d717142eca59947 , build time : Thu, 05 Dec 2024 11:28:16 UTC
   
@@ -83,3 +79,7 @@ linux-secure-devel-5.10.229-5.ph4.x86_64.rpm | size : 12M , sha256 : 61162a5a502
 linux-secure-docs-5.10.229-5.ph4.x86_64.rpm | size : 7.8M , sha256 : bb74a51566fae7cdfd1271b4e5e4d93f2e7d1bdea7cddc1671c19857ba53bf6e , build time : Thu, 05 Dec 2024 09:49:46 UTC
   
 linux-tools-5.10.229-5.ph4.x86_64.rpm | size : 1.7M , sha256 : b0e2bdf99856f5d34b7752180a2881fe3654c0fc529d65186df3cc8dd4a1db8b , build time : Thu, 05 Dec 2024 09:49:56 UTC
+  
+grpc-1.59.3-1.ph4.x86_64.rpm | size : 5.5M , sha256 : 8d350ee1905f9224d21fb891798cc5defbe209b6aa2a9b05c27d1e41d1d2a4c6 , build time : Thu, 05 Dec 2024 10:20:11 UTC
+  
+grpc-devel-1.59.3-1.ph4.x86_64.rpm | size : 220K , sha256 : 3858be450335d21bd9a815c6dbf9106ec05dfb3b77d35fe8210d70e707fb28ef , build time : Thu, 05 Dec 2024 10:20:11 UTC
