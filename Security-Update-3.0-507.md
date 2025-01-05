@@ -18,41 +18,53 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'pkg-config', 'grub2', 'linux-rt', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'pkg-config', 'linux-aws', 'linux-esx', 'grub2', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-secure - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']
+  
+linux-esx - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']
   
 grub2 - ['[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)', '[CVE-2022-28735](https://nvd.nist.gov/vuln/detail/CVE-2022-28735)', '[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)']
   
 linux-rt - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']
   
 linux - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']
-  
-linux-secure - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']
-  
-linux-esx - ['[CVE-2020-28374](https://nvd.nist.gov/vuln/detail/CVE-2020-28374)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
+linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
 pkg-config - ['[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)']
+  
+linux-aws - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
+  
+linux-esx - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
 linux-rt - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
 linux - ['[CVE-2022-3646](https://nvd.nist.gov/vuln/detail/CVE-2022-3646)', '[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
-  
-linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
-  
-linux-esx - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.269-1.ph3.x86_64.rpm | size : 24M , sha256 : 01e87b8af4827b0f9c060e29b73a53ac3c4e3a042c1dcf805eb16bf0ef5cb132 , build time : Wed, 21 Dec 2022 03:38:35 UTC
+  
+linux-secure-devel-4.19.269-1.ph3.x86_64.rpm | size : 13M , sha256 : 69e4a54199f420348959bc48ff9858192f709ae84cc7d8de1827db70c2b89c1b , build time : Wed, 21 Dec 2022 02:55:28 UTC
+  
+linux-secure-docs-4.19.269-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 08d6b5781b5698c20e0d0a090771f078e0c2a878403135cdaf31f080983eb05f , build time : Wed, 21 Dec 2022 02:55:28 UTC
+  
+linux-secure-hmacgen-4.19.269-1.ph3.x86_64.rpm | size : 36K , sha256 : 262340cff5cf259811c51810bdf0144941c1e3b89168d6fd0f3fe4f38a21e04e , build time : Wed, 21 Dec 2022 02:55:28 UTC
+  
+linux-secure-lkcm-4.19.269-1.ph3.x86_64.rpm | size : 36K , sha256 : 7169445a83c326f71e9d36da9453178404a487a4cee41e7b29c272e6574dc330 , build time : Wed, 21 Dec 2022 02:55:28 UTC
+  
+pkg-config-0.29.2-4.ph3.x86_64.rpm | size : 264K , sha256 : 988bed6efb5448f3032b27989b4e70ddf578ca915c9405abcd8604412f2b37c1 , build time : Wed, 21 Dec 2022 02:22:55 UTC
   
 linux-aws-4.19.269-1.ph3.x86_64.rpm | size : 17M , sha256 : 20aeb3fd15f79424f155fc393244fd9f0c2171472588ed40246f4e5a8dd06d18 , build time : Wed, 21 Dec 2022 02:55:59 UTC
   
@@ -68,7 +80,13 @@ linux-aws-oprofile-4.19.269-1.ph3.x86_64.rpm | size : 44K , sha256 : 267c4e67f67
   
 linux-aws-sound-4.19.269-1.ph3.x86_64.rpm | size : 260K , sha256 : c5fe42f4777b3b1a01a9b40b82c3e0048f21e3d38161449f0940a003205b7369 , build time : Wed, 21 Dec 2022 02:55:59 UTC
   
-pkg-config-0.29.2-4.ph3.x86_64.rpm | size : 264K , sha256 : 988bed6efb5448f3032b27989b4e70ddf578ca915c9405abcd8604412f2b37c1 , build time : Wed, 21 Dec 2022 02:22:55 UTC
+linux-esx-4.19.269-1.ph3.x86_64.rpm | size : 11M , sha256 : 1a65a5b467ecd977da7b9ffd5c20edb96e215c71eb82276678dceb704978e93d , build time : Wed, 21 Dec 2022 03:41:54 UTC
+  
+linux-esx-devel-4.19.269-1.ph3.x86_64.rpm | size : 13M , sha256 : 28fa973ebfbb72a077963c3a707896b7aa0df3b92cd99fff3a69502fb742de9e , build time : Wed, 21 Dec 2022 02:52:46 UTC
+  
+linux-esx-docs-4.19.269-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 807480589d13eb64778a4569ca93911ce503d4ac1340bde4cb2cacab638766f4 , build time : Wed, 21 Dec 2022 02:52:46 UTC
+  
+linux-esx-hmacgen-4.19.269-1.ph3.x86_64.rpm | size : 48K , sha256 : 353526259d9062be9b0a469db1d308a0a35dbb75429add0349b0342e62190f5a , build time : Wed, 21 Dec 2022 02:52:46 UTC
   
 grub2-2.06-3.ph3.x86_64.rpm | size : 5.9M , sha256 : 53717ebd390009ec9743548aad460740f2d6bd6acde6c92123dc795b44277339 , build time : Wed, 21 Dec 2022 02:42:47 UTC
   
@@ -175,21 +193,3 @@ linux-secure-hmacgen-4.19.269-1.ph3.x86_64.rpm | size : 36K , sha256 : 262340cff
 linux-secure-lkcm-4.19.269-1.ph3.x86_64.rpm | size : 36K , sha256 : 7169445a83c326f71e9d36da9453178404a487a4cee41e7b29c272e6574dc330 , build time : Wed, 21 Dec 2022 02:55:28 UTC
   
 linux-tools-4.19.269-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 0a3fd0d4771b7616e73bd0094a2f040be88859a294f4e65a5b93a0994c177988 , build time : Wed, 21 Dec 2022 02:58:46 UTC
-  
-linux-secure-4.19.269-1.ph3.x86_64.rpm | size : 24M , sha256 : 01e87b8af4827b0f9c060e29b73a53ac3c4e3a042c1dcf805eb16bf0ef5cb132 , build time : Wed, 21 Dec 2022 03:38:35 UTC
-  
-linux-secure-devel-4.19.269-1.ph3.x86_64.rpm | size : 13M , sha256 : 69e4a54199f420348959bc48ff9858192f709ae84cc7d8de1827db70c2b89c1b , build time : Wed, 21 Dec 2022 02:55:28 UTC
-  
-linux-secure-docs-4.19.269-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 08d6b5781b5698c20e0d0a090771f078e0c2a878403135cdaf31f080983eb05f , build time : Wed, 21 Dec 2022 02:55:28 UTC
-  
-linux-secure-hmacgen-4.19.269-1.ph3.x86_64.rpm | size : 36K , sha256 : 262340cff5cf259811c51810bdf0144941c1e3b89168d6fd0f3fe4f38a21e04e , build time : Wed, 21 Dec 2022 02:55:28 UTC
-  
-linux-secure-lkcm-4.19.269-1.ph3.x86_64.rpm | size : 36K , sha256 : 7169445a83c326f71e9d36da9453178404a487a4cee41e7b29c272e6574dc330 , build time : Wed, 21 Dec 2022 02:55:28 UTC
-  
-linux-esx-4.19.269-1.ph3.x86_64.rpm | size : 11M , sha256 : 1a65a5b467ecd977da7b9ffd5c20edb96e215c71eb82276678dceb704978e93d , build time : Wed, 21 Dec 2022 03:41:54 UTC
-  
-linux-esx-devel-4.19.269-1.ph3.x86_64.rpm | size : 13M , sha256 : 28fa973ebfbb72a077963c3a707896b7aa0df3b92cd99fff3a69502fb742de9e , build time : Wed, 21 Dec 2022 02:52:46 UTC
-  
-linux-esx-docs-4.19.269-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 807480589d13eb64778a4569ca93911ce503d4ac1340bde4cb2cacab638766f4 , build time : Wed, 21 Dec 2022 02:52:46 UTC
-  
-linux-esx-hmacgen-4.19.269-1.ph3.x86_64.rpm | size : 48K , sha256 : 353526259d9062be9b0a469db1d308a0a35dbb75429add0349b0342e62190f5a , build time : Wed, 21 Dec 2022 02:52:46 UTC
