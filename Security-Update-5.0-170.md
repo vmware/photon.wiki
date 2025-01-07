@@ -18,23 +18,29 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-secure - ['[CVE-2023-39191](https://nvd.nist.gov/vuln/detail/CVE-2023-39191)']
+  
 linux-rt - ['[CVE-2023-39191](https://nvd.nist.gov/vuln/detail/CVE-2023-39191)']
   
 linux - ['[CVE-2023-39191](https://nvd.nist.gov/vuln/detail/CVE-2023-39191)']
-  
-linux-secure - ['[CVE-2023-39191](https://nvd.nist.gov/vuln/detail/CVE-2023-39191)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-6.1.62-13.ph5.x86_64.rpm | size : 30M , sha256 : edc5a0d514cdb7ab9c628b5cc82ccf42d473354eda8ca120440547b9f76bd795 , build time : Fri, 15 Dec 2023 05:09:37 UTC
+  
+linux-secure-devel-6.1.62-13.ph5.x86_64.rpm | size : 12M , sha256 : 7fcfc82aa42a552bcb83997a5d9e60da798d103f932970fa16cc54225d8a7dbd , build time : Fri, 15 Dec 2023 02:41:49 UTC
+  
+linux-secure-docs-6.1.62-13.ph5.x86_64.rpm | size : 9.3M , sha256 : 073854aaa7b6a7280c2e1ee26bed8ff51ec0f0b9a1d0e4cb3d227ea61a87bf10 , build time : Fri, 15 Dec 2023 02:41:49 UTC
   
 linux-rt-6.1.62-9.ph5.x86_64.rpm | size : 34M , sha256 : e64c7e009a4cf34dd1187cbbfb093814af06511c70c28632b738b809df5b8457 , build time : Fri, 15 Dec 2023 05:09:23 UTC
   
@@ -73,9 +79,3 @@ linux-secure-devel-6.1.62-13.ph5.x86_64.rpm | size : 12M , sha256 : 7fcfc82aa42a
 linux-secure-docs-6.1.62-13.ph5.x86_64.rpm | size : 9.3M , sha256 : 073854aaa7b6a7280c2e1ee26bed8ff51ec0f0b9a1d0e4cb3d227ea61a87bf10 , build time : Fri, 15 Dec 2023 02:41:49 UTC
   
 linux-tools-6.1.62-9.ph5.x86_64.rpm | size : 2.2M , sha256 : fef5aec198596b47e0048ce3fe7ef61dd4a993664511cadf228dfff98c763639 , build time : Fri, 15 Dec 2023 02:41:54 UTC
-  
-linux-secure-6.1.62-13.ph5.x86_64.rpm | size : 30M , sha256 : edc5a0d514cdb7ab9c628b5cc82ccf42d473354eda8ca120440547b9f76bd795 , build time : Fri, 15 Dec 2023 05:09:37 UTC
-  
-linux-secure-devel-6.1.62-13.ph5.x86_64.rpm | size : 12M , sha256 : 7fcfc82aa42a552bcb83997a5d9e60da798d103f932970fa16cc54225d8a7dbd , build time : Fri, 15 Dec 2023 02:41:49 UTC
-  
-linux-secure-docs-6.1.62-13.ph5.x86_64.rpm | size : 9.3M , sha256 : 073854aaa7b6a7280c2e1ee26bed8ff51ec0f0b9a1d0e4cb3d227ea61a87bf10 , build time : Fri, 15 Dec 2023 02:41:49 UTC
