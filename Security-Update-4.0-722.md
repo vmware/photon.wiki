@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0722
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-12-10
   
@@ -23,7 +23,11 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-50036](https://nvd.nist.gov/vuln/detail/CVE-2024-50036)', '[CVE-2024-50301](https://nvd.nist.gov/vuln/detail/CVE-2024-50301)', '[CVE-2024-50264](https://nvd.nist.gov/vuln/detail/CVE-2024-50264)', '[CVE-2024-50282](https://nvd.nist.gov/vuln/detail/CVE-2024-50282)']
+linux - ['[CVE-2024-50036](https://nvd.nist.gov/vuln/detail/CVE-2024-50036)', '[CVE-2024-50282](https://nvd.nist.gov/vuln/detail/CVE-2024-50282)', '[CVE-2024-50264](https://nvd.nist.gov/vuln/detail/CVE-2024-50264)', '[CVE-2024-50301](https://nvd.nist.gov/vuln/detail/CVE-2024-50301)']
+
+### Moderate
+  
+linux - ['[CVE-2024-53060](https://nvd.nist.gov/vuln/detail/CVE-2024-53060)', '[CVE-2024-53066](https://nvd.nist.gov/vuln/detail/CVE-2024-53066)']
 
 ## Solution
   
