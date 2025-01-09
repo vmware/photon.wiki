@@ -25,7 +25,7 @@ Updates of ['linux-rt', 'linux', 'wireshark', 'linux-secure'] packages of Photon
   
 linux-rt - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
-linux - ['[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-26907](https://nvd.nist.gov/vuln/detail/CVE-2024-26907)', '[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)', '[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2024-26903](https://nvd.nist.gov/vuln/detail/CVE-2024-26903)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+linux - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)', '[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2024-26903](https://nvd.nist.gov/vuln/detail/CVE-2024-26903)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26907](https://nvd.nist.gov/vuln/detail/CVE-2024-26907)', '[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)']
   
 wireshark - ['[CVE-2024-2955](https://nvd.nist.gov/vuln/detail/CVE-2024-2955)']
   
@@ -35,7 +35,7 @@ linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-2664
   
 linux-rt - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
   
-linux - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2024-26901](https://nvd.nist.gov/vuln/detail/CVE-2024-26901)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-26881](https://nvd.nist.gov/vuln/detail/CVE-2024-26881)']
+linux - ['[CVE-2024-26881](https://nvd.nist.gov/vuln/detail/CVE-2024-26881)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2024-26901](https://nvd.nist.gov/vuln/detail/CVE-2024-26901)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
   
 linux-secure - ['[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
 

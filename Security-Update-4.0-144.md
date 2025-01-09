@@ -27,7 +27,7 @@ binutils - ['[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)']
   
 python3-lxml - ['[CVE-2021-43818](https://nvd.nist.gov/vuln/detail/CVE-2021-43818)']
   
-vim - ['[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)', '[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)']
+vim - ['[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)', '[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)']
 
 ## Solution
   
