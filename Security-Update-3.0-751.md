@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0751
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-04-18
   
@@ -23,11 +23,7 @@ Updates of ['squid'] packages of Photon OS have been released.
 
 ### Important
   
-squid - ['[CVE-2024-25111](https://nvd.nist.gov/vuln/detail/CVE-2024-25111)', '[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)']
-
-### Moderate
-  
-squid - ['[CVE-2024-25617](https://nvd.nist.gov/vuln/detail/CVE-2024-25617)']
+squid - ['[CVE-2024-25111](https://nvd.nist.gov/vuln/detail/CVE-2024-25111)', '[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)', '[CVE-2024-25617](https://nvd.nist.gov/vuln/detail/CVE-2024-25617)']
 
 ## Solution
   
