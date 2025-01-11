@@ -18,12 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['procps-ng', 'linux', 'linux-rt', 'libtiff', 'wireshark', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'procps-ng', 'linux-rt', 'libtiff', 'wireshark', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
+libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
   
 wireshark - ['[CVE-2024-0208](https://nvd.nist.gov/vuln/detail/CVE-2024-0208)', '[CVE-2024-0209](https://nvd.nist.gov/vuln/detail/CVE-2024-0209)']
 
@@ -45,12 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-procps-ng-4.0.0-4.ph5.x86_64.rpm | size : 424K , sha256 : bc0e2ac1618a1bbd2264ecec512876d140936daf96146877cb6007b0a15bc8ce , build time : Tue, 30 Jan 2024 17:41:48 UTC
-  
-procps-ng-devel-4.0.0-4.ph5.x86_64.rpm | size : 28K , sha256 : 84c6b1b4a552ecc938b75520e370c5b20a8a4f210bcfba7ae119494873c813da , build time : Tue, 30 Jan 2024 17:41:48 UTC
-  
-procps-ng-lang-4.0.0-4.ph5.x86_64.rpm | size : 116K , sha256 : 5d4ffba67c7904ef8199e6c79b74094247bfdc181de4324dbfa1b8e813b8ba26 , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
 linux-6.1.70-4.ph5.x86_64.rpm | size : 36M , sha256 : a3ea4ee1f99257b3c3d00c6e0791c310ead12bf6e8b000f22468a629984364fe , build time : Tue, 30 Jan 2024 19:56:11 UTC
   
@@ -115,6 +109,12 @@ linux-secure-devel-6.1.70-5.ph5.x86_64.rpm | size : 12M , sha256 : 05e578eb34a9b
 linux-secure-docs-6.1.70-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 77bce38fc6ee0f19eaa416d60f362b379a2095ed5b256a906368d0cbed64e952 , build time : Tue, 30 Jan 2024 17:42:39 UTC
   
 linux-tools-6.1.70-4.ph5.x86_64.rpm | size : 2.2M , sha256 : 90a40d2c142d003f474f87287ab1ff35cef51cb9f202ced042b3a140719d06b1 , build time : Tue, 30 Jan 2024 17:42:44 UTC
+  
+procps-ng-4.0.0-4.ph5.x86_64.rpm | size : 424K , sha256 : bc0e2ac1618a1bbd2264ecec512876d140936daf96146877cb6007b0a15bc8ce , build time : Tue, 30 Jan 2024 17:41:48 UTC
+  
+procps-ng-devel-4.0.0-4.ph5.x86_64.rpm | size : 28K , sha256 : 84c6b1b4a552ecc938b75520e370c5b20a8a4f210bcfba7ae119494873c813da , build time : Tue, 30 Jan 2024 17:41:48 UTC
+  
+procps-ng-lang-4.0.0-4.ph5.x86_64.rpm | size : 116K , sha256 : 5d4ffba67c7904ef8199e6c79b74094247bfdc181de4324dbfa1b8e813b8ba26 , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
 linux-rt-6.1.70-5.ph5.x86_64.rpm | size : 33M , sha256 : e15259d94463dd4b8864eaba9253830e1dd7294231da0b3168fd8fe225383162 , build time : Tue, 30 Jan 2024 19:56:20 UTC
   

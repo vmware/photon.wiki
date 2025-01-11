@@ -29,7 +29,7 @@ httpd - ['[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)', '[
   
 bluez - ['[CVE-2022-0204](https://nvd.nist.gov/vuln/detail/CVE-2022-0204)']
   
-squashfs-tools - ['[CVE-2021-41072](https://nvd.nist.gov/vuln/detail/CVE-2021-41072)', '[CVE-2021-40153](https://nvd.nist.gov/vuln/detail/CVE-2021-40153)']
+squashfs-tools - ['[CVE-2021-40153](https://nvd.nist.gov/vuln/detail/CVE-2021-40153)', '[CVE-2021-41072](https://nvd.nist.gov/vuln/detail/CVE-2021-41072)']
   
 httpd - ['[CVE-2022-22719](https://nvd.nist.gov/vuln/detail/CVE-2022-22719)']
 

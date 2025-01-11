@@ -29,7 +29,7 @@ suricata - ['[CVE-2023-35853](https://nvd.nist.gov/vuln/detail/CVE-2023-35853)']
   
 suricata - ['[CVE-2023-35852](https://nvd.nist.gov/vuln/detail/CVE-2023-35852)']
   
-vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)']
+vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)']
 
 ## Solution
   
