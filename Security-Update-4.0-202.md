@@ -29,13 +29,13 @@ openssl - ['[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)']
 
 ### Important
   
-httpd - ['[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)']
+httpd - ['[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)']
 
 ### Moderate
   
-libtiff - ['[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)', '[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)']
+libtiff - ['[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)', '[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)']
   
-httpd - ['[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)', '[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)']
+httpd - ['[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)', '[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)']
 
 ## Solution
   
