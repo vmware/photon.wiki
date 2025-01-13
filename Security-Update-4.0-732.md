@@ -27,7 +27,7 @@ linux - ['[CVE-2024-53096](https://nvd.nist.gov/vuln/detail/CVE-2024-53096)']
 
 ### Moderate
   
-linux - ['[CVE-2024-53135](https://nvd.nist.gov/vuln/detail/CVE-2024-53135)', '[CVE-2024-53140](https://nvd.nist.gov/vuln/detail/CVE-2024-53140)', '[CVE-2024-53121](https://nvd.nist.gov/vuln/detail/CVE-2024-53121)', '[CVE-2024-53097](https://nvd.nist.gov/vuln/detail/CVE-2024-53097)', '[CVE-2024-53119](https://nvd.nist.gov/vuln/detail/CVE-2024-53119)']
+linux - ['[CVE-2024-53135](https://nvd.nist.gov/vuln/detail/CVE-2024-53135)', '[CVE-2024-53121](https://nvd.nist.gov/vuln/detail/CVE-2024-53121)', '[CVE-2024-53140](https://nvd.nist.gov/vuln/detail/CVE-2024-53140)', '[CVE-2024-53097](https://nvd.nist.gov/vuln/detail/CVE-2024-53097)', '[CVE-2024-53119](https://nvd.nist.gov/vuln/detail/CVE-2024-53119)']
 
 ## Solution
   
