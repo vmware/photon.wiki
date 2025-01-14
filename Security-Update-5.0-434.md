@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python-requests', 'python-webob', 'python-gevent', 'python-virtualenv', 'python-werkzeug', 'python-jinja2', 'python-tornado'] packages of Photon OS have been released.
+Updates of ['python-requests', 'python-gevent', 'python-jinja2', 'python-virtualenv', 'python-webob', 'python-werkzeug', 'python-tornado'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,9 +37,9 @@ python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52
   
 python-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)']
   
-python-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
-  
 python-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
+  
+python-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
 
 ## Solution
   

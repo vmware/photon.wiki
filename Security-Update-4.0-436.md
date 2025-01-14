@@ -18,26 +18,24 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-rt', 'openssl', 'wireshark', 'grub2', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'openssl', 'wireshark', 'grub2', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-aws - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
   
-linux-rt - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
-  
 grub2 - ['[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)']
   
 linux - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
   
 linux-secure - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
+  
+linux-rt - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
-  
-linux-rt - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
   
 openssl - ['[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)']
   
@@ -48,12 +46,14 @@ grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
 linux - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
   
 linux-secure - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
+  
+linux-rt - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.186-1.ph4.x86_64.rpm | size : 25M , sha256 : e2105f9ff0ba9ff240377591e5720fe4455712bc67ef2306df7bf6f0fbb2552c , build time : Mon, 24 Jul 2023 20:11:03 UTC
@@ -67,12 +67,6 @@ linux-aws-drivers-gpu-5.10.186-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 74d2ed8
 linux-aws-oprofile-5.10.186-1.ph4.x86_64.rpm | size : 48K , sha256 : f445f5909152f33a242e9738d8ebb15d231d7bf9b562250e6e6de3cfc2af912e , build time : Mon, 24 Jul 2023 20:11:03 UTC
   
 linux-aws-sound-5.10.186-1.ph4.x86_64.rpm | size : 272K , sha256 : 4d1d02d3f184b9d33b9452be3956191d919ed0f7c75cd32488790b79ddf61261 , build time : Mon, 24 Jul 2023 20:11:03 UTC
-  
-linux-rt-5.10.186-1.ph4.x86_64.rpm | size : 31M , sha256 : 4a4f682030a1465b6dedf71bb23e806836528532e6bcf28220236532fc3c91c3 , build time : Mon, 24 Jul 2023 21:44:41 UTC
-  
-linux-rt-devel-5.10.186-1.ph4.x86_64.rpm | size : 12M , sha256 : 48180e495ba422a3c59d16fb9d829720056c3e88587b684855090f4ec628e09c , build time : Mon, 24 Jul 2023 20:11:12 UTC
-  
-linux-rt-docs-5.10.186-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 8d407dc10b38db5157458f076f5b0a63d9fc96f0e602360e5a02d413f43624ed , build time : Mon, 24 Jul 2023 20:11:12 UTC
   
 openssl-3.0.9-3.ph4.x86_64.rpm | size : 2.3M , sha256 : cf1bf172e09124460a7bb73968e8a9994972decad5d1ae8b509712e0f47778fc , build time : Mon, 24 Jul 2023 20:06:32 UTC
   
@@ -153,3 +147,9 @@ linux-secure-5.10.186-1.ph4.x86_64.rpm | size : 26M , sha256 : a8911061f76cdcc34
 linux-secure-devel-5.10.186-1.ph4.x86_64.rpm | size : 12M , sha256 : 6c7f3e983236d0c273857e8b40ba9619d92a71cfab4699f4dad9c514bf51ad34 , build time : Mon, 24 Jul 2023 20:10:54 UTC
   
 linux-secure-docs-5.10.186-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 34886c3ba04055edd7525b798148198ed95aace9d9373bc82a98466a01dac400 , build time : Mon, 24 Jul 2023 20:10:54 UTC
+  
+linux-rt-5.10.186-1.ph4.x86_64.rpm | size : 31M , sha256 : 4a4f682030a1465b6dedf71bb23e806836528532e6bcf28220236532fc3c91c3 , build time : Mon, 24 Jul 2023 21:44:41 UTC
+  
+linux-rt-devel-5.10.186-1.ph4.x86_64.rpm | size : 12M , sha256 : 48180e495ba422a3c59d16fb9d829720056c3e88587b684855090f4ec628e09c , build time : Mon, 24 Jul 2023 20:11:12 UTC
+  
+linux-rt-docs-5.10.186-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 8d407dc10b38db5157458f076f5b0a63d9fc96f0e602360e5a02d413f43624ed , build time : Mon, 24 Jul 2023 20:11:12 UTC

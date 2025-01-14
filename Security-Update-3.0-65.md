@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'cloud-init', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-esx', 'linux', 'linux-secure', 'cloud-init'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
@@ -27,11 +27,11 @@ linux-aws - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)'
   
 linux-esx - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
   
-cloud-init - ['[CVE-2020-8631](https://nvd.nist.gov/vuln/detail/CVE-2020-8631)']
-  
 linux - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
   
 linux-secure - ['[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)']
+  
+cloud-init - ['[CVE-2020-8631](https://nvd.nist.gov/vuln/detail/CVE-2020-8631)']
 
 ## Solution
   
