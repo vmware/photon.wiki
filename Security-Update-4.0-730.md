@@ -18,26 +18,26 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python-jinja2', 'python-tornado', 'python-virtualenv', 'python-gevent', 'python-requests', 'python-werkzeug'] packages of Photon OS have been released.
+Updates of ['python-requests', 'python-jinja2', 'python-gevent', 'python-werkzeug', 'python-tornado', 'python-virtualenv'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-python-virtualenv - ['[CVE-2024-53899](https://nvd.nist.gov/vuln/detail/CVE-2024-53899)']
-  
 python-gevent - ['[CVE-2023-41419](https://nvd.nist.gov/vuln/detail/CVE-2023-41419)']
+  
+python-virtualenv - ['[CVE-2024-53899](https://nvd.nist.gov/vuln/detail/CVE-2024-53899)']
 
 ### Important
   
-python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
-  
 python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
+  
+python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
 
 ### Moderate
   
-python-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
-  
 python-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)']
+  
+python-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
 
 ## Solution
   
