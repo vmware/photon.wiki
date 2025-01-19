@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-secure', 'linux', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-secure', 'linux', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
@@ -29,15 +29,15 @@ linux-secure - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)
   
 linux - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
   
-linux-aws - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
-  
 linux-rt - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
+  
+linux-aws - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-secure', 'linux', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-secure', 'linux', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-esx-4.19.247-9.ph3.x86_64.rpm | size : 11M , sha256 : 67dbd4aee8a1ea8030ac2ae0d582e01486ff0cd8d148325d3199cfb8208231c4 , build time : Sat, 23 Jul 2022 03:46:03 UTC
@@ -116,6 +116,12 @@ linux-secure-lkcm-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : ff0273300711
   
 linux-tools-4.19.247-9.ph3.x86_64.rpm | size : 9.8M , sha256 : b9f09a9bc400f90bc08aa7f994687199e8a934f2a7895c815a59d0427acc84bb , build time : Sat, 23 Jul 2022 03:08:23 UTC
   
+linux-rt-4.19.247-8.ph3.x86_64.rpm | size : 22M , sha256 : 148b2f5586ba31ce25c7a91f0d7a01f08cf1b1b3d029411e8365e16f585c9dbe , build time : Sat, 23 Jul 2022 03:43:18 UTC
+  
+linux-rt-devel-4.19.247-8.ph3.x86_64.rpm | size : 13M , sha256 : 5dd85c0e0187459d62ce7c3b87f30af6941ac069f8cb79848a5e287265afedb4 , build time : Sat, 23 Jul 2022 03:04:21 UTC
+  
+linux-rt-docs-4.19.247-8.ph3.x86_64.rpm | size : 8.2M , sha256 : bba9a3cb5c241045d18721be4987ac2f5109762eb75ccf1e3a6293aea4ce6cf1 , build time : Sat, 23 Jul 2022 03:04:21 UTC
+  
 linux-aws-4.19.247-8.ph3.x86_64.rpm | size : 17M , sha256 : d4906d67c349b07c82f92343ba0bace088721f0d9bd77a7f770698678a16d7e8 , build time : Sat, 23 Jul 2022 03:05:02 UTC
   
 linux-aws-devel-4.19.247-8.ph3.x86_64.rpm | size : 17M , sha256 : 92faf226cb18bef2ffaaa5b3aba715fcb398931cc2021e06a5a6873114276fd7 , build time : Sat, 23 Jul 2022 03:05:02 UTC
@@ -129,9 +135,3 @@ linux-aws-hmacgen-4.19.247-8.ph3.x86_64.rpm | size : 28K , sha256 : f36670b3edd2
 linux-aws-oprofile-4.19.247-8.ph3.x86_64.rpm | size : 44K , sha256 : 2bde53708bb0f1627731dfc81c7bc4fa31856cf7f7691f25653d67e00fda5d58 , build time : Sat, 23 Jul 2022 03:05:02 UTC
   
 linux-aws-sound-4.19.247-8.ph3.x86_64.rpm | size : 256K , sha256 : a346059847310f72b8a6b894dd95ce8a30b15095e1186656a44560d70b8c7694 , build time : Sat, 23 Jul 2022 03:05:02 UTC
-  
-linux-rt-4.19.247-8.ph3.x86_64.rpm | size : 22M , sha256 : 148b2f5586ba31ce25c7a91f0d7a01f08cf1b1b3d029411e8365e16f585c9dbe , build time : Sat, 23 Jul 2022 03:43:18 UTC
-  
-linux-rt-devel-4.19.247-8.ph3.x86_64.rpm | size : 13M , sha256 : 5dd85c0e0187459d62ce7c3b87f30af6941ac069f8cb79848a5e287265afedb4 , build time : Sat, 23 Jul 2022 03:04:21 UTC
-  
-linux-rt-docs-4.19.247-8.ph3.x86_64.rpm | size : 8.2M , sha256 : bba9a3cb5c241045d18721be4987ac2f5109762eb75ccf1e3a6293aea4ce6cf1 , build time : Sat, 23 Jul 2022 03:04:21 UTC

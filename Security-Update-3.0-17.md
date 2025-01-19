@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['curl', 'openssh', 'libtiff', 'zookeeper', 'consul', 'wpa_supplicant'] packages of Photon OS have been released.
+Updates of ['curl', 'wpa_supplicant', 'openssh', 'libtiff', 'zookeeper', 'consul'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -53,6 +53,10 @@ curl-devel-7.61.1-4.ph3.x86_64.rpm | size : 688K , sha256 : 30d526500e9fbe703080
   
 curl-libs-7.61.1-4.ph3.x86_64.rpm | size : 252K , sha256 : 5ba704a45fb6360fdecee67e31b0156acc320d3d319a01e73ba72b84223c85ab , build time : Wed, 05 Jun 2019 03:46:43 UTC
   
+wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
+  
+wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
+  
 openssh-7.8p1-4.ph3.x86_64.rpm | size : 12K , sha256 : c1ac2dbef4604d856fae084fbaa2d623d1dfbcffc1318b4fd41e7568da984358 , build time : Wed, 05 Jun 2019 03:48:02 UTC
   
 openssh-clients-7.8p1-4.ph3.x86_64.rpm | size : 1.4M , sha256 : 34e33021edd559373e2e2ffde628ce318b55d68599d8d10093d3176901908d32 , build time : Wed, 05 Jun 2019 03:48:02 UTC
@@ -70,7 +74,3 @@ libtiff-devel-4.0.10-4.ph3.x86_64.rpm | size : 564K , sha256 : 602c7b2c1ffe9755f
 zookeeper-3.4.14-1.ph3.x86_64.rpm | size : 3.1M , sha256 : 2b656c86e7c5116d06e989fe2ca7780ed3032bab28807285ec2a579d4305b084 , build time : Wed, 05 Jun 2019 03:45:26 UTC
   
 consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
-  
-wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
-  
-wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC

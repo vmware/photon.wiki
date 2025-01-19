@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0778
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2024-08-08
   
@@ -21,9 +21,11 @@ Affected Release: 3.0
 Updates of ['xerces-c', 'nss'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 xerces-c - ['[CVE-2024-23807](https://nvd.nist.gov/vuln/detail/CVE-2024-23807)']
+
+### Important
   
 nss - ['[CVE-2024-0743](https://nvd.nist.gov/vuln/detail/CVE-2024-0743)']
 
