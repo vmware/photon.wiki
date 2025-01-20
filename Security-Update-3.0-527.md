@@ -18,39 +18,45 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-secure', 'linux', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)', '[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)', '[CVE-2022-3424](https://nvd.nist.gov/vuln/detail/CVE-2022-3424)', '[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)']
+linux - ['[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)', '[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)', '[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)', '[CVE-2022-3424](https://nvd.nist.gov/vuln/detail/CVE-2022-3424)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
+linux-aws - ['[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
   
 linux-secure - ['[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
   
-linux - ['[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)', '[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)', '[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)', '[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)', '[CVE-2022-47929](https://nvd.nist.gov/vuln/detail/CVE-2022-47929)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)', '[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)']
+linux-esx - ['[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
+  
+linux - ['[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)', '[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)', '[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)', '[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)', '[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2022-47929](https://nvd.nist.gov/vuln/detail/CVE-2022-47929)', '[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
   
 linux-rt - ['[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
-  
-linux-aws - ['[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)', '[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-secure', 'linux', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-linux-esx-4.19.271-1.ph3.x86_64.rpm | size : 11M , sha256 : 20cd7c1902e4b3e00e1fc806063d302b08420ecc5c59f7924fd5272517eb7b26 , build time : Mon, 06 Feb 2023 19:23:19 UTC
+linux-aws-4.19.271-1.ph3.x86_64.rpm | size : 17M , sha256 : 91c00f37ce7bab504d070010157cfcf5a61675ce03ffde023f1ed246b031cc68 , build time : Mon, 06 Feb 2023 18:38:49 UTC
   
-linux-esx-devel-4.19.271-1.ph3.x86_64.rpm | size : 13M , sha256 : b97a2b7a52bdb5e985f91b325292b2a870bb7d761c25429a591b1e9d91422a85 , build time : Mon, 06 Feb 2023 18:35:43 UTC
+linux-aws-devel-4.19.271-1.ph3.x86_64.rpm | size : 17M , sha256 : ebdb9ec54ed15af60efc733db9a46cf54a7648d3889d35ea7e3f0bfef7f2ba50 , build time : Mon, 06 Feb 2023 18:38:49 UTC
   
-linux-esx-docs-4.19.271-1.ph3.x86_64.rpm | size : 8.3M , sha256 : eae305e28c0efa1cc4dff9b1a36f8246c47cba2ac8734ef33b73067b443dde19 , build time : Mon, 06 Feb 2023 18:35:43 UTC
+linux-aws-docs-4.19.271-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 46b925366711818449b26533f183c25cd1b7c4e3ba4bc8e10e2d935f919f3c58 , build time : Mon, 06 Feb 2023 18:38:49 UTC
   
-linux-esx-hmacgen-4.19.271-1.ph3.x86_64.rpm | size : 48K , sha256 : 6c79082c7606ad69ea0138c5cad97ac272c21499504f4c31481f60195acdc98c , build time : Mon, 06 Feb 2023 18:35:43 UTC
+linux-aws-drivers-gpu-4.19.271-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 9bc5f84c7e2eaf145ddc48b6b173645c8823453fdc8895f6a4c114e8ee41fef4 , build time : Mon, 06 Feb 2023 18:38:49 UTC
+  
+linux-aws-hmacgen-4.19.271-1.ph3.x86_64.rpm | size : 28K , sha256 : 23ed05a2de251f6e97e19e92075e7f717be2d71a7d19e415103d9a25dc3d39b2 , build time : Mon, 06 Feb 2023 18:38:49 UTC
+  
+linux-aws-oprofile-4.19.271-1.ph3.x86_64.rpm | size : 44K , sha256 : 9afb86ff17e1631dc921385b2a64863f04986092786cc7e76a9226243c2ebbf4 , build time : Mon, 06 Feb 2023 18:38:49 UTC
+  
+linux-aws-sound-4.19.271-1.ph3.x86_64.rpm | size : 260K , sha256 : 0b4218c153716af0583e8f8790414a0f3f91dd63c2d1d5873a12d03311998f44 , build time : Mon, 06 Feb 2023 18:38:49 UTC
   
 linux-secure-4.19.271-1.ph3.x86_64.rpm | size : 24M , sha256 : aa1c01ccf04553f0973f47fefca478451267f80859948d7f79413d916b8d5374 , build time : Mon, 06 Feb 2023 19:24:35 UTC
   
@@ -61,6 +67,14 @@ linux-secure-docs-4.19.271-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d74791d3369
 linux-secure-hmacgen-4.19.271-1.ph3.x86_64.rpm | size : 36K , sha256 : bfc05460753820d189d2e6235d17eaadb82eafc5e3f0e37952b2e9be8b3fee97 , build time : Mon, 06 Feb 2023 18:38:35 UTC
   
 linux-secure-lkcm-4.19.271-1.ph3.x86_64.rpm | size : 36K , sha256 : 576682b19fa5a4a234ccbf21b474c891395985053b6dc7a07d78e50d10f66034 , build time : Mon, 06 Feb 2023 18:38:35 UTC
+  
+linux-esx-4.19.271-1.ph3.x86_64.rpm | size : 11M , sha256 : 20cd7c1902e4b3e00e1fc806063d302b08420ecc5c59f7924fd5272517eb7b26 , build time : Mon, 06 Feb 2023 19:23:19 UTC
+  
+linux-esx-devel-4.19.271-1.ph3.x86_64.rpm | size : 13M , sha256 : b97a2b7a52bdb5e985f91b325292b2a870bb7d761c25429a591b1e9d91422a85 , build time : Mon, 06 Feb 2023 18:35:43 UTC
+  
+linux-esx-docs-4.19.271-1.ph3.x86_64.rpm | size : 8.3M , sha256 : eae305e28c0efa1cc4dff9b1a36f8246c47cba2ac8734ef33b73067b443dde19 , build time : Mon, 06 Feb 2023 18:35:43 UTC
+  
+linux-esx-hmacgen-4.19.271-1.ph3.x86_64.rpm | size : 48K , sha256 : 6c79082c7606ad69ea0138c5cad97ac272c21499504f4c31481f60195acdc98c , build time : Mon, 06 Feb 2023 18:35:43 UTC
   
 linux-4.19.271-1.ph3.x86_64.rpm | size : 23M , sha256 : 96f11a35d120d8ace10126881ac5a91aec539ebdc69c922c5f2d4125eb87c50c , build time : Mon, 06 Feb 2023 19:24:38 UTC
   
@@ -159,17 +173,3 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.271-1.ph3.x86_64.rpm | size : 340K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.271-1.ph3.x86_64.rpm | size : 368K , sha256 : c8d56500f63fc32851928c4c0c0e41668aef777fda65609e21a196fea7a4b76c , build time : Mon, 06 Feb 2023 18:40:32 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.271-1.ph3.x86_64.rpm | size : 372K , sha256 : 2fa561a79392db0f41de9eb61ddb8f9e3c43bce6d1ae83be38ab5724e16972fc , build time : Mon, 06 Feb 2023 18:40:32 UTC
-  
-linux-aws-4.19.271-1.ph3.x86_64.rpm | size : 17M , sha256 : 91c00f37ce7bab504d070010157cfcf5a61675ce03ffde023f1ed246b031cc68 , build time : Mon, 06 Feb 2023 18:38:49 UTC
-  
-linux-aws-devel-4.19.271-1.ph3.x86_64.rpm | size : 17M , sha256 : ebdb9ec54ed15af60efc733db9a46cf54a7648d3889d35ea7e3f0bfef7f2ba50 , build time : Mon, 06 Feb 2023 18:38:49 UTC
-  
-linux-aws-docs-4.19.271-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 46b925366711818449b26533f183c25cd1b7c4e3ba4bc8e10e2d935f919f3c58 , build time : Mon, 06 Feb 2023 18:38:49 UTC
-  
-linux-aws-drivers-gpu-4.19.271-1.ph3.x86_64.rpm | size : 1.6M , sha256 : 9bc5f84c7e2eaf145ddc48b6b173645c8823453fdc8895f6a4c114e8ee41fef4 , build time : Mon, 06 Feb 2023 18:38:49 UTC
-  
-linux-aws-hmacgen-4.19.271-1.ph3.x86_64.rpm | size : 28K , sha256 : 23ed05a2de251f6e97e19e92075e7f717be2d71a7d19e415103d9a25dc3d39b2 , build time : Mon, 06 Feb 2023 18:38:49 UTC
-  
-linux-aws-oprofile-4.19.271-1.ph3.x86_64.rpm | size : 44K , sha256 : 9afb86ff17e1631dc921385b2a64863f04986092786cc7e76a9226243c2ebbf4 , build time : Mon, 06 Feb 2023 18:38:49 UTC
-  
-linux-aws-sound-4.19.271-1.ph3.x86_64.rpm | size : 260K , sha256 : 0b4218c153716af0583e8f8790414a0f3f91dd63c2d1d5873a12d03311998f44 , build time : Mon, 06 Feb 2023 18:38:49 UTC
