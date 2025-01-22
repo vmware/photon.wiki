@@ -18,10 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux - ['[CVE-2020-14386](https://nvd.nist.gov/vuln/detail/CVE-2020-14386)']
   
 linux-rt - ['[CVE-2020-14386](https://nvd.nist.gov/vuln/detail/CVE-2020-14386)']
   
@@ -30,12 +32,10 @@ linux-secure - ['[CVE-2020-14386](https://nvd.nist.gov/vuln/detail/CVE-2020-1438
 linux-aws - ['[CVE-2020-14386](https://nvd.nist.gov/vuln/detail/CVE-2020-14386)']
   
 linux-esx - ['[CVE-2020-14386](https://nvd.nist.gov/vuln/detail/CVE-2020-14386)']
-  
-linux - ['[CVE-2020-14386](https://nvd.nist.gov/vuln/detail/CVE-2020-14386)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information

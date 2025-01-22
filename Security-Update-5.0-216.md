@@ -29,7 +29,7 @@ linux-secure - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)
   
 expat - ['[CVE-2023-52425](https://nvd.nist.gov/vuln/detail/CVE-2023-52425)']
   
-linux - ['[CVE-2024-26582](https://nvd.nist.gov/vuln/detail/CVE-2024-26582)', '[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)', '[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)', '[CVE-2024-26593](https://nvd.nist.gov/vuln/detail/CVE-2024-26593)', '[CVE-2024-26581](https://nvd.nist.gov/vuln/detail/CVE-2024-26581)']
+linux - ['[CVE-2024-26581](https://nvd.nist.gov/vuln/detail/CVE-2024-26581)', '[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)', '[CVE-2024-26593](https://nvd.nist.gov/vuln/detail/CVE-2024-26593)', '[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)', '[CVE-2024-26582](https://nvd.nist.gov/vuln/detail/CVE-2024-26582)']
 
 ### Moderate
   
@@ -39,7 +39,7 @@ linux-secure - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-2385
   
 expat - ['[CVE-2023-52426](https://nvd.nist.gov/vuln/detail/CVE-2023-52426)']
   
-linux - ['[CVE-2024-26601](https://nvd.nist.gov/vuln/detail/CVE-2024-26601)', '[CVE-2024-26910](https://nvd.nist.gov/vuln/detail/CVE-2024-26910)', '[CVE-2024-26603](https://nvd.nist.gov/vuln/detail/CVE-2024-26603)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23851](https://nvd.nist.gov/vuln/detail/CVE-2024-23851)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-26600](https://nvd.nist.gov/vuln/detail/CVE-2024-26600)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
+linux - ['[CVE-2024-26910](https://nvd.nist.gov/vuln/detail/CVE-2024-26910)', '[CVE-2024-26603](https://nvd.nist.gov/vuln/detail/CVE-2024-26603)', '[CVE-2024-26601](https://nvd.nist.gov/vuln/detail/CVE-2024-26601)', '[CVE-2024-23851](https://nvd.nist.gov/vuln/detail/CVE-2024-23851)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2024-26600](https://nvd.nist.gov/vuln/detail/CVE-2024-26600)']
 
 ## Solution
   
