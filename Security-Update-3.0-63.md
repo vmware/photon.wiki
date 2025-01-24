@@ -25,7 +25,7 @@ Updates of ['libgd', 'unzip', 'libjpeg-turbo', 'bindutils'] packages of Photon O
   
 libgd - ['[CVE-2018-14553](https://nvd.nist.gov/vuln/detail/CVE-2018-14553)']
   
-unzip - ['[CVE-2014-8141](https://nvd.nist.gov/vuln/detail/CVE-2014-8141)', '[CVE-2014-8140](https://nvd.nist.gov/vuln/detail/CVE-2014-8140)', '[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)']
+unzip - ['[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)', '[CVE-2014-8140](https://nvd.nist.gov/vuln/detail/CVE-2014-8140)', '[CVE-2014-8141](https://nvd.nist.gov/vuln/detail/CVE-2014-8141)']
   
 bindutils - ['[CVE-2019-6470](https://nvd.nist.gov/vuln/detail/CVE-2019-6470)', '[CVE-2019-6477](https://nvd.nist.gov/vuln/detail/CVE-2019-6477)']
 
