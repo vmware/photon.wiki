@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0590
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-06-01
   
@@ -23,15 +23,11 @@ Updates of ['net-snmp'] packages of Photon OS have been released.
 
 ### Important
   
-net-snmp - ['[CVE-2022-24805](https://nvd.nist.gov/vuln/detail/CVE-2022-24805)']
+net-snmp - ['[CVE-2022-24805](https://nvd.nist.gov/vuln/detail/CVE-2022-24805)', '[CVE-2022-24810](https://nvd.nist.gov/vuln/detail/CVE-2022-24810)']
 
 ### Moderate
   
-net-snmp - ['[CVE-2022-24807](https://nvd.nist.gov/vuln/detail/CVE-2022-24807)', '[CVE-2022-24809](https://nvd.nist.gov/vuln/detail/CVE-2022-24809)', '[CVE-2022-24808](https://nvd.nist.gov/vuln/detail/CVE-2022-24808)', '[CVE-2022-24806](https://nvd.nist.gov/vuln/detail/CVE-2022-24806)']
-
-### Low
-  
-net-snmp - ['[CVE-2022-24810](https://nvd.nist.gov/vuln/detail/CVE-2022-24810)']
+net-snmp - ['[CVE-2022-24806](https://nvd.nist.gov/vuln/detail/CVE-2022-24806)', '[CVE-2022-24807](https://nvd.nist.gov/vuln/detail/CVE-2022-24807)', '[CVE-2022-24808](https://nvd.nist.gov/vuln/detail/CVE-2022-24808)', '[CVE-2022-24809](https://nvd.nist.gov/vuln/detail/CVE-2022-24809)']
 
 ## Solution
   
