@@ -23,7 +23,7 @@ Updates of ['postgresql'] packages of Photon OS have been released.
 
 ### Important
   
-postgresql - ['[CVE-2020-14350](https://nvd.nist.gov/vuln/detail/CVE-2020-14350)', '[CVE-2020-14349](https://nvd.nist.gov/vuln/detail/CVE-2020-14349)']
+postgresql - ['[CVE-2020-14349](https://nvd.nist.gov/vuln/detail/CVE-2020-14349)', '[CVE-2020-14350](https://nvd.nist.gov/vuln/detail/CVE-2020-14350)']
 
 ## Solution
   
