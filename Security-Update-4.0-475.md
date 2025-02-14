@@ -25,7 +25,7 @@ Updates of ['openldap', 'mozjs'] packages of Photon OS have been released.
   
 openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
   
-mozjs - ['[CVE-2021-43539](https://nvd.nist.gov/vuln/detail/CVE-2021-43539)', '[CVE-2022-42928](https://nvd.nist.gov/vuln/detail/CVE-2022-42928)']
+mozjs - ['[CVE-2022-42928](https://nvd.nist.gov/vuln/detail/CVE-2022-42928)', '[CVE-2021-43539](https://nvd.nist.gov/vuln/detail/CVE-2021-43539)']
 
 ## Solution
   
