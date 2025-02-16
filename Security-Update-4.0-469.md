@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'linux', 'libvirt', 'redis', 'mozjs'] packages of Photon OS have been released.
+Updates of ['linux', 'libxml2', 'libvirt', 'redis', 'mozjs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)']
   
-mozjs - ['[CVE-2021-23954](https://nvd.nist.gov/vuln/detail/CVE-2021-23954)', '[CVE-2021-23960](https://nvd.nist.gov/vuln/detail/CVE-2021-23960)', '[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)']
+mozjs - ['[CVE-2021-23960](https://nvd.nist.gov/vuln/detail/CVE-2021-23960)', '[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)', '[CVE-2021-23954](https://nvd.nist.gov/vuln/detail/CVE-2021-23954)']
 
 ### Moderate
   
@@ -43,10 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libxml2-2.9.12-11.ph4.x86_64.rpm | size : 640K , sha256 : a468ac82bdb6f9ff3c767cd364892d032abbb084d57cb188922431206bb92eec , build time : Tue, 12 Sep 2023 21:27:59 UTC
-  
-libxml2-devel-2.9.12-11.ph4.x86_64.rpm | size : 628K , sha256 : 0cfe265f406dcec60417a2324a3ab9ac2dc648b0a165ab160119daf8c79760c2 , build time : Tue, 12 Sep 2023 21:27:59 UTC
   
 linux-5.10.190-4.ph4.x86_64.rpm | size : 32M , sha256 : 4a9bcdc6349a71ce37c8a87ff7df63778abe691e5b7fb73e8b15c996d868ee0b , build time : Tue, 12 Sep 2023 23:28:35 UTC
   
@@ -95,6 +91,10 @@ linux-secure-devel-5.10.190-4.ph4.x86_64.rpm | size : 12M , sha256 : b9f6b5194cb
 linux-secure-docs-5.10.190-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 5bee86ea737f22c85d65573be3c9a1db4ee789698531595b5904a8a86529934e , build time : Tue, 12 Sep 2023 21:28:11 UTC
   
 linux-tools-5.10.190-4.ph4.x86_64.rpm | size : 1.7M , sha256 : 9924eac87e98fe72ae2cdbb674f220e1e7ecded66b252fe3ba37a8a706fc05f4 , build time : Tue, 12 Sep 2023 21:28:19 UTC
+  
+libxml2-2.9.12-11.ph4.x86_64.rpm | size : 640K , sha256 : a468ac82bdb6f9ff3c767cd364892d032abbb084d57cb188922431206bb92eec , build time : Tue, 12 Sep 2023 21:27:59 UTC
+  
+libxml2-devel-2.9.12-11.ph4.x86_64.rpm | size : 628K , sha256 : 0cfe265f406dcec60417a2324a3ab9ac2dc648b0a165ab160119daf8c79760c2 , build time : Tue, 12 Sep 2023 21:27:59 UTC
   
 libvirt-7.10.0-6.ph4.x86_64.rpm | size : 2.6M , sha256 : 8a66870d17b4f48fdbc827660fae52ce6d8122e78049017d2623e5dcd6022ceb , build time : Tue, 12 Sep 2023 21:57:03 UTC
   

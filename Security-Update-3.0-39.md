@@ -29,15 +29,15 @@ python3 - ['[CVE-2019-17514](https://nvd.nist.gov/vuln/detail/CVE-2019-17514)']
 
 ### Moderate
   
-linux - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
   
 wpa_supplicant - ['[CVE-2019-16275](https://nvd.nist.gov/vuln/detail/CVE-2019-16275)']
   
-linux-secure - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux-secure - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
   
-linux-esx - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux-esx - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
   
-linux-aws - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux-aws - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
 
 ## Solution
   
