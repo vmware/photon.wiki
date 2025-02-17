@@ -27,7 +27,7 @@ net-snmp - ['[CVE-2022-24805](https://nvd.nist.gov/vuln/detail/CVE-2022-24805)',
 
 ### Moderate
   
-net-snmp - ['[CVE-2022-24809](https://nvd.nist.gov/vuln/detail/CVE-2022-24809)', '[CVE-2022-24806](https://nvd.nist.gov/vuln/detail/CVE-2022-24806)', '[CVE-2022-24808](https://nvd.nist.gov/vuln/detail/CVE-2022-24808)', '[CVE-2022-24807](https://nvd.nist.gov/vuln/detail/CVE-2022-24807)']
+net-snmp - ['[CVE-2022-24808](https://nvd.nist.gov/vuln/detail/CVE-2022-24808)', '[CVE-2022-24809](https://nvd.nist.gov/vuln/detail/CVE-2022-24809)', '[CVE-2022-24807](https://nvd.nist.gov/vuln/detail/CVE-2022-24807)', '[CVE-2022-24806](https://nvd.nist.gov/vuln/detail/CVE-2022-24806)']
 
 ## Solution
   
