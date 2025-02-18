@@ -18,14 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'ruby', 'linux-esx', 'linux-aws', 'linux-secure', 'consul', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'linux-aws', 'linux-secure', 'ruby', 'consul', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
-  
-ruby - ['[CVE-2020-25613](https://nvd.nist.gov/vuln/detail/CVE-2020-25613)']
   
 linux-esx - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
   
@@ -33,21 +31,23 @@ linux-aws - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)'
   
 linux-secure - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
   
+ruby - ['[CVE-2020-25613](https://nvd.nist.gov/vuln/detail/CVE-2020-25613)']
+  
 consul - ['[CVE-2020-25201](https://nvd.nist.gov/vuln/detail/CVE-2020-25201)']
   
 linux-rt - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
 
 ### Moderate
   
-linux - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']
+linux - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']
   
-linux-esx - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']
+linux-esx - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']
   
-linux-aws - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']
+linux-aws - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']
   
-linux-secure - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']
+linux-secure - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']
   
-linux-rt - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)']
+linux-rt - ['[CVE-2020-25704](https://nvd.nist.gov/vuln/detail/CVE-2020-25704)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)']
 
 ## Solution
   
@@ -114,8 +114,6 @@ linux-secure-lkcm-4.19.154-5.ph3.x86_64.rpm | size : 32K , sha256 : 3679841f9002
   
 linux-tools-4.19.154-8.ph3.x86_64.rpm | size : 9.8M , sha256 : c213e89507088e7e22ca85c4c290e87a04cfdc4b23657bd9cb762ed6671cfeb9 , build time : Wed, 18 Nov 2020 19:55:28 UTC
   
-ruby-2.5.8-2.ph3.x86_64.rpm | size : 9.6M , sha256 : 374f9511e37a7bc0021dd6e286ac65c822fef03810b1b71ccafc978cff77c61a , build time : Wed, 18 Nov 2020 19:36:50 UTC
-  
 linux-esx-4.19.154-9.ph3.x86_64.rpm | size : 11M , sha256 : a89516521a5ccb68489518455b418ab9d143d2279e88675ca94f100bef1ce693 , build time : Wed, 18 Nov 2020 21:55:50 UTC
   
 linux-esx-devel-4.19.154-9.ph3.x86_64.rpm | size : 12M , sha256 : 1a4142b69876e3a4a8d02822bc081bb25fbe32bdd5ccbb3d50f8842048c697e6 , build time : Wed, 18 Nov 2020 19:50:45 UTC
@@ -147,6 +145,8 @@ linux-secure-docs-4.19.154-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 6170e289bf6
 linux-secure-hmacgen-4.19.154-5.ph3.x86_64.rpm | size : 28K , sha256 : e4c8d1f5c6494f20288edf6a90b308687ab5b4709a65f581ab17c6b8444ef42a , build time : Wed, 18 Nov 2020 19:51:06 UTC
   
 linux-secure-lkcm-4.19.154-5.ph3.x86_64.rpm | size : 32K , sha256 : 3679841f900264fffea22642189db01f1498d6de5fb6a6258607204f7e767f5d , build time : Wed, 18 Nov 2020 19:51:06 UTC
+  
+ruby-2.5.8-2.ph3.x86_64.rpm | size : 9.6M , sha256 : 374f9511e37a7bc0021dd6e286ac65c822fef03810b1b71ccafc978cff77c61a , build time : Wed, 18 Nov 2020 19:36:50 UTC
   
 consul-1.7.9-1.ph3.x86_64.rpm | size : 23M , sha256 : 011494b62830cd29f123444a321b8808835a887b7f24b8955d40e87ab71730f3 , build time : Wed, 18 Nov 2020 19:14:42 UTC
   

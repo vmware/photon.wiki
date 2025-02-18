@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['wireshark', 'procps-ng', 'linux', 'libtiff', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['procps-ng', 'wireshark', 'linux', 'libtiff', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -46,15 +46,15 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
-  
-wireshark-devel-4.0.12-1.ph5.x86_64.rpm | size : 928K , sha256 : 60b05bd7f6e9114ada91b7cb87b0348d60b741df6aa5d4d7eb3d069781cc3fa5 , build time : Tue, 30 Jan 2024 17:43:38 UTC
-  
 procps-ng-4.0.0-4.ph5.x86_64.rpm | size : 424K , sha256 : bc0e2ac1618a1bbd2264ecec512876d140936daf96146877cb6007b0a15bc8ce , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
 procps-ng-devel-4.0.0-4.ph5.x86_64.rpm | size : 28K , sha256 : 84c6b1b4a552ecc938b75520e370c5b20a8a4f210bcfba7ae119494873c813da , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
 procps-ng-lang-4.0.0-4.ph5.x86_64.rpm | size : 116K , sha256 : 5d4ffba67c7904ef8199e6c79b74094247bfdc181de4324dbfa1b8e813b8ba26 , build time : Tue, 30 Jan 2024 17:41:48 UTC
+  
+wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
+  
+wireshark-devel-4.0.12-1.ph5.x86_64.rpm | size : 928K , sha256 : 60b05bd7f6e9114ada91b7cb87b0348d60b741df6aa5d4d7eb3d069781cc3fa5 , build time : Tue, 30 Jan 2024 17:43:38 UTC
   
 linux-6.1.70-4.ph5.x86_64.rpm | size : 36M , sha256 : a3ea4ee1f99257b3c3d00c6e0791c310ead12bf6e8b000f22468a629984364fe , build time : Tue, 30 Jan 2024 19:56:11 UTC
   
