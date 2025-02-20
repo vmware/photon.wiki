@@ -27,7 +27,7 @@ sudo - ['[CVE-2023-22809](https://nvd.nist.gov/vuln/detail/CVE-2023-22809)']
   
 e2fsprogs - ['[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)']
   
-apache-tomcat - ['[CVE-2022-42252](https://nvd.nist.gov/vuln/detail/CVE-2022-42252)', '[CVE-2022-45143](https://nvd.nist.gov/vuln/detail/CVE-2022-45143)']
+apache-tomcat - ['[CVE-2022-45143](https://nvd.nist.gov/vuln/detail/CVE-2022-45143)', '[CVE-2022-42252](https://nvd.nist.gov/vuln/detail/CVE-2022-42252)']
   
 krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
 
