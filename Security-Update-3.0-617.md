@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['grub2', 'mysql', 'openresty', 'perl'] packages of Photon OS have been released.
+Updates of ['perl', 'grub2', 'mysql', 'openresty'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,29 +27,31 @@ mysql - ['[CVE-2021-3520](https://nvd.nist.gov/vuln/detail/CVE-2021-3520)']
 
 ### Important
   
+perl - ['[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)']
+  
 grub2 - ['[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)']
   
 mysql - ['[CVE-2019-17543](https://nvd.nist.gov/vuln/detail/CVE-2019-17543)']
   
 openresty - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)', '[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)']
-  
-perl - ['[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)']
 
 ### Moderate
   
 grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
   
-mysql - ['[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)']
+mysql - ['[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)']
 
 ### Low
   
-mysql - ['[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22038](https://nvd.nist.gov/vuln/detail/CVE-2023-22038)', '[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22048](https://nvd.nist.gov/vuln/detail/CVE-2023-22048)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)']
+mysql - ['[CVE-2023-22038](https://nvd.nist.gov/vuln/detail/CVE-2023-22038)', '[CVE-2023-22048](https://nvd.nist.gov/vuln/detail/CVE-2023-22048)', '[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+perl-5.28.0-8.ph3.x86_64.rpm | size : 20M , sha256 : 5583792e4887079c90e17c32c2e7d891a0e7137f95ab2fb9eb69d6a5680d4788 , build time : Mon, 24 Jul 2023 21:41:59 UTC
   
 grub2-2.06-6.ph3.x86_64.rpm | size : 5.9M , sha256 : 69682291d749c40a951f8a9e27a9b6c82af3d768434968aeb0c7b8afcb849712 , build time : Mon, 24 Jul 2023 22:02:49 UTC
   
@@ -72,5 +74,3 @@ openresty-doc-1.21.4.1-3.ph3.noarch.rpm | size : 740K , sha256 : ef883712fb4e9b7
 openresty-opm-1.21.4.1-3.ph3.noarch.rpm | size : 24K , sha256 : 61e3e64da59c293516deb68300ddbf6b6f26889c4596a4e7f99ab53d6c43bce3 , build time : Mon, 24 Jul 2023 21:43:38 UTC
   
 openresty-resty-1.21.4.1-3.ph3.noarch.rpm | size : 16K , sha256 : 7ef993b6ad44b0dab770a392bad9b98f49f9808717cb7d8c4d5f248b2afce946 , build time : Mon, 24 Jul 2023 21:43:38 UTC
-  
-perl-5.28.0-8.ph3.x86_64.rpm | size : 20M , sha256 : 5583792e4887079c90e17c32c2e7d891a0e7137f95ab2fb9eb69d6a5680d4788 , build time : Mon, 24 Jul 2023 21:41:59 UTC
