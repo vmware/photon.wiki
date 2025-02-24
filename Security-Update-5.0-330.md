@@ -27,7 +27,7 @@ httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)']
 
 ### Important
   
-bindutils - ['[CVE-2024-0760](https://nvd.nist.gov/vuln/detail/CVE-2024-0760)', '[CVE-2024-4076](https://nvd.nist.gov/vuln/detail/CVE-2024-4076)', '[CVE-2024-1737](https://nvd.nist.gov/vuln/detail/CVE-2024-1737)', '[CVE-2024-1975](https://nvd.nist.gov/vuln/detail/CVE-2024-1975)']
+bindutils - ['[CVE-2024-0760](https://nvd.nist.gov/vuln/detail/CVE-2024-0760)', '[CVE-2024-1737](https://nvd.nist.gov/vuln/detail/CVE-2024-1737)', '[CVE-2024-1975](https://nvd.nist.gov/vuln/detail/CVE-2024-1975)', '[CVE-2024-4076](https://nvd.nist.gov/vuln/detail/CVE-2024-4076)']
 
 ### Moderate
   

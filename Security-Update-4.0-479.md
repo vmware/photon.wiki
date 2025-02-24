@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-aws', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-secure - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux-rt - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
 linux-aws - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
 linux - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
-linux-rt - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux-secure - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
   
 linux-esx - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
 
@@ -37,14 +37,14 @@ linux-esx - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-aws', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-linux-secure-5.10.194-3.ph4.x86_64.rpm | size : 26M , sha256 : c11bb895e0fa8fd9efd02bdac0e862fe99f363e6ab4d2a7a0373f730023232da , build time : Wed, 27 Sep 2023 04:28:38 UTC
+linux-rt-5.10.194-3.ph4.x86_64.rpm | size : 31M , sha256 : 47de0eb6f8a0f131f1faa6604cdea8b9021954e7a6906815f3e2b552a5b044bc , build time : Wed, 27 Sep 2023 04:29:51 UTC
   
-linux-secure-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : d3b25ad7357fb71eca4ac1fe57d7f2e346a816d1481a9dbc2eb5bdbfab28c336 , build time : Wed, 27 Sep 2023 02:52:08 UTC
+linux-rt-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : e803922a8b3b687c297ef70693ffcf799115a0ba2de26cb1fa8fe27568bec2e2 , build time : Wed, 27 Sep 2023 02:52:16 UTC
   
-linux-secure-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 715d8eaa80162d616ff07975d21eead1f37816d619bb0eef1520dadc9ed9d4f8 , build time : Wed, 27 Sep 2023 02:52:08 UTC
+linux-rt-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : bee6abad2baedd0d47a9cbc51e926b9cbdfe2c62074cf5a237b863a4a6108c3d , build time : Wed, 27 Sep 2023 02:52:16 UTC
   
 linux-aws-5.10.194-3.ph4.x86_64.rpm | size : 25M , sha256 : af74837cfba33666cd3d600b309ac209257cbf33eba7c98de89ba44b2be149a8 , build time : Wed, 27 Sep 2023 02:52:11 UTC
   
@@ -106,11 +106,11 @@ linux-secure-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 715d8eaa801
   
 linux-tools-5.10.194-3.ph4.x86_64.rpm | size : 1.7M , sha256 : b01a6587d342de98f854a333b1891f73acc475cda4a9eb9d1a82fb81c0b29cdc , build time : Wed, 27 Sep 2023 02:52:12 UTC
   
-linux-rt-5.10.194-3.ph4.x86_64.rpm | size : 31M , sha256 : 47de0eb6f8a0f131f1faa6604cdea8b9021954e7a6906815f3e2b552a5b044bc , build time : Wed, 27 Sep 2023 04:29:51 UTC
+linux-secure-5.10.194-3.ph4.x86_64.rpm | size : 26M , sha256 : c11bb895e0fa8fd9efd02bdac0e862fe99f363e6ab4d2a7a0373f730023232da , build time : Wed, 27 Sep 2023 04:28:38 UTC
   
-linux-rt-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : e803922a8b3b687c297ef70693ffcf799115a0ba2de26cb1fa8fe27568bec2e2 , build time : Wed, 27 Sep 2023 02:52:16 UTC
+linux-secure-devel-5.10.194-3.ph4.x86_64.rpm | size : 12M , sha256 : d3b25ad7357fb71eca4ac1fe57d7f2e346a816d1481a9dbc2eb5bdbfab28c336 , build time : Wed, 27 Sep 2023 02:52:08 UTC
   
-linux-rt-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : bee6abad2baedd0d47a9cbc51e926b9cbdfe2c62074cf5a237b863a4a6108c3d , build time : Wed, 27 Sep 2023 02:52:16 UTC
+linux-secure-docs-5.10.194-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 715d8eaa80162d616ff07975d21eead1f37816d619bb0eef1520dadc9ed9d4f8 , build time : Wed, 27 Sep 2023 02:52:08 UTC
   
 linux-esx-5.10.194-3.ph4.x86_64.rpm | size : 15M , sha256 : de5be1a9811c05700fd27630cb75aca89a170c499bb49176ed267a06b24059a6 , build time : Wed, 27 Sep 2023 04:29:57 UTC
   
