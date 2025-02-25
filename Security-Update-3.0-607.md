@@ -23,7 +23,7 @@ Updates of ['libtiff'] packages of Photon OS have been released.
 
 ### Moderate
   
-libtiff - ['[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)', '[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)', '[CVE-2023-25435](https://nvd.nist.gov/vuln/detail/CVE-2023-25435)']
+libtiff - ['[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)', '[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)', '[CVE-2023-25435](https://nvd.nist.gov/vuln/detail/CVE-2023-25435)']
 
 ## Solution
   

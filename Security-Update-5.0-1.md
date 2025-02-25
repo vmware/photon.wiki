@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['cloud-init', 'libxml2', 'redis', 'grub2'] packages of Photon OS have been released.
+Updates of ['cloud-init', 'libxml2', 'grub2', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,7 +29,7 @@ grub2 - ['[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)']
   
 cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
   
-libxml2 - ['[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)', '[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)']
+libxml2 - ['[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)', '[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)']
   
 redis - ['[CVE-2023-28856](https://nvd.nist.gov/vuln/detail/CVE-2023-28856)']
 

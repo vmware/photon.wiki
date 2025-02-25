@@ -27,7 +27,7 @@ powershell - ['[CVE-2024-0057](https://nvd.nist.gov/vuln/detail/CVE-2024-0057)']
 
 ### Moderate
   
-gnutls - ['[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)', '[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)']
+gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
   
 ansible - ['[CVE-2023-5115](https://nvd.nist.gov/vuln/detail/CVE-2023-5115)']
 
