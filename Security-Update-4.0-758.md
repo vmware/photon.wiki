@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0758
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2025-02-20
   
@@ -18,22 +18,32 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openssl', 'libtasn1'] packages of Photon OS have been released.
+Updates of ['emacs', 'openssl', 'libtasn1'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+emacs - ['[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)']
   
 libtasn1 - ['[CVE-2024-12133](https://nvd.nist.gov/vuln/detail/CVE-2024-12133)']
 
 ### Moderate
   
+emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
+  
 openssl - ['[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)']
+
+### Low
+  
+emacs - ['[CVE-2024-30204](https://nvd.nist.gov/vuln/detail/CVE-2024-30204)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+emacs-29.4-1.ph4.x86_64.rpm | size : 40M , sha256 : d0177e9a623d2adadd2d9b0310fc7b3b8405da6196cf1ea1560cec465e16782d , build time : Thu, 20 Feb 2025 09:52:39 UTC
   
 openssl-3.0.16-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 3add467717a34df7d034d91c7df0027e9baddf4621ff5660e5b32cabb103bc39 , build time : Thu, 20 Feb 2025 09:49:35 UTC
   

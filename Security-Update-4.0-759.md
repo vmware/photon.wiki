@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0759
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-02-24
   
@@ -18,12 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux'] packages of Photon OS have been released.
+Updates of ['gnutls', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2024-27415](https://nvd.nist.gov/vuln/detail/CVE-2024-27415)']
+
+### Moderate
+  
+gnutls - ['[CVE-2024-12243](https://nvd.nist.gov/vuln/detail/CVE-2024-12243)']
 
 ## Solution
   
@@ -31,6 +35,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+gnutls-3.7.10-4.ph4.x86_64.rpm | size : 1.5M , sha256 : 97e3bfc3dc0bf04f4963bb16347379e0aaa33722114d151dcdaf60425f84f868 , build time : Mon, 24 Feb 2025 09:52:57 UTC
+  
+gnutls-devel-3.7.10-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 53f84d8a9d8998a690d187aaa64a02fa897d876e61a39de11cf4222d7e910d32 , build time : Mon, 24 Feb 2025 09:52:57 UTC
   
 linux-5.10.234-5.ph4.x86_64.rpm | size : 32M , sha256 : 540a3760fc4b317da9bf46850cb8d223de532a88fb627ff6855713f65f36b7ae , build time : Mon, 24 Feb 2025 13:09:54 UTC
   
