@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['strongswan', 'containerd', 'emacs', 'libtar', 'apr', 'libksba'] packages of Photon OS have been released.
+Updates of ['strongswan', 'emacs', 'containerd', 'libtar', 'apr', 'libksba'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,11 +35,11 @@ libksba - ['[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)']
 
 ### Important
   
+emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)']
+  
 containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
-emacs - ['[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)', '[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)']
-  
-libtar - ['[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)']
+libtar - ['[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']
 
 ### Moderate
   
@@ -53,13 +53,13 @@ Update the affected packages (tdnf update package)
   
 strongswan-5.9.8-3.ph5.x86_64.rpm | size : 1.2M , sha256 : d849d8a1ea5d9c60a2b7f692aa92f699fd65d1270ed7cb161a4ff410048f6826 , build time : Tue, 23 May 2023 19:33:12 UTC
   
+emacs-28.2-2.ph5.x86_64.rpm | size : 37M , sha256 : 1269fd7d97b8f3fed8a587390ba898c4d41846fe180cf6cd93fc1bc99d06a1bb , build time : Tue, 23 May 2023 19:33:12 UTC
+  
 containerd-1.6.21-1.ph5.x86_64.rpm | size : 24M , sha256 : 2d328c2fed75f3bea3c57c5baf6dde151123450a53335bafb396c8bfea3c9c4c , build time : Tue, 23 May 2023 19:33:17 UTC
   
 containerd-doc-1.6.21-1.ph5.x86_64.rpm | size : 20K , sha256 : d90deedf5925bdb81bec059411af6ebd10f25c2d72e2d737a5c97cc61c5b7c9d , build time : Tue, 23 May 2023 19:33:17 UTC
   
 containerd-extras-1.6.21-1.ph5.x86_64.rpm | size : 12M , sha256 : b934dd1e677c354c483634711265fed783b1c69110ecd8979a08f322596f49a3 , build time : Tue, 23 May 2023 19:33:17 UTC
-  
-emacs-28.2-2.ph5.x86_64.rpm | size : 37M , sha256 : 1269fd7d97b8f3fed8a587390ba898c4d41846fe180cf6cd93fc1bc99d06a1bb , build time : Tue, 23 May 2023 19:33:12 UTC
   
 libtar-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 548d211ab40c8a94895458cc992c00e7769dcdb814fb1a358014749c9cf0239e , build time : Tue, 23 May 2023 19:33:01 UTC
   
