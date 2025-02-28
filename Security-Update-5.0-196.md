@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux', 'libtiff', 'procps-ng', 'wireshark'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux', 'wireshark', 'procps-ng', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
+wireshark - ['[CVE-2024-0209](https://nvd.nist.gov/vuln/detail/CVE-2024-0209)', '[CVE-2024-0208](https://nvd.nist.gov/vuln/detail/CVE-2024-0208)']
   
-wireshark - ['[CVE-2024-0208](https://nvd.nist.gov/vuln/detail/CVE-2024-0208)', '[CVE-2024-0209](https://nvd.nist.gov/vuln/detail/CVE-2024-0209)']
+libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
 
 ### Moderate
   
@@ -154,9 +154,9 @@ linux-secure-docs-6.1.70-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 77bce38fc6ee0
   
 linux-tools-6.1.70-4.ph5.x86_64.rpm | size : 2.2M , sha256 : 90a40d2c142d003f474f87287ab1ff35cef51cb9f202ced042b3a140719d06b1 , build time : Tue, 30 Jan 2024 17:42:44 UTC
   
-libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
+wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
   
-libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC
+wireshark-devel-4.0.12-1.ph5.x86_64.rpm | size : 928K , sha256 : 60b05bd7f6e9114ada91b7cb87b0348d60b741df6aa5d4d7eb3d069781cc3fa5 , build time : Tue, 30 Jan 2024 17:43:38 UTC
   
 procps-ng-4.0.0-4.ph5.x86_64.rpm | size : 424K , sha256 : bc0e2ac1618a1bbd2264ecec512876d140936daf96146877cb6007b0a15bc8ce , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
@@ -164,6 +164,6 @@ procps-ng-devel-4.0.0-4.ph5.x86_64.rpm | size : 28K , sha256 : 84c6b1b4a552ecc93
   
 procps-ng-lang-4.0.0-4.ph5.x86_64.rpm | size : 116K , sha256 : 5d4ffba67c7904ef8199e6c79b74094247bfdc181de4324dbfa1b8e813b8ba26 , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
-wireshark-4.0.12-1.ph5.x86_64.rpm | size : 26M , sha256 : 14602d8dc5da9707192015e3fc841f2ee048e2e431f8091d58b8fa3e20ff1358 , build time : Tue, 30 Jan 2024 17:43:38 UTC
+libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
   
-wireshark-devel-4.0.12-1.ph5.x86_64.rpm | size : 928K , sha256 : 60b05bd7f6e9114ada91b7cb87b0348d60b741df6aa5d4d7eb3d069781cc3fa5 , build time : Tue, 30 Jan 2024 17:43:38 UTC
+libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC

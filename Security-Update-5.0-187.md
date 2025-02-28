@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'python3-paramiko', 'linux-secure', 'linux', 'libssh', 'python3-cryptography', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux', 'python3-cryptography', 'libssh', 'python3-paramiko', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,11 +31,11 @@ linux - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
 
 ### Important
   
-linux-rt - ['[CVE-2023-6932](https://nvd.nist.gov/vuln/detail/CVE-2023-6932)', '[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)', '[CVE-2023-6817](https://nvd.nist.gov/vuln/detail/CVE-2023-6817)', '[CVE-2023-6111](https://nvd.nist.gov/vuln/detail/CVE-2023-6111)', '[CVE-2023-6931](https://nvd.nist.gov/vuln/detail/CVE-2023-6931)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux-rt - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6931](https://nvd.nist.gov/vuln/detail/CVE-2023-6931)', '[CVE-2023-6932](https://nvd.nist.gov/vuln/detail/CVE-2023-6932)', '[CVE-2023-6111](https://nvd.nist.gov/vuln/detail/CVE-2023-6111)', '[CVE-2023-6817](https://nvd.nist.gov/vuln/detail/CVE-2023-6817)', '[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)']
   
-linux-secure - ['[CVE-2023-6932](https://nvd.nist.gov/vuln/detail/CVE-2023-6932)', '[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)', '[CVE-2023-6817](https://nvd.nist.gov/vuln/detail/CVE-2023-6817)', '[CVE-2023-6111](https://nvd.nist.gov/vuln/detail/CVE-2023-6111)', '[CVE-2023-6931](https://nvd.nist.gov/vuln/detail/CVE-2023-6931)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+linux-secure - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6931](https://nvd.nist.gov/vuln/detail/CVE-2023-6931)', '[CVE-2023-6932](https://nvd.nist.gov/vuln/detail/CVE-2023-6932)', '[CVE-2023-6111](https://nvd.nist.gov/vuln/detail/CVE-2023-6111)', '[CVE-2023-6817](https://nvd.nist.gov/vuln/detail/CVE-2023-6817)', '[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)']
   
-linux - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)', '[CVE-2023-52772](https://nvd.nist.gov/vuln/detail/CVE-2023-52772)', '[CVE-2024-25744](https://nvd.nist.gov/vuln/detail/CVE-2024-25744)', '[CVE-2023-52752](https://nvd.nist.gov/vuln/detail/CVE-2023-52752)', '[CVE-2023-6817](https://nvd.nist.gov/vuln/detail/CVE-2023-6817)', '[CVE-2023-6931](https://nvd.nist.gov/vuln/detail/CVE-2023-6931)', '[CVE-2023-32250](https://nvd.nist.gov/vuln/detail/CVE-2023-32250)', '[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)', '[CVE-2023-6932](https://nvd.nist.gov/vuln/detail/CVE-2023-6932)', '[CVE-2023-6111](https://nvd.nist.gov/vuln/detail/CVE-2023-6111)', '[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)', '[CVE-2023-3567](https://nvd.nist.gov/vuln/detail/CVE-2023-3567)', '[CVE-2023-3777](https://nvd.nist.gov/vuln/detail/CVE-2023-3777)', '[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)', '[CVE-2023-32258](https://nvd.nist.gov/vuln/detail/CVE-2023-32258)', '[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)', '[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)', '[CVE-2023-32257](https://nvd.nist.gov/vuln/detail/CVE-2023-32257)']
+linux - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)', '[CVE-2023-6931](https://nvd.nist.gov/vuln/detail/CVE-2023-6931)', '[CVE-2024-25744](https://nvd.nist.gov/vuln/detail/CVE-2024-25744)', '[CVE-2023-32258](https://nvd.nist.gov/vuln/detail/CVE-2023-32258)', '[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)', '[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)', '[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)', '[CVE-2023-32257](https://nvd.nist.gov/vuln/detail/CVE-2023-32257)', '[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)', '[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)', '[CVE-2023-52752](https://nvd.nist.gov/vuln/detail/CVE-2023-52752)', '[CVE-2023-52772](https://nvd.nist.gov/vuln/detail/CVE-2023-52772)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)', '[CVE-2023-32250](https://nvd.nist.gov/vuln/detail/CVE-2023-32250)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-6817](https://nvd.nist.gov/vuln/detail/CVE-2023-6817)', '[CVE-2023-3777](https://nvd.nist.gov/vuln/detail/CVE-2023-3777)', '[CVE-2023-3567](https://nvd.nist.gov/vuln/detail/CVE-2023-3567)', '[CVE-2023-6932](https://nvd.nist.gov/vuln/detail/CVE-2023-6932)', '[CVE-2023-6111](https://nvd.nist.gov/vuln/detail/CVE-2023-6111)', '[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
 python3-cryptography - ['[CVE-2023-49083](https://nvd.nist.gov/vuln/detail/CVE-2023-49083)']
   
@@ -45,15 +45,15 @@ linux-esx - ['[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)'
   
 linux-rt - ['[CVE-2023-6121](https://nvd.nist.gov/vuln/detail/CVE-2023-6121)', '[CVE-2023-6622](https://nvd.nist.gov/vuln/detail/CVE-2023-6622)']
   
-python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
-  
 linux-secure - ['[CVE-2023-6121](https://nvd.nist.gov/vuln/detail/CVE-2023-6121)', '[CVE-2023-6622](https://nvd.nist.gov/vuln/detail/CVE-2023-6622)']
   
-linux - ['[CVE-2023-52809](https://nvd.nist.gov/vuln/detail/CVE-2023-52809)', '[CVE-2023-6531](https://nvd.nist.gov/vuln/detail/CVE-2023-6531)', '[CVE-2023-6121](https://nvd.nist.gov/vuln/detail/CVE-2023-6121)', '[CVE-2023-52773](https://nvd.nist.gov/vuln/detail/CVE-2023-52773)', '[CVE-2023-52821](https://nvd.nist.gov/vuln/detail/CVE-2023-52821)', '[CVE-2023-52815](https://nvd.nist.gov/vuln/detail/CVE-2023-52815)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-52817](https://nvd.nist.gov/vuln/detail/CVE-2023-52817)', '[CVE-2023-6622](https://nvd.nist.gov/vuln/detail/CVE-2023-6622)', '[CVE-2023-52753](https://nvd.nist.gov/vuln/detail/CVE-2023-52753)', '[CVE-2023-32252](https://nvd.nist.gov/vuln/detail/CVE-2023-32252)', '[CVE-2023-52814](https://nvd.nist.gov/vuln/detail/CVE-2023-52814)', '[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-52806](https://nvd.nist.gov/vuln/detail/CVE-2023-52806)', '[CVE-2023-32247](https://nvd.nist.gov/vuln/detail/CVE-2023-32247)']
-  
-libssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', '[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)']
+linux - ['[CVE-2023-6531](https://nvd.nist.gov/vuln/detail/CVE-2023-6531)', '[CVE-2023-32252](https://nvd.nist.gov/vuln/detail/CVE-2023-32252)', '[CVE-2023-6121](https://nvd.nist.gov/vuln/detail/CVE-2023-6121)', '[CVE-2023-52809](https://nvd.nist.gov/vuln/detail/CVE-2023-52809)', '[CVE-2023-52821](https://nvd.nist.gov/vuln/detail/CVE-2023-52821)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-52806](https://nvd.nist.gov/vuln/detail/CVE-2023-52806)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-32247](https://nvd.nist.gov/vuln/detail/CVE-2023-32247)', '[CVE-2023-52817](https://nvd.nist.gov/vuln/detail/CVE-2023-52817)', '[CVE-2023-52815](https://nvd.nist.gov/vuln/detail/CVE-2023-52815)', '[CVE-2023-52753](https://nvd.nist.gov/vuln/detail/CVE-2023-52753)', '[CVE-2023-6622](https://nvd.nist.gov/vuln/detail/CVE-2023-6622)', '[CVE-2023-52814](https://nvd.nist.gov/vuln/detail/CVE-2023-52814)', '[CVE-2023-52773](https://nvd.nist.gov/vuln/detail/CVE-2023-52773)']
   
 python3-cryptography - ['[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)']
+  
+libssh - ['[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)', '[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
+  
+python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
 
 ## Solution
   
@@ -67,8 +67,6 @@ linux-rt-6.1.70-1.ph5.x86_64.rpm | size : 34M , sha256 : d79c3090791634713d92a4f
 linux-rt-devel-6.1.70-1.ph5.x86_64.rpm | size : 12M , sha256 : 15059fa4f53af36aacae1f73d9566dd027b32b770bb2114aecf8a38e76470053 , build time : Tue, 09 Jan 2024 04:10:11 UTC
   
 linux-rt-docs-6.1.70-1.ph5.x86_64.rpm | size : 9.3M , sha256 : ebd86a958558dab3a1dd276325f66a6d45ff878a9422e3df7dd2c567ab51d4a4 , build time : Tue, 09 Jan 2024 04:10:11 UTC
-  
-python3-paramiko-2.12.0-5.ph5.noarch.rpm | size : 356K , sha256 : 0f124465d0f635cfbf05bf2c7dad95d0964fc8fc71173acedec958e0ebde3d20 , build time : Tue, 09 Jan 2024 04:14:18 UTC
   
 linux-secure-6.1.70-1.ph5.x86_64.rpm | size : 30M , sha256 : 161e581bf4c5772bab9aada6c80d9202912aa1cfe3c64b01997b79976333808d , build time : Tue, 09 Jan 2024 05:54:30 UTC
   
@@ -110,13 +108,15 @@ linux-secure-docs-6.1.70-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d5ac204f23874
   
 linux-tools-6.1.70-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 129069a83615666137ad279b93e6fb41a4d2ecbff746a5f68c1202899a54fe9c , build time : Tue, 09 Jan 2024 04:10:09 UTC
   
+python3-cryptography-41.0.7-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 53f8d4904c2b485917d67ed9ff5f91a2bda76375063022817dae53c482a5e33c , build time : Tue, 09 Jan 2024 04:10:10 UTC
+  
 libssh-0.10.6-1.ph5.x86_64.rpm | size : 212K , sha256 : 2d11aaa96cdf67148d9eef5a4a4ca2f0428f73ed8d78dddc0d2c069be7d28d42 , build time : Tue, 09 Jan 2024 04:09:45 UTC
   
 libssh-config-0.10.6-1.ph5.noarch.rpm | size : 8.0K , sha256 : 0122c71ecfef6afebec546930e22725fc8f8f4844d7c4814d145ef9150ee83c9 , build time : Tue, 09 Jan 2024 04:09:45 UTC
   
 libssh-devel-0.10.6-1.ph5.x86_64.rpm | size : 40K , sha256 : 99d00be72818f395e29cc01183bb17cf1b7d193fcb4efa32bb4004748b4eee0f , build time : Tue, 09 Jan 2024 04:09:45 UTC
   
-python3-cryptography-41.0.7-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 53f8d4904c2b485917d67ed9ff5f91a2bda76375063022817dae53c482a5e33c , build time : Tue, 09 Jan 2024 04:10:10 UTC
+python3-paramiko-2.12.0-5.ph5.noarch.rpm | size : 356K , sha256 : 0f124465d0f635cfbf05bf2c7dad95d0964fc8fc71173acedec958e0ebde3d20 , build time : Tue, 09 Jan 2024 04:14:18 UTC
   
 linux-esx-6.1.70-1.ph5.x86_64.rpm | size : 17M , sha256 : e99878a01f62879f92fa9aa76a2645ae0cf54d0ff8fb4e46fae5ba3d06ca04e2 , build time : Tue, 09 Jan 2024 05:55:35 UTC
   
