@@ -31,11 +31,11 @@ linux-rt - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
 
 ### Important
   
-linux-aws - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
+linux-aws - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
   
-linux-secure - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
+linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
   
-linux-rt - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
+linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
 
 ### Moderate
   

@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python2', 'python3', 'glibc'] packages of Photon OS have been released.
+Updates of ['python2', 'glibc', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
 python2 - ['[CVE-2019-9636](https://nvd.nist.gov/vuln/detail/CVE-2019-9636)']
   
-python3 - ['[CVE-2019-9636](https://nvd.nist.gov/vuln/detail/CVE-2019-9636)']
-  
 glibc - ['[CVE-2019-9169](https://nvd.nist.gov/vuln/detail/CVE-2019-9169)']
+  
+python3 - ['[CVE-2019-9636](https://nvd.nist.gov/vuln/detail/CVE-2019-9636)']
 
 ## Solution
   
