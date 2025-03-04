@@ -18,39 +18,37 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'wireshark', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['wireshark', 'linux', 'linux-esx', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)', '[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)']
+wireshark - ['[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)']
   
-wireshark - ['[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)']
+linux - ['[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)', '[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
+linux - ['[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)']
+linux-esx - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
 linux-aws - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
 linux-secure - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux-esx - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
+linux-rt - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx', 'linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-linux-rt-4.19.219-1.ph3.x86_64.rpm | size : 22M , sha256 : 718165751e5ad95f0fe4861a3f7100b48c42d383b9109f773eb716c9809db7e8 , build time : Sat, 11 Dec 2021 00:04:31 UTC
+wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
   
-linux-rt-devel-4.19.219-1.ph3.x86_64.rpm | size : 13M , sha256 : 85ae0b9170331405895734f4828a13b224db9f139652c6ea1d0387aa9c69fa76 , build time : Fri, 10 Dec 2021 23:16:15 UTC
-  
-linux-rt-docs-4.19.219-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 48b491e38e88d33ab8b8eb6e58299a79410dbf5fe079146142e4ec7f5a92e173 , build time : Fri, 10 Dec 2021 23:16:15 UTC
+wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
   
 linux-4.19.219-1.ph3.x86_64.rpm | size : 23M , sha256 : 1477b2bfe08263c4e60f287189a428d63e49e49ebe6c367186240ef8fc6c3dcf , build time : Sat, 11 Dec 2021 00:04:18 UTC
   
@@ -112,9 +110,13 @@ linux-secure-lkcm-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 4dd3aac42944
   
 linux-tools-4.19.219-1.ph3.x86_64.rpm | size : 11M , sha256 : 17a67bce73d81cd9ebb9f8de464bc51fe203f458e90d20cef2e53889124757c5 , build time : Fri, 10 Dec 2021 23:20:39 UTC
   
-wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
+linux-esx-4.19.219-1.ph3.x86_64.rpm | size : 11M , sha256 : 62954fcc7201ad977b15ea1bbbc537b6a9236e2a50ff57fb69ecd64fc6af9fd1 , build time : Sat, 11 Dec 2021 00:04:25 UTC
   
-wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
+linux-esx-devel-4.19.219-1.ph3.x86_64.rpm | size : 12M , sha256 : 29443226aff14fc0a0820ebecd61a68e31a6981d1081d9956f6cbe537616fd49 , build time : Fri, 10 Dec 2021 23:13:35 UTC
+  
+linux-esx-docs-4.19.219-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 1eb9b2dfb0564b32d5249eb0962ec53a744be99891dd920187b35b45c0b29b3e , build time : Fri, 10 Dec 2021 23:13:35 UTC
+  
+linux-esx-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 44K , sha256 : 40dd2fc10ad01077153c4bb8bb7d7f567a165cdd4a6c3b2f68736fe1cc50c2b8 , build time : Fri, 10 Dec 2021 23:13:35 UTC
   
 linux-aws-4.19.219-1.ph3.x86_64.rpm | size : 17M , sha256 : c7fc4de15105f63dd7e9adff5cd529959ee5adb877fce7c25d85ef520e075c7c , build time : Fri, 10 Dec 2021 23:16:11 UTC
   
@@ -140,10 +142,8 @@ linux-secure-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 94c50763a
   
 linux-secure-lkcm-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 4dd3aac429444bface093b183461dc40919d26c00c0a1f9269824752ab54a176 , build time : Fri, 10 Dec 2021 23:14:56 UTC
   
-linux-esx-4.19.219-1.ph3.x86_64.rpm | size : 11M , sha256 : 62954fcc7201ad977b15ea1bbbc537b6a9236e2a50ff57fb69ecd64fc6af9fd1 , build time : Sat, 11 Dec 2021 00:04:25 UTC
+linux-rt-4.19.219-1.ph3.x86_64.rpm | size : 22M , sha256 : 718165751e5ad95f0fe4861a3f7100b48c42d383b9109f773eb716c9809db7e8 , build time : Sat, 11 Dec 2021 00:04:31 UTC
   
-linux-esx-devel-4.19.219-1.ph3.x86_64.rpm | size : 12M , sha256 : 29443226aff14fc0a0820ebecd61a68e31a6981d1081d9956f6cbe537616fd49 , build time : Fri, 10 Dec 2021 23:13:35 UTC
+linux-rt-devel-4.19.219-1.ph3.x86_64.rpm | size : 13M , sha256 : 85ae0b9170331405895734f4828a13b224db9f139652c6ea1d0387aa9c69fa76 , build time : Fri, 10 Dec 2021 23:16:15 UTC
   
-linux-esx-docs-4.19.219-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 1eb9b2dfb0564b32d5249eb0962ec53a744be99891dd920187b35b45c0b29b3e , build time : Fri, 10 Dec 2021 23:13:35 UTC
-  
-linux-esx-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 44K , sha256 : 40dd2fc10ad01077153c4bb8bb7d7f567a165cdd4a6c3b2f68736fe1cc50c2b8 , build time : Fri, 10 Dec 2021 23:13:35 UTC
+linux-rt-docs-4.19.219-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 48b491e38e88d33ab8b8eb6e58299a79410dbf5fe079146142e4ec7f5a92e173 , build time : Fri, 10 Dec 2021 23:16:15 UTC

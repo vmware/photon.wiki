@@ -23,13 +23,13 @@ Updates of ['vim', 'glib'] packages of Photon OS have been released.
 
 ### Important
   
-glib - ['[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)', '[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)']
+glib - ['[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)', '[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)']
 
 ### Moderate
   
-vim - ['[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)']
+vim - ['[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)']
   
-glib - ['[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)']
+glib - ['[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)']
 
 ## Solution
   
