@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['tcpdump', 'linux-secure', 'linux-esx', 'go', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-esx', 'go', 'tcpdump', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -56,10 +56,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
-  
-tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC
-  
 linux-secure-4.19.69-1.ph3.x86_64.rpm | size : 23M , sha256 : d045bfca8307fae2f02406e0ebd191e9d1d7f52745080a352c287c112e1860cf , build time : Fri, 06 Sep 2019 02:33:18 UTC
   
 linux-secure-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 204M , sha256 : 09b141c163559a653b2645266a95ac1df3c675d96b7a19ba69fbf4fad31d1b3f , build time : Thu, 05 Sep 2019 23:59:37 UTC
@@ -87,6 +83,10 @@ go-1.9.7-6.ph3.x86_64.rpm | size : 67M , sha256 : 62136559dc934ea2d42dd843d00dca
 go-debuginfo-1.10.7-3.ph3.x86_64.rpm | size : 16M , sha256 : 1149414a14c48e4ecf013af2cf623033199076136b515a55bf9be5566667624a , build time : Thu, 05 Sep 2019 23:49:57 UTC
   
 go-debuginfo-1.9.7-6.ph3.x86_64.rpm | size : 11M , sha256 : 3b64c0dec791e0eebe8f404eba4fc36a5d622c3a47a8dba44562140c39906107 , build time : Thu, 05 Sep 2019 23:48:34 UTC
+  
+tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
+  
+tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC
   
 linux-aws-4.19.69-1.ph3.x86_64.rpm | size : 17M , sha256 : 824693dc573a082461fa66d4a7d5b40e64e4c7c471dd089ddbbcfb0a06542562 , build time : Fri, 06 Sep 2019 00:22:48 UTC
   

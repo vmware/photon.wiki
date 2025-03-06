@@ -23,7 +23,7 @@ Updates of ['dnsmasq', 'atftp', 'nodejs', 'sudo'] packages of Photon OS have bee
 
 ### Important
   
-dnsmasq - ['[CVE-2020-25681](https://nvd.nist.gov/vuln/detail/CVE-2020-25681)', '[CVE-2020-25682](https://nvd.nist.gov/vuln/detail/CVE-2020-25682)']
+dnsmasq - ['[CVE-2020-25682](https://nvd.nist.gov/vuln/detail/CVE-2020-25682)', '[CVE-2020-25681](https://nvd.nist.gov/vuln/detail/CVE-2020-25681)']
   
 atftp - ['[CVE-2020-6097](https://nvd.nist.gov/vuln/detail/CVE-2020-6097)']
   
@@ -33,7 +33,7 @@ sudo - ['[CVE-2021-23240](https://nvd.nist.gov/vuln/detail/CVE-2021-23240)']
 
 ### Moderate
   
-dnsmasq - ['[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)', '[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)']
+dnsmasq - ['[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)', '[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)']
 
 ### Low
   

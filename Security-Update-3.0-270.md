@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['systemd', 'linux-secure', 'linux-esx', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux-esx', 'systemd', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-rt - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
+  
 linux-secure - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
 linux-esx - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
-  
-linux-rt - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
 linux-aws - ['[CVE-2021-33909](https://nvd.nist.gov/vuln/detail/CVE-2021-33909)']
   
@@ -41,14 +41,14 @@ systemd - ['[CVE-2021-33910](https://nvd.nist.gov/vuln/detail/CVE-2021-33910)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['systemd', 'linux-secure', 'linux-esx', 'linux-rt', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'systemd', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-systemd-239-33.ph3.x86_64.rpm | size : 6.6M , sha256 : 975c3e5e7f62916a5a8f2caca6fc0a17211e9420bc83174feb6074d339848cd1 , build time : Wed, 21 Jul 2021 02:18:49 UTC
+linux-rt-4.19.191-4.ph3.x86_64.rpm | size : 22M , sha256 : 47baa1d0b3c738ee1ac87c7b64a9c28614ea7c65a78edf04f95ca1cac9f60342 , build time : Wed, 21 Jul 2021 03:54:36 UTC
   
-systemd-devel-239-33.ph3.x86_64.rpm | size : 296K , sha256 : 763df4943c726a347408dd5b39f8d534233a04b9921843abfc202ecce537c6d7 , build time : Wed, 21 Jul 2021 02:18:49 UTC
+linux-rt-devel-4.19.191-4.ph3.x86_64.rpm | size : 13M , sha256 : 1bfc5e73e7b8bc684e8ef7bfc5d26736ac390b42506b08161017870bac6617d5 , build time : Wed, 21 Jul 2021 02:55:09 UTC
   
-systemd-lang-239-33.ph3.x86_64.rpm | size : 100K , sha256 : 1998d9f01943e67c9d8cc3cf6eb4ba55d4d3fbc026a913cbb03cf8e1c1e12e91 , build time : Wed, 21 Jul 2021 02:18:49 UTC
+linux-rt-docs-4.19.191-4.ph3.x86_64.rpm | size : 8.2M , sha256 : 95d755b7447f844ff87299ebfa8b398c55e366052bd5426a15a9fe7a92061b88 , build time : Wed, 21 Jul 2021 02:55:09 UTC
   
 linux-secure-4.19.191-5.ph3.x86_64.rpm | size : 24M , sha256 : e633434f58368b933fd44eb696ddfbfc9250293bb0a1a160966052e62b8c352e , build time : Wed, 21 Jul 2021 03:52:55 UTC
   
@@ -68,11 +68,11 @@ linux-esx-docs-4.19.191-5.ph3.x86_64.rpm | size : 8.3M , sha256 : d789c03bb16921
   
 linux-esx-hmacgen-4.19.191-5.ph3.x86_64.rpm | size : 40K , sha256 : 3950637758caffcc2249ccc5570cf11a0221e86652701c9ac65bf7b9c309c053 , build time : Wed, 21 Jul 2021 02:51:22 UTC
   
-linux-rt-4.19.191-4.ph3.x86_64.rpm | size : 22M , sha256 : 47baa1d0b3c738ee1ac87c7b64a9c28614ea7c65a78edf04f95ca1cac9f60342 , build time : Wed, 21 Jul 2021 03:54:36 UTC
+systemd-239-33.ph3.x86_64.rpm | size : 6.6M , sha256 : 975c3e5e7f62916a5a8f2caca6fc0a17211e9420bc83174feb6074d339848cd1 , build time : Wed, 21 Jul 2021 02:18:49 UTC
   
-linux-rt-devel-4.19.191-4.ph3.x86_64.rpm | size : 13M , sha256 : 1bfc5e73e7b8bc684e8ef7bfc5d26736ac390b42506b08161017870bac6617d5 , build time : Wed, 21 Jul 2021 02:55:09 UTC
+systemd-devel-239-33.ph3.x86_64.rpm | size : 296K , sha256 : 763df4943c726a347408dd5b39f8d534233a04b9921843abfc202ecce537c6d7 , build time : Wed, 21 Jul 2021 02:18:49 UTC
   
-linux-rt-docs-4.19.191-4.ph3.x86_64.rpm | size : 8.2M , sha256 : 95d755b7447f844ff87299ebfa8b398c55e366052bd5426a15a9fe7a92061b88 , build time : Wed, 21 Jul 2021 02:55:09 UTC
+systemd-lang-239-33.ph3.x86_64.rpm | size : 100K , sha256 : 1998d9f01943e67c9d8cc3cf6eb4ba55d4d3fbc026a913cbb03cf8e1c1e12e91 , build time : Wed, 21 Jul 2021 02:18:49 UTC
   
 linux-aws-4.19.191-3.ph3.x86_64.rpm | size : 17M , sha256 : 838f54fe3f46ae5466b5d4b2b5a8a2f3d607f97d0f5e629c3f5723ca23359aef , build time : Wed, 21 Jul 2021 02:56:07 UTC
   
