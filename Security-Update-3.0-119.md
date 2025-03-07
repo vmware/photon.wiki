@@ -18,32 +18,32 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'openjdk8', 'linux-esx', 'openjdk11', 'linux-aws', 'linux', 'nodejs'] packages of Photon OS have been released.
+Updates of ['openjdk8', 'nodejs', 'linux-rt', 'linux-esx', 'openjdk11', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-openjdk8 - ['[CVE-2020-14583](https://nvd.nist.gov/vuln/detail/CVE-2020-14583)', '[CVE-2020-14593](https://nvd.nist.gov/vuln/detail/CVE-2020-14593)']
-  
-openjdk11 - ['[CVE-2020-14583](https://nvd.nist.gov/vuln/detail/CVE-2020-14583)', '[CVE-2020-14593](https://nvd.nist.gov/vuln/detail/CVE-2020-14593)']
+openjdk8 - ['[CVE-2020-14593](https://nvd.nist.gov/vuln/detail/CVE-2020-14593)', '[CVE-2020-14583](https://nvd.nist.gov/vuln/detail/CVE-2020-14583)']
   
 nodejs - ['[CVE-2020-8172](https://nvd.nist.gov/vuln/detail/CVE-2020-8172)']
+  
+openjdk11 - ['[CVE-2020-14593](https://nvd.nist.gov/vuln/detail/CVE-2020-14593)', '[CVE-2020-14583](https://nvd.nist.gov/vuln/detail/CVE-2020-14583)']
 
 ### Moderate
   
+openjdk8 - ['[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)', '[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)', '[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)']
+  
 linux-rt - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
-  
-linux-secure - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
-  
-openjdk8 - ['[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)', '[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)', '[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)']
   
 linux-esx - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
   
-openjdk11 - ['[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)', '[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)', '[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)']
+openjdk11 - ['[CVE-2020-14621](https://nvd.nist.gov/vuln/detail/CVE-2020-14621)', '[CVE-2020-14562](https://nvd.nist.gov/vuln/detail/CVE-2020-14562)', '[CVE-2020-14556](https://nvd.nist.gov/vuln/detail/CVE-2020-14556)']
   
 linux-aws - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
   
 linux - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
+  
+linux-secure - ['[CVE-2020-14331](https://nvd.nist.gov/vuln/detail/CVE-2020-14331)']
 
 ### Low
   
@@ -55,24 +55,8 @@ openjdk11 - ['[CVE-2020-14573](https://nvd.nist.gov/vuln/detail/CVE-2020-14573)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-4.19.132-2.ph3.x86_64.rpm | size : 21M , sha256 : a3a0678d19e6bb3981b6b9567dddfb8510067dbf8487e8de359a15c09f22bd8f , build time : Tue, 28 Jul 2020 19:19:45 UTC
-  
-linux-rt-devel-4.19.132-2.ph3.x86_64.rpm | size : 13M , sha256 : e46295592467b0c388aabc3fdca15d8287d52916029384a9506eff8a726f3a22 , build time : Tue, 28 Jul 2020 19:19:45 UTC
-  
-linux-rt-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6e814e95e0c09933be9a54d7c55d7d73ddaf814359ea661493610e39e4f69c3c , build time : Tue, 28 Jul 2020 19:19:45 UTC
-  
-linux-secure-4.19.132-2.ph3.x86_64.rpm | size : 23M , sha256 : e28b118b6823c43e55c4c180bf423e711090061f24925af342efd2c354b3e2db , build time : Tue, 28 Jul 2020 20:38:56 UTC
-  
-linux-secure-devel-4.19.132-2.ph3.x86_64.rpm | size : 13M , sha256 : 430394765447d2c70f8bc176e1825311651bf6e68929a63ec8f8e88ba867f08d , build time : Tue, 28 Jul 2020 19:18:58 UTC
-  
-linux-secure-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 36c23f3a5e30d69d1c896ac7b7656b5a9b260287cb0ed5049b7474a14e32304f , build time : Tue, 28 Jul 2020 19:18:58 UTC
-  
-linux-secure-hmacgen-4.19.132-2.ph3.x86_64.rpm | size : 28K , sha256 : 21f8b5c6a3f20663a414eeb5e97fcc93d69be29aa6bba27275976b1cb9bcaffd , build time : Tue, 28 Jul 2020 19:18:58 UTC
-  
-linux-secure-lkcm-4.19.132-2.ph3.x86_64.rpm | size : 28K , sha256 : 793f8d817a4037041d41ba37bb5a73f16b01e99f340e5b50e2cb5b43d07739c5 , build time : Tue, 28 Jul 2020 19:18:58 UTC
   
 openjdk8-1.8.0.262-1.ph3.x86_64.rpm | size : 12M , sha256 : 0e53e1ae11ed5207d92f3baa61d6dc66bf6bf797d8293f3b4c62bed0059320fb , build time : Tue, 28 Jul 2020 19:03:10 UTC
   
@@ -81,6 +65,16 @@ openjdk8-doc-1.8.0.262-1.ph3.x86_64.rpm | size : 2.4M , sha256 : 95ae7f359310a1c
 openjdk8-sample-1.8.0.262-1.ph3.x86_64.rpm | size : 464K , sha256 : c9e0ce8eacf2cf730648aedc86a003be182435a912c66352581948c3cfb24bcc , build time : Tue, 28 Jul 2020 19:03:10 UTC
   
 openjdk8-src-1.8.0.262-1.ph3.x86_64.rpm | size : 47M , sha256 : 9a3d36944cd6a7e7a1c5cf84acc98739bb4318de69ef2cb6a0ff37291af83b67 , build time : Tue, 28 Jul 2020 19:03:10 UTC
+  
+nodejs-13.8.0-4.ph3.x86_64.rpm | size : 31M , sha256 : b25c98052ad5255784ee5308f4003ec63e259a5bbd51d3008c1728dd887999db , build time : Tue, 28 Jul 2020 19:05:39 UTC
+  
+nodejs-devel-13.8.0-4.ph3.x86_64.rpm | size : 600K , sha256 : fba3d3141a92dc9d4190ff9bb17bef184b80ff3daa95bf1739343641215f2c66 , build time : Tue, 28 Jul 2020 19:05:39 UTC
+  
+linux-rt-4.19.132-2.ph3.x86_64.rpm | size : 21M , sha256 : a3a0678d19e6bb3981b6b9567dddfb8510067dbf8487e8de359a15c09f22bd8f , build time : Tue, 28 Jul 2020 19:19:45 UTC
+  
+linux-rt-devel-4.19.132-2.ph3.x86_64.rpm | size : 13M , sha256 : e46295592467b0c388aabc3fdca15d8287d52916029384a9506eff8a726f3a22 , build time : Tue, 28 Jul 2020 19:19:45 UTC
+  
+linux-rt-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 6e814e95e0c09933be9a54d7c55d7d73ddaf814359ea661493610e39e4f69c3c , build time : Tue, 28 Jul 2020 19:19:45 UTC
   
 linux-esx-4.19.132-2.ph3.x86_64.rpm | size : 10M , sha256 : 6502ec868f9ba74d7b013d5100e89a2d6bf981f7a8b709495a371267b8a57790 , build time : Tue, 28 Jul 2020 20:38:27 UTC
   
@@ -168,6 +162,12 @@ linux-secure-lkcm-4.19.132-2.ph3.x86_64.rpm | size : 28K , sha256 : 793f8d817a40
   
 linux-tools-4.19.132-2.ph3.x86_64.rpm | size : 9.8M , sha256 : 12c3856f48a949fe9f8716ad517cc69881b805a8953b282901d02c4e909e3f29 , build time : Tue, 28 Jul 2020 19:23:26 UTC
   
-nodejs-13.8.0-4.ph3.x86_64.rpm | size : 31M , sha256 : b25c98052ad5255784ee5308f4003ec63e259a5bbd51d3008c1728dd887999db , build time : Tue, 28 Jul 2020 19:05:39 UTC
+linux-secure-4.19.132-2.ph3.x86_64.rpm | size : 23M , sha256 : e28b118b6823c43e55c4c180bf423e711090061f24925af342efd2c354b3e2db , build time : Tue, 28 Jul 2020 20:38:56 UTC
   
-nodejs-devel-13.8.0-4.ph3.x86_64.rpm | size : 600K , sha256 : fba3d3141a92dc9d4190ff9bb17bef184b80ff3daa95bf1739343641215f2c66 , build time : Tue, 28 Jul 2020 19:05:39 UTC
+linux-secure-devel-4.19.132-2.ph3.x86_64.rpm | size : 13M , sha256 : 430394765447d2c70f8bc176e1825311651bf6e68929a63ec8f8e88ba867f08d , build time : Tue, 28 Jul 2020 19:18:58 UTC
+  
+linux-secure-docs-4.19.132-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 36c23f3a5e30d69d1c896ac7b7656b5a9b260287cb0ed5049b7474a14e32304f , build time : Tue, 28 Jul 2020 19:18:58 UTC
+  
+linux-secure-hmacgen-4.19.132-2.ph3.x86_64.rpm | size : 28K , sha256 : 21f8b5c6a3f20663a414eeb5e97fcc93d69be29aa6bba27275976b1cb9bcaffd , build time : Tue, 28 Jul 2020 19:18:58 UTC
+  
+linux-secure-lkcm-4.19.132-2.ph3.x86_64.rpm | size : 28K , sha256 : 793f8d817a4037041d41ba37bb5a73f16b01e99f340e5b50e2cb5b43d07739c5 , build time : Tue, 28 Jul 2020 19:18:58 UTC

@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux-esx', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
 linux-rt - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
   
-linux-secure - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
-  
 linux-esx - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
   
 linux-aws - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
   
 linux - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
+  
+linux-secure - ['[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-rt-4.19.247-8.ph3.x86_64.rpm | size : 22M , sha256 : 148b2f5586ba31ce25c7a91f0d7a01f08cf1b1b3d029411e8365e16f585c9dbe , build time : Sat, 23 Jul 2022 03:43:18 UTC
@@ -45,16 +45,6 @@ linux-rt-4.19.247-8.ph3.x86_64.rpm | size : 22M , sha256 : 148b2f5586ba31ce25c7a
 linux-rt-devel-4.19.247-8.ph3.x86_64.rpm | size : 13M , sha256 : 5dd85c0e0187459d62ce7c3b87f30af6941ac069f8cb79848a5e287265afedb4 , build time : Sat, 23 Jul 2022 03:04:21 UTC
   
 linux-rt-docs-4.19.247-8.ph3.x86_64.rpm | size : 8.2M , sha256 : bba9a3cb5c241045d18721be4987ac2f5109762eb75ccf1e3a6293aea4ce6cf1 , build time : Sat, 23 Jul 2022 03:04:21 UTC
-  
-linux-secure-4.19.247-7.ph3.x86_64.rpm | size : 24M , sha256 : 5ee65eb56b167a5e64fc733d00baf893b766f6328d0dcb0a54e0f4ef64f058d6 , build time : Sat, 23 Jul 2022 03:44:24 UTC
-  
-linux-secure-devel-4.19.247-7.ph3.x86_64.rpm | size : 13M , sha256 : 2c4aead5aea9ed2dccf49f737a3a4607e68833c9f70f1ccf1b5051e632aaea1b , build time : Sat, 23 Jul 2022 03:03:34 UTC
-  
-linux-secure-docs-4.19.247-7.ph3.x86_64.rpm | size : 8.2M , sha256 : d44251d838f1c12bcb8e387e32f92c986956580427ace8755d134cc545f5a8be , build time : Sat, 23 Jul 2022 03:03:34 UTC
-  
-linux-secure-hmacgen-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : f6ca72d938af3132ad542ccbc44ce4e26cd9dff098494f0d3f1b51569efcaf41 , build time : Sat, 23 Jul 2022 03:03:34 UTC
-  
-linux-secure-lkcm-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : ff0273300711a709c5424a0a4b237d2534102ce2ef9595597d85aebc7c5a59cd , build time : Sat, 23 Jul 2022 03:03:34 UTC
   
 linux-esx-4.19.247-9.ph3.x86_64.rpm | size : 11M , sha256 : 67dbd4aee8a1ea8030ac2ae0d582e01486ff0cd8d148325d3199cfb8208231c4 , build time : Sat, 23 Jul 2022 03:46:03 UTC
   
@@ -135,3 +125,13 @@ linux-secure-hmacgen-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : f6ca72d93
 linux-secure-lkcm-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : ff0273300711a709c5424a0a4b237d2534102ce2ef9595597d85aebc7c5a59cd , build time : Sat, 23 Jul 2022 03:03:34 UTC
   
 linux-tools-4.19.247-9.ph3.x86_64.rpm | size : 9.8M , sha256 : b9f09a9bc400f90bc08aa7f994687199e8a934f2a7895c815a59d0427acc84bb , build time : Sat, 23 Jul 2022 03:08:23 UTC
+  
+linux-secure-4.19.247-7.ph3.x86_64.rpm | size : 24M , sha256 : 5ee65eb56b167a5e64fc733d00baf893b766f6328d0dcb0a54e0f4ef64f058d6 , build time : Sat, 23 Jul 2022 03:44:24 UTC
+  
+linux-secure-devel-4.19.247-7.ph3.x86_64.rpm | size : 13M , sha256 : 2c4aead5aea9ed2dccf49f737a3a4607e68833c9f70f1ccf1b5051e632aaea1b , build time : Sat, 23 Jul 2022 03:03:34 UTC
+  
+linux-secure-docs-4.19.247-7.ph3.x86_64.rpm | size : 8.2M , sha256 : d44251d838f1c12bcb8e387e32f92c986956580427ace8755d134cc545f5a8be , build time : Sat, 23 Jul 2022 03:03:34 UTC
+  
+linux-secure-hmacgen-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : f6ca72d938af3132ad542ccbc44ce4e26cd9dff098494f0d3f1b51569efcaf41 , build time : Sat, 23 Jul 2022 03:03:34 UTC
+  
+linux-secure-lkcm-4.19.247-7.ph3.x86_64.rpm | size : 36K , sha256 : ff0273300711a709c5424a0a4b237d2534102ce2ef9595597d85aebc7c5a59cd , build time : Sat, 23 Jul 2022 03:03:34 UTC
