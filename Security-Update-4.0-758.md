@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openssl', 'emacs', 'libtasn1'] packages of Photon OS have been released.
+Updates of ['emacs', 'openssl', 'libtasn1'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,9 +29,9 @@ libtasn1 - ['[CVE-2024-12133](https://nvd.nist.gov/vuln/detail/CVE-2024-12133)']
 
 ### Moderate
   
-openssl - ['[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)']
-  
 emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
+  
+openssl - ['[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)']
 
 ### Low
   
@@ -43,6 +43,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+emacs-29.4-1.ph4.x86_64.rpm | size : 40M , sha256 : d0177e9a623d2adadd2d9b0310fc7b3b8405da6196cf1ea1560cec465e16782d , build time : Thu, 20 Feb 2025 09:52:39 UTC
+  
 openssl-3.0.16-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 3add467717a34df7d034d91c7df0027e9baddf4621ff5660e5b32cabb103bc39 , build time : Thu, 20 Feb 2025 09:49:35 UTC
   
 openssl-c_rehash-3.0.16-1.ph4.x86_64.rpm | size : 16K , sha256 : 3b6b1049cbccaf3278e9e6da96dd55b7dc69a05a9124daef465ce5ac0d3c9850 , build time : Thu, 20 Feb 2025 09:49:35 UTC
@@ -52,8 +54,6 @@ openssl-devel-3.0.16-1.ph4.x86_64.rpm | size : 4.9M , sha256 : 80e49b16cd7e0b3e7
 openssl-docs-3.0.16-1.ph4.x86_64.rpm | size : 2.0M , sha256 : 6543e4da4e2de2273b569416d19ca5b5667ef93dc2bb6531dea8d1d59e181773 , build time : Thu, 20 Feb 2025 09:49:35 UTC
   
 openssl-perl-3.0.16-1.ph4.x86_64.rpm | size : 20K , sha256 : 1b9922d42e079a725b1458d917795eae8dd2f9b7b2d23d39c5778b587f80855c , build time : Thu, 20 Feb 2025 09:49:35 UTC
-  
-emacs-29.4-1.ph4.x86_64.rpm | size : 40M , sha256 : d0177e9a623d2adadd2d9b0310fc7b3b8405da6196cf1ea1560cec465e16782d , build time : Thu, 20 Feb 2025 09:52:39 UTC
   
 libtasn1-4.14-3.ph4.x86_64.rpm | size : 60K , sha256 : d248dee0b06c620bd2dacbf23242ff800c34ded5747f1b46d5b8bee44dc64990 , build time : Thu, 20 Feb 2025 09:52:17 UTC
   

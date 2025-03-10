@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
-  
 linux-secure - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
   
 linux - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
+  
+linux-rt - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
   
 linux-aws - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', '[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)']
 
@@ -35,14 +35,8 @@ linux-aws - ['[CVE-2022-2196](https://nvd.nist.gov/vuln/detail/CVE-2022-2196)', 
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.165-2.ph4.x86_64.rpm | size : 30M , sha256 : 7137a81ffef51b8ac3763d2ba70e752c81d66dcecf01513c9c8f6446afab80de , build time : Wed, 15 Feb 2023 04:56:42 UTC
-  
-linux-rt-devel-5.10.165-2.ph4.x86_64.rpm | size : 12M , sha256 : 8d30329e93f940490d0f880d869292e0c0257b84f49eb7190f63d9d4b095e6c3 , build time : Wed, 15 Feb 2023 03:29:56 UTC
-  
-linux-rt-docs-5.10.165-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 6a7e767b9a68605bcf510b25c6480d2f27206069db78cd8f97d13250d990a78d , build time : Wed, 15 Feb 2023 03:29:56 UTC
   
 linux-secure-5.10.165-2.ph4.x86_64.rpm | size : 26M , sha256 : 586bf3c925ee7b39bf399daa9b253d48f8370ffbccc76f27c8a7b04b9344c5c8 , build time : Wed, 15 Feb 2023 04:58:39 UTC
   
@@ -97,6 +91,12 @@ linux-secure-devel-5.10.165-2.ph4.x86_64.rpm | size : 12M , sha256 : cf9fe67bd37
 linux-secure-docs-5.10.165-2.ph4.x86_64.rpm | size : 7.8M , sha256 : aaa00a22f96eaec20ca1b615b3bbd677913d485921d1ae9e75eae04bd65fdb0c , build time : Wed, 15 Feb 2023 03:29:44 UTC
   
 linux-tools-5.10.165-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 63748d06ec913ebae9c60913a519184bd3e8687d0242bde32143e16648fe64d4 , build time : Wed, 15 Feb 2023 03:29:47 UTC
+  
+linux-rt-5.10.165-2.ph4.x86_64.rpm | size : 30M , sha256 : 7137a81ffef51b8ac3763d2ba70e752c81d66dcecf01513c9c8f6446afab80de , build time : Wed, 15 Feb 2023 04:56:42 UTC
+  
+linux-rt-devel-5.10.165-2.ph4.x86_64.rpm | size : 12M , sha256 : 8d30329e93f940490d0f880d869292e0c0257b84f49eb7190f63d9d4b095e6c3 , build time : Wed, 15 Feb 2023 03:29:56 UTC
+  
+linux-rt-docs-5.10.165-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 6a7e767b9a68605bcf510b25c6480d2f27206069db78cd8f97d13250d990a78d , build time : Wed, 15 Feb 2023 03:29:56 UTC
   
 linux-aws-5.10.165-2.ph4.x86_64.rpm | size : 24M , sha256 : 32e276412bedfc19bc8314b79561e95e4f25d634af1fc7881668d9377212590d , build time : Wed, 15 Feb 2023 03:29:45 UTC
   
