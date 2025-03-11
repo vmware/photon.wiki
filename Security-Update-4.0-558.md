@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux', 'linux-rt', 'linux-secure', 'libtiff'] packages of Photon OS have been released.
+Updates of ['libtiff', 'linux-aws', 'linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
   
 linux-aws - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
@@ -30,8 +32,6 @@ linux - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
 linux-rt - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
 linux-secure - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
-  
-libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
 
 ### Moderate
   
@@ -49,6 +49,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libtiff-4.5.1-3.ph4.x86_64.rpm | size : 380K , sha256 : 4e9ecc82b6d50aa0a57b5463c146f16062566d6f5cc9ff50664c4b4a2285c16d , build time : Wed, 31 Jan 2024 00:18:38 UTC
+  
+libtiff-devel-4.5.1-3.ph4.x86_64.rpm | size : 152K , sha256 : 6fc76f6964302317ae93ccdf90a7790f4c3acb543b0786d12694e82aeb6eb4ef , build time : Wed, 31 Jan 2024 00:18:38 UTC
   
 linux-aws-5.10.206-5.ph4.x86_64.rpm | size : 25M , sha256 : a9502e45795316fdabacc2a61a44c3ec26d19af6747678fb643c7586bc6aac93 , build time : Wed, 31 Jan 2024 00:18:46 UTC
   
@@ -121,7 +125,3 @@ linux-secure-5.10.206-5.ph4.x86_64.rpm | size : 26M , sha256 : 533fc53aaeb4abfc1
 linux-secure-devel-5.10.206-5.ph4.x86_64.rpm | size : 12M , sha256 : 1b32b7900ae40788051fcb2b8f9950dfc0332a54199f6801fc7f003913a78229 , build time : Wed, 31 Jan 2024 00:18:46 UTC
   
 linux-secure-docs-5.10.206-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 33cb8b036df47538d7d8c2fde6a80a7c8671702ca1a3b8cf44dedb6b3ee51476 , build time : Wed, 31 Jan 2024 00:18:46 UTC
-  
-libtiff-4.5.1-3.ph4.x86_64.rpm | size : 380K , sha256 : 4e9ecc82b6d50aa0a57b5463c146f16062566d6f5cc9ff50664c4b4a2285c16d , build time : Wed, 31 Jan 2024 00:18:38 UTC
-  
-libtiff-devel-4.5.1-3.ph4.x86_64.rpm | size : 152K , sha256 : 6fc76f6964302317ae93ccdf90a7790f4c3acb543b0786d12694e82aeb6eb4ef , build time : Wed, 31 Jan 2024 00:18:38 UTC

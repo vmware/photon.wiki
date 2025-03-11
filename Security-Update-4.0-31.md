@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'zookeeper', 'linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'zookeeper', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-aws - ['[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)']
+linux-aws - ['[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)']
+  
+linux - ['[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-3659](https://nvd.nist.gov/vuln/detail/CVE-2021-3659)']
   
 zookeeper - ['[CVE-2021-21409](https://nvd.nist.gov/vuln/detail/CVE-2021-21409)']
   
-linux - ['[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-3659](https://nvd.nist.gov/vuln/detail/CVE-2021-3659)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)']
+linux-rt - ['[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)']
   
-linux-rt - ['[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)']
-  
-linux-secure - ['[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)']
+linux-secure - ['[CVE-2021-28971](https://nvd.nist.gov/vuln/detail/CVE-2021-28971)', '[CVE-2021-28951](https://nvd.nist.gov/vuln/detail/CVE-2021-28951)', '[CVE-2021-29264](https://nvd.nist.gov/vuln/detail/CVE-2021-29264)', '[CVE-2021-29649](https://nvd.nist.gov/vuln/detail/CVE-2021-29649)', '[CVE-2021-28964](https://nvd.nist.gov/vuln/detail/CVE-2021-28964)', '[CVE-2021-29650](https://nvd.nist.gov/vuln/detail/CVE-2021-29650)', '[CVE-2021-29646](https://nvd.nist.gov/vuln/detail/CVE-2021-29646)', '[CVE-2021-28688](https://nvd.nist.gov/vuln/detail/CVE-2021-28688)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-29647](https://nvd.nist.gov/vuln/detail/CVE-2021-29647)']
 
 ## Solution
   
@@ -51,8 +51,6 @@ linux-aws-drivers-gpu-5.10.35-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 7a445e90
 linux-aws-oprofile-5.10.35-1.ph4.x86_64.rpm | size : 40K , sha256 : 490a973b2668e241ea2df3a7716dc220e0262b4ad80b023d41c9422fbbe586bb , build time : Tue, 25 May 2021 02:51:50 UTC
   
 linux-aws-sound-5.10.35-1.ph4.x86_64.rpm | size : 252K , sha256 : 39728be45b482d763a7081d92434bb9485c61ca1d6eeb1d9ec9597c4b1adf64a , build time : Tue, 25 May 2021 02:51:50 UTC
-  
-zookeeper-3.6.3-1.ph4.x86_64.rpm | size : 9.7M , sha256 : 5326bde298d874b12348a52dd3e523eefbc671d1ceacee887bec546cff46704a , build time : Tue, 25 May 2021 02:51:28 UTC
   
 linux-5.10.35-1.ph4.x86_64.rpm | size : 29M , sha256 : b12f3b0822f07f4406d9794cfb012e29d80736cd480d9f34f78e86bab4c70eaf , build time : Tue, 25 May 2021 04:31:04 UTC
   
@@ -101,6 +99,8 @@ linux-secure-devel-5.10.35-1.ph4.x86_64.rpm | size : 12M , sha256 : f70f83e60174
 linux-secure-docs-5.10.35-1.ph4.x86_64.rpm | size : 7.8M , sha256 : bc1d9eff4b21e2eee16ada827e4b45297e3275edec193248abda10850173b172 , build time : Tue, 25 May 2021 02:51:44 UTC
   
 linux-tools-5.10.35-1.ph4.x86_64.rpm | size : 1.7M , sha256 : a7b851770f8d84919d3dbe4bfae520d5f26b8d82679d9a7f22572098affed78d , build time : Tue, 25 May 2021 02:51:50 UTC
+  
+zookeeper-3.6.3-1.ph4.x86_64.rpm | size : 9.7M , sha256 : 5326bde298d874b12348a52dd3e523eefbc671d1ceacee887bec546cff46704a , build time : Tue, 25 May 2021 02:51:28 UTC
   
 linux-rt-5.10.35-1.ph4.x86_64.rpm | size : 28M , sha256 : 521d6642f431e47ebff93b0d533805cf624ff10ae5837f694c90cb864f67bf86 , build time : Tue, 25 May 2021 04:32:47 UTC
   
