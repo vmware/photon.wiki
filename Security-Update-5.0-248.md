@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0248
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2024-04-17
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 linux-secure - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
   
