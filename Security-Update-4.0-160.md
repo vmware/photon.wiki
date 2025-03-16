@@ -18,65 +18,45 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['vim', 'linux-aws', 'tcpdump', 'expat', 'linux-esx', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-esx', 'linux-rt', 'tcpdump', 'vim', 'expat', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-vim - ['[CVE-2022-0685](https://nvd.nist.gov/vuln/detail/CVE-2022-0685)', '[CVE-2022-0629](https://nvd.nist.gov/vuln/detail/CVE-2022-0629)']
-  
-linux-aws - ['[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)']
-  
-tcpdump - ['[CVE-2018-16301](https://nvd.nist.gov/vuln/detail/CVE-2018-16301)']
+linux-secure - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
   
 linux-esx - ['[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
   
-linux-rt - ['[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)']
+linux-rt - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
   
-linux-secure - ['[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)', '[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)']
+tcpdump - ['[CVE-2018-16301](https://nvd.nist.gov/vuln/detail/CVE-2018-16301)']
+  
+vim - ['[CVE-2022-0685](https://nvd.nist.gov/vuln/detail/CVE-2022-0685)', '[CVE-2022-0629](https://nvd.nist.gov/vuln/detail/CVE-2022-0629)']
+  
+linux-aws - ['[CVE-2022-1055](https://nvd.nist.gov/vuln/detail/CVE-2022-1055)', '[CVE-2022-1998](https://nvd.nist.gov/vuln/detail/CVE-2022-1998)', '[CVE-2022-0847](https://nvd.nist.gov/vuln/detail/CVE-2022-0847)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
+linux-secure - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
+  
+linux-rt - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
   
 expat - ['[CVE-2022-25313](https://nvd.nist.gov/vuln/detail/CVE-2022-25313)']
   
-linux-rt - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
-  
-linux-secure - ['[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
+linux-aws - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-vim-8.2.3428-11.ph4.x86_64.rpm | size : 1.5M , sha256 : 0bae6022e6f83bb92b6cf35f963c679acdd6619a9fbece5847d0d82e08066421 , build time : Thu, 10 Mar 2022 05:05:25 UTC
+linux-secure-5.10.103-1.ph4.x86_64.rpm | size : 26M , sha256 : f79d8a5a9582489a208ba63eaf39736ba08c37fc7824743e0ba43a0c0bc78f92 , build time : Thu, 10 Mar 2022 06:36:21 UTC
   
-vim-extra-8.2.3428-11.ph4.x86_64.rpm | size : 6.9M , sha256 : 3dbfc885c715ed6fa89bac6f12e444479c82432e2e0ca1ee5bfab68b5a2a6195 , build time : Thu, 10 Mar 2022 05:05:25 UTC
+linux-secure-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : 52161c231e7673fdfa8df4973a0890283e8f628c45a82793c25dcfde223760f6 , build time : Thu, 10 Mar 2022 05:05:35 UTC
   
-linux-aws-5.10.103-1.ph4.x86_64.rpm | size : 23M , sha256 : cb4d8d6c5a7140267294c6ad84b9c5a49edd89e0c6a017b73ee4389b7985d592 , build time : Thu, 10 Mar 2022 05:06:07 UTC
-  
-linux-aws-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : 7ac927994b2694c52091047a60c6c3668b80c122fb961cff9440cfe93a6294bd , build time : Thu, 10 Mar 2022 05:06:07 UTC
-  
-linux-aws-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 78eb34e6570d2a3be95e359f81cc7396d4d35c691d3fc20963c8ce65a83dc6e5 , build time : Thu, 10 Mar 2022 05:06:07 UTC
-  
-linux-aws-drivers-gpu-5.10.103-1.ph4.x86_64.rpm | size : 2.2M , sha256 : ba6f03b21688bd76c9a9648aa1335412df0245442aaca6ea420e8b9c2df27c93 , build time : Thu, 10 Mar 2022 05:06:07 UTC
-  
-linux-aws-oprofile-5.10.103-1.ph4.x86_64.rpm | size : 40K , sha256 : 91835aec21aa5af3a9f79d6817123640fb7ea907bd904093c053c1866ec06793 , build time : Thu, 10 Mar 2022 05:06:07 UTC
-  
-linux-aws-sound-5.10.103-1.ph4.x86_64.rpm | size : 256K , sha256 : 9f302248450a1b3bf3b35b3fb38a91e576fe651691e162315873408756e45ac2 , build time : Thu, 10 Mar 2022 05:06:07 UTC
-  
-tcpdump-4.9.3-5.ph4.x86_64.rpm | size : 396K , sha256 : 3820d30c3fd14763c7b85890d8212fb99ef7e0fd83948d8684c46f1a85e07ff7 , build time : Thu, 10 Mar 2022 05:09:05 UTC
-  
-expat-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : 6aff2a9e5f08675b915d6e10ecdb9aa7bb38a421436dd0f1ba0599f1f876d2b7 , build time : Thu, 10 Mar 2022 05:04:35 UTC
-  
-expat-devel-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : 9f4c4490590f21dc67b30448fbd6a009c2e4ea3d674d707124db5f4a5b7b7f9e , build time : Thu, 10 Mar 2022 05:04:35 UTC
-  
-expat-docs-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : f1fe0790b36c15d78b9e308b1bf49b3d69189f619f95a4d181906abcbab01004 , build time : Thu, 10 Mar 2022 05:04:35 UTC
-  
-expat-libs-2.2.9-9.ph4.x86_64.rpm | size : 76K , sha256 : d4b8e5842f3501260b8ac621d038f39b807b9935df2f039de1ff06ddb50a4de1 , build time : Thu, 10 Mar 2022 05:04:35 UTC
+linux-secure-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1c3645cda113bd54c982d339db582364b3b9951b5020b02d6e2cbbcab6e659db , build time : Thu, 10 Mar 2022 05:05:35 UTC
   
 linux-esx-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : a61e14fdd831a32300d8ff9f4c25e26a004372593b46d8a2599b7c8a9bc3bcaf , build time : Thu, 10 Mar 2022 06:37:28 UTC
   
@@ -90,8 +70,28 @@ linux-rt-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : a35b68793d68d45
   
 linux-rt-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 74c08931239ac87bcb772e3498f91a2f148131c96b6bac82d663ae2bb9e73041 , build time : Thu, 10 Mar 2022 05:06:19 UTC
   
-linux-secure-5.10.103-1.ph4.x86_64.rpm | size : 26M , sha256 : f79d8a5a9582489a208ba63eaf39736ba08c37fc7824743e0ba43a0c0bc78f92 , build time : Thu, 10 Mar 2022 06:36:21 UTC
+tcpdump-4.9.3-5.ph4.x86_64.rpm | size : 396K , sha256 : 3820d30c3fd14763c7b85890d8212fb99ef7e0fd83948d8684c46f1a85e07ff7 , build time : Thu, 10 Mar 2022 05:09:05 UTC
   
-linux-secure-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : 52161c231e7673fdfa8df4973a0890283e8f628c45a82793c25dcfde223760f6 , build time : Thu, 10 Mar 2022 05:05:35 UTC
+vim-8.2.3428-11.ph4.x86_64.rpm | size : 1.5M , sha256 : 0bae6022e6f83bb92b6cf35f963c679acdd6619a9fbece5847d0d82e08066421 , build time : Thu, 10 Mar 2022 05:05:25 UTC
   
-linux-secure-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1c3645cda113bd54c982d339db582364b3b9951b5020b02d6e2cbbcab6e659db , build time : Thu, 10 Mar 2022 05:05:35 UTC
+vim-extra-8.2.3428-11.ph4.x86_64.rpm | size : 6.9M , sha256 : 3dbfc885c715ed6fa89bac6f12e444479c82432e2e0ca1ee5bfab68b5a2a6195 , build time : Thu, 10 Mar 2022 05:05:25 UTC
+  
+expat-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : 6aff2a9e5f08675b915d6e10ecdb9aa7bb38a421436dd0f1ba0599f1f876d2b7 , build time : Thu, 10 Mar 2022 05:04:35 UTC
+  
+expat-devel-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : 9f4c4490590f21dc67b30448fbd6a009c2e4ea3d674d707124db5f4a5b7b7f9e , build time : Thu, 10 Mar 2022 05:04:35 UTC
+  
+expat-docs-2.2.9-9.ph4.x86_64.rpm | size : 24K , sha256 : f1fe0790b36c15d78b9e308b1bf49b3d69189f619f95a4d181906abcbab01004 , build time : Thu, 10 Mar 2022 05:04:35 UTC
+  
+expat-libs-2.2.9-9.ph4.x86_64.rpm | size : 76K , sha256 : d4b8e5842f3501260b8ac621d038f39b807b9935df2f039de1ff06ddb50a4de1 , build time : Thu, 10 Mar 2022 05:04:35 UTC
+  
+linux-aws-5.10.103-1.ph4.x86_64.rpm | size : 23M , sha256 : cb4d8d6c5a7140267294c6ad84b9c5a49edd89e0c6a017b73ee4389b7985d592 , build time : Thu, 10 Mar 2022 05:06:07 UTC
+  
+linux-aws-devel-5.10.103-1.ph4.x86_64.rpm | size : 12M , sha256 : 7ac927994b2694c52091047a60c6c3668b80c122fb961cff9440cfe93a6294bd , build time : Thu, 10 Mar 2022 05:06:07 UTC
+  
+linux-aws-docs-5.10.103-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 78eb34e6570d2a3be95e359f81cc7396d4d35c691d3fc20963c8ce65a83dc6e5 , build time : Thu, 10 Mar 2022 05:06:07 UTC
+  
+linux-aws-drivers-gpu-5.10.103-1.ph4.x86_64.rpm | size : 2.2M , sha256 : ba6f03b21688bd76c9a9648aa1335412df0245442aaca6ea420e8b9c2df27c93 , build time : Thu, 10 Mar 2022 05:06:07 UTC
+  
+linux-aws-oprofile-5.10.103-1.ph4.x86_64.rpm | size : 40K , sha256 : 91835aec21aa5af3a9f79d6817123640fb7ea907bd904093c053c1866ec06793 , build time : Thu, 10 Mar 2022 05:06:07 UTC
+  
+linux-aws-sound-5.10.103-1.ph4.x86_64.rpm | size : 256K , sha256 : 9f302248450a1b3bf3b35b3fb38a91e576fe651691e162315873408756e45ac2 , build time : Thu, 10 Mar 2022 05:06:07 UTC
