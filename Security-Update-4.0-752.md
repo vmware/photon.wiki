@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0752
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-02-10
   
@@ -23,7 +23,11 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2024-26828](https://nvd.nist.gov/vuln/detail/CVE-2024-26828)', '[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)']
+linux - ['[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2024-26828](https://nvd.nist.gov/vuln/detail/CVE-2024-26828)']
+
+### Moderate
+  
+linux - ['[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)']
 
 ## Solution
   

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['gnutls', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'gnutls'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,10 +35,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-gnutls-3.7.10-4.ph4.x86_64.rpm | size : 1.5M , sha256 : 97e3bfc3dc0bf04f4963bb16347379e0aaa33722114d151dcdaf60425f84f868 , build time : Mon, 24 Feb 2025 09:52:57 UTC
-  
-gnutls-devel-3.7.10-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 53f84d8a9d8998a690d187aaa64a02fa897d876e61a39de11cf4222d7e910d32 , build time : Mon, 24 Feb 2025 09:52:57 UTC
   
 linux-5.10.234-5.ph4.x86_64.rpm | size : 32M , sha256 : 540a3760fc4b317da9bf46850cb8d223de532a88fb627ff6855713f65f36b7ae , build time : Mon, 24 Feb 2025 13:09:54 UTC
   
@@ -81,3 +77,7 @@ linux-secure-devel-5.10.234-5.ph4.x86_64.rpm | size : 12M , sha256 : 042e523f63e
 linux-secure-docs-5.10.234-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 07f4f0eaccf9f10d371f79b2b8cc52fce0e87839d63145387a2ed93128d8ef05 , build time : Mon, 24 Feb 2025 09:53:11 UTC
   
 linux-tools-5.10.234-5.ph4.x86_64.rpm | size : 1.7M , sha256 : 97c77666ad6cb8f4451d3b1dfc6c298911bd0e04b9db050ef67843ee4e111c81 , build time : Mon, 24 Feb 2025 10:02:20 UTC
+  
+gnutls-3.7.10-4.ph4.x86_64.rpm | size : 1.5M , sha256 : 97e3bfc3dc0bf04f4963bb16347379e0aaa33722114d151dcdaf60425f84f868 , build time : Mon, 24 Feb 2025 09:52:57 UTC
+  
+gnutls-devel-3.7.10-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 53f84d8a9d8998a690d187aaa64a02fa897d876e61a39de11cf4222d7e910d32 , build time : Mon, 24 Feb 2025 09:52:57 UTC
