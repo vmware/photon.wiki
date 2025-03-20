@@ -23,7 +23,7 @@ Updates of ['libsolv'] packages of Photon OS have been released.
 
 ### Moderate
   
-libsolv - ['[CVE-2021-44571](https://nvd.nist.gov/vuln/detail/CVE-2021-44571)', '[CVE-2021-44577](https://nvd.nist.gov/vuln/detail/CVE-2021-44577)', '[CVE-2021-44568](https://nvd.nist.gov/vuln/detail/CVE-2021-44568)']
+libsolv - ['[CVE-2021-44568](https://nvd.nist.gov/vuln/detail/CVE-2021-44568)', '[CVE-2021-44571](https://nvd.nist.gov/vuln/detail/CVE-2021-44571)', '[CVE-2021-44577](https://nvd.nist.gov/vuln/detail/CVE-2021-44577)']
 
 ### Low
   
