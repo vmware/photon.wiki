@@ -33,7 +33,7 @@ fribidi - ['[CVE-2022-25308](https://nvd.nist.gov/vuln/detail/CVE-2022-25308)']
 
 ### Moderate
   
-fribidi - ['[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)', '[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)']
+fribidi - ['[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)', '[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)']
 
 ## Solution
   
