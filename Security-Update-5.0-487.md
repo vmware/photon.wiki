@@ -12,7 +12,7 @@ Type            : Security
   
 Severity        : ['Important']
   
-Issue date      : 2025-03-20
+Issue date      : 2025-03-24
   
 Affected Release: 5.0
 
@@ -25,7 +25,7 @@ Updates of ['kubernetes', 'libarchive'] packages of Photon OS have been released
   
 kubernetes - ['[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)', '[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)']
   
-libarchive - ['[CVE-2025-1632](https://nvd.nist.gov/vuln/detail/CVE-2025-1632)', '[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)']
+libarchive - ['[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)', '[CVE-2025-1632](https://nvd.nist.gov/vuln/detail/CVE-2025-1632)']
 
 ## Solution
   

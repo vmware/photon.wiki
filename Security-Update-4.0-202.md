@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openssl', 'httpd', 'libtiff'] packages of Photon OS have been released.
+Updates of ['openssl', 'libtiff', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,13 +29,13 @@ httpd - ['[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)', '[
 
 ### Important
   
-httpd - ['[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)', '[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)']
+httpd - ['[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)', '[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)']
 
 ### Moderate
   
-httpd - ['[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)', '[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)']
-  
 libtiff - ['[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)', '[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)']
+  
+httpd - ['[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)', '[CVE-2022-28614](https://nvd.nist.gov/vuln/detail/CVE-2022-28614)']
 
 ## Solution
   
@@ -55,6 +55,10 @@ openssl-fips-provider-3.0.3-2.ph4.x86_64.rpm | size : 700K , sha256 : f1607d116f
   
 openssl-perl-3.0.3-2.ph4.x86_64.rpm | size : 20K , sha256 : 68ed93bfc8b2a728102fee42660f4a4e094e8e5aa777bf97c7939c2f3ef446a3 , build time : Wed, 22 Jun 2022 03:17:54 UTC
   
+libtiff-4.4.0-1.ph4.x86_64.rpm | size : 420K , sha256 : 53bcd31ca7bd7000922d37ff97ee58c8854b2c19ccaa7a88b6dff1ed42ca714b , build time : Wed, 22 Jun 2022 03:22:05 UTC
+  
+libtiff-devel-4.4.0-1.ph4.x86_64.rpm | size : 516K , sha256 : 1443684b6d5044a0da37921bfa1d84992bb522c0f5f51a27345596bff3a78c9b , build time : Wed, 22 Jun 2022 03:22:05 UTC
+  
 httpd-2.4.54-1.ph4.x86_64.rpm | size : 1.7M , sha256 : ce029550246bcbfcd53852635dec4b9660343c1c8961f3f93233736988b1dd06 , build time : Wed, 22 Jun 2022 03:22:08 UTC
   
 httpd-devel-2.4.54-1.ph4.x86_64.rpm | size : 172K , sha256 : 6f4aa3722f9c2ad1e4f7578b7b09822491c0e93abaa22e1bb5f19543316d8eaa , build time : Wed, 22 Jun 2022 03:22:08 UTC
@@ -64,7 +68,3 @@ httpd-docs-2.4.54-1.ph4.x86_64.rpm | size : 3.8M , sha256 : d29c8e2d7c8bd60d529e
 httpd-mod_jk-1.2.48-5.ph4.x86_64.rpm | size : 184K , sha256 : 963c23a9dafe4173673d8bef367780b7367f044e0534b6f49b965407ddfcbc74 , build time : Wed, 22 Jun 2022 03:24:52 UTC
   
 httpd-tools-2.4.54-1.ph4.x86_64.rpm | size : 20K , sha256 : 865e1f1fd3dc8898437dbe79145634579212ab83291bf198e8e22daf31847359 , build time : Wed, 22 Jun 2022 03:22:08 UTC
-  
-libtiff-4.4.0-1.ph4.x86_64.rpm | size : 420K , sha256 : 53bcd31ca7bd7000922d37ff97ee58c8854b2c19ccaa7a88b6dff1ed42ca714b , build time : Wed, 22 Jun 2022 03:22:05 UTC
-  
-libtiff-devel-4.4.0-1.ph4.x86_64.rpm | size : 516K , sha256 : 1443684b6d5044a0da37921bfa1d84992bb522c0f5f51a27345596bff3a78c9b , build time : Wed, 22 Jun 2022 03:22:05 UTC
