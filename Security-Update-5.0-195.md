@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux', 'gnutls', 'linux-rt', 'ntpsec', 'powershell'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux', 'powershell', 'gnutls', 'linux-rt', 'ntpsec'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -116,6 +116,8 @@ linux-secure-docs-6.1.70-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 65cfe38ff6295
   
 linux-tools-6.1.70-2.ph5.x86_64.rpm | size : 2.2M , sha256 : a299b8b35faa866cd767493d716ff49bc64daf9e0a59cc28f67ed4529085bd3b , build time : Thu, 25 Jan 2024 02:51:46 UTC
   
+powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
+  
 gnutls-3.7.10-2.ph5.x86_64.rpm | size : 1.5M , sha256 : 9cf44e2c273f590ff96bb7a0a42c3d58bebdb074606013357fbdd7851469ef95 , build time : Thu, 25 Jan 2024 02:42:43 UTC
   
 gnutls-devel-3.7.10-2.ph5.x86_64.rpm | size : 1.2M , sha256 : c65c996191320492a8903008b90b562ccd8f579af5de1e7f6efadd85f895d6a7 , build time : Thu, 25 Jan 2024 02:42:43 UTC
@@ -159,5 +161,3 @@ linux-rt-drivers-intel-ice-docs-1.12.7-1.0601070003.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601070003.ph5.x86_64.rpm | size : 12K , sha256 : d417e4571cf91f01922d8d3985ae0eede0ad5770a3a894b5661309193da043f5 , build time : Thu, 25 Jan 2024 04:03:21 UTC
   
 ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
-  
-powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC

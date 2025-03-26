@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0487
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-03-24
   
@@ -23,9 +23,13 @@ Updates of ['kubernetes', 'libarchive'] packages of Photon OS have been released
 
 ### Important
   
-kubernetes - ['[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)', '[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)']
+kubernetes - ['[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)', '[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)']
   
-libarchive - ['[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)', '[CVE-2025-1632](https://nvd.nist.gov/vuln/detail/CVE-2025-1632)']
+libarchive - ['[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)']
+
+### Moderate
+  
+libarchive - ['[CVE-2025-1632](https://nvd.nist.gov/vuln/detail/CVE-2025-1632)']
 
 ## Solution
   
