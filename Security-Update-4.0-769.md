@@ -23,13 +23,13 @@ Updates of ['kubernetes', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-kubernetes - ['[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)', '[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)']
+kubernetes - ['[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)', '[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)']
   
 linux - ['[CVE-2024-26669](https://nvd.nist.gov/vuln/detail/CVE-2024-26669)']
 
 ### Moderate
   
-linux - ['[CVE-2024-26668](https://nvd.nist.gov/vuln/detail/CVE-2024-26668)', '[CVE-2024-26718](https://nvd.nist.gov/vuln/detail/CVE-2024-26718)']
+linux - ['[CVE-2024-26718](https://nvd.nist.gov/vuln/detail/CVE-2024-26718)', '[CVE-2024-26668](https://nvd.nist.gov/vuln/detail/CVE-2024-26668)']
 
 ## Solution
   
