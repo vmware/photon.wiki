@@ -39,7 +39,7 @@ grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
   
 linux-rt - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
   
-wireshark - ['[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
+wireshark - ['[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)', '[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)']
   
 linux-aws - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
   
