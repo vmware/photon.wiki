@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['grub2', 'redis', 'cloud-init', 'libxml2'] packages of Photon OS have been released.
+Updates of ['redis', 'cloud-init', 'grub2', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
