@@ -25,7 +25,7 @@ Updates of ['squid', 'dbus'] packages of Photon OS have been released.
   
 squid - ['[CVE-2024-23638](https://nvd.nist.gov/vuln/detail/CVE-2024-23638)']
   
-dbus - ['[CVE-2020-12049](https://nvd.nist.gov/vuln/detail/CVE-2020-12049)', '[CVE-2023-34969](https://nvd.nist.gov/vuln/detail/CVE-2023-34969)']
+dbus - ['[CVE-2023-34969](https://nvd.nist.gov/vuln/detail/CVE-2023-34969)', '[CVE-2020-12049](https://nvd.nist.gov/vuln/detail/CVE-2020-12049)']
 
 ## Solution
   

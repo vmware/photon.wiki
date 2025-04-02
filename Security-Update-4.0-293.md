@@ -18,10 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'linux-rt', 'linux', 'linux-aws', 'linux-secure', 'emacs'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'emacs', 'libxml2', 'linux-rt', 'linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-secure - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
+  
+emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)']
   
 libxml2 - ['[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)', '[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)']
   
@@ -30,17 +34,21 @@ linux-rt - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
 linux - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
   
 linux-aws - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
-  
-linux-secure - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
-  
-emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-5.10.152-8.ph4.x86_64.rpm | size : 26M , sha256 : 25f676b7fb8b1a6dde0fb6a7a9d4dc3b856de981d88eb219a7f30af6c75a69f8 , build time : Mon, 05 Dec 2022 19:15:13 UTC
+  
+linux-secure-devel-5.10.152-8.ph4.x86_64.rpm | size : 12M , sha256 : cdaae10703cdd95261636255f3c9fcdbec2ca69b4eb65279ce1519ddabf84611 , build time : Mon, 05 Dec 2022 17:21:53 UTC
+  
+linux-secure-docs-5.10.152-8.ph4.x86_64.rpm | size : 7.8M , sha256 : 4144cf399532f5d803d723de61704d352b055403320e3a17e02d6a6e906bd2f2 , build time : Mon, 05 Dec 2022 17:21:53 UTC
+  
+emacs-27.1-3.ph4.x86_64.rpm | size : 34M , sha256 : c0bcb37fafb2d0ebc4f2c235859a8af0de42eb3cd441da1d867d940df26cb225 , build time : Mon, 05 Dec 2022 17:21:49 UTC
   
 libxml2-2.9.12-7.ph4.x86_64.rpm | size : 640K , sha256 : 7e12a18382e6fa6e968d462c59a61f41d971b1d1f3986039d7eea1e2838fca30 , build time : Mon, 05 Dec 2022 17:21:30 UTC
   
@@ -111,11 +119,3 @@ linux-aws-drivers-gpu-5.10.152-7.ph4.x86_64.rpm | size : 2.3M , sha256 : 2dde9ab
 linux-aws-oprofile-5.10.152-7.ph4.x86_64.rpm | size : 44K , sha256 : 3087a08bf52aecb6d5841e0ce14145463430d744a56aa4d441dc344db624be40 , build time : Mon, 05 Dec 2022 17:21:57 UTC
   
 linux-aws-sound-5.10.152-7.ph4.x86_64.rpm | size : 268K , sha256 : 8eb900ada13dd7d71f2255c6856908c02a4875b810a80edc93f8cf525fa8cc26 , build time : Mon, 05 Dec 2022 17:21:57 UTC
-  
-linux-secure-5.10.152-8.ph4.x86_64.rpm | size : 26M , sha256 : 25f676b7fb8b1a6dde0fb6a7a9d4dc3b856de981d88eb219a7f30af6c75a69f8 , build time : Mon, 05 Dec 2022 19:15:13 UTC
-  
-linux-secure-devel-5.10.152-8.ph4.x86_64.rpm | size : 12M , sha256 : cdaae10703cdd95261636255f3c9fcdbec2ca69b4eb65279ce1519ddabf84611 , build time : Mon, 05 Dec 2022 17:21:53 UTC
-  
-linux-secure-docs-5.10.152-8.ph4.x86_64.rpm | size : 7.8M , sha256 : 4144cf399532f5d803d723de61704d352b055403320e3a17e02d6a6e906bd2f2 , build time : Mon, 05 Dec 2022 17:21:53 UTC
-  
-emacs-27.1-3.ph4.x86_64.rpm | size : 34M , sha256 : c0bcb37fafb2d0ebc4f2c235859a8af0de42eb3cd441da1d867d940df26cb225 , build time : Mon, 05 Dec 2022 17:21:49 UTC
