@@ -23,7 +23,7 @@ Updates of ['vim'] packages of Photon OS have been released.
 
 ### Important
   
-vim - ['[CVE-2022-1851](https://nvd.nist.gov/vuln/detail/CVE-2022-1851)', '[CVE-2022-1769](https://nvd.nist.gov/vuln/detail/CVE-2022-1769)', '[CVE-2022-1735](https://nvd.nist.gov/vuln/detail/CVE-2022-1735)', '[CVE-2022-1733](https://nvd.nist.gov/vuln/detail/CVE-2022-1733)', '[CVE-2022-1898](https://nvd.nist.gov/vuln/detail/CVE-2022-1898)', '[CVE-2022-1796](https://nvd.nist.gov/vuln/detail/CVE-2022-1796)', '[CVE-2022-1886](https://nvd.nist.gov/vuln/detail/CVE-2022-1886)', '[CVE-2022-1785](https://nvd.nist.gov/vuln/detail/CVE-2022-1785)']
+vim - ['[CVE-2022-1769](https://nvd.nist.gov/vuln/detail/CVE-2022-1769)', '[CVE-2022-1733](https://nvd.nist.gov/vuln/detail/CVE-2022-1733)', '[CVE-2022-1735](https://nvd.nist.gov/vuln/detail/CVE-2022-1735)', '[CVE-2022-1785](https://nvd.nist.gov/vuln/detail/CVE-2022-1785)', '[CVE-2022-1898](https://nvd.nist.gov/vuln/detail/CVE-2022-1898)', '[CVE-2022-1851](https://nvd.nist.gov/vuln/detail/CVE-2022-1851)', '[CVE-2022-1796](https://nvd.nist.gov/vuln/detail/CVE-2022-1796)', '[CVE-2022-1886](https://nvd.nist.gov/vuln/detail/CVE-2022-1886)']
 
 ### Moderate
   
