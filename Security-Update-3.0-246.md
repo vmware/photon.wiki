@@ -25,7 +25,7 @@ Updates of ['python-urllib3', 'libxml2'] packages of Photon OS have been release
   
 python-urllib3 - ['[CVE-2019-11324](https://nvd.nist.gov/vuln/detail/CVE-2019-11324)']
   
-libxml2 - ['[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)', '[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)']
+libxml2 - ['[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)', '[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)']
 
 ### Moderate
   
