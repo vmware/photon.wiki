@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-rt - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
+  
 linux-secure - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
 linux-aws - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
-  
-linux-rt - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
 linux-esx - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
   
@@ -35,22 +35,28 @@ linux - ['[CVE-2019-19816](https://nvd.nist.gov/vuln/detail/CVE-2019-19816)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
-  
-linux-aws - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
-  
 linux-rt - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+  
+linux-secure - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
+  
+linux-aws - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
   
 linux-esx - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
   
-linux - ['[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)', '[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)']
+linux - ['[CVE-2020-14390](https://nvd.nist.gov/vuln/detail/CVE-2020-14390)', '[CVE-2019-19813](https://nvd.nist.gov/vuln/detail/CVE-2019-19813)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-4.19.145-4.ph3.x86_64.rpm | size : 21M , sha256 : 2c230a404f3c68f2b977d114c07f90f289bfab2d8d9e5925112f53eb1063351e , build time : Sat, 26 Sep 2020 03:42:05 UTC
+  
+linux-rt-devel-4.19.145-4.ph3.x86_64.rpm | size : 13M , sha256 : b275194a34fb50968a46543a192831c5889058041fd3bd25512c62bba3262ffc , build time : Sat, 26 Sep 2020 02:55:03 UTC
+  
+linux-rt-docs-4.19.145-4.ph3.x86_64.rpm | size : 8.2M , sha256 : b9f8df0a674c5521431bdc6aca34775f5a27c245530601db7f3347baed513b36 , build time : Sat, 26 Sep 2020 02:55:03 UTC
   
 linux-secure-4.19.145-4.ph3.x86_64.rpm | size : 23M , sha256 : 9d5fd5407a1ab07ae2279e255280f8f33d9288b0ad66d26d6469dff978cbb9fb , build time : Sat, 26 Sep 2020 03:42:06 UTC
   
@@ -75,12 +81,6 @@ linux-aws-hmacgen-4.19.145-4.ph3.x86_64.rpm | size : 20K , sha256 : a435c0454d5e
 linux-aws-oprofile-4.19.145-4.ph3.x86_64.rpm | size : 36K , sha256 : d0961770d08f87b55c29f75f6a3663fcec87d1389c7bb5716953a4d88f3262bc , build time : Sat, 26 Sep 2020 02:55:51 UTC
   
 linux-aws-sound-4.19.145-4.ph3.x86_64.rpm | size : 244K , sha256 : 7f494fc2a6e0b0c1c74a5fa162c62371f044afb2557a8222106e3431e23b64a1 , build time : Sat, 26 Sep 2020 02:55:51 UTC
-  
-linux-rt-4.19.145-4.ph3.x86_64.rpm | size : 21M , sha256 : 2c230a404f3c68f2b977d114c07f90f289bfab2d8d9e5925112f53eb1063351e , build time : Sat, 26 Sep 2020 03:42:05 UTC
-  
-linux-rt-devel-4.19.145-4.ph3.x86_64.rpm | size : 13M , sha256 : b275194a34fb50968a46543a192831c5889058041fd3bd25512c62bba3262ffc , build time : Sat, 26 Sep 2020 02:55:03 UTC
-  
-linux-rt-docs-4.19.145-4.ph3.x86_64.rpm | size : 8.2M , sha256 : b9f8df0a674c5521431bdc6aca34775f5a27c245530601db7f3347baed513b36 , build time : Sat, 26 Sep 2020 02:55:03 UTC
   
 linux-esx-4.19.145-5.ph3.x86_64.rpm | size : 11M , sha256 : 6030dd3be78135435bbd318a5e5739f631f25538bcaf70b60495a93acd2c3f98 , build time : Sat, 26 Sep 2020 03:42:00 UTC
   

@@ -18,27 +18,33 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-rt - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux-aws - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-secure - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux-rt - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-aws - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux-esx - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-esx - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-4.19.256-3.ph3.x86_64.rpm | size : 22M , sha256 : f13afe172e2c58b3d1766747cdf5b6168d986264969a397070ada4c8a951d87d , build time : Mon, 26 Sep 2022 17:47:49 UTC
+  
+linux-rt-devel-4.19.256-3.ph3.x86_64.rpm | size : 13M , sha256 : 68952d63f81fcc2357f83e6a6b2697c5c8cfb68f72cbabc213785c3df92f9a4c , build time : Mon, 26 Sep 2022 17:01:18 UTC
+  
+linux-rt-docs-4.19.256-3.ph3.x86_64.rpm | size : 8.2M , sha256 : a319dc372c576e8b1dc5b69890476cead3850aca112549fed944515f1346ac66 , build time : Mon, 26 Sep 2022 17:01:18 UTC
   
 linux-secure-4.19.256-2.ph3.x86_64.rpm | size : 24M , sha256 : c137ea18f95709972c239ebab7dc37eee75680139443534d4f7f11957808ca3d , build time : Mon, 26 Sep 2022 17:50:01 UTC
   
@@ -63,12 +69,6 @@ linux-aws-hmacgen-4.19.256-2.ph3.x86_64.rpm | size : 28K , sha256 : 4cf10f5b0573
 linux-aws-oprofile-4.19.256-2.ph3.x86_64.rpm | size : 44K , sha256 : 71e8bbbf6b39b589f78bf0ba90f1fe179207e8b9a41753a9a001779e093e54b0 , build time : Mon, 26 Sep 2022 17:01:55 UTC
   
 linux-aws-sound-4.19.256-2.ph3.x86_64.rpm | size : 256K , sha256 : 102624e8920f66767c24fd983a8f51e9b88bccd902666150cd7beadd230a6fa9 , build time : Mon, 26 Sep 2022 17:01:55 UTC
-  
-linux-rt-4.19.256-3.ph3.x86_64.rpm | size : 22M , sha256 : f13afe172e2c58b3d1766747cdf5b6168d986264969a397070ada4c8a951d87d , build time : Mon, 26 Sep 2022 17:47:49 UTC
-  
-linux-rt-devel-4.19.256-3.ph3.x86_64.rpm | size : 13M , sha256 : 68952d63f81fcc2357f83e6a6b2697c5c8cfb68f72cbabc213785c3df92f9a4c , build time : Mon, 26 Sep 2022 17:01:18 UTC
-  
-linux-rt-docs-4.19.256-3.ph3.x86_64.rpm | size : 8.2M , sha256 : a319dc372c576e8b1dc5b69890476cead3850aca112549fed944515f1346ac66 , build time : Mon, 26 Sep 2022 17:01:18 UTC
   
 linux-esx-4.19.256-2.ph3.x86_64.rpm | size : 11M , sha256 : 81b1e421d3edd9e1ff26228edb6959a57684136fea5687a535da879e319dff10 , build time : Mon, 26 Sep 2022 17:48:08 UTC
   
