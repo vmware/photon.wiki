@@ -29,7 +29,7 @@ httpd - ['[CVE-2021-40438](https://nvd.nist.gov/vuln/detail/CVE-2021-40438)']
   
 vim - ['[CVE-2021-3778](https://nvd.nist.gov/vuln/detail/CVE-2021-3778)']
   
-httpd - ['[CVE-2021-34798](https://nvd.nist.gov/vuln/detail/CVE-2021-34798)', '[CVE-2021-36160](https://nvd.nist.gov/vuln/detail/CVE-2021-36160)']
+httpd - ['[CVE-2021-36160](https://nvd.nist.gov/vuln/detail/CVE-2021-36160)', '[CVE-2021-34798](https://nvd.nist.gov/vuln/detail/CVE-2021-34798)']
 
 ## Solution
   
