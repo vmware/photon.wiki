@@ -18,41 +18,27 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'redis', 'linux', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-aws', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
-  
-redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
   
 linux - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-secure - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
+  
+linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
+  
+redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-5.10.118-10.ph4.x86_64.rpm | size : 23M , sha256 : dc0b1f6c7c7fbc707fae19e10c06bda04e9b6fd655f9514ab17240102716625b , build time : Tue, 16 Aug 2022 17:00:01 UTC
-  
-linux-aws-devel-5.10.118-10.ph4.x86_64.rpm | size : 12M , sha256 : 66df327edbd0a79368fbce6ed0261d1a34ed308eb68d58156430ed3d90f95cf3 , build time : Tue, 16 Aug 2022 17:00:01 UTC
-  
-linux-aws-docs-5.10.118-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a366cab4969a15bdfae4df207569818f6de4709d69cfa1e7fb9928972a1108c , build time : Tue, 16 Aug 2022 17:00:01 UTC
-  
-linux-aws-drivers-gpu-5.10.118-10.ph4.x86_64.rpm | size : 2.2M , sha256 : af86912f2fb0ba2f57d1ef432e17c7af811b6b5955a0685086b6c1ad5f13cd0b , build time : Tue, 16 Aug 2022 17:00:01 UTC
-  
-linux-aws-oprofile-5.10.118-10.ph4.x86_64.rpm | size : 44K , sha256 : 6acfca7e9ade8c38b23448346781b7fbedfca27c77347128c1b787fcad33c2fa , build time : Tue, 16 Aug 2022 17:00:01 UTC
-  
-linux-aws-sound-5.10.118-10.ph4.x86_64.rpm | size : 256K , sha256 : a28024a73a7fa42b20d7c836ad1a4ee53b2d363d2af7f7e9b71307cb3659b964 , build time : Tue, 16 Aug 2022 17:00:01 UTC
-  
-redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-5.10.118-14.ph4.x86_64.rpm | size : 30M , sha256 : e640ae6d689e90b5a1efc65f91b56774863f49ae37edb38e09351ae850d1f2ea , build time : Tue, 16 Aug 2022 18:47:56 UTC
   
@@ -115,3 +101,17 @@ linux-secure-5.10.118-10.ph4.x86_64.rpm | size : 26M , sha256 : 8b0d20c45fffe201
 linux-secure-devel-5.10.118-10.ph4.x86_64.rpm | size : 12M , sha256 : 89e8ae9eee13d9a62f6f2f1f9ee5e7b0f7ef21fff359ac2718b7e8287dab6f6c , build time : Tue, 16 Aug 2022 16:59:59 UTC
   
 linux-secure-docs-5.10.118-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 90015e5aec6c963f34876595ae2c4d9d4703e0cfb08640384349ebb13c0bdd20 , build time : Tue, 16 Aug 2022 16:59:59 UTC
+  
+linux-aws-5.10.118-10.ph4.x86_64.rpm | size : 23M , sha256 : dc0b1f6c7c7fbc707fae19e10c06bda04e9b6fd655f9514ab17240102716625b , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+linux-aws-devel-5.10.118-10.ph4.x86_64.rpm | size : 12M , sha256 : 66df327edbd0a79368fbce6ed0261d1a34ed308eb68d58156430ed3d90f95cf3 , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+linux-aws-docs-5.10.118-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a366cab4969a15bdfae4df207569818f6de4709d69cfa1e7fb9928972a1108c , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+linux-aws-drivers-gpu-5.10.118-10.ph4.x86_64.rpm | size : 2.2M , sha256 : af86912f2fb0ba2f57d1ef432e17c7af811b6b5955a0685086b6c1ad5f13cd0b , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+linux-aws-oprofile-5.10.118-10.ph4.x86_64.rpm | size : 44K , sha256 : 6acfca7e9ade8c38b23448346781b7fbedfca27c77347128c1b787fcad33c2fa , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+linux-aws-sound-5.10.118-10.ph4.x86_64.rpm | size : 256K , sha256 : a28024a73a7fa42b20d7c836ad1a4ee53b2d363d2af7f7e9b71307cb3659b964 , build time : Tue, 16 Aug 2022 17:00:01 UTC
+  
+redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
