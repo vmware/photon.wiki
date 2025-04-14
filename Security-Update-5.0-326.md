@@ -25,7 +25,7 @@ Updates of ['go', 'suricata'] packages of Photon OS have been released.
   
 go - ['[CVE-2024-24791](https://nvd.nist.gov/vuln/detail/CVE-2024-24791)']
   
-suricata - ['[CVE-2024-38534](https://nvd.nist.gov/vuln/detail/CVE-2024-38534)', '[CVE-2024-37151](https://nvd.nist.gov/vuln/detail/CVE-2024-37151)', '[CVE-2024-38536](https://nvd.nist.gov/vuln/detail/CVE-2024-38536)', '[CVE-2024-38535](https://nvd.nist.gov/vuln/detail/CVE-2024-38535)']
+suricata - ['[CVE-2024-38534](https://nvd.nist.gov/vuln/detail/CVE-2024-38534)', '[CVE-2024-38535](https://nvd.nist.gov/vuln/detail/CVE-2024-38535)', '[CVE-2024-37151](https://nvd.nist.gov/vuln/detail/CVE-2024-37151)', '[CVE-2024-38536](https://nvd.nist.gov/vuln/detail/CVE-2024-38536)']
 
 ### Moderate
   
