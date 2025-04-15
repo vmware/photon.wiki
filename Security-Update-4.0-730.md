@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python-webob', 'python-gevent', 'python-tornado', 'python-werkzeug', 'python-virtualenv', 'python-jinja2', 'python-requests'] packages of Photon OS have been released.
+Updates of ['python3-gevent', 'python-tornado', 'python-webob', 'python-virtualenv', 'python-gevent', 'python-jinja2', 'python-requests', 'python-werkzeug'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
+  
+python3-gevent - ['[CVE-2023-41419](https://nvd.nist.gov/vuln/detail/CVE-2023-41419)']
   
 python-gevent - ['[CVE-2023-41419](https://nvd.nist.gov/vuln/detail/CVE-2023-41419)']
 
@@ -29,9 +31,9 @@ python-gevent - ['[CVE-2023-41419](https://nvd.nist.gov/vuln/detail/CVE-2023-414
   
 python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
   
-python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
-  
 python-virtualenv - ['[CVE-2024-53899](https://nvd.nist.gov/vuln/detail/CVE-2024-53899)']
+  
+python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
 
 ### Moderate
   
@@ -46,3 +48,5 @@ python-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-3
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+python3-gevent-21.8.0-3.ph4.x86_64.rpm | size : 1.7M , sha256 : 880c299d6f7c201267f476aeecd575a258ec038be09e0e9b289730f684433652 , build time : Tue, 07 Jan 2025 14:56:01 UTC
