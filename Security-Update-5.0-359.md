@@ -18,27 +18,83 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-42302](https://nvd.nist.gov/vuln/detail/CVE-2024-42302)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)', '[CVE-2024-43882](https://nvd.nist.gov/vuln/detail/CVE-2024-43882)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42313](https://nvd.nist.gov/vuln/detail/CVE-2024-42313)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-43873](https://nvd.nist.gov/vuln/detail/CVE-2024-43873)', '[CVE-2024-43839](https://nvd.nist.gov/vuln/detail/CVE-2024-43839)', '[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-43900](https://nvd.nist.gov/vuln/detail/CVE-2024-43900)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)']
+linux-rt - ['[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)', '[CVE-2024-42313](https://nvd.nist.gov/vuln/detail/CVE-2024-42313)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43900](https://nvd.nist.gov/vuln/detail/CVE-2024-43900)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42302](https://nvd.nist.gov/vuln/detail/CVE-2024-42302)']
   
-linux-rt - ['[CVE-2024-42302](https://nvd.nist.gov/vuln/detail/CVE-2024-42302)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42313](https://nvd.nist.gov/vuln/detail/CVE-2024-42313)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-43900](https://nvd.nist.gov/vuln/detail/CVE-2024-43900)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)']
+linux - ['[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-43882](https://nvd.nist.gov/vuln/detail/CVE-2024-43882)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)', '[CVE-2024-42313](https://nvd.nist.gov/vuln/detail/CVE-2024-42313)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-43839](https://nvd.nist.gov/vuln/detail/CVE-2024-43839)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43873](https://nvd.nist.gov/vuln/detail/CVE-2024-43873)', '[CVE-2024-43900](https://nvd.nist.gov/vuln/detail/CVE-2024-43900)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42302](https://nvd.nist.gov/vuln/detail/CVE-2024-42302)']
 
 ### Moderate
   
-linux - ['[CVE-2024-43834](https://nvd.nist.gov/vuln/detail/CVE-2024-43834)', '[CVE-2024-43830](https://nvd.nist.gov/vuln/detail/CVE-2024-43830)', '[CVE-2024-43908](https://nvd.nist.gov/vuln/detail/CVE-2024-43908)', '[CVE-2024-42268](https://nvd.nist.gov/vuln/detail/CVE-2024-42268)', '[CVE-2024-43828](https://nvd.nist.gov/vuln/detail/CVE-2024-43828)', '[CVE-2024-42281](https://nvd.nist.gov/vuln/detail/CVE-2024-42281)', '[CVE-2024-43817](https://nvd.nist.gov/vuln/detail/CVE-2024-43817)', '[CVE-2024-42307](https://nvd.nist.gov/vuln/detail/CVE-2024-42307)', '[CVE-2024-42304](https://nvd.nist.gov/vuln/detail/CVE-2024-42304)', '[CVE-2024-42308](https://nvd.nist.gov/vuln/detail/CVE-2024-42308)', '[CVE-2024-42310](https://nvd.nist.gov/vuln/detail/CVE-2024-42310)', '[CVE-2024-42291](https://nvd.nist.gov/vuln/detail/CVE-2024-42291)', '[CVE-2024-42292](https://nvd.nist.gov/vuln/detail/CVE-2024-42292)', '[CVE-2024-43833](https://nvd.nist.gov/vuln/detail/CVE-2024-43833)', '[CVE-2024-43889](https://nvd.nist.gov/vuln/detail/CVE-2024-43889)', '[CVE-2024-43909](https://nvd.nist.gov/vuln/detail/CVE-2024-43909)', '[CVE-2024-43867](https://nvd.nist.gov/vuln/detail/CVE-2024-43867)', '[CVE-2024-43869](https://nvd.nist.gov/vuln/detail/CVE-2024-43869)', '[CVE-2024-43907](https://nvd.nist.gov/vuln/detail/CVE-2024-43907)', '[CVE-2024-43902](https://nvd.nist.gov/vuln/detail/CVE-2024-43902)', '[CVE-2024-43890](https://nvd.nist.gov/vuln/detail/CVE-2024-43890)', '[CVE-2024-42286](https://nvd.nist.gov/vuln/detail/CVE-2024-42286)', '[CVE-2024-42309](https://nvd.nist.gov/vuln/detail/CVE-2024-42309)', '[CVE-2024-43860](https://nvd.nist.gov/vuln/detail/CVE-2024-43860)', '[CVE-2024-42305](https://nvd.nist.gov/vuln/detail/CVE-2024-42305)', '[CVE-2024-42259](https://nvd.nist.gov/vuln/detail/CVE-2024-42259)', '[CVE-2024-43871](https://nvd.nist.gov/vuln/detail/CVE-2024-43871)', '[CVE-2024-43903](https://nvd.nist.gov/vuln/detail/CVE-2024-43903)', '[CVE-2024-42312](https://nvd.nist.gov/vuln/detail/CVE-2024-42312)', '[CVE-2024-42321](https://nvd.nist.gov/vuln/detail/CVE-2024-42321)', '[CVE-2024-42265](https://nvd.nist.gov/vuln/detail/CVE-2024-42265)', '[CVE-2024-44935](https://nvd.nist.gov/vuln/detail/CVE-2024-44935)', '[CVE-2024-42114](https://nvd.nist.gov/vuln/detail/CVE-2024-42114)', '[CVE-2024-43854](https://nvd.nist.gov/vuln/detail/CVE-2024-43854)', '[CVE-2024-43861](https://nvd.nist.gov/vuln/detail/CVE-2024-43861)', '[CVE-2024-43856](https://nvd.nist.gov/vuln/detail/CVE-2024-43856)', '[CVE-2024-42316](https://nvd.nist.gov/vuln/detail/CVE-2024-42316)', '[CVE-2024-42288](https://nvd.nist.gov/vuln/detail/CVE-2024-42288)', '[CVE-2024-42289](https://nvd.nist.gov/vuln/detail/CVE-2024-42289)', '[CVE-2024-43855](https://nvd.nist.gov/vuln/detail/CVE-2024-43855)', '[CVE-2024-42269](https://nvd.nist.gov/vuln/detail/CVE-2024-42269)', '[CVE-2024-42283](https://nvd.nist.gov/vuln/detail/CVE-2024-42283)', '[CVE-2024-41042](https://nvd.nist.gov/vuln/detail/CVE-2024-41042)', '[CVE-2024-43880](https://nvd.nist.gov/vuln/detail/CVE-2024-43880)', '[CVE-2023-52889](https://nvd.nist.gov/vuln/detail/CVE-2023-52889)', '[CVE-2024-42270](https://nvd.nist.gov/vuln/detail/CVE-2024-42270)', '[CVE-2024-42276](https://nvd.nist.gov/vuln/detail/CVE-2024-42276)', '[CVE-2024-43879](https://nvd.nist.gov/vuln/detail/CVE-2024-43879)', '[CVE-2024-43905](https://nvd.nist.gov/vuln/detail/CVE-2024-43905)', '[CVE-2024-42287](https://nvd.nist.gov/vuln/detail/CVE-2024-42287)', '[CVE-2024-43837](https://nvd.nist.gov/vuln/detail/CVE-2024-43837)', '[CVE-2024-43853](https://nvd.nist.gov/vuln/detail/CVE-2024-43853)', '[CVE-2024-42258](https://nvd.nist.gov/vuln/detail/CVE-2024-42258)', '[CVE-2024-43863](https://nvd.nist.gov/vuln/detail/CVE-2024-43863)', '[CVE-2024-43870](https://nvd.nist.gov/vuln/detail/CVE-2024-43870)', '[CVE-2024-42306](https://nvd.nist.gov/vuln/detail/CVE-2024-42306)']
+linux-rt - ['[CVE-2024-43854](https://nvd.nist.gov/vuln/detail/CVE-2024-43854)', '[CVE-2024-42283](https://nvd.nist.gov/vuln/detail/CVE-2024-42283)', '[CVE-2024-43909](https://nvd.nist.gov/vuln/detail/CVE-2024-43909)', '[CVE-2023-52889](https://nvd.nist.gov/vuln/detail/CVE-2023-52889)', '[CVE-2024-42316](https://nvd.nist.gov/vuln/detail/CVE-2024-42316)', '[CVE-2024-43853](https://nvd.nist.gov/vuln/detail/CVE-2024-43853)', '[CVE-2024-44935](https://nvd.nist.gov/vuln/detail/CVE-2024-44935)', '[CVE-2024-42114](https://nvd.nist.gov/vuln/detail/CVE-2024-42114)', '[CVE-2024-42309](https://nvd.nist.gov/vuln/detail/CVE-2024-42309)', '[CVE-2024-43905](https://nvd.nist.gov/vuln/detail/CVE-2024-43905)', '[CVE-2024-43856](https://nvd.nist.gov/vuln/detail/CVE-2024-43856)', '[CVE-2024-43860](https://nvd.nist.gov/vuln/detail/CVE-2024-43860)', '[CVE-2024-43889](https://nvd.nist.gov/vuln/detail/CVE-2024-43889)', '[CVE-2024-42268](https://nvd.nist.gov/vuln/detail/CVE-2024-42268)', '[CVE-2024-43902](https://nvd.nist.gov/vuln/detail/CVE-2024-43902)', '[CVE-2024-43907](https://nvd.nist.gov/vuln/detail/CVE-2024-43907)', '[CVE-2024-42270](https://nvd.nist.gov/vuln/detail/CVE-2024-42270)', '[CVE-2024-43903](https://nvd.nist.gov/vuln/detail/CVE-2024-43903)', '[CVE-2024-43837](https://nvd.nist.gov/vuln/detail/CVE-2024-43837)', '[CVE-2024-43855](https://nvd.nist.gov/vuln/detail/CVE-2024-43855)', '[CVE-2024-42269](https://nvd.nist.gov/vuln/detail/CVE-2024-42269)', '[CVE-2024-43828](https://nvd.nist.gov/vuln/detail/CVE-2024-43828)', '[CVE-2024-42310](https://nvd.nist.gov/vuln/detail/CVE-2024-42310)', '[CVE-2024-43833](https://nvd.nist.gov/vuln/detail/CVE-2024-43833)', '[CVE-2024-43908](https://nvd.nist.gov/vuln/detail/CVE-2024-43908)']
   
-linux-rt - ['[CVE-2024-43908](https://nvd.nist.gov/vuln/detail/CVE-2024-43908)', '[CVE-2024-42268](https://nvd.nist.gov/vuln/detail/CVE-2024-42268)', '[CVE-2024-43828](https://nvd.nist.gov/vuln/detail/CVE-2024-43828)', '[CVE-2024-42310](https://nvd.nist.gov/vuln/detail/CVE-2024-42310)', '[CVE-2024-43833](https://nvd.nist.gov/vuln/detail/CVE-2024-43833)', '[CVE-2024-43889](https://nvd.nist.gov/vuln/detail/CVE-2024-43889)', '[CVE-2024-43909](https://nvd.nist.gov/vuln/detail/CVE-2024-43909)', '[CVE-2024-43907](https://nvd.nist.gov/vuln/detail/CVE-2024-43907)', '[CVE-2024-43902](https://nvd.nist.gov/vuln/detail/CVE-2024-43902)', '[CVE-2024-42309](https://nvd.nist.gov/vuln/detail/CVE-2024-42309)', '[CVE-2024-43860](https://nvd.nist.gov/vuln/detail/CVE-2024-43860)', '[CVE-2024-43903](https://nvd.nist.gov/vuln/detail/CVE-2024-43903)', '[CVE-2024-44935](https://nvd.nist.gov/vuln/detail/CVE-2024-44935)', '[CVE-2024-42114](https://nvd.nist.gov/vuln/detail/CVE-2024-42114)', '[CVE-2024-43854](https://nvd.nist.gov/vuln/detail/CVE-2024-43854)', '[CVE-2024-43856](https://nvd.nist.gov/vuln/detail/CVE-2024-43856)', '[CVE-2024-42316](https://nvd.nist.gov/vuln/detail/CVE-2024-42316)', '[CVE-2024-43855](https://nvd.nist.gov/vuln/detail/CVE-2024-43855)', '[CVE-2024-42269](https://nvd.nist.gov/vuln/detail/CVE-2024-42269)', '[CVE-2024-42283](https://nvd.nist.gov/vuln/detail/CVE-2024-42283)', '[CVE-2023-52889](https://nvd.nist.gov/vuln/detail/CVE-2023-52889)', '[CVE-2024-42270](https://nvd.nist.gov/vuln/detail/CVE-2024-42270)', '[CVE-2024-43905](https://nvd.nist.gov/vuln/detail/CVE-2024-43905)', '[CVE-2024-43837](https://nvd.nist.gov/vuln/detail/CVE-2024-43837)', '[CVE-2024-43853](https://nvd.nist.gov/vuln/detail/CVE-2024-43853)']
+linux - ['[CVE-2024-43854](https://nvd.nist.gov/vuln/detail/CVE-2024-43854)', '[CVE-2024-42283](https://nvd.nist.gov/vuln/detail/CVE-2024-42283)', '[CVE-2024-43909](https://nvd.nist.gov/vuln/detail/CVE-2024-43909)', '[CVE-2024-43880](https://nvd.nist.gov/vuln/detail/CVE-2024-43880)', '[CVE-2023-52889](https://nvd.nist.gov/vuln/detail/CVE-2023-52889)', '[CVE-2024-42312](https://nvd.nist.gov/vuln/detail/CVE-2024-42312)', '[CVE-2024-42316](https://nvd.nist.gov/vuln/detail/CVE-2024-42316)', '[CVE-2024-43830](https://nvd.nist.gov/vuln/detail/CVE-2024-43830)', '[CVE-2024-43869](https://nvd.nist.gov/vuln/detail/CVE-2024-43869)', '[CVE-2024-43853](https://nvd.nist.gov/vuln/detail/CVE-2024-43853)', '[CVE-2024-43817](https://nvd.nist.gov/vuln/detail/CVE-2024-43817)', '[CVE-2024-44935](https://nvd.nist.gov/vuln/detail/CVE-2024-44935)', '[CVE-2024-42114](https://nvd.nist.gov/vuln/detail/CVE-2024-42114)', '[CVE-2024-42258](https://nvd.nist.gov/vuln/detail/CVE-2024-42258)', '[CVE-2024-42309](https://nvd.nist.gov/vuln/detail/CVE-2024-42309)', '[CVE-2024-43871](https://nvd.nist.gov/vuln/detail/CVE-2024-43871)', '[CVE-2024-43856](https://nvd.nist.gov/vuln/detail/CVE-2024-43856)', '[CVE-2024-43905](https://nvd.nist.gov/vuln/detail/CVE-2024-43905)', '[CVE-2024-43860](https://nvd.nist.gov/vuln/detail/CVE-2024-43860)', '[CVE-2024-43889](https://nvd.nist.gov/vuln/detail/CVE-2024-43889)', '[CVE-2024-42268](https://nvd.nist.gov/vuln/detail/CVE-2024-42268)', '[CVE-2024-42287](https://nvd.nist.gov/vuln/detail/CVE-2024-42287)', '[CVE-2024-42288](https://nvd.nist.gov/vuln/detail/CVE-2024-42288)', '[CVE-2024-43902](https://nvd.nist.gov/vuln/detail/CVE-2024-43902)', '[CVE-2024-43907](https://nvd.nist.gov/vuln/detail/CVE-2024-43907)', '[CVE-2024-42292](https://nvd.nist.gov/vuln/detail/CVE-2024-42292)', '[CVE-2024-42270](https://nvd.nist.gov/vuln/detail/CVE-2024-42270)', '[CVE-2024-42265](https://nvd.nist.gov/vuln/detail/CVE-2024-42265)', '[CVE-2024-43903](https://nvd.nist.gov/vuln/detail/CVE-2024-43903)', '[CVE-2024-42307](https://nvd.nist.gov/vuln/detail/CVE-2024-42307)', '[CVE-2024-43834](https://nvd.nist.gov/vuln/detail/CVE-2024-43834)', '[CVE-2024-43863](https://nvd.nist.gov/vuln/detail/CVE-2024-43863)', '[CVE-2024-43861](https://nvd.nist.gov/vuln/detail/CVE-2024-43861)', '[CVE-2024-42304](https://nvd.nist.gov/vuln/detail/CVE-2024-42304)', '[CVE-2024-42321](https://nvd.nist.gov/vuln/detail/CVE-2024-42321)', '[CVE-2024-43890](https://nvd.nist.gov/vuln/detail/CVE-2024-43890)', '[CVE-2024-42305](https://nvd.nist.gov/vuln/detail/CVE-2024-42305)', '[CVE-2024-42291](https://nvd.nist.gov/vuln/detail/CVE-2024-42291)', '[CVE-2024-43837](https://nvd.nist.gov/vuln/detail/CVE-2024-43837)', '[CVE-2024-43867](https://nvd.nist.gov/vuln/detail/CVE-2024-43867)', '[CVE-2024-43870](https://nvd.nist.gov/vuln/detail/CVE-2024-43870)', '[CVE-2024-42306](https://nvd.nist.gov/vuln/detail/CVE-2024-42306)', '[CVE-2024-43855](https://nvd.nist.gov/vuln/detail/CVE-2024-43855)', '[CVE-2024-42276](https://nvd.nist.gov/vuln/detail/CVE-2024-42276)', '[CVE-2024-42289](https://nvd.nist.gov/vuln/detail/CVE-2024-42289)', '[CVE-2024-42269](https://nvd.nist.gov/vuln/detail/CVE-2024-42269)', '[CVE-2024-42286](https://nvd.nist.gov/vuln/detail/CVE-2024-42286)', '[CVE-2024-43879](https://nvd.nist.gov/vuln/detail/CVE-2024-43879)', '[CVE-2024-42281](https://nvd.nist.gov/vuln/detail/CVE-2024-42281)', '[CVE-2024-42259](https://nvd.nist.gov/vuln/detail/CVE-2024-42259)', '[CVE-2024-42308](https://nvd.nist.gov/vuln/detail/CVE-2024-42308)', '[CVE-2024-41042](https://nvd.nist.gov/vuln/detail/CVE-2024-41042)', '[CVE-2024-43828](https://nvd.nist.gov/vuln/detail/CVE-2024-43828)', '[CVE-2024-42310](https://nvd.nist.gov/vuln/detail/CVE-2024-42310)', '[CVE-2024-43833](https://nvd.nist.gov/vuln/detail/CVE-2024-43833)', '[CVE-2024-43908](https://nvd.nist.gov/vuln/detail/CVE-2024-43908)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-6.1.106-1.ph5.x86_64.rpm | size : 33M , sha256 : 563785943bb5b838067a9309706ad4f8dc9ed67981fe5b7bd4b11a2da88a6073 , build time : Wed, 28 Aug 2024 19:01:06 UTC
+  
+linux-rt-devel-6.1.106-1.ph5.x86_64.rpm | size : 12M , sha256 : 31afa46a609ed078a25331709bd0839075a5d0326bebef16b291bdf923c60cd8 , build time : Wed, 28 Aug 2024 17:39:03 UTC
+  
+linux-rt-docs-6.1.106-1.ph5.x86_64.rpm | size : 9.3M , sha256 : c32a9e58f0b6ce5583e4889458c319d8e339b66c4ac1e9845a003b708479e281 , build time : Wed, 28 Aug 2024 17:39:03 UTC
+  
+linux-rt-drivers-intel-i40e-2.22.18-4.0601106001.ph5.x86_64.rpm | size : 252K , sha256 : b3d005d709b41be8fb6812e7d95182e19dd94b5441bac07cbc18e7a3cfa919a0 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-i40e-2.23.17-4.0601106001.ph5.x86_64.rpm | size : 252K , sha256 : caf256073af88da610bb4e1e6d74bb1f9f234b0719c2dfcbe5f09b124433b6e8 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-i40e-2.25.7-2.0601106001.ph5.x86_64.rpm | size : 260K , sha256 : 51a7f6c57819df4d065685e16c92874c635e3f0ccba7c71315e36d0f04e5cc22 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-i40e-docs-2.22.18-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : c150599376c977ed95d2f1063c4f0216cb91ca139402a47efe46dd338ae94ef9 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-i40e-docs-2.23.17-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 70b0b5f38fb1e8e31cd0f3df48cac9927da9bb84d0bd79000510f03bdd716838 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-i40e-docs-2.25.7-2.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 5ef62f4a2c4226ab8907963759364c31f475af7e8eeaaaac62e3c2b2ff8e5799 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.11.1-2.0601106001.ph5.x86_64.rpm | size : 108K , sha256 : ab4427197c99f50a766afcf70732ea4ea58bc097a90aeeb9fc6a456d08221212 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.5.3-4.0601106001.ph5.x86_64.rpm | size : 84K , sha256 : 77df9209437224ef3ec6902ceb9d3bd908691e735cc7cbdc723114fde8a6d866 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.8.2-4.0601106001.ph5.x86_64.rpm | size : 96K , sha256 : 33c631327e812747f71f5bd85f5915ff173f59b7497b2cf848946986d945718e , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.9.5-4.0601106001.ph5.x86_64.rpm | size : 104K , sha256 : ae4ab584d66ec0e0d79f9d16ec79ec9a17a36283a6e4495156dd315b6614cd21 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.11.1-2.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 2c138692de46a46305fbf5d9e552438d4ab19c0740432b8e579b2e0c421d7b98 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.5.3-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 72e939d1d8b4b48eab9bd142ad00adba958b058c59db60ed5ac876f9174ffb69 , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.8.2-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 5ccafa98195db587611853f2d8c52509df33617bcec350f91a171e2d9df0234e , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-iavf-docs-4.9.5-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 811744061f16b2c8affa48b7df2263b436c66a4fc22887447e6c3cbabeb11b5e , build time : Wed, 28 Aug 2024 18:30:59 UTC
+  
+linux-rt-drivers-intel-ice-1.11.14-4.0601106001.ph5.x86_64.rpm | size : 464K , sha256 : c40270e620c3d1cd7fea7ef386a5d7474e73aa1a51604a24fc6abaea9c2181c1 , build time : Wed, 28 Aug 2024 18:31:52 UTC
+  
+linux-rt-drivers-intel-ice-1.12.7-4.0601106001.ph5.x86_64.rpm | size : 480K , sha256 : 3af53d4dc110c6ee4f041ce3217df74eea315f03cf6f5170db33a502f938311d , build time : Wed, 28 Aug 2024 18:32:01 UTC
+  
+linux-rt-drivers-intel-ice-1.13.7-4.0601106001.ph5.x86_64.rpm | size : 492K , sha256 : 167ed3758a44abbff33edc8de0ff03ad6bcdb0c0ba3477a83bfc0361a3d7d282 , build time : Wed, 28 Aug 2024 18:32:00 UTC
+  
+linux-rt-drivers-intel-ice-1.14.9-2.0601106001.ph5.x86_64.rpm | size : 500K , sha256 : 5dcf6c6637e7b610566c9581279cffa0b7fc59c472dff2dba99291c1a02e037b , build time : Wed, 28 Aug 2024 18:32:01 UTC
+  
+linux-rt-drivers-intel-ice-1.9.11-4.0601106001.ph5.x86_64.rpm | size : 416K , sha256 : 8e273cb3b7916ac02b999a83f8b0ca016b39cd6d975b4df1a204cead102e6908 , build time : Wed, 28 Aug 2024 18:32:09 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.11.14-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 35b5ff53f59c2dc5188f0fb2110a3cdc78d66905c57411fc803666cf3a0beb5a , build time : Wed, 28 Aug 2024 18:31:52 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.12.7-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : b28d0abbab3dc50d549cb8b478555dcf64d59c83e4f484abf7c7c47c615b1f27 , build time : Wed, 28 Aug 2024 18:32:01 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.13.7-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : e9ff173c78b753fe1eb1e9c1227f67e25aa842d67745cd0d7738f7c231025e83 , build time : Wed, 28 Aug 2024 18:32:00 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.14.9-2.0601106001.ph5.x86_64.rpm | size : 48K , sha256 : 3e132d9c1bd182e4ce3f4ae2d798ce786f181684681f61b88876ea56c03087f1 , build time : Wed, 28 Aug 2024 18:32:01 UTC
+  
+linux-rt-drivers-intel-ice-docs-1.9.11-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : ad7547fef1275fc9c3474a705a2ed4bbdebe08aa761231d70947a33eb75dd7aa , build time : Wed, 28 Aug 2024 18:32:09 UTC
+  
+linux-rt-stalld-ebpf-plugin-6.1.106-1.ph5.x86_64.rpm | size : 96K , sha256 : a7bf182816002c241b2f734ae02332373c9b199fc7d716104dc156d3c2ac4fde , build time : Wed, 28 Aug 2024 17:39:03 UTC
   
 linux-6.1.106-1.ph5.x86_64.rpm | size : 47M , sha256 : 9ee2a0eb549f1356f4b6c86efa706914f22b2eccd9285812ec1b79f314ae9180 , build time : Wed, 28 Aug 2024 19:01:10 UTC
   
@@ -139,59 +195,3 @@ linux-rt-drivers-intel-ice-docs-1.9.11-4.0601106001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.106-1.ph5.x86_64.rpm | size : 96K , sha256 : a7bf182816002c241b2f734ae02332373c9b199fc7d716104dc156d3c2ac4fde , build time : Wed, 28 Aug 2024 17:39:03 UTC
   
 linux-tools-6.1.106-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 592f3f406eb9d2d0e46410d963071fe64c9ceb32942f8326f56a73b7c16a051f , build time : Wed, 28 Aug 2024 17:38:26 UTC
-  
-linux-rt-6.1.106-1.ph5.x86_64.rpm | size : 33M , sha256 : 563785943bb5b838067a9309706ad4f8dc9ed67981fe5b7bd4b11a2da88a6073 , build time : Wed, 28 Aug 2024 19:01:06 UTC
-  
-linux-rt-devel-6.1.106-1.ph5.x86_64.rpm | size : 12M , sha256 : 31afa46a609ed078a25331709bd0839075a5d0326bebef16b291bdf923c60cd8 , build time : Wed, 28 Aug 2024 17:39:03 UTC
-  
-linux-rt-docs-6.1.106-1.ph5.x86_64.rpm | size : 9.3M , sha256 : c32a9e58f0b6ce5583e4889458c319d8e339b66c4ac1e9845a003b708479e281 , build time : Wed, 28 Aug 2024 17:39:03 UTC
-  
-linux-rt-drivers-intel-i40e-2.22.18-4.0601106001.ph5.x86_64.rpm | size : 252K , sha256 : b3d005d709b41be8fb6812e7d95182e19dd94b5441bac07cbc18e7a3cfa919a0 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-i40e-2.23.17-4.0601106001.ph5.x86_64.rpm | size : 252K , sha256 : caf256073af88da610bb4e1e6d74bb1f9f234b0719c2dfcbe5f09b124433b6e8 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-i40e-2.25.7-2.0601106001.ph5.x86_64.rpm | size : 260K , sha256 : 51a7f6c57819df4d065685e16c92874c635e3f0ccba7c71315e36d0f04e5cc22 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-i40e-docs-2.22.18-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : c150599376c977ed95d2f1063c4f0216cb91ca139402a47efe46dd338ae94ef9 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-i40e-docs-2.23.17-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 70b0b5f38fb1e8e31cd0f3df48cac9927da9bb84d0bd79000510f03bdd716838 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-i40e-docs-2.25.7-2.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 5ef62f4a2c4226ab8907963759364c31f475af7e8eeaaaac62e3c2b2ff8e5799 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.11.1-2.0601106001.ph5.x86_64.rpm | size : 108K , sha256 : ab4427197c99f50a766afcf70732ea4ea58bc097a90aeeb9fc6a456d08221212 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.5.3-4.0601106001.ph5.x86_64.rpm | size : 84K , sha256 : 77df9209437224ef3ec6902ceb9d3bd908691e735cc7cbdc723114fde8a6d866 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.8.2-4.0601106001.ph5.x86_64.rpm | size : 96K , sha256 : 33c631327e812747f71f5bd85f5915ff173f59b7497b2cf848946986d945718e , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.9.5-4.0601106001.ph5.x86_64.rpm | size : 104K , sha256 : ae4ab584d66ec0e0d79f9d16ec79ec9a17a36283a6e4495156dd315b6614cd21 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.11.1-2.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 2c138692de46a46305fbf5d9e552438d4ab19c0740432b8e579b2e0c421d7b98 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.5.3-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 72e939d1d8b4b48eab9bd142ad00adba958b058c59db60ed5ac876f9174ffb69 , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.8.2-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 5ccafa98195db587611853f2d8c52509df33617bcec350f91a171e2d9df0234e , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-iavf-docs-4.9.5-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 811744061f16b2c8affa48b7df2263b436c66a4fc22887447e6c3cbabeb11b5e , build time : Wed, 28 Aug 2024 18:30:59 UTC
-  
-linux-rt-drivers-intel-ice-1.11.14-4.0601106001.ph5.x86_64.rpm | size : 464K , sha256 : c40270e620c3d1cd7fea7ef386a5d7474e73aa1a51604a24fc6abaea9c2181c1 , build time : Wed, 28 Aug 2024 18:31:52 UTC
-  
-linux-rt-drivers-intel-ice-1.12.7-4.0601106001.ph5.x86_64.rpm | size : 480K , sha256 : 3af53d4dc110c6ee4f041ce3217df74eea315f03cf6f5170db33a502f938311d , build time : Wed, 28 Aug 2024 18:32:01 UTC
-  
-linux-rt-drivers-intel-ice-1.13.7-4.0601106001.ph5.x86_64.rpm | size : 492K , sha256 : 167ed3758a44abbff33edc8de0ff03ad6bcdb0c0ba3477a83bfc0361a3d7d282 , build time : Wed, 28 Aug 2024 18:32:00 UTC
-  
-linux-rt-drivers-intel-ice-1.14.9-2.0601106001.ph5.x86_64.rpm | size : 500K , sha256 : 5dcf6c6637e7b610566c9581279cffa0b7fc59c472dff2dba99291c1a02e037b , build time : Wed, 28 Aug 2024 18:32:01 UTC
-  
-linux-rt-drivers-intel-ice-1.9.11-4.0601106001.ph5.x86_64.rpm | size : 416K , sha256 : 8e273cb3b7916ac02b999a83f8b0ca016b39cd6d975b4df1a204cead102e6908 , build time : Wed, 28 Aug 2024 18:32:09 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.11.14-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : 35b5ff53f59c2dc5188f0fb2110a3cdc78d66905c57411fc803666cf3a0beb5a , build time : Wed, 28 Aug 2024 18:31:52 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.12.7-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : b28d0abbab3dc50d549cb8b478555dcf64d59c83e4f484abf7c7c47c615b1f27 , build time : Wed, 28 Aug 2024 18:32:01 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.13.7-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : e9ff173c78b753fe1eb1e9c1227f67e25aa842d67745cd0d7738f7c231025e83 , build time : Wed, 28 Aug 2024 18:32:00 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.14.9-2.0601106001.ph5.x86_64.rpm | size : 48K , sha256 : 3e132d9c1bd182e4ce3f4ae2d798ce786f181684681f61b88876ea56c03087f1 , build time : Wed, 28 Aug 2024 18:32:01 UTC
-  
-linux-rt-drivers-intel-ice-docs-1.9.11-4.0601106001.ph5.x86_64.rpm | size : 12K , sha256 : ad7547fef1275fc9c3474a705a2ed4bbdebe08aa761231d70947a33eb75dd7aa , build time : Wed, 28 Aug 2024 18:32:09 UTC
-  
-linux-rt-stalld-ebpf-plugin-6.1.106-1.ph5.x86_64.rpm | size : 96K , sha256 : a7bf182816002c241b2f734ae02332373c9b199fc7d716104dc156d3c2ac4fde , build time : Wed, 28 Aug 2024 17:39:03 UTC

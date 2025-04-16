@@ -33,7 +33,7 @@ iperf - ['[CVE-2023-38403](https://nvd.nist.gov/vuln/detail/CVE-2023-38403)']
   
 nxtgn-openssl - ['[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)']
   
-gdb - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
+gdb - ['[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)']
 
 ## Solution
   
