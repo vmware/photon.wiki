@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'yarn', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'yarn', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
+yarn - ['[CVE-2021-4435](https://nvd.nist.gov/vuln/detail/CVE-2021-4435)']
+  
 linux-aws - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
 linux-secure - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
-  
-yarn - ['[CVE-2021-4435](https://nvd.nist.gov/vuln/detail/CVE-2021-4435)']
   
 linux-esx - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
@@ -132,6 +132,8 @@ linux-secure-lkcm-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 070f9efa27a2
   
 linux-tools-4.19.305-4.ph3.x86_64.rpm | size : 9.8M , sha256 : 4ccdd18cc2c750a4ebb78c8d961d3318ff793c5d9f91bea193150c31dc92add9 , build time : Sat, 10 Feb 2024 02:52:44 UTC
   
+yarn-1.21.1-2.ph3.noarch.rpm | size : 6.3M , sha256 : 62721295a32e38be997b0ae3fa4a2d1da08c1141ed9814abdee1024546b3ae76 , build time : Sat, 10 Feb 2024 02:29:21 UTC
+  
 linux-aws-4.19.305-3.ph3.x86_64.rpm | size : 17M , sha256 : eac57cea6ed7476de91c85ba759bcf7a877e75f1b2da34c8918e86a1dafca3cd , build time : Sat, 10 Feb 2024 02:49:37 UTC
   
 linux-aws-devel-4.19.305-3.ph3.x86_64.rpm | size : 13M , sha256 : c18121ae09a2b24828c8e5e5dc931eab22b7cf375ddc4a47227ea042ba22af10 , build time : Sat, 10 Feb 2024 02:49:37 UTC
@@ -155,8 +157,6 @@ linux-secure-docs-4.19.305-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 44225ff045a
 linux-secure-hmacgen-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 79b4fe9d1a044e8b1b9144d89e442e85fd21ce71e645bd032d9f441e233bc131 , build time : Sat, 10 Feb 2024 02:50:22 UTC
   
 linux-secure-lkcm-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 070f9efa27a233bfb01ce6b59c9e713953efddda60ccaa8d3be553d338502a2a , build time : Sat, 10 Feb 2024 02:50:22 UTC
-  
-yarn-1.21.1-2.ph3.noarch.rpm | size : 6.3M , sha256 : 62721295a32e38be997b0ae3fa4a2d1da08c1141ed9814abdee1024546b3ae76 , build time : Sat, 10 Feb 2024 02:29:21 UTC
   
 linux-esx-4.19.305-4.ph3.x86_64.rpm | size : 12M , sha256 : cb6e389edb9e8ad5e3c7f28f45e4f41a0726d3ae96fc6af77f9e9cd17f5e9cc1 , build time : Sat, 10 Feb 2024 04:43:59 UTC
   

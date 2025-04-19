@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'apr-util', 'linux-aws', 'linux-secure', 'linux-esx', 'vim', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'apr-util', 'vim', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -136,16 +136,6 @@ linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a
   
 linux-tools-4.19.297-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 47096669bd9cbdd21e7c1e801f5f7fc9608a02a2ab0a7c777a0659d3dfc85854 , build time : Thu, 09 Nov 2023 02:55:57 UTC
   
-apr-util-1.6.1-5.ph3.x86_64.rpm | size : 120K , sha256 : a64deada30c6482584b8a28fe94662176368ed1ae6f1629baefe5ca034c3ab1b , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-devel-1.6.1-5.ph3.x86_64.rpm | size : 172K , sha256 : 6699a69e54f08902a9ef98693bc912b5218e8df38e45eff3dc3fe44dba56b394 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-ldap-1.6.1-5.ph3.x86_64.rpm | size : 16K , sha256 : b9f943a4400497bb76acee8cda1bfe05b7482a9f71fb682b1627f4e6fd1910e0 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-pgsql-1.6.1-5.ph3.x86_64.rpm | size : 24K , sha256 : c037069579d97d46547542b7a1af7bf8366f4b011145ab2ae3d1160bf9cd0a49 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
-apr-util-sqlite-1.6.1-5.ph3.x86_64.rpm | size : 20K , sha256 : 8171e2f51ca5ae2ddfff685e5876308ef476ac22e66c849b4c9c886860a59112 , build time : Thu, 09 Nov 2023 02:19:02 UTC
-  
 linux-aws-4.19.297-1.ph3.x86_64.rpm | size : 17M , sha256 : 8522725e0d70a9d3fdeaa62be5cf9641052b76391f9c3d22a5dcfc727d84780e , build time : Thu, 09 Nov 2023 02:52:14 UTC
   
 linux-aws-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 2548a26194df81b7d7691fde1fa92fa88095f7bbc2a395a05294203aac59beab , build time : Thu, 09 Nov 2023 02:52:14 UTC
@@ -170,6 +160,20 @@ linux-secure-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 12cfd1a4f
   
 linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a9d95946dca5684ff4247b72d7dbecba1ab5587612539b40b8232 , build time : Thu, 09 Nov 2023 02:52:41 UTC
   
+apr-util-1.6.1-5.ph3.x86_64.rpm | size : 120K , sha256 : a64deada30c6482584b8a28fe94662176368ed1ae6f1629baefe5ca034c3ab1b , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-devel-1.6.1-5.ph3.x86_64.rpm | size : 172K , sha256 : 6699a69e54f08902a9ef98693bc912b5218e8df38e45eff3dc3fe44dba56b394 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-ldap-1.6.1-5.ph3.x86_64.rpm | size : 16K , sha256 : b9f943a4400497bb76acee8cda1bfe05b7482a9f71fb682b1627f4e6fd1910e0 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-pgsql-1.6.1-5.ph3.x86_64.rpm | size : 24K , sha256 : c037069579d97d46547542b7a1af7bf8366f4b011145ab2ae3d1160bf9cd0a49 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+apr-util-sqlite-1.6.1-5.ph3.x86_64.rpm | size : 20K , sha256 : 8171e2f51ca5ae2ddfff685e5876308ef476ac22e66c849b4c9c886860a59112 , build time : Thu, 09 Nov 2023 02:19:02 UTC
+  
+vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
+  
+vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
+  
 linux-esx-4.19.297-1.ph3.x86_64.rpm | size : 12M , sha256 : be2254d3db8c04bf72951d4e24abde7d9aa74c8fd66d20e61e272a369a810aff , build time : Thu, 09 Nov 2023 03:36:14 UTC
   
 linux-esx-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 6adc0b295e962025d5c0286a588fbc2c9a471450e7c5290dc1d520e42061a5fd , build time : Thu, 09 Nov 2023 02:51:02 UTC
@@ -177,10 +181,6 @@ linux-esx-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 6adc0b295e9620
 linux-esx-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 96272f158d687fac7227cc1df335632733030b83a9eb38d4c29133be10dbf9f2 , build time : Thu, 09 Nov 2023 02:51:02 UTC
   
 linux-esx-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 52K , sha256 : efe87cc1584c761e226f3019daede69e11ae43f8cfc41eb1442497148690038e , build time : Thu, 09 Nov 2023 02:51:02 UTC
-  
-vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
-  
-vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
   
 linux-rt-4.19.297-1.ph3.x86_64.rpm | size : 21M , sha256 : 0ccf7de93c96f75027ba35d3a3cd59b3c6c9eefbea7cc3df2e4c2338035c05f5 , build time : Thu, 09 Nov 2023 03:36:20 UTC
   

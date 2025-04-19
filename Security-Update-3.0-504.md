@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'nodejs', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt', 'nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-26607](https://nvd.nist.gov/vuln/detail/CVE-2023-26607)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+linux - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2023-26607](https://nvd.nist.gov/vuln/detail/CVE-2023-26607)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+  
+linux-aws - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+  
+linux-secure - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+  
+linux-esx - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+  
+linux-rt - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
 nodejs - ['[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)']
-  
-linux-aws - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
-  
-linux-secure - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
-  
-linux-esx - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
-  
-linux-rt - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
 
 ### Moderate
   
-linux - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)']
+linux - ['[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
   
 linux-aws - ['[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)']
   
@@ -134,10 +134,6 @@ linux-secure-lkcm-4.19.268-1.ph3.x86_64.rpm | size : 36K , sha256 : 4e273a181962
   
 linux-tools-4.19.268-2.ph3.x86_64.rpm | size : 9.8M , sha256 : 55390719a4e9836446e188ad88cc6db68594a3e6f4c9de98f09cc372a8564c1a , build time : Sat, 17 Dec 2022 03:48:34 UTC
   
-nodejs-16.18.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 5992487914674486d80cf55e682a9a8c0bf201edfa31b9567c855edd158d911e , build time : Sat, 17 Dec 2022 03:35:55 UTC
-  
-nodejs-devel-16.18.1-1.ph3.x86_64.rpm | size : 648K , sha256 : 32aab117b0cda03676f3ef18d0c338f87395d902197c497c81f06ac7379f5bf1 , build time : Sat, 17 Dec 2022 03:35:55 UTC
-  
 linux-aws-4.19.268-1.ph3.x86_64.rpm | size : 17M , sha256 : 012dfcacd8cb9bb506a159a84dd80f063bb03f766b99e66f40e0173952a54063 , build time : Sat, 17 Dec 2022 03:40:24 UTC
   
 linux-aws-devel-4.19.268-1.ph3.x86_64.rpm | size : 17M , sha256 : 868cfc37aed421e7b80b156761d59c15b3a1ea9b90bd4cf3b1ea383fdc33bd3a , build time : Sat, 17 Dec 2022 03:40:24 UTC
@@ -191,3 +187,7 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.268-1.ph3.x86_64.rpm | size : 340K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.268-1.ph3.x86_64.rpm | size : 368K , sha256 : 2000116445626237f1822fac6e4d41c6a8884a68868f2d58cb44306a223d32c5 , build time : Sat, 17 Dec 2022 03:47:34 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.268-1.ph3.x86_64.rpm | size : 376K , sha256 : ceffbb5d4f37566dc959a5299e27b317fe8e2bf608daa5462f3d769db11b7505 , build time : Sat, 17 Dec 2022 03:47:34 UTC
+  
+nodejs-16.18.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 5992487914674486d80cf55e682a9a8c0bf201edfa31b9567c855edd158d911e , build time : Sat, 17 Dec 2022 03:35:55 UTC
+  
+nodejs-devel-16.18.1-1.ph3.x86_64.rpm | size : 648K , sha256 : 32aab117b0cda03676f3ef18d0c338f87395d902197c497c81f06ac7379f5bf1 , build time : Sat, 17 Dec 2022 03:35:55 UTC

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bindutils', 'linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt', 'bindutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -43,8 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-bindutils-9.16.42-2.ph3.x86_64.rpm | size : 4.8M , sha256 : d318c0a10d3fab61dbeed196152927188146717b70743c1dc94384c879f69aac , build time : Wed, 04 Oct 2023 17:29:43 UTC
   
 linux-4.19.295-3.ph3.x86_64.rpm | size : 23M , sha256 : 3491507b04b59c80dd624140c7e98227c1eaa6f077b5c37fa09200e9e3e5977c , build time : Wed, 04 Oct 2023 18:46:17 UTC
   
@@ -197,3 +195,5 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.295-3.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.295-3.ph3.x86_64.rpm | size : 372K , sha256 : 5880b5ab5474979a34ec40f4fd10001686498308303715589d75b8eaed7c605d , build time : Wed, 04 Oct 2023 18:01:56 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.295-3.ph3.x86_64.rpm | size : 380K , sha256 : 2c87cc21480071d8084324f4d86ecf36d07688be0dcbab4288d295e88a95e2ec , build time : Wed, 04 Oct 2023 18:01:56 UTC
+  
+bindutils-9.16.42-2.ph3.x86_64.rpm | size : 4.8M , sha256 : d318c0a10d3fab61dbeed196152927188146717b70743c1dc94384c879f69aac , build time : Wed, 04 Oct 2023 17:29:43 UTC

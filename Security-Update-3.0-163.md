@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'consul', 'ruby', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'consul', 'linux-aws', 'linux-secure', 'ruby', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
   
+consul - ['[CVE-2020-25201](https://nvd.nist.gov/vuln/detail/CVE-2020-25201)']
+  
 linux-aws - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
   
 linux-secure - ['[CVE-2020-25668](https://nvd.nist.gov/vuln/detail/CVE-2020-25668)']
-  
-consul - ['[CVE-2020-25201](https://nvd.nist.gov/vuln/detail/CVE-2020-25201)']
   
 ruby - ['[CVE-2020-25613](https://nvd.nist.gov/vuln/detail/CVE-2020-25613)']
   
@@ -114,6 +114,8 @@ linux-secure-lkcm-4.19.154-5.ph3.x86_64.rpm | size : 32K , sha256 : 3679841f9002
   
 linux-tools-4.19.154-8.ph3.x86_64.rpm | size : 9.8M , sha256 : c213e89507088e7e22ca85c4c290e87a04cfdc4b23657bd9cb762ed6671cfeb9 , build time : Wed, 18 Nov 2020 19:55:28 UTC
   
+consul-1.7.9-1.ph3.x86_64.rpm | size : 23M , sha256 : 011494b62830cd29f123444a321b8808835a887b7f24b8955d40e87ab71730f3 , build time : Wed, 18 Nov 2020 19:14:42 UTC
+  
 linux-aws-4.19.154-5.ph3.x86_64.rpm | size : 17M , sha256 : ba6fa55952211e222bf574541f83dc0cda2c1866267e0efadf110dd37b9dfd57 , build time : Wed, 18 Nov 2020 19:52:40 UTC
   
 linux-aws-devel-4.19.154-5.ph3.x86_64.rpm | size : 16M , sha256 : ee1d73c1f7e3b80eef6f361c8eea6c1e60c4ce5a950f6f692396fc7f688f0ba6 , build time : Wed, 18 Nov 2020 19:52:40 UTC
@@ -137,8 +139,6 @@ linux-secure-docs-4.19.154-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 6170e289bf6
 linux-secure-hmacgen-4.19.154-5.ph3.x86_64.rpm | size : 28K , sha256 : e4c8d1f5c6494f20288edf6a90b308687ab5b4709a65f581ab17c6b8444ef42a , build time : Wed, 18 Nov 2020 19:51:06 UTC
   
 linux-secure-lkcm-4.19.154-5.ph3.x86_64.rpm | size : 32K , sha256 : 3679841f900264fffea22642189db01f1498d6de5fb6a6258607204f7e767f5d , build time : Wed, 18 Nov 2020 19:51:06 UTC
-  
-consul-1.7.9-1.ph3.x86_64.rpm | size : 23M , sha256 : 011494b62830cd29f123444a321b8808835a887b7f24b8955d40e87ab71730f3 , build time : Wed, 18 Nov 2020 19:14:42 UTC
   
 ruby-2.5.8-2.ph3.x86_64.rpm | size : 9.6M , sha256 : 374f9511e37a7bc0021dd6e286ac65c822fef03810b1b71ccafc978cff77c61a , build time : Wed, 18 Nov 2020 19:36:50 UTC
   

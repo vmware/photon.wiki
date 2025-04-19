@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'tcpdump', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'tcpdump', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -134,8 +134,6 @@ linux-secure-lkcm-4.19.307-4.ph3.x86_64.rpm | size : 44K , sha256 : d521d30bf07c
   
 linux-tools-4.19.307-4.ph3.x86_64.rpm | size : 9.8M , sha256 : d7636d620d310130d3caf659593cf0d9ca1e38a23994c698764a042627efb85b , build time : Sun, 31 Mar 2024 16:57:13 UTC
   
-tcpdump-4.99.4-2.ph3.x86_64.rpm | size : 1000K , sha256 : 1b8746b1186eeac58b3eda2eb144bac5bdf31d0771f1936d5eb154082654800e , build time : Sun, 31 Mar 2024 16:18:06 UTC
-  
 linux-aws-4.19.307-4.ph3.x86_64.rpm | size : 17M , sha256 : 6de19d251f148a219a33c64ce6a2e5de3f429d0b110e1c1c82713d3098e97fe4 , build time : Sun, 31 Mar 2024 16:53:35 UTC
   
 linux-aws-devel-4.19.307-4.ph3.x86_64.rpm | size : 13M , sha256 : 86cd245f4d2cf42be80f91a4c6af81a361e218ce6a5ace429f328c1c7fb7f154 , build time : Sun, 31 Mar 2024 16:53:35 UTC
@@ -159,6 +157,8 @@ linux-secure-docs-4.19.307-4.ph3.x86_64.rpm | size : 8.2M , sha256 : ce0251bfef7
 linux-secure-hmacgen-4.19.307-4.ph3.x86_64.rpm | size : 40K , sha256 : 1270f40429ab9d529ce1069dc7856e5183108a16c2903de1262e3ef7191e2c42 , build time : Sun, 31 Mar 2024 16:54:12 UTC
   
 linux-secure-lkcm-4.19.307-4.ph3.x86_64.rpm | size : 44K , sha256 : d521d30bf07c8eabe5fccda6c9ea73d8d63a5d44e94f766be10b1c391f6f1944 , build time : Sun, 31 Mar 2024 16:54:12 UTC
+  
+tcpdump-4.99.4-2.ph3.x86_64.rpm | size : 1000K , sha256 : 1b8746b1186eeac58b3eda2eb144bac5bdf31d0771f1936d5eb154082654800e , build time : Sun, 31 Mar 2024 16:18:06 UTC
   
 linux-esx-4.19.307-4.ph3.x86_64.rpm | size : 12M , sha256 : d871a6e8354a0ed778799996691cf76744cbe10e4ddfe97791ad9e98a1faeeb0 , build time : Sun, 31 Mar 2024 19:26:43 UTC
   

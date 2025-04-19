@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'wireshark', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-secure', 'wireshark', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -144,10 +144,6 @@ linux-aws-oprofile-4.19.303-2.ph3.x86_64.rpm | size : 48K , sha256 : cd3ce14feb5
   
 linux-aws-sound-4.19.303-2.ph3.x86_64.rpm | size : 260K , sha256 : 5d51fb8f0ed66a76cea5f926941311f8d5e90457c14e369d8265f0a92be46538 , build time : Thu, 25 Jan 2024 20:06:30 UTC
   
-wireshark-3.6.20-1.ph3.x86_64.rpm | size : 31M , sha256 : 7472588ec6b26c426b2a6eb9fa12edb83ad745ee17932476428c4f2a5b2e35ea , build time : Thu, 25 Jan 2024 19:43:01 UTC
-  
-wireshark-devel-3.6.20-1.ph3.x86_64.rpm | size : 1.1M , sha256 : c49831a7a47b1b02b83402a79e969b32d4c8884370a0bb14433c74c63bc1234f , build time : Thu, 25 Jan 2024 19:43:01 UTC
-  
 linux-secure-4.19.303-2.ph3.x86_64.rpm | size : 24M , sha256 : 028def4aed367fb0ba2bdb2799fa2dd9c954e32718ffaf860650720f15a878fa , build time : Thu, 25 Jan 2024 23:12:00 UTC
   
 linux-secure-devel-4.19.303-2.ph3.x86_64.rpm | size : 13M , sha256 : aed3ca1e65832dddfc5d234383d68a015c84e47bf5a20aa16953e6c0e9ff047a , build time : Thu, 25 Jan 2024 20:07:08 UTC
@@ -157,6 +153,10 @@ linux-secure-docs-4.19.303-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 385398bf3ef
 linux-secure-hmacgen-4.19.303-2.ph3.x86_64.rpm | size : 40K , sha256 : 87fba8e734136bd52cb8786644cd6c4f761edfaa03be5fd8ab9ccd29c6567d84 , build time : Thu, 25 Jan 2024 20:07:08 UTC
   
 linux-secure-lkcm-4.19.303-2.ph3.x86_64.rpm | size : 40K , sha256 : 49b5fa1c68f2e135a64c13539125fbc3c1975d60a694cb1114caaaeff38a5b1f , build time : Thu, 25 Jan 2024 20:07:08 UTC
+  
+wireshark-3.6.20-1.ph3.x86_64.rpm | size : 31M , sha256 : 7472588ec6b26c426b2a6eb9fa12edb83ad745ee17932476428c4f2a5b2e35ea , build time : Thu, 25 Jan 2024 19:43:01 UTC
+  
+wireshark-devel-3.6.20-1.ph3.x86_64.rpm | size : 1.1M , sha256 : c49831a7a47b1b02b83402a79e969b32d4c8884370a0bb14433c74c63bc1234f , build time : Thu, 25 Jan 2024 19:43:01 UTC
   
 linux-esx-4.19.303-2.ph3.x86_64.rpm | size : 12M , sha256 : 34a93213f1bc8f7abcbfcac70b7cf47a595f484392f9d520f8626aa8a45306f3 , build time : Thu, 25 Jan 2024 23:08:20 UTC
   
