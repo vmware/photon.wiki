@@ -18,22 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-aws - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)']
   
 linux-rt - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)']
   
 linux - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)']
   
 linux-secure - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)']
+  
+linux-aws - ['[CVE-2020-25645](https://nvd.nist.gov/vuln/detail/CVE-2020-25645)']
 
 ### Moderate
-  
-linux-aws - ['[CVE-2020-25284](https://nvd.nist.gov/vuln/detail/CVE-2020-25284)']
   
 linux-esx - ['[CVE-2020-25284](https://nvd.nist.gov/vuln/detail/CVE-2020-25284)']
   
@@ -42,27 +40,15 @@ linux-rt - ['[CVE-2020-25284](https://nvd.nist.gov/vuln/detail/CVE-2020-25284)']
 linux - ['[CVE-2020-25284](https://nvd.nist.gov/vuln/detail/CVE-2020-25284)']
   
 linux-secure - ['[CVE-2020-25284](https://nvd.nist.gov/vuln/detail/CVE-2020-25284)']
+  
+linux-aws - ['[CVE-2020-25284](https://nvd.nist.gov/vuln/detail/CVE-2020-25284)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.148-1.ph3.x86_64.rpm | size : 17M , sha256 : b486539f917f82ad27f0bba9a17bee9b5b8cde3f3096662e3acd8243437d8b44 , build time : Wed, 30 Sep 2020 02:57:32 UTC
-  
-linux-aws-devel-4.19.148-1.ph3.x86_64.rpm | size : 16M , sha256 : a58493e07e07f396a70744911c5c4d18e9d765a183582d604d080dfe45065532 , build time : Wed, 30 Sep 2020 02:57:32 UTC
-  
-linux-aws-docs-4.19.148-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 7a1c6c75e7981c36169aaee45b9ec694bafabb349c7c772d984e36b2f99f8ded , build time : Wed, 30 Sep 2020 02:57:32 UTC
-  
-linux-aws-drivers-gpu-4.19.148-1.ph3.x86_64.rpm | size : 1.5M , sha256 : 5531503404e5c08078e877d31d81edb2fadc55cdd27519d39af493e61e436643 , build time : Wed, 30 Sep 2020 02:57:32 UTC
-  
-linux-aws-hmacgen-4.19.148-1.ph3.x86_64.rpm | size : 20K , sha256 : a90c99a6f4f4c2390bfc6ef86a098ad34d82551688e1b9b413a09fcb9c5a6f0f , build time : Wed, 30 Sep 2020 02:57:32 UTC
-  
-linux-aws-oprofile-4.19.148-1.ph3.x86_64.rpm | size : 36K , sha256 : ed327784517ca9481e7ad4164f5babf0faac576616b0710811f139d40af7211b , build time : Wed, 30 Sep 2020 02:57:32 UTC
-  
-linux-aws-sound-4.19.148-1.ph3.x86_64.rpm | size : 244K , sha256 : 2218aeb4d2fe2832f11fee0033700af7e158150aa2bd33ff1b99f72a6e01528b , build time : Wed, 30 Sep 2020 02:57:32 UTC
   
 linux-esx-4.19.148-1.ph3.x86_64.rpm | size : 11M , sha256 : 263ac71ac9120286a6b06a2ab9d5bcd8f66050e3379531da9170b9d5cfd758a7 , build time : Wed, 30 Sep 2020 04:25:56 UTC
   
@@ -147,3 +133,17 @@ linux-secure-docs-4.19.148-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 470b1b59fee
 linux-secure-hmacgen-4.19.148-1.ph3.x86_64.rpm | size : 28K , sha256 : 88a3aa98d56301faa3730a03c42aeb664c0edf722e8d76c2115f9cf13807bed0 , build time : Wed, 30 Sep 2020 02:53:59 UTC
   
 linux-secure-lkcm-4.19.148-1.ph3.x86_64.rpm | size : 28K , sha256 : e95c6810c4ce6d8bd10b62588c63689fe083ecc2218df3bcf40858bfec6990aa , build time : Wed, 30 Sep 2020 02:53:59 UTC
+  
+linux-aws-4.19.148-1.ph3.x86_64.rpm | size : 17M , sha256 : b486539f917f82ad27f0bba9a17bee9b5b8cde3f3096662e3acd8243437d8b44 , build time : Wed, 30 Sep 2020 02:57:32 UTC
+  
+linux-aws-devel-4.19.148-1.ph3.x86_64.rpm | size : 16M , sha256 : a58493e07e07f396a70744911c5c4d18e9d765a183582d604d080dfe45065532 , build time : Wed, 30 Sep 2020 02:57:32 UTC
+  
+linux-aws-docs-4.19.148-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 7a1c6c75e7981c36169aaee45b9ec694bafabb349c7c772d984e36b2f99f8ded , build time : Wed, 30 Sep 2020 02:57:32 UTC
+  
+linux-aws-drivers-gpu-4.19.148-1.ph3.x86_64.rpm | size : 1.5M , sha256 : 5531503404e5c08078e877d31d81edb2fadc55cdd27519d39af493e61e436643 , build time : Wed, 30 Sep 2020 02:57:32 UTC
+  
+linux-aws-hmacgen-4.19.148-1.ph3.x86_64.rpm | size : 20K , sha256 : a90c99a6f4f4c2390bfc6ef86a098ad34d82551688e1b9b413a09fcb9c5a6f0f , build time : Wed, 30 Sep 2020 02:57:32 UTC
+  
+linux-aws-oprofile-4.19.148-1.ph3.x86_64.rpm | size : 36K , sha256 : ed327784517ca9481e7ad4164f5babf0faac576616b0710811f139d40af7211b , build time : Wed, 30 Sep 2020 02:57:32 UTC
+  
+linux-aws-sound-4.19.148-1.ph3.x86_64.rpm | size : 244K , sha256 : 2218aeb4d2fe2832f11fee0033700af7e158150aa2bd33ff1b99f72a6e01528b , build time : Wed, 30 Sep 2020 02:57:32 UTC
