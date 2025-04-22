@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3', 'cups', 'u-boot', 'containerd'] packages of Photon OS have been released.
+Updates of ['python3', 'u-boot', 'containerd', 'cups'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,9 +29,9 @@ u-boot - ['[CVE-2022-2347](https://nvd.nist.gov/vuln/detail/CVE-2022-2347)']
 
 ### Moderate
   
-cups - ['[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)', '[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
-  
 containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+  
+cups - ['[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)', '[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
 
 ## Solution
   
@@ -63,10 +63,6 @@ python3-tools-3.10.0-10.ph4.x86_64.rpm | size : 148K , sha256 : a6ee222e14e59ea2
   
 python3-xml-3.10.0-10.ph4.x86_64.rpm | size : 96K , sha256 : 470a11b3a2e42a21b6e069eb83c61317f90ee17cce0758d6aa11c7c5f56a3afc , build time : Tue, 07 Feb 2023 18:17:02 UTC
   
-cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
-  
-cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
-  
 u-boot-2020.07-7.ph4.aarch64.rpm | size : 16K , sha256 : d6a12bb512be80279cd1dd4701f4ed270354809e65f32af5a4ec2eea8a5f6ff7 , build time : Tue, 07 Feb 2023 18:19:18 UTC
   
 u-boot-rpi3-2020.07-7.ph4.aarch64.rpm | size : 232K , sha256 : 1a1cdd8c1d94850c2fbe5fcc9ebae9882f1036ce8b157492dcd4b3c146d528b9 , build time : Tue, 07 Feb 2023 18:19:18 UTC
@@ -80,3 +76,7 @@ containerd-1.6.8-3.ph4.x86_64.rpm | size : 23M , sha256 : 547d85db78dfe251b22c89
 containerd-doc-1.6.8-3.ph4.x86_64.rpm | size : 20K , sha256 : e4671444cddec2dc2f01b5a4acc6bbcdcaccb6e84293c651fb291bef6c1d16a0 , build time : Tue, 07 Feb 2023 18:37:32 UTC
   
 containerd-extras-1.6.8-3.ph4.x86_64.rpm | size : 12M , sha256 : 51968b82c7ff2de925ec94b3cf9b0591ab1c0351f96a75cf72973919e40db5e1 , build time : Tue, 07 Feb 2023 18:37:32 UTC
+  
+cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
+  
+cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
