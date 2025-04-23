@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python-jinja2', 'python-webob', 'python-gevent', 'python-tornado', 'python3-gevent', 'python-requests', 'python-virtualenv', 'python-werkzeug'] packages of Photon OS have been released.
+Updates of ['python-jinja2', 'python-gevent', 'python-tornado', 'python-virtualenv', 'python-webob', 'python-werkzeug', 'python3-gevent', 'python-requests'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical

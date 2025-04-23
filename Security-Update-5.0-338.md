@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0338
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Important']
   
 Issue date      : 2024-08-02
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['python3-dnspython'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Important
   
 python3-dnspython - ['[CVE-2023-29483](https://nvd.nist.gov/vuln/detail/CVE-2023-29483)']
 
