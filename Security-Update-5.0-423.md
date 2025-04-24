@@ -25,7 +25,7 @@ Updates of ['ruby', 'wireshark'] packages of Photon OS have been released.
   
 ruby - ['[CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)']
   
-wireshark - ['[CVE-2024-11595](https://nvd.nist.gov/vuln/detail/CVE-2024-11595)', '[CVE-2024-11596](https://nvd.nist.gov/vuln/detail/CVE-2024-11596)']
+wireshark - ['[CVE-2024-11596](https://nvd.nist.gov/vuln/detail/CVE-2024-11596)', '[CVE-2024-11595](https://nvd.nist.gov/vuln/detail/CVE-2024-11595)']
 
 ## Solution
   
