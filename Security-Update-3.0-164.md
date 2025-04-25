@@ -25,7 +25,7 @@ Updates of ['libgd', 'librepo', 'postgresql'] packages of Photon OS have been re
   
 librepo - ['[CVE-2020-14352](https://nvd.nist.gov/vuln/detail/CVE-2020-14352)']
   
-postgresql - ['[CVE-2020-25695](https://nvd.nist.gov/vuln/detail/CVE-2020-25695)', '[CVE-2020-25694](https://nvd.nist.gov/vuln/detail/CVE-2020-25694)']
+postgresql - ['[CVE-2020-25694](https://nvd.nist.gov/vuln/detail/CVE-2020-25694)', '[CVE-2020-25695](https://nvd.nist.gov/vuln/detail/CVE-2020-25695)']
 
 ### Moderate
   
