@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-aws', 'pkg-config', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['pkg-config', 'linux-secure', 'linux-esx', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+pkg-config - ['[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)', '[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)']
+  
+linux-secure - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
   
 linux-esx - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
   
-linux-aws - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
+linux-aws - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
   
-pkg-config - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)']
-  
-linux-rt - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-rt - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
 
 ### Moderate
   
@@ -47,6 +47,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+pkg-config-0.29.2-4.ph4.x86_64.rpm | size : 240K , sha256 : 32220ddc60abaa80e8fdf9bd15df1cb566dbfc492af25e909e6fc38de6cf68d8 , build time : Tue, 25 Jan 2022 04:59:14 UTC
   
 linux-secure-5.10.93-1.ph4.x86_64.rpm | size : 26M , sha256 : ae474bf8530a4601d7b2e905d198aa3a2653a5f84f1cebb648b86792f6c0addb , build time : Tue, 25 Jan 2022 06:40:42 UTC
   
@@ -71,8 +73,6 @@ linux-aws-drivers-gpu-5.10.93-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 48d5aeb8
 linux-aws-oprofile-5.10.93-1.ph4.x86_64.rpm | size : 40K , sha256 : 831859a57143c2f23c130e604631d91e63427764e5819b0b2d0507bc4f8991dd , build time : Tue, 25 Jan 2022 05:01:03 UTC
   
 linux-aws-sound-5.10.93-1.ph4.x86_64.rpm | size : 256K , sha256 : c2b74c3ae9e7e49b95cd9c6c575896bdb36376e1981618ddd98c8d5f8fca8024 , build time : Tue, 25 Jan 2022 05:01:03 UTC
-  
-pkg-config-0.29.2-4.ph4.x86_64.rpm | size : 240K , sha256 : 32220ddc60abaa80e8fdf9bd15df1cb566dbfc492af25e909e6fc38de6cf68d8 , build time : Tue, 25 Jan 2022 04:59:14 UTC
   
 linux-rt-5.10.93-1.ph4.x86_64.rpm | size : 28M , sha256 : 59e545fad8610e634548b39dfe7fa527afb05ad97508bc49b8273a71e9c445ec , build time : Tue, 25 Jan 2022 06:41:03 UTC
   
