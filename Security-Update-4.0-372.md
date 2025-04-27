@@ -31,11 +31,11 @@ linux-secure - ['[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)
 
 ### Moderate
   
-linux-aws - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)']
+linux-aws - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
   
-linux-rt - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)']
+linux-rt - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
   
-linux-secure - ['[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)', '[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)']
+linux-secure - ['[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)', '[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)']
 
 ## Solution
   
