@@ -18,30 +18,30 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-rt - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
-linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
-  
 linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+  
+linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
 
 ### Moderate
   
 linux-rt - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
   
-linux-secure - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
-  
 linux - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+  
+linux-secure - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-rt-6.1.77-1.ph5.x86_64.rpm | size : 33M , sha256 : b7643921db2265dc5da2dd9a331877567319cebe9adcabdafc6c7f1d459982c0 , build time : Wed, 14 Feb 2024 06:27:44 UTC
@@ -89,12 +89,6 @@ linux-rt-drivers-intel-ice-docs-1.12.7-1.0601077001.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.13.7-1.0601077001.ph5.x86_64.rpm | size : 12K , sha256 : bceec397a93b110d20e30bf5aa9ae3f006a83a7fa088844e83812a20590f4bf8 , build time : Wed, 14 Feb 2024 05:36:51 UTC
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601077001.ph5.x86_64.rpm | size : 12K , sha256 : 9cee54a37e686bb8eb0a38a719cfc2ae4c9f8b7d0d861d9a04191f17d43da428 , build time : Wed, 14 Feb 2024 05:36:53 UTC
-  
-linux-secure-6.1.77-1.ph5.x86_64.rpm | size : 30M , sha256 : 1ede2b62a469927d0bf7dca7945d1a6c72725b9e3942357c24bf5d5affe4fada , build time : Wed, 14 Feb 2024 06:27:39 UTC
-  
-linux-secure-devel-6.1.77-1.ph5.x86_64.rpm | size : 12M , sha256 : c13b1dd81b77e065731f80ec83d88d146f617ec7faea76ded05d7d2e309ab04a , build time : Wed, 14 Feb 2024 04:15:44 UTC
-  
-linux-secure-docs-6.1.77-1.ph5.x86_64.rpm | size : 9.3M , sha256 : df6a4018e04cf2b1bd183233268f63024b9abed794f20c89d4dca99b52ac3bb2 , build time : Wed, 14 Feb 2024 04:15:44 UTC
   
 linux-6.1.77-1.ph5.x86_64.rpm | size : 36M , sha256 : f730b2d27fbe51e6bd98ff182f27c4154a7694c6b3affa54609a865ba3f5ef85 , build time : Wed, 14 Feb 2024 06:27:04 UTC
   
@@ -169,3 +163,9 @@ linux-secure-devel-6.1.77-1.ph5.x86_64.rpm | size : 12M , sha256 : c13b1dd81b77e
 linux-secure-docs-6.1.77-1.ph5.x86_64.rpm | size : 9.3M , sha256 : df6a4018e04cf2b1bd183233268f63024b9abed794f20c89d4dca99b52ac3bb2 , build time : Wed, 14 Feb 2024 04:15:44 UTC
   
 linux-tools-6.1.77-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 135131892ec66bf2478149160cc082284017b76776531e9339cf74e7a87d68b1 , build time : Wed, 14 Feb 2024 04:15:53 UTC
+  
+linux-secure-6.1.77-1.ph5.x86_64.rpm | size : 30M , sha256 : 1ede2b62a469927d0bf7dca7945d1a6c72725b9e3942357c24bf5d5affe4fada , build time : Wed, 14 Feb 2024 06:27:39 UTC
+  
+linux-secure-devel-6.1.77-1.ph5.x86_64.rpm | size : 12M , sha256 : c13b1dd81b77e065731f80ec83d88d146f617ec7faea76ded05d7d2e309ab04a , build time : Wed, 14 Feb 2024 04:15:44 UTC
+  
+linux-secure-docs-6.1.77-1.ph5.x86_64.rpm | size : 9.3M , sha256 : df6a4018e04cf2b1bd183233268f63024b9abed794f20c89d4dca99b52ac3bb2 , build time : Wed, 14 Feb 2024 04:15:44 UTC

@@ -31,11 +31,11 @@ linux-secure - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-4289
 
 ### Moderate
   
-linux-rt - ['[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)', '[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2022-47946](https://nvd.nist.gov/vuln/detail/CVE-2022-47946)', '[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)']
+linux-rt - ['[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)', '[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)', '[CVE-2022-47946](https://nvd.nist.gov/vuln/detail/CVE-2022-47946)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)']
   
-linux-aws - ['[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)', '[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2022-47946](https://nvd.nist.gov/vuln/detail/CVE-2022-47946)', '[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)']
+linux-aws - ['[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)', '[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)', '[CVE-2022-47946](https://nvd.nist.gov/vuln/detail/CVE-2022-47946)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)']
   
-linux-secure - ['[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)', '[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2022-47946](https://nvd.nist.gov/vuln/detail/CVE-2022-47946)', '[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)']
+linux-secure - ['[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)', '[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)', '[CVE-2022-47946](https://nvd.nist.gov/vuln/detail/CVE-2022-47946)', '[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)', '[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)']
 
 ## Solution
   
