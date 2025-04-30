@@ -33,7 +33,7 @@ shim-signed - ['[CVE-2023-40548](https://nvd.nist.gov/vuln/detail/CVE-2023-40548
 
 ### Moderate
   
-shim-signed - ['[CVE-2023-40546](https://nvd.nist.gov/vuln/detail/CVE-2023-40546)', '[CVE-2023-40549](https://nvd.nist.gov/vuln/detail/CVE-2023-40549)', '[CVE-2023-40550](https://nvd.nist.gov/vuln/detail/CVE-2023-40550)']
+shim-signed - ['[CVE-2023-40546](https://nvd.nist.gov/vuln/detail/CVE-2023-40546)', '[CVE-2023-40550](https://nvd.nist.gov/vuln/detail/CVE-2023-40550)', '[CVE-2023-40549](https://nvd.nist.gov/vuln/detail/CVE-2023-40549)']
 
 ## Solution
   
