@@ -23,7 +23,7 @@ Updates of ['vim', 'libxml2'] packages of Photon OS have been released.
 
 ### Important
   
-vim - ['[CVE-2022-0729](https://nvd.nist.gov/vuln/detail/CVE-2022-0729)', '[CVE-2022-0554](https://nvd.nist.gov/vuln/detail/CVE-2022-0554)', '[CVE-2022-0629](https://nvd.nist.gov/vuln/detail/CVE-2022-0629)', '[CVE-2022-0685](https://nvd.nist.gov/vuln/detail/CVE-2022-0685)']
+vim - ['[CVE-2022-0729](https://nvd.nist.gov/vuln/detail/CVE-2022-0729)', '[CVE-2022-0685](https://nvd.nist.gov/vuln/detail/CVE-2022-0685)', '[CVE-2022-0629](https://nvd.nist.gov/vuln/detail/CVE-2022-0629)', '[CVE-2022-0554](https://nvd.nist.gov/vuln/detail/CVE-2022-0554)']
   
 libxml2 - ['[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)']
 
