@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat9', 'bcc', 'bpftrace', 'expat'] packages of Photon OS have been released.
+Updates of ['apache-tomcat9', 'bpftrace', 'bcc', 'expat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,9 +33,9 @@ expat - ['[CVE-2024-50602](https://nvd.nist.gov/vuln/detail/CVE-2024-50602)']
 
 ### Low
   
-bcc - ['[CVE-2024-2314](https://nvd.nist.gov/vuln/detail/CVE-2024-2314)']
-  
 bpftrace - ['[CVE-2024-2313](https://nvd.nist.gov/vuln/detail/CVE-2024-2313)']
+  
+bcc - ['[CVE-2024-2314](https://nvd.nist.gov/vuln/detail/CVE-2024-2314)']
 
 ## Solution
   
@@ -47,6 +47,8 @@ apache-tomcat9-9.0.98-1.ph4.noarch.rpm | size : 9.1M , sha256 : 90ab52bbf9573dc7
   
 apache-tomcat9-webapps-9.0.98-1.ph4.noarch.rpm | size : 100K , sha256 : 2d47b5f22807d1cde69626fa126796cedc4603679eac4645730abb0f98c2377a , build time : Fri, 03 Jan 2025 19:50:06 UTC
   
+bpftrace-0.16.0-3.ph4.x86_64.rpm | size : 952K , sha256 : 77a41cab1732916c9e62a8166ccd6a6abeff1f4bb89ca5eeb668ec178409d7e7 , build time : Fri, 03 Jan 2025 19:53:13 UTC
+  
 bcc-0.25.0-2.ph4.x86_64.rpm | size : 24M , sha256 : 923b2673cb43be8e5f36c0b68d1f555101f9c459715114ac7d7fc62a1ec7f36a , build time : Fri, 03 Jan 2025 19:50:21 UTC
   
 bcc-devel-0.25.0-2.ph4.x86_64.rpm | size : 572K , sha256 : be74d3dcfb527ee23c7aed29cc935ac73f51aec10d5fdb69d62ec16d7d2f1836 , build time : Fri, 03 Jan 2025 19:50:21 UTC
@@ -54,8 +56,6 @@ bcc-devel-0.25.0-2.ph4.x86_64.rpm | size : 572K , sha256 : be74d3dcfb527ee23c7ae
 bcc-examples-0.25.0-2.ph4.x86_64.rpm | size : 300K , sha256 : 3accc41a0b41f20eb3d1713d3f0b863722ea6ac12636901b339a2462dce6aa93 , build time : Fri, 03 Jan 2025 19:50:21 UTC
   
 bcc-tools-0.25.0-2.ph4.x86_64.rpm | size : 640K , sha256 : 9af6518df25a5cb52a62de1c210ff6d4d6fedc1d4da343fcb5d992446cb0eabd , build time : Fri, 03 Jan 2025 19:50:21 UTC
-  
-bpftrace-0.16.0-3.ph4.x86_64.rpm | size : 952K , sha256 : 77a41cab1732916c9e62a8166ccd6a6abeff1f4bb89ca5eeb668ec178409d7e7 , build time : Fri, 03 Jan 2025 19:53:13 UTC
   
 expat-2.4.9-4.ph4.x86_64.rpm | size : 24K , sha256 : b4903035e01cee3da6fd180bf1146974648b33415c65e89b2a2b61806eb2f743 , build time : Fri, 03 Jan 2025 19:49:38 UTC
   

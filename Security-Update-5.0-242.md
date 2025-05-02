@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['util-linux', 'linux', 'linux-rt', 'httpd', 'linux-secure', 'nghttp2'] packages of Photon OS have been released.
+Updates of ['nghttp2', 'util-linux', 'linux', 'linux-rt', 'httpd', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,9 +35,9 @@ linux-secure - ['[CVE-2023-52452](https://nvd.nist.gov/vuln/detail/CVE-2023-5245
 
 ### Moderate
   
-util-linux - ['[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)', '[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)', '[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)']
-  
 nghttp2 - ['[CVE-2024-28182](https://nvd.nist.gov/vuln/detail/CVE-2024-28182)']
+  
+util-linux - ['[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)', '[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)', '[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)']
 
 ## Solution
   
@@ -45,6 +45,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
+  
+nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
   
 util-linux-2.38-4.ph5.x86_64.rpm | size : 1.8M , sha256 : d321f6df87035917a8019c2253c13372ceebd303a9c1ab152e6831ad589a9d2c , build time : Tue, 09 Apr 2024 13:44:30 UTC
   
@@ -207,7 +211,3 @@ linux-secure-6.1.81-4.ph5.x86_64.rpm | size : 30M , sha256 : de134292bc79d2c9b52
 linux-secure-devel-6.1.81-4.ph5.x86_64.rpm | size : 12M , sha256 : a77bdd46a77dffb9e6dde02723d131b231f116752f9b8e4f5ee4d894de43676d , build time : Tue, 09 Apr 2024 13:47:31 UTC
   
 linux-secure-docs-6.1.81-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 2562339992e45c52a1b6a78c5723c1c33d15e1c1a34c548e8559943ba65261d7 , build time : Tue, 09 Apr 2024 13:47:31 UTC
-  
-nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
-  
-nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
