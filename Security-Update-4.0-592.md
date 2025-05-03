@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'wireshark', 'suricata', 'ruby', 'libvirt', 'linux', 'linux-rt', 'openssl', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'wireshark', 'ruby', 'libvirt', 'linux', 'linux-rt', 'suricata', 'linux-aws', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,7 +35,7 @@ openssl - ['[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
+linux-secure - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
   
 ruby - ['[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)', '[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)']
   
@@ -45,11 +45,11 @@ linux - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CV
   
 linux-rt - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
   
-linux-secure - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
+linux-aws - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
