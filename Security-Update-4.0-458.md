@@ -18,24 +18,24 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-rt - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
   
-linux-secure - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
+linux - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
   
 linux-aws - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
   
-linux - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
+linux-secure - ['[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-secure-5.10.188-2.ph4.x86_64.rpm | size : 26M , sha256 : df834d54b546d9f992d52b14c000ab02177f35b39eb175a35e0adae2d2bb844c , build time : Sun, 27 Aug 2023 04:29:02 UTC
