@@ -23,11 +23,11 @@ Updates of ['grub2'] packages of Photon OS have been released.
 
 ### Important
   
-grub2 - ['[CVE-2022-28736](https://nvd.nist.gov/vuln/detail/CVE-2022-28736)', '[CVE-2022-28735](https://nvd.nist.gov/vuln/detail/CVE-2022-28735)', '[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)', '[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)', '[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)', '[CVE-2022-28733](https://nvd.nist.gov/vuln/detail/CVE-2022-28733)', '[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)']
+grub2 - ['[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)', '[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)', '[CVE-2022-28733](https://nvd.nist.gov/vuln/detail/CVE-2022-28733)', '[CVE-2022-3775](https://nvd.nist.gov/vuln/detail/CVE-2022-3775)', '[CVE-2022-28735](https://nvd.nist.gov/vuln/detail/CVE-2022-28735)', '[CVE-2022-2601](https://nvd.nist.gov/vuln/detail/CVE-2022-2601)', '[CVE-2022-28736](https://nvd.nist.gov/vuln/detail/CVE-2022-28736)']
 
 ### Moderate
   
-grub2 - ['[CVE-2021-3696](https://nvd.nist.gov/vuln/detail/CVE-2021-3696)', '[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
+grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)', '[CVE-2021-3696](https://nvd.nist.gov/vuln/detail/CVE-2021-3696)']
 
 ## Solution
   

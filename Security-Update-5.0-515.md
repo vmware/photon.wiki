@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0515
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-05-02
   
@@ -18,10 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssh'] packages of Photon OS have been released.
+Updates of ['python3-jinja2', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+python3-jinja2 - ['[CVE-2024-56201](https://nvd.nist.gov/vuln/detail/CVE-2024-56201)', '[CVE-2024-56326](https://nvd.nist.gov/vuln/detail/CVE-2024-56326)']
+
 ### Moderate
+  
+python3-jinja2 - ['[CVE-2025-27516](https://nvd.nist.gov/vuln/detail/CVE-2025-27516)']
   
 openssh - ['[CVE-2025-32728](https://nvd.nist.gov/vuln/detail/CVE-2025-32728)']
 
@@ -30,6 +36,8 @@ openssh - ['[CVE-2025-32728](https://nvd.nist.gov/vuln/detail/CVE-2025-32728)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+python3-jinja2-3.1.6-1.ph5.noarch.rpm | size : 308K , sha256 : 4e1cabbde2216ccea25c5fbbe09057f557bc4b99b675b0cdd80f3bce9dae85d5 , build time : Fri, 02 May 2025 07:39:20 UTC
   
 openssh-9.3p2-13.ph5.x86_64.rpm | size : 16K , sha256 : ab7d5c43f398d03a9367aa18413cd5757c109d72f06a492234c7144b340f647b , build time : Fri, 02 May 2025 07:39:24 UTC
   
