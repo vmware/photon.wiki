@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2021-4.0-0079
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2021-08-12
   
@@ -23,7 +23,11 @@ Updates of ['c-ares'] packages of Photon OS have been released.
 
 ### Moderate
   
-c-ares - ['[CVE-2021-3672](https://nvd.nist.gov/vuln/detail/CVE-2021-3672)']
+c-ares - ['[CVE-2023-31130](https://nvd.nist.gov/vuln/detail/CVE-2023-31130)', '[CVE-2021-3672](https://nvd.nist.gov/vuln/detail/CVE-2021-3672)']
+
+### Low
+  
+c-ares - ['[CVE-2023-31124](https://nvd.nist.gov/vuln/detail/CVE-2023-31124)']
 
 ## Solution
   
