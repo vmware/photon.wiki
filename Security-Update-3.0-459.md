@@ -18,27 +18,35 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-esx - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-rt - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux-aws - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux-esx - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-aws - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
   
-linux-secure - ['[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)', '[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)']
+linux-secure - ['[CVE-2022-36123](https://nvd.nist.gov/vuln/detail/CVE-2022-36123)', '[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-4.19.256-2.ph3.x86_64.rpm | size : 11M , sha256 : 81b1e421d3edd9e1ff26228edb6959a57684136fea5687a535da879e319dff10 , build time : Mon, 26 Sep 2022 17:48:08 UTC
+  
+linux-esx-devel-4.19.256-2.ph3.x86_64.rpm | size : 13M , sha256 : dbef24a9504a0b7f91d252a58c3bf8a5a25dc4b395f8602e0680ce78528dc2de , build time : Mon, 26 Sep 2022 16:58:01 UTC
+  
+linux-esx-docs-4.19.256-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 9624b9ffe0b9771f5fc1a773155528f25b6f5fb64aa81c3a2106fa3941eeb1fc , build time : Mon, 26 Sep 2022 16:58:01 UTC
+  
+linux-esx-hmacgen-4.19.256-2.ph3.x86_64.rpm | size : 44K , sha256 : db7a739b93e278e1c1f5684cc262271b925e04888510342a79cb69c4293550ba , build time : Mon, 26 Sep 2022 16:58:01 UTC
   
 linux-rt-4.19.256-3.ph3.x86_64.rpm | size : 22M , sha256 : f13afe172e2c58b3d1766747cdf5b6168d986264969a397070ada4c8a951d87d , build time : Mon, 26 Sep 2022 17:47:49 UTC
   
@@ -117,14 +125,6 @@ linux-aws-hmacgen-4.19.256-2.ph3.x86_64.rpm | size : 28K , sha256 : 4cf10f5b0573
 linux-aws-oprofile-4.19.256-2.ph3.x86_64.rpm | size : 44K , sha256 : 71e8bbbf6b39b589f78bf0ba90f1fe179207e8b9a41753a9a001779e093e54b0 , build time : Mon, 26 Sep 2022 17:01:55 UTC
   
 linux-aws-sound-4.19.256-2.ph3.x86_64.rpm | size : 256K , sha256 : 102624e8920f66767c24fd983a8f51e9b88bccd902666150cd7beadd230a6fa9 , build time : Mon, 26 Sep 2022 17:01:55 UTC
-  
-linux-esx-4.19.256-2.ph3.x86_64.rpm | size : 11M , sha256 : 81b1e421d3edd9e1ff26228edb6959a57684136fea5687a535da879e319dff10 , build time : Mon, 26 Sep 2022 17:48:08 UTC
-  
-linux-esx-devel-4.19.256-2.ph3.x86_64.rpm | size : 13M , sha256 : dbef24a9504a0b7f91d252a58c3bf8a5a25dc4b395f8602e0680ce78528dc2de , build time : Mon, 26 Sep 2022 16:58:01 UTC
-  
-linux-esx-docs-4.19.256-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 9624b9ffe0b9771f5fc1a773155528f25b6f5fb64aa81c3a2106fa3941eeb1fc , build time : Mon, 26 Sep 2022 16:58:01 UTC
-  
-linux-esx-hmacgen-4.19.256-2.ph3.x86_64.rpm | size : 44K , sha256 : db7a739b93e278e1c1f5684cc262271b925e04888510342a79cb69c4293550ba , build time : Mon, 26 Sep 2022 16:58:01 UTC
   
 linux-secure-4.19.256-2.ph3.x86_64.rpm | size : 24M , sha256 : c137ea18f95709972c239ebab7dc37eee75680139443534d4f7f11957808ca3d , build time : Mon, 26 Sep 2022 17:50:01 UTC
   

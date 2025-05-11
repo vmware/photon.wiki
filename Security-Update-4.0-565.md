@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'unbound', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'unbound'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-rt - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
-unbound - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
-  
 linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-aws - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+  
+unbound - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)']
 
 ## Solution
   
@@ -45,12 +45,6 @@ linux-rt-5.10.209-2.ph4.x86_64.rpm | size : 31M , sha256 : 99f78b13628108e7a94fc
 linux-rt-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : 49ea0a9f85262541cb40d2408e0f679a3b09dce0e093aea8a2fbe02c7a84ebd9 , build time : Wed, 14 Feb 2024 17:33:32 UTC
   
 linux-rt-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a7ed9288f0cc3b51d3d8f8ed20f444678abddeff4c37f46a003f408ef2f2238 , build time : Wed, 14 Feb 2024 17:33:32 UTC
-  
-unbound-1.16.3-1.ph4.x86_64.rpm | size : 828K , sha256 : 98bbdd1f08f20a091a0ba2f0ed3b346edbad77adfc470bb35b51659f3c48b715 , build time : Wed, 14 Feb 2024 17:33:22 UTC
-  
-unbound-devel-1.16.3-1.ph4.x86_64.rpm | size : 20K , sha256 : 2518426cf37b86ab27135ce3d78da33ba1387addb8235f1f0c33517a720ff4e2 , build time : Wed, 14 Feb 2024 17:33:22 UTC
-  
-unbound-docs-1.16.3-1.ph4.x86_64.rpm | size : 76K , sha256 : d6845cc444bca34ed06acc8ed8b4d5edfabc4cbc02fd65ec3a2994fcbea826c3 , build time : Wed, 14 Feb 2024 17:33:22 UTC
   
 linux-5.10.209-2.ph4.x86_64.rpm | size : 32M , sha256 : 7a943f718790a48eb5a86591714d5fcbc7faa7c57cad7e800ce0449d2aae7e55 , build time : Wed, 14 Feb 2024 20:25:38 UTC
   
@@ -117,3 +111,9 @@ linux-secure-5.10.209-2.ph4.x86_64.rpm | size : 26M , sha256 : 96823670e801e9627
 linux-secure-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : b96052f3c208795b772c05e2ff793db34aed0bda572999e5d90b6e74704865f7 , build time : Wed, 14 Feb 2024 17:33:29 UTC
   
 linux-secure-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bd73f956b883b10ce5b01e6da92dfe209d7cdd1a5f227e8babb05f840b695d83 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+unbound-1.16.3-1.ph4.x86_64.rpm | size : 828K , sha256 : 98bbdd1f08f20a091a0ba2f0ed3b346edbad77adfc470bb35b51659f3c48b715 , build time : Wed, 14 Feb 2024 17:33:22 UTC
+  
+unbound-devel-1.16.3-1.ph4.x86_64.rpm | size : 20K , sha256 : 2518426cf37b86ab27135ce3d78da33ba1387addb8235f1f0c33517a720ff4e2 , build time : Wed, 14 Feb 2024 17:33:22 UTC
+  
+unbound-docs-1.16.3-1.ph4.x86_64.rpm | size : 76K , sha256 : d6845cc444bca34ed06acc8ed8b4d5edfabc4cbc02fd65ec3a2994fcbea826c3 , build time : Wed, 14 Feb 2024 17:33:22 UTC

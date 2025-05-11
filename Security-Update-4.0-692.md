@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'runc', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['runc', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
@@ -39,6 +39,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+runc-1.1.14-1.ph4.x86_64.rpm | size : 3.2M , sha256 : ad6402d55757e542fedf4984ee3e511bc2978180cd921cc8b80437db17fd37fb , build time : Fri, 13 Sep 2024 04:48:22 UTC
+  
+runc-doc-1.1.14-1.ph4.x86_64.rpm | size : 20K , sha256 : 2f4933a6a8f5bb087dcbe5204d4731a62cadb024204123cbad7b9f21377b4773 , build time : Fri, 13 Sep 2024 04:48:22 UTC
   
 linux-5.10.224-7.ph4.x86_64.rpm | size : 32M , sha256 : 6e629e13799533d5f71c7d7b173e20567b339ee088b230cd39ce0479d5079c8d , build time : Fri, 13 Sep 2024 06:06:41 UTC
   
@@ -93,10 +97,6 @@ linux-aws-drivers-gpu-5.10.224-5.ph4.x86_64.rpm | size : 2.3M , sha256 : dc72db5
 linux-aws-oprofile-5.10.224-5.ph4.x86_64.rpm | size : 52K , sha256 : 2f3982eae4a0213097ee56d0b6c96c07accc32ee3c84aa698ab4c57cfc815fc3 , build time : Fri, 13 Sep 2024 04:48:31 UTC
   
 linux-aws-sound-5.10.224-5.ph4.x86_64.rpm | size : 276K , sha256 : 5f233030483ea939b0497bd47f4bac167dfb69745a58bfc9f8f581911dad5f94 , build time : Fri, 13 Sep 2024 04:48:31 UTC
-  
-runc-1.1.14-1.ph4.x86_64.rpm | size : 3.2M , sha256 : ad6402d55757e542fedf4984ee3e511bc2978180cd921cc8b80437db17fd37fb , build time : Fri, 13 Sep 2024 04:48:22 UTC
-  
-runc-doc-1.1.14-1.ph4.x86_64.rpm | size : 20K , sha256 : 2f4933a6a8f5bb087dcbe5204d4731a62cadb024204123cbad7b9f21377b4773 , build time : Fri, 13 Sep 2024 04:48:22 UTC
   
 linux-secure-5.10.224-5.ph4.x86_64.rpm | size : 26M , sha256 : d2ae5947b9554e9b9888fa7c3ba406735e342a0c20b7e08b7075a0889c1809ac , build time : Fri, 13 Sep 2024 06:07:33 UTC
   

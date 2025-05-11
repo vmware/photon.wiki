@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'redis', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'redis'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
-redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
-  
 linux - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-secure - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
+  
+redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
 
 ## Solution
   
@@ -45,8 +45,6 @@ linux-rt-5.10.118-19.ph4.x86_64.rpm | size : 29M , sha256 : 3cbd226787d858a1730b
 linux-rt-devel-5.10.118-19.ph4.x86_64.rpm | size : 12M , sha256 : 44daf8ce3ee39bf7f7da4d01fab46f34b1669164d306f69a720e03264dfd0fbc , build time : Tue, 16 Aug 2022 17:00:11 UTC
   
 linux-rt-docs-5.10.118-19.ph4.x86_64.rpm | size : 7.8M , sha256 : f724724d32c647419a23c6987c1f30915bb5e7868d76c0aa91080254a3ec35c1 , build time : Tue, 16 Aug 2022 17:00:11 UTC
-  
-redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-5.10.118-14.ph4.x86_64.rpm | size : 30M , sha256 : e640ae6d689e90b5a1efc65f91b56774863f49ae37edb38e09351ae850d1f2ea , build time : Tue, 16 Aug 2022 18:47:56 UTC
   
@@ -115,3 +113,5 @@ linux-secure-5.10.118-10.ph4.x86_64.rpm | size : 26M , sha256 : 8b0d20c45fffe201
 linux-secure-devel-5.10.118-10.ph4.x86_64.rpm | size : 12M , sha256 : 89e8ae9eee13d9a62f6f2f1f9ee5e7b0f7ef21fff359ac2718b7e8287dab6f6c , build time : Tue, 16 Aug 2022 16:59:59 UTC
   
 linux-secure-docs-5.10.118-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 90015e5aec6c963f34876595ae2c4d9d4703e0cfb08640384349ebb13c0bdd20 , build time : Tue, 16 Aug 2022 16:59:59 UTC
+  
+redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC

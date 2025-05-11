@@ -29,7 +29,7 @@ linux-rt - ['[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)']
 
 ### Moderate
   
-linux - ['[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)']
+linux - ['[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)']
   
 unbound - ['[CVE-2024-8508](https://nvd.nist.gov/vuln/detail/CVE-2024-8508)']
 

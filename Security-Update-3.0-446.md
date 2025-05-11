@@ -18,32 +18,32 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)']
+linux-esx - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)']
   
-linux - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)', '[CVE-2022-3635](https://nvd.nist.gov/vuln/detail/CVE-2022-3635)', '[CVE-2022-20422](https://nvd.nist.gov/vuln/detail/CVE-2022-20422)', '[CVE-2022-20566](https://nvd.nist.gov/vuln/detail/CVE-2022-20566)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)']
+linux-rt - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)']
   
-linux-aws - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)']
+linux - ['[CVE-2022-3635](https://nvd.nist.gov/vuln/detail/CVE-2022-3635)', '[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)', '[CVE-2022-20566](https://nvd.nist.gov/vuln/detail/CVE-2022-20566)', '[CVE-2022-20422](https://nvd.nist.gov/vuln/detail/CVE-2022-20422)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)', '[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)']
   
-linux-esx - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)']
+linux-aws - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)']
   
-linux-secure - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)']
+linux-secure - ['[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)', '[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)', '[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)', '[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)', '[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)']
+linux-esx - ['[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)']
   
-linux - ['[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2022-2380](https://nvd.nist.gov/vuln/detail/CVE-2022-2380)', '[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)', '[CVE-2023-1095](https://nvd.nist.gov/vuln/detail/CVE-2023-1095)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-0812](https://nvd.nist.gov/vuln/detail/CVE-2022-0812)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-2153](https://nvd.nist.gov/vuln/detail/CVE-2022-2153)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-2318](https://nvd.nist.gov/vuln/detail/CVE-2022-2318)']
+linux-rt - ['[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)']
   
-linux-aws - ['[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)']
+linux - ['[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2022-0812](https://nvd.nist.gov/vuln/detail/CVE-2022-0812)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2023-1095](https://nvd.nist.gov/vuln/detail/CVE-2023-1095)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-2380](https://nvd.nist.gov/vuln/detail/CVE-2022-2380)', '[CVE-2022-2318](https://nvd.nist.gov/vuln/detail/CVE-2022-2318)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-2153](https://nvd.nist.gov/vuln/detail/CVE-2022-2153)', '[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)']
   
-linux-esx - ['[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)']
+linux-aws - ['[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)']
   
-linux-secure - ['[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)']
+linux-secure - ['[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)', '[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)', '[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)', '[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)', '[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)', '[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)', '[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)', '[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)', '[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)', '[CVE-2021-4159](https://nvd.nist.gov/vuln/detail/CVE-2021-4159)']
 
 ### Low
   
@@ -53,8 +53,16 @@ linux - ['[CVE-2022-3629](https://nvd.nist.gov/vuln/detail/CVE-2022-3629)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-4.19.256-1.ph3.x86_64.rpm | size : 11M , sha256 : e3fdc8218a6c32c33f548b6dcd503c246b5c4c9d260d1b05ffdc8542b9bc12cb , build time : Tue, 06 Sep 2022 19:32:38 UTC
+  
+linux-esx-devel-4.19.256-1.ph3.x86_64.rpm | size : 13M , sha256 : d076276dba85d09255a13e513a5550bf6c0ef6f817b9054ac73c1d9d9ff3f153 , build time : Tue, 06 Sep 2022 18:35:44 UTC
+  
+linux-esx-docs-4.19.256-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 824d9ff819464789f3d211f60fdf9f85e8a1726816348d6bc2da193758b6feff , build time : Tue, 06 Sep 2022 18:35:44 UTC
+  
+linux-esx-hmacgen-4.19.256-1.ph3.x86_64.rpm | size : 44K , sha256 : ee8512716d566dfcaebbd9a6fda07689a3184c09c0990c5ac6c2a80b3535e42a , build time : Tue, 06 Sep 2022 18:35:44 UTC
   
 linux-rt-4.19.256-1.ph3.x86_64.rpm | size : 22M , sha256 : 38aadd25920ef233790fda2272a935b53c70bc6e7e16304c43291b7d8716a287 , build time : Tue, 06 Sep 2022 19:28:21 UTC
   
@@ -135,14 +143,6 @@ linux-aws-hmacgen-4.19.256-1.ph3.x86_64.rpm | size : 28K , sha256 : 3665b4ee864a
 linux-aws-oprofile-4.19.256-1.ph3.x86_64.rpm | size : 44K , sha256 : 42db3f6aa12fd0ce362922745051f0f2d29d6946d2a7ba078b2a0d4808c92e6d , build time : Tue, 06 Sep 2022 18:40:00 UTC
   
 linux-aws-sound-4.19.256-1.ph3.x86_64.rpm | size : 256K , sha256 : 712ab9cb5a671e676d17e4f7a1e28a1993ad9dace9bd94512c504f8b80eb2899 , build time : Tue, 06 Sep 2022 18:40:00 UTC
-  
-linux-esx-4.19.256-1.ph3.x86_64.rpm | size : 11M , sha256 : e3fdc8218a6c32c33f548b6dcd503c246b5c4c9d260d1b05ffdc8542b9bc12cb , build time : Tue, 06 Sep 2022 19:32:38 UTC
-  
-linux-esx-devel-4.19.256-1.ph3.x86_64.rpm | size : 13M , sha256 : d076276dba85d09255a13e513a5550bf6c0ef6f817b9054ac73c1d9d9ff3f153 , build time : Tue, 06 Sep 2022 18:35:44 UTC
-  
-linux-esx-docs-4.19.256-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 824d9ff819464789f3d211f60fdf9f85e8a1726816348d6bc2da193758b6feff , build time : Tue, 06 Sep 2022 18:35:44 UTC
-  
-linux-esx-hmacgen-4.19.256-1.ph3.x86_64.rpm | size : 44K , sha256 : ee8512716d566dfcaebbd9a6fda07689a3184c09c0990c5ac6c2a80b3535e42a , build time : Tue, 06 Sep 2022 18:35:44 UTC
   
 linux-secure-4.19.256-1.ph3.x86_64.rpm | size : 24M , sha256 : becf07c04b89f820e8c4c1dd0db2bfab87631453575c5efd129b902f4b31e074 , build time : Tue, 06 Sep 2022 19:31:28 UTC
   
