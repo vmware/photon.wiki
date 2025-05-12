@@ -27,7 +27,7 @@ linux - ['[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)']
 
 ### Moderate
   
-linux - ['[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)']
+linux - ['[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)']
   
 openssh - ['[CVE-2025-32728](https://nvd.nist.gov/vuln/detail/CVE-2025-32728)']
 

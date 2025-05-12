@@ -29,7 +29,7 @@ libarchive - ['[CVE-2022-36227](https://nvd.nist.gov/vuln/detail/CVE-2022-36227)
   
 grpc - ['[CVE-2023-33953](https://nvd.nist.gov/vuln/detail/CVE-2023-33953)']
   
-nginx - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)', '[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)']
+nginx - ['[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)', '[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)']
 
 ## Solution
   
