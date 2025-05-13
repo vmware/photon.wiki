@@ -23,11 +23,11 @@ Updates of ['emacs', 'gnuplot'] packages of Photon OS have been released.
 
 ### Important
   
-emacs - ['[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)']
+emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)']
 
 ### Moderate
   
-gnuplot - ['[CVE-2025-31180](https://nvd.nist.gov/vuln/detail/CVE-2025-31180)', '[CVE-2025-31176](https://nvd.nist.gov/vuln/detail/CVE-2025-31176)', '[CVE-2025-31179](https://nvd.nist.gov/vuln/detail/CVE-2025-31179)', '[CVE-2025-31178](https://nvd.nist.gov/vuln/detail/CVE-2025-31178)', '[CVE-2025-31181](https://nvd.nist.gov/vuln/detail/CVE-2025-31181)']
+gnuplot - ['[CVE-2025-31179](https://nvd.nist.gov/vuln/detail/CVE-2025-31179)', '[CVE-2025-31178](https://nvd.nist.gov/vuln/detail/CVE-2025-31178)', '[CVE-2025-31176](https://nvd.nist.gov/vuln/detail/CVE-2025-31176)', '[CVE-2025-31180](https://nvd.nist.gov/vuln/detail/CVE-2025-31180)', '[CVE-2025-31181](https://nvd.nist.gov/vuln/detail/CVE-2025-31181)']
 
 ## Solution
   
