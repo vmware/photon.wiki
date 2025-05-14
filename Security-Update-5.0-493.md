@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['apache-tomcat10', 'apache-tomcat9', 'linux'] packages of Photon OS have been released.
+Updates of ['apache-tomcat9', 'apache-tomcat10', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-apache-tomcat10 - ['[CVE-2025-24813](https://nvd.nist.gov/vuln/detail/CVE-2025-24813)']
-  
 apache-tomcat9 - ['[CVE-2025-24813](https://nvd.nist.gov/vuln/detail/CVE-2025-24813)']
+  
+apache-tomcat10 - ['[CVE-2025-24813](https://nvd.nist.gov/vuln/detail/CVE-2025-24813)']
 
 ### Moderate
   
