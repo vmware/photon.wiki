@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat9', 'linux-aws', 'linux', 'apr'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'apr', 'apache-tomcat9'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,17 +27,17 @@ linux - ['[CVE-2024-35965](https://nvd.nist.gov/vuln/detail/CVE-2024-35965)']
 
 ### Important
   
-apache-tomcat9 - ['[CVE-2024-34750](https://nvd.nist.gov/vuln/detail/CVE-2024-34750)']
+linux - ['[CVE-2024-50262](https://nvd.nist.gov/vuln/detail/CVE-2024-50262)', '[CVE-2024-35973](https://nvd.nist.gov/vuln/detail/CVE-2024-35973)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2024-49983](https://nvd.nist.gov/vuln/detail/CVE-2024-49983)', '[CVE-2024-49967](https://nvd.nist.gov/vuln/detail/CVE-2024-49967)', '[CVE-2024-50228](https://nvd.nist.gov/vuln/detail/CVE-2024-50228)', '[CVE-2024-26857](https://nvd.nist.gov/vuln/detail/CVE-2024-26857)', '[CVE-2024-50083](https://nvd.nist.gov/vuln/detail/CVE-2024-50083)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-46854](https://nvd.nist.gov/vuln/detail/CVE-2024-46854)', '[CVE-2024-26921](https://nvd.nist.gov/vuln/detail/CVE-2024-26921)', '[CVE-2024-50115](https://nvd.nist.gov/vuln/detail/CVE-2024-50115)', '[CVE-2024-50131](https://nvd.nist.gov/vuln/detail/CVE-2024-50131)']
   
 linux-aws - ['[CVE-2024-46854](https://nvd.nist.gov/vuln/detail/CVE-2024-46854)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)']
   
-linux - ['[CVE-2024-50228](https://nvd.nist.gov/vuln/detail/CVE-2024-50228)', '[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2024-50115](https://nvd.nist.gov/vuln/detail/CVE-2024-50115)', '[CVE-2024-50083](https://nvd.nist.gov/vuln/detail/CVE-2024-50083)', '[CVE-2024-26921](https://nvd.nist.gov/vuln/detail/CVE-2024-26921)', '[CVE-2024-49983](https://nvd.nist.gov/vuln/detail/CVE-2024-49983)', '[CVE-2024-35973](https://nvd.nist.gov/vuln/detail/CVE-2024-35973)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-26857](https://nvd.nist.gov/vuln/detail/CVE-2024-26857)', '[CVE-2024-46854](https://nvd.nist.gov/vuln/detail/CVE-2024-46854)', '[CVE-2024-50131](https://nvd.nist.gov/vuln/detail/CVE-2024-50131)', '[CVE-2024-50262](https://nvd.nist.gov/vuln/detail/CVE-2024-50262)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-49967](https://nvd.nist.gov/vuln/detail/CVE-2024-49967)']
+apache-tomcat9 - ['[CVE-2024-34750](https://nvd.nist.gov/vuln/detail/CVE-2024-34750)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-43829](https://nvd.nist.gov/vuln/detail/CVE-2024-43829)']
+linux - ['[CVE-2024-49973](https://nvd.nist.gov/vuln/detail/CVE-2024-49973)', '[CVE-2024-50024](https://nvd.nist.gov/vuln/detail/CVE-2024-50024)', '[CVE-2024-50006](https://nvd.nist.gov/vuln/detail/CVE-2024-50006)', '[CVE-2024-50134](https://nvd.nist.gov/vuln/detail/CVE-2024-50134)', '[CVE-2024-49993](https://nvd.nist.gov/vuln/detail/CVE-2024-49993)', '[CVE-2024-50117](https://nvd.nist.gov/vuln/detail/CVE-2024-50117)', '[CVE-2024-50040](https://nvd.nist.gov/vuln/detail/CVE-2024-50040)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-50072](https://nvd.nist.gov/vuln/detail/CVE-2024-50072)', '[CVE-2024-50058](https://nvd.nist.gov/vuln/detail/CVE-2024-50058)', '[CVE-2024-50202](https://nvd.nist.gov/vuln/detail/CVE-2024-50202)', '[CVE-2024-50082](https://nvd.nist.gov/vuln/detail/CVE-2024-50082)', '[CVE-2024-49959](https://nvd.nist.gov/vuln/detail/CVE-2024-49959)', '[CVE-2024-50095](https://nvd.nist.gov/vuln/detail/CVE-2024-50095)', '[CVE-2024-50201](https://nvd.nist.gov/vuln/detail/CVE-2024-50201)', '[CVE-2024-50045](https://nvd.nist.gov/vuln/detail/CVE-2024-50045)', '[CVE-2024-50039](https://nvd.nist.gov/vuln/detail/CVE-2024-50039)', '[CVE-2024-50049](https://nvd.nist.gov/vuln/detail/CVE-2024-50049)', '[CVE-2024-50142](https://nvd.nist.gov/vuln/detail/CVE-2024-50142)', '[CVE-2024-27072](https://nvd.nist.gov/vuln/detail/CVE-2024-27072)', '[CVE-2024-50008](https://nvd.nist.gov/vuln/detail/CVE-2024-50008)', '[CVE-2024-43829](https://nvd.nist.gov/vuln/detail/CVE-2024-43829)', '[CVE-2024-50185](https://nvd.nist.gov/vuln/detail/CVE-2024-50185)', '[CVE-2024-50251](https://nvd.nist.gov/vuln/detail/CVE-2024-50251)', '[CVE-2024-47674](https://nvd.nist.gov/vuln/detail/CVE-2024-47674)', '[CVE-2024-50001](https://nvd.nist.gov/vuln/detail/CVE-2024-50001)', '[CVE-2024-49975](https://nvd.nist.gov/vuln/detail/CVE-2024-49975)', '[CVE-2024-50010](https://nvd.nist.gov/vuln/detail/CVE-2024-50010)', '[CVE-2024-50237](https://nvd.nist.gov/vuln/detail/CVE-2024-50237)', '[CVE-2024-46695](https://nvd.nist.gov/vuln/detail/CVE-2024-46695)', '[CVE-2024-50148](https://nvd.nist.gov/vuln/detail/CVE-2024-50148)', '[CVE-2024-49955](https://nvd.nist.gov/vuln/detail/CVE-2024-49955)', '[CVE-2024-50167](https://nvd.nist.gov/vuln/detail/CVE-2024-50167)', '[CVE-2024-50015](https://nvd.nist.gov/vuln/detail/CVE-2024-50015)', '[CVE-2024-50046](https://nvd.nist.gov/vuln/detail/CVE-2024-50046)', '[CVE-2024-50179](https://nvd.nist.gov/vuln/detail/CVE-2024-50179)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)']
   
-linux - ['[CVE-2024-50251](https://nvd.nist.gov/vuln/detail/CVE-2024-50251)', '[CVE-2024-50046](https://nvd.nist.gov/vuln/detail/CVE-2024-50046)', '[CVE-2024-50185](https://nvd.nist.gov/vuln/detail/CVE-2024-50185)', '[CVE-2024-27072](https://nvd.nist.gov/vuln/detail/CVE-2024-27072)', '[CVE-2024-50040](https://nvd.nist.gov/vuln/detail/CVE-2024-50040)', '[CVE-2024-50015](https://nvd.nist.gov/vuln/detail/CVE-2024-50015)', '[CVE-2024-49973](https://nvd.nist.gov/vuln/detail/CVE-2024-49973)', '[CVE-2024-50049](https://nvd.nist.gov/vuln/detail/CVE-2024-50049)', '[CVE-2024-50167](https://nvd.nist.gov/vuln/detail/CVE-2024-50167)', '[CVE-2024-47674](https://nvd.nist.gov/vuln/detail/CVE-2024-47674)', '[CVE-2024-49975](https://nvd.nist.gov/vuln/detail/CVE-2024-49975)', '[CVE-2024-50045](https://nvd.nist.gov/vuln/detail/CVE-2024-50045)', '[CVE-2024-43829](https://nvd.nist.gov/vuln/detail/CVE-2024-43829)', '[CVE-2024-50201](https://nvd.nist.gov/vuln/detail/CVE-2024-50201)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-49955](https://nvd.nist.gov/vuln/detail/CVE-2024-49955)', '[CVE-2024-50237](https://nvd.nist.gov/vuln/detail/CVE-2024-50237)', '[CVE-2024-50082](https://nvd.nist.gov/vuln/detail/CVE-2024-50082)', '[CVE-2024-50117](https://nvd.nist.gov/vuln/detail/CVE-2024-50117)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-50006](https://nvd.nist.gov/vuln/detail/CVE-2024-50006)', '[CVE-2024-50024](https://nvd.nist.gov/vuln/detail/CVE-2024-50024)', '[CVE-2024-50058](https://nvd.nist.gov/vuln/detail/CVE-2024-50058)', '[CVE-2024-50010](https://nvd.nist.gov/vuln/detail/CVE-2024-50010)', '[CVE-2024-50202](https://nvd.nist.gov/vuln/detail/CVE-2024-50202)', '[CVE-2024-49993](https://nvd.nist.gov/vuln/detail/CVE-2024-49993)', '[CVE-2024-50039](https://nvd.nist.gov/vuln/detail/CVE-2024-50039)', '[CVE-2024-50008](https://nvd.nist.gov/vuln/detail/CVE-2024-50008)', '[CVE-2024-50072](https://nvd.nist.gov/vuln/detail/CVE-2024-50072)', '[CVE-2024-50179](https://nvd.nist.gov/vuln/detail/CVE-2024-50179)', '[CVE-2024-50142](https://nvd.nist.gov/vuln/detail/CVE-2024-50142)', '[CVE-2024-50001](https://nvd.nist.gov/vuln/detail/CVE-2024-50001)', '[CVE-2024-46695](https://nvd.nist.gov/vuln/detail/CVE-2024-46695)', '[CVE-2024-50134](https://nvd.nist.gov/vuln/detail/CVE-2024-50134)', '[CVE-2024-49959](https://nvd.nist.gov/vuln/detail/CVE-2024-49959)', '[CVE-2024-50148](https://nvd.nist.gov/vuln/detail/CVE-2024-50148)', '[CVE-2024-50095](https://nvd.nist.gov/vuln/detail/CVE-2024-50095)']
+linux-aws - ['[CVE-2024-43829](https://nvd.nist.gov/vuln/detail/CVE-2024-43829)']
   
 apr - ['[CVE-2023-49582](https://nvd.nist.gov/vuln/detail/CVE-2023-49582)']
 
@@ -49,24 +49,8 @@ linux - ['[CVE-2024-50044](https://nvd.nist.gov/vuln/detail/CVE-2024-50044)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-apache-tomcat9-9.0.97-1.ph4.noarch.rpm | size : 9.1M , sha256 : a2ae43b548333920392914ea4fb662e696aa2412b2c86c6ea19b61a105a45b7a , build time : Thu, 14 Nov 2024 14:50:06 UTC
-  
-apache-tomcat9-webapps-9.0.97-1.ph4.noarch.rpm | size : 100K , sha256 : f9209615bddfb4fe05385e1555a854b55ce5e61e95537d9a15912cc779500147 , build time : Thu, 14 Nov 2024 14:50:06 UTC
-  
-linux-aws-5.10.229-1.ph4.x86_64.rpm | size : 25M , sha256 : 855c91b0c97d5b83b2051466a6cf1bdda09c2b274c2245374f679efd09ff395e , build time : Thu, 14 Nov 2024 14:50:11 UTC
-  
-linux-aws-devel-5.10.229-1.ph4.x86_64.rpm | size : 12M , sha256 : 161d671eee4b5627fbf886ecc3b94d6c968a6b2b5062fdb0f03473e4992a9c8c , build time : Thu, 14 Nov 2024 14:50:11 UTC
-  
-linux-aws-docs-5.10.229-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 35229aa0910020560ee085baaeeb6370682a8c403d605bf7b66fe2375558d72f , build time : Thu, 14 Nov 2024 14:50:11 UTC
-  
-linux-aws-drivers-gpu-5.10.229-1.ph4.x86_64.rpm | size : 2.3M , sha256 : c6ce9bd7e2376ad6fff7df75a5e9a9c1f98b3c40e1a87e307fc5e44b42494fed , build time : Thu, 14 Nov 2024 14:50:11 UTC
-  
-linux-aws-oprofile-5.10.229-1.ph4.x86_64.rpm | size : 52K , sha256 : 95f27f83eeea2974f292a3f0b5f3d5a4a3717abb2b6ba7a35791296efec65425 , build time : Thu, 14 Nov 2024 14:50:11 UTC
-  
-linux-aws-sound-5.10.229-1.ph4.x86_64.rpm | size : 276K , sha256 : b386d7d558561457abf8ee806886fb1a6bda0053e7394cc2f142d9866dc5d062 , build time : Thu, 14 Nov 2024 14:50:11 UTC
   
 linux-5.10.229-1.ph4.x86_64.rpm | size : 32M , sha256 : 66c6e2b5a1addedea0e307ddeaf7f6d1b6200c3b25beeb3ff1261bdddb4ec95c , build time : Thu, 14 Nov 2024 16:08:51 UTC
   
@@ -110,6 +94,22 @@ linux-secure-docs-5.10.229-1.ph4.x86_64.rpm | size : 7.8M , sha256 : b9bb855699a
   
 linux-tools-5.10.229-1.ph4.x86_64.rpm | size : 1.7M , sha256 : a38d78123bd8764bf5406351ecb181c51295d21ef3d624938f3d5354e4a59f86 , build time : Thu, 14 Nov 2024 14:50:13 UTC
   
+linux-aws-5.10.229-1.ph4.x86_64.rpm | size : 25M , sha256 : 855c91b0c97d5b83b2051466a6cf1bdda09c2b274c2245374f679efd09ff395e , build time : Thu, 14 Nov 2024 14:50:11 UTC
+  
+linux-aws-devel-5.10.229-1.ph4.x86_64.rpm | size : 12M , sha256 : 161d671eee4b5627fbf886ecc3b94d6c968a6b2b5062fdb0f03473e4992a9c8c , build time : Thu, 14 Nov 2024 14:50:11 UTC
+  
+linux-aws-docs-5.10.229-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 35229aa0910020560ee085baaeeb6370682a8c403d605bf7b66fe2375558d72f , build time : Thu, 14 Nov 2024 14:50:11 UTC
+  
+linux-aws-drivers-gpu-5.10.229-1.ph4.x86_64.rpm | size : 2.3M , sha256 : c6ce9bd7e2376ad6fff7df75a5e9a9c1f98b3c40e1a87e307fc5e44b42494fed , build time : Thu, 14 Nov 2024 14:50:11 UTC
+  
+linux-aws-oprofile-5.10.229-1.ph4.x86_64.rpm | size : 52K , sha256 : 95f27f83eeea2974f292a3f0b5f3d5a4a3717abb2b6ba7a35791296efec65425 , build time : Thu, 14 Nov 2024 14:50:11 UTC
+  
+linux-aws-sound-5.10.229-1.ph4.x86_64.rpm | size : 276K , sha256 : b386d7d558561457abf8ee806886fb1a6bda0053e7394cc2f142d9866dc5d062 , build time : Thu, 14 Nov 2024 14:50:11 UTC
+  
 apr-1.7.2-3.ph4.x86_64.rpm | size : 200K , sha256 : f86b6b7120944aa57c07ec30e7ba8c703b47dd3fb81c1b46b5c30c33b3d6ca9d , build time : Thu, 14 Nov 2024 14:49:35 UTC
   
 apr-devel-1.7.2-3.ph4.x86_64.rpm | size : 208K , sha256 : 14f572e7438c1b7ac722d5bcdbb0f4ebe7e23f75d0ea4bb08e08a39208dedf62 , build time : Thu, 14 Nov 2024 14:49:35 UTC
+  
+apache-tomcat9-9.0.97-1.ph4.noarch.rpm | size : 9.1M , sha256 : a2ae43b548333920392914ea4fb662e696aa2412b2c86c6ea19b61a105a45b7a , build time : Thu, 14 Nov 2024 14:50:06 UTC
+  
+apache-tomcat9-webapps-9.0.97-1.ph4.noarch.rpm | size : 100K , sha256 : f9209615bddfb4fe05385e1555a854b55ce5e61e95537d9a15912cc779500147 , build time : Thu, 14 Nov 2024 14:50:06 UTC
