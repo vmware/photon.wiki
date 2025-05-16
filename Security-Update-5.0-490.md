@@ -25,7 +25,7 @@ Updates of ['postgresql15', 'libxslt', 'postgresql14', 'postgresql13'] packages 
   
 postgresql15 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
   
-libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
+libxslt - ['[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)', '[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)']
   
 postgresql14 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
   

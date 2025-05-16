@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['grub2', 'lua', 'wireshark'] packages of Photon OS have been released.
+Updates of ['wireshark', 'grub2', 'lua'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,15 +27,19 @@ grub2 - ['[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)']
 
 ### Moderate
   
-lua - ['[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)']
+wireshark - ['[CVE-2023-0666](https://nvd.nist.gov/vuln/detail/CVE-2023-0666)', '[CVE-2023-0667](https://nvd.nist.gov/vuln/detail/CVE-2023-0667)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
   
-wireshark - ['[CVE-2023-0666](https://nvd.nist.gov/vuln/detail/CVE-2023-0666)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)', '[CVE-2023-0667](https://nvd.nist.gov/vuln/detail/CVE-2023-0667)']
+lua - ['[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+wireshark-3.6.15-1.ph3.x86_64.rpm | size : 31M , sha256 : f309b9306891557a427baea20964de4437f67eaf6dfd0ba2a0920a70d68042ed , build time : Thu, 27 Jul 2023 22:41:11 UTC
+  
+wireshark-devel-3.6.15-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 7d6ef3d0b23feaea723bf720107eb8477476a0ea16b2a760c0f1aae139cc4695 , build time : Thu, 27 Jul 2023 22:41:11 UTC
   
 grub2-2.06-7.ph3.x86_64.rpm | size : 5.9M , sha256 : ad87d0525bc8eba9ca58436ed14deacd7a82d60e16ed81c0193ce69ec226be04 , build time : Thu, 27 Jul 2023 22:42:20 UTC
   
@@ -48,7 +52,3 @@ grub2-pc-2.06-7.ph3.x86_64.rpm | size : 1.3M , sha256 : 5d43b403d70fe3962e983493
 lua-5.3.6-1.ph3.x86_64.rpm | size : 320K , sha256 : 5bd5639460e898cdc19160f6f09e984e50b1607345a100fe7b2d4155222bc57c , build time : Thu, 27 Jul 2023 22:38:54 UTC
   
 lua-devel-5.3.6-1.ph3.x86_64.rpm | size : 24K , sha256 : 23476041f7c74b9ad8ea6989997a11828bd0ba73653608f52b092208109187db , build time : Thu, 27 Jul 2023 22:38:54 UTC
-  
-wireshark-3.6.15-1.ph3.x86_64.rpm | size : 31M , sha256 : f309b9306891557a427baea20964de4437f67eaf6dfd0ba2a0920a70d68042ed , build time : Thu, 27 Jul 2023 22:41:11 UTC
-  
-wireshark-devel-3.6.15-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 7d6ef3d0b23feaea723bf720107eb8477476a0ea16b2a760c0f1aae139cc4695 , build time : Thu, 27 Jul 2023 22:41:11 UTC

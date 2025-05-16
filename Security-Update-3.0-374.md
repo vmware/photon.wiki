@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['haproxy', 'bluez', 'kubernetes', 'libtiff', 'vim', 'consul'] packages of Photon OS have been released.
+Updates of ['haproxy', 'bluez', 'kubernetes', 'consul', 'libtiff', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,11 +31,11 @@ bluez - ['[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)']
   
 kubernetes - ['[CVE-2020-8554](https://nvd.nist.gov/vuln/detail/CVE-2020-8554)']
   
+consul - ['[CVE-2022-24687](https://nvd.nist.gov/vuln/detail/CVE-2022-24687)']
+  
 libtiff - ['[CVE-2022-0561](https://nvd.nist.gov/vuln/detail/CVE-2022-0561)']
   
-vim - ['[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', '[CVE-2022-0714](https://nvd.nist.gov/vuln/detail/CVE-2022-0714)', '[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)']
-  
-consul - ['[CVE-2022-24687](https://nvd.nist.gov/vuln/detail/CVE-2022-24687)']
+vim - ['[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', '[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)', '[CVE-2022-0714](https://nvd.nist.gov/vuln/detail/CVE-2022-0714)']
 
 ## Solution
   
@@ -59,6 +59,8 @@ kubernetes-kubectl-extras-1.18.19-12.ph3.x86_64.rpm | size : 34M , sha256 : 8b74
   
 kubernetes-pause-1.18.19-12.ph3.x86_64.rpm | size : 284K , sha256 : ce8b8b1c5cff3b2016dd2df5da2dc322438e524e8c6d848b71936c8ac45e3f9b , build time : Mon, 21 Mar 2022 19:04:05 UTC
   
+consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
+  
 libtiff-4.1.0-4.ph3.x86_64.rpm | size : 464K , sha256 : efa5fac9612ff0461cf7894322ea71163e85b42c726298eafe0c967062bdcb1c , build time : Mon, 21 Mar 2022 18:59:53 UTC
   
 libtiff-devel-4.1.0-4.ph3.x86_64.rpm | size : 576K , sha256 : bf217668c8bc662fb194398a9bcf87940cd6a159264c4c48e790881423c59521 , build time : Mon, 21 Mar 2022 18:59:53 UTC
@@ -66,5 +68,3 @@ libtiff-devel-4.1.0-4.ph3.x86_64.rpm | size : 576K , sha256 : bf217668c8bc662fb1
 vim-8.2.3408-24.ph3.x86_64.rpm | size : 1.7M , sha256 : 2e0911ba89d5ca320bf8cd0b94fffd85d3f59f1d0515208cdeac9210d1f0d7b8 , build time : Mon, 21 Mar 2022 19:02:13 UTC
   
 vim-extra-8.2.3408-24.ph3.x86_64.rpm | size : 11M , sha256 : dfee701dea1b0a82dc61a34d1b3dd157f3e7baed0d3b9f3f1dbbec7cb8be0156 , build time : Mon, 21 Mar 2022 19:02:13 UTC
-  
-consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC

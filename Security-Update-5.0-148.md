@@ -18,25 +18,31 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'openssl', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
+linux-rt - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
   
-linux-secure - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
+linux - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+  
+linux-secure - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
   
 openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
-  
-linux-rt - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-6.1.62-1.ph5.x86_64.rpm | size : 34M , sha256 : f151fe4243cf5633127dc987352245008443971e26e9d9cadece2f6376e0e672 , build time : Sun, 19 Nov 2023 04:26:32 UTC
+  
+linux-rt-devel-6.1.62-1.ph5.x86_64.rpm | size : 12M , sha256 : 6f2df14ba5063cff483afbafb20ffbc84b58420d3db71268c66a4b31cdcb6dd3 , build time : Sun, 19 Nov 2023 02:46:10 UTC
+  
+linux-rt-docs-6.1.62-1.ph5.x86_64.rpm | size : 9.2M , sha256 : bd52580fc968cab7dc1e4983e8ae25ef0663f065f1dbaa6507030da60994698a , build time : Sun, 19 Nov 2023 02:46:10 UTC
   
 linux-6.1.62-1.ph5.x86_64.rpm | size : 36M , sha256 : c83595353d42a5aff53f603eadab21ab21a4160d173c8866795d1863f8485b61 , build time : Sun, 19 Nov 2023 04:25:15 UTC
   
@@ -89,9 +95,3 @@ openssl-docs-3.0.9-8.ph5.x86_64.rpm | size : 2.0M , sha256 : fb3cb0960f8cc47e264
 openssl-libs-3.0.9-8.ph5.x86_64.rpm | size : 1.9M , sha256 : 84f2a5ae9f27547c142d2d5477ad9c203403d7a77be6e7849a80340b2119c380 , build time : Sun, 19 Nov 2023 02:42:03 UTC
   
 openssl-perl-3.0.9-8.ph5.x86_64.rpm | size : 20K , sha256 : dbd7faf9a1ef570fd4c3992bdf40c6db40f321239fcc839d3686118769206b28 , build time : Sun, 19 Nov 2023 02:42:03 UTC
-  
-linux-rt-6.1.62-1.ph5.x86_64.rpm | size : 34M , sha256 : f151fe4243cf5633127dc987352245008443971e26e9d9cadece2f6376e0e672 , build time : Sun, 19 Nov 2023 04:26:32 UTC
-  
-linux-rt-devel-6.1.62-1.ph5.x86_64.rpm | size : 12M , sha256 : 6f2df14ba5063cff483afbafb20ffbc84b58420d3db71268c66a4b31cdcb6dd3 , build time : Sun, 19 Nov 2023 02:46:10 UTC
-  
-linux-rt-docs-6.1.62-1.ph5.x86_64.rpm | size : 9.2M , sha256 : bd52580fc968cab7dc1e4983e8ae25ef0663f065f1dbaa6507030da60994698a , build time : Sun, 19 Nov 2023 02:46:10 UTC

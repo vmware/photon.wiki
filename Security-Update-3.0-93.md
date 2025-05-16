@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux', 'linux-aws', 'json-c', 'linux-esx', 'ntp', 'glibc', 'git'] packages of Photon OS have been released.
+Updates of ['json-c', 'linux-secure', 'linux', 'ntp', 'git', 'linux-esx', 'linux-aws', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,9 +35,9 @@ linux-secure - ['[CVE-2019-18885](https://nvd.nist.gov/vuln/detail/CVE-2019-1888
   
 linux - ['[CVE-2019-18885](https://nvd.nist.gov/vuln/detail/CVE-2019-18885)']
   
-linux-aws - ['[CVE-2019-18885](https://nvd.nist.gov/vuln/detail/CVE-2019-18885)']
-  
 linux-esx - ['[CVE-2019-18885](https://nvd.nist.gov/vuln/detail/CVE-2019-18885)']
+  
+linux-aws - ['[CVE-2019-18885](https://nvd.nist.gov/vuln/detail/CVE-2019-18885)']
   
 glibc - ['[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)', '[CVE-2020-10029](https://nvd.nist.gov/vuln/detail/CVE-2020-10029)']
 
@@ -45,8 +45,12 @@ glibc - ['[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)', '[
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux', 'linux-aws', 'linux-esx', 'glibc'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux', 'linux-esx', 'linux-aws', 'glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+json-c-0.13.1-2.ph3.x86_64.rpm | size : 72K , sha256 : 5819029e37c219ac8212faa757f73537ed87c31360b4e4dd4ecca5bd61968a53 , build time : Wed, 20 May 2020 02:26:25 UTC
+  
+json-c-devel-0.13.1-2.ph3.x86_64.rpm | size : 32K , sha256 : 400077990fca2b4ea4ec703614c906cd8969605b3225354caac4a6d011042b36 , build time : Wed, 20 May 2020 02:26:25 UTC
   
 linux-secure-4.19.115-4.ph3.x86_64.rpm | size : 23M , sha256 : ebce405e7822b8592a4849b5b91f7eb79f52041b35d68eaf27745c81d0bf5ae0 , build time : Wed, 20 May 2020 03:38:24 UTC
   
@@ -106,6 +110,22 @@ linux-secure-lkcm-4.19.115-4.ph3.x86_64.rpm | size : 28K , sha256 : e58f9baaf0bd
   
 linux-tools-4.19.115-6.ph3.x86_64.rpm | size : 9.7M , sha256 : 9b7060563e0a337f65ea12673ea080306a2ac1750f9ee8893f51f97608b42dc3 , build time : Wed, 20 May 2020 02:56:10 UTC
   
+ntp-4.2.8p14-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8986b1498df993384c15e755646d20ba9e4d86ecf9c46f25eadd54edf3e326c5 , build time : Wed, 20 May 2020 02:33:05 UTC
+  
+ntp-perl-4.2.8p14-1.ph3.x86_64.rpm | size : 28K , sha256 : eb1f637ed3fac02592977c7f8d2e38b038b77df8df2b8f499ae3f09dcd46421d , build time : Wed, 20 May 2020 02:33:05 UTC
+  
+git-2.23.3-1.ph3.x86_64.rpm | size : 12M , sha256 : bbad23ccbefd27d74171e5f17b3aec475886caa551b830de14942beb7725ba06 , build time : Wed, 20 May 2020 02:25:00 UTC
+  
+git-lang-2.23.3-1.ph3.x86_64.rpm | size : 2.0M , sha256 : 9a4e148dd61c76fabd501e88292334eb08d82facd30f7e67a0e7826751772c98 , build time : Wed, 20 May 2020 02:25:00 UTC
+  
+linux-esx-4.19.115-6.ph3.x86_64.rpm | size : 9.9M , sha256 : 0f309ab2e1e4cd8ed2ace46468215b7dd1421193224faa43853d59e3b06c69ed , build time : Wed, 20 May 2020 03:37:02 UTC
+  
+linux-esx-devel-4.19.115-6.ph3.x86_64.rpm | size : 12M , sha256 : d5fa5f22633ddd25bbc84d0dabafe2f1969b15a34f6682fec1419bbffe180ac9 , build time : Wed, 20 May 2020 02:49:25 UTC
+  
+linux-esx-docs-4.19.115-6.ph3.x86_64.rpm | size : 8.2M , sha256 : 36bc4c6f188853ebfb5d21aa02a5f44e34a9a77fe6d2396f9a46ca3b4534c65d , build time : Wed, 20 May 2020 02:49:25 UTC
+  
+linux-esx-hmacgen-4.19.115-6.ph3.x86_64.rpm | size : 32K , sha256 : e7a512edce9cb9cfca0571f3364a1ff28a158098d15819da5a9c516cb27dc7e2 , build time : Wed, 20 May 2020 02:49:25 UTC
+  
 linux-aws-4.19.115-4.ph3.x86_64.rpm | size : 17M , sha256 : e9843698fed8ad3613d1a8816e01bac87b622bc706b0cf06b52ce1179d1ead62 , build time : Wed, 20 May 2020 02:53:38 UTC
   
 linux-aws-devel-4.19.115-4.ph3.x86_64.rpm | size : 16M , sha256 : 337b0139febfaca57704d81991ce70468dba4d84e4390671d2c38a247a84574f , build time : Wed, 20 May 2020 02:53:38 UTC
@@ -120,22 +140,6 @@ linux-aws-oprofile-4.19.115-4.ph3.x86_64.rpm | size : 36K , sha256 : 5c9e813547f
   
 linux-aws-sound-4.19.115-4.ph3.x86_64.rpm | size : 240K , sha256 : b23eac1b9287ca3b0f78287138d3071e06a500b83a0787098900816180dc9212 , build time : Wed, 20 May 2020 02:53:38 UTC
   
-json-c-0.13.1-2.ph3.x86_64.rpm | size : 72K , sha256 : 5819029e37c219ac8212faa757f73537ed87c31360b4e4dd4ecca5bd61968a53 , build time : Wed, 20 May 2020 02:26:25 UTC
-  
-json-c-devel-0.13.1-2.ph3.x86_64.rpm | size : 32K , sha256 : 400077990fca2b4ea4ec703614c906cd8969605b3225354caac4a6d011042b36 , build time : Wed, 20 May 2020 02:26:25 UTC
-  
-linux-esx-4.19.115-6.ph3.x86_64.rpm | size : 9.9M , sha256 : 0f309ab2e1e4cd8ed2ace46468215b7dd1421193224faa43853d59e3b06c69ed , build time : Wed, 20 May 2020 03:37:02 UTC
-  
-linux-esx-devel-4.19.115-6.ph3.x86_64.rpm | size : 12M , sha256 : d5fa5f22633ddd25bbc84d0dabafe2f1969b15a34f6682fec1419bbffe180ac9 , build time : Wed, 20 May 2020 02:49:25 UTC
-  
-linux-esx-docs-4.19.115-6.ph3.x86_64.rpm | size : 8.2M , sha256 : 36bc4c6f188853ebfb5d21aa02a5f44e34a9a77fe6d2396f9a46ca3b4534c65d , build time : Wed, 20 May 2020 02:49:25 UTC
-  
-linux-esx-hmacgen-4.19.115-6.ph3.x86_64.rpm | size : 32K , sha256 : e7a512edce9cb9cfca0571f3364a1ff28a158098d15819da5a9c516cb27dc7e2 , build time : Wed, 20 May 2020 02:49:25 UTC
-  
-ntp-4.2.8p14-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8986b1498df993384c15e755646d20ba9e4d86ecf9c46f25eadd54edf3e326c5 , build time : Wed, 20 May 2020 02:33:05 UTC
-  
-ntp-perl-4.2.8p14-1.ph3.x86_64.rpm | size : 28K , sha256 : eb1f637ed3fac02592977c7f8d2e38b038b77df8df2b8f499ae3f09dcd46421d , build time : Wed, 20 May 2020 02:33:05 UTC
-  
 glibc-2.28-5.ph3.x86_64.rpm | size : 3.9M , sha256 : 02e8ef0f59eae3ecd06d8a377f225f64980d1fcb8a19c04c678fca379626e3ea , build time : Wed, 20 May 2020 02:21:41 UTC
   
 glibc-devel-2.28-5.ph3.x86_64.rpm | size : 3.0M , sha256 : 731299584e19a3b8f195cef3e0ed744f60f2b46ae18de6d61461106c27e63ab4 , build time : Wed, 20 May 2020 02:21:41 UTC
@@ -149,7 +153,3 @@ glibc-lang-2.28-5.ph3.x86_64.rpm | size : 1.4M , sha256 : cb277ac61d2a65ef0eab64
 glibc-nscd-2.28-5.ph3.x86_64.rpm | size : 80K , sha256 : 4b4929edb1733215c4fd85662067df7fe6b5c0afd8d0294f380cf658dfa051d4 , build time : Wed, 20 May 2020 02:21:41 UTC
   
 glibc-tools-2.28-5.ph3.x86_64.rpm | size : 356K , sha256 : 8d6fc3cc65bcd94e6e1d628aa6f16d1a3279f9df65ef672337ebd848c6f9af72 , build time : Wed, 20 May 2020 02:21:41 UTC
-  
-git-2.23.3-1.ph3.x86_64.rpm | size : 12M , sha256 : bbad23ccbefd27d74171e5f17b3aec475886caa551b830de14942beb7725ba06 , build time : Wed, 20 May 2020 02:25:00 UTC
-  
-git-lang-2.23.3-1.ph3.x86_64.rpm | size : 2.0M , sha256 : 9a4e148dd61c76fabd501e88292334eb08d82facd30f7e67a0e7826751772c98 , build time : Wed, 20 May 2020 02:25:00 UTC
