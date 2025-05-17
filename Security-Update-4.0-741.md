@@ -23,7 +23,7 @@ Updates of ['libsoup'] packages of Photon OS have been released.
 
 ### Important
   
-libsoup - ['[CVE-2024-52532](https://nvd.nist.gov/vuln/detail/CVE-2024-52532)', '[CVE-2024-52531](https://nvd.nist.gov/vuln/detail/CVE-2024-52531)', '[CVE-2024-52530](https://nvd.nist.gov/vuln/detail/CVE-2024-52530)']
+libsoup - ['[CVE-2024-52531](https://nvd.nist.gov/vuln/detail/CVE-2024-52531)', '[CVE-2024-52530](https://nvd.nist.gov/vuln/detail/CVE-2024-52530)', '[CVE-2024-52532](https://nvd.nist.gov/vuln/detail/CVE-2024-52532)']
 
 ## Solution
   
