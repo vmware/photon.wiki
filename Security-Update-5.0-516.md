@@ -27,9 +27,9 @@ libxml2 - ['[CVE-2025-32414](https://nvd.nist.gov/vuln/detail/CVE-2025-32414)']
 
 ### Moderate
   
-tpm2-tss - ['[CVE-2023-22745](https://nvd.nist.gov/vuln/detail/CVE-2023-22745)', '[CVE-2024-29040](https://nvd.nist.gov/vuln/detail/CVE-2024-29040)']
+tpm2-tss - ['[CVE-2024-29040](https://nvd.nist.gov/vuln/detail/CVE-2024-29040)', '[CVE-2023-22745](https://nvd.nist.gov/vuln/detail/CVE-2023-22745)']
   
-gnuplot - ['[CVE-2025-31179](https://nvd.nist.gov/vuln/detail/CVE-2025-31179)', '[CVE-2025-31178](https://nvd.nist.gov/vuln/detail/CVE-2025-31178)', '[CVE-2025-31180](https://nvd.nist.gov/vuln/detail/CVE-2025-31180)', '[CVE-2025-31181](https://nvd.nist.gov/vuln/detail/CVE-2025-31181)', '[CVE-2025-31176](https://nvd.nist.gov/vuln/detail/CVE-2025-31176)']
+gnuplot - ['[CVE-2025-31181](https://nvd.nist.gov/vuln/detail/CVE-2025-31181)', '[CVE-2025-31178](https://nvd.nist.gov/vuln/detail/CVE-2025-31178)', '[CVE-2025-31176](https://nvd.nist.gov/vuln/detail/CVE-2025-31176)', '[CVE-2025-31180](https://nvd.nist.gov/vuln/detail/CVE-2025-31180)', '[CVE-2025-31179](https://nvd.nist.gov/vuln/detail/CVE-2025-31179)']
 
 ## Solution
   
