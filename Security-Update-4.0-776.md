@@ -23,7 +23,7 @@ Updates of ['elfutils'] packages of Photon OS have been released.
 
 ### Important
   
-elfutils - ['[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)', '[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)']
+elfutils - ['[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)', '[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)']
 
 ### Moderate
   
