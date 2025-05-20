@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libvirt', 'u-boot', 'python3', 'wget', 'python2', 'dhcp', 'tar', 'polkit'] packages of Photon OS have been released.
+Updates of ['tar', 'wget', 'libvirt', 'u-boot', 'python3', 'python2', 'dhcp', 'polkit'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-u-boot - ['[CVE-2019-11059](https://nvd.nist.gov/vuln/detail/CVE-2019-11059)']
-  
 wget - ['[CVE-2019-5953](https://nvd.nist.gov/vuln/detail/CVE-2019-5953)']
+  
+u-boot - ['[CVE-2019-11059](https://nvd.nist.gov/vuln/detail/CVE-2019-11059)']
 
 ### Important
   
@@ -35,13 +35,13 @@ dhcp - ['[CVE-2017-3144](https://nvd.nist.gov/vuln/detail/CVE-2017-3144)', '[CVE
 
 ### Moderate
   
+tar - ['[CVE-2018-20482](https://nvd.nist.gov/vuln/detail/CVE-2018-20482)']
+  
 libvirt - ['[CVE-2019-3840](https://nvd.nist.gov/vuln/detail/CVE-2019-3840)']
   
-python3 - ['[CVE-2019-9740](https://nvd.nist.gov/vuln/detail/CVE-2019-9740)', '[CVE-2019-9947](https://nvd.nist.gov/vuln/detail/CVE-2019-9947)']
+python3 - ['[CVE-2019-9947](https://nvd.nist.gov/vuln/detail/CVE-2019-9947)', '[CVE-2019-9740](https://nvd.nist.gov/vuln/detail/CVE-2019-9740)']
   
-python2 - ['[CVE-2019-9740](https://nvd.nist.gov/vuln/detail/CVE-2019-9740)', '[CVE-2019-9947](https://nvd.nist.gov/vuln/detail/CVE-2019-9947)']
-  
-tar - ['[CVE-2018-20482](https://nvd.nist.gov/vuln/detail/CVE-2018-20482)']
+python2 - ['[CVE-2019-9947](https://nvd.nist.gov/vuln/detail/CVE-2019-9947)', '[CVE-2019-9740](https://nvd.nist.gov/vuln/detail/CVE-2019-9740)']
   
 polkit - ['[CVE-2019-6133](https://nvd.nist.gov/vuln/detail/CVE-2019-6133)']
 
@@ -50,6 +50,14 @@ polkit - ['[CVE-2019-6133](https://nvd.nist.gov/vuln/detail/CVE-2019-6133)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+tar-1.30-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 4e0f1936a31c186509c03cc87e5c8bb1d98924c2319a8da6164f187d514601ad , build time : Wed, 29 May 2019 19:59:51 UTC
+  
+tar-debuginfo-1.30-3.ph3.x86_64.rpm | size : 1.1M , sha256 : a2b73c57dd1e75455fa3717084ff710612320f568776620331d4770b628c4404 , build time : Wed, 29 May 2019 19:59:51 UTC
+  
+wget-1.20.3-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 783d35142e1c83a7eec820fe1585c7881c5c41bc463662409ff1c8490bf49d31 , build time : Wed, 29 May 2019 20:01:36 UTC
+  
+wget-debuginfo-1.20.3-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 2cee820bc0b98d0bd7f036244ab9e64fcdbc2443e6b8a2f107c502d3c708e4f1 , build time : Wed, 29 May 2019 20:01:36 UTC
   
 libvirt-4.7.0-3.ph3.x86_64.rpm | size : 4.8M , sha256 : 20d34d7a7fce0e5e9a1bff022670c251019971a51e7ae602ee80e0675895be7f , build time : Wed, 29 May 2019 20:10:52 UTC
   
@@ -79,10 +87,6 @@ python3-tools-3.7.0-6.ph3.x86_64.rpm | size : 172K , sha256 : f8adce1be51a4fb664
   
 python3-xml-3.7.0-6.ph3.x86_64.rpm | size : 96K , sha256 : 5bd0e58c13bf9836c87d5f01a18a56ac5b68bc5bc40906fde73628fc33bd8a8d , build time : Wed, 29 May 2019 20:03:47 UTC
   
-wget-1.20.3-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 783d35142e1c83a7eec820fe1585c7881c5c41bc463662409ff1c8490bf49d31 , build time : Wed, 29 May 2019 20:01:36 UTC
-  
-wget-debuginfo-1.20.3-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 2cee820bc0b98d0bd7f036244ab9e64fcdbc2443e6b8a2f107c502d3c708e4f1 , build time : Wed, 29 May 2019 20:01:36 UTC
-  
 python2-2.7.15-6.ph3.x86_64.rpm | size : 764K , sha256 : c93c39ef111e491df4dc2a73641915645f53e0ad1f56a1d33781f4f1a7bf485a , build time : Wed, 29 May 2019 20:00:35 UTC
   
 python2-debuginfo-2.7.15-6.ph3.x86_64.rpm | size : 6.0M , sha256 : bb188cefee9b17c35ee945efcd2c361e1d8e57f58e4b43b655aa6ca314bc4d9f , build time : Wed, 29 May 2019 20:00:35 UTC
@@ -104,10 +108,6 @@ dhcp-devel-4.3.5-5.ph3.x86_64.rpm | size : 24K , sha256 : 034933170fbe8625ca3803
 dhcp-libs-4.3.5-5.ph3.x86_64.rpm | size : 68K , sha256 : 2825023d7d2191310579a357ac95734d242992a645e7b3fc5a8a755e1602b8df , build time : Wed, 29 May 2019 20:06:26 UTC
   
 dhcp-server-4.3.5-5.ph3.x86_64.rpm | size : 2.6M , sha256 : cf226706d956414c78baefb0ca8ecfbadd2311c51a5e3392f62c1fd9857ef4b7 , build time : Wed, 29 May 2019 20:06:26 UTC
-  
-tar-1.30-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 4e0f1936a31c186509c03cc87e5c8bb1d98924c2319a8da6164f187d514601ad , build time : Wed, 29 May 2019 19:59:51 UTC
-  
-tar-debuginfo-1.30-3.ph3.x86_64.rpm | size : 1.1M , sha256 : a2b73c57dd1e75455fa3717084ff710612320f568776620331d4770b628c4404 , build time : Wed, 29 May 2019 19:59:51 UTC
   
 polkit-0.113-5.ph3.x86_64.rpm | size : 148K , sha256 : 647a356ce2ec4128225c3af1c092c86424d7abc52b07c239ecd65246cc0ddf02 , build time : Wed, 29 May 2019 20:05:16 UTC
   
