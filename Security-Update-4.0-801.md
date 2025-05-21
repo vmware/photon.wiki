@@ -18,27 +18,72 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['nodejs'] packages of Photon OS have been released.
+Updates of ['nodejs', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-nodejs - ['[CVE-2024-3566](https://nvd.nist.gov/vuln/detail/CVE-2024-3566)', '[CVE-2022-35255](https://nvd.nist.gov/vuln/detail/CVE-2022-35255)', '[CVE-2025-23084](https://nvd.nist.gov/vuln/detail/CVE-2025-23084)', '[CVE-2023-32002](https://nvd.nist.gov/vuln/detail/CVE-2023-32002)']
+nodejs - ['[CVE-2023-32002](https://nvd.nist.gov/vuln/detail/CVE-2023-32002)', '[CVE-2024-3566](https://nvd.nist.gov/vuln/detail/CVE-2024-3566)', '[CVE-2022-35255](https://nvd.nist.gov/vuln/detail/CVE-2022-35255)', '[CVE-2025-23084](https://nvd.nist.gov/vuln/detail/CVE-2025-23084)']
 
 ### Important
   
-nodejs - ['[CVE-2018-7160](https://nvd.nist.gov/vuln/detail/CVE-2018-7160)', '[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)', '[CVE-2025-23085](https://nvd.nist.gov/vuln/detail/CVE-2025-23085)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-32006](https://nvd.nist.gov/vuln/detail/CVE-2023-32006)', '[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)', '[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)', '[CVE-2023-32559](https://nvd.nist.gov/vuln/detail/CVE-2023-32559)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)', '[CVE-2025-23083](https://nvd.nist.gov/vuln/detail/CVE-2025-23083)']
+nodejs - ['[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)', '[CVE-2025-23083](https://nvd.nist.gov/vuln/detail/CVE-2025-23083)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)', '[CVE-2023-32559](https://nvd.nist.gov/vuln/detail/CVE-2023-32559)', '[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)', '[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2018-7160](https://nvd.nist.gov/vuln/detail/CVE-2018-7160)', '[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[CVE-2025-23085](https://nvd.nist.gov/vuln/detail/CVE-2025-23085)', '[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-32006](https://nvd.nist.gov/vuln/detail/CVE-2023-32006)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
+  
+linux - ['[CVE-2023-52752](https://nvd.nist.gov/vuln/detail/CVE-2023-52752)']
 
 ### Moderate
   
-nodejs - ['[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)', '[CVE-2023-39333](https://nvd.nist.gov/vuln/detail/CVE-2023-39333)', '[CVE-2023-23920](https://nvd.nist.gov/vuln/detail/CVE-2023-23920)', '[CVE-2022-35256](https://nvd.nist.gov/vuln/detail/CVE-2022-35256)', '[CVE-2023-23936](https://nvd.nist.gov/vuln/detail/CVE-2023-23936)']
+nodejs - ['[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)', '[CVE-2023-23920](https://nvd.nist.gov/vuln/detail/CVE-2023-23920)', '[CVE-2023-39333](https://nvd.nist.gov/vuln/detail/CVE-2023-39333)', '[CVE-2022-35256](https://nvd.nist.gov/vuln/detail/CVE-2022-35256)', '[CVE-2023-23936](https://nvd.nist.gov/vuln/detail/CVE-2023-23936)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
-
+  
+Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 nodejs-18.20.8-1.ph4.x86_64.rpm | size : 25M , sha256 : 9b2561d16bd8826455cb57c0576b01e22990c240d50e905337a78ed3e3159a20 , build time : Mon, 19 May 2025 21:07:44 UTC
   
 nodejs-devel-18.20.8-1.ph4.x86_64.rpm | size : 872K , sha256 : 39f744fe2af06ca4105c09c89f8e14e4bf05fc063d82e90a88271bcd196a5238 , build time : Mon, 19 May 2025 21:07:44 UTC
+  
+linux-5.10.237-1.ph4.x86_64.rpm | size : 32M , sha256 : 42c216a4f9b6f4081d949f8950bd484419343984cb4e8efa9145b3583a37bb04 , build time : Mon, 19 May 2025 22:40:21 UTC
+  
+linux-aws-5.10.237-1.ph4.x86_64.rpm | size : 25M , sha256 : 10616ed4999162247560d89fbfb6ed30580a951f4db4edad8a98d36354c4548e , build time : Mon, 19 May 2025 21:07:55 UTC
+  
+linux-aws-devel-5.10.237-1.ph4.x86_64.rpm | size : 12M , sha256 : de2482dbf4edb84bd0b9a1db54017e7fc609dbc3d06a1acfb9edf25bbcf63887 , build time : Mon, 19 May 2025 21:07:55 UTC
+  
+linux-aws-docs-5.10.237-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 89a644edc545c638b13fbbd7a726dc26313a82fd747d85c888a2fdcb7513294b , build time : Mon, 19 May 2025 21:07:55 UTC
+  
+linux-aws-drivers-gpu-5.10.237-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 0c05566756e142c452adc5530d8fb21322e55855a90c985c69101981ce124f76 , build time : Mon, 19 May 2025 21:07:55 UTC
+  
+linux-aws-oprofile-5.10.237-1.ph4.x86_64.rpm | size : 56K , sha256 : 0ee89f403d66a7b8851ba9b748373a814e070470cdc73f3bfc40eb9816a1458e , build time : Mon, 19 May 2025 21:07:55 UTC
+  
+linux-aws-sound-5.10.237-1.ph4.x86_64.rpm | size : 280K , sha256 : 88af3dbc4efb6ee7e7a388629590b956c608d31dffa2559e2bb4585d2b9695ff , build time : Mon, 19 May 2025 21:07:55 UTC
+  
+linux-devel-5.10.237-1.ph4.x86_64.rpm | size : 12M , sha256 : f7f796a627fb8ec791e8fb64eb0755b7150148f9154c0cd44f638fb04c64146a , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-docs-5.10.237-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 0bf9429af9e18a93d2bbc7506920e0a0358cf10563a652c690c63c05659f513a , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-drivers-gpu-5.10.237-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 6cd965fd1b851f1f31283d6692f0f0c0b940dd4be7105964bdadeee0efbc1b17 , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-drivers-intel-sgx-5.10.237-1.ph4.x86_64.rpm | size : 72K , sha256 : b033421708db68abbd74f5e2816e741bdf5a1fa316bc7bb39e1a2c1124cd0fa5 , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-drivers-sound-5.10.237-1.ph4.x86_64.rpm | size : 676K , sha256 : eed748842f41cdca96c477ff92773c5571639edd6467163fc8c9c7adb0f9c002 , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-esx-5.10.237-1.ph4.x86_64.rpm | size : 14M , sha256 : 9360847d83d025af211c2cb80bc8c8da8582bda2d80a15205bbd1f89b46d7bf1 , build time : Mon, 19 May 2025 22:48:00 UTC
+  
+linux-esx-devel-5.10.237-1.ph4.x86_64.rpm | size : 11M , sha256 : 093aa95a52c266227323116d2d28d58beed67cea337ae29f2b4b989284a44289 , build time : Mon, 19 May 2025 21:07:52 UTC
+  
+linux-esx-docs-5.10.237-1.ph4.x86_64.rpm | size : 7.9M , sha256 : b5d7aeff0f02a71f43af10d0988c807b78d58d7a839928b884bbb157b3bbbcf8 , build time : Mon, 19 May 2025 21:07:52 UTC
+  
+linux-oprofile-5.10.237-1.ph4.x86_64.rpm | size : 80K , sha256 : 2c6e60898ffbbf7a9b371f227de8b1c8ca0ed188507be1b67d14e5198c8ccd05 , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-python3-perf-5.10.237-1.ph4.x86_64.rpm | size : 184K , sha256 : 19f6ffed7f86f920ccf00585ef8df540375491e972f881787395a13769924981 , build time : Mon, 19 May 2025 21:08:01 UTC
+  
+linux-secure-5.10.237-1.ph4.x86_64.rpm | size : 26M , sha256 : da47cf1ed8c351fe26bb3bf145cb088acf68138ef985b8bc2e93cc0eddca7fc4 , build time : Mon, 19 May 2025 22:38:57 UTC
+  
+linux-secure-devel-5.10.237-1.ph4.x86_64.rpm | size : 12M , sha256 : d3a4ee11768627717fc396be8f882cad3afac07e3e72b1052893bb3051789152 , build time : Mon, 19 May 2025 21:07:51 UTC
+  
+linux-secure-docs-5.10.237-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 09ee8c2634b4295d0d173af22c9fe801cc66a41341ae8d5c6c1d125ff730f879 , build time : Mon, 19 May 2025 21:07:51 UTC
+  
+linux-tools-5.10.237-1.ph4.x86_64.rpm | size : 1.7M , sha256 : da42b41c317f3d24f4dc9e521532c7ceeddda59cd3a528d79d55a229ade8d223 , build time : Mon, 19 May 2025 21:08:01 UTC

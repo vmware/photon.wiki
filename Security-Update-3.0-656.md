@@ -18,39 +18,83 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'linux-rt', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux-rt - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux-secure - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-rt - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux - ['[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-aws - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-secure - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)']
+linux-aws - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)', '[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
 
 ### Moderate
   
-linux - ['[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)', '[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux-rt - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)', '[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)']
   
-linux-esx - ['[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)', '[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux-secure - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)', '[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)']
   
-linux-rt - ['[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)', '[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)', '[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)']
   
-linux-aws - ['[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)', '[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux-esx - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)', '[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)']
   
-linux-secure - ['[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)', '[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)']
+linux-aws - ['[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)', '[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-4.19.295-1.ph3.x86_64.rpm | size : 21M , sha256 : 1649070188a80094420f2768e80402c476bd24c5a3a7dda6acc913b21e0433ab , build time : Wed, 27 Sep 2023 03:37:01 UTC
+  
+linux-rt-devel-4.19.295-1.ph3.x86_64.rpm | size : 13M , sha256 : 048e881943c3982c204da99e9e23466f753e4508f43893eab68115406615b8e3 , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-docs-4.19.295-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 47d0377f6d1551237a1487bf2381a440eda78e6b3c05d1c422d92b3212e65d6d , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-i40e-2.15.9-4.19.295-1.ph3.x86_64.rpm | size : 220K , sha256 : ff46637595c05f53336db57f3d0dd27af2f4ef6dc28d18a2ef5cea1591715448 , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-i40e-2.16.11-4.19.295-1.ph3.x86_64.rpm | size : 220K , sha256 : fa46473233990fb40033472493cc86b81ae7b663ecc176fc91f37d0381e88f0a , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-i40e-2.22.18-4.19.295-1.ph3.x86_64.rpm | size : 224K , sha256 : 654fe1581f2795af44175c8d3bcb8e06d6f4264a1c4dcd16630afe748659daa9 , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-i40e-2.23.17-4.19.295-1.ph3.x86_64.rpm | size : 228K , sha256 : 45e115d127c3c8a5643bc82b8378297ec937edc39ae665af420a7fbb74a858df , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.2.7-4.19.295-1.ph3.x86_64.rpm | size : 80K , sha256 : 597f2a70c98492b2d6e2339b86c48823fc8e66c08dc7032ab0d7093d8febb72b , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.4.2-4.19.295-1.ph3.x86_64.rpm | size : 92K , sha256 : 1737202ef978ce14bbf5cd1c0fdffccdcc0b9fa8ad0e843ebf5b74eae95beccb , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.5.3-4.19.295-1.ph3.x86_64.rpm | size : 92K , sha256 : 1e85ccb3c06fd15824089fcf51385ee18282e871614c67194eb77f7e9af465b1 , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.8.2-4.19.295-1.ph3.x86_64.rpm | size : 100K , sha256 : 38b395004085d8d86adbe96568460c94ec36e339bae361aded5b4dc830ac7a8e , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-iavf-4.9.1-4.19.295-1.ph3.x86_64.rpm | size : 104K , sha256 : aa230538c586919fc9b8781a9da9607e093531c770d10f17c940de41c4cafe9c , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-ice-1.11.14-4.19.295-1.ph3.x86_64.rpm | size : 416K , sha256 : 5ee86dbccf9352b9d2e770ed43874600ecc27be4d5395ede5126c0440facb00b , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-ice-1.12.6-4.19.295-1.ph3.x86_64.rpm | size : 428K , sha256 : ad4d192a1e46438994c1e98cebe68c698e2e21e60e49b12bcd54396f1136bf91 , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-ice-1.6.4-4.19.295-1.ph3.x86_64.rpm | size : 344K , sha256 : 327fc97539a28d1d6328a99005606ba08b889d80fcf859c69e85875b763374cb , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-ice-1.8.3-4.19.295-1.ph3.x86_64.rpm | size : 372K , sha256 : 441fccefaabe9cfc1e7d0db1fd039cb980cf71189d8fab6cef4065be1dd7de2e , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-rt-drivers-intel-ice-1.9.11-4.19.295-1.ph3.x86_64.rpm | size : 376K , sha256 : 7b447d5d56eb0d5dcce8a6910cdddbd8766c0b4508b5ccbf530e0ffd557a3b4c , build time : Wed, 27 Sep 2023 02:55:59 UTC
+  
+linux-secure-4.19.295-1.ph3.x86_64.rpm | size : 24M , sha256 : 0a10ee205c8ce28e54982b891407a6ff20dc4b63b6ebeb5f8bf667c9997be86c , build time : Wed, 27 Sep 2023 03:35:47 UTC
+  
+linux-secure-devel-4.19.295-1.ph3.x86_64.rpm | size : 13M , sha256 : 5760b904a34c9a3e8c7d905d5699c8b21a62111fa20d21fa22b81921215c075e , build time : Wed, 27 Sep 2023 02:52:07 UTC
+  
+linux-secure-docs-4.19.295-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 632ec597f2cf312332b644b1c2adc057819082fe7b477b24ec6109f57044e4ac , build time : Wed, 27 Sep 2023 02:52:07 UTC
+  
+linux-secure-hmacgen-4.19.295-1.ph3.x86_64.rpm | size : 40K , sha256 : 88fff096662f2a2c436c80bd0f5db75ab285fd73475e8279c16ccf6f4df7c16a , build time : Wed, 27 Sep 2023 02:52:07 UTC
+  
+linux-secure-lkcm-4.19.295-1.ph3.x86_64.rpm | size : 40K , sha256 : c6886272cab2fd461237f19842785f14c817a79ea6c284d6ac2560d42c70169d , build time : Wed, 27 Sep 2023 02:52:07 UTC
   
 linux-4.19.295-1.ph3.x86_64.rpm | size : 23M , sha256 : 32734958d3033c0a43da74dfd900144cf28af3d79ebf67fdaabc727593db4398 , build time : Wed, 27 Sep 2023 03:36:34 UTC
   
@@ -148,40 +192,6 @@ linux-esx-docs-4.19.295-1.ph3.x86_64.rpm | size : 8.3M , sha256 : ada8387fd9879d
   
 linux-esx-hmacgen-4.19.295-1.ph3.x86_64.rpm | size : 52K , sha256 : 867e01419d7b2cc37d707d9c21c69172b5e0ad274f07cb5b9683b2d05fd178d8 , build time : Wed, 27 Sep 2023 02:50:27 UTC
   
-linux-rt-4.19.295-1.ph3.x86_64.rpm | size : 21M , sha256 : 1649070188a80094420f2768e80402c476bd24c5a3a7dda6acc913b21e0433ab , build time : Wed, 27 Sep 2023 03:37:01 UTC
-  
-linux-rt-devel-4.19.295-1.ph3.x86_64.rpm | size : 13M , sha256 : 048e881943c3982c204da99e9e23466f753e4508f43893eab68115406615b8e3 , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-docs-4.19.295-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 47d0377f6d1551237a1487bf2381a440eda78e6b3c05d1c422d92b3212e65d6d , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-i40e-2.15.9-4.19.295-1.ph3.x86_64.rpm | size : 220K , sha256 : ff46637595c05f53336db57f3d0dd27af2f4ef6dc28d18a2ef5cea1591715448 , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-i40e-2.16.11-4.19.295-1.ph3.x86_64.rpm | size : 220K , sha256 : fa46473233990fb40033472493cc86b81ae7b663ecc176fc91f37d0381e88f0a , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-i40e-2.22.18-4.19.295-1.ph3.x86_64.rpm | size : 224K , sha256 : 654fe1581f2795af44175c8d3bcb8e06d6f4264a1c4dcd16630afe748659daa9 , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-i40e-2.23.17-4.19.295-1.ph3.x86_64.rpm | size : 228K , sha256 : 45e115d127c3c8a5643bc82b8378297ec937edc39ae665af420a7fbb74a858df , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.2.7-4.19.295-1.ph3.x86_64.rpm | size : 80K , sha256 : 597f2a70c98492b2d6e2339b86c48823fc8e66c08dc7032ab0d7093d8febb72b , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.4.2-4.19.295-1.ph3.x86_64.rpm | size : 92K , sha256 : 1737202ef978ce14bbf5cd1c0fdffccdcc0b9fa8ad0e843ebf5b74eae95beccb , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.5.3-4.19.295-1.ph3.x86_64.rpm | size : 92K , sha256 : 1e85ccb3c06fd15824089fcf51385ee18282e871614c67194eb77f7e9af465b1 , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.8.2-4.19.295-1.ph3.x86_64.rpm | size : 100K , sha256 : 38b395004085d8d86adbe96568460c94ec36e339bae361aded5b4dc830ac7a8e , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-iavf-4.9.1-4.19.295-1.ph3.x86_64.rpm | size : 104K , sha256 : aa230538c586919fc9b8781a9da9607e093531c770d10f17c940de41c4cafe9c , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-ice-1.11.14-4.19.295-1.ph3.x86_64.rpm | size : 416K , sha256 : 5ee86dbccf9352b9d2e770ed43874600ecc27be4d5395ede5126c0440facb00b , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-ice-1.12.6-4.19.295-1.ph3.x86_64.rpm | size : 428K , sha256 : ad4d192a1e46438994c1e98cebe68c698e2e21e60e49b12bcd54396f1136bf91 , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-ice-1.6.4-4.19.295-1.ph3.x86_64.rpm | size : 344K , sha256 : 327fc97539a28d1d6328a99005606ba08b889d80fcf859c69e85875b763374cb , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-ice-1.8.3-4.19.295-1.ph3.x86_64.rpm | size : 372K , sha256 : 441fccefaabe9cfc1e7d0db1fd039cb980cf71189d8fab6cef4065be1dd7de2e , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
-linux-rt-drivers-intel-ice-1.9.11-4.19.295-1.ph3.x86_64.rpm | size : 376K , sha256 : 7b447d5d56eb0d5dcce8a6910cdddbd8766c0b4508b5ccbf530e0ffd557a3b4c , build time : Wed, 27 Sep 2023 02:55:59 UTC
-  
 linux-aws-4.19.295-1.ph3.x86_64.rpm | size : 17M , sha256 : d94b6d7ba7b836a3877aaca2545aaa1bf3126905735447bc15f2ec9eec4101ca , build time : Wed, 27 Sep 2023 02:52:22 UTC
   
 linux-aws-devel-4.19.295-1.ph3.x86_64.rpm | size : 17M , sha256 : 170c9c0fcd0f7bf153e515df85c2ccb9967dfb8c3f3399686f5a2fdc36f393cd , build time : Wed, 27 Sep 2023 02:52:22 UTC
@@ -195,13 +205,3 @@ linux-aws-hmacgen-4.19.295-1.ph3.x86_64.rpm | size : 32K , sha256 : bc26c8dfaa26
 linux-aws-oprofile-4.19.295-1.ph3.x86_64.rpm | size : 48K , sha256 : 0f10b3812ad34829ec602439109fad5e1d762612f5bd4ffc7bdca50d1f46a1bc , build time : Wed, 27 Sep 2023 02:52:22 UTC
   
 linux-aws-sound-4.19.295-1.ph3.x86_64.rpm | size : 260K , sha256 : 66606b53140f53cb028474e17e5c44db2e5ad931544ef46e2f7c75cb34a02ded , build time : Wed, 27 Sep 2023 02:52:22 UTC
-  
-linux-secure-4.19.295-1.ph3.x86_64.rpm | size : 24M , sha256 : 0a10ee205c8ce28e54982b891407a6ff20dc4b63b6ebeb5f8bf667c9997be86c , build time : Wed, 27 Sep 2023 03:35:47 UTC
-  
-linux-secure-devel-4.19.295-1.ph3.x86_64.rpm | size : 13M , sha256 : 5760b904a34c9a3e8c7d905d5699c8b21a62111fa20d21fa22b81921215c075e , build time : Wed, 27 Sep 2023 02:52:07 UTC
-  
-linux-secure-docs-4.19.295-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 632ec597f2cf312332b644b1c2adc057819082fe7b477b24ec6109f57044e4ac , build time : Wed, 27 Sep 2023 02:52:07 UTC
-  
-linux-secure-hmacgen-4.19.295-1.ph3.x86_64.rpm | size : 40K , sha256 : 88fff096662f2a2c436c80bd0f5db75ab285fd73475e8279c16ccf6f4df7c16a , build time : Wed, 27 Sep 2023 02:52:07 UTC
-  
-linux-secure-lkcm-4.19.295-1.ph3.x86_64.rpm | size : 40K , sha256 : c6886272cab2fd461237f19842785f14c817a79ea6c284d6ac2560d42c70169d , build time : Wed, 27 Sep 2023 02:52:07 UTC
