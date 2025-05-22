@@ -23,7 +23,7 @@ Updates of ['libsoup', 'gnuplot', 'redis'] packages of Photon OS have been relea
 
 ### Important
   
-libsoup - ['[CVE-2025-32906](https://nvd.nist.gov/vuln/detail/CVE-2025-32906)', '[CVE-2025-32911](https://nvd.nist.gov/vuln/detail/CVE-2025-32911)', '[CVE-2025-2784](https://nvd.nist.gov/vuln/detail/CVE-2025-2784)', '[CVE-2025-32908](https://nvd.nist.gov/vuln/detail/CVE-2025-32908)', '[CVE-2025-32914](https://nvd.nist.gov/vuln/detail/CVE-2025-32914)', '[CVE-2025-32052](https://nvd.nist.gov/vuln/detail/CVE-2025-32052)', '[CVE-2025-32913](https://nvd.nist.gov/vuln/detail/CVE-2025-32913)']
+libsoup - ['[CVE-2025-32913](https://nvd.nist.gov/vuln/detail/CVE-2025-32913)', '[CVE-2025-32052](https://nvd.nist.gov/vuln/detail/CVE-2025-32052)', '[CVE-2025-32911](https://nvd.nist.gov/vuln/detail/CVE-2025-32911)', '[CVE-2025-32906](https://nvd.nist.gov/vuln/detail/CVE-2025-32906)', '[CVE-2025-32908](https://nvd.nist.gov/vuln/detail/CVE-2025-32908)', '[CVE-2025-32914](https://nvd.nist.gov/vuln/detail/CVE-2025-32914)', '[CVE-2025-2784](https://nvd.nist.gov/vuln/detail/CVE-2025-2784)']
   
 gnuplot - ['[CVE-2025-31177](https://nvd.nist.gov/vuln/detail/CVE-2025-31177)']
   
@@ -31,7 +31,7 @@ redis - ['[CVE-2024-46981](https://nvd.nist.gov/vuln/detail/CVE-2024-46981)']
 
 ### Moderate
   
-libsoup - ['[CVE-2025-46420](https://nvd.nist.gov/vuln/detail/CVE-2025-46420)', '[CVE-2025-32050](https://nvd.nist.gov/vuln/detail/CVE-2025-32050)', '[CVE-2025-4035](https://nvd.nist.gov/vuln/detail/CVE-2025-4035)', '[CVE-2025-32909](https://nvd.nist.gov/vuln/detail/CVE-2025-32909)', '[CVE-2025-46421](https://nvd.nist.gov/vuln/detail/CVE-2025-46421)', '[CVE-2025-32053](https://nvd.nist.gov/vuln/detail/CVE-2025-32053)', '[CVE-2025-32910](https://nvd.nist.gov/vuln/detail/CVE-2025-32910)', '[CVE-2025-32051](https://nvd.nist.gov/vuln/detail/CVE-2025-32051)', '[CVE-2025-32912](https://nvd.nist.gov/vuln/detail/CVE-2025-32912)']
+libsoup - ['[CVE-2025-32050](https://nvd.nist.gov/vuln/detail/CVE-2025-32050)', '[CVE-2025-32051](https://nvd.nist.gov/vuln/detail/CVE-2025-32051)', '[CVE-2025-4035](https://nvd.nist.gov/vuln/detail/CVE-2025-4035)', '[CVE-2025-32912](https://nvd.nist.gov/vuln/detail/CVE-2025-32912)', '[CVE-2025-46420](https://nvd.nist.gov/vuln/detail/CVE-2025-46420)', '[CVE-2025-32910](https://nvd.nist.gov/vuln/detail/CVE-2025-32910)', '[CVE-2025-46421](https://nvd.nist.gov/vuln/detail/CVE-2025-46421)', '[CVE-2025-32909](https://nvd.nist.gov/vuln/detail/CVE-2025-32909)', '[CVE-2025-32053](https://nvd.nist.gov/vuln/detail/CVE-2025-32053)']
 
 ## Solution
   

@@ -23,17 +23,17 @@ Updates of ['nodejs', 'linux'] packages of Photon OS have been released.
 
 ### Critical
   
-nodejs - ['[CVE-2023-32002](https://nvd.nist.gov/vuln/detail/CVE-2023-32002)', '[CVE-2024-3566](https://nvd.nist.gov/vuln/detail/CVE-2024-3566)', '[CVE-2022-35255](https://nvd.nist.gov/vuln/detail/CVE-2022-35255)', '[CVE-2025-23084](https://nvd.nist.gov/vuln/detail/CVE-2025-23084)']
+nodejs - ['[CVE-2024-3566](https://nvd.nist.gov/vuln/detail/CVE-2024-3566)', '[CVE-2025-23084](https://nvd.nist.gov/vuln/detail/CVE-2025-23084)', '[CVE-2022-35255](https://nvd.nist.gov/vuln/detail/CVE-2022-35255)', '[CVE-2023-32002](https://nvd.nist.gov/vuln/detail/CVE-2023-32002)']
 
 ### Important
   
-nodejs - ['[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)', '[CVE-2025-23083](https://nvd.nist.gov/vuln/detail/CVE-2025-23083)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)', '[CVE-2023-32559](https://nvd.nist.gov/vuln/detail/CVE-2023-32559)', '[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)', '[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2018-7160](https://nvd.nist.gov/vuln/detail/CVE-2018-7160)', '[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[CVE-2025-23085](https://nvd.nist.gov/vuln/detail/CVE-2025-23085)', '[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-32006](https://nvd.nist.gov/vuln/detail/CVE-2023-32006)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
+nodejs - ['[CVE-2023-30581](https://nvd.nist.gov/vuln/detail/CVE-2023-30581)', '[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)', '[CVE-2023-23919](https://nvd.nist.gov/vuln/detail/CVE-2023-23919)', '[CVE-2023-23918](https://nvd.nist.gov/vuln/detail/CVE-2023-23918)', '[CVE-2023-30585](https://nvd.nist.gov/vuln/detail/CVE-2023-30585)', '[CVE-2018-7160](https://nvd.nist.gov/vuln/detail/CVE-2018-7160)', '[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)', '[CVE-2023-32559](https://nvd.nist.gov/vuln/detail/CVE-2023-32559)', '[CVE-2025-23085](https://nvd.nist.gov/vuln/detail/CVE-2025-23085)', '[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)', '[CVE-2023-30589](https://nvd.nist.gov/vuln/detail/CVE-2023-30589)', '[CVE-2023-32006](https://nvd.nist.gov/vuln/detail/CVE-2023-32006)', '[CVE-2023-30590](https://nvd.nist.gov/vuln/detail/CVE-2023-30590)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)', '[CVE-2025-23083](https://nvd.nist.gov/vuln/detail/CVE-2025-23083)', '[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)']
   
 linux - ['[CVE-2023-52752](https://nvd.nist.gov/vuln/detail/CVE-2023-52752)']
 
 ### Moderate
   
-nodejs - ['[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)', '[CVE-2023-23920](https://nvd.nist.gov/vuln/detail/CVE-2023-23920)', '[CVE-2023-39333](https://nvd.nist.gov/vuln/detail/CVE-2023-39333)', '[CVE-2022-35256](https://nvd.nist.gov/vuln/detail/CVE-2022-35256)', '[CVE-2023-23936](https://nvd.nist.gov/vuln/detail/CVE-2023-23936)']
+nodejs - ['[CVE-2023-30588](https://nvd.nist.gov/vuln/detail/CVE-2023-30588)', '[CVE-2022-35256](https://nvd.nist.gov/vuln/detail/CVE-2022-35256)', '[CVE-2023-39333](https://nvd.nist.gov/vuln/detail/CVE-2023-39333)', '[CVE-2023-23920](https://nvd.nist.gov/vuln/detail/CVE-2023-23920)', '[CVE-2023-23936](https://nvd.nist.gov/vuln/detail/CVE-2023-23936)']
 
 ## Solution
   

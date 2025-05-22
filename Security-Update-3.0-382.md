@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['sendmail', 'xz', 'nginx', 'gzip'] packages of Photon OS have been released.
+Updates of ['sendmail', 'xz', 'gzip', 'nginx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ sendmail - ['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']
   
 xz - ['[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)']
   
-nginx - ['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']
-  
 gzip - ['[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)']
+  
+nginx - ['[CVE-2021-3618](https://nvd.nist.gov/vuln/detail/CVE-2021-3618)']
 
 ## Solution
   
@@ -47,6 +47,6 @@ xz-lang-5.2.4-2.ph3.x86_64.rpm | size : 44K , sha256 : 1ccdb83207c13295a2044f9ab
   
 xz-libs-5.2.4-2.ph3.x86_64.rpm | size : 92K , sha256 : fda7bba05f09148ae46bf1fda8b4006c74a1870e891f99fc38d47f374ea1eace , build time : Wed, 13 Apr 2022 19:00:04 UTC
   
-nginx-1.16.1-6.ph3.x86_64.rpm | size : 620K , sha256 : fe7aca033c3fe21dce7ae042500a4b2760fe353abaaa4229813095b2c58010f8 , build time : Wed, 13 Apr 2022 19:00:56 UTC
-  
 gzip-1.12-1.ph3.x86_64.rpm | size : 84K , sha256 : 2f6f3fc4c1b27c625a3e48072abf061fe94665c3e01c679a8c0939acc3a17b99 , build time : Wed, 13 Apr 2022 19:00:13 UTC
+  
+nginx-1.16.1-6.ph3.x86_64.rpm | size : 620K , sha256 : fe7aca033c3fe21dce7ae042500a4b2760fe353abaaa4229813095b2c58010f8 , build time : Wed, 13 Apr 2022 19:00:56 UTC
