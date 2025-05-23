@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0400
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2022-06-04
   
@@ -21,9 +21,13 @@ Affected Release: 3.0
 Updates of ['libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+libtiff - ['[CVE-2022-0908](https://nvd.nist.gov/vuln/detail/CVE-2022-0908)']
+
 ### Moderate
   
-libtiff - ['[CVE-2022-0907](https://nvd.nist.gov/vuln/detail/CVE-2022-0907)', '[CVE-2022-22844](https://nvd.nist.gov/vuln/detail/CVE-2022-22844)', '[CVE-2022-0924](https://nvd.nist.gov/vuln/detail/CVE-2022-0924)', '[CVE-2022-0909](https://nvd.nist.gov/vuln/detail/CVE-2022-0909)', '[CVE-2022-0908](https://nvd.nist.gov/vuln/detail/CVE-2022-0908)', '[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)', '[CVE-2022-0865](https://nvd.nist.gov/vuln/detail/CVE-2022-0865)', '[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)']
+libtiff - ['[CVE-2022-0907](https://nvd.nist.gov/vuln/detail/CVE-2022-0907)', '[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)', '[CVE-2022-22844](https://nvd.nist.gov/vuln/detail/CVE-2022-22844)', '[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)', '[CVE-2022-0865](https://nvd.nist.gov/vuln/detail/CVE-2022-0865)', '[CVE-2022-0924](https://nvd.nist.gov/vuln/detail/CVE-2022-0924)', '[CVE-2022-0909](https://nvd.nist.gov/vuln/detail/CVE-2022-0909)']
 
 ## Solution
   

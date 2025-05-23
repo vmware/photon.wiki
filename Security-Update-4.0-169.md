@@ -24,12 +24,10 @@ Updates of ['zsh', 'libtiff'] packages of Photon OS have been released.
 ### Important
   
 zsh - ['[CVE-2021-45444](https://nvd.nist.gov/vuln/detail/CVE-2021-45444)']
-  
-libtiff - ['[CVE-2022-0891](https://nvd.nist.gov/vuln/detail/CVE-2022-0891)']
 
 ### Moderate
   
-libtiff - ['[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)', '[CVE-2022-0561](https://nvd.nist.gov/vuln/detail/CVE-2022-0561)', '[CVE-2022-0562](https://nvd.nist.gov/vuln/detail/CVE-2022-0562)']
+libtiff - ['[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)', '[CVE-2022-0561](https://nvd.nist.gov/vuln/detail/CVE-2022-0561)', '[CVE-2022-0562](https://nvd.nist.gov/vuln/detail/CVE-2022-0562)', '[CVE-2022-0891](https://nvd.nist.gov/vuln/detail/CVE-2022-0891)']
 
 ## Solution
   

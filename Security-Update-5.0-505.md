@@ -27,7 +27,7 @@ erlang - ['[CVE-2025-30211](https://nvd.nist.gov/vuln/detail/CVE-2025-30211)']
 
 ### Moderate
   
-erlang - ['[CVE-2024-53846](https://nvd.nist.gov/vuln/detail/CVE-2024-53846)', '[CVE-2025-26618](https://nvd.nist.gov/vuln/detail/CVE-2025-26618)']
+erlang - ['[CVE-2025-26618](https://nvd.nist.gov/vuln/detail/CVE-2025-26618)', '[CVE-2024-53846](https://nvd.nist.gov/vuln/detail/CVE-2024-53846)']
 
 ## Solution
   

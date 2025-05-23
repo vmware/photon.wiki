@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0513
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2023-11-16
   
@@ -29,7 +29,11 @@ gst-plugins-bad - ['[CVE-2023-40474](https://nvd.nist.gov/vuln/detail/CVE-2023-4
 
 ### Moderate
   
-postgresql14 - ['[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)', '[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)']
+postgresql14 - ['[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)']
+
+### Low
+  
+postgresql14 - ['[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)']
 
 ## Solution
   

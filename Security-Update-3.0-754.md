@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0754
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2024-04-30
   
@@ -21,11 +21,9 @@ Affected Release: 3.0
 Updates of ['ruby', 'python3-pycryptodomex'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 ruby - ['[CVE-2024-27282](https://nvd.nist.gov/vuln/detail/CVE-2024-27282)']
-
-### Moderate
   
 python3-pycryptodomex - ['[CVE-2023-52323](https://nvd.nist.gov/vuln/detail/CVE-2023-52323)']
 
