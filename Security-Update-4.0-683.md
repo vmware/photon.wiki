@@ -23,11 +23,11 @@ Updates of ['wireshark'] packages of Photon OS have been released.
 
 ### Important
   
-wireshark - ['[CVE-2024-24476](https://nvd.nist.gov/vuln/detail/CVE-2024-24476)']
+wireshark - ['[CVE-2024-8250](https://nvd.nist.gov/vuln/detail/CVE-2024-8250)', '[CVE-2024-24476](https://nvd.nist.gov/vuln/detail/CVE-2024-24476)']
 
 ### Moderate
   
-wireshark - ['[CVE-2024-8250](https://nvd.nist.gov/vuln/detail/CVE-2024-8250)', '[CVE-2024-8645](https://nvd.nist.gov/vuln/detail/CVE-2024-8645)']
+wireshark - ['[CVE-2024-8645](https://nvd.nist.gov/vuln/detail/CVE-2024-8645)']
 
 ## Solution
   

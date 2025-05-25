@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux', 'runc', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['runc', 'linux-secure', 'linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
 linux-secure - ['[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)']
   
-linux - ['[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)', '[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)']
+linux - ['[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)', '[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)']
   
-linux-aws - ['[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)', '[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)']
+linux-aws - ['[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)', '[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)']
 
 ### Low
   
@@ -39,6 +39,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+runc-1.1.14-1.ph4.x86_64.rpm | size : 3.2M , sha256 : ad6402d55757e542fedf4984ee3e511bc2978180cd921cc8b80437db17fd37fb , build time : Fri, 13 Sep 2024 04:48:22 UTC
+  
+runc-doc-1.1.14-1.ph4.x86_64.rpm | size : 20K , sha256 : 2f4933a6a8f5bb087dcbe5204d4731a62cadb024204123cbad7b9f21377b4773 , build time : Fri, 13 Sep 2024 04:48:22 UTC
   
 linux-secure-5.10.224-5.ph4.x86_64.rpm | size : 26M , sha256 : d2ae5947b9554e9b9888fa7c3ba406735e342a0c20b7e08b7075a0889c1809ac , build time : Fri, 13 Sep 2024 06:07:33 UTC
   
@@ -87,10 +91,6 @@ linux-secure-devel-5.10.224-5.ph4.x86_64.rpm | size : 12M , sha256 : 7cffd9549bd
 linux-secure-docs-5.10.224-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 93cf699ef37547ffdb6ab9f61a4efb7a9ae34778021408ae3c65c0b923c6bb84 , build time : Fri, 13 Sep 2024 04:48:27 UTC
   
 linux-tools-5.10.224-7.ph4.x86_64.rpm | size : 1.7M , sha256 : 104d0dfc96afdea587ee40f7fbdbb874cebb0f9baafb1765ba2a3dbc8ce01d8e , build time : Fri, 13 Sep 2024 04:48:32 UTC
-  
-runc-1.1.14-1.ph4.x86_64.rpm | size : 3.2M , sha256 : ad6402d55757e542fedf4984ee3e511bc2978180cd921cc8b80437db17fd37fb , build time : Fri, 13 Sep 2024 04:48:22 UTC
-  
-runc-doc-1.1.14-1.ph4.x86_64.rpm | size : 20K , sha256 : 2f4933a6a8f5bb087dcbe5204d4731a62cadb024204123cbad7b9f21377b4773 , build time : Fri, 13 Sep 2024 04:48:22 UTC
   
 linux-aws-5.10.224-5.ph4.x86_64.rpm | size : 25M , sha256 : 232ab2034ff57beace6bd12753efc7b5ed5c17a6bc1543f173d80518738feb48 , build time : Fri, 13 Sep 2024 04:48:31 UTC
   

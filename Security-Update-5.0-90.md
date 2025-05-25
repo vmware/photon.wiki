@@ -27,11 +27,11 @@ linux-rt - ['[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)']
   
 linux - ['[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)']
   
-wireshark - ['[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)', '[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)', '[CVE-2023-4512](https://nvd.nist.gov/vuln/detail/CVE-2023-4512)']
+wireshark - ['[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)']
 
 ### Moderate
   
-wireshark - ['[CVE-2023-2906](https://nvd.nist.gov/vuln/detail/CVE-2023-2906)']
+wireshark - ['[CVE-2023-4512](https://nvd.nist.gov/vuln/detail/CVE-2023-4512)', '[CVE-2023-2906](https://nvd.nist.gov/vuln/detail/CVE-2023-2906)', '[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)']
 
 ## Solution
   

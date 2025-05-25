@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0772
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2025-03-21
   
@@ -25,7 +25,7 @@ Updates of ['ruby'] packages of Photon OS have been released.
   
 ruby - ['[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)', '[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)']
 
-### Moderate
+### Low
   
 ruby - ['[CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)']
 

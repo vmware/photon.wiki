@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0288
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2022-11-22
   
@@ -23,7 +23,11 @@ Updates of ['wireshark'] packages of Photon OS have been released.
 
 ### Important
   
-wireshark - ['[CVE-2022-3725](https://nvd.nist.gov/vuln/detail/CVE-2022-3725)', '[CVE-2023-1992](https://nvd.nist.gov/vuln/detail/CVE-2023-1992)']
+wireshark - ['[CVE-2023-1992](https://nvd.nist.gov/vuln/detail/CVE-2023-1992)']
+
+### Moderate
+  
+wireshark - ['[CVE-2022-3725](https://nvd.nist.gov/vuln/detail/CVE-2022-3725)']
 
 ## Solution
   

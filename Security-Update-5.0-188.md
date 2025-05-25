@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0188
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2024-01-10
   
@@ -21,10 +21,6 @@ Affected Release: 5.0
 Updates of ['openssh', 'libssh2', 'erlang', 'sqlite'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-sqlite - ['[CVE-2023-7104](https://nvd.nist.gov/vuln/detail/CVE-2023-7104)']
-
 ### Moderate
   
 openssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', '[CVE-2023-51384](https://nvd.nist.gov/vuln/detail/CVE-2023-51384)']
@@ -32,6 +28,8 @@ openssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', 
 libssh2 - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
   
 erlang - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
+  
+sqlite - ['[CVE-2023-7104](https://nvd.nist.gov/vuln/detail/CVE-2023-7104)']
 
 ## Solution
   

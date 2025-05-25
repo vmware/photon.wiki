@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0405
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2022-06-14
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['runc'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 runc - ['[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)']
 
