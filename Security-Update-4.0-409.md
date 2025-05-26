@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0409
   
 Type            : Security
   
-Severity        : ['Moderate', 'Low']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2023-06-15
   
@@ -21,13 +21,17 @@ Affected Release: 4.0
 Updates of ['openjdk17'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+openjdk17 - ['[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)']
+
 ### Moderate
   
-openjdk17 - ['[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)']
+openjdk17 - ['[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)']
 
 ### Low
   
-openjdk17 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
+openjdk17 - ['[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)', '[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)']
 
 ## Solution
   

@@ -25,7 +25,7 @@ Updates of ['expat', 'curl'] packages of Photon OS have been released.
   
 expat - ['[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)']
   
-curl - ['[CVE-2022-42916](https://nvd.nist.gov/vuln/detail/CVE-2022-42916)', '[CVE-2022-42915](https://nvd.nist.gov/vuln/detail/CVE-2022-42915)', '[CVE-2022-3221](https://nvd.nist.gov/vuln/detail/CVE-2022-3221)']
+curl - ['[CVE-2022-42915](https://nvd.nist.gov/vuln/detail/CVE-2022-42915)', '[CVE-2022-42916](https://nvd.nist.gov/vuln/detail/CVE-2022-42916)', '[CVE-2022-3221](https://nvd.nist.gov/vuln/detail/CVE-2022-3221)']
 
 ### Moderate
   
