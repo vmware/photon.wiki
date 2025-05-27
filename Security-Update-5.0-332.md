@@ -27,7 +27,7 @@ shim-signed - ['[CVE-2023-40547](https://nvd.nist.gov/vuln/detail/CVE-2023-40547
 
 ### Important
   
-shim-signed - ['[CVE-2022-28737](https://nvd.nist.gov/vuln/detail/CVE-2022-28737)', '[CVE-2023-40551](https://nvd.nist.gov/vuln/detail/CVE-2023-40551)', '[CVE-2023-40548](https://nvd.nist.gov/vuln/detail/CVE-2023-40548)']
+shim-signed - ['[CVE-2023-40551](https://nvd.nist.gov/vuln/detail/CVE-2023-40551)', '[CVE-2023-40548](https://nvd.nist.gov/vuln/detail/CVE-2023-40548)', '[CVE-2022-28737](https://nvd.nist.gov/vuln/detail/CVE-2022-28737)']
   
 python3-setuptools - ['[CVE-2024-6345](https://nvd.nist.gov/vuln/detail/CVE-2024-6345)']
 

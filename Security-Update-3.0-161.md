@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python3', 'apache-tomcat'] packages of Photon OS have been released.
+Updates of ['apache-tomcat', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -34,6 +34,8 @@ apache-tomcat - ['[CVE-2020-13943](https://nvd.nist.gov/vuln/detail/CVE-2020-139
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+apache-tomcat-8.5.51-5.ph3.noarch.rpm | size : 8.1M , sha256 : 4fefb34910cc20ec483ee4d10b4d3f6547b353080f8f025d460a6235f21228f6 , build time : Fri, 06 Nov 2020 18:08:36 UTC
   
 python3-3.7.5-8.ph3.x86_64.rpm | size : 1.2M , sha256 : 628087a34f0b070de67b2e5c3b9f7314e48178218a0ddfca02438e9a94721206 , build time : Fri, 06 Nov 2020 18:06:41 UTC
   
@@ -52,5 +54,3 @@ python3-test-3.7.5-8.ph3.x86_64.rpm | size : 3.7M , sha256 : e770573a56e5ae2a09a
 python3-tools-3.7.5-8.ph3.x86_64.rpm | size : 12K , sha256 : 5f0c23d253d07059ab99f8fa802389b9772d8de13ec019904fed90bc77191863 , build time : Fri, 06 Nov 2020 18:06:41 UTC
   
 python3-xml-3.7.5-8.ph3.x86_64.rpm | size : 96K , sha256 : 2b68e8fd77ed3d33804d10820fb2f53b17f843dbcc18faa0d5e9b9985cc501a2 , build time : Fri, 06 Nov 2020 18:06:41 UTC
-  
-apache-tomcat-8.5.51-5.ph3.noarch.rpm | size : 8.1M , sha256 : 4fefb34910cc20ec483ee4d10b4d3f6547b353080f8f025d460a6235f21228f6 , build time : Fri, 06 Nov 2020 18:08:36 UTC

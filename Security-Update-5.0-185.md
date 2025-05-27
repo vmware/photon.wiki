@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['squid', 'sudo', 'openresty'] packages of Photon OS have been released.
+Updates of ['sudo', 'squid', 'openresty'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-squid - ['[CVE-2023-50269](https://nvd.nist.gov/vuln/detail/CVE-2023-50269)']
-  
 sudo - ['[CVE-2023-42465](https://nvd.nist.gov/vuln/detail/CVE-2023-42465)']
+  
+squid - ['[CVE-2023-50269](https://nvd.nist.gov/vuln/detail/CVE-2023-50269)']
   
 openresty - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
 
@@ -35,9 +35,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-squid-6.6-1.ph5.x86_64.rpm | size : 3.2M , sha256 : c2c437c64b74270c6e719014c43d0b72579a53537f7418adf7c5981db3167fbd , build time : Fri, 05 Jan 2024 15:56:53 UTC
-  
 sudo-1.9.15p5-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 3cfffd5b829065fdbea9e21c9c9173036a2f2c3abe549110ff08e025772cae55 , build time : Fri, 05 Jan 2024 15:56:53 UTC
+  
+squid-6.6-1.ph5.x86_64.rpm | size : 3.2M , sha256 : c2c437c64b74270c6e719014c43d0b72579a53537f7418adf7c5981db3167fbd , build time : Fri, 05 Jan 2024 15:56:53 UTC
   
 openresty-1.21.4.3-1.ph5.x86_64.rpm | size : 1.4M , sha256 : b3e254c10cc2607f2ad7a3f40173321fe6e0393ac8370dc172a949fff2b545b4 , build time : Fri, 05 Jan 2024 15:56:53 UTC
   
