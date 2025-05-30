@@ -18,10 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3-certifi'] packages of Photon OS have been released.
+Updates of ['python-certifi', 'python3-certifi'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+python-certifi - ['[CVE-2024-39689](https://nvd.nist.gov/vuln/detail/CVE-2024-39689)']
   
 python3-certifi - ['[CVE-2024-39689](https://nvd.nist.gov/vuln/detail/CVE-2024-39689)']
 

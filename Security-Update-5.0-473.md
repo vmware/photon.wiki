@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0473
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2025-02-14
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['libtasn1'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 libtasn1 - ['[CVE-2024-12133](https://nvd.nist.gov/vuln/detail/CVE-2024-12133)']
 

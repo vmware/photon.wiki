@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0284
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-06-05
   
@@ -21,9 +21,13 @@ Affected Release: 5.0
 Updates of ['krb5'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+krb5 - ['[CVE-2024-26461](https://nvd.nist.gov/vuln/detail/CVE-2024-26461)']
+
 ### Moderate
   
-krb5 - ['[CVE-2024-26462](https://nvd.nist.gov/vuln/detail/CVE-2024-26462)', '[CVE-2024-26461](https://nvd.nist.gov/vuln/detail/CVE-2024-26461)', '[CVE-2024-26458](https://nvd.nist.gov/vuln/detail/CVE-2024-26458)']
+krb5 - ['[CVE-2024-26458](https://nvd.nist.gov/vuln/detail/CVE-2024-26458)', '[CVE-2024-26462](https://nvd.nist.gov/vuln/detail/CVE-2024-26462)']
 
 ## Solution
   

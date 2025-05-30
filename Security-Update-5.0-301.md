@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0301
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-06-21
   
@@ -24,8 +24,6 @@ Updates of ['libarchive', 'openssl'] packages of Photon OS have been released.
 ### Important
   
 libarchive - ['[CVE-2024-26256](https://nvd.nist.gov/vuln/detail/CVE-2024-26256)']
-
-### Moderate
   
 openssl - ['[CVE-2024-4741](https://nvd.nist.gov/vuln/detail/CVE-2024-4741)']
 

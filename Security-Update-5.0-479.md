@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0479
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2025-02-21
   
@@ -23,7 +23,11 @@ Updates of ['curl'] packages of Photon OS have been released.
 
 ### Moderate
   
-curl - ['[CVE-2025-0167](https://nvd.nist.gov/vuln/detail/CVE-2025-0167)', '[CVE-2024-8096](https://nvd.nist.gov/vuln/detail/CVE-2024-8096)', '[CVE-2024-11053](https://nvd.nist.gov/vuln/detail/CVE-2024-11053)']
+curl - ['[CVE-2024-8096](https://nvd.nist.gov/vuln/detail/CVE-2024-8096)', '[CVE-2024-11053](https://nvd.nist.gov/vuln/detail/CVE-2024-11053)']
+
+### Low
+  
+curl - ['[CVE-2025-0167](https://nvd.nist.gov/vuln/detail/CVE-2025-0167)']
 
 ## Solution
   

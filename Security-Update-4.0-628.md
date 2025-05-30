@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0628
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2024-06-11
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['glib'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 glib - ['[CVE-2024-34397](https://nvd.nist.gov/vuln/detail/CVE-2024-34397)']
 

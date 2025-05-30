@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0053
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2023-07-19
   
@@ -21,13 +21,9 @@ Affected Release: 5.0
 Updates of ['consul'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-consul - ['[CVE-2023-1297](https://nvd.nist.gov/vuln/detail/CVE-2023-1297)']
-
 ### Moderate
   
-consul - ['[CVE-2023-0845](https://nvd.nist.gov/vuln/detail/CVE-2023-0845)']
+consul - ['[CVE-2023-1297](https://nvd.nist.gov/vuln/detail/CVE-2023-1297)', '[CVE-2023-0845](https://nvd.nist.gov/vuln/detail/CVE-2023-0845)']
 
 ## Solution
   

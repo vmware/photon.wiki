@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0408
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2023-06-13
   
@@ -25,7 +25,7 @@ Updates of ['open-vm-tools', 'sysstat'] packages of Photon OS have been released
   
 sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
 
-### Moderate
+### Low
   
 open-vm-tools - ['[CVE-2023-20867](https://nvd.nist.gov/vuln/detail/CVE-2023-20867)']
 

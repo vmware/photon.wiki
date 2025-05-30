@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0597
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2023-06-14
   
@@ -23,9 +23,11 @@ Updates of ['open-vm-tools', 'wireshark'] packages of Photon OS have been releas
 
 ### Moderate
   
-open-vm-tools - ['[CVE-2023-20867](https://nvd.nist.gov/vuln/detail/CVE-2023-20867)']
-  
 wireshark - ['[CVE-2023-2952](https://nvd.nist.gov/vuln/detail/CVE-2023-2952)']
+
+### Low
+  
+open-vm-tools - ['[CVE-2023-20867](https://nvd.nist.gov/vuln/detail/CVE-2023-20867)']
 
 ## Solution
   
