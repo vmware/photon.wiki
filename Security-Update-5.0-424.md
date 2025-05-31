@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['util-linux', 'libtar', 'libksba', 'patch', 'unzip'] packages of Photon OS have been released.
+Updates of ['util-linux', 'libtar', 'libksba', 'unzip', 'patch'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,7 +27,7 @@ libksba - ['[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)']
 
 ### Important
   
-patch - ['[CVE-2019-13638](https://nvd.nist.gov/vuln/detail/CVE-2019-13638)', '[CVE-2018-6952](https://nvd.nist.gov/vuln/detail/CVE-2018-6952)', '[CVE-2018-1000156](https://nvd.nist.gov/vuln/detail/CVE-2018-1000156)', '[CVE-2018-6951](https://nvd.nist.gov/vuln/detail/CVE-2018-6951)', '[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)']
+patch - ['[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)', '[CVE-2018-6951](https://nvd.nist.gov/vuln/detail/CVE-2018-6951)', '[CVE-2018-6952](https://nvd.nist.gov/vuln/detail/CVE-2018-6952)', '[CVE-2019-13638](https://nvd.nist.gov/vuln/detail/CVE-2019-13638)', '[CVE-2018-1000156](https://nvd.nist.gov/vuln/detail/CVE-2018-1000156)']
 
 ### Moderate
   
@@ -35,7 +35,7 @@ util-linux - ['[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)']
   
 libtar - ['[CVE-2013-4420](https://nvd.nist.gov/vuln/detail/CVE-2013-4420)']
   
-unzip - ['[CVE-2015-7697](https://nvd.nist.gov/vuln/detail/CVE-2015-7697)', '[CVE-2015-7696](https://nvd.nist.gov/vuln/detail/CVE-2015-7696)', '[CVE-2014-9636](https://nvd.nist.gov/vuln/detail/CVE-2014-9636)', '[CVE-2014-9913](https://nvd.nist.gov/vuln/detail/CVE-2014-9913)', '[CVE-2016-9844](https://nvd.nist.gov/vuln/detail/CVE-2016-9844)']
+unzip - ['[CVE-2015-7697](https://nvd.nist.gov/vuln/detail/CVE-2015-7697)', '[CVE-2015-7696](https://nvd.nist.gov/vuln/detail/CVE-2015-7696)', '[CVE-2016-9844](https://nvd.nist.gov/vuln/detail/CVE-2016-9844)', '[CVE-2014-9636](https://nvd.nist.gov/vuln/detail/CVE-2014-9636)', '[CVE-2014-9913](https://nvd.nist.gov/vuln/detail/CVE-2014-9913)']
 
 ## Solution
   
@@ -59,6 +59,6 @@ libksba-1.6.3-2.ph5.x86_64.rpm | size : 124K , sha256 : a7f6468c382ba1107285be37
   
 libksba-devel-1.6.3-2.ph5.x86_64.rpm | size : 44K , sha256 : a77109a3c5a51e6592830dc79d4b80be57c0d3ca636da7ae8500f2592f2c05a3 , build time : Thu, 12 Dec 2024 05:52:58 UTC
   
-patch-2.7.6-8.ph5.x86_64.rpm | size : 112K , sha256 : cb7c3f9813413f0b6aca2f9b58514ef63439654878f63955cd1c871825f43492 , build time : Thu, 12 Dec 2024 05:37:40 UTC
-  
 unzip-6.0-18.ph5.x86_64.rpm | size : 108K , sha256 : cb9ade4edb5524532c0a6f6dcd002da561e3c8eca635c7f1dfcf9995efec4355 , build time : Thu, 12 Dec 2024 05:50:59 UTC
+  
+patch-2.7.6-8.ph5.x86_64.rpm | size : 112K , sha256 : cb7c3f9813413f0b6aca2f9b58514ef63439654878f63955cd1c871825f43492 , build time : Thu, 12 Dec 2024 05:37:40 UTC
