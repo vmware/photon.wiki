@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0247
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Moderate']
   
 Issue date      : 2024-04-16
   
@@ -21,13 +21,13 @@ Affected Release: 5.0
 Updates of ['ruby'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 ruby - ['[CVE-2024-27280](https://nvd.nist.gov/vuln/detail/CVE-2024-27280)']
 
 ### Moderate
   
-ruby - ['[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)', '[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)']
+ruby - ['[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)', '[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)']
 
 ## Solution
   

@@ -23,7 +23,7 @@ Updates of ['systemd', 'apache-tomcat'] packages of Photon OS have been released
 
 ### Important
   
-apache-tomcat - ['[CVE-2021-30639](https://nvd.nist.gov/vuln/detail/CVE-2021-30639)', '[CVE-2024-23672](https://nvd.nist.gov/vuln/detail/CVE-2024-23672)']
+apache-tomcat - ['[CVE-2024-23672](https://nvd.nist.gov/vuln/detail/CVE-2024-23672)', '[CVE-2021-30639](https://nvd.nist.gov/vuln/detail/CVE-2021-30639)']
 
 ### Moderate
   

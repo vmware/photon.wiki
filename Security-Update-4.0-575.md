@@ -18,31 +18,25 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
-  
-linux-rt - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
   
 linux-aws - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
   
 linux-secure - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
   
 linux - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
+  
+linux-rt - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.210-2.ph4.x86_64.rpm | size : 31M , sha256 : 86a773e9e405c78329f52419dc344560e7be73cfd9f6714a716da7b9d665b7ae , build time : Fri, 01 Mar 2024 03:02:12 UTC
-  
-linux-rt-devel-5.10.210-2.ph4.x86_64.rpm | size : 12M , sha256 : c8212fba5ddcb8d8f30fcbe882984f6db99c1c7e356b9a8a6a9473ff55cbe2b2 , build time : Fri, 01 Mar 2024 00:09:30 UTC
-  
-linux-rt-docs-5.10.210-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bbf26b3af624ec775c35e5608707c7cbd65f5811dda456b94e83a2166ca4928b , build time : Fri, 01 Mar 2024 00:09:30 UTC
   
 linux-aws-5.10.210-2.ph4.x86_64.rpm | size : 25M , sha256 : 35a94427e882c2fefa6518ad61105ce873f3e7aced3d90bf6d47a4d8c359c76a , build time : Fri, 01 Mar 2024 00:09:27 UTC
   
@@ -109,3 +103,9 @@ linux-secure-devel-5.10.210-2.ph4.x86_64.rpm | size : 12M , sha256 : 16bf3d987a7
 linux-secure-docs-5.10.210-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 0ccd6aee8775fd65f1de7a69a044e3a651e00e6bfc786475a1b412105ddcc827 , build time : Fri, 01 Mar 2024 00:09:27 UTC
   
 linux-tools-5.10.210-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 4f3936a1c4d23a7a312860ff6d4db3341896e8b6b69115b0e5e51bcbf72b729c , build time : Fri, 01 Mar 2024 00:09:28 UTC
+  
+linux-rt-5.10.210-2.ph4.x86_64.rpm | size : 31M , sha256 : 86a773e9e405c78329f52419dc344560e7be73cfd9f6714a716da7b9d665b7ae , build time : Fri, 01 Mar 2024 03:02:12 UTC
+  
+linux-rt-devel-5.10.210-2.ph4.x86_64.rpm | size : 12M , sha256 : c8212fba5ddcb8d8f30fcbe882984f6db99c1c7e356b9a8a6a9473ff55cbe2b2 , build time : Fri, 01 Mar 2024 00:09:30 UTC
+  
+linux-rt-docs-5.10.210-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bbf26b3af624ec775c35e5608707c7cbd65f5811dda456b94e83a2166ca4928b , build time : Fri, 01 Mar 2024 00:09:30 UTC
