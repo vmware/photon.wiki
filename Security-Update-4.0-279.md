@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['strongswan', 'sudo', 'pixman', 'powershell'] packages of Photon OS have been released.
+Updates of ['sudo', 'strongswan', 'pixman', 'powershell'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-strongswan - ['[CVE-2022-40617](https://nvd.nist.gov/vuln/detail/CVE-2022-40617)']
-  
 sudo - ['[CVE-2022-43995](https://nvd.nist.gov/vuln/detail/CVE-2022-43995)']
+  
+strongswan - ['[CVE-2022-40617](https://nvd.nist.gov/vuln/detail/CVE-2022-40617)']
   
 pixman - ['[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)']
   
@@ -41,9 +41,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-strongswan-5.9.0-5.ph4.x86_64.rpm | size : 1000K , sha256 : cd47961f8d717a0c9ce9b4753c27c984951950f788566a71ac05bfb5a36cb060 , build time : Wed, 09 Nov 2022 19:42:32 UTC
-  
 sudo-1.9.5-2.ph4.x86_64.rpm | size : 1.2M , sha256 : 895cdae1326a6d459cb1e26ac67b19da893733225d6ae807861eb2b4c75fe469 , build time : Wed, 09 Nov 2022 19:42:32 UTC
+  
+strongswan-5.9.0-5.ph4.x86_64.rpm | size : 1000K , sha256 : cd47961f8d717a0c9ce9b4753c27c984951950f788566a71ac05bfb5a36cb060 , build time : Wed, 09 Nov 2022 19:42:32 UTC
   
 pixman-0.40.0-2.ph4.x86_64.rpm | size : 368K , sha256 : ef4a4accad57e01d76c1477769762beb6a757fe1bdaf57df9cc67922b452bbd3 , build time : Wed, 09 Nov 2022 19:42:23 UTC
   
