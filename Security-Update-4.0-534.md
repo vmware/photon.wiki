@@ -23,7 +23,7 @@ Updates of ['python3-certifi'] packages of Photon OS have been released.
 
 ### Important
   
-python3-certifi - ['[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)', '[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)']
+python3-certifi - ['[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)', '[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)']
 
 ## Solution
   

@@ -27,7 +27,7 @@ bzip2 - ['[CVE-2019-12900](https://nvd.nist.gov/vuln/detail/CVE-2019-12900)']
 
 ### Important
   
-go - ['[CVE-2018-16873](https://nvd.nist.gov/vuln/detail/CVE-2018-16873)', '[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)']
+go - ['[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)', '[CVE-2018-16873](https://nvd.nist.gov/vuln/detail/CVE-2018-16873)']
   
 postgresql - ['[CVE-2019-10164](https://nvd.nist.gov/vuln/detail/CVE-2019-10164)']
 

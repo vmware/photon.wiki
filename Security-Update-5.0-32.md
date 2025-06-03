@@ -23,7 +23,7 @@ Updates of ['openjdk11', 'sysstat', 'linux'] packages of Photon OS have been rel
 
 ### Critical
   
-linux - ['[CVE-2023-38426](https://nvd.nist.gov/vuln/detail/CVE-2023-38426)', '[CVE-2023-38428](https://nvd.nist.gov/vuln/detail/CVE-2023-38428)', '[CVE-2023-38429](https://nvd.nist.gov/vuln/detail/CVE-2023-38429)']
+linux - ['[CVE-2023-38429](https://nvd.nist.gov/vuln/detail/CVE-2023-38429)', '[CVE-2023-38426](https://nvd.nist.gov/vuln/detail/CVE-2023-38426)', '[CVE-2023-38428](https://nvd.nist.gov/vuln/detail/CVE-2023-38428)']
 
 ### Important
   
@@ -35,13 +35,13 @@ linux - ['[CVE-2024-0775](https://nvd.nist.gov/vuln/detail/CVE-2024-0775)']
 
 ### Moderate
   
-openjdk11 - ['[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)']
+openjdk11 - ['[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)']
   
 linux - ['[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
 
 ### Low
   
-openjdk11 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
+openjdk11 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
 
 ## Solution
   

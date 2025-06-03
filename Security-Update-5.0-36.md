@@ -35,7 +35,7 @@ lua - ['[CVE-2022-33099](https://nvd.nist.gov/vuln/detail/CVE-2022-33099)']
 
 ### Moderate
   
-nmap - ['[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)', '[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)']
+nmap - ['[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)', '[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)', '[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)']
   
 binutils - ['[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
 
