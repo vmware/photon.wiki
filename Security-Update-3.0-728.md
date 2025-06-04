@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0728
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2024-02-19
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['libuv'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 libuv - ['[CVE-2024-24806](https://nvd.nist.gov/vuln/detail/CVE-2024-24806)']
 

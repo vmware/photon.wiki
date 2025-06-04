@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0179
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-12-24
   
@@ -23,7 +23,11 @@ Updates of ['python3-certifi'] packages of Photon OS have been released.
 
 ### Important
   
-python3-certifi - ['[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)', '[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)']
+python3-certifi - ['[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)']
+
+### Moderate
+  
+python3-certifi - ['[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)']
 
 ## Solution
   
