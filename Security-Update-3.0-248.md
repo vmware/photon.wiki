@@ -33,7 +33,7 @@ go - ['[CVE-2021-27918](https://nvd.nist.gov/vuln/detail/CVE-2021-27918)']
 
 ### Moderate
   
-go - ['[CVE-2020-24553](https://nvd.nist.gov/vuln/detail/CVE-2020-24553)', '[CVE-2021-3114](https://nvd.nist.gov/vuln/detail/CVE-2021-3114)']
+go - ['[CVE-2021-3114](https://nvd.nist.gov/vuln/detail/CVE-2021-3114)', '[CVE-2020-24553](https://nvd.nist.gov/vuln/detail/CVE-2020-24553)']
 
 ## Solution
   
