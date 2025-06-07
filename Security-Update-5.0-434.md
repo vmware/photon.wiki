@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python-virtualenv', 'python-tornado', 'python3', 'python3-jinja2', 'python-werkzeug', 'python-jinja2', 'python-requests', 'python-gevent', 'python-webob'] packages of Photon OS have been released.
+Updates of ['python-werkzeug', 'python-webob', 'python-virtualenv', 'python-gevent', 'python-tornado', 'python-requests', 'python3', 'python3-jinja2', 'python-jinja2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,23 +27,23 @@ python-gevent - ['[CVE-2023-41419](https://nvd.nist.gov/vuln/detail/CVE-2023-414
 
 ### Important
   
+python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
+  
 python-virtualenv - ['[CVE-2024-53899](https://nvd.nist.gov/vuln/detail/CVE-2024-53899)']
   
 python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
   
 python3 - ['[CVE-2024-9287](https://nvd.nist.gov/vuln/detail/CVE-2024-9287)']
-  
-python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
 
 ### Moderate
+  
+python-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
+  
+python-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)']
   
 python3-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)', '[CVE-2024-22195](https://nvd.nist.gov/vuln/detail/CVE-2024-22195)']
   
 python-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
-  
-python-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)']
-  
-python-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
 
 ## Solution
   

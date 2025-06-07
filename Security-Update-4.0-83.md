@@ -25,7 +25,7 @@ Updates of ['redis', 'dnsmasq', 'nettle'] packages of Photon OS have been releas
   
 redis - ['[CVE-2021-32761](https://nvd.nist.gov/vuln/detail/CVE-2021-32761)']
   
-dnsmasq - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-49441](https://nvd.nist.gov/vuln/detail/CVE-2023-49441)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)']
+dnsmasq - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-49441](https://nvd.nist.gov/vuln/detail/CVE-2023-49441)']
   
 nettle - ['[CVE-2021-3580](https://nvd.nist.gov/vuln/detail/CVE-2021-3580)']
 
