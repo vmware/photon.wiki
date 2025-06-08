@@ -23,11 +23,11 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2025-22056](https://nvd.nist.gov/vuln/detail/CVE-2025-22056)', '[CVE-2025-22035](https://nvd.nist.gov/vuln/detail/CVE-2025-22035)', '[CVE-2024-50063](https://nvd.nist.gov/vuln/detail/CVE-2024-50063)', '[CVE-2025-37785](https://nvd.nist.gov/vuln/detail/CVE-2025-37785)']
+linux - ['[CVE-2025-22035](https://nvd.nist.gov/vuln/detail/CVE-2025-22035)', '[CVE-2025-37785](https://nvd.nist.gov/vuln/detail/CVE-2025-37785)', '[CVE-2024-50063](https://nvd.nist.gov/vuln/detail/CVE-2024-50063)', '[CVE-2025-22056](https://nvd.nist.gov/vuln/detail/CVE-2025-22056)']
 
 ### Moderate
   
-linux - ['[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2025-22089](https://nvd.nist.gov/vuln/detail/CVE-2025-22089)', '[CVE-2025-22093](https://nvd.nist.gov/vuln/detail/CVE-2025-22093)']
+linux - ['[CVE-2025-22089](https://nvd.nist.gov/vuln/detail/CVE-2025-22089)', '[CVE-2025-22093](https://nvd.nist.gov/vuln/detail/CVE-2025-22093)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)']
 
 ## Solution
   

@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0227
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2024-03-16
   
@@ -21,21 +21,13 @@ Affected Release: 5.0
 Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
-  
-linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
-  
-linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
-
 ### Moderate
   
-linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)', '[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
-linux - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)', '[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
-linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)', '[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
 
 ## Solution
   

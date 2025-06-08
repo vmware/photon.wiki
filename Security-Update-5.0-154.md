@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'squid', 'wireshark', 'linux', 'linux-secure', 'vim'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'wireshark', 'linux', 'linux-secure', 'vim', 'squid'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,23 +29,23 @@ squid - ['[CVE-2023-46846](https://nvd.nist.gov/vuln/detail/CVE-2023-46846)']
   
 linux-rt - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
   
-squid - ['[CVE-2023-46724](https://nvd.nist.gov/vuln/detail/CVE-2023-46724)', '[CVE-2023-46728](https://nvd.nist.gov/vuln/detail/CVE-2023-46728)', '[CVE-2023-46847](https://nvd.nist.gov/vuln/detail/CVE-2023-46847)', '[CVE-2023-46848](https://nvd.nist.gov/vuln/detail/CVE-2023-46848)', '[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)']
-  
 wireshark - ['[CVE-2023-6175](https://nvd.nist.gov/vuln/detail/CVE-2023-6175)']
   
 linux - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
   
 linux-secure - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
+  
+squid - ['[CVE-2023-46724](https://nvd.nist.gov/vuln/detail/CVE-2023-46724)', '[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)', '[CVE-2023-46728](https://nvd.nist.gov/vuln/detail/CVE-2023-46728)', '[CVE-2023-46847](https://nvd.nist.gov/vuln/detail/CVE-2023-46847)', '[CVE-2023-46848](https://nvd.nist.gov/vuln/detail/CVE-2023-46848)']
 
 ### Moderate
   
 wireshark - ['[CVE-2023-6174](https://nvd.nist.gov/vuln/detail/CVE-2023-6174)']
   
-vim - ['[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)']
+vim - ['[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)']
 
 ### Low
   
-vim - ['[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)', '[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48232](https://nvd.nist.gov/vuln/detail/CVE-2023-48232)']
+vim - ['[CVE-2023-48232](https://nvd.nist.gov/vuln/detail/CVE-2023-48232)', '[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)']
 
 ## Solution
   
@@ -59,8 +59,6 @@ linux-rt-6.1.62-4.ph5.x86_64.rpm | size : 34M , sha256 : db634ba40e4b872ef9ba710
 linux-rt-devel-6.1.62-4.ph5.x86_64.rpm | size : 12M , sha256 : 7c89d67cad95c8fe4f5d289a5854e633392c4e4398d669bef8524f3b27295357 , build time : Fri, 24 Nov 2023 02:42:57 UTC
   
 linux-rt-docs-6.1.62-4.ph5.x86_64.rpm | size : 9.2M , sha256 : 390c8fb1df3ce4f900dbb63731581fa063c1612fe5e89d2253b9f6f56bec8912 , build time : Fri, 24 Nov 2023 02:42:57 UTC
-  
-squid-6.5-1.ph5.x86_64.rpm | size : 3.2M , sha256 : f2c12bce86e57f58e94f866964612499c2f22a39de133c04172d9e08ba50e905 , build time : Fri, 24 Nov 2023 02:42:55 UTC
   
 wireshark-4.0.11-1.ph5.x86_64.rpm | size : 26M , sha256 : cb02ab7b838f704bc08bf19df0520e3e9fbf20a3c22729f16638b4c8faf79d79 , build time : Fri, 24 Nov 2023 02:42:55 UTC
   
@@ -107,3 +105,5 @@ linux-secure-docs-6.1.62-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 70e4ca186caf1
 vim-9.0.2112-1.ph5.x86_64.rpm | size : 1.7M , sha256 : b30dbcb15b3d0fc5c4712744cef979aeca5f66399c297611bc45940c21d0d98d , build time : Fri, 24 Nov 2023 02:42:42 UTC
   
 vim-extra-9.0.2112-1.ph5.x86_64.rpm | size : 7.5M , sha256 : 29fed5ba15af4c4a50c29e7fbe22c7bf6c6eabfff97e5e5e6c90b77b2e4ef6ff , build time : Fri, 24 Nov 2023 02:42:42 UTC
+  
+squid-6.5-1.ph5.x86_64.rpm | size : 3.2M , sha256 : f2c12bce86e57f58e94f866964612499c2f22a39de133c04172d9e08ba50e905 , build time : Fri, 24 Nov 2023 02:42:55 UTC

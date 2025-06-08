@@ -23,9 +23,9 @@ Updates of ['emacs', 'linux', 'libxml2', 'python3-pydantic'] packages of Photon 
 
 ### Important
   
-emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)']
+emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)']
   
-linux - ['[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)']
+linux - ['[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)']
   
 libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
 
