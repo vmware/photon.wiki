@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['ruby', 'linux', 'linux-aws', 'openldap', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'linux-aws', 'openldap', 'linux-secure', 'ruby'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-ruby - ['[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663)']
-  
 openldap - ['[CVE-2020-12243](https://nvd.nist.gov/vuln/detail/CVE-2020-12243)']
+  
+ruby - ['[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663)']
 
 ### Moderate
   
-ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
+linux-esx - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
 linux - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
@@ -37,16 +37,22 @@ linux-aws - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)'
   
 linux-secure - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
-linux-esx - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
+ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC
+linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
+  
+linux-esx-devel-4.19.115-5.ph3.x86_64.rpm | size : 12M , sha256 : 04d34f2858489963cce5a9638bc722e4c877e81a6ac88e88fcff9ca654dcdcd1 , build time : Tue, 12 May 2020 20:49:29 UTC
+  
+linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
+  
+linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
   
 linux-4.19.115-5.ph3.x86_64.rpm | size : 22M , sha256 : ba7ac1339b5143165d3b3dffb88bf05530e5ff603a0b255ece30263c8281307f , build time : Tue, 12 May 2020 21:42:47 UTC
   
@@ -122,10 +128,4 @@ linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 46f5d74a3
   
 linux-secure-lkcm-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 00030b0f0e187c11d534f3ba737fcca9367f9ae6e5b5fcaaa47c14825281da9d , build time : Tue, 12 May 2020 20:57:00 UTC
   
-linux-esx-4.19.115-5.ph3.x86_64.rpm | size : 9.9M , sha256 : db7fa12618c7c107b3d80b36dcb15230abef70b9ef77ebf3be91b361a83c57cc , build time : Tue, 12 May 2020 21:42:45 UTC
-  
-linux-esx-devel-4.19.115-5.ph3.x86_64.rpm | size : 12M , sha256 : 04d34f2858489963cce5a9638bc722e4c877e81a6ac88e88fcff9ca654dcdcd1 , build time : Tue, 12 May 2020 20:49:29 UTC
-  
-linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
-  
-linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC

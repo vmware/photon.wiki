@@ -18,22 +18,22 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure', 'wireshark'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'wireshark', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)', '[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)', '[CVE-2024-26907](https://nvd.nist.gov/vuln/detail/CVE-2024-26907)']
-  
 wireshark - ['[CVE-2024-2955](https://nvd.nist.gov/vuln/detail/CVE-2024-2955)']
+  
+linux - ['[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2024-26882](https://nvd.nist.gov/vuln/detail/CVE-2024-26882)', '[CVE-2024-26885](https://nvd.nist.gov/vuln/detail/CVE-2024-26885)', '[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26907](https://nvd.nist.gov/vuln/detail/CVE-2024-26907)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2024-35843](https://nvd.nist.gov/vuln/detail/CVE-2024-35843)']
+linux-rt - ['[CVE-2024-35843](https://nvd.nist.gov/vuln/detail/CVE-2024-35843)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
   
-linux - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2024-35843](https://nvd.nist.gov/vuln/detail/CVE-2024-35843)', '[CVE-2024-26903](https://nvd.nist.gov/vuln/detail/CVE-2024-26903)', '[CVE-2024-26901](https://nvd.nist.gov/vuln/detail/CVE-2024-26901)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2024-26881](https://nvd.nist.gov/vuln/detail/CVE-2024-26881)']
+linux - ['[CVE-2024-26903](https://nvd.nist.gov/vuln/detail/CVE-2024-26903)', '[CVE-2024-35843](https://nvd.nist.gov/vuln/detail/CVE-2024-35843)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2024-26901](https://nvd.nist.gov/vuln/detail/CVE-2024-26901)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)', '[CVE-2024-26881](https://nvd.nist.gov/vuln/detail/CVE-2024-26881)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)']
   
-linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
+linux-secure - ['[CVE-2023-28746](https://nvd.nist.gov/vuln/detail/CVE-2023-28746)', '[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)', '[CVE-2023-7042](https://nvd.nist.gov/vuln/detail/CVE-2023-7042)']
 
 ## Solution
   
@@ -85,6 +85,10 @@ linux-rt-drivers-intel-ice-docs-1.13.7-3.0601083001.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-3.0601083001.ph5.x86_64.rpm | size : 12K , sha256 : 9b8bf7b216a40c60b029497e19e3f88edaf04268618c6c251ce4e9dd6ad9112b , build time : Fri, 12 Apr 2024 16:01:02 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.83-1.ph5.x86_64.rpm | size : 96K , sha256 : e50998840be16669e192341b57bde2043ac1555550def5b9bf49ae17a33620e8 , build time : Fri, 12 Apr 2024 14:45:51 UTC
+  
+wireshark-4.0.14-1.ph5.x86_64.rpm | size : 26M , sha256 : 8ef3a0ca22a08d9fd1d37630c1b1382190dc4b4372f1de90a7f5bb5067b044fc , build time : Fri, 12 Apr 2024 14:44:27 UTC
+  
+wireshark-devel-4.0.14-1.ph5.x86_64.rpm | size : 928K , sha256 : 71eb5eb5f69d063c720e617757c54a33aa7ba263b40bb91f83aeed54b513696a , build time : Fri, 12 Apr 2024 14:44:27 UTC
   
 linux-6.1.83-1.ph5.x86_64.rpm | size : 35M , sha256 : 8a4a968be85b73b8e5c4d6bf54e32793a7b0a147a2b345018df5ba05d59a777e , build time : Fri, 12 Apr 2024 19:04:57 UTC
   
@@ -185,7 +189,3 @@ linux-secure-6.1.83-1.ph5.x86_64.rpm | size : 30M , sha256 : 0bfb3a887281438c8b3
 linux-secure-devel-6.1.83-1.ph5.x86_64.rpm | size : 12M , sha256 : 3b86da6657ca40119842229aad61d3686b06155982c842e2730ebcecddb74900 , build time : Fri, 12 Apr 2024 14:44:17 UTC
   
 linux-secure-docs-6.1.83-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d13fd033139f236dda7b9404855ef963b10065a81d5d0441d0798f1abd46d921 , build time : Fri, 12 Apr 2024 14:44:17 UTC
-  
-wireshark-4.0.14-1.ph5.x86_64.rpm | size : 26M , sha256 : 8ef3a0ca22a08d9fd1d37630c1b1382190dc4b4372f1de90a7f5bb5067b044fc , build time : Fri, 12 Apr 2024 14:44:27 UTC
-  
-wireshark-devel-4.0.14-1.ph5.x86_64.rpm | size : 928K , sha256 : 71eb5eb5f69d063c720e617757c54a33aa7ba263b40bb91f83aeed54b513696a , build time : Fri, 12 Apr 2024 14:44:27 UTC

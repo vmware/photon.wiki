@@ -18,33 +18,29 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libtiff', 'linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'libtiff', 'linux-esx', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-rt - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
+  
 libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
   
-linux-rt - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
+linux-esx - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
 linux - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
 linux-aws - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
 linux-secure - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
-  
-linux-esx - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libtiff-4.5.1-4.ph3.x86_64.rpm | size : 436K , sha256 : df7ce6c813a8525d64508a5d1060199d787e242651b4e7b251c6ab436433b9f1 , build time : Tue, 30 Jan 2024 08:17:30 UTC
-  
-libtiff-devel-4.5.1-4.ph3.x86_64.rpm | size : 176K , sha256 : a22be706988b5e26adc37be6d16bb58bc35c5c7f3b73ebb27094945750772461 , build time : Tue, 30 Jan 2024 08:17:30 UTC
   
 linux-rt-4.19.305-1.ph3.x86_64.rpm | size : 21M , sha256 : b919f00055455916335fe3191b134b7676d4134ea322f80fbd996110935dfdb5 , build time : Tue, 30 Jan 2024 11:56:19 UTC
   
@@ -79,6 +75,18 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.305-1.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.305-1.ph3.x86_64.rpm | size : 372K , sha256 : 72ce0b6dea1639647cd6c183a295179377e5d0081d3ce8bc086a693aeaa0f7d9 , build time : Tue, 30 Jan 2024 08:52:35 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.305-1.ph3.x86_64.rpm | size : 380K , sha256 : f2f7359e1ffb6f50b50ba3a211b4ae7b04eb6b3cb569644f1231585fd896e37b , build time : Tue, 30 Jan 2024 08:52:35 UTC
+  
+libtiff-4.5.1-4.ph3.x86_64.rpm | size : 436K , sha256 : df7ce6c813a8525d64508a5d1060199d787e242651b4e7b251c6ab436433b9f1 , build time : Tue, 30 Jan 2024 08:17:30 UTC
+  
+libtiff-devel-4.5.1-4.ph3.x86_64.rpm | size : 176K , sha256 : a22be706988b5e26adc37be6d16bb58bc35c5c7f3b73ebb27094945750772461 , build time : Tue, 30 Jan 2024 08:17:30 UTC
+  
+linux-esx-4.19.305-1.ph3.x86_64.rpm | size : 12M , sha256 : 60ea96c5ee21910f7ae1451a0636a55b34eedad3e38f234f67fbf16b5016faf0 , build time : Tue, 30 Jan 2024 11:55:15 UTC
+  
+linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f1d0461cdace049b122e147bea7ec9478c80ec3eeb7131cfa7a , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC
   
 linux-4.19.305-1.ph3.x86_64.rpm | size : 23M , sha256 : a3c82e71c1f4b277cc3ba352bd7d13ca91b7f9b62311675c7fbdad7dfdb93547 , build time : Tue, 30 Jan 2024 11:54:43 UTC
   
@@ -191,11 +199,3 @@ linux-secure-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d2663843c08
 linux-secure-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 40K , sha256 : 62ec309b5f4a69468663a90548bd772e932a4b05265037257ef787db3e36c4d7 , build time : Tue, 30 Jan 2024 08:50:04 UTC
   
 linux-secure-lkcm-4.19.305-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d7588628e605e32df5942d50fff48a5496fd1ca81d7c79201926a6f949ec7ad , build time : Tue, 30 Jan 2024 08:50:04 UTC
-  
-linux-esx-4.19.305-1.ph3.x86_64.rpm | size : 12M , sha256 : 60ea96c5ee21910f7ae1451a0636a55b34eedad3e38f234f67fbf16b5016faf0 , build time : Tue, 30 Jan 2024 11:55:15 UTC
-  
-linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f1d0461cdace049b122e147bea7ec9478c80ec3eeb7131cfa7a , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
-linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
-linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC

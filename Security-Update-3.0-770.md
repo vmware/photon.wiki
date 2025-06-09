@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0770
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-07-05
   
@@ -23,7 +23,11 @@ Updates of ['glibc'] packages of Photon OS have been released.
 
 ### Important
   
-glibc - ['[CVE-2024-33602](https://nvd.nist.gov/vuln/detail/CVE-2024-33602)', '[CVE-2024-33600](https://nvd.nist.gov/vuln/detail/CVE-2024-33600)', '[CVE-2024-33601](https://nvd.nist.gov/vuln/detail/CVE-2024-33601)']
+glibc - ['[CVE-2024-33602](https://nvd.nist.gov/vuln/detail/CVE-2024-33602)', '[CVE-2024-33601](https://nvd.nist.gov/vuln/detail/CVE-2024-33601)']
+
+### Moderate
+  
+glibc - ['[CVE-2024-33600](https://nvd.nist.gov/vuln/detail/CVE-2024-33600)']
 
 ## Solution
   

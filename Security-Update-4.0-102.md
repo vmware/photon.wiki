@@ -31,7 +31,7 @@ curl - ['[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)']
 
 ### Moderate
   
-krb5 - ['[CVE-2018-5730](https://nvd.nist.gov/vuln/detail/CVE-2018-5730)', '[CVE-2018-5729](https://nvd.nist.gov/vuln/detail/CVE-2018-5729)', '[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)']
+krb5 - ['[CVE-2018-5729](https://nvd.nist.gov/vuln/detail/CVE-2018-5729)', '[CVE-2018-5730](https://nvd.nist.gov/vuln/detail/CVE-2018-5730)', '[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)']
   
 curl - ['[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)']
 

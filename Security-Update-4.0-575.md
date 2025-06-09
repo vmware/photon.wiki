@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
-  
 linux-rt - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
+  
+linux-aws - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
   
 linux - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)']
   
@@ -35,8 +35,14 @@ linux-secure - ['[CVE-2024-0841](https://nvd.nist.gov/vuln/detail/CVE-2024-0841)
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-5.10.210-2.ph4.x86_64.rpm | size : 31M , sha256 : 86a773e9e405c78329f52419dc344560e7be73cfd9f6714a716da7b9d665b7ae , build time : Fri, 01 Mar 2024 03:02:12 UTC
+  
+linux-rt-devel-5.10.210-2.ph4.x86_64.rpm | size : 12M , sha256 : c8212fba5ddcb8d8f30fcbe882984f6db99c1c7e356b9a8a6a9473ff55cbe2b2 , build time : Fri, 01 Mar 2024 00:09:30 UTC
+  
+linux-rt-docs-5.10.210-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bbf26b3af624ec775c35e5608707c7cbd65f5811dda456b94e83a2166ca4928b , build time : Fri, 01 Mar 2024 00:09:30 UTC
   
 linux-aws-5.10.210-2.ph4.x86_64.rpm | size : 25M , sha256 : 35a94427e882c2fefa6518ad61105ce873f3e7aced3d90bf6d47a4d8c359c76a , build time : Fri, 01 Mar 2024 00:09:27 UTC
   
@@ -49,12 +55,6 @@ linux-aws-drivers-gpu-5.10.210-2.ph4.x86_64.rpm | size : 2.3M , sha256 : b54903f
 linux-aws-oprofile-5.10.210-2.ph4.x86_64.rpm | size : 48K , sha256 : 9d629e829754680836d07e1c921c0db327c27bb42784247b7db53f49d517d6a4 , build time : Fri, 01 Mar 2024 00:09:27 UTC
   
 linux-aws-sound-5.10.210-2.ph4.x86_64.rpm | size : 272K , sha256 : 92b02e637f90a44223c5393cdf77f2e3d7dcab078737fb01510811b4d6e0be45 , build time : Fri, 01 Mar 2024 00:09:27 UTC
-  
-linux-rt-5.10.210-2.ph4.x86_64.rpm | size : 31M , sha256 : 86a773e9e405c78329f52419dc344560e7be73cfd9f6714a716da7b9d665b7ae , build time : Fri, 01 Mar 2024 03:02:12 UTC
-  
-linux-rt-devel-5.10.210-2.ph4.x86_64.rpm | size : 12M , sha256 : c8212fba5ddcb8d8f30fcbe882984f6db99c1c7e356b9a8a6a9473ff55cbe2b2 , build time : Fri, 01 Mar 2024 00:09:30 UTC
-  
-linux-rt-docs-5.10.210-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bbf26b3af624ec775c35e5608707c7cbd65f5811dda456b94e83a2166ca4928b , build time : Fri, 01 Mar 2024 00:09:30 UTC
   
 linux-5.10.210-2.ph4.x86_64.rpm | size : 32M , sha256 : 0280650e51097b75a2b9a8c288e6435254a23a8538a29197d9fa0814b92d7671 , build time : Fri, 01 Mar 2024 03:02:10 UTC
   

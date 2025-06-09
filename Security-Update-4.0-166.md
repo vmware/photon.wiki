@@ -23,7 +23,7 @@ Updates of ['httpd', 'bluez', 'squashfs-tools', 'consul'] packages of Photon OS 
 
 ### Critical
   
-httpd - ['[CVE-2022-22720](https://nvd.nist.gov/vuln/detail/CVE-2022-22720)', '[CVE-2022-23943](https://nvd.nist.gov/vuln/detail/CVE-2022-23943)', '[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)']
+httpd - ['[CVE-2022-22721](https://nvd.nist.gov/vuln/detail/CVE-2022-22721)', '[CVE-2022-22720](https://nvd.nist.gov/vuln/detail/CVE-2022-22720)', '[CVE-2022-23943](https://nvd.nist.gov/vuln/detail/CVE-2022-23943)']
 
 ### Important
   
@@ -31,7 +31,7 @@ httpd - ['[CVE-2022-22719](https://nvd.nist.gov/vuln/detail/CVE-2022-22719)']
   
 bluez - ['[CVE-2022-0204](https://nvd.nist.gov/vuln/detail/CVE-2022-0204)']
   
-squashfs-tools - ['[CVE-2021-40153](https://nvd.nist.gov/vuln/detail/CVE-2021-40153)', '[CVE-2021-41072](https://nvd.nist.gov/vuln/detail/CVE-2021-41072)']
+squashfs-tools - ['[CVE-2021-41072](https://nvd.nist.gov/vuln/detail/CVE-2021-41072)', '[CVE-2021-40153](https://nvd.nist.gov/vuln/detail/CVE-2021-40153)']
 
 ### Moderate
   

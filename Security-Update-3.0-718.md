@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'wireshark', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux', 'linux-aws', 'linux-secure', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,19 +29,19 @@ wireshark - ['[CVE-2024-0208](https://nvd.nist.gov/vuln/detail/CVE-2024-0208)', 
   
 linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
+linux-esx - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
+  
 linux - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
 linux-aws - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
 linux-secure - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
-  
-linux-esx - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-rt-4.19.303-2.ph3.x86_64.rpm | size : 21M , sha256 : ea8b800468ace91d38e8f3ee84c97f72583a6c5aab15e35a39a9837b1c0b4a71 , build time : Thu, 25 Jan 2024 23:09:18 UTC
@@ -78,9 +78,13 @@ linux-rt-drivers-intel-ice-1.8.3-4.19.303-2.ph3.x86_64.rpm | size : 372K , sha25
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.303-2.ph3.x86_64.rpm | size : 380K , sha256 : 9c1f6cfb6807bc5ba16a93eb84020e4015362ad92193a6b09e2f23b15d668f69 , build time : Thu, 25 Jan 2024 20:09:32 UTC
   
-wireshark-3.6.20-1.ph3.x86_64.rpm | size : 31M , sha256 : 7472588ec6b26c426b2a6eb9fa12edb83ad745ee17932476428c4f2a5b2e35ea , build time : Thu, 25 Jan 2024 19:43:01 UTC
+linux-esx-4.19.303-2.ph3.x86_64.rpm | size : 12M , sha256 : 34a93213f1bc8f7abcbfcac70b7cf47a595f484392f9d520f8626aa8a45306f3 , build time : Thu, 25 Jan 2024 23:08:20 UTC
   
-wireshark-devel-3.6.20-1.ph3.x86_64.rpm | size : 1.1M , sha256 : c49831a7a47b1b02b83402a79e969b32d4c8884370a0bb14433c74c63bc1234f , build time : Thu, 25 Jan 2024 19:43:01 UTC
+linux-esx-devel-4.19.303-2.ph3.x86_64.rpm | size : 13M , sha256 : 61f75d8dbf80d5eed7c858b54186d9be5f7dd38004dc45d988a9cc419f6d95f0 , build time : Thu, 25 Jan 2024 20:05:29 UTC
+  
+linux-esx-docs-4.19.303-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 91527c2c78329e5e80eb3cd7e59ce5df559289cf2766327c2dd4ab637026f36d , build time : Thu, 25 Jan 2024 20:05:29 UTC
+  
+linux-esx-hmacgen-4.19.303-2.ph3.x86_64.rpm | size : 52K , sha256 : d26e35aa100ef3e56e1ff8b8616a26abcca1959c2699b75fe4098ad9129c7837 , build time : Thu, 25 Jan 2024 20:05:29 UTC
   
 linux-4.19.303-2.ph3.x86_64.rpm | size : 23M , sha256 : 54b10c22ab37830985f66e236cd4a7970041d3678642ee477ff1a991cf4a4a5f , build time : Thu, 25 Jan 2024 23:08:42 UTC
   
@@ -192,10 +196,6 @@ linux-secure-hmacgen-4.19.303-2.ph3.x86_64.rpm | size : 40K , sha256 : 87fba8e73
   
 linux-secure-lkcm-4.19.303-2.ph3.x86_64.rpm | size : 40K , sha256 : 49b5fa1c68f2e135a64c13539125fbc3c1975d60a694cb1114caaaeff38a5b1f , build time : Thu, 25 Jan 2024 20:07:08 UTC
   
-linux-esx-4.19.303-2.ph3.x86_64.rpm | size : 12M , sha256 : 34a93213f1bc8f7abcbfcac70b7cf47a595f484392f9d520f8626aa8a45306f3 , build time : Thu, 25 Jan 2024 23:08:20 UTC
+wireshark-3.6.20-1.ph3.x86_64.rpm | size : 31M , sha256 : 7472588ec6b26c426b2a6eb9fa12edb83ad745ee17932476428c4f2a5b2e35ea , build time : Thu, 25 Jan 2024 19:43:01 UTC
   
-linux-esx-devel-4.19.303-2.ph3.x86_64.rpm | size : 13M , sha256 : 61f75d8dbf80d5eed7c858b54186d9be5f7dd38004dc45d988a9cc419f6d95f0 , build time : Thu, 25 Jan 2024 20:05:29 UTC
-  
-linux-esx-docs-4.19.303-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 91527c2c78329e5e80eb3cd7e59ce5df559289cf2766327c2dd4ab637026f36d , build time : Thu, 25 Jan 2024 20:05:29 UTC
-  
-linux-esx-hmacgen-4.19.303-2.ph3.x86_64.rpm | size : 52K , sha256 : d26e35aa100ef3e56e1ff8b8616a26abcca1959c2699b75fe4098ad9129c7837 , build time : Thu, 25 Jan 2024 20:05:29 UTC
+wireshark-devel-3.6.20-1.ph3.x86_64.rpm | size : 1.1M , sha256 : c49831a7a47b1b02b83402a79e969b32d4c8884370a0bb14433c74c63bc1234f , build time : Thu, 25 Jan 2024 19:43:01 UTC

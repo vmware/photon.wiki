@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libtiff', 'linux-rt', 'lua', 'go', 'linux-esx', 'linux', 'linux-aws', 'linux-secure', 'ImageMagick'] packages of Photon OS have been released.
+Updates of ['libtiff', 'linux-rt', 'lua', 'linux-esx', 'linux', 'linux-aws', 'ImageMagick', 'linux-secure', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -33,13 +33,13 @@ linux - ['[CVE-2022-21505](https://nvd.nist.gov/vuln/detail/CVE-2022-21505)']
   
 linux-aws - ['[CVE-2022-21505](https://nvd.nist.gov/vuln/detail/CVE-2022-21505)']
   
-linux-secure - ['[CVE-2022-21505](https://nvd.nist.gov/vuln/detail/CVE-2022-21505)']
+ImageMagick - ['[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)', '[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)', '[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)']
   
-ImageMagick - ['[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)', '[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)', '[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)']
+linux-secure - ['[CVE-2022-21505](https://nvd.nist.gov/vuln/detail/CVE-2022-21505)']
 
 ### Moderate
   
-libtiff - ['[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)', '[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)', '[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)']
+libtiff - ['[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)', '[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)', '[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)']
   
 go - ['[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)']
 
@@ -63,10 +63,6 @@ linux-rt-docs-5.10.118-6.ph4.x86_64.rpm | size : 7.8M , sha256 : 873a149adf6ca19
 lua-5.4.4-3.ph4.x86_64.rpm | size : 200K , sha256 : 6f09e65a8ef355f864ddb3ecbddf6b2b27d45c4187c4b0a28cb9f51c330f8b54 , build time : Thu, 21 Jul 2022 02:58:52 UTC
   
 lua-devel-5.4.4-3.ph4.x86_64.rpm | size : 24K , sha256 : 29c77e67cbd6c69b2ce1127f319b80b52ebd7bce2245a904f1fc21a377a2d4ab , build time : Thu, 21 Jul 2022 02:58:52 UTC
-  
-go-1.18.1-2.ph4.x86_64.rpm | size : 112M , sha256 : 0802f9088c37e116d14b3ad8bb14c1022b51b367de564b54d7734d46a545b0e6 , build time : Thu, 21 Jul 2022 02:58:58 UTC
-  
-go-md2man-2.0.0-11.ph4.x86_64.rpm | size : 708K , sha256 : c4f5ebc2f302ca6ab0c5f082e73969cb982193e2e6d94ba8ca8daf0d46a5e2df , build time : Thu, 21 Jul 2022 03:39:21 UTC
   
 linux-esx-5.10.118-5.ph4.x86_64.rpm | size : 13M , sha256 : f07a66a2b8297059c139acd80980766a3187bda62b7d20da6e3b7a6a2f29d600 , build time : Thu, 21 Jul 2022 04:52:27 UTC
   
@@ -134,12 +130,6 @@ linux-aws-oprofile-5.10.118-4.ph4.x86_64.rpm | size : 40K , sha256 : e2f54b93c94
   
 linux-aws-sound-5.10.118-4.ph4.x86_64.rpm | size : 256K , sha256 : 042c00252e17aa0df6b5dd2a84f63d6a1a8cb117cb1a513fc354cb2d59189911 , build time : Thu, 21 Jul 2022 03:01:34 UTC
   
-linux-secure-5.10.118-5.ph4.x86_64.rpm | size : 26M , sha256 : 21dacabd9ac5c8c92d5fe36265ed73582091f1715a69dab2990a3e4869d3210f , build time : Thu, 21 Jul 2022 04:52:29 UTC
-  
-linux-secure-devel-5.10.118-5.ph4.x86_64.rpm | size : 12M , sha256 : 84585625e29f4834cafe515dafd0682141c0b1b9d01cc93fcb09451f1a5a4708 , build time : Thu, 21 Jul 2022 02:59:09 UTC
-  
-linux-secure-docs-5.10.118-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 6c8a01b2f65d52c05be4d3b79a89b6e5fe9c6d2e393511bc6445af7d676e61a9 , build time : Thu, 21 Jul 2022 02:59:09 UTC
-  
 ImageMagick-7.1.0.19-3.ph4.x86_64.rpm | size : 100K , sha256 : ce021db651ebc44ec82de7a0301702f3615db8761a98e4d82b3132f43b7e8a87 , build time : Thu, 21 Jul 2022 02:58:52 UTC
   
 ImageMagick-c++-7.1.0.19-3.ph4.x86_64.rpm | size : 208K , sha256 : 49271f4c8ed82f8b0ee49f528adb8bddaa704d13c9eedc71ab2ffc1c4c7ef477 , build time : Thu, 21 Jul 2022 02:58:52 UTC
@@ -151,3 +141,13 @@ ImageMagick-devel-7.1.0.19-3.ph4.x86_64.rpm | size : 88K , sha256 : b17b98e7e99c
 ImageMagick-doc-7.1.0.19-3.ph4.x86_64.rpm | size : 5.6M , sha256 : c41f83b466ba09c15c6ed9c397e41defc75d2629994ca843cc88a2bbb8ac825e , build time : Thu, 21 Jul 2022 02:58:52 UTC
   
 ImageMagick-libs-7.1.0.19-3.ph4.x86_64.rpm | size : 1.7M , sha256 : 614ea05f4bd4bce39079be0dd16edad1ae3e90b60391c2dda22af70debb79043 , build time : Thu, 21 Jul 2022 02:58:52 UTC
+  
+linux-secure-5.10.118-5.ph4.x86_64.rpm | size : 26M , sha256 : 21dacabd9ac5c8c92d5fe36265ed73582091f1715a69dab2990a3e4869d3210f , build time : Thu, 21 Jul 2022 04:52:29 UTC
+  
+linux-secure-devel-5.10.118-5.ph4.x86_64.rpm | size : 12M , sha256 : 84585625e29f4834cafe515dafd0682141c0b1b9d01cc93fcb09451f1a5a4708 , build time : Thu, 21 Jul 2022 02:59:09 UTC
+  
+linux-secure-docs-5.10.118-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 6c8a01b2f65d52c05be4d3b79a89b6e5fe9c6d2e393511bc6445af7d676e61a9 , build time : Thu, 21 Jul 2022 02:59:09 UTC
+  
+go-1.18.1-2.ph4.x86_64.rpm | size : 112M , sha256 : 0802f9088c37e116d14b3ad8bb14c1022b51b367de564b54d7734d46a545b0e6 , build time : Thu, 21 Jul 2022 02:58:58 UTC
+  
+go-md2man-2.0.0-11.ph4.x86_64.rpm | size : 708K , sha256 : c4f5ebc2f302ca6ab0c5f082e73969cb982193e2e6d94ba8ca8daf0d46a5e2df , build time : Thu, 21 Jul 2022 03:39:21 UTC

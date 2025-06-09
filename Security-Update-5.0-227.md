@@ -23,11 +23,11 @@ Updates of ['linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been
 
 ### Moderate
   
-linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)', '[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)', '[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
-linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)', '[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+linux - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)', '[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
-linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)', '[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)', '[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
 
 ## Solution
   
