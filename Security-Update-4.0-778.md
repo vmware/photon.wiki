@@ -18,12 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux'] packages of Photon OS have been released.
+Updates of ['libxslt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-47101](https://nvd.nist.gov/vuln/detail/CVE-2021-47101)', '[CVE-2021-47200](https://nvd.nist.gov/vuln/detail/CVE-2021-47200)']
+libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
+  
+linux - ['[CVE-2021-47200](https://nvd.nist.gov/vuln/detail/CVE-2021-47200)', '[CVE-2021-47101](https://nvd.nist.gov/vuln/detail/CVE-2021-47101)']
 
 ## Solution
   
@@ -31,6 +33,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libxslt-1.1.34-8.ph4.x86_64.rpm | size : 168K , sha256 : 92e5eaf9d412c6431ae5a0997d25af7ad8e307582255d2c0f42910932d4bbb66 , build time : Thu, 10 Apr 2025 21:16:56 UTC
+  
+libxslt-devel-1.1.34-8.ph4.x86_64.rpm | size : 228K , sha256 : 22362d0c4d0897a56392806a642c4eebb4bb4516d574ca9c34a6b3485195dedf , build time : Thu, 10 Apr 2025 21:16:56 UTC
   
 linux-5.10.235-3.ph4.x86_64.rpm | size : 32M , sha256 : 83730003bce6dce074f445dd8d76a804de5b5ffb39a91143002cf290501303b6 , build time : Thu, 10 Apr 2025 22:35:08 UTC
   
