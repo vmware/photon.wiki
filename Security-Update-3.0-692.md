@@ -27,9 +27,9 @@ glib - ['[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)', '[C
 
 ### Moderate
   
-vim - ['[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)']
+vim - ['[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)']
   
-glib - ['[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)', '[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)']
+glib - ['[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)']
 
 ### Low
   

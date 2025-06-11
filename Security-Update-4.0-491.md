@@ -18,25 +18,31 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'go', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-aws', 'go', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-rt - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
 linux-aws - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
 go - ['[CVE-2023-39323](https://nvd.nist.gov/vuln/detail/CVE-2023-39323)']
   
 linux-secure - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
-  
-linux-rt - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-5.10.198-1.ph4.x86_64.rpm | size : 31M , sha256 : e06581021654c48acfb7fbc7d0d5d997c87e74a22336a80fe3b96d3036ac20b3 , build time : Tue, 17 Oct 2023 04:47:35 UTC
+  
+linux-rt-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 9eb2f8fe8f5d66a59ef4aae157f3f9fa28762de39149225be1b5342125e22c35 , build time : Tue, 17 Oct 2023 02:53:53 UTC
+  
+linux-rt-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 18ec6d1349507a6a1118a697b5bc8f577aad6c9282966aac1d31940156212f27 , build time : Tue, 17 Oct 2023 02:53:53 UTC
   
 linux-aws-5.10.198-1.ph4.x86_64.rpm | size : 25M , sha256 : 3ca97ee8fd35cc913649adf89834b065ec1c21c5405c8bd11f4953c539a76200 , build time : Tue, 17 Oct 2023 02:53:38 UTC
   
@@ -59,9 +65,3 @@ linux-secure-5.10.198-1.ph4.x86_64.rpm | size : 26M , sha256 : 2fe37b8fe38883b06
 linux-secure-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 5bad28de0d5319b6d69301bf1dd598cedea0918161e97e47435e7b89832610c4 , build time : Tue, 17 Oct 2023 02:51:59 UTC
   
 linux-secure-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c4689434ceb2212eca5e41415884addfda443f326352f2c3f5d58e760b5b1ca0 , build time : Tue, 17 Oct 2023 02:51:59 UTC
-  
-linux-rt-5.10.198-1.ph4.x86_64.rpm | size : 31M , sha256 : e06581021654c48acfb7fbc7d0d5d997c87e74a22336a80fe3b96d3036ac20b3 , build time : Tue, 17 Oct 2023 04:47:35 UTC
-  
-linux-rt-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 9eb2f8fe8f5d66a59ef4aae157f3f9fa28762de39149225be1b5342125e22c35 , build time : Tue, 17 Oct 2023 02:53:53 UTC
-  
-linux-rt-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 18ec6d1349507a6a1118a697b5bc8f577aad6c9282966aac1d31940156212f27 , build time : Tue, 17 Oct 2023 02:53:53 UTC
