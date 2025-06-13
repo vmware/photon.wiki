@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0155
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2023-11-25
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['python3-urllib3'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 python3-urllib3 - ['[CVE-2023-43804](https://nvd.nist.gov/vuln/detail/CVE-2023-43804)']
 
