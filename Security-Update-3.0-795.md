@@ -23,13 +23,13 @@ Updates of ['linux', 'linux-esx', 'linux-aws', 'linux-rt', 'python3'] packages o
 
 ### Important
   
-linux - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
-linux-esx - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux-esx - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
-linux-aws - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux-aws - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
-linux-rt - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux-rt - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
 python3 - ['[CVE-2023-6597](https://nvd.nist.gov/vuln/detail/CVE-2023-6597)']
 

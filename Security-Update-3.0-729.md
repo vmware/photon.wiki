@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'linux-aws', 'linux-rt', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)']
+linux - ['[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)']
   
 linux-esx - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
 linux-aws - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
-linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
-  
 linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+  
+linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
 
 ### Moderate
   
@@ -41,7 +41,7 @@ linux - ['[CVE-2023-52443](https://nvd.nist.gov/vuln/detail/CVE-2023-52443)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx', 'linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx', 'linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.306-1.ph3.x86_64.rpm | size : 23M , sha256 : 4589578a7a69d442956c0fa595134843920a0de47fc47129207d48fa06ee8bd6 , build time : Wed, 21 Feb 2024 21:30:54 UTC
@@ -158,6 +158,16 @@ linux-aws-oprofile-4.19.306-1.ph3.x86_64.rpm | size : 48K , sha256 : 045c993731d
   
 linux-aws-sound-4.19.306-1.ph3.x86_64.rpm | size : 264K , sha256 : 73c821348cbfe3fff01e8640355e045202dbb00bf368e8aa138b46d394e3639b , build time : Wed, 21 Feb 2024 19:01:27 UTC
   
+linux-secure-4.19.306-1.ph3.x86_64.rpm | size : 24M , sha256 : 55a7674e74ed11a11d4c96f2d6b0ef8384a0de762b21dbead76e981cac4e2eab , build time : Wed, 21 Feb 2024 21:31:41 UTC
+  
+linux-secure-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 94f1ed1b7e91339039a232a835099a3e5491d922b62694ee7926345e7727f4ff , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
+linux-secure-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : fec89516e42e7df8d9a6eecf45b2118ca66cd8caf5c6bc20559cdb2716e10f88 , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
+linux-secure-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 642a6f26449aaa22235a6c2dabc798a0b249b6a02746aea1773ea35dca892b67 , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
+linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216aeea44198194a21cdb589fe9484a210bf66fa3ba93c9ff8e2bebde , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
 linux-rt-4.19.306-1.ph3.x86_64.rpm | size : 21M , sha256 : 6cf84154d92422771f104b7da77282d44e9092049bf431f84eaa52af38b3d5d7 , build time : Wed, 21 Feb 2024 21:30:52 UTC
   
 linux-rt-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : c8ea49edae24d3da1bc912d67abfbef91e93ef12670b8ad86a2b9ddec6e15d8f , build time : Wed, 21 Feb 2024 19:05:03 UTC
@@ -195,13 +205,3 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.306-1.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.306-1.ph3.x86_64.rpm | size : 372K , sha256 : fab861e48535131fb00dee79ee3db67431e1fd8e9a7a790b3173a3318b7e34e2 , build time : Wed, 21 Feb 2024 19:05:03 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.306-1.ph3.x86_64.rpm | size : 380K , sha256 : a5e4c4e0b6e450daebe74f228c684b29b8e77aeac79f41dc1acac39fc4f97df9 , build time : Wed, 21 Feb 2024 19:05:03 UTC
-  
-linux-secure-4.19.306-1.ph3.x86_64.rpm | size : 24M , sha256 : 55a7674e74ed11a11d4c96f2d6b0ef8384a0de762b21dbead76e981cac4e2eab , build time : Wed, 21 Feb 2024 21:31:41 UTC
-  
-linux-secure-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 94f1ed1b7e91339039a232a835099a3e5491d922b62694ee7926345e7727f4ff , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-secure-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : fec89516e42e7df8d9a6eecf45b2118ca66cd8caf5c6bc20559cdb2716e10f88 , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-secure-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 642a6f26449aaa22235a6c2dabc798a0b249b6a02746aea1773ea35dca892b67 , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216aeea44198194a21cdb589fe9484a210bf66fa3ba93c9ff8e2bebde , build time : Wed, 21 Feb 2024 19:02:04 UTC

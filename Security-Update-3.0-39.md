@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'linux-aws', 'python3', 'wpa_supplicant', 'linux-secure', 'python2'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'linux-aws', 'wpa_supplicant', 'linux-secure', 'python3', 'python2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,15 +29,15 @@ python2 - ['[CVE-2019-17514](https://nvd.nist.gov/vuln/detail/CVE-2019-17514)']
 
 ### Moderate
   
-linux - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+linux - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
   
-linux-esx - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+linux-esx - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
   
-linux-aws - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+linux-aws - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
   
 wpa_supplicant - ['[CVE-2019-16275](https://nvd.nist.gov/vuln/detail/CVE-2019-16275)']
   
-linux-secure - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
+linux-secure - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)']
 
 ## Solution
   
@@ -118,6 +118,20 @@ linux-aws-oprofile-4.19.82-1.ph3.x86_64.rpm | size : 32K , sha256 : 9b52f0995570
   
 linux-aws-sound-4.19.82-1.ph3.x86_64.rpm | size : 240K , sha256 : dafa00e2c0b631df5f16deca1c84e2c4c3c5ec063ac6f90b9ff5bf9bd5acab11 , build time : Thu, 14 Nov 2019 01:22:27 UTC
   
+wpa_supplicant-2.7-5.ph3.x86_64.rpm | size : 456K , sha256 : 21d090e5277a9ca2b002a95479d33825d7848df87dbd27feddafbebe18541072 , build time : Thu, 14 Nov 2019 01:01:57 UTC
+  
+wpa_supplicant-debuginfo-2.7-5.ph3.x86_64.rpm | size : 2.3M , sha256 : 5b0cc0d565204f3cb31bb2e48457a0599107df1ea8489ed0199f0d801debbc7d , build time : Thu, 14 Nov 2019 01:01:57 UTC
+  
+linux-secure-4.19.82-1.ph3.x86_64.rpm | size : 23M , sha256 : f4bf1626e107664be76a18e04eae48faf1cf0323d0cf4c37e1eb59b7f9517236 , build time : Thu, 14 Nov 2019 04:16:03 UTC
+  
+linux-secure-debuginfo-4.19.82-1.ph3.x86_64.rpm | size : 204M , sha256 : a57ce2143c1eb7ae1ef3251201b4d8b6a4b68dff56904ee14bc6cf1cf9948fac , build time : Thu, 14 Nov 2019 01:21:20 UTC
+  
+linux-secure-devel-4.19.82-1.ph3.x86_64.rpm | size : 13M , sha256 : 1c673cd6f37e1257dede3462358f546797a10f1dce3c58a1395cde7be24a4716 , build time : Thu, 14 Nov 2019 01:21:20 UTC
+  
+linux-secure-docs-4.19.82-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 1a298ad101cc69df73eff2db48dc5963f44b84f3eb9b2b7930d73c7bad73de7c , build time : Thu, 14 Nov 2019 01:21:20 UTC
+  
+linux-secure-lkcm-4.19.82-1.ph3.x86_64.rpm | size : 24K , sha256 : 6dac70c36ddbf0936e808358c512dbaefc07ac23ce241a62a8d7f4a26433f589 , build time : Thu, 14 Nov 2019 01:21:20 UTC
+  
 python3-3.7.5-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 872516691567604e00cb2b3f150ab3122d4e6df75ff69459703e7723ceed6365 , build time : Thu, 14 Nov 2019 00:46:32 UTC
   
 python3-curses-3.7.5-1.ph3.x86_64.rpm | size : 52K , sha256 : bc92f139106229b41d11503829fc1cb3bc326a35e5e1e12765c5bf7da7af11b9 , build time : Thu, 14 Nov 2019 00:46:32 UTC
@@ -137,20 +151,6 @@ python3-test-3.7.5-1.ph3.x86_64.rpm | size : 3.7M , sha256 : 35ee6a180a154640d69
 python3-tools-3.7.5-1.ph3.x86_64.rpm | size : 172K , sha256 : 9b4d83e6167c4d9b7b5cb605dfdd73c61950d0ff28c7d8d09995dcaaaeca5f6c , build time : Thu, 14 Nov 2019 00:46:32 UTC
   
 python3-xml-3.7.5-1.ph3.x86_64.rpm | size : 96K , sha256 : e43f0650481278d5ef76f3d9f3a286c46465aafa3439270d059dca87e15ef3e5 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-wpa_supplicant-2.7-5.ph3.x86_64.rpm | size : 456K , sha256 : 21d090e5277a9ca2b002a95479d33825d7848df87dbd27feddafbebe18541072 , build time : Thu, 14 Nov 2019 01:01:57 UTC
-  
-wpa_supplicant-debuginfo-2.7-5.ph3.x86_64.rpm | size : 2.3M , sha256 : 5b0cc0d565204f3cb31bb2e48457a0599107df1ea8489ed0199f0d801debbc7d , build time : Thu, 14 Nov 2019 01:01:57 UTC
-  
-linux-secure-4.19.82-1.ph3.x86_64.rpm | size : 23M , sha256 : f4bf1626e107664be76a18e04eae48faf1cf0323d0cf4c37e1eb59b7f9517236 , build time : Thu, 14 Nov 2019 04:16:03 UTC
-  
-linux-secure-debuginfo-4.19.82-1.ph3.x86_64.rpm | size : 204M , sha256 : a57ce2143c1eb7ae1ef3251201b4d8b6a4b68dff56904ee14bc6cf1cf9948fac , build time : Thu, 14 Nov 2019 01:21:20 UTC
-  
-linux-secure-devel-4.19.82-1.ph3.x86_64.rpm | size : 13M , sha256 : 1c673cd6f37e1257dede3462358f546797a10f1dce3c58a1395cde7be24a4716 , build time : Thu, 14 Nov 2019 01:21:20 UTC
-  
-linux-secure-docs-4.19.82-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 1a298ad101cc69df73eff2db48dc5963f44b84f3eb9b2b7930d73c7bad73de7c , build time : Thu, 14 Nov 2019 01:21:20 UTC
-  
-linux-secure-lkcm-4.19.82-1.ph3.x86_64.rpm | size : 24K , sha256 : 6dac70c36ddbf0936e808358c512dbaefc07ac23ce241a62a8d7f4a26433f589 , build time : Thu, 14 Nov 2019 01:21:20 UTC
   
 python2-2.7.16-3.ph3.x86_64.rpm | size : 764K , sha256 : ebe896db53785aa2fb53204f62e25555e7e5397f5a38271878e86be23035a95a , build time : Thu, 14 Nov 2019 00:42:13 UTC
   
