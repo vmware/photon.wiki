@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0783
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Low']
   
 Issue date      : 2025-04-17
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['rubygem-fluentd'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Low
   
 rubygem-fluentd - ['[CVE-2022-39379](https://nvd.nist.gov/vuln/detail/CVE-2022-39379)']
 

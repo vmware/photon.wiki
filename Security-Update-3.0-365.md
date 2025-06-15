@@ -33,7 +33,7 @@ wireshark - ['[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)', 
 
 ### Moderate
   
-wireshark - ['[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)', '[CVE-2022-0585](https://nvd.nist.gov/vuln/detail/CVE-2022-0585)']
+wireshark - ['[CVE-2022-0585](https://nvd.nist.gov/vuln/detail/CVE-2022-0585)', '[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)']
 
 ## Solution
   

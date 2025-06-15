@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2021-4.0-0126
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2021-11-10
   
@@ -23,13 +23,21 @@ Updates of ['linux-rt', 'apache-tomcat', 'linux-secure', 'linux-aws'] packages o
 
 ### Important
   
-linux-rt - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
+linux-rt - ['[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
   
 apache-tomcat - ['[CVE-2021-42340](https://nvd.nist.gov/vuln/detail/CVE-2021-42340)']
   
-linux-secure - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
+linux-secure - ['[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
   
-linux-aws - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
+linux-aws - ['[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
+
+### Moderate
+  
+linux-rt - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
+  
+linux-secure - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
+  
+linux-aws - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
 
 ## Solution
   
