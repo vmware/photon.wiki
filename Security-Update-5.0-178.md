@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0178
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Moderate']
   
 Issue date      : 2023-12-23
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['tar'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Moderate
   
 tar - ['[CVE-2023-39804](https://nvd.nist.gov/vuln/detail/CVE-2023-39804)']
 
