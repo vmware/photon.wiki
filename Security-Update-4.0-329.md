@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['cups', 'u-boot', 'containerd', 'python3'] packages of Photon OS have been released.
+Updates of ['u-boot', 'containerd', 'python3', 'cups'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,19 +29,15 @@ python3 - ['[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)']
 
 ### Moderate
   
-cups - ['[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)', '[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
-  
 containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+  
+cups - ['[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)', '[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
-  
-cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
   
 u-boot-2020.07-7.ph4.aarch64.rpm | size : 16K , sha256 : d6a12bb512be80279cd1dd4701f4ed270354809e65f32af5a4ec2eea8a5f6ff7 , build time : Tue, 07 Feb 2023 18:19:18 UTC
   
@@ -80,3 +76,7 @@ python3-test-3.10.0-10.ph4.x86_64.rpm | size : 3.1M , sha256 : c4e18ff3b6931519c
 python3-tools-3.10.0-10.ph4.x86_64.rpm | size : 148K , sha256 : a6ee222e14e59ea2b4e340c2a2539b51211588b0490b102319b17b3b06aa5467 , build time : Tue, 07 Feb 2023 18:17:02 UTC
   
 python3-xml-3.10.0-10.ph4.x86_64.rpm | size : 96K , sha256 : 470a11b3a2e42a21b6e069eb83c61317f90ee17cce0758d6aa11c7c5f56a3afc , build time : Tue, 07 Feb 2023 18:17:02 UTC
+  
+cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
+  
+cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['docker', 'containerd'] packages of Photon OS have been released.
+Updates of ['containerd', 'docker'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,6 +35,12 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+containerd-1.4.4-6.ph3.x86_64.rpm | size : 24M , sha256 : 77a1d7bf8956aed3e69b112080d707c75d5d449f0af7e1e0567a686b7533db75 , build time : Tue, 05 Oct 2021 02:18:58 UTC
+  
+containerd-doc-1.4.4-6.ph3.x86_64.rpm | size : 20K , sha256 : 11688c44cebee5196404cd582b750dd65dddfe80c71cbc507292230b04bc07b1 , build time : Tue, 05 Oct 2021 02:18:58 UTC
+  
+containerd-extras-1.4.4-6.ph3.x86_64.rpm | size : 13M , sha256 : 21d24cb4e1910cd921a28523e430f499df686a694111656c895b186a91ddf796 , build time : Tue, 05 Oct 2021 02:18:58 UTC
+  
 docker-18.09.9-12.ph3.x86_64.rpm | size : 8.0K , sha256 : af7c20ed7a030bd3192dec2dd8a2c266fe48d423f4be68a3d522741df3c7c28d , build time : Tue, 05 Oct 2021 02:21:09 UTC
   
 docker-19.03.15-8.ph3.x86_64.rpm | size : 8.0K , sha256 : 846298dcb1b0930e9df596178a3f1409e6d5ad778c0807af512bbf0577e39ea7 , build time : Tue, 05 Oct 2021 02:21:15 UTC
@@ -50,9 +56,3 @@ docker-doc-19.03.15-8.ph3.x86_64.rpm | size : 248K , sha256 : 641a5a30206c8bc226
 docker-engine-18.09.9-12.ph3.x86_64.rpm | size : 25M , sha256 : 6655ef27f87fb6b4836a51ed5ba683f358c03855a8382e4e5afd6eea9f5237b6 , build time : Tue, 05 Oct 2021 02:21:09 UTC
   
 docker-engine-19.03.15-8.ph3.x86_64.rpm | size : 26M , sha256 : 54cd1b5167e8b959403c6a92668adc0d9e2f557362d77fe59c8df863e1a4d445 , build time : Tue, 05 Oct 2021 02:21:15 UTC
-  
-containerd-1.4.4-6.ph3.x86_64.rpm | size : 24M , sha256 : 77a1d7bf8956aed3e69b112080d707c75d5d449f0af7e1e0567a686b7533db75 , build time : Tue, 05 Oct 2021 02:18:58 UTC
-  
-containerd-doc-1.4.4-6.ph3.x86_64.rpm | size : 20K , sha256 : 11688c44cebee5196404cd582b750dd65dddfe80c71cbc507292230b04bc07b1 , build time : Tue, 05 Oct 2021 02:18:58 UTC
-  
-containerd-extras-1.4.4-6.ph3.x86_64.rpm | size : 13M , sha256 : 21d24cb4e1910cd921a28523e430f499df686a694111656c895b186a91ddf796 , build time : Tue, 05 Oct 2021 02:18:58 UTC
