@@ -29,7 +29,7 @@ polkit - ['[CVE-2021-4034](https://nvd.nist.gov/vuln/detail/CVE-2021-4034)']
 
 ### Moderate
   
-util-linux - ['[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)', '[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)']
+util-linux - ['[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)', '[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)']
 
 ## Solution
   
