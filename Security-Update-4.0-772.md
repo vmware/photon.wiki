@@ -23,7 +23,7 @@ Updates of ['ruby'] packages of Photon OS have been released.
 
 ### Moderate
   
-ruby - ['[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)', '[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)']
+ruby - ['[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)', '[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)']
 
 ### Low
   
