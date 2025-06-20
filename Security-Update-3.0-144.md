@@ -18,10 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux-aws', 'linux-secure', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
+  
+linux-esx - ['[CVE-2020-25211](https://nvd.nist.gov/vuln/detail/CVE-2020-25211)']
   
 linux-rt - ['[CVE-2020-25211](https://nvd.nist.gov/vuln/detail/CVE-2020-25211)']
   
@@ -30,15 +32,21 @@ linux-aws - ['[CVE-2020-25211](https://nvd.nist.gov/vuln/detail/CVE-2020-25211)'
 linux-secure - ['[CVE-2020-25211](https://nvd.nist.gov/vuln/detail/CVE-2020-25211)']
   
 linux - ['[CVE-2020-25211](https://nvd.nist.gov/vuln/detail/CVE-2020-25211)']
-  
-linux-esx - ['[CVE-2020-25211](https://nvd.nist.gov/vuln/detail/CVE-2020-25211)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux-aws', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-4.19.145-2.ph3.x86_64.rpm | size : 11M , sha256 : 81a3385494ddfb43f8d2917c7fe0d3936ab4187b72347ab41a5da4f4a9d1b333 , build time : Wed, 23 Sep 2020 03:42:21 UTC
+  
+linux-esx-devel-4.19.145-2.ph3.x86_64.rpm | size : 12M , sha256 : 603897b583a9489dc06d0afeb65e5796773f7c2e585ae14058c3f8026f80171e , build time : Wed, 23 Sep 2020 02:51:45 UTC
+  
+linux-esx-docs-4.19.145-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 662cde788fe6d68827e649fd76be9cef91a3bf1f2f3a1906a0615047691fea72 , build time : Wed, 23 Sep 2020 02:51:45 UTC
+  
+linux-esx-hmacgen-4.19.145-2.ph3.x86_64.rpm | size : 32K , sha256 : 77afce7e0a061967e48387aa85e4b4900b74d2346663bd241373460514b169a7 , build time : Wed, 23 Sep 2020 02:51:45 UTC
   
 linux-rt-4.19.145-2.ph3.x86_64.rpm | size : 21M , sha256 : 652725b43b4028bd74c42dd09ec5306a4391662a76a30d53228eec4e7dea6285 , build time : Wed, 23 Sep 2020 03:42:56 UTC
   
@@ -127,11 +135,3 @@ linux-secure-hmacgen-4.19.145-2.ph3.x86_64.rpm | size : 28K , sha256 : c55bcf146
 linux-secure-lkcm-4.19.145-2.ph3.x86_64.rpm | size : 28K , sha256 : 29188671909913ca0da1a84dad9096d5513b6f9b060a399d47b3cb68a829e447 , build time : Wed, 23 Sep 2020 02:55:50 UTC
   
 linux-tools-4.19.145-2.ph3.x86_64.rpm | size : 9.8M , sha256 : 7810bedd4e0ef6f16c83dbdb1c5bb0db77a96cef2cabbeba55275ff45ecb489d , build time : Wed, 23 Sep 2020 02:59:26 UTC
-  
-linux-esx-4.19.145-2.ph3.x86_64.rpm | size : 11M , sha256 : 81a3385494ddfb43f8d2917c7fe0d3936ab4187b72347ab41a5da4f4a9d1b333 , build time : Wed, 23 Sep 2020 03:42:21 UTC
-  
-linux-esx-devel-4.19.145-2.ph3.x86_64.rpm | size : 12M , sha256 : 603897b583a9489dc06d0afeb65e5796773f7c2e585ae14058c3f8026f80171e , build time : Wed, 23 Sep 2020 02:51:45 UTC
-  
-linux-esx-docs-4.19.145-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 662cde788fe6d68827e649fd76be9cef91a3bf1f2f3a1906a0615047691fea72 , build time : Wed, 23 Sep 2020 02:51:45 UTC
-  
-linux-esx-hmacgen-4.19.145-2.ph3.x86_64.rpm | size : 32K , sha256 : 77afce7e0a061967e48387aa85e4b4900b74d2346663bd241373460514b169a7 , build time : Wed, 23 Sep 2020 02:51:45 UTC

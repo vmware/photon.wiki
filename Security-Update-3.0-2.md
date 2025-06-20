@@ -18,49 +18,61 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libgd', 'nginx', 'sqlite', 'linux-aws', 'linux-secure', 'curl', 'libtiff', 'elasticsearch', 'openjdk8', 'linux', 'kibana', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['elasticsearch', 'linux-esx', 'kibana', 'libgd', 'nginx', 'sqlite', 'curl', 'linux-aws', 'linux-secure', 'openjdk8', 'linux', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-curl - ['[CVE-2019-3822](https://nvd.nist.gov/vuln/detail/CVE-2019-3822)']
-  
 kibana - ['[CVE-2018-17245](https://nvd.nist.gov/vuln/detail/CVE-2018-17245)', '[CVE-2018-17246](https://nvd.nist.gov/vuln/detail/CVE-2018-17246)']
+  
+curl - ['[CVE-2019-3822](https://nvd.nist.gov/vuln/detail/CVE-2019-3822)']
 
 ### Important
+  
+linux-esx - ['[CVE-2019-8912](https://nvd.nist.gov/vuln/detail/CVE-2019-8912)']
   
 libgd - ['[CVE-2019-6977](https://nvd.nist.gov/vuln/detail/CVE-2019-6977)']
   
 sqlite - ['[CVE-2018-20346](https://nvd.nist.gov/vuln/detail/CVE-2018-20346)']
   
+curl - ['[CVE-2019-3823](https://nvd.nist.gov/vuln/detail/CVE-2019-3823)', '[CVE-2018-16890](https://nvd.nist.gov/vuln/detail/CVE-2018-16890)']
+  
 linux-aws - ['[CVE-2019-8912](https://nvd.nist.gov/vuln/detail/CVE-2019-8912)']
   
 linux-secure - ['[CVE-2019-8912](https://nvd.nist.gov/vuln/detail/CVE-2019-8912)']
   
-curl - ['[CVE-2019-3823](https://nvd.nist.gov/vuln/detail/CVE-2019-3823)', '[CVE-2018-16890](https://nvd.nist.gov/vuln/detail/CVE-2018-16890)']
-  
-libtiff - ['[CVE-2019-6128](https://nvd.nist.gov/vuln/detail/CVE-2019-6128)']
-  
 linux - ['[CVE-2019-8912](https://nvd.nist.gov/vuln/detail/CVE-2019-8912)']
   
-linux-esx - ['[CVE-2019-8912](https://nvd.nist.gov/vuln/detail/CVE-2019-8912)']
+libtiff - ['[CVE-2019-6128](https://nvd.nist.gov/vuln/detail/CVE-2019-6128)']
 
 ### Moderate
   
-nginx - ['[CVE-2018-16845](https://nvd.nist.gov/vuln/detail/CVE-2018-16845)']
-  
 elasticsearch - ['[CVE-2018-17244](https://nvd.nist.gov/vuln/detail/CVE-2018-17244)']
+  
+nginx - ['[CVE-2018-16845](https://nvd.nist.gov/vuln/detail/CVE-2018-16845)']
 
 ### Low
   
-openjdk8 - ['[CVE-2019-2422](https://nvd.nist.gov/vuln/detail/CVE-2019-2422)', '[CVE-2019-2449](https://nvd.nist.gov/vuln/detail/CVE-2019-2449)', '[CVE-2019-2426](https://nvd.nist.gov/vuln/detail/CVE-2019-2426)']
+openjdk8 - ['[CVE-2019-2449](https://nvd.nist.gov/vuln/detail/CVE-2019-2449)', '[CVE-2019-2422](https://nvd.nist.gov/vuln/detail/CVE-2019-2422)', '[CVE-2019-2426](https://nvd.nist.gov/vuln/detail/CVE-2019-2426)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+elasticsearch-6.4.3-1.ph3.x86_64.rpm | size : 33M , sha256 : 7b7ae58943c414ed3ba555eafe80eecb9df96a3217ce82abc0edb7eb554725b6 , build time : Mon, 25 Feb 2019 15:12:56 UTC
+  
+linux-esx-4.19.15-2.ph3.x86_64.rpm | size : 8.5M , sha256 : 15e55e865df7b8b00a54b8f6c823d39d42476dc5bb53e42e92ba09cb85b3005a , build time : Mon, 25 Feb 2019 20:03:38 UTC
+  
+linux-esx-debuginfo-4.19.15-2.ph3.x86_64.rpm | size : 242M , sha256 : 439b8436b15687206c22270b3fe0ad4d370922c25b94eca36324da8bd01fb226 , build time : Mon, 25 Feb 2019 15:12:26 UTC
+  
+linux-esx-devel-4.19.15-2.ph3.x86_64.rpm | size : 12M , sha256 : 0e14d9c5618e087f3986e45a75be89d15a2274828d8c4b9f84216de7c842b20c , build time : Mon, 25 Feb 2019 15:12:26 UTC
+  
+linux-esx-docs-4.19.15-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7054c7fb4afbe6b2bcb84d69adb7ba413f70ef11a00b0cbb62f28d11b0db30b7 , build time : Mon, 25 Feb 2019 15:12:26 UTC
+  
+kibana-6.4.3-1.ph3.x86_64.rpm | size : 61M , sha256 : e067bac5953bfe81ac7cee2887b3e3c864303de502fbc842a19d56edb58c8bf6 , build time : Mon, 25 Feb 2019 16:22:22 UTC
   
 libgd-2.2.5-4.ph3.x86_64.rpm | size : 152K , sha256 : 8e6c5e517d6027bea9a53522ba2de8647b3c9d678ecb6bcdd87ac498d8728d07 , build time : Mon, 25 Feb 2019 15:03:04 UTC
   
@@ -79,6 +91,14 @@ sqlite-debuginfo-3.26.0-1.ph3.x86_64.rpm | size : 5.1M , sha256 : cfa66d00f42527
 sqlite-devel-3.26.0-1.ph3.x86_64.rpm | size : 156K , sha256 : cd6689190e6c2098aaab5880302575cce9ee9102311f02082d68eac3f357d1f8 , build time : Mon, 25 Feb 2019 14:43:03 UTC
   
 sqlite-libs-3.26.0-1.ph3.x86_64.rpm | size : 600K , sha256 : 9242552d90a6907ef15dae720c9a5536759990e98794d302d451b801a2026424 , build time : Mon, 25 Feb 2019 14:43:03 UTC
+  
+curl-7.61.1-3.ph3.x86_64.rpm | size : 180K , sha256 : 26f1b21fa73f2cc92fb1091ffb9d84b4081f408f34ce2641ece65fc7f4af8fd9 , build time : Mon, 25 Feb 2019 14:45:29 UTC
+  
+curl-debuginfo-7.61.1-3.ph3.x86_64.rpm | size : 36K , sha256 : f0fce6760481fe24c0446a343e3b560069548100acbaaa0a92e35dba32aab04e , build time : Mon, 25 Feb 2019 14:45:29 UTC
+  
+curl-devel-7.61.1-3.ph3.x86_64.rpm | size : 688K , sha256 : 296161c28031fa5d3fea397eb442650247778cc6a0abbf12be5ed599ec4b4b6e , build time : Mon, 25 Feb 2019 14:45:29 UTC
+  
+curl-libs-7.61.1-3.ph3.x86_64.rpm | size : 252K , sha256 : ffdcf51f748d13a71e80c6180dc20038e18b9901af204a9dc2c7bc828fad7810 , build time : Mon, 25 Feb 2019 14:45:29 UTC
   
 linux-aws-4.19.15-2.ph3.x86_64.rpm | size : 17M , sha256 : 242161f4ac3255f12c42a78098880187183bfaa8f3b893ef468aade902dcef68 , build time : Mon, 25 Feb 2019 15:19:50 UTC
   
@@ -105,22 +125,6 @@ linux-secure-devel-4.19.15-2.ph3.x86_64.rpm | size : 13M , sha256 : c8b82a3cf58e
 linux-secure-docs-4.19.15-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 42282fb0360fca04e3b167f20df25fdcba0fb460affcb27be03fac2dd4f56bca , build time : Mon, 25 Feb 2019 15:15:48 UTC
   
 linux-secure-lkcm-4.19.15-2.ph3.x86_64.rpm | size : 24K , sha256 : fd9d8f53f092b65782f430a186c409fe3f96e394e40b76997c691a88e75c80ff , build time : Mon, 25 Feb 2019 15:15:48 UTC
-  
-curl-7.61.1-3.ph3.x86_64.rpm | size : 180K , sha256 : 26f1b21fa73f2cc92fb1091ffb9d84b4081f408f34ce2641ece65fc7f4af8fd9 , build time : Mon, 25 Feb 2019 14:45:29 UTC
-  
-curl-debuginfo-7.61.1-3.ph3.x86_64.rpm | size : 36K , sha256 : f0fce6760481fe24c0446a343e3b560069548100acbaaa0a92e35dba32aab04e , build time : Mon, 25 Feb 2019 14:45:29 UTC
-  
-curl-devel-7.61.1-3.ph3.x86_64.rpm | size : 688K , sha256 : 296161c28031fa5d3fea397eb442650247778cc6a0abbf12be5ed599ec4b4b6e , build time : Mon, 25 Feb 2019 14:45:29 UTC
-  
-curl-libs-7.61.1-3.ph3.x86_64.rpm | size : 252K , sha256 : ffdcf51f748d13a71e80c6180dc20038e18b9901af204a9dc2c7bc828fad7810 , build time : Mon, 25 Feb 2019 14:45:29 UTC
-  
-libtiff-4.0.10-3.ph3.x86_64.rpm | size : 428K , sha256 : 5007d8185fe8eb1b076e9a393f4ac33d6a50cf0aba4a11c18e5661c866a50ea2 , build time : Mon, 25 Feb 2019 14:44:43 UTC
-  
-libtiff-debuginfo-4.0.10-3.ph3.x86_64.rpm | size : 1.2M , sha256 : 0294b13652609988a3135f8591ee3ab95085ab8260c2ef2f7eccd6d6750a87ed , build time : Mon, 25 Feb 2019 14:44:43 UTC
-  
-libtiff-devel-4.0.10-3.ph3.x86_64.rpm | size : 564K , sha256 : 8940eb89eb1b72c708b310010a8eda37439093cfd2d2e9708ce6c128f6d6fc81 , build time : Mon, 25 Feb 2019 14:44:43 UTC
-  
-elasticsearch-6.4.3-1.ph3.x86_64.rpm | size : 33M , sha256 : 7b7ae58943c414ed3ba555eafe80eecb9df96a3217ce82abc0edb7eb554725b6 , build time : Mon, 25 Feb 2019 15:12:56 UTC
   
 openjdk8-1.8.0.202-1.ph3.x86_64.rpm | size : 12M , sha256 : 7d00b73763ce08ecdfcd07faf272e10fe44058384c7aeb449eda4efc22924a60 , build time : Mon, 25 Feb 2019 15:10:34 UTC
   
@@ -184,12 +188,8 @@ linux-secure-lkcm-4.19.15-2.ph3.x86_64.rpm | size : 24K , sha256 : fd9d8f53f092b
   
 linux-tools-4.19.15-3.ph3.x86_64.rpm | size : 9.6M , sha256 : d4f7e71ec788e0777de913e2f0075596347f26b769a4bf20ab3629126a9d00b1 , build time : Mon, 25 Feb 2019 15:21:25 UTC
   
-kibana-6.4.3-1.ph3.x86_64.rpm | size : 61M , sha256 : e067bac5953bfe81ac7cee2887b3e3c864303de502fbc842a19d56edb58c8bf6 , build time : Mon, 25 Feb 2019 16:22:22 UTC
+libtiff-4.0.10-3.ph3.x86_64.rpm | size : 428K , sha256 : 5007d8185fe8eb1b076e9a393f4ac33d6a50cf0aba4a11c18e5661c866a50ea2 , build time : Mon, 25 Feb 2019 14:44:43 UTC
   
-linux-esx-4.19.15-2.ph3.x86_64.rpm | size : 8.5M , sha256 : 15e55e865df7b8b00a54b8f6c823d39d42476dc5bb53e42e92ba09cb85b3005a , build time : Mon, 25 Feb 2019 20:03:38 UTC
+libtiff-debuginfo-4.0.10-3.ph3.x86_64.rpm | size : 1.2M , sha256 : 0294b13652609988a3135f8591ee3ab95085ab8260c2ef2f7eccd6d6750a87ed , build time : Mon, 25 Feb 2019 14:44:43 UTC
   
-linux-esx-debuginfo-4.19.15-2.ph3.x86_64.rpm | size : 242M , sha256 : 439b8436b15687206c22270b3fe0ad4d370922c25b94eca36324da8bd01fb226 , build time : Mon, 25 Feb 2019 15:12:26 UTC
-  
-linux-esx-devel-4.19.15-2.ph3.x86_64.rpm | size : 12M , sha256 : 0e14d9c5618e087f3986e45a75be89d15a2274828d8c4b9f84216de7c842b20c , build time : Mon, 25 Feb 2019 15:12:26 UTC
-  
-linux-esx-docs-4.19.15-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7054c7fb4afbe6b2bcb84d69adb7ba413f70ef11a00b0cbb62f28d11b0db30b7 , build time : Mon, 25 Feb 2019 15:12:26 UTC
+libtiff-devel-4.0.10-3.ph3.x86_64.rpm | size : 564K , sha256 : 8940eb89eb1b72c708b310010a8eda37439093cfd2d2e9708ce6c128f6d6fc81 , build time : Mon, 25 Feb 2019 14:44:43 UTC

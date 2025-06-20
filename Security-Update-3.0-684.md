@@ -18,10 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'apr-util', 'linux-aws', 'linux-secure', 'vim', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'apr-util', 'linux-aws', 'linux-secure', 'linux', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-esx - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
 linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
@@ -30,23 +32,29 @@ linux-aws - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
 linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
 linux - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
-  
-linux-esx - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
 
 ### Moderate
   
 apr-util - ['[CVE-2022-25147](https://nvd.nist.gov/vuln/detail/CVE-2022-25147)']
   
-vim - ['[CVE-2023-46246](https://nvd.nist.gov/vuln/detail/CVE-2023-46246)']
-  
 linux - ['[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)']
+  
+vim - ['[CVE-2023-46246](https://nvd.nist.gov/vuln/detail/CVE-2023-46246)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux-aws', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-4.19.297-1.ph3.x86_64.rpm | size : 12M , sha256 : be2254d3db8c04bf72951d4e24abde7d9aa74c8fd66d20e61e272a369a810aff , build time : Thu, 09 Nov 2023 03:36:14 UTC
+  
+linux-esx-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 6adc0b295e962025d5c0286a588fbc2c9a471450e7c5290dc1d520e42061a5fd , build time : Thu, 09 Nov 2023 02:51:02 UTC
+  
+linux-esx-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 96272f158d687fac7227cc1df335632733030b83a9eb38d4c29133be10dbf9f2 , build time : Thu, 09 Nov 2023 02:51:02 UTC
+  
+linux-esx-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 52K , sha256 : efe87cc1584c761e226f3019daede69e11ae43f8cfc41eb1442497148690038e , build time : Thu, 09 Nov 2023 02:51:02 UTC
   
 linux-rt-4.19.297-1.ph3.x86_64.rpm | size : 21M , sha256 : 0ccf7de93c96f75027ba35d3a3cd59b3c6c9eefbea7cc3df2e4c2338035c05f5 , build time : Thu, 09 Nov 2023 03:36:20 UTC
   
@@ -115,10 +123,6 @@ linux-secure-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.2M , sha256 : a38b0c3ffed
 linux-secure-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 12cfd1a4fe1c4517aceb86162ff29e48fb70b3a95daccb6faffcdfd469b672e9 , build time : Thu, 09 Nov 2023 02:52:41 UTC
   
 linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a9d95946dca5684ff4247b72d7dbecba1ab5587612539b40b8232 , build time : Thu, 09 Nov 2023 02:52:41 UTC
-  
-vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
-  
-vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC
   
 linux-4.19.297-1.ph3.x86_64.rpm | size : 23M , sha256 : e3694caea2ece64255c0b49dc798186fef6f4b42778a3eb4ca4a7499c0cdff2e , build time : Thu, 09 Nov 2023 03:35:18 UTC
   
@@ -208,10 +212,6 @@ linux-secure-lkcm-4.19.297-1.ph3.x86_64.rpm | size : 40K , sha256 : 42d84403442a
   
 linux-tools-4.19.297-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 47096669bd9cbdd21e7c1e801f5f7fc9608a02a2ab0a7c777a0659d3dfc85854 , build time : Thu, 09 Nov 2023 02:55:57 UTC
   
-linux-esx-4.19.297-1.ph3.x86_64.rpm | size : 12M , sha256 : be2254d3db8c04bf72951d4e24abde7d9aa74c8fd66d20e61e272a369a810aff , build time : Thu, 09 Nov 2023 03:36:14 UTC
+vim-8.2.5169-13.ph3.x86_64.rpm | size : 1.7M , sha256 : a7c55d8c99aef1b95c51988ca78f8f5545c19581e09d4f8caf2c7d344e06eff9 , build time : Thu, 09 Nov 2023 02:20:21 UTC
   
-linux-esx-devel-4.19.297-1.ph3.x86_64.rpm | size : 13M , sha256 : 6adc0b295e962025d5c0286a588fbc2c9a471450e7c5290dc1d520e42061a5fd , build time : Thu, 09 Nov 2023 02:51:02 UTC
-  
-linux-esx-docs-4.19.297-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 96272f158d687fac7227cc1df335632733030b83a9eb38d4c29133be10dbf9f2 , build time : Thu, 09 Nov 2023 02:51:02 UTC
-  
-linux-esx-hmacgen-4.19.297-1.ph3.x86_64.rpm | size : 52K , sha256 : efe87cc1584c761e226f3019daede69e11ae43f8cfc41eb1442497148690038e , build time : Thu, 09 Nov 2023 02:51:02 UTC
+vim-extra-8.2.5169-13.ph3.x86_64.rpm | size : 12M , sha256 : b2536091fe5d6fe43faec4a3f397db20e2d2e33a8754631c2152ca2d76e39cab , build time : Thu, 09 Nov 2023 02:20:21 UTC

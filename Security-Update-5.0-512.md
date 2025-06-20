@@ -18,24 +18,24 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libxml2', 'emacs', 'python3-pydantic', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'python3-pydantic', 'emacs', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux - ['[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)', '[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)']
+  
+emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)']
+  
 libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
-  
-emacs - ['[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)']
-  
-linux - ['[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)']
 
 ### Moderate
   
-emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
+linux - ['[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)']
   
 python3-pydantic - ['[CVE-2024-3772](https://nvd.nist.gov/vuln/detail/CVE-2024-3772)']
   
-linux - ['[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)']
+emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
 
 ### Low
   
@@ -47,14 +47,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libxml2-2.12.10-2.ph5.x86_64.rpm | size : 608K , sha256 : e02761e94012acab57f57b8eb0526980167d4f30223ef92426a5d88b41b10d24 , build time : Thu, 24 Apr 2025 12:41:51 UTC
-  
-libxml2-devel-2.12.10-2.ph5.x86_64.rpm | size : 372K , sha256 : cde95b2d0aa950fe485ccf15752ec66d42621a8e1f33205c0ff3443043e9d302 , build time : Thu, 24 Apr 2025 12:41:51 UTC
-  
-emacs-30.1-1.ph5.x86_64.rpm | size : 41M , sha256 : c3f02889080e11180f2955f1035dca50938e2ddc0a582cd46409a923706511f5 , build time : Thu, 24 Apr 2025 12:41:54 UTC
-  
-python3-pydantic-1.10.1-3.ph5.noarch.rpm | size : 332K , sha256 : ae94a5248b9cd17e8ca5feda4ab5a1e1e5b28d6a06e060ecc08e71629cf83ba5 , build time : Thu, 24 Apr 2025 12:41:51 UTC
   
 linux-6.1.133-1.ph5.x86_64.rpm | size : 47M , sha256 : e070c3825ba27a8f7830b00d46edf81d2ed68b76733df58b34bdbe5fa46d11c0 , build time : Thu, 24 Apr 2025 12:42:24 UTC
   
@@ -155,3 +147,11 @@ linux-rt-drivers-intel-ice-docs-1.9.11-6.0601133001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.133-1.ph5.x86_64.rpm | size : 104K , sha256 : 88de9ff7ee8117ceff32ed450ea3177776e5ebc10683a8cc395e8f98713ceea5 , build time : Thu, 24 Apr 2025 12:44:33 UTC
   
 linux-tools-6.1.133-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 53526e226df3e9fe6069f7bb9197b804e40e0aa195e178efbe647b3664649bdd , build time : Thu, 24 Apr 2025 12:42:24 UTC
+  
+python3-pydantic-1.10.1-3.ph5.noarch.rpm | size : 332K , sha256 : ae94a5248b9cd17e8ca5feda4ab5a1e1e5b28d6a06e060ecc08e71629cf83ba5 , build time : Thu, 24 Apr 2025 12:41:51 UTC
+  
+emacs-30.1-1.ph5.x86_64.rpm | size : 41M , sha256 : c3f02889080e11180f2955f1035dca50938e2ddc0a582cd46409a923706511f5 , build time : Thu, 24 Apr 2025 12:41:54 UTC
+  
+libxml2-2.12.10-2.ph5.x86_64.rpm | size : 608K , sha256 : e02761e94012acab57f57b8eb0526980167d4f30223ef92426a5d88b41b10d24 , build time : Thu, 24 Apr 2025 12:41:51 UTC
+  
+libxml2-devel-2.12.10-2.ph5.x86_64.rpm | size : 372K , sha256 : cde95b2d0aa950fe485ccf15752ec66d42621a8e1f33205c0ff3443043e9d302 , build time : Thu, 24 Apr 2025 12:41:51 UTC
