@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0340
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-02-24
   
@@ -23,11 +23,7 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 
 ### Important
   
-bindutils - ['[CVE-2022-3736](https://nvd.nist.gov/vuln/detail/CVE-2022-3736)', '[CVE-2022-3094](https://nvd.nist.gov/vuln/detail/CVE-2022-3094)']
-
-### Moderate
-  
-bindutils - ['[CVE-2022-3924](https://nvd.nist.gov/vuln/detail/CVE-2022-3924)']
+bindutils - ['[CVE-2022-3736](https://nvd.nist.gov/vuln/detail/CVE-2022-3736)', '[CVE-2022-3094](https://nvd.nist.gov/vuln/detail/CVE-2022-3094)', '[CVE-2022-3924](https://nvd.nist.gov/vuln/detail/CVE-2022-3924)']
 
 ## Solution
   

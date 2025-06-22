@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libvirt', 'suricata', 'linux-aws', 'linux-secure', 'linux', 'ruby', 'linux-rt', 'wireshark', 'openssl'] packages of Photon OS have been released.
+Updates of ['libvirt', 'linux', 'suricata', 'linux-rt', 'linux-aws', 'openssl', 'ruby', 'wireshark', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,23 +33,23 @@ wireshark - ['[CVE-2024-2955](https://nvd.nist.gov/vuln/detail/CVE-2024-2955)']
 
 ### Moderate
   
-libvirt - ['[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)', '[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)']
-  
-linux-aws - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
-  
-linux-secure - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
+libvirt - ['[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)', '[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)']
   
 linux - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
   
-ruby - ['[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)', '[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)']
-  
 linux-rt - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
   
+linux-aws - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
+  
 openssl - ['[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)']
+  
+ruby - ['[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)', '[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)']
+  
+linux-secure - ['[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information

@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0500
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2023-10-28
   
@@ -21,13 +21,9 @@ Affected Release: 4.0
 Updates of ['glib'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-glib - ['[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)']
-
 ### Moderate
   
-glib - ['[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)']
+glib - ['[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)', '[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)']
 
 ## Solution
   
