@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['binutils', 'curl', 'git-lfs', 'binutils-aarch64-linux-gnu'] packages of Photon OS have been released.
+Updates of ['binutils-aarch64-linux-gnu', 'binutils', 'curl', 'git-lfs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,21 +27,23 @@ git-lfs - ['[CVE-2020-27955](https://nvd.nist.gov/vuln/detail/CVE-2020-27955)']
 
 ### Important
   
-binutils-aarch64-linux-gnu - ['[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)', '[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)']
+binutils-aarch64-linux-gnu - ['[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)', '[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)']
 
 ### Moderate
+  
+binutils-aarch64-linux-gnu - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
   
 binutils - ['[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)']
   
 curl - ['[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)']
-  
-binutils-aarch64-linux-gnu - ['[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+binutils-aarch64-linux-gnu-2.35-4.ph4.x86_64.rpm | size : 2.8M , sha256 : 9291d4c9746e33280f0b3d34c0dc455bceffc4e8d562819e3e006eea257ff591 , build time : Wed, 12 Jul 2023 21:40:58 UTC
   
 binutils-2.35-9.ph4.x86_64.rpm | size : 4.6M , sha256 : 5ad6a8bda8a048a2cc2787f3c5a4394d5990a9185e717a4766fa19e96a0a2201 , build time : Wed, 12 Jul 2023 21:37:01 UTC
   
@@ -58,5 +60,3 @@ curl-devel-8.1.2-1.ph4.x86_64.rpm | size : 812K , sha256 : 000a0d727c1511a6e44ce
 curl-libs-8.1.2-1.ph4.x86_64.rpm | size : 304K , sha256 : 0f177d8c835d06ad42214638eab78fe3a16faf45580c20ef18e7083f83371327 , build time : Wed, 12 Jul 2023 21:41:01 UTC
   
 git-lfs-3.2.0-1.ph4.x86_64.rpm | size : 3.7M , sha256 : 4b06329e6b2ab7459be0168b2d40c6297ebee56a5815f531dcfbd3554b1e49f1 , build time : Wed, 12 Jul 2023 21:42:15 UTC
-  
-binutils-aarch64-linux-gnu-2.35-4.ph4.x86_64.rpm | size : 2.8M , sha256 : 9291d4c9746e33280f0b3d34c0dc455bceffc4e8d562819e3e006eea257ff591 , build time : Wed, 12 Jul 2023 21:40:58 UTC

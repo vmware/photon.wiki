@@ -25,11 +25,11 @@ Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-secure'] packages of Photon
   
 linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
   
-linux-rt - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+linux-rt - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+linux - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
   
-linux-secure - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+linux-secure - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)']
 
 ### Moderate
   

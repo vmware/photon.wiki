@@ -18,18 +18,18 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['tcpdump', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'tcpdump'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
-  
-tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
   
 linux-rt - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
 linux - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
 linux-secure - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
+  
+tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
 
 ## Solution
   
@@ -37,8 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
   
 linux-rt-6.1.81-4.ph5.x86_64.rpm | size : 33M , sha256 : 7e5582e91511ec9e77e5a313c9b733d3bef3fedd86bdfc6bfa018bfa578bb38d , build time : Tue, 02 Apr 2024 15:16:40 UTC
   
@@ -183,3 +181,5 @@ linux-secure-6.1.81-3.ph5.x86_64.rpm | size : 30M , sha256 : fec53c7c006ae261806
 linux-secure-devel-6.1.81-3.ph5.x86_64.rpm | size : 12M , sha256 : aade213af1555c89446f78793d41e25aa4327225326e1fdab707f583aa419de6 , build time : Tue, 02 Apr 2024 11:32:07 UTC
   
 linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd19382ad034127f00ec46ee2c4dd6c4b5a33c684e146f538841a1 , build time : Tue, 02 Apr 2024 11:32:07 UTC
+  
+tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
