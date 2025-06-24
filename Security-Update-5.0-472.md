@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0472
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-02-11
   
@@ -20,6 +20,10 @@ Affected Release: 5.0
   
 Updates of ['linux'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Important
+  
+linux - ['[CVE-2024-56608](https://nvd.nist.gov/vuln/detail/CVE-2024-56608)', '[CVE-2024-57907](https://nvd.nist.gov/vuln/detail/CVE-2024-57907)', '[CVE-2024-53170](https://nvd.nist.gov/vuln/detail/CVE-2024-53170)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-36899](https://nvd.nist.gov/vuln/detail/CVE-2024-36899)']
 
 ### Moderate
   
