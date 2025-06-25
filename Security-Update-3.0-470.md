@@ -27,7 +27,7 @@ influxdb - ['[CVE-2022-36640](https://nvd.nist.gov/vuln/detail/CVE-2022-36640)']
 
 ### Moderate
   
-dbus - ['[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)', '[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)', '[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)']
+dbus - ['[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)', '[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)', '[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)']
   
 wireshark - ['[CVE-2022-3190](https://nvd.nist.gov/vuln/detail/CVE-2022-3190)']
   

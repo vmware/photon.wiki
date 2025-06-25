@@ -33,7 +33,7 @@ ImageMagick - ['[CVE-2023-34153](https://nvd.nist.gov/vuln/detail/CVE-2023-34153
   
 libarchive - ['[CVE-2022-26280](https://nvd.nist.gov/vuln/detail/CVE-2022-26280)']
   
-ImageMagick - ['[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)', '[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)']
+ImageMagick - ['[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)', '[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)']
 
 ## Solution
   
