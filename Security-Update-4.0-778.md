@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxslt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'libxslt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
+linux - ['[CVE-2021-47200](https://nvd.nist.gov/vuln/detail/CVE-2021-47200)', '[CVE-2021-47101](https://nvd.nist.gov/vuln/detail/CVE-2021-47101)']
   
-linux - ['[CVE-2021-47101](https://nvd.nist.gov/vuln/detail/CVE-2021-47101)', '[CVE-2021-47200](https://nvd.nist.gov/vuln/detail/CVE-2021-47200)']
+libxslt - ['[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)', '[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)']
 
 ## Solution
   
@@ -33,10 +33,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libxslt-1.1.34-8.ph4.x86_64.rpm | size : 168K , sha256 : 92e5eaf9d412c6431ae5a0997d25af7ad8e307582255d2c0f42910932d4bbb66 , build time : Thu, 10 Apr 2025 21:16:56 UTC
-  
-libxslt-devel-1.1.34-8.ph4.x86_64.rpm | size : 228K , sha256 : 22362d0c4d0897a56392806a642c4eebb4bb4516d574ca9c34a6b3485195dedf , build time : Thu, 10 Apr 2025 21:16:56 UTC
   
 linux-5.10.235-3.ph4.x86_64.rpm | size : 32M , sha256 : 83730003bce6dce074f445dd8d76a804de5b5ffb39a91143002cf290501303b6 , build time : Thu, 10 Apr 2025 22:35:08 UTC
   
@@ -79,3 +75,7 @@ linux-secure-devel-5.10.235-3.ph4.x86_64.rpm | size : 12M , sha256 : 987a0808d87
 linux-secure-docs-5.10.235-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 59420d8d11b2ae761f998475a19bbfc57e8688f2938c5f619d7585ff64de4618 , build time : Thu, 10 Apr 2025 21:17:18 UTC
   
 linux-tools-5.10.235-3.ph4.x86_64.rpm | size : 1.7M , sha256 : df0d04bb3343e27643b3a99e4ab64028a41495d6a44f739a4449c64810d999da , build time : Thu, 10 Apr 2025 21:17:30 UTC
+  
+libxslt-1.1.34-8.ph4.x86_64.rpm | size : 168K , sha256 : 92e5eaf9d412c6431ae5a0997d25af7ad8e307582255d2c0f42910932d4bbb66 , build time : Thu, 10 Apr 2025 21:16:56 UTC
+  
+libxslt-devel-1.1.34-8.ph4.x86_64.rpm | size : 228K , sha256 : 22362d0c4d0897a56392806a642c4eebb4bb4516d574ca9c34a6b3485195dedf , build time : Thu, 10 Apr 2025 21:16:56 UTC
