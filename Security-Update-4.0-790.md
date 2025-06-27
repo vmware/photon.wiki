@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'openssh', 'sqlite'] packages of Photon OS have been released.
+Updates of ['openssh', 'sqlite', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2025-22056](https://nvd.nist.gov/vuln/detail/CVE-2025-22056)', '[CVE-2025-37785](https://nvd.nist.gov/vuln/detail/CVE-2025-37785)', '[CVE-2025-22035](https://nvd.nist.gov/vuln/detail/CVE-2025-22035)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)']
+linux - ['[CVE-2025-22035](https://nvd.nist.gov/vuln/detail/CVE-2025-22035)', '[CVE-2025-22056](https://nvd.nist.gov/vuln/detail/CVE-2025-22056)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)', '[CVE-2025-37785](https://nvd.nist.gov/vuln/detail/CVE-2025-37785)']
 
 ### Moderate
-  
-linux - ['[CVE-2024-46753](https://nvd.nist.gov/vuln/detail/CVE-2024-46753)', '[CVE-2025-21779](https://nvd.nist.gov/vuln/detail/CVE-2025-21779)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2024-58093](https://nvd.nist.gov/vuln/detail/CVE-2024-58093)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-22025](https://nvd.nist.gov/vuln/detail/CVE-2025-22025)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)', '[CVE-2025-22055](https://nvd.nist.gov/vuln/detail/CVE-2025-22055)', '[CVE-2025-22044](https://nvd.nist.gov/vuln/detail/CVE-2025-22044)']
   
 openssh - ['[CVE-2025-32728](https://nvd.nist.gov/vuln/detail/CVE-2025-32728)']
   
 sqlite - ['[CVE-2025-29088](https://nvd.nist.gov/vuln/detail/CVE-2025-29088)']
+  
+linux - ['[CVE-2024-46753](https://nvd.nist.gov/vuln/detail/CVE-2024-46753)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-22025](https://nvd.nist.gov/vuln/detail/CVE-2025-22025)', '[CVE-2025-22044](https://nvd.nist.gov/vuln/detail/CVE-2025-22044)', '[CVE-2025-22055](https://nvd.nist.gov/vuln/detail/CVE-2025-22055)', '[CVE-2025-21779](https://nvd.nist.gov/vuln/detail/CVE-2025-21779)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2024-58093](https://nvd.nist.gov/vuln/detail/CVE-2024-58093)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)']
 
 ## Solution
   
@@ -39,6 +39,20 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+openssh-8.9p1-10.ph4.x86_64.rpm | size : 16K , sha256 : 162b388321d01bfdc6686b63b7ab2f9f6e5ae25735402af396695e6b79c985d3 , build time : Thu, 01 May 2025 19:26:47 UTC
+  
+openssh-clients-8.9p1-10.ph4.x86_64.rpm | size : 892K , sha256 : 2c3fcbe26b3aa856c6d744c8b3489ecc899cadc71b514c613e8e544ff4342bbf , build time : Thu, 01 May 2025 19:26:47 UTC
+  
+openssh-server-8.9p1-10.ph4.x86_64.rpm | size : 476K , sha256 : 2d6a96345d3ab05a0af291afe068b941a905e22584634bbe76314ac17272aa7c , build time : Thu, 01 May 2025 19:26:47 UTC
+  
+openssh-socket-8.9p1-10.ph4.x86_64.rpm | size : 16K , sha256 : 489ef8d3c01d95dc591fe829bdb1d30edb9abc312458b50335e99ceab16892e7 , build time : Thu, 01 May 2025 19:26:47 UTC
+  
+sqlite-3.38.5-5.ph4.x86_64.rpm | size : 788K , sha256 : 95880ad9035bebee0596b4b3f197082b4c5a74b6f1ce7e6dc7e802ea5a8bcfe1 , build time : Thu, 01 May 2025 19:25:07 UTC
+  
+sqlite-devel-3.38.5-5.ph4.x86_64.rpm | size : 144K , sha256 : 9a0a6dc43421d97a05f5dfe77328cca495066c2cd797f31eab2774af2b1b5f35 , build time : Thu, 01 May 2025 19:25:07 UTC
+  
+sqlite-libs-3.38.5-5.ph4.x86_64.rpm | size : 644K , sha256 : 42514eb273ae6b5225d3ac839d75d618d27df11465f762e29cfce7b6c735a76a , build time : Thu, 01 May 2025 19:25:07 UTC
   
 linux-5.10.236-1.ph4.x86_64.rpm | size : 32M , sha256 : 925169f4c945ae0b4e57a4faf9ada1899e41ba658288ff02de2d0aacaeb56ec8 , build time : Thu, 01 May 2025 21:00:19 UTC
   
@@ -81,17 +95,3 @@ linux-secure-devel-5.10.236-1.ph4.x86_64.rpm | size : 12M , sha256 : a4f41e70fbd
 linux-secure-docs-5.10.236-1.ph4.x86_64.rpm | size : 7.8M , sha256 : f798166bbf594d0811ce7e8492e120773b4e783a1638d3df7b321021a04f08ee , build time : Thu, 01 May 2025 19:26:49 UTC
   
 linux-tools-5.10.236-1.ph4.x86_64.rpm | size : 1.7M , sha256 : ca97ba76939f4b05446edb203b45659e585f5d60293d9521cc1898f751e567ce , build time : Thu, 01 May 2025 19:26:50 UTC
-  
-openssh-8.9p1-10.ph4.x86_64.rpm | size : 16K , sha256 : 162b388321d01bfdc6686b63b7ab2f9f6e5ae25735402af396695e6b79c985d3 , build time : Thu, 01 May 2025 19:26:47 UTC
-  
-openssh-clients-8.9p1-10.ph4.x86_64.rpm | size : 892K , sha256 : 2c3fcbe26b3aa856c6d744c8b3489ecc899cadc71b514c613e8e544ff4342bbf , build time : Thu, 01 May 2025 19:26:47 UTC
-  
-openssh-server-8.9p1-10.ph4.x86_64.rpm | size : 476K , sha256 : 2d6a96345d3ab05a0af291afe068b941a905e22584634bbe76314ac17272aa7c , build time : Thu, 01 May 2025 19:26:47 UTC
-  
-openssh-socket-8.9p1-10.ph4.x86_64.rpm | size : 16K , sha256 : 489ef8d3c01d95dc591fe829bdb1d30edb9abc312458b50335e99ceab16892e7 , build time : Thu, 01 May 2025 19:26:47 UTC
-  
-sqlite-3.38.5-5.ph4.x86_64.rpm | size : 788K , sha256 : 95880ad9035bebee0596b4b3f197082b4c5a74b6f1ce7e6dc7e802ea5a8bcfe1 , build time : Thu, 01 May 2025 19:25:07 UTC
-  
-sqlite-devel-3.38.5-5.ph4.x86_64.rpm | size : 144K , sha256 : 9a0a6dc43421d97a05f5dfe77328cca495066c2cd797f31eab2774af2b1b5f35 , build time : Thu, 01 May 2025 19:25:07 UTC
-  
-sqlite-libs-3.38.5-5.ph4.x86_64.rpm | size : 644K , sha256 : 42514eb273ae6b5225d3ac839d75d618d27df11465f762e29cfce7b6c735a76a , build time : Thu, 01 May 2025 19:25:07 UTC

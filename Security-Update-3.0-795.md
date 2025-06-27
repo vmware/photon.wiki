@@ -18,35 +18,27 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'python3'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-aws', 'python3', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux-rt - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
-linux-rt - ['[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
-linux - ['[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
-  
-linux-aws - ['[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)']
+linux-aws - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
   
 python3 - ['[CVE-2023-6597](https://nvd.nist.gov/vuln/detail/CVE-2023-6597)']
+  
+linux-esx - ['[CVE-2024-46673](https://nvd.nist.gov/vuln/detail/CVE-2024-46673)', '[CVE-2024-46674](https://nvd.nist.gov/vuln/detail/CVE-2024-46674)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-4.19.321-1.ph3.x86_64.rpm | size : 12M , sha256 : ed38d141e55a46f6c4ab52f8f50ccda6e34483493c362d00c475a74ebc6093d8 , build time : Mon, 16 Sep 2024 08:00:19 UTC
-  
-linux-esx-devel-4.19.321-1.ph3.x86_64.rpm | size : 13M , sha256 : 2f9d3a1b2de259bd033a6697de53f8f07be2156740f3ee4a1612b1ce2ba8f5b7 , build time : Mon, 16 Sep 2024 07:30:16 UTC
-  
-linux-esx-docs-4.19.321-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 4153cf678f768e799d3caeb7ba37a86eb234c1e705aca3a6bb6310e6bd29b68c , build time : Mon, 16 Sep 2024 07:30:16 UTC
-  
-linux-esx-hmacgen-4.19.321-1.ph3.x86_64.rpm | size : 52K , sha256 : 36b9c5552b2cc6c91e9fc779cbf562896df78a3c49075cc706696c1440cbdafd , build time : Mon, 16 Sep 2024 07:30:16 UTC
   
 linux-rt-4.19.321-1.ph3.x86_64.rpm | size : 22M , sha256 : aef9f71a32ac15dcf4ef6e545b6335cbf4fead49b5758ecf6f3e26f8733d060b , build time : Mon, 16 Sep 2024 08:00:05 UTC
   
@@ -203,3 +195,11 @@ python3-test-3.7.5-34.ph3.x86_64.rpm | size : 3.7M , sha256 : c006e8572946241866
 python3-tools-3.7.5-34.ph3.x86_64.rpm | size : 16K , sha256 : 434725f5c0de19c2663111f2433e94e59e0cb9048e5b90c794221132967f93cf , build time : Mon, 16 Sep 2024 06:59:27 UTC
   
 python3-xml-3.7.5-34.ph3.x86_64.rpm | size : 100K , sha256 : ad7c3cfef1825fcc5a70796a859844f6dcacdacadd25528cba597069d349837c , build time : Mon, 16 Sep 2024 06:59:27 UTC
+  
+linux-esx-4.19.321-1.ph3.x86_64.rpm | size : 12M , sha256 : ed38d141e55a46f6c4ab52f8f50ccda6e34483493c362d00c475a74ebc6093d8 , build time : Mon, 16 Sep 2024 08:00:19 UTC
+  
+linux-esx-devel-4.19.321-1.ph3.x86_64.rpm | size : 13M , sha256 : 2f9d3a1b2de259bd033a6697de53f8f07be2156740f3ee4a1612b1ce2ba8f5b7 , build time : Mon, 16 Sep 2024 07:30:16 UTC
+  
+linux-esx-docs-4.19.321-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 4153cf678f768e799d3caeb7ba37a86eb234c1e705aca3a6bb6310e6bd29b68c , build time : Mon, 16 Sep 2024 07:30:16 UTC
+  
+linux-esx-hmacgen-4.19.321-1.ph3.x86_64.rpm | size : 52K , sha256 : 36b9c5552b2cc6c91e9fc779cbf562896df78a3c49075cc706696c1440cbdafd , build time : Mon, 16 Sep 2024 07:30:16 UTC

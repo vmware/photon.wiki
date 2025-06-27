@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0533
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-06-12
   
@@ -24,6 +24,10 @@ Updates of ['linux'] packages of Photon OS have been released.
 ### Important
   
 linux - ['[CVE-2024-53203](https://nvd.nist.gov/vuln/detail/CVE-2024-53203)']
+
+### Moderate
+  
+linux - ['[CVE-2025-37995](https://nvd.nist.gov/vuln/detail/CVE-2025-37995)', '[CVE-2025-37953](https://nvd.nist.gov/vuln/detail/CVE-2025-37953)', '[CVE-2025-38004](https://nvd.nist.gov/vuln/detail/CVE-2025-38004)', '[CVE-2024-56758](https://nvd.nist.gov/vuln/detail/CVE-2024-56758)', '[CVE-2025-22062](https://nvd.nist.gov/vuln/detail/CVE-2025-22062)', '[CVE-2025-38000](https://nvd.nist.gov/vuln/detail/CVE-2025-38000)', '[CVE-2025-21816](https://nvd.nist.gov/vuln/detail/CVE-2025-21816)', '[CVE-2025-37961](https://nvd.nist.gov/vuln/detail/CVE-2025-37961)', '[CVE-2025-37959](https://nvd.nist.gov/vuln/detail/CVE-2025-37959)', '[CVE-2024-46751](https://nvd.nist.gov/vuln/detail/CVE-2024-46751)', '[CVE-2025-38001](https://nvd.nist.gov/vuln/detail/CVE-2025-38001)', '[CVE-2025-37992](https://nvd.nist.gov/vuln/detail/CVE-2025-37992)', '[CVE-2025-38003](https://nvd.nist.gov/vuln/detail/CVE-2025-38003)', '[CVE-2025-37949](https://nvd.nist.gov/vuln/detail/CVE-2025-37949)', '[CVE-2025-37998](https://nvd.nist.gov/vuln/detail/CVE-2025-37998)', '[CVE-2025-37964](https://nvd.nist.gov/vuln/detail/CVE-2025-37964)']
 
 ## Solution
   

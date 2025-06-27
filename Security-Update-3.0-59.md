@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['systemd', 'ipmitool'] packages of Photon OS have been released.
+Updates of ['ipmitool', 'systemd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
