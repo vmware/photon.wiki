@@ -23,7 +23,7 @@ Updates of ['openssl'] packages of Photon OS have been released.
 
 ### Moderate
   
-openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)', '[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
+openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)', '[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
 
 ## Solution
   
