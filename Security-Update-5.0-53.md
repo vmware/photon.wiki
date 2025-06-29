@@ -23,7 +23,7 @@ Updates of ['consul'] packages of Photon OS have been released.
 
 ### Moderate
   
-consul - ['[CVE-2023-1297](https://nvd.nist.gov/vuln/detail/CVE-2023-1297)', '[CVE-2023-0845](https://nvd.nist.gov/vuln/detail/CVE-2023-0845)']
+consul - ['[CVE-2023-0845](https://nvd.nist.gov/vuln/detail/CVE-2023-0845)', '[CVE-2023-1297](https://nvd.nist.gov/vuln/detail/CVE-2023-1297)']
 
 ## Solution
   

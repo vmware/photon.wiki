@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0585
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2024-03-27
   
@@ -25,7 +25,7 @@ Updates of ['curl'] packages of Photon OS have been released.
   
 curl - ['[CVE-2024-2398](https://nvd.nist.gov/vuln/detail/CVE-2024-2398)']
 
-### Moderate
+### Low
   
 curl - ['[CVE-2024-2004](https://nvd.nist.gov/vuln/detail/CVE-2024-2004)']
 

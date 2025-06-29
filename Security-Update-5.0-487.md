@@ -23,7 +23,7 @@ Updates of ['kubernetes', 'libarchive'] packages of Photon OS have been released
 
 ### Important
   
-kubernetes - ['[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)', '[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)']
+kubernetes - ['[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)', '[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)']
 
 ### Moderate
   
