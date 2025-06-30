@@ -27,7 +27,7 @@ kafka - ['[CVE-2022-34917](https://nvd.nist.gov/vuln/detail/CVE-2022-34917)']
 
 ### Moderate
   
-runc - ['[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)', '[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)']
+runc - ['[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)', '[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)']
 
 ## Solution
   

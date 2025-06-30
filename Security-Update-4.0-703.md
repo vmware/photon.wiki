@@ -18,39 +18,27 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)']
+linux - ['[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)', '[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)']
   
-linux - ['[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)']
+linux-aws - ['[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
+linux - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)', '[CVE-2024-42322](https://nvd.nist.gov/vuln/detail/CVE-2024-42322)']
   
-linux - ['[CVE-2024-42322](https://nvd.nist.gov/vuln/detail/CVE-2024-42322)', '[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
+linux-aws - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-5.10.226-3.ph4.x86_64.rpm | size : 25M , sha256 : 2b1f78db86832202a2a175566ce8ef5695121d9a25e1e8a8565e32f152f5e95a , build time : Mon, 21 Oct 2024 09:51:01 UTC
-  
-linux-aws-devel-5.10.226-3.ph4.x86_64.rpm | size : 12M , sha256 : 3a8e93e7b82ab4f70bec22aefcabba006731fff95bfe5501d6b97ff47521b0df , build time : Mon, 21 Oct 2024 09:51:01 UTC
-  
-linux-aws-docs-5.10.226-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 436d6b5aff299afc23476872c4e4c51b52a345aecc8827f1af70a42ec3e8e5df , build time : Mon, 21 Oct 2024 09:51:01 UTC
-  
-linux-aws-drivers-gpu-5.10.226-3.ph4.x86_64.rpm | size : 2.3M , sha256 : c5d25bf05525cd65067a50addf414595d702379109f8926a80df6cba1f196d75 , build time : Mon, 21 Oct 2024 09:51:01 UTC
-  
-linux-aws-oprofile-5.10.226-3.ph4.x86_64.rpm | size : 52K , sha256 : c5fd87ec2261efa914b654375186bed3859449745267905132d020073e4aa3db , build time : Mon, 21 Oct 2024 09:51:01 UTC
-  
-linux-aws-sound-5.10.226-3.ph4.x86_64.rpm | size : 276K , sha256 : 18e5d08447aa5352001e2f72f360d01b6b9e89ef2b09832bde17d0891d8e7598 , build time : Mon, 21 Oct 2024 09:51:01 UTC
   
 linux-5.10.226-3.ph4.x86_64.rpm | size : 32M , sha256 : 98805914e841c62709ca5d2d5555d7723135946a5ed3a6384c8d57e9a9ec1d37 , build time : Mon, 21 Oct 2024 11:02:23 UTC
   
@@ -93,3 +81,15 @@ linux-secure-devel-5.10.226-3.ph4.x86_64.rpm | size : 12M , sha256 : eb6e6c24c40
 linux-secure-docs-5.10.226-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c0e2996823341ce2b40b9a0cac7f12f79483f49eb55dc356c817d37d02193256 , build time : Mon, 21 Oct 2024 09:50:52 UTC
   
 linux-tools-5.10.226-3.ph4.x86_64.rpm | size : 1.7M , sha256 : dcce70e8b9f6c34f8f23c6827a905ad57d51bd73ded7640d3003b7d82ba56ad5 , build time : Mon, 21 Oct 2024 09:51:02 UTC
+  
+linux-aws-5.10.226-3.ph4.x86_64.rpm | size : 25M , sha256 : 2b1f78db86832202a2a175566ce8ef5695121d9a25e1e8a8565e32f152f5e95a , build time : Mon, 21 Oct 2024 09:51:01 UTC
+  
+linux-aws-devel-5.10.226-3.ph4.x86_64.rpm | size : 12M , sha256 : 3a8e93e7b82ab4f70bec22aefcabba006731fff95bfe5501d6b97ff47521b0df , build time : Mon, 21 Oct 2024 09:51:01 UTC
+  
+linux-aws-docs-5.10.226-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 436d6b5aff299afc23476872c4e4c51b52a345aecc8827f1af70a42ec3e8e5df , build time : Mon, 21 Oct 2024 09:51:01 UTC
+  
+linux-aws-drivers-gpu-5.10.226-3.ph4.x86_64.rpm | size : 2.3M , sha256 : c5d25bf05525cd65067a50addf414595d702379109f8926a80df6cba1f196d75 , build time : Mon, 21 Oct 2024 09:51:01 UTC
+  
+linux-aws-oprofile-5.10.226-3.ph4.x86_64.rpm | size : 52K , sha256 : c5fd87ec2261efa914b654375186bed3859449745267905132d020073e4aa3db , build time : Mon, 21 Oct 2024 09:51:01 UTC
+  
+linux-aws-sound-5.10.226-3.ph4.x86_64.rpm | size : 276K , sha256 : 18e5d08447aa5352001e2f72f360d01b6b9e89ef2b09832bde17d0891d8e7598 , build time : Mon, 21 Oct 2024 09:51:01 UTC
