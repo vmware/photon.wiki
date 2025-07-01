@@ -23,11 +23,11 @@ Updates of ['git'] packages of Photon OS have been released.
 
 ### Important
   
-git - ['[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)', '[CVE-2022-24975](https://nvd.nist.gov/vuln/detail/CVE-2022-24975)']
+git - ['[CVE-2022-24975](https://nvd.nist.gov/vuln/detail/CVE-2022-24975)', '[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)']
 
 ### Moderate
   
-git - ['[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)', '[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)']
+git - ['[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)', '[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)']
 
 ## Solution
   
