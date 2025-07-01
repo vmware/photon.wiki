@@ -27,7 +27,7 @@ expat - ['[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)', '[
 
 ### Important
   
-wireshark - ['[CVE-2024-8250](https://nvd.nist.gov/vuln/detail/CVE-2024-8250)', '[CVE-2024-24476](https://nvd.nist.gov/vuln/detail/CVE-2024-24476)']
+wireshark - ['[CVE-2024-24476](https://nvd.nist.gov/vuln/detail/CVE-2024-24476)', '[CVE-2024-8250](https://nvd.nist.gov/vuln/detail/CVE-2024-8250)']
   
 expat - ['[CVE-2024-45490](https://nvd.nist.gov/vuln/detail/CVE-2024-45490)']
 
