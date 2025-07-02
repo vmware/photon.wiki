@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-0040
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2023-06-28
   
@@ -21,13 +21,11 @@ Affected Release: 5.0
 Updates of ['glibc', 'ntp'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-glibc - ['[CVE-2022-39046](https://nvd.nist.gov/vuln/detail/CVE-2022-39046)']
-
 ### Moderate
   
-ntp - ['[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)']
+glibc - ['[CVE-2022-39046](https://nvd.nist.gov/vuln/detail/CVE-2022-39046)']
+  
+ntp - ['[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)']
 
 ## Solution
   

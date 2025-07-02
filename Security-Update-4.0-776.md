@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0776
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2025-04-03
   
@@ -21,13 +21,13 @@ Affected Release: 4.0
 Updates of ['elfutils'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-elfutils - ['[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)']
-
 ### Moderate
   
-elfutils - ['[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)']
+elfutils - ['[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)', '[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)']
+
+### Low
+  
+elfutils - ['[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)', '[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)']
 
 ## Solution
   

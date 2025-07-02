@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0676
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-10-30
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['gawk'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 gawk - ['[CVE-2023-4156](https://nvd.nist.gov/vuln/detail/CVE-2023-4156)']
 

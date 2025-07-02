@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0574
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-04-28
   
@@ -21,11 +21,15 @@ Affected Release: 3.0
 Updates of ['net-snmp', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+wireshark - ['[CVE-2023-1992](https://nvd.nist.gov/vuln/detail/CVE-2023-1992)']
+
 ### Moderate
   
 net-snmp - ['[CVE-2022-44793](https://nvd.nist.gov/vuln/detail/CVE-2022-44793)', '[CVE-2022-44792](https://nvd.nist.gov/vuln/detail/CVE-2022-44792)']
   
-wireshark - ['[CVE-2023-1993](https://nvd.nist.gov/vuln/detail/CVE-2023-1993)', '[CVE-2023-1994](https://nvd.nist.gov/vuln/detail/CVE-2023-1994)', '[CVE-2023-1992](https://nvd.nist.gov/vuln/detail/CVE-2023-1992)', '[CVE-2023-0414](https://nvd.nist.gov/vuln/detail/CVE-2023-0414)', '[CVE-2022-4344](https://nvd.nist.gov/vuln/detail/CVE-2022-4344)']
+wireshark - ['[CVE-2023-1993](https://nvd.nist.gov/vuln/detail/CVE-2023-1993)', '[CVE-2023-1994](https://nvd.nist.gov/vuln/detail/CVE-2023-1994)', '[CVE-2023-0414](https://nvd.nist.gov/vuln/detail/CVE-2023-0414)', '[CVE-2022-4344](https://nvd.nist.gov/vuln/detail/CVE-2022-4344)']
 
 ## Solution
   

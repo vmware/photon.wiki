@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-4.0-0184
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2022-05-17
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['git'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 git - ['[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)']
 

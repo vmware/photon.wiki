@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-3.0-0824
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Low']
   
 Issue date      : 2025-05-05
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Low
   
 openssh - ['[CVE-2025-32728](https://nvd.nist.gov/vuln/detail/CVE-2025-32728)']
 

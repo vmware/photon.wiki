@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0354
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2022-01-22
   
@@ -27,9 +27,9 @@ ruby - ['[CVE-2021-31799](https://nvd.nist.gov/vuln/detail/CVE-2021-31799)']
   
 aide - ['[CVE-2021-45417](https://nvd.nist.gov/vuln/detail/CVE-2021-45417)']
   
-expat - ['[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)', '[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)']
+expat - ['[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)', '[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)']
 
-### Moderate
+### Low
   
 ImageMagick - ['[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)']
 

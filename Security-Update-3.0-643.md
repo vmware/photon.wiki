@@ -24,12 +24,12 @@ Updates of ['binutils', 'elfutils', 'grub2'] packages of Photon OS have been rel
 ### Important
   
 binutils - ['[CVE-2021-46174](https://nvd.nist.gov/vuln/detail/CVE-2021-46174)']
+  
+grub2 - ['[CVE-2022-28736](https://nvd.nist.gov/vuln/detail/CVE-2022-28736)']
 
 ### Moderate
   
 elfutils - ['[CVE-2021-33294](https://nvd.nist.gov/vuln/detail/CVE-2021-33294)']
-  
-grub2 - ['[CVE-2022-28736](https://nvd.nist.gov/vuln/detail/CVE-2022-28736)']
 
 ## Solution
   

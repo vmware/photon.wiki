@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0541
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-06-26
   
@@ -24,8 +24,6 @@ Updates of ['coredns', 'yajl'] packages of Photon OS have been released.
 ### Important
   
 coredns - ['[CVE-2025-47950](https://nvd.nist.gov/vuln/detail/CVE-2025-47950)']
-
-### Moderate
   
 yajl - ['[CVE-2022-24795](https://nvd.nist.gov/vuln/detail/CVE-2022-24795)']
 

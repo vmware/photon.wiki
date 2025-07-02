@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2020-3.0-0126
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2020-08-13
   
@@ -23,11 +23,7 @@ Updates of ['etcd'] packages of Photon OS have been released.
 
 ### Important
   
-etcd - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)']
-
-### Moderate
-  
-etcd - ['[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)']
+etcd - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)']
 
 ## Solution
   

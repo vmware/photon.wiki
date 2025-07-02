@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2020-3.0-0105
   
 Type            : Security
   
-Severity        : ['Critical', 'Low']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2020-06-24
   
@@ -25,7 +25,7 @@ Updates of ['nghttp2', 'gettext'] packages of Photon OS have been released.
   
 gettext - ['[CVE-2018-18751](https://nvd.nist.gov/vuln/detail/CVE-2018-18751)']
 
-### Low
+### Important
   
 nghttp2 - ['[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)']
 

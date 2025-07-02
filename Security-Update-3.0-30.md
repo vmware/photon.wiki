@@ -35,13 +35,13 @@ linux-esx - ['[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)'
 
 ### Moderate
   
-linux-secure - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux-secure - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
   
-linux-aws - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux-aws - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
   
-linux - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
   
-linux-esx - ['[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)', '[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)']
+linux-esx - ['[CVE-2019-15902](https://nvd.nist.gov/vuln/detail/CVE-2019-15902)', '[CVE-2019-16994](https://nvd.nist.gov/vuln/detail/CVE-2019-16994)']
 
 ## Solution
   

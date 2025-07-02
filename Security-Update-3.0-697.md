@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0697
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-12-06
   
@@ -21,15 +21,13 @@ Affected Release: 3.0
 Updates of ['squid', 'ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-squid - ['[CVE-2023-46846](https://nvd.nist.gov/vuln/detail/CVE-2023-46846)']
-
 ### Important
   
 squid - ['[CVE-2023-46728](https://nvd.nist.gov/vuln/detail/CVE-2023-46728)']
 
 ### Moderate
+  
+squid - ['[CVE-2023-46846](https://nvd.nist.gov/vuln/detail/CVE-2023-46846)']
   
 ImageMagick - ['[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)']
 

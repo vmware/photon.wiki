@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0350
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2023-03-07
   
@@ -27,11 +27,15 @@ haproxy - ['[CVE-2023-25725](https://nvd.nist.gov/vuln/detail/CVE-2023-25725)']
   
 curl - ['[CVE-2023-23914](https://nvd.nist.gov/vuln/detail/CVE-2023-23914)']
 
+### Important
+  
+containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
+
 ### Moderate
   
-containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
+containerd - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
   
-curl - ['[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)', '[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)']
+curl - ['[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)', '[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)']
 
 ## Solution
   

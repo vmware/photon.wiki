@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0586
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Moderate']
   
 Issue date      : 2023-05-25
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['etcd'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Moderate
   
 etcd - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
 

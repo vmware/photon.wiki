@@ -29,11 +29,11 @@ expat - ['[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)', '[
 
 ### Important
   
-wireshark - ['[CVE-2022-0586](https://nvd.nist.gov/vuln/detail/CVE-2022-0586)', '[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)']
+wireshark - ['[CVE-2022-0583](https://nvd.nist.gov/vuln/detail/CVE-2022-0583)', '[CVE-2022-0586](https://nvd.nist.gov/vuln/detail/CVE-2022-0586)', '[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)']
 
 ### Moderate
   
-wireshark - ['[CVE-2022-0585](https://nvd.nist.gov/vuln/detail/CVE-2022-0585)', '[CVE-2022-0581](https://nvd.nist.gov/vuln/detail/CVE-2022-0581)']
+wireshark - ['[CVE-2022-0585](https://nvd.nist.gov/vuln/detail/CVE-2022-0585)']
 
 ## Solution
   

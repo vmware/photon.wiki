@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0377
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-04-16
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['libbpf'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 libbpf - ['[CVE-2022-3534](https://nvd.nist.gov/vuln/detail/CVE-2022-3534)']
 

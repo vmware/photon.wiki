@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0423
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-12-11
   
@@ -24,6 +24,8 @@ Updates of ['ruby', 'wireshark'] packages of Photon OS have been released.
 ### Important
   
 ruby - ['[CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)']
+
+### Moderate
   
 wireshark - ['[CVE-2024-11596](https://nvd.nist.gov/vuln/detail/CVE-2024-11596)', '[CVE-2024-11595](https://nvd.nist.gov/vuln/detail/CVE-2024-11595)']
 

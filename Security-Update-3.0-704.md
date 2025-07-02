@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0704
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2023-12-26
   
@@ -21,11 +21,11 @@ Affected Release: 3.0
 Updates of ['python-certifi'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 python-certifi - ['[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)']
 
-### Moderate
+### Important
   
 python-certifi - ['[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)']
 

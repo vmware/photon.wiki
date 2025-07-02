@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0505
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate', 'Low']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2023-11-04
   
@@ -32,8 +32,6 @@ grub2 - ['[CVE-2023-4692](https://nvd.nist.gov/vuln/detail/CVE-2023-4692)']
 ### Moderate
   
 grub2 - ['[CVE-2023-4693](https://nvd.nist.gov/vuln/detail/CVE-2023-4693)']
-
-### Low
   
 coredns - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
 

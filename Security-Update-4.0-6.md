@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2021-4.0-0006
   
 Type            : Security
   
-Severity        : ['Important', 'Low']
+Severity        : ['Important']
   
 Issue date      : 2021-03-18
   
@@ -23,15 +23,11 @@ Updates of ['wireshark', 'perl', 'c-ares'] packages of Photon OS have been relea
 
 ### Important
   
-wireshark - ['[CVE-2021-22174](https://nvd.nist.gov/vuln/detail/CVE-2021-22174)']
+wireshark - ['[CVE-2021-22173](https://nvd.nist.gov/vuln/detail/CVE-2021-22173)', '[CVE-2021-22174](https://nvd.nist.gov/vuln/detail/CVE-2021-22174)']
   
 perl - ['[CVE-2020-10543](https://nvd.nist.gov/vuln/detail/CVE-2020-10543)']
   
 c-ares - ['[CVE-2020-8277](https://nvd.nist.gov/vuln/detail/CVE-2020-8277)']
-
-### Low
-  
-wireshark - ['[CVE-2021-22173](https://nvd.nist.gov/vuln/detail/CVE-2021-22173)']
 
 ## Solution
   

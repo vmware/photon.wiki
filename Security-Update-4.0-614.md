@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0614
   
 Type            : Security
   
-Severity        : ['Moderate', 'Low']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2024-05-22
   
@@ -21,13 +21,13 @@ Affected Release: 4.0
 Updates of ['wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 wireshark - ['[CVE-2024-4854](https://nvd.nist.gov/vuln/detail/CVE-2024-4854)']
 
 ### Low
   
-wireshark - ['[CVE-2024-4853](https://nvd.nist.gov/vuln/detail/CVE-2024-4853)', '[CVE-2024-4855](https://nvd.nist.gov/vuln/detail/CVE-2024-4855)']
+wireshark - ['[CVE-2024-4855](https://nvd.nist.gov/vuln/detail/CVE-2024-4855)', '[CVE-2024-4853](https://nvd.nist.gov/vuln/detail/CVE-2024-4853)']
 
 ## Solution
   

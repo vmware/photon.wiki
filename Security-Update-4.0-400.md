@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0400
   
 Type            : Security
   
-Severity        : ['Important', 'Low']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2023-06-02
   
@@ -23,9 +23,11 @@ Updates of ['cups', 'libcap'] packages of Photon OS have been released.
 
 ### Important
   
-cups - ['[CVE-2023-32324](https://nvd.nist.gov/vuln/detail/CVE-2023-32324)']
-  
 libcap - ['[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)']
+
+### Moderate
+  
+cups - ['[CVE-2023-32324](https://nvd.nist.gov/vuln/detail/CVE-2023-32324)']
 
 ### Low
   

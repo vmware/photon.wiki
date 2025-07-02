@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0397
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-11-11
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['docker'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 docker - ['[CVE-2024-24557](https://nvd.nist.gov/vuln/detail/CVE-2024-24557)']
 

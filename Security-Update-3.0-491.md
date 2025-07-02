@@ -24,12 +24,12 @@ Updates of ['wireshark', 'sysstat', 'libtiff'] packages of Photon OS have been r
 ### Important
   
 sysstat - ['[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
+  
+libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
 
 ### Moderate
   
 wireshark - ['[CVE-2022-3725](https://nvd.nist.gov/vuln/detail/CVE-2022-3725)']
-  
-libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
 
 ## Solution
   
