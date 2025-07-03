@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0533
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-12-23
   
@@ -21,11 +21,13 @@ Affected Release: 4.0
 Updates of ['glibc', 'python3-cryptography'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+python3-cryptography - ['[CVE-2023-49083](https://nvd.nist.gov/vuln/detail/CVE-2023-49083)']
+
 ### Moderate
   
 glibc - ['[CVE-2023-4813](https://nvd.nist.gov/vuln/detail/CVE-2023-4813)']
-  
-python3-cryptography - ['[CVE-2023-49083](https://nvd.nist.gov/vuln/detail/CVE-2023-49083)']
 
 ## Solution
   

@@ -23,9 +23,9 @@ Updates of ['glib', 'grub2', 'openvswitch'] packages of Photon OS have been rele
 
 ### Important
   
-glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)']
+glib - ['[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)', '[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)']
   
-grub2 - ['[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)', '[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)', '[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)']
+grub2 - ['[CVE-2020-25632](https://nvd.nist.gov/vuln/detail/CVE-2020-25632)', '[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[CVE-2020-27779](https://nvd.nist.gov/vuln/detail/CVE-2020-27779)', '[CVE-2021-20233](https://nvd.nist.gov/vuln/detail/CVE-2021-20233)', '[CVE-2020-25647](https://nvd.nist.gov/vuln/detail/CVE-2020-25647)']
   
 openvswitch - ['[CVE-2020-35498](https://nvd.nist.gov/vuln/detail/CVE-2020-35498)']
 
