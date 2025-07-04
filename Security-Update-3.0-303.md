@@ -18,32 +18,34 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libsepol', 'haproxy', 'libtiff', 'kubernetes', 'consul'] packages of Photon OS have been released.
+Updates of ['consul', 'libsepol', 'haproxy', 'libtiff', 'kubernetes'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
+  
 haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']
   
 kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)']
-  
-consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
 
 ### Moderate
   
-libtiff - ['[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)', '[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)']
-  
 consul - ['[CVE-2021-38698](https://nvd.nist.gov/vuln/detail/CVE-2021-38698)']
+  
+libtiff - ['[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)', '[CVE-2020-35522](https://nvd.nist.gov/vuln/detail/CVE-2020-35522)']
 
 ### Low
   
-libsepol - ['[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)']
+libsepol - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
   
 libsepol-2.8-2.ph3.x86_64.rpm | size : 320K , sha256 : d819f720305005d85b092095f3e8585bdaff3d20e40a6508421374b3577330ba , build time : Wed, 22 Sep 2021 02:18:28 UTC
   
@@ -64,5 +66,3 @@ kubernetes-kubeadm-1.18.19-7.ph3.x86_64.rpm | size : 11M , sha256 : d903589c37d4
 kubernetes-kubectl-extras-1.18.19-7.ph3.x86_64.rpm | size : 35M , sha256 : 2b2a4125952ab2f03950dcf794bf5c5b9a9604109f3a82b13d03a654dff61c03 , build time : Wed, 22 Sep 2021 02:23:34 UTC
   
 kubernetes-pause-1.18.19-7.ph3.x86_64.rpm | size : 284K , sha256 : 18b00437d281f45969324631934fcb8f9e8658e2c1f445e0759d5057b9f73c12 , build time : Wed, 22 Sep 2021 02:23:34 UTC
-  
-consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
