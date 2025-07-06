@@ -23,11 +23,13 @@ Updates of ['runc', 'kafka'] packages of Photon OS have been released.
 
 ### Important
   
+runc - ['[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)']
+  
 kafka - ['[CVE-2022-34917](https://nvd.nist.gov/vuln/detail/CVE-2022-34917)']
 
 ### Moderate
   
-runc - ['[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)', '[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)']
+runc - ['[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)']
 
 ## Solution
   

@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat', 'linux-secure', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'apache-tomcat', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-secure - ['[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
+  
 apache-tomcat - ['[CVE-2021-42340](https://nvd.nist.gov/vuln/detail/CVE-2021-42340)']
   
-linux-secure - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux-rt - ['[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
   
-linux-rt - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
-  
-linux-aws - ['[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux-aws - ['[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)']
 
 ## Solution
   
@@ -38,13 +38,13 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-apache-tomcat-8.5.72-1.ph4.noarch.rpm | size : 8.0M , sha256 : 1705cc2d91247e23440df8d2562c2b8403e54eeb36c6bfb0c3fe3adad699cb24 , build time : Wed, 10 Nov 2021 02:53:16 UTC
-  
 linux-secure-5.10.75-1.ph4.x86_64.rpm | size : 26M , sha256 : 7589fa59b4758b302390b3a870838ddcacbfab877798bdb4aecbb7a6754b037c , build time : Wed, 10 Nov 2021 04:35:45 UTC
   
 linux-secure-devel-5.10.75-1.ph4.x86_64.rpm | size : 12M , sha256 : d0e66e81aa3cfb0a6fb7844276a885919392c101bb7be65121df1ea1d6dcb962 , build time : Wed, 10 Nov 2021 02:53:22 UTC
   
 linux-secure-docs-5.10.75-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d574aa817072597423af9e7b32c00701a24dc57591116ef054370d321ca3e935 , build time : Wed, 10 Nov 2021 02:53:22 UTC
+  
+apache-tomcat-8.5.72-1.ph4.noarch.rpm | size : 8.0M , sha256 : 1705cc2d91247e23440df8d2562c2b8403e54eeb36c6bfb0c3fe3adad699cb24 , build time : Wed, 10 Nov 2021 02:53:16 UTC
   
 linux-rt-5.10.75-1.ph4.x86_64.rpm | size : 28M , sha256 : 75fa6b3077f64d874a00f4104f8c1a7068cab2cc1d84720b2ff1399ef01b190c , build time : Wed, 10 Nov 2021 04:35:16 UTC
   
