@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'vim', 'runc', 'linux', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['runc', 'linux', 'linux-secure', 'linux-aws', 'vim', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
-  
 runc - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
   
 linux - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
+  
+linux-secure - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
   
 linux-aws - ['[CVE-2020-10757](https://nvd.nist.gov/vuln/detail/CVE-2020-10757)']
   
@@ -41,22 +41,8 @@ vim - ['[CVE-2019-20807](https://nvd.nist.gov/vuln/detail/CVE-2019-20807)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.124-2.ph3.x86_64.rpm | size : 23M , sha256 : ed80fb15276e53b60468cf0fb6f1bfdcfda087ae0be2d9e433c51e882a1fd568 , build time : Sat, 06 Jun 2020 03:32:21 UTC
-  
-linux-secure-devel-4.19.124-2.ph3.x86_64.rpm | size : 13M , sha256 : 499df3f2ee2f1fa6e1b683e0be09c3b1d6e2e6e6ca37e83bcf52c73ccb60a123 , build time : Sat, 06 Jun 2020 02:48:07 UTC
-  
-linux-secure-docs-4.19.124-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 4f4f44ebca8ee44cb9afbef0b76ad140e4c4d5569e21e848bf59589846fa9a40 , build time : Sat, 06 Jun 2020 02:48:07 UTC
-  
-linux-secure-hmacgen-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : 6f802b7cf5179ddd0379aba97673b323cf086f41e6b2829f3e482097bca1215d , build time : Sat, 06 Jun 2020 02:48:07 UTC
-  
-linux-secure-lkcm-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : c46db8e432d02e998d222cbebc215210c6c68bb3cdc87d4cb5e34be89037267a , build time : Sat, 06 Jun 2020 02:48:07 UTC
-  
-vim-8.1.1365-1.ph3.x86_64.rpm | size : 1.4M , sha256 : 4afd99e98e04c453c6e36132e733b1c5f71f1eedb6c48c2cd87e64eb95a44bb6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
-  
-vim-extra-8.1.1365-1.ph3.x86_64.rpm | size : 9.6M , sha256 : 9c62872f4837e0c718f1e58701b86a416bc282e3796b813e1e3083b4eb33a0e6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
   
 runc-1.0.0.rc9-3.ph3.x86_64.rpm | size : 3.2M , sha256 : 1de2404ae56192341ccbe436f1a36c48209fca49d755bc042d3543f1a6352ea3 , build time : Sat, 06 Jun 2020 02:16:37 UTC
   
@@ -112,6 +98,16 @@ linux-secure-lkcm-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : c46db8e432d0
   
 linux-tools-4.19.124-2.ph3.x86_64.rpm | size : 9.8M , sha256 : ed5d873e9fc3b9eaa34eca65b16193d39e32dfecb4f3efadec9ca968d02e96e4 , build time : Sat, 06 Jun 2020 02:51:39 UTC
   
+linux-secure-4.19.124-2.ph3.x86_64.rpm | size : 23M , sha256 : ed80fb15276e53b60468cf0fb6f1bfdcfda087ae0be2d9e433c51e882a1fd568 , build time : Sat, 06 Jun 2020 03:32:21 UTC
+  
+linux-secure-devel-4.19.124-2.ph3.x86_64.rpm | size : 13M , sha256 : 499df3f2ee2f1fa6e1b683e0be09c3b1d6e2e6e6ca37e83bcf52c73ccb60a123 , build time : Sat, 06 Jun 2020 02:48:07 UTC
+  
+linux-secure-docs-4.19.124-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 4f4f44ebca8ee44cb9afbef0b76ad140e4c4d5569e21e848bf59589846fa9a40 , build time : Sat, 06 Jun 2020 02:48:07 UTC
+  
+linux-secure-hmacgen-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : 6f802b7cf5179ddd0379aba97673b323cf086f41e6b2829f3e482097bca1215d , build time : Sat, 06 Jun 2020 02:48:07 UTC
+  
+linux-secure-lkcm-4.19.124-2.ph3.x86_64.rpm | size : 28K , sha256 : c46db8e432d02e998d222cbebc215210c6c68bb3cdc87d4cb5e34be89037267a , build time : Sat, 06 Jun 2020 02:48:07 UTC
+  
 linux-aws-4.19.124-2.ph3.x86_64.rpm | size : 17M , sha256 : 8bfc26de6f4c7c813681f08c6a3f799ef3e7ed07a7f858207f5bf5c58df91385 , build time : Sat, 06 Jun 2020 02:50:14 UTC
   
 linux-aws-devel-4.19.124-2.ph3.x86_64.rpm | size : 16M , sha256 : ffd0d2af65ca57d8440f6aee6e9defec770335383fc3aeea3b006954ef0421e5 , build time : Sat, 06 Jun 2020 02:50:14 UTC
@@ -125,6 +121,10 @@ linux-aws-hmacgen-4.19.124-2.ph3.x86_64.rpm | size : 20K , sha256 : 98589c54037f
 linux-aws-oprofile-4.19.124-2.ph3.x86_64.rpm | size : 36K , sha256 : 4508fb86f420a1283c8132d9031353faf604a7099cd483b3e70c015f1d3105c9 , build time : Sat, 06 Jun 2020 02:50:14 UTC
   
 linux-aws-sound-4.19.124-2.ph3.x86_64.rpm | size : 244K , sha256 : 210be539c44567c06caf46638d479a0f376cdca952d0ffe3856fe49e223aafce , build time : Sat, 06 Jun 2020 02:50:14 UTC
+  
+vim-8.1.1365-1.ph3.x86_64.rpm | size : 1.4M , sha256 : 4afd99e98e04c453c6e36132e733b1c5f71f1eedb6c48c2cd87e64eb95a44bb6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
+  
+vim-extra-8.1.1365-1.ph3.x86_64.rpm | size : 9.6M , sha256 : 9c62872f4837e0c718f1e58701b86a416bc282e3796b813e1e3083b4eb33a0e6 , build time : Sat, 06 Jun 2020 02:18:55 UTC
   
 linux-esx-4.19.124-3.ph3.x86_64.rpm | size : 10M , sha256 : da9fccb7cc0015ab74f95e30c1c0b15788e751a40f126a7ae6ff1152cd9f34d3 , build time : Sat, 06 Jun 2020 03:32:05 UTC
   

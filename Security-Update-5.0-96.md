@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssl', 'binutils', 'libmicrohttpd', 'linux', 'linux-esx', 'yajl'] packages of Photon OS have been released.
+Updates of ['openssl', 'libmicrohttpd', 'linux', 'binutils', 'linux-esx', 'yajl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ openssl - ['[CVE-2023-4807](https://nvd.nist.gov/vuln/detail/CVE-2023-4807)']
 
 ### Moderate
   
-binutils - ['[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)']
-  
 libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
   
 linux - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
+  
+binutils - ['[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)']
   
 linux-esx - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
   
@@ -56,12 +56,6 @@ openssl-libs-3.0.9-6.ph5.x86_64.rpm | size : 1.9M , sha256 : 173bd01bf23e420106d
   
 openssl-perl-3.0.9-6.ph5.x86_64.rpm | size : 20K , sha256 : a7d28bd1ca8b994e946efe67afcd1379f9b66adbf99278820c60e20e9beee9c1 , build time : Wed, 20 Sep 2023 02:44:47 UTC
   
-binutils-2.39-7.ph5.x86_64.rpm | size : 4.6M , sha256 : e074b46a5a96f3c72f598d34b902d18b72219fbf8043c8b9cb613e54bbb6a43c , build time : Wed, 20 Sep 2023 02:41:19 UTC
-  
-binutils-devel-2.39-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 31d2e1ad5bbf08ce48691e40a0c512b1d54d158741ede4a4be1aada695bf10f0 , build time : Wed, 20 Sep 2023 02:41:19 UTC
-  
-binutils-libs-2.39-7.ph5.x86_64.rpm | size : 956K , sha256 : a9633db5ba44d15138c2cd88a35a42e383be33a0e577398c1ab89fc30b83449e , build time : Wed, 20 Sep 2023 02:41:19 UTC
-  
 libmicrohttpd-0.9.76-1.ph5.x86_64.rpm | size : 84K , sha256 : 66dba92d78a3a7747e0f5a0f3df473f2f222408416f1d2223d255ef5a2449627 , build time : Wed, 20 Sep 2023 02:48:34 UTC
   
 libmicrohttpd-devel-0.9.76-1.ph5.x86_64.rpm | size : 176K , sha256 : 4cde30720882efa57483440e37c052e762e0938728fce074e022d5107334f753 , build time : Wed, 20 Sep 2023 02:48:34 UTC
@@ -79,6 +73,12 @@ linux-drivers-sound-6.1.45-8.ph5.x86_64.rpm | size : 720K , sha256 : bade0f225ae
 linux-python3-perf-6.1.45-8.ph5.x86_64.rpm | size : 196K , sha256 : 53053d2017458bcfde4c6b4ab007e918f624365ace8501da6f4be54c2d80bb75 , build time : Wed, 20 Sep 2023 03:02:14 UTC
   
 linux-tools-6.1.45-8.ph5.x86_64.rpm | size : 2.2M , sha256 : a96373cd645b252b4a8c756daa0513f543c03ea9649833e322b60775e5636de2 , build time : Wed, 20 Sep 2023 03:02:14 UTC
+  
+binutils-2.39-7.ph5.x86_64.rpm | size : 4.6M , sha256 : e074b46a5a96f3c72f598d34b902d18b72219fbf8043c8b9cb613e54bbb6a43c , build time : Wed, 20 Sep 2023 02:41:19 UTC
+  
+binutils-devel-2.39-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 31d2e1ad5bbf08ce48691e40a0c512b1d54d158741ede4a4be1aada695bf10f0 , build time : Wed, 20 Sep 2023 02:41:19 UTC
+  
+binutils-libs-2.39-7.ph5.x86_64.rpm | size : 956K , sha256 : a9633db5ba44d15138c2cd88a35a42e383be33a0e577398c1ab89fc30b83449e , build time : Wed, 20 Sep 2023 02:41:19 UTC
   
 linux-esx-6.1.45-8.ph5.x86_64.rpm | size : 17M , sha256 : 1bd59d93a17ea60ab0d57291114e0c3c6bfa1bf01e396df372460f15beb294e1 , build time : Wed, 20 Sep 2023 04:34:26 UTC
   
