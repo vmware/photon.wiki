@@ -23,7 +23,7 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Moderate
   
-go - ['[CVE-2023-29409](https://nvd.nist.gov/vuln/detail/CVE-2023-29409)', '[CVE-2023-39319](https://nvd.nist.gov/vuln/detail/CVE-2023-39319)', '[CVE-2023-29406](https://nvd.nist.gov/vuln/detail/CVE-2023-29406)', '[CVE-2023-39318](https://nvd.nist.gov/vuln/detail/CVE-2023-39318)']
+go - ['[CVE-2023-29409](https://nvd.nist.gov/vuln/detail/CVE-2023-29409)', '[CVE-2023-39319](https://nvd.nist.gov/vuln/detail/CVE-2023-39319)', '[CVE-2023-39318](https://nvd.nist.gov/vuln/detail/CVE-2023-39318)', '[CVE-2023-29406](https://nvd.nist.gov/vuln/detail/CVE-2023-29406)']
 
 ## Solution
   
