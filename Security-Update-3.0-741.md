@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0741
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-03-23
   
@@ -21,9 +21,13 @@ Affected Release: 3.0
 Updates of ['bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+bluez - ['[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
+
 ### Moderate
   
-bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)', '[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
+bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)']
 
 ## Solution
   

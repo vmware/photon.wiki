@@ -27,13 +27,13 @@ mysql - ['[CVE-2021-3520](https://nvd.nist.gov/vuln/detail/CVE-2021-3520)']
 
 ### Important
   
-mysql - ['[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)', '[CVE-2019-17543](https://nvd.nist.gov/vuln/detail/CVE-2019-17543)']
+mysql - ['[CVE-2019-17543](https://nvd.nist.gov/vuln/detail/CVE-2019-17543)', '[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)']
   
-openresty - ['[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)', '[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)']
+openresty - ['[CVE-2022-41742](https://nvd.nist.gov/vuln/detail/CVE-2022-41742)', '[CVE-2022-41741](https://nvd.nist.gov/vuln/detail/CVE-2022-41741)']
 
 ### Moderate
   
-mysql - ['[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)', '[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)']
+mysql - ['[CVE-2023-22053](https://nvd.nist.gov/vuln/detail/CVE-2023-22053)', '[CVE-2023-22058](https://nvd.nist.gov/vuln/detail/CVE-2023-22058)', '[CVE-2023-22054](https://nvd.nist.gov/vuln/detail/CVE-2023-22054)', '[CVE-2023-22033](https://nvd.nist.gov/vuln/detail/CVE-2023-22033)', '[CVE-2023-22008](https://nvd.nist.gov/vuln/detail/CVE-2023-22008)', '[CVE-2023-22056](https://nvd.nist.gov/vuln/detail/CVE-2023-22056)', '[CVE-2023-22057](https://nvd.nist.gov/vuln/detail/CVE-2023-22057)', '[CVE-2023-22005](https://nvd.nist.gov/vuln/detail/CVE-2023-22005)', '[CVE-2023-22046](https://nvd.nist.gov/vuln/detail/CVE-2023-22046)']
 
 ### Low
   

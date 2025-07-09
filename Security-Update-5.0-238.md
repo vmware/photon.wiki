@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0238
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-04-03
   
@@ -21,9 +21,13 @@ Affected Release: 5.0
 Updates of ['bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+bluez - ['[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)']
+
 ### Moderate
   
-bluez - ['[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)', '[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)']
+bluez - ['[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)']
 
 ## Solution
   

@@ -31,7 +31,7 @@ selinux-policy - ['[CVE-2020-24612](https://nvd.nist.gov/vuln/detail/CVE-2020-24
 
 ### Low
   
-libselinux - ['[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)']
+libselinux - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)']
 
 ## Solution
   

@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0392
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2023-05-17
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 bluez - ['[CVE-2023-27349](https://nvd.nist.gov/vuln/detail/CVE-2023-27349)']
 
