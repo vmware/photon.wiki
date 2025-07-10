@@ -29,7 +29,7 @@ openssl - ['[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)']
 
 ### Important
   
-httpd - ['[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)']
+httpd - ['[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)']
 
 ### Moderate
   

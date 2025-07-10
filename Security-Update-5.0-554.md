@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0554
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2025-07-08
   
@@ -24,6 +24,14 @@ Updates of ['python3'] packages of Photon OS have been released.
 ### Critical
   
 python3 - ['[CVE-2025-4517](https://nvd.nist.gov/vuln/detail/CVE-2025-4517)']
+
+### Important
+  
+python3 - ['[CVE-2025-4138](https://nvd.nist.gov/vuln/detail/CVE-2025-4138)', '[CVE-2025-4330](https://nvd.nist.gov/vuln/detail/CVE-2025-4330)']
+
+### Moderate
+  
+python3 - ['[CVE-2024-12718](https://nvd.nist.gov/vuln/detail/CVE-2024-12718)']
 
 ## Solution
   
