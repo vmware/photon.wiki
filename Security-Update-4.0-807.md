@@ -33,13 +33,13 @@ nodejs - ['[CVE-2025-23166](https://nvd.nist.gov/vuln/detail/CVE-2025-23166)']
   
 python3-mako - ['[CVE-2022-40023](https://nvd.nist.gov/vuln/detail/CVE-2022-40023)']
   
-libsoup - ['[CVE-2025-32914](https://nvd.nist.gov/vuln/detail/CVE-2025-32914)', '[CVE-2025-32906](https://nvd.nist.gov/vuln/detail/CVE-2025-32906)', '[CVE-2025-32913](https://nvd.nist.gov/vuln/detail/CVE-2025-32913)']
+libsoup - ['[CVE-2025-32914](https://nvd.nist.gov/vuln/detail/CVE-2025-32914)', '[CVE-2025-32913](https://nvd.nist.gov/vuln/detail/CVE-2025-32913)', '[CVE-2025-32906](https://nvd.nist.gov/vuln/detail/CVE-2025-32906)']
   
-rubygem-nokogiri - ['[CVE-2022-29181](https://nvd.nist.gov/vuln/detail/CVE-2022-29181)', '[CVE-2022-24836](https://nvd.nist.gov/vuln/detail/CVE-2022-24836)', '[CVE-2021-30560](https://nvd.nist.gov/vuln/detail/CVE-2021-30560)', '[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)']
+rubygem-nokogiri - ['[CVE-2021-30560](https://nvd.nist.gov/vuln/detail/CVE-2021-30560)', '[CVE-2022-24836](https://nvd.nist.gov/vuln/detail/CVE-2022-24836)', '[CVE-2022-29181](https://nvd.nist.gov/vuln/detail/CVE-2022-29181)', '[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)']
 
 ### Moderate
   
-libsoup - ['[CVE-2025-32907](https://nvd.nist.gov/vuln/detail/CVE-2025-32907)', '[CVE-2025-2784](https://nvd.nist.gov/vuln/detail/CVE-2025-2784)', '[CVE-2025-46420](https://nvd.nist.gov/vuln/detail/CVE-2025-46420)', '[CVE-2025-32052](https://nvd.nist.gov/vuln/detail/CVE-2025-32052)', '[CVE-2025-32909](https://nvd.nist.gov/vuln/detail/CVE-2025-32909)', '[CVE-2025-4476](https://nvd.nist.gov/vuln/detail/CVE-2025-4476)', '[CVE-2025-32053](https://nvd.nist.gov/vuln/detail/CVE-2025-32053)', '[CVE-2025-32910](https://nvd.nist.gov/vuln/detail/CVE-2025-32910)', '[CVE-2025-32050](https://nvd.nist.gov/vuln/detail/CVE-2025-32050)']
+libsoup - ['[CVE-2025-4476](https://nvd.nist.gov/vuln/detail/CVE-2025-4476)', '[CVE-2025-2784](https://nvd.nist.gov/vuln/detail/CVE-2025-2784)', '[CVE-2025-32053](https://nvd.nist.gov/vuln/detail/CVE-2025-32053)', '[CVE-2025-32050](https://nvd.nist.gov/vuln/detail/CVE-2025-32050)', '[CVE-2025-32909](https://nvd.nist.gov/vuln/detail/CVE-2025-32909)', '[CVE-2025-32052](https://nvd.nist.gov/vuln/detail/CVE-2025-32052)', '[CVE-2025-32907](https://nvd.nist.gov/vuln/detail/CVE-2025-32907)', '[CVE-2025-46420](https://nvd.nist.gov/vuln/detail/CVE-2025-46420)', '[CVE-2025-32910](https://nvd.nist.gov/vuln/detail/CVE-2025-32910)']
 
 ## Solution
   
