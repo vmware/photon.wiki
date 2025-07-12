@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['zookeeper', 'wpa_supplicant', 'consul', 'libtiff', 'curl', 'openssh'] packages of Photon OS have been released.
+Updates of ['zookeeper', 'consul', 'wpa_supplicant', 'libtiff', 'curl', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -47,11 +47,11 @@ Update the affected packages (tdnf update package)
   
 zookeeper-3.4.14-1.ph3.x86_64.rpm | size : 3.1M , sha256 : 2b656c86e7c5116d06e989fe2ca7780ed3032bab28807285ec2a579d4305b084 , build time : Wed, 05 Jun 2019 03:45:26 UTC
   
+consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
+  
 wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
   
 wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
-  
-consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
   
 libtiff-4.0.10-4.ph3.x86_64.rpm | size : 428K , sha256 : 98a892b9a227bc08d82da0cc083a0d1b55d6f5120a140c987991cfdd3ecd6d98 , build time : Wed, 05 Jun 2019 03:45:17 UTC
   
