@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'runc'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'runc', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
@@ -94,12 +94,12 @@ linux-aws-oprofile-5.10.224-5.ph4.x86_64.rpm | size : 52K , sha256 : 2f3982eae4a
   
 linux-aws-sound-5.10.224-5.ph4.x86_64.rpm | size : 276K , sha256 : 5f233030483ea939b0497bd47f4bac167dfb69745a58bfc9f8f581911dad5f94 , build time : Fri, 13 Sep 2024 04:48:31 UTC
   
+runc-1.1.14-1.ph4.x86_64.rpm | size : 3.2M , sha256 : ad6402d55757e542fedf4984ee3e511bc2978180cd921cc8b80437db17fd37fb , build time : Fri, 13 Sep 2024 04:48:22 UTC
+  
+runc-doc-1.1.14-1.ph4.x86_64.rpm | size : 20K , sha256 : 2f4933a6a8f5bb087dcbe5204d4731a62cadb024204123cbad7b9f21377b4773 , build time : Fri, 13 Sep 2024 04:48:22 UTC
+  
 linux-secure-5.10.224-5.ph4.x86_64.rpm | size : 26M , sha256 : d2ae5947b9554e9b9888fa7c3ba406735e342a0c20b7e08b7075a0889c1809ac , build time : Fri, 13 Sep 2024 06:07:33 UTC
   
 linux-secure-devel-5.10.224-5.ph4.x86_64.rpm | size : 12M , sha256 : 7cffd9549bdf26f71f1443f00bbe3ee6e2fa8d4606054143e45240e216c40a1d , build time : Fri, 13 Sep 2024 04:48:27 UTC
   
 linux-secure-docs-5.10.224-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 93cf699ef37547ffdb6ab9f61a4efb7a9ae34778021408ae3c65c0b923c6bb84 , build time : Fri, 13 Sep 2024 04:48:27 UTC
-  
-runc-1.1.14-1.ph4.x86_64.rpm | size : 3.2M , sha256 : ad6402d55757e542fedf4984ee3e511bc2978180cd921cc8b80437db17fd37fb , build time : Fri, 13 Sep 2024 04:48:22 UTC
-  
-runc-doc-1.1.14-1.ph4.x86_64.rpm | size : 20K , sha256 : 2f4933a6a8f5bb087dcbe5204d4731a62cadb024204123cbad7b9f21377b4773 , build time : Fri, 13 Sep 2024 04:48:22 UTC

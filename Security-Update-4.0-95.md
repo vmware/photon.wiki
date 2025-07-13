@@ -18,33 +18,39 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['glibc', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'glibc', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-rt - ['[CVE-2021-38166](https://nvd.nist.gov/vuln/detail/CVE-2021-38166)', '[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', '[CVE-2021-37576](https://nvd.nist.gov/vuln/detail/CVE-2021-37576)', '[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)']
+  
 glibc - ['[CVE-2021-38604](https://nvd.nist.gov/vuln/detail/CVE-2021-38604)']
   
-linux-aws - ['[CVE-2021-37576](https://nvd.nist.gov/vuln/detail/CVE-2021-37576)', '[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', '[CVE-2021-38166](https://nvd.nist.gov/vuln/detail/CVE-2021-38166)', '[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
+linux-aws - ['[CVE-2021-38166](https://nvd.nist.gov/vuln/detail/CVE-2021-38166)', '[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', '[CVE-2021-37576](https://nvd.nist.gov/vuln/detail/CVE-2021-37576)', '[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)']
   
-linux-secure - ['[CVE-2021-37576](https://nvd.nist.gov/vuln/detail/CVE-2021-37576)', '[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', '[CVE-2021-38166](https://nvd.nist.gov/vuln/detail/CVE-2021-38166)', '[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
-  
-linux-rt - ['[CVE-2021-37576](https://nvd.nist.gov/vuln/detail/CVE-2021-37576)', '[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)', '[CVE-2021-38166](https://nvd.nist.gov/vuln/detail/CVE-2021-38166)', '[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)']
+linux-secure - ['[CVE-2021-38166](https://nvd.nist.gov/vuln/detail/CVE-2021-38166)', '[CVE-2021-3653](https://nvd.nist.gov/vuln/detail/CVE-2021-3653)', '[CVE-2021-37576](https://nvd.nist.gov/vuln/detail/CVE-2021-37576)', '[CVE-2021-3656](https://nvd.nist.gov/vuln/detail/CVE-2021-3656)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2021-37159](https://nvd.nist.gov/vuln/detail/CVE-2021-37159)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2020-27673](https://nvd.nist.gov/vuln/detail/CVE-2020-27673)', '[CVE-2020-27675](https://nvd.nist.gov/vuln/detail/CVE-2020-27675)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', '[CVE-2020-12352](https://nvd.nist.gov/vuln/detail/CVE-2020-12352)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28941](https://nvd.nist.gov/vuln/detail/CVE-2020-28941)', '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)', '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)']
+linux-rt - ['[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', '[CVE-2021-37159](https://nvd.nist.gov/vuln/detail/CVE-2021-37159)', '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)', '[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
   
-linux-secure - ['[CVE-2021-37159](https://nvd.nist.gov/vuln/detail/CVE-2021-37159)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2020-27673](https://nvd.nist.gov/vuln/detail/CVE-2020-27673)', '[CVE-2020-27675](https://nvd.nist.gov/vuln/detail/CVE-2020-27675)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', '[CVE-2020-12352](https://nvd.nist.gov/vuln/detail/CVE-2020-12352)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2020-28941](https://nvd.nist.gov/vuln/detail/CVE-2020-28941)', '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)', '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)']
+linux-aws - ['[CVE-2021-37159](https://nvd.nist.gov/vuln/detail/CVE-2021-37159)', '[CVE-2020-27673](https://nvd.nist.gov/vuln/detail/CVE-2020-27673)', '[CVE-2020-12352](https://nvd.nist.gov/vuln/detail/CVE-2020-12352)', '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)', '[CVE-2020-27675](https://nvd.nist.gov/vuln/detail/CVE-2020-27675)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', '[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-28941](https://nvd.nist.gov/vuln/detail/CVE-2020-28941)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
   
-linux-rt - ['[CVE-2021-37159](https://nvd.nist.gov/vuln/detail/CVE-2021-37159)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)', '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)']
+linux-secure - ['[CVE-2021-37159](https://nvd.nist.gov/vuln/detail/CVE-2021-37159)', '[CVE-2020-27673](https://nvd.nist.gov/vuln/detail/CVE-2020-27673)', '[CVE-2020-12352](https://nvd.nist.gov/vuln/detail/CVE-2020-12352)', '[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)', '[CVE-2020-27675](https://nvd.nist.gov/vuln/detail/CVE-2020-27675)', '[CVE-2020-8694](https://nvd.nist.gov/vuln/detail/CVE-2020-8694)', '[CVE-2021-38204](https://nvd.nist.gov/vuln/detail/CVE-2021-38204)', '[CVE-2021-3679](https://nvd.nist.gov/vuln/detail/CVE-2021-3679)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2020-28974](https://nvd.nist.gov/vuln/detail/CVE-2020-28974)', '[CVE-2020-28941](https://nvd.nist.gov/vuln/detail/CVE-2020-28941)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['glibc', 'linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'glibc', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-5.10.61-1.ph4.x86_64.rpm | size : 28M , sha256 : 1ac2c494721fca37b39dd6c4a35532e12160d44203a758c1842d1203f62878df , build time : Fri, 03 Sep 2021 20:06:59 UTC
+  
+linux-rt-devel-5.10.61-1.ph4.x86_64.rpm | size : 12M , sha256 : 3b25944e9b9afb91ee01238339f1991392ed13a549fdd8b67f9fc8165bccbadb , build time : Fri, 03 Sep 2021 18:13:59 UTC
+  
+linux-rt-docs-5.10.61-1.ph4.x86_64.rpm | size : 7.8M , sha256 : fb95f059d72b15aeb32aa847a99e390d0be5ea3534d6fb1f1abc49a903656150 , build time : Fri, 03 Sep 2021 18:13:59 UTC
   
 glibc-2.32-9.ph4.x86_64.rpm | size : 2.7M , sha256 : 44afe3a1cac94f00995ab11644d224fea73262ab75e4645c6a2b61ffed340402 , build time : Fri, 03 Sep 2021 18:07:33 UTC
   
@@ -77,9 +83,3 @@ linux-secure-5.10.61-1.ph4.x86_64.rpm | size : 26M , sha256 : 1e7e1932f83c35426f
 linux-secure-devel-5.10.61-1.ph4.x86_64.rpm | size : 12M , sha256 : ac20a80784ba9fcae4fe3c3aaffa2532fefcbbbaeeaf63c36b9f34811d5a7edb , build time : Fri, 03 Sep 2021 18:13:03 UTC
   
 linux-secure-docs-5.10.61-1.ph4.x86_64.rpm | size : 7.8M , sha256 : a4493529c7d61f1b3d3e10bd2c97e2414d51e95904afa4d8c4ee4f1334856859 , build time : Fri, 03 Sep 2021 18:13:03 UTC
-  
-linux-rt-5.10.61-1.ph4.x86_64.rpm | size : 28M , sha256 : 1ac2c494721fca37b39dd6c4a35532e12160d44203a758c1842d1203f62878df , build time : Fri, 03 Sep 2021 20:06:59 UTC
-  
-linux-rt-devel-5.10.61-1.ph4.x86_64.rpm | size : 12M , sha256 : 3b25944e9b9afb91ee01238339f1991392ed13a549fdd8b67f9fc8165bccbadb , build time : Fri, 03 Sep 2021 18:13:59 UTC
-  
-linux-rt-docs-5.10.61-1.ph4.x86_64.rpm | size : 7.8M , sha256 : fb95f059d72b15aeb32aa847a99e390d0be5ea3534d6fb1f1abc49a903656150 , build time : Fri, 03 Sep 2021 18:13:59 UTC

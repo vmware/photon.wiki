@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-rt', 'strongswan', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'linux-secure', 'linux-aws', 'strongswan'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,48 +27,34 @@ strongswan - ['[CVE-2021-45079](https://nvd.nist.gov/vuln/detail/CVE-2021-45079)
 
 ### Important
   
-linux-aws - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
+linux-esx - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux-rt - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
-  
-linux-esx - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
   
 linux-secure - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
+  
+linux-aws - ['[CVE-2022-0435](https://nvd.nist.gov/vuln/detail/CVE-2022-0435)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-5.10.93-5.ph4.x86_64.rpm | size : 23M , sha256 : f477d1d641183c07c80ea9bbe00ac133f3c78605ae0070b8d74feaf6a42855d7 , build time : Fri, 11 Feb 2022 02:55:52 UTC
-  
-linux-aws-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 6deca940cc39524cf8351ba1c86272b08e3402622812e20eff934a408fd5e0b0 , build time : Fri, 11 Feb 2022 02:55:52 UTC
-  
-linux-aws-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : c07eb2e7c8acaa9b7121886fe9b894e78baa711d4e3d8449dd530ccaa365f2c7 , build time : Fri, 11 Feb 2022 02:55:52 UTC
-  
-linux-aws-drivers-gpu-5.10.93-5.ph4.x86_64.rpm | size : 2.2M , sha256 : b5c95b64526fd69b012ee0d14f9204ff198d8939c5d9ad744dcf771275cb6703 , build time : Fri, 11 Feb 2022 02:55:52 UTC
-  
-linux-aws-oprofile-5.10.93-5.ph4.x86_64.rpm | size : 40K , sha256 : 428a8e913613f77905def8f7d20326855b399b636f1e581a4f8c334c7b449e4e , build time : Fri, 11 Feb 2022 02:55:52 UTC
-  
-linux-aws-sound-5.10.93-5.ph4.x86_64.rpm | size : 256K , sha256 : 2b38cc27e4f4a05a038a0a9f5fc7acb2666d83205bccd087e7818e912c6748d3 , build time : Fri, 11 Feb 2022 02:55:52 UTC
-  
-linux-rt-5.10.93-5.ph4.x86_64.rpm | size : 28M , sha256 : a33a6a6d29c42c1008cd7bcab52946cc72706668ac8c5bf05fa97ab8424705bf , build time : Fri, 11 Feb 2022 04:42:53 UTC
-  
-linux-rt-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 09d83bce2830a3dfe1c23b0ea2dbc2a1bf852edef65b7a2b640f743b3d6155bd , build time : Fri, 11 Feb 2022 02:56:23 UTC
-  
-linux-rt-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 05eb8a65ecad0d9552526a1fc8b1616b519f145eb27065ef32a63f0ced25b23b , build time : Fri, 11 Feb 2022 02:56:23 UTC
-  
-strongswan-5.9.0-4.ph4.x86_64.rpm | size : 1012K , sha256 : 2e6fb4f0981edf8e9c3d70c3334094c56d08d0575b307c0855b8ca306ac236b1 , build time : Fri, 11 Feb 2022 02:53:52 UTC
   
 linux-esx-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 35af3c5d429156021e7ff4be5a46def497b000f0c2c2e53f7212fe062bd9955d , build time : Fri, 11 Feb 2022 04:42:03 UTC
   
 linux-esx-devel-5.10.93-5.ph4.x86_64.rpm | size : 11M , sha256 : 2fa43ecc216ec713a114b5417de430c7bb44dcd2fdd9116281aec455f23f585a , build time : Fri, 11 Feb 2022 02:54:00 UTC
   
 linux-esx-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : f2c11b2d3a78273cf84f0f986db3ac160b9441ac0d74ba05d6b5d490a506c593 , build time : Fri, 11 Feb 2022 02:54:00 UTC
+  
+linux-rt-5.10.93-5.ph4.x86_64.rpm | size : 28M , sha256 : a33a6a6d29c42c1008cd7bcab52946cc72706668ac8c5bf05fa97ab8424705bf , build time : Fri, 11 Feb 2022 04:42:53 UTC
+  
+linux-rt-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 09d83bce2830a3dfe1c23b0ea2dbc2a1bf852edef65b7a2b640f743b3d6155bd , build time : Fri, 11 Feb 2022 02:56:23 UTC
+  
+linux-rt-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 05eb8a65ecad0d9552526a1fc8b1616b519f145eb27065ef32a63f0ced25b23b , build time : Fri, 11 Feb 2022 02:56:23 UTC
   
 linux-5.10.93-5.ph4.x86_64.rpm | size : 29M , sha256 : 1a5f140bd3f7fdae249897165a90658a17f45b36246f74d4cb1ba2cb52b8b53f , build time : Fri, 11 Feb 2022 04:41:37 UTC
   
@@ -123,3 +109,17 @@ linux-secure-5.10.93-5.ph4.x86_64.rpm | size : 26M , sha256 : e42d2c885f5c055e25
 linux-secure-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 754e94c1e00370ab49b8a938487181de60a0bd123109ddb62eabfceb16377065 , build time : Fri, 11 Feb 2022 02:53:59 UTC
   
 linux-secure-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : ac0da4f8ce14518f87bf4eacc7fbdc8c46f1f1b8a9c887bf502f48ce000d0b65 , build time : Fri, 11 Feb 2022 02:53:59 UTC
+  
+linux-aws-5.10.93-5.ph4.x86_64.rpm | size : 23M , sha256 : f477d1d641183c07c80ea9bbe00ac133f3c78605ae0070b8d74feaf6a42855d7 , build time : Fri, 11 Feb 2022 02:55:52 UTC
+  
+linux-aws-devel-5.10.93-5.ph4.x86_64.rpm | size : 12M , sha256 : 6deca940cc39524cf8351ba1c86272b08e3402622812e20eff934a408fd5e0b0 , build time : Fri, 11 Feb 2022 02:55:52 UTC
+  
+linux-aws-docs-5.10.93-5.ph4.x86_64.rpm | size : 7.8M , sha256 : c07eb2e7c8acaa9b7121886fe9b894e78baa711d4e3d8449dd530ccaa365f2c7 , build time : Fri, 11 Feb 2022 02:55:52 UTC
+  
+linux-aws-drivers-gpu-5.10.93-5.ph4.x86_64.rpm | size : 2.2M , sha256 : b5c95b64526fd69b012ee0d14f9204ff198d8939c5d9ad744dcf771275cb6703 , build time : Fri, 11 Feb 2022 02:55:52 UTC
+  
+linux-aws-oprofile-5.10.93-5.ph4.x86_64.rpm | size : 40K , sha256 : 428a8e913613f77905def8f7d20326855b399b636f1e581a4f8c334c7b449e4e , build time : Fri, 11 Feb 2022 02:55:52 UTC
+  
+linux-aws-sound-5.10.93-5.ph4.x86_64.rpm | size : 256K , sha256 : 2b38cc27e4f4a05a038a0a9f5fc7acb2666d83205bccd087e7818e912c6748d3 , build time : Fri, 11 Feb 2022 02:55:52 UTC
+  
+strongswan-5.9.0-4.ph4.x86_64.rpm | size : 1012K , sha256 : 2e6fb4f0981edf8e9c3d70c3334094c56d08d0575b307c0855b8ca306ac236b1 , build time : Fri, 11 Feb 2022 02:53:52 UTC
