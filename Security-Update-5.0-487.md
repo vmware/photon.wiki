@@ -27,7 +27,7 @@ kubernetes - ['[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)
 
 ### Moderate
   
-libarchive - ['[CVE-2025-1632](https://nvd.nist.gov/vuln/detail/CVE-2025-1632)', '[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)']
+libarchive - ['[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)', '[CVE-2025-1632](https://nvd.nist.gov/vuln/detail/CVE-2025-1632)']
 
 ## Solution
   

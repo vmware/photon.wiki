@@ -18,29 +18,35 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'wireshark', 'linux-secure', 'vim', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'linux', 'vim', 'wireshark', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
-  
-wireshark - ['[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)', '[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)', '[CVE-2023-4512](https://nvd.nist.gov/vuln/detail/CVE-2023-4512)']
-  
 linux-secure - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
   
-vim - ['[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)']
-  
-linux-rt - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
+linux-aws - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
   
 linux - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
+  
+vim - ['[CVE-2023-4734](https://nvd.nist.gov/vuln/detail/CVE-2023-4734)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4738](https://nvd.nist.gov/vuln/detail/CVE-2023-4738)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4736](https://nvd.nist.gov/vuln/detail/CVE-2023-4736)', '[CVE-2023-4735](https://nvd.nist.gov/vuln/detail/CVE-2023-4735)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)']
+  
+wireshark - ['[CVE-2023-4512](https://nvd.nist.gov/vuln/detail/CVE-2023-4512)', '[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)', '[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)']
+  
+linux-rt - ['[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-5.10.190-3.ph4.x86_64.rpm | size : 26M , sha256 : 69a6d159164fe846d8f2793c10187dd74ffe7da72a80fb1622eeea70217f14bd , build time : Thu, 07 Sep 2023 17:04:19 UTC
+  
+linux-secure-devel-5.10.190-3.ph4.x86_64.rpm | size : 12M , sha256 : acedd958ee1e29af868f3b8463365a9120c0ef674fc45add8fd07a9df527aeb3 , build time : Thu, 07 Sep 2023 15:21:57 UTC
+  
+linux-secure-docs-5.10.190-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 8f4f6460a11ef2cd6472d8aa9ff12260d1c110d41c019287903541e706326fb9 , build time : Thu, 07 Sep 2023 15:21:57 UTC
   
 linux-aws-5.10.190-2.ph4.x86_64.rpm | size : 25M , sha256 : a4fead81e1afc5f3f7c700e2e64181e04d7ebee4910e75a570bae7ea1a3d9f33 , build time : Thu, 07 Sep 2023 15:22:15 UTC
   
@@ -53,26 +59,6 @@ linux-aws-drivers-gpu-5.10.190-2.ph4.x86_64.rpm | size : 2.3M , sha256 : 1689518
 linux-aws-oprofile-5.10.190-2.ph4.x86_64.rpm | size : 48K , sha256 : 29ffd529807979ae151c34823a57e06fa710e414caf2d195b798eca131cb8ca3 , build time : Thu, 07 Sep 2023 15:22:15 UTC
   
 linux-aws-sound-5.10.190-2.ph4.x86_64.rpm | size : 272K , sha256 : 5fbfa7cc82235690c77274169239868ffa917a149f282141d2c9f5f9fc0b589a , build time : Thu, 07 Sep 2023 15:22:15 UTC
-  
-wireshark-4.0.8-1.ph4.x86_64.rpm | size : 26M , sha256 : 117cc49b96d03edcec56ea16aeca141522f737d753679f49ad3d567476dda363 , build time : Thu, 07 Sep 2023 15:22:13 UTC
-  
-wireshark-devel-4.0.8-1.ph4.x86_64.rpm | size : 928K , sha256 : 1e8474ec1fd6a37f7bf7b697d48bf3d958a5331caec6d680b62d55975d888227 , build time : Thu, 07 Sep 2023 15:22:13 UTC
-  
-linux-secure-5.10.190-3.ph4.x86_64.rpm | size : 26M , sha256 : 69a6d159164fe846d8f2793c10187dd74ffe7da72a80fb1622eeea70217f14bd , build time : Thu, 07 Sep 2023 17:04:19 UTC
-  
-linux-secure-devel-5.10.190-3.ph4.x86_64.rpm | size : 12M , sha256 : acedd958ee1e29af868f3b8463365a9120c0ef674fc45add8fd07a9df527aeb3 , build time : Thu, 07 Sep 2023 15:21:57 UTC
-  
-linux-secure-docs-5.10.190-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 8f4f6460a11ef2cd6472d8aa9ff12260d1c110d41c019287903541e706326fb9 , build time : Thu, 07 Sep 2023 15:21:57 UTC
-  
-vim-9.0.1876-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 9697a668c1e4b1a9f62ce3aabaa09573d9ee7ba8474b8333bc6edbc5e7824847 , build time : Thu, 07 Sep 2023 15:21:44 UTC
-  
-vim-extra-9.0.1876-1.ph4.x86_64.rpm | size : 7.5M , sha256 : 3f4b5f87deba8291433e484a3aa7e813cabb0c7ab8201beaac4a604e4c86434b , build time : Thu, 07 Sep 2023 15:21:44 UTC
-  
-linux-rt-5.10.190-3.ph4.x86_64.rpm | size : 31M , sha256 : 61f713bfd37a4c5940a38ad4503a1ae131b36231aa0e759ed4ace38e7e22fd7b , build time : Thu, 07 Sep 2023 17:04:48 UTC
-  
-linux-rt-devel-5.10.190-3.ph4.x86_64.rpm | size : 12M , sha256 : 8825940ec64419ff8915a9e2c1ec945c80df5847f35fce28e5eba4a0deaa663e , build time : Thu, 07 Sep 2023 15:22:27 UTC
-  
-linux-rt-docs-5.10.190-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 1679d200187be86ea1fcaf5bfcd5b38ce47fd0348d33205e400ead9f84fb7c5a , build time : Thu, 07 Sep 2023 15:22:27 UTC
   
 linux-5.10.190-3.ph4.x86_64.rpm | size : 32M , sha256 : 6f99871693a3d08bd6ab059551e5654edf9eda106ec5890e218917a7e4fff41e , build time : Thu, 07 Sep 2023 17:03:16 UTC
   
@@ -121,3 +107,17 @@ linux-secure-devel-5.10.190-3.ph4.x86_64.rpm | size : 12M , sha256 : acedd958ee1
 linux-secure-docs-5.10.190-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 8f4f6460a11ef2cd6472d8aa9ff12260d1c110d41c019287903541e706326fb9 , build time : Thu, 07 Sep 2023 15:21:57 UTC
   
 linux-tools-5.10.190-3.ph4.x86_64.rpm | size : 1.7M , sha256 : cf490db768feacfd0ddd1e1da8b7be8daa7adc49b5ac6f1a686f6f16862b64ea , build time : Thu, 07 Sep 2023 15:22:20 UTC
+  
+vim-9.0.1876-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 9697a668c1e4b1a9f62ce3aabaa09573d9ee7ba8474b8333bc6edbc5e7824847 , build time : Thu, 07 Sep 2023 15:21:44 UTC
+  
+vim-extra-9.0.1876-1.ph4.x86_64.rpm | size : 7.5M , sha256 : 3f4b5f87deba8291433e484a3aa7e813cabb0c7ab8201beaac4a604e4c86434b , build time : Thu, 07 Sep 2023 15:21:44 UTC
+  
+wireshark-4.0.8-1.ph4.x86_64.rpm | size : 26M , sha256 : 117cc49b96d03edcec56ea16aeca141522f737d753679f49ad3d567476dda363 , build time : Thu, 07 Sep 2023 15:22:13 UTC
+  
+wireshark-devel-4.0.8-1.ph4.x86_64.rpm | size : 928K , sha256 : 1e8474ec1fd6a37f7bf7b697d48bf3d958a5331caec6d680b62d55975d888227 , build time : Thu, 07 Sep 2023 15:22:13 UTC
+  
+linux-rt-5.10.190-3.ph4.x86_64.rpm | size : 31M , sha256 : 61f713bfd37a4c5940a38ad4503a1ae131b36231aa0e759ed4ace38e7e22fd7b , build time : Thu, 07 Sep 2023 17:04:48 UTC
+  
+linux-rt-devel-5.10.190-3.ph4.x86_64.rpm | size : 12M , sha256 : 8825940ec64419ff8915a9e2c1ec945c80df5847f35fce28e5eba4a0deaa663e , build time : Thu, 07 Sep 2023 15:22:27 UTC
+  
+linux-rt-docs-5.10.190-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 1679d200187be86ea1fcaf5bfcd5b38ce47fd0348d33205e400ead9f84fb7c5a , build time : Thu, 07 Sep 2023 15:22:27 UTC
