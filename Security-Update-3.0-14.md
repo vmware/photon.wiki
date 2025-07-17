@@ -18,30 +18,30 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['sqlite', 'kibana', 'libpng', 'openjdk8', 'elasticsearch', 'mercurial', 'openssh'] packages of Photon OS have been released.
+Updates of ['libpng', 'openjdk8', 'mercurial', 'sqlite', 'elasticsearch', 'kibana', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-kibana - ['[CVE-2019-7610](https://nvd.nist.gov/vuln/detail/CVE-2019-7610)']
-  
 mercurial - ['[CVE-2018-17983](https://nvd.nist.gov/vuln/detail/CVE-2018-17983)']
+  
+kibana - ['[CVE-2019-7610](https://nvd.nist.gov/vuln/detail/CVE-2019-7610)']
 
 ### Important
   
-sqlite - ['[CVE-2019-9937](https://nvd.nist.gov/vuln/detail/CVE-2019-9937)']
+openjdk8 - ['[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)', '[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)', '[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)']
   
-openjdk8 - ['[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)', '[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)', '[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)']
+sqlite - ['[CVE-2019-9937](https://nvd.nist.gov/vuln/detail/CVE-2019-9937)']
   
 elasticsearch - ['[CVE-2019-7611](https://nvd.nist.gov/vuln/detail/CVE-2019-7611)']
 
 ### Moderate
   
-kibana - ['[CVE-2019-7608](https://nvd.nist.gov/vuln/detail/CVE-2019-7608)']
-  
 libpng - ['[CVE-2019-7317](https://nvd.nist.gov/vuln/detail/CVE-2019-7317)']
   
 openjdk8 - ['[CVE-2019-2684](https://nvd.nist.gov/vuln/detail/CVE-2019-2684)']
+  
+kibana - ['[CVE-2019-7608](https://nvd.nist.gov/vuln/detail/CVE-2019-7608)']
   
 openssh - ['[CVE-2019-6109](https://nvd.nist.gov/vuln/detail/CVE-2019-6109)', '[CVE-2019-6111](https://nvd.nist.gov/vuln/detail/CVE-2019-6111)']
 
@@ -50,16 +50,6 @@ openssh - ['[CVE-2019-6109](https://nvd.nist.gov/vuln/detail/CVE-2019-6109)', '[
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-sqlite-3.27.2-2.ph3.x86_64.rpm | size : 708K , sha256 : 9d17a0b3f002b530dd0ecde764c60bce688c4836f5b27c8a2f538118f2d781fd , build time : Fri, 10 May 2019 23:16:43 UTC
-  
-sqlite-debuginfo-3.27.2-2.ph3.x86_64.rpm | size : 5.1M , sha256 : 2c98f8f28dc711721e634d407c09baae7354f8ee72000125c10cee565999e955 , build time : Fri, 10 May 2019 23:16:43 UTC
-  
-sqlite-devel-3.27.2-2.ph3.x86_64.rpm | size : 156K , sha256 : 6d471d6d77a5c66e654fdb059d1be32d8c40e5520b97773a279dd4c040b53e70 , build time : Fri, 10 May 2019 23:16:43 UTC
-  
-sqlite-libs-3.27.2-2.ph3.x86_64.rpm | size : 604K , sha256 : d2e6fab6b314e0a78187cc37b98aadb7b993f8581585918c3f0930c1fabbdc43 , build time : Fri, 10 May 2019 23:16:43 UTC
-  
-kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f , build time : Sat, 11 May 2019 00:34:24 UTC
   
 libpng-1.6.35-2.ph3.x86_64.rpm | size : 140K , sha256 : 6cf614d75bf680937557c7979b65ee437b7a859a43dfe16abe2b822344ea9dcf , build time : Fri, 10 May 2019 23:18:16 UTC
   
@@ -77,11 +67,21 @@ openjdk8-sample-1.8.0.212-1.ph3.x86_64.rpm | size : 464K , sha256 : cf17efde6e14
   
 openjdk8-src-1.8.0.212-1.ph3.x86_64.rpm | size : 47M , sha256 : 1cdc6e65b22edf0dbaa49acfb84557d32ea841b431828de9f913b5cff0ba0dd3 , build time : Fri, 10 May 2019 23:31:59 UTC
   
-elasticsearch-6.7.0-1.ph3.x86_64.rpm | size : 65M , sha256 : 5f3d17d0a70906eebce526ee65235db533b5ecab1dfa9fa2e91a78a25b8eccad , build time : Fri, 10 May 2019 23:50:25 UTC
-  
 mercurial-4.7.1-3.ph3.x86_64.rpm | size : 5.2M , sha256 : fdbdecd21051e05256469cc6d700663d53cb8c0e52c3b4801b1d241040a3533e , build time : Fri, 10 May 2019 23:17:42 UTC
   
 mercurial-debuginfo-4.7.1-3.ph3.x86_64.rpm | size : 320K , sha256 : 6d16ff0bc39f8ba983e1233c2d455218b6d06185f2147c98b66688975795f6b1 , build time : Fri, 10 May 2019 23:17:42 UTC
+  
+sqlite-3.27.2-2.ph3.x86_64.rpm | size : 708K , sha256 : 9d17a0b3f002b530dd0ecde764c60bce688c4836f5b27c8a2f538118f2d781fd , build time : Fri, 10 May 2019 23:16:43 UTC
+  
+sqlite-debuginfo-3.27.2-2.ph3.x86_64.rpm | size : 5.1M , sha256 : 2c98f8f28dc711721e634d407c09baae7354f8ee72000125c10cee565999e955 , build time : Fri, 10 May 2019 23:16:43 UTC
+  
+sqlite-devel-3.27.2-2.ph3.x86_64.rpm | size : 156K , sha256 : 6d471d6d77a5c66e654fdb059d1be32d8c40e5520b97773a279dd4c040b53e70 , build time : Fri, 10 May 2019 23:16:43 UTC
+  
+sqlite-libs-3.27.2-2.ph3.x86_64.rpm | size : 604K , sha256 : d2e6fab6b314e0a78187cc37b98aadb7b993f8581585918c3f0930c1fabbdc43 , build time : Fri, 10 May 2019 23:16:43 UTC
+  
+elasticsearch-6.7.0-1.ph3.x86_64.rpm | size : 65M , sha256 : 5f3d17d0a70906eebce526ee65235db533b5ecab1dfa9fa2e91a78a25b8eccad , build time : Fri, 10 May 2019 23:50:25 UTC
+  
+kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f , build time : Sat, 11 May 2019 00:34:24 UTC
   
 openssh-7.8p1-3.ph3.x86_64.rpm | size : 12K , sha256 : aa2a1e8e44c997bc1c47b8175438d1948841c8aafd909452fb83d4c8081fae93 , build time : Fri, 10 May 2019 23:22:59 UTC
   
