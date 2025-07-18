@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'libjpeg-turbo', 'linux-esx', 'linux-rt', 'linux', 'zookeeper', 'nss', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'libjpeg-turbo', 'zookeeper', 'linux-esx', 'linux-secure', 'nss', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,11 +33,11 @@ libjpeg-turbo - ['[CVE-2020-17541](https://nvd.nist.gov/vuln/detail/CVE-2020-175
   
 linux-esx - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
   
-linux-rt - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
-  
-linux - ['[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)', '[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)']
-  
 linux-secure - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
+  
+linux - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-4157](https://nvd.nist.gov/vuln/detail/CVE-2021-4157)', '[CVE-2020-25671](https://nvd.nist.gov/vuln/detail/CVE-2020-25671)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2020-25670](https://nvd.nist.gov/vuln/detail/CVE-2020-25670)']
+  
+linux-rt - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
 
 ### Moderate
   
@@ -47,7 +47,7 @@ zookeeper - ['[CVE-2021-21409](https://nvd.nist.gov/vuln/detail/CVE-2021-21409)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-esx', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 libjpeg-turbo-2.1.0-1.ph3.x86_64.rpm | size : 656K , sha256 : d25df1cfc99656fe845c64913cc6860a443fa3142893e13464ef7e536012fbce , build time : Wed, 16 Jun 2021 22:03:00 UTC

@@ -27,9 +27,9 @@ linux - ['[CVE-2024-36889](https://nvd.nist.gov/vuln/detail/CVE-2024-36889)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)']
+linux-aws - ['[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)']
   
-linux - ['[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)', '[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2023-52489](https://nvd.nist.gov/vuln/detail/CVE-2023-52489)']
+linux - ['[CVE-2023-52489](https://nvd.nist.gov/vuln/detail/CVE-2023-52489)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)', '[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)']
 
 ### Low
   
