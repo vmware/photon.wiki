@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0544
   
 Type            : Security
   
-Severity        : ['Critical', 'Low']
+Severity        : ['Important']
   
 Issue date      : 2025-06-30
   
@@ -21,13 +21,9 @@ Affected Release: 5.0
 Updates of ['sudo'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
-sudo - ['[CVE-2025-32463](https://nvd.nist.gov/vuln/detail/CVE-2025-32463)']
-
-### Low
-  
-sudo - ['[CVE-2025-32462](https://nvd.nist.gov/vuln/detail/CVE-2025-32462)']
+sudo - ['[CVE-2025-32462](https://nvd.nist.gov/vuln/detail/CVE-2025-32462)', '[CVE-2025-32463](https://nvd.nist.gov/vuln/detail/CVE-2025-32463)']
 
 ## Solution
   

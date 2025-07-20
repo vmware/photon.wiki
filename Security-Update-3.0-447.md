@@ -25,7 +25,7 @@ Updates of ['ruby', 'libarchive'] packages of Photon OS have been released.
   
 ruby - ['[CVE-2022-28739](https://nvd.nist.gov/vuln/detail/CVE-2022-28739)']
   
-libarchive - ['[CVE-2021-31566](https://nvd.nist.gov/vuln/detail/CVE-2021-31566)', '[CVE-2021-23177](https://nvd.nist.gov/vuln/detail/CVE-2021-23177)']
+libarchive - ['[CVE-2021-23177](https://nvd.nist.gov/vuln/detail/CVE-2021-23177)', '[CVE-2021-31566](https://nvd.nist.gov/vuln/detail/CVE-2021-31566)']
 
 ## Solution
   

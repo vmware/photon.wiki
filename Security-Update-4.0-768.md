@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0768
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-03-14
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 libarchive - ['[CVE-2025-25724](https://nvd.nist.gov/vuln/detail/CVE-2025-25724)']
 
