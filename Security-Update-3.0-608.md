@@ -18,28 +18,28 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'nerdctl', 'linux-rt', 'linux-esx', 'coredns', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'nerdctl', 'linux-esx', 'coredns', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)']
-  
-nerdctl - ['[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
+linux-aws - ['[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)']
   
 linux-rt - ['[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)']
+  
+nerdctl - ['[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
 linux-esx - ['[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)']
   
 coredns - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)']
   
-linux - ['[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)']
+linux - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)', '[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)', '[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)']
 
 ### Moderate
   
-nerdctl - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+nerdctl - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
   
-coredns - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)']
+coredns - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)']
   
 linux - ['[CVE-2022-45887](https://nvd.nist.gov/vuln/detail/CVE-2022-45887)']
 
@@ -63,8 +63,6 @@ linux-aws-hmacgen-4.19.285-1.ph3.x86_64.rpm | size : 32K , sha256 : 685774d30e10
 linux-aws-oprofile-4.19.285-1.ph3.x86_64.rpm | size : 44K , sha256 : 546564f6ff129234cd732e0ae51193818fb1b581b7cb56bf08b442d08fbed04f , build time : Wed, 05 Jul 2023 02:58:38 UTC
   
 linux-aws-sound-4.19.285-1.ph3.x86_64.rpm | size : 260K , sha256 : bba722c2be7f6e01af93b4454c2efc2816ff1d5b429b2ff9127d3e74a18fed95 , build time : Wed, 05 Jul 2023 02:58:38 UTC
-  
-nerdctl-1.4.0-1.ph3.x86_64.rpm | size : 8.7M , sha256 : 1d8edc09dd9df4190ff00ac6cf8263d77eed22fbc8b7b23d70e4f3d0c5e75987 , build time : Wed, 05 Jul 2023 02:25:41 UTC
   
 linux-rt-4.19.285-1.ph3.x86_64.rpm | size : 21M , sha256 : 56d18ca42ff392abde6a5b5fe839c96dc8f876a73307e7b004ffcd12d20323d4 , build time : Wed, 05 Jul 2023 03:45:16 UTC
   
@@ -93,6 +91,8 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.285-1.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.285-1.ph3.x86_64.rpm | size : 372K , sha256 : 8359ddd29fd647fd2c9091728a8bae2eaefd347fdd1fe8bd26dbc6144f3ff163 , build time : Wed, 05 Jul 2023 03:01:24 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.285-1.ph3.x86_64.rpm | size : 376K , sha256 : edc7d9314cdab0fc8ccf25bcc40e0d2736f00096ef280f5f80d39cf5676c5a70 , build time : Wed, 05 Jul 2023 03:01:24 UTC
+  
+nerdctl-1.4.0-1.ph3.x86_64.rpm | size : 8.7M , sha256 : 1d8edc09dd9df4190ff00ac6cf8263d77eed22fbc8b7b23d70e4f3d0c5e75987 , build time : Wed, 05 Jul 2023 02:25:41 UTC
   
 linux-esx-4.19.285-1.ph3.x86_64.rpm | size : 11M , sha256 : afdd2e960483ababf530b7580a2c6e3dd9c05724d4d6fd8664b4f3ad29fd7bcd , build time : Wed, 05 Jul 2023 03:46:02 UTC
   

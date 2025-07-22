@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3-idna', 'git-lfs', 'python-idna'] packages of Photon OS have been released.
+Updates of ['python-idna', 'python3-idna', 'git-lfs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+python-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
+  
 python3-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
   
 git-lfs - ['[CVE-2024-53263](https://nvd.nist.gov/vuln/detail/CVE-2024-53263)']
-  
-python-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
 
 ## Solution
   

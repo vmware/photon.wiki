@@ -18,26 +18,28 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['rubygem-yajl-ruby', 'linux-aws', 'mariadb', 'libxml2', 'linux-rt', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'mariadb', 'libxml2', 'linux-rt', 'linux-esx', 'rubygem-yajl-ruby', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-rubygem-yajl-ruby - ['[CVE-2022-24795](https://nvd.nist.gov/vuln/detail/CVE-2022-24795)']
+linux-secure - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
   
-linux-aws - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)', '[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)']
+linux-aws - ['[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)', '[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
   
-mariadb - ['[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)', '[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)', '[CVE-2022-27378](https://nvd.nist.gov/vuln/detail/CVE-2022-27378)', '[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)', '[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)', '[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)', '[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)', '[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)', '[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)', '[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)', '[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)', '[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)', '[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)', '[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)', '[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)', '[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)', '[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)']
+mariadb - ['[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)', '[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)', '[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)', '[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)', '[CVE-2022-27378](https://nvd.nist.gov/vuln/detail/CVE-2022-27378)', '[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)', '[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)', '[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)', '[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)', '[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)', '[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)', '[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)', '[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)', '[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)', '[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)', '[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)', '[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)']
   
 linux-rt - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
   
 linux-esx - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
   
-linux - ['[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)', '[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
+rubygem-yajl-ruby - ['[CVE-2022-24795](https://nvd.nist.gov/vuln/detail/CVE-2022-24795)']
   
-linux-secure - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)']
+linux - ['[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)', '[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)']
 
 ### Moderate
+  
+linux-secure - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
   
 linux-aws - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
   
@@ -47,18 +49,24 @@ linux-rt - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
   
 linux-esx - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
   
-linux - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)', '[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)', '[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)']
-  
-linux-secure - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)']
+linux - ['[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)', '[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)', '[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-rubygem-yajl-ruby-1.4.1-2.ph3.x86_64.rpm | size : 1.2M , sha256 : 858a833181635e5bd38e0c41f9dd673c1a2455ef5508caf6fdfdb3186a1ac447 , build time : Thu, 02 Jun 2022 02:27:07 UTC
+linux-secure-4.19.245-1.ph3.x86_64.rpm | size : 24M , sha256 : 9ab6767656d5f50a86f13cb42c881d55e269ed01fbf3d0ae58d531df674cf83a , build time : Thu, 02 Jun 2022 03:53:35 UTC
+  
+linux-secure-devel-4.19.245-1.ph3.x86_64.rpm | size : 13M , sha256 : ebe46d620595443945eef6b7525fff57f0af2385888a2e98ddd535a8d0b3921e , build time : Thu, 02 Jun 2022 03:11:01 UTC
+  
+linux-secure-docs-4.19.245-1.ph3.x86_64.rpm | size : 8.2M , sha256 : a36ad9ca88a045fa9a3db5f182cc99da9abf37df4a665ee71607f90884f17a3c , build time : Thu, 02 Jun 2022 03:11:01 UTC
+  
+linux-secure-hmacgen-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : d4fd2f78eb70627af601be22188eeae03a03c96992a04d998ca42ef303cbc455 , build time : Thu, 02 Jun 2022 03:11:01 UTC
+  
+linux-secure-lkcm-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : bb5884bd06f974dbf327e0a8221852dfc2fdfd1008bbebb05072dc213b31ca1f , build time : Thu, 02 Jun 2022 03:11:01 UTC
   
 linux-aws-4.19.245-1.ph3.x86_64.rpm | size : 17M , sha256 : 0d79347baf0f10022e7f63fec6764df530011abb776fd6a1590df1b3e29100db , build time : Thu, 02 Jun 2022 03:13:20 UTC
   
@@ -103,6 +111,8 @@ linux-esx-devel-4.19.245-1.ph3.x86_64.rpm | size : 13M , sha256 : f1a19a609e56ab
 linux-esx-docs-4.19.245-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 4b82ec7c58b56ed07a397740f4bec23392f5188016ee78b9165fbe7c614cf48f , build time : Thu, 02 Jun 2022 03:10:29 UTC
   
 linux-esx-hmacgen-4.19.245-1.ph3.x86_64.rpm | size : 44K , sha256 : 0481a13fc8b4ff9194d653fb3daf74ff277808969a622aafdea550753582cb02 , build time : Thu, 02 Jun 2022 03:10:29 UTC
+  
+rubygem-yajl-ruby-1.4.1-2.ph3.x86_64.rpm | size : 1.2M , sha256 : 858a833181635e5bd38e0c41f9dd673c1a2455ef5508caf6fdfdb3186a1ac447 , build time : Thu, 02 Jun 2022 02:27:07 UTC
   
 linux-4.19.245-1.ph3.x86_64.rpm | size : 23M , sha256 : 4eb2579169c0e3e36cd2942b94fac1ab8831bc8782395a8e9e6db1ee4c2ef6bf , build time : Thu, 02 Jun 2022 03:54:39 UTC
   
@@ -163,13 +173,3 @@ linux-secure-hmacgen-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : d4fd2f78e
 linux-secure-lkcm-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : bb5884bd06f974dbf327e0a8221852dfc2fdfd1008bbebb05072dc213b31ca1f , build time : Thu, 02 Jun 2022 03:11:01 UTC
   
 linux-tools-4.19.245-1.ph3.x86_64.rpm | size : 9.8M , sha256 : cdd99e71ebbc944ac8584468815f5e23d1f9e36842af0ef19c81199c380cc67f , build time : Thu, 02 Jun 2022 03:16:08 UTC
-  
-linux-secure-4.19.245-1.ph3.x86_64.rpm | size : 24M , sha256 : 9ab6767656d5f50a86f13cb42c881d55e269ed01fbf3d0ae58d531df674cf83a , build time : Thu, 02 Jun 2022 03:53:35 UTC
-  
-linux-secure-devel-4.19.245-1.ph3.x86_64.rpm | size : 13M , sha256 : ebe46d620595443945eef6b7525fff57f0af2385888a2e98ddd535a8d0b3921e , build time : Thu, 02 Jun 2022 03:11:01 UTC
-  
-linux-secure-docs-4.19.245-1.ph3.x86_64.rpm | size : 8.2M , sha256 : a36ad9ca88a045fa9a3db5f182cc99da9abf37df4a665ee71607f90884f17a3c , build time : Thu, 02 Jun 2022 03:11:01 UTC
-  
-linux-secure-hmacgen-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : d4fd2f78eb70627af601be22188eeae03a03c96992a04d998ca42ef303cbc455 , build time : Thu, 02 Jun 2022 03:11:01 UTC
-  
-linux-secure-lkcm-4.19.245-1.ph3.x86_64.rpm | size : 36K , sha256 : bb5884bd06f974dbf327e0a8221852dfc2fdfd1008bbebb05072dc213b31ca1f , build time : Thu, 02 Jun 2022 03:11:01 UTC
