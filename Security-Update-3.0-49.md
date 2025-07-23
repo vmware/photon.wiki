@@ -27,9 +27,9 @@ sqlite - ['[CVE-2019-19317](https://nvd.nist.gov/vuln/detail/CVE-2019-19317)', '
 
 ### Important
   
-bindutils - ['[CVE-2019-6467](https://nvd.nist.gov/vuln/detail/CVE-2019-6467)', '[CVE-2018-5743](https://nvd.nist.gov/vuln/detail/CVE-2018-5743)', '[CVE-2018-5744](https://nvd.nist.gov/vuln/detail/CVE-2018-5744)']
+bindutils - ['[CVE-2018-5743](https://nvd.nist.gov/vuln/detail/CVE-2018-5743)', '[CVE-2019-6467](https://nvd.nist.gov/vuln/detail/CVE-2019-6467)', '[CVE-2018-5744](https://nvd.nist.gov/vuln/detail/CVE-2018-5744)']
   
-sqlite - ['[CVE-2019-19603](https://nvd.nist.gov/vuln/detail/CVE-2019-19603)', '[CVE-2019-19925](https://nvd.nist.gov/vuln/detail/CVE-2019-19925)', '[CVE-2019-20218](https://nvd.nist.gov/vuln/detail/CVE-2019-20218)', '[CVE-2019-19880](https://nvd.nist.gov/vuln/detail/CVE-2019-19880)']
+sqlite - ['[CVE-2019-19880](https://nvd.nist.gov/vuln/detail/CVE-2019-19880)', '[CVE-2019-20218](https://nvd.nist.gov/vuln/detail/CVE-2019-20218)', '[CVE-2019-19925](https://nvd.nist.gov/vuln/detail/CVE-2019-19925)', '[CVE-2019-19603](https://nvd.nist.gov/vuln/detail/CVE-2019-19603)']
 
 ### Moderate
   
