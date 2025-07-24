@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['containerd', 'oniguruma', 'python3', 'apache-ant'] packages of Photon OS have been released.
+Updates of ['containerd', 'oniguruma', 'apache-ant', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 oniguruma - ['[CVE-2020-26159](https://nvd.nist.gov/vuln/detail/CVE-2020-26159)']
   
-python3 - ['[CVE-2020-26116](https://nvd.nist.gov/vuln/detail/CVE-2020-26116)']
-  
 apache-ant - ['[CVE-2020-11979](https://nvd.nist.gov/vuln/detail/CVE-2020-11979)']
+  
+python3 - ['[CVE-2020-26116](https://nvd.nist.gov/vuln/detail/CVE-2020-26116)']
 
 ### Moderate
   
@@ -49,6 +49,8 @@ oniguruma-6.9.3-3.ph3.x86_64.rpm | size : 204K , sha256 : 9aa1f5809afaab66762b6f
   
 oniguruma-devel-6.9.3-3.ph3.x86_64.rpm | size : 32K , sha256 : 5fbeba0e8435add4c1445ed733186cec6ee5c3d21e740542201d046e427bcd36 , build time : Fri, 23 Oct 2020 02:20:22 UTC
   
+apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC
+  
 python3-3.7.5-7.ph3.x86_64.rpm | size : 1.2M , sha256 : e3c07ad4bba320ac021c94513953226ed4bf49b9b7e2f9431827bcf459d6f581 , build time : Fri, 23 Oct 2020 02:23:35 UTC
   
 python3-curses-3.7.5-7.ph3.x86_64.rpm | size : 56K , sha256 : d368230bc6644fe33ae99dd898dbbb87378ff299cc9e7c518b14444360b70319 , build time : Fri, 23 Oct 2020 02:23:35 UTC
@@ -66,5 +68,3 @@ python3-test-3.7.5-7.ph3.x86_64.rpm | size : 3.7M , sha256 : 17facc883300a6b4f41
 python3-tools-3.7.5-7.ph3.x86_64.rpm | size : 12K , sha256 : 77b94ef439a93f8303d6371667d5e7613d8d3e238aec74c3e3cc86b47aacb8e5 , build time : Fri, 23 Oct 2020 02:23:35 UTC
   
 python3-xml-3.7.5-7.ph3.x86_64.rpm | size : 96K , sha256 : 868462e81babf0e46c67374a0fcf7e7f1ec9da0384601ae6feff73298fac2105 , build time : Fri, 23 Oct 2020 02:23:35 UTC
-  
-apache-ant-1.10.8-2.ph3.noarch.rpm | size : 3.4M , sha256 : cc799983d7780e5427f452b46aa006f019a361fd5acf6f06386cc96b945d0a0a , build time : Fri, 23 Oct 2020 02:24:57 UTC

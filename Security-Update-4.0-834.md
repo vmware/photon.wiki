@@ -27,9 +27,9 @@ libxml2 - ['[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)', 
 
 ### Important
   
-libxml2 - ['[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)']
+libxml2 - ['[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)']
   
-kafka - ['[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)', '[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)']
+kafka - ['[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)', '[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)']
 
 ## Solution
   

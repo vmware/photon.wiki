@@ -25,7 +25,7 @@ Updates of ['libssh2', 'nginx'] packages of Photon OS have been released.
   
 libssh2 - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
   
-nginx - ['[CVE-2024-34161](https://nvd.nist.gov/vuln/detail/CVE-2024-34161)', '[CVE-2024-31079](https://nvd.nist.gov/vuln/detail/CVE-2024-31079)', '[CVE-2024-35200](https://nvd.nist.gov/vuln/detail/CVE-2024-35200)', '[CVE-2024-32760](https://nvd.nist.gov/vuln/detail/CVE-2024-32760)']
+nginx - ['[CVE-2024-34161](https://nvd.nist.gov/vuln/detail/CVE-2024-34161)', '[CVE-2024-35200](https://nvd.nist.gov/vuln/detail/CVE-2024-35200)', '[CVE-2024-31079](https://nvd.nist.gov/vuln/detail/CVE-2024-31079)', '[CVE-2024-32760](https://nvd.nist.gov/vuln/detail/CVE-2024-32760)']
 
 ## Solution
   
