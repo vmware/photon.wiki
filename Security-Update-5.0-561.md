@@ -23,7 +23,7 @@ Updates of ['gnutls'] packages of Photon OS have been released.
 
 ### Moderate
   
-gnutls - ['[CVE-2025-6395](https://nvd.nist.gov/vuln/detail/CVE-2025-6395)', '[CVE-2025-32988](https://nvd.nist.gov/vuln/detail/CVE-2025-32988)', '[CVE-2025-32989](https://nvd.nist.gov/vuln/detail/CVE-2025-32989)', '[CVE-2025-32990](https://nvd.nist.gov/vuln/detail/CVE-2025-32990)']
+gnutls - ['[CVE-2025-32989](https://nvd.nist.gov/vuln/detail/CVE-2025-32989)', '[CVE-2025-32990](https://nvd.nist.gov/vuln/detail/CVE-2025-32990)', '[CVE-2025-32988](https://nvd.nist.gov/vuln/detail/CVE-2025-32988)', '[CVE-2025-6395](https://nvd.nist.gov/vuln/detail/CVE-2025-6395)']
 
 ## Solution
   
