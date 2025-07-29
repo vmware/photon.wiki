@@ -18,12 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'libtiff'] packages of Photon OS have been released.
+Updates of ['linux', 'libtiff', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux - ['[CVE-2024-56729](https://nvd.nist.gov/vuln/detail/CVE-2024-56729)', '[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)', '[CVE-2024-56703](https://nvd.nist.gov/vuln/detail/CVE-2024-56703)', '[CVE-2024-56647](https://nvd.nist.gov/vuln/detail/CVE-2024-56647)']
+linux - ['[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)', '[CVE-2024-56729](https://nvd.nist.gov/vuln/detail/CVE-2024-56729)', '[CVE-2024-56703](https://nvd.nist.gov/vuln/detail/CVE-2024-56703)', '[CVE-2024-56647](https://nvd.nist.gov/vuln/detail/CVE-2024-56647)']
   
 linux-rt - ['[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)']
 
@@ -138,6 +138,10 @@ linux-rt-stalld-ebpf-plugin-6.1.126-5.ph5.x86_64.rpm | size : 104K , sha256 : 14
   
 linux-tools-6.1.126-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 419e39c6ecacd7b318ce00f503c2485b1d19cb6cc7fe5de5b0aa2efd64ebde01 , build time : Wed, 29 Jan 2025 12:39:00 UTC
   
+libtiff-4.5.1-7.ph5.x86_64.rpm | size : 380K , sha256 : de6c0e30f6301ab31edefeb44754bccf29c86f2330d5dcc194a48fc35731abea , build time : Wed, 29 Jan 2025 12:38:44 UTC
+  
+libtiff-devel-4.5.1-7.ph5.x86_64.rpm | size : 856K , sha256 : b3ae55dd0c40dcef52b751daeb2271b296b9cbbdd390a7e6525e239bb19ff9c2 , build time : Wed, 29 Jan 2025 12:38:44 UTC
+  
 linux-rt-6.1.126-5.ph5.x86_64.rpm | size : 33M , sha256 : 125dec8d9fff37bd684211bea24cd3e385e82d805b2eee38a436d1d6dcb24fc2 , build time : Wed, 29 Jan 2025 12:39:29 UTC
   
 linux-rt-devel-6.1.126-5.ph5.x86_64.rpm | size : 12M , sha256 : 80535fa9c35fc3377816521d57f8020625dbc6b73eb22da9c893b875a5e0a3b1 , build time : Wed, 29 Jan 2025 12:39:29 UTC
@@ -193,7 +197,3 @@ linux-rt-drivers-intel-ice-docs-1.14.9-3.0601126005.ph5.x86_64.rpm | size : 48K 
 linux-rt-drivers-intel-ice-docs-1.9.11-5.0601126005.ph5.x86_64.rpm | size : 12K , sha256 : 3025638d8ae7c4affa9ea28745d03a6e3968ec436c4a28c15681e3e027b7d209 , build time : Wed, 29 Jan 2025 13:34:10 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.126-5.ph5.x86_64.rpm | size : 104K , sha256 : 14a413a28808cc68553b48ad7e7828e2e370acfcb79a6fab05fe955183b2f576 , build time : Wed, 29 Jan 2025 12:39:29 UTC
-  
-libtiff-4.5.1-7.ph5.x86_64.rpm | size : 380K , sha256 : de6c0e30f6301ab31edefeb44754bccf29c86f2330d5dcc194a48fc35731abea , build time : Wed, 29 Jan 2025 12:38:44 UTC
-  
-libtiff-devel-4.5.1-7.ph5.x86_64.rpm | size : 856K , sha256 : b3ae55dd0c40dcef52b751daeb2271b296b9cbbdd390a7e6525e239bb19ff9c2 , build time : Wed, 29 Jan 2025 12:38:44 UTC
