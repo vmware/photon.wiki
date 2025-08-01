@@ -27,7 +27,7 @@ linux - ['[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[
 
 ### Moderate
   
-linux - ['[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)']
+linux - ['[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)']
 
 ## Solution
   

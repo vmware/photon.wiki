@@ -23,7 +23,7 @@ Updates of ['shim-signed', 'python3-setuptools'] packages of Photon OS have been
 
 ### Important
   
-shim-signed - ['[CVE-2022-28737](https://nvd.nist.gov/vuln/detail/CVE-2022-28737)', '[CVE-2023-40547](https://nvd.nist.gov/vuln/detail/CVE-2023-40547)', '[CVE-2023-40548](https://nvd.nist.gov/vuln/detail/CVE-2023-40548)']
+shim-signed - ['[CVE-2023-40547](https://nvd.nist.gov/vuln/detail/CVE-2023-40547)', '[CVE-2022-28737](https://nvd.nist.gov/vuln/detail/CVE-2022-28737)', '[CVE-2023-40548](https://nvd.nist.gov/vuln/detail/CVE-2023-40548)']
   
 python3-setuptools - ['[CVE-2024-6345](https://nvd.nist.gov/vuln/detail/CVE-2024-6345)']
 
