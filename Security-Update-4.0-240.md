@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['curl', 'python3', 'gnutls'] packages of Photon OS have been released.
+Updates of ['gnutls', 'python3', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -39,11 +39,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-curl-7.83.1-3.ph4.x86_64.rpm | size : 148K , sha256 : 3e4b6350e6e4ed910588c3135157a6ff366951793b467c1dfeed087ede7f56d6 , build time : Sun, 04 Sep 2022 18:51:03 UTC
+gnutls-3.7.1-4.ph4.x86_64.rpm | size : 1.4M , sha256 : d4f8b8aa37144a5d48c90222536a2263e0b64d3bf641f5ee4c397cf4c24b4831 , build time : Sun, 04 Sep 2022 18:51:03 UTC
   
-curl-devel-7.83.1-3.ph4.x86_64.rpm | size : 784K , sha256 : afcef1b2e6f461acd8a1d649744104f8b02dca830290982b772c46e7f1fefa6f , build time : Sun, 04 Sep 2022 18:51:03 UTC
-  
-curl-libs-7.83.1-3.ph4.x86_64.rpm | size : 284K , sha256 : 0da67b2a549e1d096ce39cc528ac599dff7fbf927464b458a29062c469694c54 , build time : Sun, 04 Sep 2022 18:51:03 UTC
+gnutls-devel-3.7.1-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 0bef579d392f9d3dead80151915fe8ec4d7223e4cabde6538c5636172c456fba , build time : Sun, 04 Sep 2022 18:51:03 UTC
   
 python3-3.10.0-7.ph4.x86_64.rpm | size : 1.4M , sha256 : 27375790ee76c29be6a914be1f18dad24e1f2f5c584f8e31b07f04f932ae6de0 , build time : Sun, 04 Sep 2022 18:51:01 UTC
   
@@ -67,6 +65,8 @@ python3-tools-3.10.0-7.ph4.x86_64.rpm | size : 148K , sha256 : 0f776202a71575da8
   
 python3-xml-3.10.0-7.ph4.x86_64.rpm | size : 96K , sha256 : 29427008a50334b3532704197dd2c3ced2f39a08655f9acc5c9d0a40ddd4e79d , build time : Sun, 04 Sep 2022 18:51:01 UTC
   
-gnutls-3.7.1-4.ph4.x86_64.rpm | size : 1.4M , sha256 : d4f8b8aa37144a5d48c90222536a2263e0b64d3bf641f5ee4c397cf4c24b4831 , build time : Sun, 04 Sep 2022 18:51:03 UTC
+curl-7.83.1-3.ph4.x86_64.rpm | size : 148K , sha256 : 3e4b6350e6e4ed910588c3135157a6ff366951793b467c1dfeed087ede7f56d6 , build time : Sun, 04 Sep 2022 18:51:03 UTC
   
-gnutls-devel-3.7.1-4.ph4.x86_64.rpm | size : 1.2M , sha256 : 0bef579d392f9d3dead80151915fe8ec4d7223e4cabde6538c5636172c456fba , build time : Sun, 04 Sep 2022 18:51:03 UTC
+curl-devel-7.83.1-3.ph4.x86_64.rpm | size : 784K , sha256 : afcef1b2e6f461acd8a1d649744104f8b02dca830290982b772c46e7f1fefa6f , build time : Sun, 04 Sep 2022 18:51:03 UTC
+  
+curl-libs-7.83.1-3.ph4.x86_64.rpm | size : 284K , sha256 : 0da67b2a549e1d096ce39cc528ac599dff7fbf927464b458a29062c469694c54 , build time : Sun, 04 Sep 2022 18:51:03 UTC
