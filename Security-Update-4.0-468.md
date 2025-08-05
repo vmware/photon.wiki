@@ -27,7 +27,7 @@ suricata - ['[CVE-2023-35853](https://nvd.nist.gov/vuln/detail/CVE-2023-35853)']
 
 ### Important
   
-binutils - ['[CVE-2021-46174](https://nvd.nist.gov/vuln/detail/CVE-2021-46174)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
+binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2021-46174](https://nvd.nist.gov/vuln/detail/CVE-2021-46174)']
   
 suricata - ['[CVE-2023-35852](https://nvd.nist.gov/vuln/detail/CVE-2023-35852)']
 
