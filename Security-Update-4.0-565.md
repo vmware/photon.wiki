@@ -27,7 +27,7 @@ linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)
   
 linux-aws - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
-unbound - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
+unbound - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)']
   
 linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
