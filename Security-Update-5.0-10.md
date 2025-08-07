@@ -37,9 +37,9 @@ emacs - ['[CVE-2022-48337](https://nvd.nist.gov/vuln/detail/CVE-2022-48337)']
   
 containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
-libtar - ['[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']
+libtar - ['[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)']
   
-emacs - ['[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', '[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)']
+emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)', '[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)']
 
 ### Moderate
   

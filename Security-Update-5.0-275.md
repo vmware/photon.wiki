@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0275
   
 Type            : Security
   
-Severity        : ['Important', 'Low']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2024-05-22
   
@@ -25,9 +25,13 @@ Updates of ['wireshark'] packages of Photon OS have been released.
   
 wireshark - ['[CVE-2024-4854](https://nvd.nist.gov/vuln/detail/CVE-2024-4854)']
 
+### Moderate
+  
+wireshark - ['[CVE-2024-4853](https://nvd.nist.gov/vuln/detail/CVE-2024-4853)']
+
 ### Low
   
-wireshark - ['[CVE-2024-4855](https://nvd.nist.gov/vuln/detail/CVE-2024-4855)', '[CVE-2024-4853](https://nvd.nist.gov/vuln/detail/CVE-2024-4853)']
+wireshark - ['[CVE-2024-4855](https://nvd.nist.gov/vuln/detail/CVE-2024-4855)']
 
 ## Solution
   
