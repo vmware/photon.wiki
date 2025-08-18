@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0561
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-07-18
   
@@ -21,9 +21,13 @@ Affected Release: 5.0
 Updates of ['gnutls'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+gnutls - ['[CVE-2025-32990](https://nvd.nist.gov/vuln/detail/CVE-2025-32990)']
+
 ### Moderate
   
-gnutls - ['[CVE-2025-6395](https://nvd.nist.gov/vuln/detail/CVE-2025-6395)', '[CVE-2025-32990](https://nvd.nist.gov/vuln/detail/CVE-2025-32990)', '[CVE-2025-32988](https://nvd.nist.gov/vuln/detail/CVE-2025-32988)', '[CVE-2025-32989](https://nvd.nist.gov/vuln/detail/CVE-2025-32989)']
+gnutls - ['[CVE-2025-32988](https://nvd.nist.gov/vuln/detail/CVE-2025-32988)', '[CVE-2025-6395](https://nvd.nist.gov/vuln/detail/CVE-2025-6395)', '[CVE-2025-32989](https://nvd.nist.gov/vuln/detail/CVE-2025-32989)']
 
 ## Solution
   

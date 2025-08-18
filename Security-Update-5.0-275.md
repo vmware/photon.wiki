@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0275
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-05-22
   
@@ -27,11 +27,7 @@ wireshark - ['[CVE-2024-4854](https://nvd.nist.gov/vuln/detail/CVE-2024-4854)']
 
 ### Moderate
   
-wireshark - ['[CVE-2024-4853](https://nvd.nist.gov/vuln/detail/CVE-2024-4853)']
-
-### Low
-  
-wireshark - ['[CVE-2024-4855](https://nvd.nist.gov/vuln/detail/CVE-2024-4855)']
+wireshark - ['[CVE-2024-4853](https://nvd.nist.gov/vuln/detail/CVE-2024-4853)', '[CVE-2024-4855](https://nvd.nist.gov/vuln/detail/CVE-2024-4855)']
 
 ## Solution
   
