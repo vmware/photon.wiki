@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'redis', 'linux', 'nginx'] packages of Photon OS have been released.
+Updates of ['redis', 'linux-rt', 'linux', 'nginx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -40,13 +40,13 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+redis-6.0.13-1.ph4.x86_64.rpm | size : 1.2M , sha256 : 0a7bc63595b4d252f72d1bf759b96c0ff6f220a007ec2a71d28040a610feabb7 , build time : Wed, 26 May 2021 12:00:02 UTC
+  
 linux-rt-5.10.35-2.ph4.x86_64.rpm | size : 28M , sha256 : 101182d735664e3f9cf1457d8a0177619c3ec195cc7a1bc44df5cc88d66a67d5 , build time : Wed, 26 May 2021 13:25:22 UTC
   
 linux-rt-devel-5.10.35-2.ph4.x86_64.rpm | size : 12M , sha256 : ff218e8f20bbb44def0c4b4fe14fee0c50c38e3f81f1782adf269bc81299b505 , build time : Wed, 26 May 2021 12:00:23 UTC
   
 linux-rt-docs-5.10.35-2.ph4.x86_64.rpm | size : 7.8M , sha256 : eb8c30c1c6afaf8962774bdd7a58e097d5697831b0a31d1763301717f89f1d9a , build time : Wed, 26 May 2021 12:00:23 UTC
-  
-redis-6.0.13-1.ph4.x86_64.rpm | size : 1.2M , sha256 : 0a7bc63595b4d252f72d1bf759b96c0ff6f220a007ec2a71d28040a610feabb7 , build time : Wed, 26 May 2021 12:00:02 UTC
   
 linux-5.10.35-2.ph4.x86_64.rpm | size : 29M , sha256 : 24179b17a243fd24eb06921774065711b85c495aa4cd4154dc5caee622d2be87 , build time : Wed, 26 May 2021 13:25:36 UTC
   
