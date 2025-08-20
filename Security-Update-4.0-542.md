@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3-paramiko', 'libssh', 'net-snmp', 'bluez'] packages of Photon OS have been released.
+Updates of ['python3-paramiko', 'libssh', 'bluez', 'net-snmp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -47,12 +47,12 @@ libssh-config-0.10.6-1.ph4.noarch.rpm | size : 8.0K , sha256 : e47934f1f54c5390f
   
 libssh-devel-0.10.6-1.ph4.x86_64.rpm | size : 40K , sha256 : 528841b68561353bc1653c3a25931561043d71ed3ebe8ea99d9a36ab9d84aad4 , build time : Mon, 08 Jan 2024 16:33:31 UTC
   
+bluez-5.65-5.ph4.x86_64.rpm | size : 1.5M , sha256 : cba38ec9956a286c631909eda4e28877aa71315c12ed92676371af6c11df3655 , build time : Mon, 08 Jan 2024 16:33:30 UTC
+  
+bluez-devel-5.65-5.ph4.x86_64.rpm | size : 36K , sha256 : 0fa86024105e50074b8f545c2e6161b5205c7e703ada1d83cb94dea4fb68ffb6 , build time : Mon, 08 Jan 2024 16:33:30 UTC
+  
 net-snmp-5.8-12.ph4.x86_64.rpm | size : 2.1M , sha256 : 5efd2bf0797d42e119dbb234a6b214162a4e358432ce41e64c064788493e1ac7 , build time : Mon, 08 Jan 2024 16:33:29 UTC
   
 net-snmp-devel-5.8-12.ph4.x86_64.rpm | size : 660K , sha256 : d6c80f4ff20fd685688b6fdb8cb973985a5611b77e508ffdfecf36c7c06213d9 , build time : Mon, 08 Jan 2024 16:33:29 UTC
   
 net-snmp-perl-5.8-12.ph4.x86_64.rpm | size : 132K , sha256 : 8b4c9ba530f0ca73ef2545540230d989b59d5acc61ffca83177cd1b42a7367b7 , build time : Mon, 08 Jan 2024 16:33:29 UTC
-  
-bluez-5.65-5.ph4.x86_64.rpm | size : 1.5M , sha256 : cba38ec9956a286c631909eda4e28877aa71315c12ed92676371af6c11df3655 , build time : Mon, 08 Jan 2024 16:33:30 UTC
-  
-bluez-devel-5.65-5.ph4.x86_64.rpm | size : 36K , sha256 : 0fa86024105e50074b8f545c2e6161b5205c7e703ada1d83cb94dea4fb68ffb6 , build time : Mon, 08 Jan 2024 16:33:30 UTC
