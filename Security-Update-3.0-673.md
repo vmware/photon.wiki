@@ -23,11 +23,11 @@ Updates of ['nghttp2', 'redis', 'libtiff'] packages of Photon OS have been relea
 
 ### Important
   
-nghttp2 - ['[CVE-2023-35945](https://nvd.nist.gov/vuln/detail/CVE-2023-35945)', '[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
+nghttp2 - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)', '[CVE-2023-35945](https://nvd.nist.gov/vuln/detail/CVE-2023-35945)']
 
 ### Moderate
   
-libtiff - ['[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)', '[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)']
+libtiff - ['[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)', '[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)']
 
 ### Low
   

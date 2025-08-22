@@ -31,11 +31,11 @@ postgresql15 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-1097
 
 ### Important
   
-postgresql13 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+postgresql13 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)', '[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
   
-postgresql14 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+postgresql14 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)', '[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
   
-postgresql15 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+postgresql15 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)', '[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
 
 ### Moderate
   
