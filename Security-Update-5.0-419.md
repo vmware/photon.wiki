@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0419
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate', 'Low']
   
 Issue date      : 2024-12-06
   
@@ -31,11 +31,11 @@ postgresql14 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-1097
 
 ### Important
   
-postgresql13 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+postgresql13 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
   
-postgresql15 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+postgresql15 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
   
-postgresql14 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+postgresql14 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
 
 ### Moderate
   
@@ -44,6 +44,14 @@ postgresql13 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-1097
 postgresql15 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
   
 postgresql14 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+
+### Low
+  
+postgresql13 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
+  
+postgresql15 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
+  
+postgresql14 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
 
 ## Solution
   
