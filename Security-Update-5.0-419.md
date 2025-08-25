@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0419
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2024-12-06
   
@@ -20,14 +20,6 @@ Affected Release: 5.0
   
 Updates of ['postgresql13', 'postgresql15', 'postgresql14'] packages of Photon OS have been released.
 ## Affected Packages
-
-### Critical
-  
-postgresql13 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
-  
-postgresql15 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
-  
-postgresql14 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
 
 ### Important
   
@@ -39,11 +31,11 @@ postgresql14 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-1097
 
 ### Moderate
   
-postgresql13 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+postgresql13 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
   
-postgresql15 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+postgresql15 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
   
-postgresql14 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+postgresql14 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
 
 ### Low
   
