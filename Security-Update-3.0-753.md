@@ -18,28 +18,28 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'sssd', 'linux-esx', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'sssd', 'linux-aws', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2023-52469](https://nvd.nist.gov/vuln/detail/CVE-2023-52469)']
+linux - ['[CVE-2024-26898](https://nvd.nist.gov/vuln/detail/CVE-2024-26898)', '[CVE-2024-26884](https://nvd.nist.gov/vuln/detail/CVE-2024-26884)', '[CVE-2024-26883](https://nvd.nist.gov/vuln/detail/CVE-2024-26883)', '[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)', '[CVE-2023-52469](https://nvd.nist.gov/vuln/detail/CVE-2023-52469)']
   
 linux-secure - ['[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)']
   
 sssd - ['[CVE-2023-3758](https://nvd.nist.gov/vuln/detail/CVE-2023-3758)']
   
-linux-esx - ['[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)']
-  
 linux-aws - ['[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)']
   
 linux-rt - ['[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)']
+  
+linux-esx - ['[CVE-2021-46952](https://nvd.nist.gov/vuln/detail/CVE-2021-46952)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-esx', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.311-3.ph3.x86_64.rpm | size : 23M , sha256 : 25cc774b8dc65616c65a3681b19055fe531089f716e07caa7b833515a20fb3be , build time : Mon, 29 Apr 2024 13:15:06 UTC
@@ -176,14 +176,6 @@ sssd-tools-2.8.1-13.ph3.x86_64.rpm | size : 180K , sha256 : 9429b17ec009b8b5cbd1
   
 sssd-winbind_idmap-2.8.1-13.ph3.x86_64.rpm | size : 24K , sha256 : 306c34703d7837a1927d61d5059514ec144178a6b430f53b92d0c243a270c859 , build time : Mon, 29 Apr 2024 13:06:11 UTC
   
-linux-esx-4.19.311-3.ph3.x86_64.rpm | size : 12M , sha256 : 1e0b8c5ba1ca74c80f0dcc16e99b43b70dd8eb197d4a53b66b1caeb76541733c , build time : Mon, 29 Apr 2024 13:15:40 UTC
-  
-linux-esx-devel-4.19.311-3.ph3.x86_64.rpm | size : 13M , sha256 : afbf71e3f2fc212e607b6fbca44e7aa9036c3ff0937ff7c8e3174d1c19be4104 , build time : Mon, 29 Apr 2024 12:43:46 UTC
-  
-linux-esx-docs-4.19.311-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 6ce8ab630f3d4c5f1d042d5479c4cac01760548a4136ff954c8713e1055d30a2 , build time : Mon, 29 Apr 2024 12:43:46 UTC
-  
-linux-esx-hmacgen-4.19.311-3.ph3.x86_64.rpm | size : 52K , sha256 : 9defacca4b4d71baef4d79875143d2dc50bafaf4ba8b99880dabdf7c96e0b1fa , build time : Mon, 29 Apr 2024 12:43:46 UTC
-  
 linux-aws-4.19.311-3.ph3.x86_64.rpm | size : 17M , sha256 : e5e3a4fa6152b210f3e6d3d164c906206668c742df91e3e3ddcfedc23aca9d6f , build time : Mon, 29 Apr 2024 12:44:41 UTC
   
 linux-aws-devel-4.19.311-3.ph3.x86_64.rpm | size : 13M , sha256 : d021d4ea4d83fed4d905e140aee62c6bedfe14417f02ccdc658be71b7395f401 , build time : Mon, 29 Apr 2024 12:44:41 UTC
@@ -235,3 +227,11 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.311-3.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.311-3.ph3.x86_64.rpm | size : 376K , sha256 : cffba1049513b07b8b63fe15058837071e0165edf10a4e6caf5120e113eeafff , build time : Mon, 29 Apr 2024 12:48:05 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.311-3.ph3.x86_64.rpm | size : 384K , sha256 : 144b9d34879b94d9a78b0374ee905e54dc9d02023f7b44e11c192b3d9deb6eb9 , build time : Mon, 29 Apr 2024 12:48:05 UTC
+  
+linux-esx-4.19.311-3.ph3.x86_64.rpm | size : 12M , sha256 : 1e0b8c5ba1ca74c80f0dcc16e99b43b70dd8eb197d4a53b66b1caeb76541733c , build time : Mon, 29 Apr 2024 13:15:40 UTC
+  
+linux-esx-devel-4.19.311-3.ph3.x86_64.rpm | size : 13M , sha256 : afbf71e3f2fc212e607b6fbca44e7aa9036c3ff0937ff7c8e3174d1c19be4104 , build time : Mon, 29 Apr 2024 12:43:46 UTC
+  
+linux-esx-docs-4.19.311-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 6ce8ab630f3d4c5f1d042d5479c4cac01760548a4136ff954c8713e1055d30a2 , build time : Mon, 29 Apr 2024 12:43:46 UTC
+  
+linux-esx-hmacgen-4.19.311-3.ph3.x86_64.rpm | size : 52K , sha256 : 9defacca4b4d71baef4d79875143d2dc50bafaf4ba8b99880dabdf7c96e0b1fa , build time : Mon, 29 Apr 2024 12:43:46 UTC

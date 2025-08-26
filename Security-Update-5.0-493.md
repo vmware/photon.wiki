@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['apache-tomcat10', 'linux', 'apache-tomcat9'] packages of Photon OS have been released.
+Updates of ['linux', 'apache-tomcat10', 'apache-tomcat9'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical

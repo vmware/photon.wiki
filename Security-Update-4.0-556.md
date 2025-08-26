@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['gnutls', 'linux', 'linux-secure', 'powershell', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'powershell', 'gnutls', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -45,10 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-gnutls-3.7.10-2.ph4.x86_64.rpm | size : 1.5M , sha256 : f414caba5d387a6227ff34ee08825218004d536a6eb6cc27bf3e40a03ef009be , build time : Thu, 25 Jan 2024 02:52:57 UTC
-  
-gnutls-devel-3.7.10-2.ph4.x86_64.rpm | size : 1.2M , sha256 : f01f112ba152c5f48e67a5ad93f075f488fdb0177fbf71d09e49b152e45c9a43 , build time : Thu, 25 Jan 2024 02:52:57 UTC
   
 linux-5.10.206-4.ph4.x86_64.rpm | size : 32M , sha256 : eda05e6059345389be4fe90b793b25103d3a0350030960fadf9620dd7261bdc4 , build time : Thu, 25 Jan 2024 06:37:14 UTC
   
@@ -105,6 +101,10 @@ linux-secure-devel-5.10.206-4.ph4.x86_64.rpm | size : 12M , sha256 : 3b696579972
 linux-secure-docs-5.10.206-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 1fe1488ab35c01a6db695f60406163421febed70050cbfd60296008aedee5250 , build time : Thu, 25 Jan 2024 02:53:07 UTC
   
 powershell-7.2.18-1.ph4.x86_64.rpm | size : 54M , sha256 : d1fc8635c517934b11cad1567371adc20e9d74d39e0ae7c644badec748c31ffb , build time : Thu, 25 Jan 2024 03:16:15 UTC
+  
+gnutls-3.7.10-2.ph4.x86_64.rpm | size : 1.5M , sha256 : f414caba5d387a6227ff34ee08825218004d536a6eb6cc27bf3e40a03ef009be , build time : Thu, 25 Jan 2024 02:52:57 UTC
+  
+gnutls-devel-3.7.10-2.ph4.x86_64.rpm | size : 1.2M , sha256 : f01f112ba152c5f48e67a5ad93f075f488fdb0177fbf71d09e49b152e45c9a43 , build time : Thu, 25 Jan 2024 02:52:57 UTC
   
 linux-aws-5.10.206-4.ph4.x86_64.rpm | size : 25M , sha256 : e31f419c516fdb0d8460284f4dd5eebbf2480756e3683c0a2edd5c1c868600e7 , build time : Thu, 25 Jan 2024 03:01:34 UTC
   
