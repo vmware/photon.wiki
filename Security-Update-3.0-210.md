@@ -18,12 +18,12 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'nxtgn-openssl', 'libtiff', 'linux-aws', 'linux-rt', 'containerd', 'linux-esx', 'wpa_supplicant'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'nxtgn-openssl', 'libtiff', 'linux-aws', 'linux-esx', 'wpa_supplicant', 'linux-rt', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-33033](https://nvd.nist.gov/vuln/detail/CVE-2021-33033)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-0512](https://nvd.nist.gov/vuln/detail/CVE-2021-0512)', '[CVE-2021-3612](https://nvd.nist.gov/vuln/detail/CVE-2021-3612)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']
+linux - ['[CVE-2021-33033](https://nvd.nist.gov/vuln/detail/CVE-2021-33033)', '[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-0512](https://nvd.nist.gov/vuln/detail/CVE-2021-0512)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)', '[CVE-2021-3612](https://nvd.nist.gov/vuln/detail/CVE-2021-3612)']
   
 linux-secure - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']
   
@@ -33,33 +33,33 @@ libtiff - ['[CVE-2020-35523](https://nvd.nist.gov/vuln/detail/CVE-2020-35523)', 
   
 linux-aws - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']
   
-linux-rt - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']
-  
 linux-esx - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']
   
 wpa_supplicant - ['[CVE-2021-27803](https://nvd.nist.gov/vuln/detail/CVE-2021-27803)']
+  
+linux-rt - ['[CVE-2021-27365](https://nvd.nist.gov/vuln/detail/CVE-2021-27365)', '[CVE-2021-27364](https://nvd.nist.gov/vuln/detail/CVE-2021-27364)']
 
 ### Moderate
   
-linux - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2021-29265](https://nvd.nist.gov/vuln/detail/CVE-2021-29265)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-39656](https://nvd.nist.gov/vuln/detail/CVE-2021-39656)', '[CVE-2021-30002](https://nvd.nist.gov/vuln/detail/CVE-2021-30002)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
+linux - ['[CVE-2021-39656](https://nvd.nist.gov/vuln/detail/CVE-2021-39656)', '[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2021-29265](https://nvd.nist.gov/vuln/detail/CVE-2021-29265)', '[CVE-2021-30002](https://nvd.nist.gov/vuln/detail/CVE-2021-30002)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
   
-linux-secure - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
+linux-secure - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
   
 nxtgn-openssl - ['[CVE-2021-3449](https://nvd.nist.gov/vuln/detail/CVE-2021-3449)']
   
-linux-aws - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
+linux-aws - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
   
-linux-rt - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
+linux-esx - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
+  
+linux-rt - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
   
 containerd - ['[CVE-2021-21334](https://nvd.nist.gov/vuln/detail/CVE-2021-21334)']
-  
-linux-esx - ['[CVE-2020-27170](https://nvd.nist.gov/vuln/detail/CVE-2020-27170)', '[CVE-2021-27363](https://nvd.nist.gov/vuln/detail/CVE-2021-27363)', '[CVE-2020-27171](https://nvd.nist.gov/vuln/detail/CVE-2020-27171)', '[CVE-2021-28038](https://nvd.nist.gov/vuln/detail/CVE-2021-28038)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.182-1.ph3.x86_64.rpm | size : 22M , sha256 : 630d3a63548da7737edd74982fbc07c0999efd75a2b75b81e4edf7013fa91788 , build time : Thu, 25 Mar 2021 22:31:47 UTC
@@ -158,6 +158,16 @@ linux-aws-oprofile-4.19.182-1.ph3.x86_64.rpm | size : 36K , sha256 : 0b44a08cad2
   
 linux-aws-sound-4.19.182-1.ph3.x86_64.rpm | size : 244K , sha256 : ef64fc29eaf959dec607391b701af12a3daee6434964dfb227e73409af7b4073 , build time : Thu, 25 Mar 2021 21:18:11 UTC
   
+linux-esx-4.19.182-1.ph3.x86_64.rpm | size : 11M , sha256 : 941d65fd0d2cf22cfbe9eee85f4f7f47fce36d2f17aba2a21039bd56d47d8022 , build time : Thu, 25 Mar 2021 22:34:30 UTC
+  
+linux-esx-devel-4.19.182-1.ph3.x86_64.rpm | size : 12M , sha256 : e573864638fd7ad63955ad3baeb68e53c320283a1067af426557997c3dbe2b22 , build time : Thu, 25 Mar 2021 21:14:20 UTC
+  
+linux-esx-docs-4.19.182-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 9e7206102931c64e3307051286d109e4abc41cb081ad2e4a8aaccc847e080955 , build time : Thu, 25 Mar 2021 21:14:20 UTC
+  
+linux-esx-hmacgen-4.19.182-1.ph3.x86_64.rpm | size : 40K , sha256 : 8296096f220343ff1762dac18750cf58026c51d98d73e54562f267134e14f3a3 , build time : Thu, 25 Mar 2021 21:14:20 UTC
+  
+wpa_supplicant-2.7-6.ph3.x86_64.rpm | size : 480K , sha256 : a37b6a8a002d84edbdb96bdbf84655c2a1302e5a1668e70877140e6f9481a3f9 , build time : Thu, 25 Mar 2021 20:43:42 UTC
+  
 linux-rt-4.19.182-1.ph3.x86_64.rpm | size : 21M , sha256 : 3610e2134d410c66b1a964407f3b565a2f3da77dc7fe60d75f6c6d279c0cf93d , build time : Thu, 25 Mar 2021 22:33:57 UTC
   
 linux-rt-devel-4.19.182-1.ph3.x86_64.rpm | size : 13M , sha256 : 047eb18f613208a63cead4fdf06d529ca30d0fe2bd9e45df025245ef2ea2c100 , build time : Thu, 25 Mar 2021 21:19:03 UTC
@@ -169,13 +179,3 @@ containerd-1.3.10-1.ph3.x86_64.rpm | size : 25M , sha256 : 704ac380e5860a1e7bb50
 containerd-doc-1.3.10-1.ph3.x86_64.rpm | size : 16K , sha256 : 6361fc2dd04b578d7ad9426962c13e4130b248da521310c46de772b08d654d43 , build time : Thu, 25 Mar 2021 20:41:12 UTC
   
 containerd-extras-1.3.10-1.ph3.x86_64.rpm | size : 14M , sha256 : 63d68924ced053998d51b547a3fda477550258a379876d488543163086360e11 , build time : Thu, 25 Mar 2021 20:41:12 UTC
-  
-linux-esx-4.19.182-1.ph3.x86_64.rpm | size : 11M , sha256 : 941d65fd0d2cf22cfbe9eee85f4f7f47fce36d2f17aba2a21039bd56d47d8022 , build time : Thu, 25 Mar 2021 22:34:30 UTC
-  
-linux-esx-devel-4.19.182-1.ph3.x86_64.rpm | size : 12M , sha256 : e573864638fd7ad63955ad3baeb68e53c320283a1067af426557997c3dbe2b22 , build time : Thu, 25 Mar 2021 21:14:20 UTC
-  
-linux-esx-docs-4.19.182-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 9e7206102931c64e3307051286d109e4abc41cb081ad2e4a8aaccc847e080955 , build time : Thu, 25 Mar 2021 21:14:20 UTC
-  
-linux-esx-hmacgen-4.19.182-1.ph3.x86_64.rpm | size : 40K , sha256 : 8296096f220343ff1762dac18750cf58026c51d98d73e54562f267134e14f3a3 , build time : Thu, 25 Mar 2021 21:14:20 UTC
-  
-wpa_supplicant-2.7-6.ph3.x86_64.rpm | size : 480K , sha256 : a37b6a8a002d84edbdb96bdbf84655c2a1302e5a1668e70877140e6f9481a3f9 , build time : Thu, 25 Mar 2021 20:43:42 UTC

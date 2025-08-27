@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-aws', 'linux-rt', 'expat'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-aws', 'expat', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,9 +29,9 @@ linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-2330
   
 linux-aws - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
-linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
-  
 expat - ['[CVE-2023-52425](https://nvd.nist.gov/vuln/detail/CVE-2023-52425)']
+  
+linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
 
 ### Moderate
   
@@ -41,9 +41,9 @@ linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-2209
   
 linux-aws - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
-linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
-  
 expat - ['[CVE-2023-52426](https://nvd.nist.gov/vuln/detail/CVE-2023-52426)']
+  
+linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
 
 ## Solution
   
@@ -118,12 +118,6 @@ linux-aws-oprofile-5.10.210-3.ph4.x86_64.rpm | size : 48K , sha256 : 73d1b73dd87
   
 linux-aws-sound-5.10.210-3.ph4.x86_64.rpm | size : 272K , sha256 : 596c68d1d58c1736d56317dde508e6e5352dfad919590f8c1224454f3690ca6d , build time : Wed, 20 Mar 2024 00:55:20 UTC
   
-linux-rt-5.10.210-3.ph4.x86_64.rpm | size : 31M , sha256 : 3ffe9af80054c3d5f3a99048b609a9cb8f84e16a6fce4284335e30cf0be42008 , build time : Wed, 20 Mar 2024 07:23:05 UTC
-  
-linux-rt-devel-5.10.210-3.ph4.x86_64.rpm | size : 12M , sha256 : 15cdd82a6026a76deb5b9234517477d654a69fba0e35eb4a4899032dd5e67fcd , build time : Wed, 20 Mar 2024 00:55:29 UTC
-  
-linux-rt-docs-5.10.210-3.ph4.x86_64.rpm | size : 7.8M , sha256 : f9ef74fb2f91a559b5f724dcf1afeeeae3cf85a131f27322daf1e4f41071ec3c , build time : Wed, 20 Mar 2024 00:55:29 UTC
-  
 expat-2.4.9-1.ph4.x86_64.rpm | size : 24K , sha256 : b50f11299d2ee74c8a66aaf4a44a7bce087d0765564503386e534ca7e9f593ee , build time : Wed, 20 Mar 2024 00:30:47 UTC
   
 expat-devel-2.4.9-1.ph4.x86_64.rpm | size : 28K , sha256 : b6e3851bbbdfef26f8c48bf95d0dacd689e99fb13aab162502514d57b89d51d5 , build time : Wed, 20 Mar 2024 00:30:47 UTC
@@ -131,3 +125,9 @@ expat-devel-2.4.9-1.ph4.x86_64.rpm | size : 28K , sha256 : b6e3851bbbdfef26f8c48
 expat-docs-2.4.9-1.ph4.x86_64.rpm | size : 28K , sha256 : de8cdf444683f1e16aa96707062a23cd358a566ee81ce976246799ad2c96cc4b , build time : Wed, 20 Mar 2024 00:30:47 UTC
   
 expat-libs-2.4.9-1.ph4.x86_64.rpm | size : 80K , sha256 : d3172d67e7557a0a8d22aa5a20448bf6992b6528e9557408d2d2bff82e82af80 , build time : Wed, 20 Mar 2024 00:30:47 UTC
+  
+linux-rt-5.10.210-3.ph4.x86_64.rpm | size : 31M , sha256 : 3ffe9af80054c3d5f3a99048b609a9cb8f84e16a6fce4284335e30cf0be42008 , build time : Wed, 20 Mar 2024 07:23:05 UTC
+  
+linux-rt-devel-5.10.210-3.ph4.x86_64.rpm | size : 12M , sha256 : 15cdd82a6026a76deb5b9234517477d654a69fba0e35eb4a4899032dd5e67fcd , build time : Wed, 20 Mar 2024 00:55:29 UTC
+  
+linux-rt-docs-5.10.210-3.ph4.x86_64.rpm | size : 7.8M , sha256 : f9ef74fb2f91a559b5f724dcf1afeeeae3cf85a131f27322daf1e4f41071ec3c , build time : Wed, 20 Mar 2024 00:55:29 UTC

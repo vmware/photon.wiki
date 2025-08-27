@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'httpd', 'nghttp2', 'linux-rt', 'util-linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'httpd', 'util-linux', 'nghttp2', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -33,9 +33,9 @@ linux-rt - ['[CVE-2023-52452](https://nvd.nist.gov/vuln/detail/CVE-2023-52452)']
 
 ### Moderate
   
-nghttp2 - ['[CVE-2024-28182](https://nvd.nist.gov/vuln/detail/CVE-2024-28182)']
-  
 util-linux - ['[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)', '[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)', '[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)']
+  
+nghttp2 - ['[CVE-2024-28182](https://nvd.nist.gov/vuln/detail/CVE-2024-28182)']
 
 ### Low
   
@@ -158,6 +158,14 @@ httpd-mod_jk-1.2.48-11.ph5.x86_64.rpm | size : 188K , sha256 : 0f448df547fbdd92b
   
 httpd-tools-2.4.59-1.ph5.x86_64.rpm | size : 24K , sha256 : 715be6d0186b2cd510eb13d47aaf0553676bda6967a6786e28b93982309e1f68 , build time : Tue, 09 Apr 2024 13:47:45 UTC
   
+util-linux-2.38-4.ph5.x86_64.rpm | size : 1.8M , sha256 : d321f6df87035917a8019c2253c13372ceebd303a9c1ab152e6831ad589a9d2c , build time : Tue, 09 Apr 2024 13:44:30 UTC
+  
+util-linux-devel-2.38-4.ph5.x86_64.rpm | size : 48K , sha256 : 3d1f1b9d658f86c039f060837cbbc4b3faab7e0b34c8c4c107feb46ea8029a92 , build time : Tue, 09 Apr 2024 13:44:30 UTC
+  
+util-linux-lang-2.38-4.ph5.x86_64.rpm | size : 1.3M , sha256 : adfd03e1c8b7567618bc24e4ea97b5fb795c2a6641c5c1aa94cc5fff6fb85b85 , build time : Tue, 09 Apr 2024 13:44:30 UTC
+  
+util-linux-libs-2.38-4.ph5.x86_64.rpm | size : 280K , sha256 : 35bbe90e156b226179d01414660b2d5adfff8087c1659c9c7bba250e17329037 , build time : Tue, 09 Apr 2024 13:44:30 UTC
+  
 nghttp2-1.57.0-2.ph5.x86_64.rpm | size : 136K , sha256 : ce32b8a60e512386c5887867b3a1b682ca72d0f8151506ad1c31d837cc072972 , build time : Tue, 09 Apr 2024 13:46:45 UTC
   
 nghttp2-devel-1.57.0-2.ph5.x86_64.rpm | size : 44K , sha256 : 0f468033f24b0e8f9fccdcefc43e85a86ed9d51de1877b84420a899d5d3b1ea7 , build time : Tue, 09 Apr 2024 13:46:45 UTC
@@ -205,11 +213,3 @@ linux-rt-drivers-intel-ice-docs-1.13.7-3.0601081005.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-3.0601081005.ph5.x86_64.rpm | size : 12K , sha256 : c0e787e795ffd4ef1645b89d78b5a89e60d435be9af029fbc2b1be3b363ed501 , build time : Tue, 09 Apr 2024 15:03:52 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.81-5.ph5.x86_64.rpm | size : 96K , sha256 : 18453c98024068d9308d341ea79c90a744f62d11d23272b63344775c0f365e8f , build time : Tue, 09 Apr 2024 13:48:21 UTC
-  
-util-linux-2.38-4.ph5.x86_64.rpm | size : 1.8M , sha256 : d321f6df87035917a8019c2253c13372ceebd303a9c1ab152e6831ad589a9d2c , build time : Tue, 09 Apr 2024 13:44:30 UTC
-  
-util-linux-devel-2.38-4.ph5.x86_64.rpm | size : 48K , sha256 : 3d1f1b9d658f86c039f060837cbbc4b3faab7e0b34c8c4c107feb46ea8029a92 , build time : Tue, 09 Apr 2024 13:44:30 UTC
-  
-util-linux-lang-2.38-4.ph5.x86_64.rpm | size : 1.3M , sha256 : adfd03e1c8b7567618bc24e4ea97b5fb795c2a6641c5c1aa94cc5fff6fb85b85 , build time : Tue, 09 Apr 2024 13:44:30 UTC
-  
-util-linux-libs-2.38-4.ph5.x86_64.rpm | size : 280K , sha256 : 35bbe90e156b226179d01414660b2d5adfff8087c1659c9c7bba250e17329037 , build time : Tue, 09 Apr 2024 13:44:30 UTC

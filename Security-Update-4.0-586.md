@@ -18,36 +18,36 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'python3-cryptography', 'nodejs', 'linux-aws', 'linux-rt', 'bluez'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'nodejs', 'python3-cryptography', 'linux-aws', 'linux-rt', 'bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+linux - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
   
-linux-secure - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+linux-secure - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+  
+nodejs - ['[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)']
   
 python3-cryptography - ['[CVE-2023-50782](https://nvd.nist.gov/vuln/detail/CVE-2023-50782)', '[CVE-2024-26130](https://nvd.nist.gov/vuln/detail/CVE-2024-26130)']
   
-nodejs - ['[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)']
+linux-aws - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
   
-linux-aws - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
-  
-linux-rt - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+linux-rt - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
   
 bluez - ['[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)', '[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)']
 
 ### Moderate
   
-linux - ['[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
+linux - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
-linux-secure - ['[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
+linux-secure - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
 nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)']
   
-linux-aws - ['[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
+linux-aws - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
-linux-rt - ['[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
+linux-rt - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
 
 ## Solution
   
@@ -110,11 +110,11 @@ linux-secure-devel-5.10.212-3.ph4.x86_64.rpm | size : 12M , sha256 : 160cec7bbe6
   
 linux-secure-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c2bab433a0b625f2192a630c4d14419e88154471a055b75142c2e303c7a5c012 , build time : Thu, 28 Mar 2024 10:11:14 UTC
   
-python3-cryptography-41.0.7-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 4942f5fb10b89442573cee695f3dd8885384e37b70d57b8bc8bc9306691fe55e , build time : Thu, 28 Mar 2024 10:30:30 UTC
-  
 nodejs-18.19.1-1.ph4.x86_64.rpm | size : 26M , sha256 : 1d52ed722b8cdc6d555ae5693b4c8c63b32fa0c6fb0ebdc65c968494fb07e110 , build time : Thu, 28 Mar 2024 10:11:12 UTC
   
 nodejs-devel-18.19.1-1.ph4.x86_64.rpm | size : 876K , sha256 : 1fbe5ee6110cacc7c1c05b1fc68ffb0e95ce91e1c09b41145063f27dc3872a17 , build time : Thu, 28 Mar 2024 10:11:12 UTC
+  
+python3-cryptography-41.0.7-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 4942f5fb10b89442573cee695f3dd8885384e37b70d57b8bc8bc9306691fe55e , build time : Thu, 28 Mar 2024 10:30:30 UTC
   
 linux-aws-5.10.212-3.ph4.x86_64.rpm | size : 25M , sha256 : 955bb332b9a2f06c9c9171f89a08f9ce1c7f39de9999044fcbd1ff6cf3f560e1 , build time : Thu, 28 Mar 2024 10:11:14 UTC
   
