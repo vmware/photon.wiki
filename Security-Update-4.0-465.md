@@ -23,13 +23,13 @@ Updates of ['linux-aws', 'libssh2', 'linux-rt', 'linux-secure'] packages of Phot
 
 ### Important
   
-linux-aws - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+linux-aws - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)']
   
 libssh2 - ['[CVE-2020-22218](https://nvd.nist.gov/vuln/detail/CVE-2020-22218)']
   
-linux-rt - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+linux-rt - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)']
   
-linux-secure - ['[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)']
+linux-secure - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3610](https://nvd.nist.gov/vuln/detail/CVE-2023-3610)']
 
 ### Moderate
   
