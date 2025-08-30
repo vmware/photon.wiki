@@ -27,7 +27,7 @@ curl - ['[CVE-2019-5482](https://nvd.nist.gov/vuln/detail/CVE-2019-5482)', '[CVE
 
 ### Important
   
-libvirt - ['[CVE-2019-10166](https://nvd.nist.gov/vuln/detail/CVE-2019-10166)', '[CVE-2019-10167](https://nvd.nist.gov/vuln/detail/CVE-2019-10167)', '[CVE-2019-10168](https://nvd.nist.gov/vuln/detail/CVE-2019-10168)']
+libvirt - ['[CVE-2019-10167](https://nvd.nist.gov/vuln/detail/CVE-2019-10167)', '[CVE-2019-10166](https://nvd.nist.gov/vuln/detail/CVE-2019-10166)', '[CVE-2019-10168](https://nvd.nist.gov/vuln/detail/CVE-2019-10168)']
 
 ### Moderate
   

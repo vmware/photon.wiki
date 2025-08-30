@@ -29,7 +29,7 @@ squid - ['[CVE-2023-5824](https://nvd.nist.gov/vuln/detail/CVE-2023-5824)', '[CV
   
 squid - ['[CVE-2023-46846](https://nvd.nist.gov/vuln/detail/CVE-2023-46846)']
   
-vim - ['[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)', '[CVE-2023-48232](https://nvd.nist.gov/vuln/detail/CVE-2023-48232)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)']
+vim - ['[CVE-2023-48237](https://nvd.nist.gov/vuln/detail/CVE-2023-48237)', '[CVE-2023-48235](https://nvd.nist.gov/vuln/detail/CVE-2023-48235)', '[CVE-2023-48231](https://nvd.nist.gov/vuln/detail/CVE-2023-48231)', '[CVE-2023-48234](https://nvd.nist.gov/vuln/detail/CVE-2023-48234)', '[CVE-2023-48236](https://nvd.nist.gov/vuln/detail/CVE-2023-48236)', '[CVE-2023-48232](https://nvd.nist.gov/vuln/detail/CVE-2023-48232)', '[CVE-2023-48233](https://nvd.nist.gov/vuln/detail/CVE-2023-48233)']
 
 ## Solution
   
