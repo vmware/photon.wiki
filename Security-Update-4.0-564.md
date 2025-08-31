@@ -18,22 +18,24 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['postgresql14', 'postgresql13', 'patch'] packages of Photon OS have been released.
+Updates of ['patch', 'postgresql14', 'postgresql13'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+patch - ['[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)']
+  
 postgresql14 - ['[CVE-2024-0985](https://nvd.nist.gov/vuln/detail/CVE-2024-0985)']
   
 postgresql13 - ['[CVE-2024-0985](https://nvd.nist.gov/vuln/detail/CVE-2024-0985)']
-  
-patch - ['[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+patch-2.7.6-6.ph4.x86_64.rpm | size : 112K , sha256 : 1e3b78450aa5d6e18062d672149b0abd326a50c053184540ef11d7106904ecef , build time : Tue, 13 Feb 2024 14:48:24 UTC
   
 postgresql14-14.11-1.ph4.x86_64.rpm | size : 5.4M , sha256 : d0706d342f4c8c5942ccafa53c0d05a596608fd27721466150d73bb56672ce1e , build time : Tue, 13 Feb 2024 14:59:41 UTC
   
@@ -46,5 +48,3 @@ postgresql13-13.14-1.ph4.x86_64.rpm | size : 5.1M , sha256 : 8598d1161698d10dcb5
 postgresql13-devel-13.14-1.ph4.x86_64.rpm | size : 1.2M , sha256 : 015976747a8be18d16270c938c73d1ed0819ab6e443c41e12c0b8cd30cb8bf98 , build time : Tue, 13 Feb 2024 14:59:42 UTC
   
 postgresql13-libs-13.14-1.ph4.x86_64.rpm | size : 852K , sha256 : c4ce8ce9c5b688816a9962dc16a422aef0f90b0ef1b97f3589c791ad1606dd9a , build time : Tue, 13 Feb 2024 14:59:42 UTC
-  
-patch-2.7.6-6.ph4.x86_64.rpm | size : 112K , sha256 : 1e3b78450aa5d6e18062d672149b0abd326a50c053184540ef11d7106904ecef , build time : Tue, 13 Feb 2024 14:48:24 UTC
