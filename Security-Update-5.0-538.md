@@ -29,7 +29,7 @@ linux - ['[CVE-2024-46813](https://nvd.nist.gov/vuln/detail/CVE-2024-46813)']
 
 ### Moderate
   
-vim - ['[CVE-2025-29768](https://nvd.nist.gov/vuln/detail/CVE-2025-29768)', '[CVE-2025-26603](https://nvd.nist.gov/vuln/detail/CVE-2025-26603)']
+vim - ['[CVE-2025-26603](https://nvd.nist.gov/vuln/detail/CVE-2025-26603)', '[CVE-2025-29768](https://nvd.nist.gov/vuln/detail/CVE-2025-29768)']
 
 ## Solution
   
