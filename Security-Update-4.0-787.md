@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'python3-pydantic', 'linux'] packages of Photon OS have been released.
+Updates of ['python3-pydantic', 'linux', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
-  
 linux - ['[CVE-2024-35839](https://nvd.nist.gov/vuln/detail/CVE-2024-35839)']
+  
+libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
 
 ### Moderate
   
@@ -37,10 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libxml2-2.9.12-16.ph4.x86_64.rpm | size : 640K , sha256 : 7a4910e3d9ddd138bfe4206a9637861751929d8582552067665e0243fae69c90 , build time : Thu, 24 Apr 2025 09:50:37 UTC
-  
-libxml2-devel-2.9.12-16.ph4.x86_64.rpm | size : 628K , sha256 : 39cf67938e860157c7e9a75bd82056f68283046bb3e74dae7db23c49d3d051b9 , build time : Thu, 24 Apr 2025 09:50:37 UTC
   
 python3-pydantic-1.10.1-2.ph4.noarch.rpm | size : 252K , sha256 : 12388ecc388cf268eeca647471c9b0e28cca22cac078a289d5d4030d655a5ae8 , build time : Thu, 24 Apr 2025 09:50:37 UTC
   
@@ -85,3 +81,7 @@ linux-secure-devel-5.10.235-6.ph4.x86_64.rpm | size : 12M , sha256 : f53b15e36eb
 linux-secure-docs-5.10.235-6.ph4.x86_64.rpm | size : 7.9M , sha256 : 7162d3cdaf47616f1873b162c600d44136ade09c833e5d01d4e4a358a447929f , build time : Thu, 24 Apr 2025 09:50:42 UTC
   
 linux-tools-5.10.235-6.ph4.x86_64.rpm | size : 1.7M , sha256 : 24ec7931530af3a68af957470ddde070760901006fde3184119774c347f1daac , build time : Thu, 24 Apr 2025 09:51:09 UTC
+  
+libxml2-2.9.12-16.ph4.x86_64.rpm | size : 640K , sha256 : 7a4910e3d9ddd138bfe4206a9637861751929d8582552067665e0243fae69c90 , build time : Thu, 24 Apr 2025 09:50:37 UTC
+  
+libxml2-devel-2.9.12-16.ph4.x86_64.rpm | size : 628K , sha256 : 39cf67938e860157c7e9a75bd82056f68283046bb3e74dae7db23c49d3d051b9 , build time : Thu, 24 Apr 2025 09:50:37 UTC
