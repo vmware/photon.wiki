@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-secure - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
   
 linux-esx - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
   
@@ -32,23 +30,15 @@ linux-aws - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)'
 linux-rt - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)']
   
 linux - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)']
+  
+linux-secure - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.313-1.ph3.x86_64.rpm | size : 24M , sha256 : 68bd0f7defc3b5e883ab4ef6349bd30d2abc572ff569db90405db6566834dc69 , build time : Thu, 23 May 2024 16:50:01 UTC
-  
-linux-secure-devel-4.19.313-1.ph3.x86_64.rpm | size : 13M , sha256 : 95b90a05635896839b407c9c48dd1561f6477f66ea7a3312b83cbd3e42ec34f1 , build time : Thu, 23 May 2024 16:20:49 UTC
-  
-linux-secure-docs-4.19.313-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 5ff7282db990d74c631d4b57e855f2855e4f4849717eee44853760513a816c2c , build time : Thu, 23 May 2024 16:20:49 UTC
-  
-linux-secure-hmacgen-4.19.313-1.ph3.x86_64.rpm | size : 40K , sha256 : 021b5a046993cbf8f6bd8dfa301aa0d7cecc47b117f0f2463866c553392ad227 , build time : Thu, 23 May 2024 16:20:49 UTC
-  
-linux-secure-lkcm-4.19.313-1.ph3.x86_64.rpm | size : 44K , sha256 : a176b6fc9e38924c9da0ceec444892fa0673ef0d164c54eefab693f7940b30ac , build time : Thu, 23 May 2024 16:20:49 UTC
   
 linux-esx-4.19.313-1.ph3.x86_64.rpm | size : 12M , sha256 : 156c81963742f70d69a27c68d4c409beff991a313b0444c51042972791f82b39 , build time : Thu, 23 May 2024 16:49:54 UTC
   
@@ -199,3 +189,13 @@ linux-secure-hmacgen-4.19.313-1.ph3.x86_64.rpm | size : 40K , sha256 : 021b5a046
 linux-secure-lkcm-4.19.313-1.ph3.x86_64.rpm | size : 44K , sha256 : a176b6fc9e38924c9da0ceec444892fa0673ef0d164c54eefab693f7940b30ac , build time : Thu, 23 May 2024 16:20:49 UTC
   
 linux-tools-4.19.313-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 6fefa17fa43ff36ec788f8fc1f6fe4271a1807979e2ee8b68eaa7e11b5fc746b , build time : Thu, 23 May 2024 16:23:07 UTC
+  
+linux-secure-4.19.313-1.ph3.x86_64.rpm | size : 24M , sha256 : 68bd0f7defc3b5e883ab4ef6349bd30d2abc572ff569db90405db6566834dc69 , build time : Thu, 23 May 2024 16:50:01 UTC
+  
+linux-secure-devel-4.19.313-1.ph3.x86_64.rpm | size : 13M , sha256 : 95b90a05635896839b407c9c48dd1561f6477f66ea7a3312b83cbd3e42ec34f1 , build time : Thu, 23 May 2024 16:20:49 UTC
+  
+linux-secure-docs-4.19.313-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 5ff7282db990d74c631d4b57e855f2855e4f4849717eee44853760513a816c2c , build time : Thu, 23 May 2024 16:20:49 UTC
+  
+linux-secure-hmacgen-4.19.313-1.ph3.x86_64.rpm | size : 40K , sha256 : 021b5a046993cbf8f6bd8dfa301aa0d7cecc47b117f0f2463866c553392ad227 , build time : Thu, 23 May 2024 16:20:49 UTC
+  
+linux-secure-lkcm-4.19.313-1.ph3.x86_64.rpm | size : 44K , sha256 : a176b6fc9e38924c9da0ceec444892fa0673ef0d164c54eefab693f7940b30ac , build time : Thu, 23 May 2024 16:20:49 UTC

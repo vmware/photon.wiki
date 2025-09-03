@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-secure - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
   
 linux-esx - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
   
@@ -31,11 +29,11 @@ linux-aws - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)'
   
 linux-rt - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
   
-linux - ['[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)', '[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)', '[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)', '[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)', '[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)', '[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)']
+linux - ['[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)', '[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)', '[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)', '[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)', '[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)', '[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)', '[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
+  
+linux-secure - ['[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)']
 
 ### Moderate
-  
-linux-secure - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
   
 linux-esx - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
   
@@ -43,24 +41,16 @@ linux-aws - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
   
 linux-rt - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
   
-linux - ['[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)', '[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)', '[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)', '[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)', '[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)', '[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
+linux - ['[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)', '[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)', '[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)', '[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)', '[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)', '[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)', '[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)', '[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
+  
+linux-secure - ['[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.283-1.ph3.x86_64.rpm | size : 24M , sha256 : da5c4026710bc32e5e87b5cdb4927c1d91075ae435482c6c7d2c6e2fe1cde37f , build time : Wed, 24 May 2023 03:41:04 UTC
-  
-linux-secure-devel-4.19.283-1.ph3.x86_64.rpm | size : 13M , sha256 : 864251dfe98f6d5baa817e630c929bc123e5bb5d6e7440b1aa529882829f7989 , build time : Wed, 24 May 2023 02:56:32 UTC
-  
-linux-secure-docs-4.19.283-1.ph3.x86_64.rpm | size : 8.2M , sha256 : bdc08de08603780589d23c66c98932bae5e9d8ff01629bbb2e2706a9a5a005be , build time : Wed, 24 May 2023 02:56:32 UTC
-  
-linux-secure-hmacgen-4.19.283-1.ph3.x86_64.rpm | size : 36K , sha256 : 49240ed011bfcecda7c432364d23c03dc54df869b7efb502ab79e6407fa94a01 , build time : Wed, 24 May 2023 02:56:32 UTC
-  
-linux-secure-lkcm-4.19.283-1.ph3.x86_64.rpm | size : 40K , sha256 : 63c122a4cd96ad51199089dbd35f94dcf5189827825c3a047952f56c82a5f8e6 , build time : Wed, 24 May 2023 02:56:32 UTC
   
 linux-esx-4.19.283-1.ph3.x86_64.rpm | size : 11M , sha256 : 33e71afe56007cb323113a71c07e24f83853408a1144d09ea5ffc0636c37a445 , build time : Wed, 24 May 2023 03:40:05 UTC
   
@@ -193,3 +183,13 @@ linux-secure-hmacgen-4.19.283-1.ph3.x86_64.rpm | size : 36K , sha256 : 49240ed01
 linux-secure-lkcm-4.19.283-1.ph3.x86_64.rpm | size : 40K , sha256 : 63c122a4cd96ad51199089dbd35f94dcf5189827825c3a047952f56c82a5f8e6 , build time : Wed, 24 May 2023 02:56:32 UTC
   
 linux-tools-4.19.283-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 370d16c792d0f9e35068f336c909288dc4a6c4a2253f2c26b28ae741dcac9f6e , build time : Wed, 24 May 2023 02:59:51 UTC
+  
+linux-secure-4.19.283-1.ph3.x86_64.rpm | size : 24M , sha256 : da5c4026710bc32e5e87b5cdb4927c1d91075ae435482c6c7d2c6e2fe1cde37f , build time : Wed, 24 May 2023 03:41:04 UTC
+  
+linux-secure-devel-4.19.283-1.ph3.x86_64.rpm | size : 13M , sha256 : 864251dfe98f6d5baa817e630c929bc123e5bb5d6e7440b1aa529882829f7989 , build time : Wed, 24 May 2023 02:56:32 UTC
+  
+linux-secure-docs-4.19.283-1.ph3.x86_64.rpm | size : 8.2M , sha256 : bdc08de08603780589d23c66c98932bae5e9d8ff01629bbb2e2706a9a5a005be , build time : Wed, 24 May 2023 02:56:32 UTC
+  
+linux-secure-hmacgen-4.19.283-1.ph3.x86_64.rpm | size : 36K , sha256 : 49240ed011bfcecda7c432364d23c03dc54df869b7efb502ab79e6407fa94a01 , build time : Wed, 24 May 2023 02:56:32 UTC
+  
+linux-secure-lkcm-4.19.283-1.ph3.x86_64.rpm | size : 40K , sha256 : 63c122a4cd96ad51199089dbd35f94dcf5189827825c3a047952f56c82a5f8e6 , build time : Wed, 24 May 2023 02:56:32 UTC

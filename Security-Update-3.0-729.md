@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
 linux-esx - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
@@ -31,7 +29,9 @@ linux-aws - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)'
   
 linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
   
-linux - ['[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)']
+linux - ['[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)']
+  
+linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
 
 ### Moderate
   
@@ -41,18 +41,8 @@ linux - ['[CVE-2023-52443](https://nvd.nist.gov/vuln/detail/CVE-2023-52443)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.306-1.ph3.x86_64.rpm | size : 24M , sha256 : 55a7674e74ed11a11d4c96f2d6b0ef8384a0de762b21dbead76e981cac4e2eab , build time : Wed, 21 Feb 2024 21:31:41 UTC
-  
-linux-secure-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 94f1ed1b7e91339039a232a835099a3e5491d922b62694ee7926345e7727f4ff , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-secure-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : fec89516e42e7df8d9a6eecf45b2118ca66cd8caf5c6bc20559cdb2716e10f88 , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-secure-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 642a6f26449aaa22235a6c2dabc798a0b249b6a02746aea1773ea35dca892b67 , build time : Wed, 21 Feb 2024 19:02:04 UTC
-  
-linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216aeea44198194a21cdb589fe9484a210bf66fa3ba93c9ff8e2bebde , build time : Wed, 21 Feb 2024 19:02:04 UTC
   
 linux-esx-4.19.306-1.ph3.x86_64.rpm | size : 12M , sha256 : 0a142a29f5577b2fba1bea754fe57f5626b5d46e5b6f21b1cf886767d153578d , build time : Wed, 21 Feb 2024 21:30:58 UTC
   
@@ -205,3 +195,13 @@ linux-secure-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 642a6f264
 linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216aeea44198194a21cdb589fe9484a210bf66fa3ba93c9ff8e2bebde , build time : Wed, 21 Feb 2024 19:02:04 UTC
   
 linux-tools-4.19.306-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 5eb36b818aef14604754137ce9fb33530affbc1bab7139068adea7b993bc3b38 , build time : Wed, 21 Feb 2024 19:04:35 UTC
+  
+linux-secure-4.19.306-1.ph3.x86_64.rpm | size : 24M , sha256 : 55a7674e74ed11a11d4c96f2d6b0ef8384a0de762b21dbead76e981cac4e2eab , build time : Wed, 21 Feb 2024 21:31:41 UTC
+  
+linux-secure-devel-4.19.306-1.ph3.x86_64.rpm | size : 13M , sha256 : 94f1ed1b7e91339039a232a835099a3e5491d922b62694ee7926345e7727f4ff , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
+linux-secure-docs-4.19.306-1.ph3.x86_64.rpm | size : 8.2M , sha256 : fec89516e42e7df8d9a6eecf45b2118ca66cd8caf5c6bc20559cdb2716e10f88 , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
+linux-secure-hmacgen-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 642a6f26449aaa22235a6c2dabc798a0b249b6a02746aea1773ea35dca892b67 , build time : Wed, 21 Feb 2024 19:02:04 UTC
+  
+linux-secure-lkcm-4.19.306-1.ph3.x86_64.rpm | size : 40K , sha256 : 8dbb99d216aeea44198194a21cdb589fe9484a210bf66fa3ba93c9ff8e2bebde , build time : Wed, 21 Feb 2024 19:02:04 UTC

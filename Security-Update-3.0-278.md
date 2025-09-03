@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-secure - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
   
 linux-esx - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
   
@@ -31,11 +29,11 @@ linux-aws - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)'
   
 linux-rt - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
   
-linux - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)', '[CVE-2021-45485](https://nvd.nist.gov/vuln/detail/CVE-2021-45485)', '[CVE-2021-38160](https://nvd.nist.gov/vuln/detail/CVE-2021-38160)']
+linux - ['[CVE-2021-45485](https://nvd.nist.gov/vuln/detail/CVE-2021-45485)', '[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)', '[CVE-2021-38160](https://nvd.nist.gov/vuln/detail/CVE-2021-38160)']
+  
+linux-secure - ['[CVE-2021-35039](https://nvd.nist.gov/vuln/detail/CVE-2021-35039)']
 
 ### Moderate
-  
-linux-secure - ['[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)']
   
 linux-esx - ['[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)']
   
@@ -43,24 +41,16 @@ linux-aws - ['[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)'
   
 linux-rt - ['[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)']
   
-linux - ['[CVE-2021-38199](https://nvd.nist.gov/vuln/detail/CVE-2021-38199)', '[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)', '[CVE-2020-26558](https://nvd.nist.gov/vuln/detail/CVE-2020-26558)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2021-38208](https://nvd.nist.gov/vuln/detail/CVE-2021-38208)', '[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)', '[CVE-2021-33098](https://nvd.nist.gov/vuln/detail/CVE-2021-33098)', '[CVE-2020-26139](https://nvd.nist.gov/vuln/detail/CVE-2020-26139)']
+linux - ['[CVE-2020-26139](https://nvd.nist.gov/vuln/detail/CVE-2020-26139)', '[CVE-2021-38199](https://nvd.nist.gov/vuln/detail/CVE-2021-38199)', '[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)', '[CVE-2020-26558](https://nvd.nist.gov/vuln/detail/CVE-2020-26558)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)', '[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-33098](https://nvd.nist.gov/vuln/detail/CVE-2021-33098)', '[CVE-2021-38208](https://nvd.nist.gov/vuln/detail/CVE-2021-38208)']
+  
+linux-secure - ['[CVE-2020-36311](https://nvd.nist.gov/vuln/detail/CVE-2020-36311)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-29155](https://nvd.nist.gov/vuln/detail/CVE-2021-29155)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-esx', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.198-1.ph3.x86_64.rpm | size : 24M , sha256 : df8d19aa43b83cd6ccd963ff163fea5da51e0d76218e40dc032d7f55f6389af8 , build time : Sun, 01 Aug 2021 00:38:24 UTC
-  
-linux-secure-devel-4.19.198-1.ph3.x86_64.rpm | size : 13M , sha256 : 4de335d35be1c5e1ed4fcac24fe59c86fa4879f5db0febf2900013708c6f4937 , build time : Sat, 31 Jul 2021 23:39:02 UTC
-  
-linux-secure-docs-4.19.198-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 994a2b2a609e584c7e0cd5af51220206ac344a2434827a311cff2c634529b1ac , build time : Sat, 31 Jul 2021 23:39:02 UTC
-  
-linux-secure-hmacgen-4.19.198-1.ph3.x86_64.rpm | size : 32K , sha256 : acadbf018e2966b8119bd67fcc539a7d12ddfe94ee2e5cdb64d779a86b9cb077 , build time : Sat, 31 Jul 2021 23:39:02 UTC
-  
-linux-secure-lkcm-4.19.198-1.ph3.x86_64.rpm | size : 32K , sha256 : dbd449c744b82985ff8850d8a0e768f6e7afd34c5a4feaccd53553c62febb14b , build time : Sat, 31 Jul 2021 23:39:02 UTC
   
 linux-esx-4.19.198-1.ph3.x86_64.rpm | size : 11M , sha256 : 3bf683e62e85776076a445ca8699129f05d280f327a622a65f45707c3995171d , build time : Sun, 01 Aug 2021 00:38:13 UTC
   
@@ -149,3 +139,13 @@ linux-secure-hmacgen-4.19.198-1.ph3.x86_64.rpm | size : 32K , sha256 : acadbf018
 linux-secure-lkcm-4.19.198-1.ph3.x86_64.rpm | size : 32K , sha256 : dbd449c744b82985ff8850d8a0e768f6e7afd34c5a4feaccd53553c62febb14b , build time : Sat, 31 Jul 2021 23:39:02 UTC
   
 linux-tools-4.19.198-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 2717dae12ccf10f3b81d188dba03c830e951e98fbed099286d16d7c5195dda4b , build time : Sat, 31 Jul 2021 23:44:13 UTC
+  
+linux-secure-4.19.198-1.ph3.x86_64.rpm | size : 24M , sha256 : df8d19aa43b83cd6ccd963ff163fea5da51e0d76218e40dc032d7f55f6389af8 , build time : Sun, 01 Aug 2021 00:38:24 UTC
+  
+linux-secure-devel-4.19.198-1.ph3.x86_64.rpm | size : 13M , sha256 : 4de335d35be1c5e1ed4fcac24fe59c86fa4879f5db0febf2900013708c6f4937 , build time : Sat, 31 Jul 2021 23:39:02 UTC
+  
+linux-secure-docs-4.19.198-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 994a2b2a609e584c7e0cd5af51220206ac344a2434827a311cff2c634529b1ac , build time : Sat, 31 Jul 2021 23:39:02 UTC
+  
+linux-secure-hmacgen-4.19.198-1.ph3.x86_64.rpm | size : 32K , sha256 : acadbf018e2966b8119bd67fcc539a7d12ddfe94ee2e5cdb64d779a86b9cb077 , build time : Sat, 31 Jul 2021 23:39:02 UTC
+  
+linux-secure-lkcm-4.19.198-1.ph3.x86_64.rpm | size : 32K , sha256 : dbd449c744b82985ff8850d8a0e768f6e7afd34c5a4feaccd53553c62febb14b , build time : Sat, 31 Jul 2021 23:39:02 UTC

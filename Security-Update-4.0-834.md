@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['kafka', 'linux', 'libxml2'] packages of Photon OS have been released.
+Updates of ['libxml2', 'linux', 'kafka'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-libxml2 - ['[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)', '[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)']
+libxml2 - ['[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)', '[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)']
 
 ### Important
   
-kafka - ['[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)', '[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)']
+libxml2 - ['[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)']
   
-libxml2 - ['[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)']
+kafka - ['[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)', '[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)']
 
 ### Moderate
   
-linux - ['[CVE-2021-47432](https://nvd.nist.gov/vuln/detail/CVE-2021-47432)', '[CVE-2021-46987](https://nvd.nist.gov/vuln/detail/CVE-2021-46987)', '[CVE-2021-47412](https://nvd.nist.gov/vuln/detail/CVE-2021-47412)', '[CVE-2021-47455](https://nvd.nist.gov/vuln/detail/CVE-2021-47455)']
+linux - ['[CVE-2021-47432](https://nvd.nist.gov/vuln/detail/CVE-2021-47432)', '[CVE-2021-47455](https://nvd.nist.gov/vuln/detail/CVE-2021-47455)', '[CVE-2021-47412](https://nvd.nist.gov/vuln/detail/CVE-2021-47412)', '[CVE-2021-46987](https://nvd.nist.gov/vuln/detail/CVE-2021-46987)']
 
 ## Solution
   
@@ -42,7 +42,9 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-kafka-3.9.1-1.ph4.x86_64.rpm | size : 119M , sha256 : 01531a320e06c1a3ccf25e1bca33c2ae23145e5482b6b9e5ab4b84dee9cadfdc , build time : Fri, 18 Jul 2025 09:54:09 UTC
+libxml2-2.9.12-18.ph4.x86_64.rpm | size : 640K , sha256 : f17cb4062e5c98af18176705edbe88bbade50916945c836634612d87caa4a95c , build time : Fri, 18 Jul 2025 09:51:39 UTC
+  
+libxml2-devel-2.9.12-18.ph4.x86_64.rpm | size : 628K , sha256 : 5d09937842f038d9e9efc18c202fc9ca8731e4fa568a7ac39bdf4393d0199eb6 , build time : Fri, 18 Jul 2025 09:51:39 UTC
   
 linux-5.10.239-2.ph4.x86_64.rpm | size : 32M , sha256 : 5544b443578069cf6cbd5ba9effab16880b7ec0749019603d251580d045c7a17 , build time : Fri, 18 Jul 2025 11:30:02 UTC
   
@@ -86,6 +88,4 @@ linux-secure-docs-5.10.239-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 89184c7ffbc
   
 linux-tools-5.10.239-2.ph4.x86_64.rpm | size : 1.7M , sha256 : cb21919623cfc65f33fa9b1ce1090b8c040188ec2a6d7068530613a6a92d268b , build time : Fri, 18 Jul 2025 09:51:53 UTC
   
-libxml2-2.9.12-18.ph4.x86_64.rpm | size : 640K , sha256 : f17cb4062e5c98af18176705edbe88bbade50916945c836634612d87caa4a95c , build time : Fri, 18 Jul 2025 09:51:39 UTC
-  
-libxml2-devel-2.9.12-18.ph4.x86_64.rpm | size : 628K , sha256 : 5d09937842f038d9e9efc18c202fc9ca8731e4fa568a7ac39bdf4393d0199eb6 , build time : Fri, 18 Jul 2025 09:51:39 UTC
+kafka-3.9.1-1.ph4.x86_64.rpm | size : 119M , sha256 : 01531a320e06c1a3ccf25e1bca33c2ae23145e5482b6b9e5ab4b84dee9cadfdc , build time : Fri, 18 Jul 2025 09:54:09 UTC
