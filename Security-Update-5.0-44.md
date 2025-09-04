@@ -29,9 +29,9 @@ nerdctl - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', 
 
 ### Moderate
   
-libtiff - ['[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)', '[CVE-2023-2731](https://nvd.nist.gov/vuln/detail/CVE-2023-2731)', '[CVE-2023-25435](https://nvd.nist.gov/vuln/detail/CVE-2023-25435)', '[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)', '[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)', '[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)', '[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)']
+libtiff - ['[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)', '[CVE-2023-2731](https://nvd.nist.gov/vuln/detail/CVE-2023-2731)', '[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)', '[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)', '[CVE-2023-25435](https://nvd.nist.gov/vuln/detail/CVE-2023-25435)', '[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)', '[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)']
   
-fuse-overlayfs-snapshotter - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
+fuse-overlayfs-snapshotter - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
   
 nerdctl - ['[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)']
 

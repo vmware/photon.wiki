@@ -23,7 +23,7 @@ Updates of ['vim'] packages of Photon OS have been released.
 
 ### Important
   
-vim - ['[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)']
+vim - ['[CVE-2023-4750](https://nvd.nist.gov/vuln/detail/CVE-2023-4750)', '[CVE-2023-4752](https://nvd.nist.gov/vuln/detail/CVE-2023-4752)', '[CVE-2023-4781](https://nvd.nist.gov/vuln/detail/CVE-2023-4781)', '[CVE-2023-4733](https://nvd.nist.gov/vuln/detail/CVE-2023-4733)']
 
 ## Solution
   
