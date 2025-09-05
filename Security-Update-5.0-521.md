@@ -18,18 +18,18 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['syslog-ng', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'syslog-ng'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-syslog-ng - ['[CVE-2024-47619](https://nvd.nist.gov/vuln/detail/CVE-2024-47619)']
-  
 linux - ['[CVE-2024-26739](https://nvd.nist.gov/vuln/detail/CVE-2024-26739)']
+  
+syslog-ng - ['[CVE-2024-47619](https://nvd.nist.gov/vuln/detail/CVE-2024-47619)']
 
 ### Moderate
   
-linux - ['[CVE-2025-37885](https://nvd.nist.gov/vuln/detail/CVE-2025-37885)', '[CVE-2025-37808](https://nvd.nist.gov/vuln/detail/CVE-2025-37808)', '[CVE-2025-21839](https://nvd.nist.gov/vuln/detail/CVE-2025-21839)', '[CVE-2025-37836](https://nvd.nist.gov/vuln/detail/CVE-2025-37836)', '[CVE-2025-37820](https://nvd.nist.gov/vuln/detail/CVE-2025-37820)', '[CVE-2025-37823](https://nvd.nist.gov/vuln/detail/CVE-2025-37823)', '[CVE-2025-37797](https://nvd.nist.gov/vuln/detail/CVE-2025-37797)', '[CVE-2025-37884](https://nvd.nist.gov/vuln/detail/CVE-2025-37884)', '[CVE-2025-37879](https://nvd.nist.gov/vuln/detail/CVE-2025-37879)']
+linux - ['[CVE-2025-37879](https://nvd.nist.gov/vuln/detail/CVE-2025-37879)', '[CVE-2025-21839](https://nvd.nist.gov/vuln/detail/CVE-2025-21839)', '[CVE-2025-37797](https://nvd.nist.gov/vuln/detail/CVE-2025-37797)', '[CVE-2025-37884](https://nvd.nist.gov/vuln/detail/CVE-2025-37884)', '[CVE-2025-37808](https://nvd.nist.gov/vuln/detail/CVE-2025-37808)', '[CVE-2025-37820](https://nvd.nist.gov/vuln/detail/CVE-2025-37820)', '[CVE-2025-37823](https://nvd.nist.gov/vuln/detail/CVE-2025-37823)', '[CVE-2025-37885](https://nvd.nist.gov/vuln/detail/CVE-2025-37885)', '[CVE-2025-37836](https://nvd.nist.gov/vuln/detail/CVE-2025-37836)']
 
 ## Solution
   
@@ -37,10 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-syslog-ng-4.3.1-10.ph5.x86_64.rpm | size : 992K , sha256 : 6c35a1b943f1655b71a379d652590593c496fc2a69131b6272682fe99ee27d43 , build time : Tue, 13 May 2025 15:25:05 UTC
-  
-syslog-ng-devel-4.3.1-10.ph5.x86_64.rpm | size : 148K , sha256 : 246e665225faae7509efe41668a73e1d7d74571cbb6b21b0e6f152e1e087fcb5 , build time : Tue, 13 May 2025 15:25:05 UTC
   
 linux-6.1.138-1.ph5.x86_64.rpm | size : 47M , sha256 : 8099be2a6c9b7354498ca0bff04e6796bad871e3ce06642b760eb76942a7ac18 , build time : Tue, 13 May 2025 15:25:05 UTC
   
@@ -141,3 +137,7 @@ linux-rt-drivers-intel-ice-docs-1.9.11-6.0601138001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.138-1.ph5.x86_64.rpm | size : 104K , sha256 : d51bb1e3eaa0891c8750f9a6becc972603dfc5c7522a23f4ba834c2eb612dcc8 , build time : Tue, 13 May 2025 15:25:56 UTC
   
 linux-tools-6.1.138-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 20787406745ee4c409282ebcbf5e1da02926d9911bc5eed31dbfc76788b21603 , build time : Tue, 13 May 2025 15:25:05 UTC
+  
+syslog-ng-4.3.1-10.ph5.x86_64.rpm | size : 992K , sha256 : 6c35a1b943f1655b71a379d652590593c496fc2a69131b6272682fe99ee27d43 , build time : Tue, 13 May 2025 15:25:05 UTC
+  
+syslog-ng-devel-4.3.1-10.ph5.x86_64.rpm | size : 148K , sha256 : 246e665225faae7509efe41668a73e1d7d74571cbb6b21b0e6f152e1e087fcb5 , build time : Tue, 13 May 2025 15:25:05 UTC
