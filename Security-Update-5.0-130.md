@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'grub2', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['grub2', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
-  
 grub2 - ['[CVE-2023-4692](https://nvd.nist.gov/vuln/detail/CVE-2023-4692)']
+  
+linux - ['[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)']
   
 linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
   
@@ -33,9 +33,9 @@ linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)']
 
 ### Moderate
   
-linux - ['[CVE-2023-46343](https://nvd.nist.gov/vuln/detail/CVE-2023-46343)', '[CVE-2024-0641](https://nvd.nist.gov/vuln/detail/CVE-2024-0641)', '[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
-  
 grub2 - ['[CVE-2023-4693](https://nvd.nist.gov/vuln/detail/CVE-2023-4693)']
+  
+linux - ['[CVE-2024-0641](https://nvd.nist.gov/vuln/detail/CVE-2024-0641)', '[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)', '[CVE-2023-46343](https://nvd.nist.gov/vuln/detail/CVE-2023-46343)']
   
 linux-secure - ['[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)']
   
@@ -47,6 +47,18 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+grub2-2.06-13.ph5.x86_64.rpm | size : 2.3M , sha256 : 9e6362ab04adcf5e595f8285770676952ca19cf8f2a95d8f6fe023cb18ccf4b7 , build time : Mon, 30 Oct 2023 14:46:08 UTC
+  
+grub2-efi-2.06-13.ph5.x86_64.rpm | size : 1004K , sha256 : 2d1da633aaaee0f4338421b516772ed10dec71c65c2a6782ffb35f1a1ec4c7bd , build time : Mon, 30 Oct 2023 14:46:08 UTC
+  
+grub2-efi-image-2.06-13.ph5.x86_64.rpm | size : 344K , sha256 : 66d9109227d534fa1a0856a2e85ded9c46c534070fc685d00f98f6cc17d8b8a2 , build time : Mon, 30 Oct 2023 16:27:14 UTC
+  
+grub2-emu-2.06-13.ph5.x86_64.rpm | size : 768K , sha256 : 84d3b10ca438009532ff243857802b54373197f8a4fd73fdb9254e6470b7e834 , build time : Mon, 30 Oct 2023 14:46:08 UTC
+  
+grub2-lang-2.06-13.ph5.x86_64.rpm | size : 772K , sha256 : c603410ba7cf757f52065133889bb28a2d3c593251eb6e94ff3d25ddd4caca18 , build time : Mon, 30 Oct 2023 14:46:08 UTC
+  
+grub2-pc-2.06-13.ph5.x86_64.rpm | size : 944K , sha256 : 21748bf50a5bd4ab737d78456f1f47e7ff265c4bf0ca16595f323c6169eae2fb , build time : Mon, 30 Oct 2023 14:46:08 UTC
   
 linux-6.1.60-2.ph5.x86_64.rpm | size : 36M , sha256 : da950937e4bf3875c6693a4b392c9e4d7d63e046b01c9b2d9fc7c653436d104a , build time : Mon, 30 Oct 2023 16:29:02 UTC
   
@@ -79,18 +91,6 @@ linux-secure-devel-6.1.60-2.ph5.x86_64.rpm | size : 12M , sha256 : 42f48e7037eb9
 linux-secure-docs-6.1.60-2.ph5.x86_64.rpm | size : 9.3M , sha256 : a89091ce371bdbfb374682d1d428421cbad09d24fd69f804c7890787cc35a745 , build time : Mon, 30 Oct 2023 14:46:03 UTC
   
 linux-tools-6.1.60-2.ph5.x86_64.rpm | size : 2.2M , sha256 : 96ae8f5b0b6d0f418c3ba144d08b5de81c0e855f9f6febb2ab2d153a76c8a861 , build time : Mon, 30 Oct 2023 14:46:10 UTC
-  
-grub2-2.06-13.ph5.x86_64.rpm | size : 2.3M , sha256 : 9e6362ab04adcf5e595f8285770676952ca19cf8f2a95d8f6fe023cb18ccf4b7 , build time : Mon, 30 Oct 2023 14:46:08 UTC
-  
-grub2-efi-2.06-13.ph5.x86_64.rpm | size : 1004K , sha256 : 2d1da633aaaee0f4338421b516772ed10dec71c65c2a6782ffb35f1a1ec4c7bd , build time : Mon, 30 Oct 2023 14:46:08 UTC
-  
-grub2-efi-image-2.06-13.ph5.x86_64.rpm | size : 344K , sha256 : 66d9109227d534fa1a0856a2e85ded9c46c534070fc685d00f98f6cc17d8b8a2 , build time : Mon, 30 Oct 2023 16:27:14 UTC
-  
-grub2-emu-2.06-13.ph5.x86_64.rpm | size : 768K , sha256 : 84d3b10ca438009532ff243857802b54373197f8a4fd73fdb9254e6470b7e834 , build time : Mon, 30 Oct 2023 14:46:08 UTC
-  
-grub2-lang-2.06-13.ph5.x86_64.rpm | size : 772K , sha256 : c603410ba7cf757f52065133889bb28a2d3c593251eb6e94ff3d25ddd4caca18 , build time : Mon, 30 Oct 2023 14:46:08 UTC
-  
-grub2-pc-2.06-13.ph5.x86_64.rpm | size : 944K , sha256 : 21748bf50a5bd4ab737d78456f1f47e7ff265c4bf0ca16595f323c6169eae2fb , build time : Mon, 30 Oct 2023 14:46:08 UTC
   
 linux-secure-6.1.60-2.ph5.x86_64.rpm | size : 30M , sha256 : 12edfb42da4eadac8d4151a10b7738addfd9cfc755b5d869fe8f01389ca23579 , build time : Mon, 30 Oct 2023 16:28:16 UTC
   

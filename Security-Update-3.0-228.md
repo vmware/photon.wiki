@@ -35,7 +35,7 @@ rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
   
 consul - ['[CVE-2020-25864](https://nvd.nist.gov/vuln/detail/CVE-2020-25864)']
   
-docker - ['[CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285)', '[CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284)']
+docker - ['[CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284)', '[CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285)']
 
 ## Solution
   
