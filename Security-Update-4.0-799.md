@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0799
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2025-05-14
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['redis'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 redis - ['[CVE-2024-46981](https://nvd.nist.gov/vuln/detail/CVE-2024-46981)']
 
