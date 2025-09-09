@@ -23,9 +23,9 @@ Updates of ['emacs', 'linux', 'libxml2', 'python3-pydantic'] packages of Photon 
 
 ### Important
   
-emacs - ['[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)']
+emacs - ['[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)']
   
-linux - ['[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)']
+linux - ['[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)', '[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)']
   
 libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
 
@@ -33,7 +33,7 @@ libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
   
 emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
   
-linux - ['[CVE-2025-22015](https://nvd.nist.gov/vuln/detail/CVE-2025-22015)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)']
+linux - ['[CVE-2025-22015](https://nvd.nist.gov/vuln/detail/CVE-2025-22015)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)']
   
 python3-pydantic - ['[CVE-2024-3772](https://nvd.nist.gov/vuln/detail/CVE-2024-3772)']
 

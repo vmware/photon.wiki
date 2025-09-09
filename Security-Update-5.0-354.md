@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libtiff', 'libxml2', 'python3'] packages of Photon OS have been released.
+Updates of ['libtiff', 'python3', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -43,10 +43,6 @@ libtiff-4.5.1-4.ph5.x86_64.rpm | size : 380K , sha256 : 681d1ca3519dcb98f69b6556
   
 libtiff-devel-4.5.1-4.ph5.x86_64.rpm | size : 152K , sha256 : 5ffe9540340c8bab0ae285ffa208ea07cbacb7e6d05da218c0ca842f83369d88 , build time : Fri, 23 Aug 2024 22:38:07 UTC
   
-libxml2-2.12.6-3.ph5.x86_64.rpm | size : 612K , sha256 : fe54775c766c6839afb018600a41e184df8e3c206a5e50836326a5f1f255dd11 , build time : Fri, 23 Aug 2024 22:51:44 UTC
-  
-libxml2-devel-2.12.6-3.ph5.x86_64.rpm | size : 372K , sha256 : 2c05b68147457b35eabb1589d400669bc6cb59a3bdbd0c67e2326e38e44de6af , build time : Fri, 23 Aug 2024 22:51:44 UTC
-  
 python3-3.11.9-3.ph5.x86_64.rpm | size : 1.6M , sha256 : ca16d34d4614acf9c356f3a7cf0c767f4c189a4a4ee804670455c704608595ce , build time : Fri, 23 Aug 2024 22:38:07 UTC
   
 python3-curses-3.11.9-3.ph5.x86_64.rpm | size : 64K , sha256 : e3be13c8834acbb0b7a4eebab624a17d15c86f685cdb199b6f196109c094236e , build time : Fri, 23 Aug 2024 22:38:07 UTC
@@ -64,3 +60,7 @@ python3-test-3.11.9-3.ph5.x86_64.rpm | size : 3.4M , sha256 : 81984b9958f7892710
 python3-tools-3.11.9-3.ph5.x86_64.rpm | size : 148K , sha256 : d0131079a9720a3b087e4acc46b5ffcb3670f06194d3a6ee9092563c9c44e7a9 , build time : Fri, 23 Aug 2024 22:38:07 UTC
   
 python3-xml-3.11.9-3.ph5.x86_64.rpm | size : 96K , sha256 : 8251d572d76c9aeb51938743532ccb165524ba20be822ef32ef2a59a3abd65c4 , build time : Fri, 23 Aug 2024 22:38:07 UTC
+  
+libxml2-2.12.6-3.ph5.x86_64.rpm | size : 612K , sha256 : fe54775c766c6839afb018600a41e184df8e3c206a5e50836326a5f1f255dd11 , build time : Fri, 23 Aug 2024 22:51:44 UTC
+  
+libxml2-devel-2.12.6-3.ph5.x86_64.rpm | size : 372K , sha256 : 2c05b68147457b35eabb1589d400669bc6cb59a3bdbd0c67e2326e38e44de6af , build time : Fri, 23 Aug 2024 22:51:44 UTC
