@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openjdk17', 'linux-rt', 'sysstat', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'openjdk17', 'sysstat', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,8 +29,6 @@ sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
 
 ### Moderate
   
-openjdk17 - ['[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)']
-  
 linux-rt - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
 linux - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
@@ -38,6 +36,8 @@ linux - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
 linux-secure - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
   
 linux-aws - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
+  
+openjdk17 - ['[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)']
   
 linux-esx - ['[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)']
 
@@ -51,12 +51,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openjdk17-17.0.8-1.ph3.x86_64.rpm | size : 183M , sha256 : 1922e0223db54266c4dc52ef76ddead6b693876c59f9d32bcb249b568ff59491 , build time : Fri, 16 Jun 2023 02:58:10 UTC
-  
-openjdk17-doc-17.0.8-1.ph3.x86_64.rpm | size : 5.5M , sha256 : e9d749871534bb84829ad272f3bb6acb7a78f333b6590b29f0b76e6faf81e788 , build time : Fri, 16 Jun 2023 02:58:10 UTC
-  
-openjdk17-src-17.0.8-1.ph3.x86_64.rpm | size : 47M , sha256 : dcdfb6a5052f4d61b79d911267930c20ea1c3089d8488e601af5fbe397f70688 , build time : Fri, 16 Jun 2023 02:58:10 UTC
   
 linux-rt-4.19.283-4.ph3.x86_64.rpm | size : 21M , sha256 : 5a503f74d3650d68ae078ab8ec0171bf5be52113a4b78016ee80f55d692a8786 , build time : Fri, 16 Jun 2023 03:41:57 UTC
   
@@ -85,8 +79,6 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.283-4.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.283-4.ph3.x86_64.rpm | size : 368K , sha256 : ec1a52b0e76b3c299fb7a79886503dda5b028ef6836988daa7e468b4b34f089d , build time : Fri, 16 Jun 2023 03:02:29 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.283-4.ph3.x86_64.rpm | size : 376K , sha256 : 3e498921f46a55af0707656d281c91ac288e478e3574989a68bf52266ac48a58 , build time : Fri, 16 Jun 2023 03:02:29 UTC
-  
-sysstat-12.7.2-1.ph3.x86_64.rpm | size : 624K , sha256 : ff117f5497eb9787aad431076ed8035e6d0b730dbb51daec422ca67b700246fb , build time : Fri, 16 Jun 2023 02:23:02 UTC
   
 linux-4.19.283-3.ph3.x86_64.rpm | size : 23M , sha256 : 3afa0eb0f7c9bfa580226741babd3c9d0aaea2986b97f9da3bc797d4a3ba1934 , build time : Fri, 16 Jun 2023 03:43:10 UTC
   
@@ -191,6 +183,14 @@ linux-aws-hmacgen-4.19.283-4.ph3.x86_64.rpm | size : 32K , sha256 : 8f179115ff2f
 linux-aws-oprofile-4.19.283-4.ph3.x86_64.rpm | size : 44K , sha256 : 8a6106d7793f51d002fcc1856bd179e0c06fecae8ecb97815cb7bd59102f5398 , build time : Fri, 16 Jun 2023 02:59:32 UTC
   
 linux-aws-sound-4.19.283-4.ph3.x86_64.rpm | size : 260K , sha256 : 7e67423c1a8204f7be4fc933bc044783e48b915c72ffb74abc687f05be564599 , build time : Fri, 16 Jun 2023 02:59:32 UTC
+  
+openjdk17-17.0.8-1.ph3.x86_64.rpm | size : 183M , sha256 : 1922e0223db54266c4dc52ef76ddead6b693876c59f9d32bcb249b568ff59491 , build time : Fri, 16 Jun 2023 02:58:10 UTC
+  
+openjdk17-doc-17.0.8-1.ph3.x86_64.rpm | size : 5.5M , sha256 : e9d749871534bb84829ad272f3bb6acb7a78f333b6590b29f0b76e6faf81e788 , build time : Fri, 16 Jun 2023 02:58:10 UTC
+  
+openjdk17-src-17.0.8-1.ph3.x86_64.rpm | size : 47M , sha256 : dcdfb6a5052f4d61b79d911267930c20ea1c3089d8488e601af5fbe397f70688 , build time : Fri, 16 Jun 2023 02:58:10 UTC
+  
+sysstat-12.7.2-1.ph3.x86_64.rpm | size : 624K , sha256 : ff117f5497eb9787aad431076ed8035e6d0b730dbb51daec422ca67b700246fb , build time : Fri, 16 Jun 2023 02:23:02 UTC
   
 linux-esx-4.19.283-3.ph3.x86_64.rpm | size : 11M , sha256 : d5f6e913e50f59375b805b110e9c8361ea3927b4ccc68623990ee62e9b6a2038 , build time : Fri, 16 Jun 2023 03:43:46 UTC
   

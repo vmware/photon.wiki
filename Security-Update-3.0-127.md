@@ -23,15 +23,15 @@ Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packa
 
 ### Important
   
-linux-rt - ['[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-rt - ['[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2018-16880](https://nvd.nist.gov/vuln/detail/CVE-2018-16880)', '[CVE-2019-19078](https://nvd.nist.gov/vuln/detail/CVE-2019-19078)']
   
-linux - ['[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux - ['[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux-secure - ['[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-secure - ['[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux-aws - ['[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-aws - ['[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
   
-linux-esx - ['[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)']
+linux-esx - ['[CVE-2020-24394](https://nvd.nist.gov/vuln/detail/CVE-2020-24394)', '[CVE-2020-25220](https://nvd.nist.gov/vuln/detail/CVE-2020-25220)', '[CVE-2020-14356](https://nvd.nist.gov/vuln/detail/CVE-2020-14356)']
 
 ### Moderate
   

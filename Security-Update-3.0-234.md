@@ -23,7 +23,7 @@ Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packa
 
 ### Important
   
-linux - ['[CVE-2020-25672](https://nvd.nist.gov/vuln/detail/CVE-2020-25672)', '[CVE-2021-22555](https://nvd.nist.gov/vuln/detail/CVE-2021-22555)']
+linux - ['[CVE-2021-22555](https://nvd.nist.gov/vuln/detail/CVE-2021-22555)', '[CVE-2020-25672](https://nvd.nist.gov/vuln/detail/CVE-2020-25672)']
 
 ### Moderate
   

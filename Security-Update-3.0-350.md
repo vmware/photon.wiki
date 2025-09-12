@@ -23,21 +23,21 @@ Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packa
 
 ### Important
   
-linux-rt - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
+linux-rt - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
   
-linux - ['[CVE-2021-39698](https://nvd.nist.gov/vuln/detail/CVE-2021-39698)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-39713](https://nvd.nist.gov/vuln/detail/CVE-2021-39713)', '[CVE-2021-4083](https://nvd.nist.gov/vuln/detail/CVE-2021-4083)']
+linux - ['[CVE-2021-4083](https://nvd.nist.gov/vuln/detail/CVE-2021-4083)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-39698](https://nvd.nist.gov/vuln/detail/CVE-2021-39698)', '[CVE-2021-39713](https://nvd.nist.gov/vuln/detail/CVE-2021-39713)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
   
-linux-secure - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
+linux-secure - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
   
-linux-aws - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
+linux-aws - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
   
-linux-esx - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
+linux-esx - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
 
 ### Moderate
   
 linux-rt - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
   
-linux - ['[CVE-2021-28715](https://nvd.nist.gov/vuln/detail/CVE-2021-28715)', '[CVE-2021-28714](https://nvd.nist.gov/vuln/detail/CVE-2021-28714)', '[CVE-2021-28712](https://nvd.nist.gov/vuln/detail/CVE-2021-28712)', '[CVE-2022-20132](https://nvd.nist.gov/vuln/detail/CVE-2022-20132)', '[CVE-2021-28711](https://nvd.nist.gov/vuln/detail/CVE-2021-28711)', '[CVE-2022-20154](https://nvd.nist.gov/vuln/detail/CVE-2022-20154)', '[CVE-2022-1195](https://nvd.nist.gov/vuln/detail/CVE-2022-1195)', '[CVE-2021-28713](https://nvd.nist.gov/vuln/detail/CVE-2021-28713)', '[CVE-2021-4135](https://nvd.nist.gov/vuln/detail/CVE-2021-4135)', '[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
+linux - ['[CVE-2021-4135](https://nvd.nist.gov/vuln/detail/CVE-2021-4135)', '[CVE-2021-28711](https://nvd.nist.gov/vuln/detail/CVE-2021-28711)', '[CVE-2022-20154](https://nvd.nist.gov/vuln/detail/CVE-2022-20154)', '[CVE-2022-1195](https://nvd.nist.gov/vuln/detail/CVE-2022-1195)', '[CVE-2021-28713](https://nvd.nist.gov/vuln/detail/CVE-2021-28713)', '[CVE-2022-20132](https://nvd.nist.gov/vuln/detail/CVE-2022-20132)', '[CVE-2021-28712](https://nvd.nist.gov/vuln/detail/CVE-2021-28712)', '[CVE-2021-28715](https://nvd.nist.gov/vuln/detail/CVE-2021-28715)', '[CVE-2021-28714](https://nvd.nist.gov/vuln/detail/CVE-2021-28714)', '[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
   
 linux-secure - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
   

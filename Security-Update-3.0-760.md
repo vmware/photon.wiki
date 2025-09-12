@@ -23,15 +23,15 @@ Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packa
 
 ### Important
   
-linux-rt - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)']
+linux-rt - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)']
   
-linux - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)']
+linux - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)']
   
-linux-secure - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-secure - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux-aws - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-aws - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux-esx - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-esx - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
 
 ## Solution
   

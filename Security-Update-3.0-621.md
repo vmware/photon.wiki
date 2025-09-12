@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure', 'openldap', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'openldap', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
   
-openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
-  
 linux-aws - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
+  
+openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
 
 ### Moderate
   
@@ -168,8 +168,6 @@ linux-secure-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 36K , sha256 : 13fa223aa
   
 linux-secure-lkcm-4.19.288-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d2b7ec63f63698dbcb44fc06b33cd7ba6fb3ed6f38af941ddc278ff62edf127 , build time : Fri, 28 Jul 2023 20:22:19 UTC
   
-openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC
-  
 linux-aws-4.19.288-1.ph3.x86_64.rpm | size : 17M , sha256 : d2930a178461a8312a2fbdfdee01d9c23d8ca786b9c339faefb21695da944b2b , build time : Fri, 28 Jul 2023 20:27:34 UTC
   
 linux-aws-devel-4.19.288-1.ph3.x86_64.rpm | size : 17M , sha256 : 2aef25f88414c9a37a75a1dfa5976ef9357ec18b31dc3159c3f5d8b7b9a5b01c , build time : Fri, 28 Jul 2023 20:27:34 UTC
@@ -183,6 +181,8 @@ linux-aws-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 32K , sha256 : 35cacf0ec689
 linux-aws-oprofile-4.19.288-1.ph3.x86_64.rpm | size : 44K , sha256 : d6e7492020e8772e58837e3777a572c8df666f19572b3e058aea03252d889845 , build time : Fri, 28 Jul 2023 20:27:34 UTC
   
 linux-aws-sound-4.19.288-1.ph3.x86_64.rpm | size : 260K , sha256 : d8d74f2ee646ff6399805b33af4e9757ddcdc7a78d728e193d3feefb711e820f , build time : Fri, 28 Jul 2023 20:27:34 UTC
+  
+openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC
   
 linux-esx-4.19.288-1.ph3.x86_64.rpm | size : 11M , sha256 : 21a95125cd0cc5c626067be22988d2945cb915b461c3a189f082c333f40cbd58 , build time : Fri, 28 Jul 2023 21:16:57 UTC
   

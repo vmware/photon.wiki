@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'libtiff'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'libtiff', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ linux-rt - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
   
 linux - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
   
+libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
+  
 linux-secure - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
   
 linux-aws - ['[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)']
-  
-libtiff - ['[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)']
 
 ## Solution
   
@@ -94,6 +94,10 @@ linux-secure-docs-5.10.152-3.ph4.x86_64.rpm | size : 7.8M , sha256 : a23c54defd4
   
 linux-tools-5.10.152-3.ph4.x86_64.rpm | size : 1.7M , sha256 : cf3b082dd73778b1e74f793c34ea7bc4506e37c64474ae58062aed13479de17d , build time : Mon, 21 Nov 2022 02:54:14 UTC
   
+libtiff-4.4.0-7.ph4.x86_64.rpm | size : 420K , sha256 : a74931031428b88588dac4aba7376af7d72b22544a3e14054f116d9a08e97757 , build time : Mon, 21 Nov 2022 02:54:03 UTC
+  
+libtiff-devel-4.4.0-7.ph4.x86_64.rpm | size : 516K , sha256 : 8313321e24dd1c6d2dbd2ada421d0cf5268099402ea76c7fb6cfb5e5585eae64 , build time : Mon, 21 Nov 2022 02:54:03 UTC
+  
 linux-secure-5.10.152-3.ph4.x86_64.rpm | size : 26M , sha256 : ed9340c8d32c61cc3a3396466c9caa9f82732e198d8c3ea46262bc5d85ee181b , build time : Mon, 21 Nov 2022 04:19:36 UTC
   
 linux-secure-devel-5.10.152-3.ph4.x86_64.rpm | size : 12M , sha256 : 1ce49105636ef66fe10fa578b01a949265e6c3d9b930b33d9474f72b59aa9d5c , build time : Mon, 21 Nov 2022 02:54:12 UTC
@@ -111,7 +115,3 @@ linux-aws-drivers-gpu-5.10.152-3.ph4.x86_64.rpm | size : 2.3M , sha256 : 42aa074
 linux-aws-oprofile-5.10.152-3.ph4.x86_64.rpm | size : 44K , sha256 : e1cec78a86a1e6809cdb60e5a43e65f8b5dfcc5f2caad721676ba2c5d9c67378 , build time : Mon, 21 Nov 2022 02:54:14 UTC
   
 linux-aws-sound-5.10.152-3.ph4.x86_64.rpm | size : 268K , sha256 : 15a334646847ffd68d2884db0218466be73dd9bf200a1285dceb6f8f9a1e9ce6 , build time : Mon, 21 Nov 2022 02:54:14 UTC
-  
-libtiff-4.4.0-7.ph4.x86_64.rpm | size : 420K , sha256 : a74931031428b88588dac4aba7376af7d72b22544a3e14054f116d9a08e97757 , build time : Mon, 21 Nov 2022 02:54:03 UTC
-  
-libtiff-devel-4.4.0-7.ph4.x86_64.rpm | size : 516K , sha256 : 8313321e24dd1c6d2dbd2ada421d0cf5268099402ea76c7fb6cfb5e5585eae64 , build time : Mon, 21 Nov 2022 02:54:03 UTC

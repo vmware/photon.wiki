@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure', 'wireshark', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)', '[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)']
+linux - ['[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)', '[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)']
   
-wireshark - ['[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)']
+wireshark - ['[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)']
 
 ### Moderate
   
 linux-rt - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux - ['[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
+linux - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2021-45868](https://nvd.nist.gov/vuln/detail/CVE-2021-45868)']
   
 linux-secure - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
@@ -122,10 +122,6 @@ linux-secure-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 94c50763a
   
 linux-secure-lkcm-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 4dd3aac429444bface093b183461dc40919d26c00c0a1f9269824752ab54a176 , build time : Fri, 10 Dec 2021 23:14:56 UTC
   
-wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
-  
-wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
-  
 linux-aws-4.19.219-1.ph3.x86_64.rpm | size : 17M , sha256 : c7fc4de15105f63dd7e9adff5cd529959ee5adb877fce7c25d85ef520e075c7c , build time : Fri, 10 Dec 2021 23:16:11 UTC
   
 linux-aws-devel-4.19.219-1.ph3.x86_64.rpm | size : 17M , sha256 : 2eea3ee359a5c65ded3dda9a36b19fb481aa8dd167a0f658aa5b01143f7ff99e , build time : Fri, 10 Dec 2021 23:16:11 UTC
@@ -147,3 +143,7 @@ linux-esx-devel-4.19.219-1.ph3.x86_64.rpm | size : 12M , sha256 : 29443226aff14f
 linux-esx-docs-4.19.219-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 1eb9b2dfb0564b32d5249eb0962ec53a744be99891dd920187b35b45c0b29b3e , build time : Fri, 10 Dec 2021 23:13:35 UTC
   
 linux-esx-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 44K , sha256 : 40dd2fc10ad01077153c4bb8bb7d7f567a165cdd4a6c3b2f68736fe1cc50c2b8 , build time : Fri, 10 Dec 2021 23:13:35 UTC
+  
+wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
+  
+wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC

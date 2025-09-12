@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'yarn', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'yarn', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-rt - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
-yarn - ['[CVE-2021-4435](https://nvd.nist.gov/vuln/detail/CVE-2021-4435)']
-  
 linux - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
 linux-secure - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
 linux-aws - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
+  
+yarn - ['[CVE-2021-4435](https://nvd.nist.gov/vuln/detail/CVE-2021-4435)']
   
 linux-esx - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
 
@@ -79,8 +79,6 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.305-4.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.305-4.ph3.x86_64.rpm | size : 372K , sha256 : 9fc5de2db54d985c0846e6d0bc73a0338b908e13a3f5cb1ceade0f841d72ccf6 , build time : Sat, 10 Feb 2024 02:53:12 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.305-4.ph3.x86_64.rpm | size : 380K , sha256 : a895b90ba72eb7203adccb634a1373a65e590135234e0b88bf3fa65462a2d2a2 , build time : Sat, 10 Feb 2024 02:53:12 UTC
-  
-yarn-1.21.1-2.ph3.noarch.rpm | size : 6.3M , sha256 : 62721295a32e38be997b0ae3fa4a2d1da08c1141ed9814abdee1024546b3ae76 , build time : Sat, 10 Feb 2024 02:29:21 UTC
   
 linux-4.19.305-4.ph3.x86_64.rpm | size : 23M , sha256 : 8ec31d2f5d6ef76bbf277e3c317fe67702a53eb098f65c187cec37b03b9a60b0 , build time : Sat, 10 Feb 2024 04:44:25 UTC
   
@@ -195,6 +193,8 @@ linux-aws-hmacgen-4.19.305-3.ph3.x86_64.rpm | size : 32K , sha256 : 2f35017c3e5a
 linux-aws-oprofile-4.19.305-3.ph3.x86_64.rpm | size : 48K , sha256 : c00fe16176bd33017932c36eb1b493d8e95b2ab5bdbb230c50d1fe145ad3f66c , build time : Sat, 10 Feb 2024 02:49:37 UTC
   
 linux-aws-sound-4.19.305-3.ph3.x86_64.rpm | size : 260K , sha256 : 7eb5b34bdc3d4ed429585005674284532b8e2b3929e7533074ed06418515e506 , build time : Sat, 10 Feb 2024 02:49:37 UTC
+  
+yarn-1.21.1-2.ph3.noarch.rpm | size : 6.3M , sha256 : 62721295a32e38be997b0ae3fa4a2d1da08c1141ed9814abdee1024546b3ae76 , build time : Sat, 10 Feb 2024 02:29:21 UTC
   
 linux-esx-4.19.305-4.ph3.x86_64.rpm | size : 12M , sha256 : cb6e389edb9e8ad5e3c7f28f45e4f41a0726d3ae96fc6af77f9e9cd17f5e9cc1 , build time : Sat, 10 Feb 2024 04:43:59 UTC
   

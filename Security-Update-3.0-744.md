@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['tcpdump', 'linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'tcpdump', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
-  
-tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
   
 linux-rt - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
@@ -33,6 +31,8 @@ linux-secure - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-4862
   
 linux-aws - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
+tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
+  
 linux-esx - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
 
 ## Solution
@@ -41,8 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-tcpdump-4.99.4-2.ph3.x86_64.rpm | size : 1000K , sha256 : 1b8746b1186eeac58b3eda2eb144bac5bdf31d0771f1936d5eb154082654800e , build time : Sun, 31 Mar 2024 16:18:06 UTC
   
 linux-rt-4.19.307-4.ph3.x86_64.rpm | size : 21M , sha256 : 64e75904d0cc9cd9b8fff303419ee2fa036e36d0cd5eb84ef01edea0fcce44bd , build time : Sun, 31 Mar 2024 19:25:29 UTC
   
@@ -195,6 +193,8 @@ linux-aws-hmacgen-4.19.307-4.ph3.x86_64.rpm | size : 32K , sha256 : 3be50b6f9d48
 linux-aws-oprofile-4.19.307-4.ph3.x86_64.rpm | size : 48K , sha256 : 30fb93986f5fa534f621f14ad79047a4b0baf07a99dc189409b761f0362e8f0d , build time : Sun, 31 Mar 2024 16:53:35 UTC
   
 linux-aws-sound-4.19.307-4.ph3.x86_64.rpm | size : 264K , sha256 : 76be7b7f520658fdff968c14905cb6780a5f9707098535ac7965afb01b22da82 , build time : Sun, 31 Mar 2024 16:53:35 UTC
+  
+tcpdump-4.99.4-2.ph3.x86_64.rpm | size : 1000K , sha256 : 1b8746b1186eeac58b3eda2eb144bac5bdf31d0771f1936d5eb154082654800e , build time : Sun, 31 Mar 2024 16:18:06 UTC
   
 linux-esx-4.19.307-4.ph3.x86_64.rpm | size : 12M , sha256 : d871a6e8354a0ed778799996691cf76744cbe10e4ddfe97791ad9e98a1faeeb0 , build time : Sun, 31 Mar 2024 19:26:43 UTC
   

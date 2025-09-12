@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-secure', 'wireshark', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -174,10 +174,6 @@ linux-secure-hmacgen-4.19.303-2.ph3.x86_64.rpm | size : 40K , sha256 : 87fba8e73
   
 linux-secure-lkcm-4.19.303-2.ph3.x86_64.rpm | size : 40K , sha256 : 49b5fa1c68f2e135a64c13539125fbc3c1975d60a694cb1114caaaeff38a5b1f , build time : Thu, 25 Jan 2024 20:07:08 UTC
   
-wireshark-3.6.20-1.ph3.x86_64.rpm | size : 31M , sha256 : 7472588ec6b26c426b2a6eb9fa12edb83ad745ee17932476428c4f2a5b2e35ea , build time : Thu, 25 Jan 2024 19:43:01 UTC
-  
-wireshark-devel-3.6.20-1.ph3.x86_64.rpm | size : 1.1M , sha256 : c49831a7a47b1b02b83402a79e969b32d4c8884370a0bb14433c74c63bc1234f , build time : Thu, 25 Jan 2024 19:43:01 UTC
-  
 linux-aws-4.19.303-2.ph3.x86_64.rpm | size : 17M , sha256 : 08496d358306d23e149fabcb1229f41d7717b3117dab996f7c74cb8a5b70b53c , build time : Thu, 25 Jan 2024 20:06:30 UTC
   
 linux-aws-devel-4.19.303-2.ph3.x86_64.rpm | size : 13M , sha256 : b7597f4ae6e0a1f38b594b8e53a0f32b1156e3c59b50473099fe3485a3a4ea41 , build time : Thu, 25 Jan 2024 20:06:30 UTC
@@ -199,3 +195,7 @@ linux-esx-devel-4.19.303-2.ph3.x86_64.rpm | size : 13M , sha256 : 61f75d8dbf80d5
 linux-esx-docs-4.19.303-2.ph3.x86_64.rpm | size : 8.3M , sha256 : 91527c2c78329e5e80eb3cd7e59ce5df559289cf2766327c2dd4ab637026f36d , build time : Thu, 25 Jan 2024 20:05:29 UTC
   
 linux-esx-hmacgen-4.19.303-2.ph3.x86_64.rpm | size : 52K , sha256 : d26e35aa100ef3e56e1ff8b8616a26abcca1959c2699b75fe4098ad9129c7837 , build time : Thu, 25 Jan 2024 20:05:29 UTC
+  
+wireshark-3.6.20-1.ph3.x86_64.rpm | size : 31M , sha256 : 7472588ec6b26c426b2a6eb9fa12edb83ad745ee17932476428c4f2a5b2e35ea , build time : Thu, 25 Jan 2024 19:43:01 UTC
+  
+wireshark-devel-3.6.20-1.ph3.x86_64.rpm | size : 1.1M , sha256 : c49831a7a47b1b02b83402a79e969b32d4c8884370a0bb14433c74c63bc1234f , build time : Thu, 25 Jan 2024 19:43:01 UTC
