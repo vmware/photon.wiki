@@ -37,7 +37,7 @@ postgresql13 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)
   
 postgresql14 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
   
-libssh - ['[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-4878](https://nvd.nist.gov/vuln/detail/CVE-2025-4878)']
+libssh - ['[CVE-2025-4878](https://nvd.nist.gov/vuln/detail/CVE-2025-4878)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)']
 
 ### Moderate
   

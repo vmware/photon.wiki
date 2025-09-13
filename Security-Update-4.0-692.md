@@ -23,11 +23,11 @@ Updates of ['runc', 'linux', 'linux-secure', 'linux-aws'] packages of Photon OS 
 
 ### Moderate
   
-linux - ['[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)', '[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)']
+linux - ['[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)', '[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)']
   
 linux-secure - ['[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)']
   
-linux-aws - ['[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)', '[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)']
+linux-aws - ['[CVE-2024-24855](https://nvd.nist.gov/vuln/detail/CVE-2024-24855)', '[CVE-2024-42246](https://nvd.nist.gov/vuln/detail/CVE-2024-42246)']
 
 ### Low
   
