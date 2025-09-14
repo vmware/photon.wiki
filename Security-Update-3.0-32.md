@@ -23,7 +23,7 @@ Updates of ['libvirt', 'curl', 'openssl'] packages of Photon OS have been releas
 
 ### Critical
   
-curl - ['[CVE-2019-5481](https://nvd.nist.gov/vuln/detail/CVE-2019-5481)', '[CVE-2019-5482](https://nvd.nist.gov/vuln/detail/CVE-2019-5482)']
+curl - ['[CVE-2019-5482](https://nvd.nist.gov/vuln/detail/CVE-2019-5482)', '[CVE-2019-5481](https://nvd.nist.gov/vuln/detail/CVE-2019-5481)']
 
 ### Important
   

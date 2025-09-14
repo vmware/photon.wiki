@@ -27,7 +27,7 @@ openssh - ['[CVE-2023-38408](https://nvd.nist.gov/vuln/detail/CVE-2023-38408)']
 
 ### Important
   
-unzip - ['[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)', '[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)']
+unzip - ['[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)', '[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)']
 
 ### Moderate
   
