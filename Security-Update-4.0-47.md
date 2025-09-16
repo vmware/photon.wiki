@@ -18,55 +18,49 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3-Pygments', 'linux-rt', 'salt3', 'lz4', 'linux-secure', 'linux', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['python3-Pygments', 'salt3', 'lz4', 'linux-secure', 'linux-aws', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-salt3 - ['[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-3197](https://nvd.nist.gov/vuln/detail/CVE-2021-3197)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
+salt3 - ['[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-3197](https://nvd.nist.gov/vuln/detail/CVE-2021-3197)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)']
   
 lz4 - ['[CVE-2021-3520](https://nvd.nist.gov/vuln/detail/CVE-2021-3520)']
 
 ### Important
   
-python3-Pygments - ['[CVE-2021-20270](https://nvd.nist.gov/vuln/detail/CVE-2021-20270)', '[CVE-2021-27291](https://nvd.nist.gov/vuln/detail/CVE-2021-27291)']
+python3-Pygments - ['[CVE-2021-27291](https://nvd.nist.gov/vuln/detail/CVE-2021-27291)', '[CVE-2021-20270](https://nvd.nist.gov/vuln/detail/CVE-2021-20270)']
   
-linux-rt - ['[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+salt3 - ['[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2021-25315](https://nvd.nist.gov/vuln/detail/CVE-2021-25315)', '[CVE-2021-31607](https://nvd.nist.gov/vuln/detail/CVE-2021-31607)']
   
-salt3 - ['[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2021-31607](https://nvd.nist.gov/vuln/detail/CVE-2021-31607)', '[CVE-2021-25315](https://nvd.nist.gov/vuln/detail/CVE-2021-25315)']
+linux-secure - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)']
   
-linux-secure - ['[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-aws - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)']
   
-linux - ['[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-rt - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
   
-linux-aws - ['[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)', '[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)']
-  
-salt3 - ['[CVE-2021-25284](https://nvd.nist.gov/vuln/detail/CVE-2021-25284)', '[CVE-2020-28972](https://nvd.nist.gov/vuln/detail/CVE-2020-28972)']
+salt3 - ['[CVE-2020-28972](https://nvd.nist.gov/vuln/detail/CVE-2020-28972)', '[CVE-2021-25284](https://nvd.nist.gov/vuln/detail/CVE-2021-25284)']
   
 linux-secure - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
   
-linux - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)', '[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)']
-  
 linux-aws - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
+  
+linux-rt - ['[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)', '[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
+  
+linux - ['[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)', '[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 python3-Pygments-2.9.0-1.ph4.noarch.rpm | size : 1.5M , sha256 : 79a7b385c2d77a4b83a7d1ebc02cbb0ebc43deba3c2920722bff06b4abff7789 , build time : Wed, 16 Jun 2021 02:53:32 UTC
-  
-linux-rt-5.10.42-1.ph4.x86_64.rpm | size : 28M , sha256 : 2a94c81d94b30006315846758364c7b1cbdc24bf41b696482b49b92854e86969 , build time : Wed, 16 Jun 2021 04:36:24 UTC
-  
-linux-rt-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : 3544d3a879bfa1adfb989e7b0c3925266e8685a6fee0110c5a65b68387e111f4 , build time : Wed, 16 Jun 2021 02:54:41 UTC
-  
-linux-rt-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 645a44b7ed06d0171a421c6b8d392bf9974643f6a5be41dcd605b52aa119ae5d , build time : Wed, 16 Jun 2021 02:54:41 UTC
   
 salt3-3003-1.ph4.noarch.rpm | size : 9.4M , sha256 : 4141ec5fcc6dc83caca346e0eff785b7f958c3df2db2a87f749206315ab6b26c , build time : Wed, 16 Jun 2021 02:58:40 UTC
   
@@ -95,6 +89,24 @@ linux-secure-5.10.42-1.ph4.x86_64.rpm | size : 26M , sha256 : 8259d42883cc66b7fc
 linux-secure-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : e53b2ccace4e1cee6b2bbf9dbb2551df884560beabef2775f28ed0449645d3c8 , build time : Wed, 16 Jun 2021 02:53:36 UTC
   
 linux-secure-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : bb0dd10739dfebde0d5b8620395a6c9a3adc6fc5a6a297bde6cea20f1b0229ff , build time : Wed, 16 Jun 2021 02:53:36 UTC
+  
+linux-aws-5.10.42-1.ph4.x86_64.rpm | size : 23M , sha256 : 2a5f66573644470372eee1de5a6661b8dec707c5ab2b7b81b496c095a502bbab , build time : Wed, 16 Jun 2021 02:54:33 UTC
+  
+linux-aws-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : 8cf283b0a00efa8a2cc03662ad6d1a9fb331b7813a3b3afe40627ee96ffe3289 , build time : Wed, 16 Jun 2021 02:54:33 UTC
+  
+linux-aws-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 00700b2493f033031dd3930058f15f1db642cd78913dd2918612d530b42f9a2c , build time : Wed, 16 Jun 2021 02:54:33 UTC
+  
+linux-aws-drivers-gpu-5.10.42-1.ph4.x86_64.rpm | size : 2.2M , sha256 : a82bd1fafd3b0d2902f847c46461c77d02aceba241fe6df2e2cfd6aa1b5d55f7 , build time : Wed, 16 Jun 2021 02:54:33 UTC
+  
+linux-aws-oprofile-5.10.42-1.ph4.x86_64.rpm | size : 40K , sha256 : 9d5b702ec3ad1f30753857169c5b6debee6cc02b9f6b14102679dda8f20d7268 , build time : Wed, 16 Jun 2021 02:54:33 UTC
+  
+linux-aws-sound-5.10.42-1.ph4.x86_64.rpm | size : 252K , sha256 : 109c883820d43dfd99ade187b7d11507215afdfcb1dad2f8d0584c387747bf73 , build time : Wed, 16 Jun 2021 02:54:33 UTC
+  
+linux-rt-5.10.42-1.ph4.x86_64.rpm | size : 28M , sha256 : 2a94c81d94b30006315846758364c7b1cbdc24bf41b696482b49b92854e86969 , build time : Wed, 16 Jun 2021 04:36:24 UTC
+  
+linux-rt-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : 3544d3a879bfa1adfb989e7b0c3925266e8685a6fee0110c5a65b68387e111f4 , build time : Wed, 16 Jun 2021 02:54:41 UTC
+  
+linux-rt-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 645a44b7ed06d0171a421c6b8d392bf9974643f6a5be41dcd605b52aa119ae5d , build time : Wed, 16 Jun 2021 02:54:41 UTC
   
 linux-5.10.42-1.ph4.x86_64.rpm | size : 29M , sha256 : 1552feeb20778bd1b75bb7cd225f6e6ec0c50750b400d27decab97290ae7e090 , build time : Wed, 16 Jun 2021 04:38:05 UTC
   
@@ -145,15 +157,3 @@ linux-secure-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : e53b2ccace4e
 linux-secure-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : bb0dd10739dfebde0d5b8620395a6c9a3adc6fc5a6a297bde6cea20f1b0229ff , build time : Wed, 16 Jun 2021 02:53:36 UTC
   
 linux-tools-5.10.42-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 329bdcc63c1beda6ddac7c105168ef7c5b50043a40b04d5e64a02bbc8857dbcf , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-linux-aws-5.10.42-1.ph4.x86_64.rpm | size : 23M , sha256 : 2a5f66573644470372eee1de5a6661b8dec707c5ab2b7b81b496c095a502bbab , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-linux-aws-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : 8cf283b0a00efa8a2cc03662ad6d1a9fb331b7813a3b3afe40627ee96ffe3289 , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-linux-aws-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 00700b2493f033031dd3930058f15f1db642cd78913dd2918612d530b42f9a2c , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-linux-aws-drivers-gpu-5.10.42-1.ph4.x86_64.rpm | size : 2.2M , sha256 : a82bd1fafd3b0d2902f847c46461c77d02aceba241fe6df2e2cfd6aa1b5d55f7 , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-linux-aws-oprofile-5.10.42-1.ph4.x86_64.rpm | size : 40K , sha256 : 9d5b702ec3ad1f30753857169c5b6debee6cc02b9f6b14102679dda8f20d7268 , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-linux-aws-sound-5.10.42-1.ph4.x86_64.rpm | size : 252K , sha256 : 109c883820d43dfd99ade187b7d11507215afdfcb1dad2f8d0584c387747bf73 , build time : Wed, 16 Jun 2021 02:54:33 UTC
