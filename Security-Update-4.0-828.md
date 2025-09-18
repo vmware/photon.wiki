@@ -27,7 +27,7 @@ python3 - ['[CVE-2025-4517](https://nvd.nist.gov/vuln/detail/CVE-2025-4517)']
 
 ### Important
   
-python3 - ['[CVE-2025-4138](https://nvd.nist.gov/vuln/detail/CVE-2025-4138)', '[CVE-2025-4330](https://nvd.nist.gov/vuln/detail/CVE-2025-4330)']
+python3 - ['[CVE-2025-4330](https://nvd.nist.gov/vuln/detail/CVE-2025-4330)', '[CVE-2025-4138](https://nvd.nist.gov/vuln/detail/CVE-2025-4138)']
 
 ### Moderate
   

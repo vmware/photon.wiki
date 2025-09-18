@@ -23,13 +23,13 @@ Updates of ['linux-rt', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS
 
 ### Important
   
-linux-rt - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
+linux-rt - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
   
-linux-aws - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
+linux-aws - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
   
-linux-esx - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
+linux-esx - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
   
-linux - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-39480](https://nvd.nist.gov/vuln/detail/CVE-2024-39480)']
+linux - ['[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-39480](https://nvd.nist.gov/vuln/detail/CVE-2024-39480)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)']
 
 ## Solution
   

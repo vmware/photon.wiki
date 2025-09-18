@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['unbound', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'unbound', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,7 +31,7 @@ linux - ['[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[
   
 unbound - ['[CVE-2024-8508](https://nvd.nist.gov/vuln/detail/CVE-2024-8508)']
   
-linux - ['[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)']
+linux - ['[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)']
 
 ## Solution
   
@@ -39,12 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-unbound-1.21.0-2.ph5.x86_64.rpm | size : 876K , sha256 : 28a13c9e3218bbba31b6a6e1e56d8e00ec479549c4024410571ecf2cc6ffa77f , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
-unbound-devel-1.21.0-2.ph5.x86_64.rpm | size : 20K , sha256 : 5a2c3426ae0e3a87b322829156390fc5423b0475968adad6d377080884e95ae4 , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
-unbound-docs-1.21.0-2.ph5.x86_64.rpm | size : 80K , sha256 : bdb895665eb04ab3a741fd5cfac85433e9cbaafccb36729278ce24f65a795770 , build time : Fri, 25 Oct 2024 12:39:42 UTC
   
 linux-rt-6.1.112-1.ph5.x86_64.rpm | size : 33M , sha256 : a42a625020578c9d3ffc0eba3cc6242d21825269a9ef9948f53c2d9e4bf20df5 , build time : Fri, 25 Oct 2024 13:55:19 UTC
   
@@ -101,6 +95,12 @@ linux-rt-drivers-intel-ice-docs-1.14.9-2.0601112001.ph5.x86_64.rpm | size : 48K 
 linux-rt-drivers-intel-ice-docs-1.9.11-4.0601112001.ph5.x86_64.rpm | size : 12K , sha256 : a581105323c3681f13e6b6178d0f321ba333a04429e5966e2ec99d572b079323 , build time : Fri, 25 Oct 2024 13:30:46 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.112-1.ph5.x86_64.rpm | size : 96K , sha256 : 3a77d624e23d783fc8d7adebd470319331e00e08c847491a349368195f8ab710 , build time : Fri, 25 Oct 2024 12:40:14 UTC
+  
+unbound-1.21.0-2.ph5.x86_64.rpm | size : 876K , sha256 : 28a13c9e3218bbba31b6a6e1e56d8e00ec479549c4024410571ecf2cc6ffa77f , build time : Fri, 25 Oct 2024 12:39:42 UTC
+  
+unbound-devel-1.21.0-2.ph5.x86_64.rpm | size : 20K , sha256 : 5a2c3426ae0e3a87b322829156390fc5423b0475968adad6d377080884e95ae4 , build time : Fri, 25 Oct 2024 12:39:42 UTC
+  
+unbound-docs-1.21.0-2.ph5.x86_64.rpm | size : 80K , sha256 : bdb895665eb04ab3a741fd5cfac85433e9cbaafccb36729278ce24f65a795770 , build time : Fri, 25 Oct 2024 12:39:42 UTC
   
 linux-6.1.112-1.ph5.x86_64.rpm | size : 47M , sha256 : 7cd389118fb13a921f9dd1ce3ba236ede3fc691c5762c6c05e9ef8e751ff2998 , build time : Fri, 25 Oct 2024 13:56:14 UTC
   
