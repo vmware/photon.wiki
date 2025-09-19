@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['curl', 'consul', 'wpa_supplicant', 'openssh', 'libtiff', 'zookeeper'] packages of Photon OS have been released.
+Updates of ['curl', 'zookeeper', 'consul', 'wpa_supplicant', 'openssh', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,13 +27,13 @@ curl - ['[CVE-2019-5436](https://nvd.nist.gov/vuln/detail/CVE-2019-5436)']
 
 ### Moderate
   
+zookeeper - ['[CVE-2019-0201](https://nvd.nist.gov/vuln/detail/CVE-2019-0201)']
+  
 consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
   
 openssh - ['[CVE-2019-6110](https://nvd.nist.gov/vuln/detail/CVE-2019-6110)']
   
 libtiff - ['[CVE-2019-7663](https://nvd.nist.gov/vuln/detail/CVE-2019-7663)']
-  
-zookeeper - ['[CVE-2019-0201](https://nvd.nist.gov/vuln/detail/CVE-2019-0201)']
 
 ### Low
   
@@ -52,6 +52,8 @@ curl-debuginfo-7.61.1-4.ph3.x86_64.rpm | size : 36K , sha256 : 2ff840979eb9b4978
 curl-devel-7.61.1-4.ph3.x86_64.rpm | size : 688K , sha256 : 30d526500e9fbe7030805ca1f29133d0aa829b0134e6a0a41a17d13f15153ec1 , build time : Wed, 05 Jun 2019 03:46:43 UTC
   
 curl-libs-7.61.1-4.ph3.x86_64.rpm | size : 252K , sha256 : 5ba704a45fb6360fdecee67e31b0156acc320d3d319a01e73ba72b84223c85ab , build time : Wed, 05 Jun 2019 03:46:43 UTC
+  
+zookeeper-3.4.14-1.ph3.x86_64.rpm | size : 3.1M , sha256 : 2b656c86e7c5116d06e989fe2ca7780ed3032bab28807285ec2a579d4305b084 , build time : Wed, 05 Jun 2019 03:45:26 UTC
   
 consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
   
@@ -72,5 +74,3 @@ libtiff-4.0.10-4.ph3.x86_64.rpm | size : 428K , sha256 : 98a892b9a227bc08d82da0c
 libtiff-debuginfo-4.0.10-4.ph3.x86_64.rpm | size : 1.2M , sha256 : d39a5f7ff4ad02dbe6051a30b74deeaa524d627d4af9b9e89186a7251bf9c626 , build time : Wed, 05 Jun 2019 03:45:17 UTC
   
 libtiff-devel-4.0.10-4.ph3.x86_64.rpm | size : 564K , sha256 : 602c7b2c1ffe9755fe40e0ec7ba05f4d69fcb22bb43089e40007753401fdfc39 , build time : Wed, 05 Jun 2019 03:45:17 UTC
-  
-zookeeper-3.4.14-1.ph3.x86_64.rpm | size : 3.1M , sha256 : 2b656c86e7c5116d06e989fe2ca7780ed3032bab28807285ec2a579d4305b084 , build time : Wed, 05 Jun 2019 03:45:26 UTC
