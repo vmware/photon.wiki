@@ -31,7 +31,7 @@ syslinux - ['[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)',
 
 ### Moderate
   
-syslinux - ['[CVE-2018-13785](https://nvd.nist.gov/vuln/detail/CVE-2018-13785)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)', '[CVE-2019-6129](https://nvd.nist.gov/vuln/detail/CVE-2019-6129)', '[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)']
+syslinux - ['[CVE-2018-13785](https://nvd.nist.gov/vuln/detail/CVE-2018-13785)', '[CVE-2019-6129](https://nvd.nist.gov/vuln/detail/CVE-2019-6129)', '[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)']
 
 ## Solution
   

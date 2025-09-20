@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['nxtgn-openssl', 'kubernetes-dns', 'calico', 'kubernetes', 'flannel'] packages of Photon OS have been released.
+Updates of ['kubernetes-dns', 'nxtgn-openssl', 'calico', 'kubernetes', 'flannel'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -39,15 +39,15 @@ flannel - ['[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[
 
 ### Moderate
   
-nxtgn-openssl - ['[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)']
-  
 kubernetes-dns - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
   
-calico - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)']
+nxtgn-openssl - ['[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)']
   
-kubernetes - ['[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)', '[CVE-2023-2431](https://nvd.nist.gov/vuln/detail/CVE-2023-2431)', '[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)']
+calico - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2022-28224](https://nvd.nist.gov/vuln/detail/CVE-2022-28224)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)']
   
-flannel - ['[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
+kubernetes - ['[CVE-2023-2431](https://nvd.nist.gov/vuln/detail/CVE-2023-2431)', '[CVE-2023-2727](https://nvd.nist.gov/vuln/detail/CVE-2023-2727)', '[CVE-2023-2728](https://nvd.nist.gov/vuln/detail/CVE-2023-2728)']
+  
+flannel - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)']
 
 ### Low
   
@@ -59,6 +59,8 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+kubernetes-dns-1.22.23-1.ph3.x86_64.rpm | size : 32M , sha256 : 63f38ee14d7625921a24a603c90b942fd5e4c87206566ed339a8f353a881793c , build time : Thu, 10 Aug 2023 15:54:52 UTC
+  
 nxtgn-openssl-1.1.1o-7.ph3.x86_64.rpm | size : 1.9M , sha256 : cc283b2d61622724b72175fc47bd8378bca61df5ea3b38a0ff4b0eb26bb55e25 , build time : Thu, 10 Aug 2023 16:18:00 UTC
   
 nxtgn-openssl-c_rehash-1.1.1o-7.ph3.x86_64.rpm | size : 16K , sha256 : 20b3e6c31feccbb7f1c846d044435b8a1e0e5ee3298da9fe2fcb93bdebc8452a , build time : Thu, 10 Aug 2023 16:18:00 UTC
@@ -66,8 +68,6 @@ nxtgn-openssl-c_rehash-1.1.1o-7.ph3.x86_64.rpm | size : 16K , sha256 : 20b3e6c31
 nxtgn-openssl-devel-1.1.1o-7.ph3.x86_64.rpm | size : 2.1M , sha256 : 274ee3d32fc489ade850c59b58db16211bb51dc8c06fc1e27dc5651d930c36fa , build time : Thu, 10 Aug 2023 16:18:00 UTC
   
 nxtgn-openssl-perl-1.1.1o-7.ph3.x86_64.rpm | size : 16K , sha256 : c97c34e916457a85916240d351c51a5fde7379cbbccac1cc4e9c1e65067117f9 , build time : Thu, 10 Aug 2023 16:18:00 UTC
-  
-kubernetes-dns-1.22.23-1.ph3.x86_64.rpm | size : 32M , sha256 : 63f38ee14d7625921a24a603c90b942fd5e4c87206566ed339a8f353a881793c , build time : Thu, 10 Aug 2023 15:54:52 UTC
   
 calico-3.26.1-1.ph3.x86_64.rpm | size : 20M , sha256 : a1168cde87306f77b392d877aec1a27dbc7c816c60cab67bdc48736aa5d6f714 , build time : Thu, 10 Aug 2023 15:56:24 UTC
   
