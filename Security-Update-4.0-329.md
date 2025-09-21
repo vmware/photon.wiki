@@ -31,7 +31,7 @@ python3 - ['[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)']
   
 containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
   
-cups - ['[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)', '[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
+cups - ['[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)', '[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)']
 
 ## Solution
   
