@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'python3-pydantic', 'libxml2'] packages of Photon OS have been released.
+Updates of ['linux', 'libxml2', 'python3-pydantic'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -80,8 +80,8 @@ linux-secure-docs-5.10.235-6.ph4.x86_64.rpm | size : 7.9M , sha256 : 7162d3cdaf4
   
 linux-tools-5.10.235-6.ph4.x86_64.rpm | size : 1.7M , sha256 : 24ec7931530af3a68af957470ddde070760901006fde3184119774c347f1daac , build time : Thu, 24 Apr 2025 09:51:09 UTC
   
-python3-pydantic-1.10.1-2.ph4.noarch.rpm | size : 252K , sha256 : 12388ecc388cf268eeca647471c9b0e28cca22cac078a289d5d4030d655a5ae8 , build time : Thu, 24 Apr 2025 09:50:37 UTC
-  
 libxml2-2.9.12-16.ph4.x86_64.rpm | size : 640K , sha256 : 7a4910e3d9ddd138bfe4206a9637861751929d8582552067665e0243fae69c90 , build time : Thu, 24 Apr 2025 09:50:37 UTC
   
 libxml2-devel-2.9.12-16.ph4.x86_64.rpm | size : 628K , sha256 : 39cf67938e860157c7e9a75bd82056f68283046bb3e74dae7db23c49d3d051b9 , build time : Thu, 24 Apr 2025 09:50:37 UTC
+  
+python3-pydantic-1.10.1-2.ph4.noarch.rpm | size : 252K , sha256 : 12388ecc388cf268eeca647471c9b0e28cca22cac078a289d5d4030d655a5ae8 , build time : Thu, 24 Apr 2025 09:50:37 UTC
