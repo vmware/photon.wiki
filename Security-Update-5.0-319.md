@@ -31,7 +31,7 @@ linux-rt - ['[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)']
 
 ### Moderate
   
-linux - ['[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2024-39474](https://nvd.nist.gov/vuln/detail/CVE-2024-39474)']
+linux - ['[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2024-39474](https://nvd.nist.gov/vuln/detail/CVE-2024-39474)', '[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)']
   
 linux-esx - ['[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)']
   

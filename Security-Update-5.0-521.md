@@ -18,20 +18,20 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'syslog-ng'] packages of Photon OS have been released.
+Updates of ['syslog-ng', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+syslog-ng - ['[CVE-2024-47619](https://nvd.nist.gov/vuln/detail/CVE-2024-47619)']
+  
 linux - ['[CVE-2024-26739](https://nvd.nist.gov/vuln/detail/CVE-2024-26739)']
   
 linux-esx - ['[CVE-2024-26739](https://nvd.nist.gov/vuln/detail/CVE-2024-26739)']
-  
-syslog-ng - ['[CVE-2024-47619](https://nvd.nist.gov/vuln/detail/CVE-2024-47619)']
 
 ### Moderate
   
-linux - ['[CVE-2025-37820](https://nvd.nist.gov/vuln/detail/CVE-2025-37820)', '[CVE-2025-37879](https://nvd.nist.gov/vuln/detail/CVE-2025-37879)', '[CVE-2025-37808](https://nvd.nist.gov/vuln/detail/CVE-2025-37808)', '[CVE-2025-21839](https://nvd.nist.gov/vuln/detail/CVE-2025-21839)', '[CVE-2025-37836](https://nvd.nist.gov/vuln/detail/CVE-2025-37836)', '[CVE-2025-37884](https://nvd.nist.gov/vuln/detail/CVE-2025-37884)', '[CVE-2025-37885](https://nvd.nist.gov/vuln/detail/CVE-2025-37885)', '[CVE-2025-37797](https://nvd.nist.gov/vuln/detail/CVE-2025-37797)', '[CVE-2025-37823](https://nvd.nist.gov/vuln/detail/CVE-2025-37823)']
+linux - ['[CVE-2025-37884](https://nvd.nist.gov/vuln/detail/CVE-2025-37884)', '[CVE-2025-37836](https://nvd.nist.gov/vuln/detail/CVE-2025-37836)', '[CVE-2025-37808](https://nvd.nist.gov/vuln/detail/CVE-2025-37808)', '[CVE-2025-21839](https://nvd.nist.gov/vuln/detail/CVE-2025-21839)', '[CVE-2025-37797](https://nvd.nist.gov/vuln/detail/CVE-2025-37797)', '[CVE-2025-37885](https://nvd.nist.gov/vuln/detail/CVE-2025-37885)', '[CVE-2025-37879](https://nvd.nist.gov/vuln/detail/CVE-2025-37879)', '[CVE-2025-37823](https://nvd.nist.gov/vuln/detail/CVE-2025-37823)', '[CVE-2025-37820](https://nvd.nist.gov/vuln/detail/CVE-2025-37820)']
   
 linux-esx - ['[CVE-2025-21839](https://nvd.nist.gov/vuln/detail/CVE-2025-21839)']
 
@@ -41,6 +41,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+syslog-ng-4.3.1-10.ph5.x86_64.rpm | size : 992K , sha256 : 6c35a1b943f1655b71a379d652590593c496fc2a69131b6272682fe99ee27d43 , build time : Tue, 13 May 2025 15:25:05 UTC
+  
+syslog-ng-devel-4.3.1-10.ph5.x86_64.rpm | size : 148K , sha256 : 246e665225faae7509efe41668a73e1d7d74571cbb6b21b0e6f152e1e087fcb5 , build time : Tue, 13 May 2025 15:25:05 UTC
   
 linux-6.1.138-1.ph5.x86_64.rpm | size : 47M , sha256 : 8099be2a6c9b7354498ca0bff04e6796bad871e3ce06642b760eb76942a7ac18 , build time : Tue, 13 May 2025 15:25:05 UTC
   
@@ -159,7 +163,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-6.0601138001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-6.0601138001.ph5.x86_64.rpm | size : 456K , sha256 : b93b1106e3ef3597fc629e17ac7d511d2eb0605f2383df7c1387259078bc14ee , build time : Tue, 13 May 2025 16:10:42 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-6.0601138001.ph5.x86_64.rpm | size : 12K , sha256 : 789b194d85b4df88b280d5f908d143b8bde1976f20fb8d25bc2e33095aa92e14 , build time : Tue, 13 May 2025 16:10:42 UTC
-  
-syslog-ng-4.3.1-10.ph5.x86_64.rpm | size : 992K , sha256 : 6c35a1b943f1655b71a379d652590593c496fc2a69131b6272682fe99ee27d43 , build time : Tue, 13 May 2025 15:25:05 UTC
-  
-syslog-ng-devel-4.3.1-10.ph5.x86_64.rpm | size : 148K , sha256 : 246e665225faae7509efe41668a73e1d7d74571cbb6b21b0e6f152e1e087fcb5 , build time : Tue, 13 May 2025 15:25:05 UTC
