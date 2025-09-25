@@ -18,28 +18,28 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python3-pydantic', 'emacs', 'linux-esx', 'libxml2', 'linux'] packages of Photon OS have been released.
+Updates of ['emacs', 'linux', 'linux-esx', 'python3-pydantic', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-emacs - ['[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)']
+emacs - ['[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)']
   
-linux-esx - ['[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2024-35866](https://nvd.nist.gov/vuln/detail/CVE-2024-35866)', '[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)']
+linux - ['[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)', '[CVE-2024-35866](https://nvd.nist.gov/vuln/detail/CVE-2024-35866)']
+  
+linux-esx - ['[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2024-35866](https://nvd.nist.gov/vuln/detail/CVE-2024-35866)']
   
 libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
-  
-linux - ['[CVE-2025-21714](https://nvd.nist.gov/vuln/detail/CVE-2025-21714)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2024-35866](https://nvd.nist.gov/vuln/detail/CVE-2024-35866)', '[CVE-2025-21759](https://nvd.nist.gov/vuln/detail/CVE-2025-21759)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)']
 
 ### Moderate
   
-python3-pydantic - ['[CVE-2024-3772](https://nvd.nist.gov/vuln/detail/CVE-2024-3772)']
-  
 emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
   
-linux-esx - ['[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)']
+linux - ['[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)', '[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2025-22015](https://nvd.nist.gov/vuln/detail/CVE-2025-22015)']
   
-linux - ['[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2025-22015](https://nvd.nist.gov/vuln/detail/CVE-2025-22015)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)']
+linux-esx - ['[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)', '[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)']
+  
+python3-pydantic - ['[CVE-2024-3772](https://nvd.nist.gov/vuln/detail/CVE-2024-3772)']
 
 ### Low
   
@@ -49,34 +49,10 @@ emacs - ['[CVE-2024-30204](https://nvd.nist.gov/vuln/detail/CVE-2024-30204)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-python3-pydantic-1.10.1-3.ph5.noarch.rpm | size : 332K , sha256 : ae94a5248b9cd17e8ca5feda4ab5a1e1e5b28d6a06e060ecc08e71629cf83ba5 , build time : Thu, 24 Apr 2025 12:41:51 UTC
-  
 emacs-30.1-1.ph5.x86_64.rpm | size : 41M , sha256 : c3f02889080e11180f2955f1035dca50938e2ddc0a582cd46409a923706511f5 , build time : Thu, 24 Apr 2025 12:41:54 UTC
-  
-linux-esx-6.1.133-1.ph5.x86_64.rpm | size : 16M , sha256 : ff42cfd56f1f39a2c141015c4b30c037511ea8e3e9639ecd8d2e6df74407be63 , build time : Thu, 24 Apr 2025 12:42:24 UTC
-  
-linux-esx-devel-6.1.133-1.ph5.x86_64.rpm | size : 12M , sha256 : a92afbe4b132db235e7fc041e56b2db473e2f846007ba17495f4ff1b2c9f98e8 , build time : Thu, 24 Apr 2025 12:42:24 UTC
-  
-linux-esx-docs-6.1.133-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 9dc03551b83e2019f7639d5952c804d7e50bf35d7be68823204558d8a5f7ff14 , build time : Thu, 24 Apr 2025 12:42:24 UTC
-  
-linux-esx-drivers-intel-i40e-2.22.18-6.0601133001.ph5.x86_64.rpm | size : 228K , sha256 : 9f03ce31f8ba82b1155b13565cee72fee01b0270af1fd896e1aea21fef92cfa0 , build time : Thu, 24 Apr 2025 13:22:13 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.22.18-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : 1213978e24924366ce0df33aecf14edc2f5d111c32eb3a34333fe36693b0bc0d , build time : Thu, 24 Apr 2025 13:22:13 UTC
-  
-linux-esx-drivers-intel-iavf-4.9.5-6.0601133001.ph5.x86_64.rpm | size : 96K , sha256 : 13593a607ce3e3f5fc3fbf4bcf8529859519a5b497a2e0c8c1794693ec34c45b , build time : Thu, 24 Apr 2025 13:22:13 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.9.5-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : aceccf944110aef89c74414b75e58cf373cd8a3976a633a1a1c9fcd88b2fb471 , build time : Thu, 24 Apr 2025 13:22:13 UTC
-  
-linux-esx-drivers-intel-ice-1.13.7-6.0601133001.ph5.x86_64.rpm | size : 456K , sha256 : 2753ebd4419d2fc10405cfe047063ecd54380fabb2fcf7e8521a9381e53a4184 , build time : Thu, 24 Apr 2025 13:22:13 UTC
-  
-linux-esx-drivers-intel-ice-docs-1.13.7-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : 14115cd7995994f2933aaf3fa2c9d249919cd939214eb26420038d95408e004d , build time : Thu, 24 Apr 2025 13:22:13 UTC
-  
-libxml2-2.12.10-2.ph5.x86_64.rpm | size : 608K , sha256 : e02761e94012acab57f57b8eb0526980167d4f30223ef92426a5d88b41b10d24 , build time : Thu, 24 Apr 2025 12:41:51 UTC
-  
-libxml2-devel-2.12.10-2.ph5.x86_64.rpm | size : 372K , sha256 : cde95b2d0aa950fe485ccf15752ec66d42621a8e1f33205c0ff3443043e9d302 , build time : Thu, 24 Apr 2025 12:41:51 UTC
   
 linux-6.1.133-1.ph5.x86_64.rpm | size : 47M , sha256 : e070c3825ba27a8f7830b00d46edf81d2ed68b76733df58b34bdbe5fa46d11c0 , build time : Thu, 24 Apr 2025 12:42:24 UTC
   
@@ -177,3 +153,27 @@ linux-rt-drivers-intel-ice-docs-1.9.11-6.0601133001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.133-1.ph5.x86_64.rpm | size : 104K , sha256 : 88de9ff7ee8117ceff32ed450ea3177776e5ebc10683a8cc395e8f98713ceea5 , build time : Thu, 24 Apr 2025 12:44:33 UTC
   
 linux-tools-6.1.133-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 53526e226df3e9fe6069f7bb9197b804e40e0aa195e178efbe647b3664649bdd , build time : Thu, 24 Apr 2025 12:42:24 UTC
+  
+linux-esx-6.1.133-1.ph5.x86_64.rpm | size : 16M , sha256 : ff42cfd56f1f39a2c141015c4b30c037511ea8e3e9639ecd8d2e6df74407be63 , build time : Thu, 24 Apr 2025 12:42:24 UTC
+  
+linux-esx-devel-6.1.133-1.ph5.x86_64.rpm | size : 12M , sha256 : a92afbe4b132db235e7fc041e56b2db473e2f846007ba17495f4ff1b2c9f98e8 , build time : Thu, 24 Apr 2025 12:42:24 UTC
+  
+linux-esx-docs-6.1.133-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 9dc03551b83e2019f7639d5952c804d7e50bf35d7be68823204558d8a5f7ff14 , build time : Thu, 24 Apr 2025 12:42:24 UTC
+  
+linux-esx-drivers-intel-i40e-2.22.18-6.0601133001.ph5.x86_64.rpm | size : 228K , sha256 : 9f03ce31f8ba82b1155b13565cee72fee01b0270af1fd896e1aea21fef92cfa0 , build time : Thu, 24 Apr 2025 13:22:13 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.22.18-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : 1213978e24924366ce0df33aecf14edc2f5d111c32eb3a34333fe36693b0bc0d , build time : Thu, 24 Apr 2025 13:22:13 UTC
+  
+linux-esx-drivers-intel-iavf-4.9.5-6.0601133001.ph5.x86_64.rpm | size : 96K , sha256 : 13593a607ce3e3f5fc3fbf4bcf8529859519a5b497a2e0c8c1794693ec34c45b , build time : Thu, 24 Apr 2025 13:22:13 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.9.5-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : aceccf944110aef89c74414b75e58cf373cd8a3976a633a1a1c9fcd88b2fb471 , build time : Thu, 24 Apr 2025 13:22:13 UTC
+  
+linux-esx-drivers-intel-ice-1.13.7-6.0601133001.ph5.x86_64.rpm | size : 456K , sha256 : 2753ebd4419d2fc10405cfe047063ecd54380fabb2fcf7e8521a9381e53a4184 , build time : Thu, 24 Apr 2025 13:22:13 UTC
+  
+linux-esx-drivers-intel-ice-docs-1.13.7-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : 14115cd7995994f2933aaf3fa2c9d249919cd939214eb26420038d95408e004d , build time : Thu, 24 Apr 2025 13:22:13 UTC
+  
+python3-pydantic-1.10.1-3.ph5.noarch.rpm | size : 332K , sha256 : ae94a5248b9cd17e8ca5feda4ab5a1e1e5b28d6a06e060ecc08e71629cf83ba5 , build time : Thu, 24 Apr 2025 12:41:51 UTC
+  
+libxml2-2.12.10-2.ph5.x86_64.rpm | size : 608K , sha256 : e02761e94012acab57f57b8eb0526980167d4f30223ef92426a5d88b41b10d24 , build time : Thu, 24 Apr 2025 12:41:51 UTC
+  
+libxml2-devel-2.12.10-2.ph5.x86_64.rpm | size : 372K , sha256 : cde95b2d0aa950fe485ccf15752ec66d42621a8e1f33205c0ff3443043e9d302 , build time : Thu, 24 Apr 2025 12:41:51 UTC

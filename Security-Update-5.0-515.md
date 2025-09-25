@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0515
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2025-05-02
   
@@ -23,11 +23,7 @@ Updates of ['python3-jinja2', 'openssh'] packages of Photon OS have been release
 
 ### Important
   
-python3-jinja2 - ['[CVE-2024-56201](https://nvd.nist.gov/vuln/detail/CVE-2024-56201)', '[CVE-2024-56326](https://nvd.nist.gov/vuln/detail/CVE-2024-56326)']
-
-### Moderate
-  
-python3-jinja2 - ['[CVE-2025-27516](https://nvd.nist.gov/vuln/detail/CVE-2025-27516)']
+python3-jinja2 - ['[CVE-2024-56201](https://nvd.nist.gov/vuln/detail/CVE-2024-56201)', '[CVE-2025-27516](https://nvd.nist.gov/vuln/detail/CVE-2025-27516)', '[CVE-2024-56326](https://nvd.nist.gov/vuln/detail/CVE-2024-56326)']
 
 ### Low
   

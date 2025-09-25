@@ -23,7 +23,7 @@ Updates of ['dnsmasq', 'apache-tomcat9', 'libxml2'] packages of Photon OS have b
 
 ### Important
   
-dnsmasq - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)']
+dnsmasq - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
   
 apache-tomcat9 - ['[CVE-2023-46589](https://nvd.nist.gov/vuln/detail/CVE-2023-46589)']
   

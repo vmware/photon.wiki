@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0611
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-09-02
   
@@ -21,11 +21,13 @@ Affected Release: 5.0
 Updates of ['vim', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+containerd - ['[CVE-2024-40635](https://nvd.nist.gov/vuln/detail/CVE-2024-40635)']
+
 ### Moderate
   
 vim - ['[CVE-2025-9390](https://nvd.nist.gov/vuln/detail/CVE-2025-9390)']
-  
-containerd - ['[CVE-2024-40635](https://nvd.nist.gov/vuln/detail/CVE-2024-40635)']
 
 ## Solution
   
