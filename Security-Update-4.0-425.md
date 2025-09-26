@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['cups', 'runc', 'falco', 'tar'] packages of Photon OS have been released.
+Updates of ['cups', 'runc', 'tar', 'falco'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-falco - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)']
+falco - ['[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)']
 
 ### Important
   
-cups - ['[CVE-2018-4182](https://nvd.nist.gov/vuln/detail/CVE-2018-4182)', '[CVE-2018-6553](https://nvd.nist.gov/vuln/detail/CVE-2018-6553)', '[CVE-2018-4183](https://nvd.nist.gov/vuln/detail/CVE-2018-4183)', '[CVE-2018-4180](https://nvd.nist.gov/vuln/detail/CVE-2018-4180)']
+cups - ['[CVE-2018-4183](https://nvd.nist.gov/vuln/detail/CVE-2018-4183)', '[CVE-2018-4182](https://nvd.nist.gov/vuln/detail/CVE-2018-4182)', '[CVE-2018-4180](https://nvd.nist.gov/vuln/detail/CVE-2018-4180)', '[CVE-2018-6553](https://nvd.nist.gov/vuln/detail/CVE-2018-6553)']
   
-falco - ['[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)']
+falco - ['[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)']
 
 ### Moderate
   
@@ -37,9 +37,9 @@ cups - ['[CVE-2018-4181](https://nvd.nist.gov/vuln/detail/CVE-2018-4181)']
   
 runc - ['[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)']
   
-falco - ['[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)']
-  
 tar - ['[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)']
+  
+falco - ['[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)']
 
 ## Solution
   
@@ -55,6 +55,6 @@ runc-1.1.4-9.ph4.x86_64.rpm | size : 3.1M , sha256 : 59400928914dd5cf31e8b493c70
   
 runc-doc-1.1.4-9.ph4.x86_64.rpm | size : 20K , sha256 : 78e66b5d3b3bb5928207256f386bba5988009656aba2cebfb8bdc3248676f532 , build time : Wed, 12 Jul 2023 02:58:25 UTC
   
-falco-0.35.0-4.0510183001.ph4.x86_64.rpm | size : 11M , sha256 : 46a2f11395f38590165a3bdfd0c689f0a90419a4f7fb4dff63d7056dde66e0b6 , build time : Wed, 12 Jul 2023 02:58:52 UTC
-  
 tar-1.34-3.ph4.x86_64.rpm | size : 924K , sha256 : 4a7fd059bb98a9b0c067c33b0b631c2f4dfda3ab06d74a253f7d466a4ac2f2ed , build time : Wed, 12 Jul 2023 02:56:34 UTC
+  
+falco-0.35.0-4.0510183001.ph4.x86_64.rpm | size : 11M , sha256 : 46a2f11395f38590165a3bdfd0c689f0a90419a4f7fb4dff63d7056dde66e0b6 , build time : Wed, 12 Jul 2023 02:58:52 UTC

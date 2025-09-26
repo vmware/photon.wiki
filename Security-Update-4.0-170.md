@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['vim', 'protobuf'] packages of Photon OS have been released.
+Updates of ['protobuf', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,10 +35,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-vim-8.2.4646-1.ph4.x86_64.rpm | size : 1.6M , sha256 : a37eb13b6c2a5dae156a9fefe0b50663c3c78f69ab35bbf7c9c89cf8841b2853 , build time : Thu, 07 Apr 2022 02:53:18 UTC
-  
-vim-extra-8.2.4646-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 176183b71077e1c8dfb77bfb2a626901477e9ef34882f3bad97f6eae59ab3116 , build time : Thu, 07 Apr 2022 02:53:18 UTC
-  
 protobuf-3.19.4-1.ph4.x86_64.rpm | size : 2.0M , sha256 : f7cf99ae2a47697e446ba76638d9f2ec5dc06f217b4c903f3448b5e491bab2f2 , build time : Thu, 07 Apr 2022 02:53:24 UTC
   
 protobuf-c-1.3.3-3.ph4.x86_64.rpm | size : 108K , sha256 : 63bdec113e2bdf500569dd60d685b3d812afc8bbf0df39b63e1f7c97957fb27f , build time : Thu, 07 Apr 2022 03:47:56 UTC
@@ -54,3 +50,7 @@ protobuf-java-3.19.4-1.ph4.x86_64.rpm | size : 1.6M , sha256 : bd2f47bd92ee7b867
 protobuf-python3-3.19.4-1.ph4.x86_64.rpm | size : 216K , sha256 : 13a856262f814f30f2a944619d84a91c2eba466fc73c20d61666b2af6c7bf8b5 , build time : Thu, 07 Apr 2022 02:53:24 UTC
   
 protobuf-static-3.19.4-1.ph4.x86_64.rpm | size : 2.1M , sha256 : eca824f059de7b2824a166f4ec6333edbb685f187d6d32a1228aeb4c14b1bb59 , build time : Thu, 07 Apr 2022 02:53:24 UTC
+  
+vim-8.2.4646-1.ph4.x86_64.rpm | size : 1.6M , sha256 : a37eb13b6c2a5dae156a9fefe0b50663c3c78f69ab35bbf7c9c89cf8841b2853 , build time : Thu, 07 Apr 2022 02:53:18 UTC
+  
+vim-extra-8.2.4646-1.ph4.x86_64.rpm | size : 7.1M , sha256 : 176183b71077e1c8dfb77bfb2a626901477e9ef34882f3bad97f6eae59ab3116 , build time : Thu, 07 Apr 2022 02:53:18 UTC
