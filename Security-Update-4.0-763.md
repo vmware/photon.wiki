@@ -27,7 +27,7 @@ linux - ['[CVE-2024-35868](https://nvd.nist.gov/vuln/detail/CVE-2024-35868)', '[
 
 ### Moderate
   
-linux - ['[CVE-2024-35878](https://nvd.nist.gov/vuln/detail/CVE-2024-35878)', '[CVE-2024-35865](https://nvd.nist.gov/vuln/detail/CVE-2024-35865)']
+linux - ['[CVE-2024-35865](https://nvd.nist.gov/vuln/detail/CVE-2024-35865)', '[CVE-2024-35878](https://nvd.nist.gov/vuln/detail/CVE-2024-35878)']
 
 ## Solution
   

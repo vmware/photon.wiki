@@ -31,7 +31,7 @@ fuse-overlayfs-snapshotter - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail
 
 ### Moderate
   
-fuse-overlayfs-snapshotter - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)', '[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)']
+fuse-overlayfs-snapshotter - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)', '[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
 
 ## Solution
   
