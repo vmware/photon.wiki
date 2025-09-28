@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0706
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-10-24
   
@@ -23,11 +23,7 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-41014](https://nvd.nist.gov/vuln/detail/CVE-2024-41014)']
-
-### Moderate
-  
-linux - ['[CVE-2024-41013](https://nvd.nist.gov/vuln/detail/CVE-2024-41013)']
+linux - ['[CVE-2024-41014](https://nvd.nist.gov/vuln/detail/CVE-2024-41014)', '[CVE-2024-41013](https://nvd.nist.gov/vuln/detail/CVE-2024-41013)']
 
 ## Solution
   

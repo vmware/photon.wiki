@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0391
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-11-05
   
@@ -23,15 +23,9 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-41014](https://nvd.nist.gov/vuln/detail/CVE-2024-41014)']
+linux - ['[CVE-2024-41014](https://nvd.nist.gov/vuln/detail/CVE-2024-41014)', '[CVE-2024-41013](https://nvd.nist.gov/vuln/detail/CVE-2024-41013)']
   
-linux-esx - ['[CVE-2024-41014](https://nvd.nist.gov/vuln/detail/CVE-2024-41014)']
-
-### Moderate
-  
-linux - ['[CVE-2024-41013](https://nvd.nist.gov/vuln/detail/CVE-2024-41013)']
-  
-linux-esx - ['[CVE-2024-41013](https://nvd.nist.gov/vuln/detail/CVE-2024-41013)']
+linux-esx - ['[CVE-2024-41014](https://nvd.nist.gov/vuln/detail/CVE-2024-41014)', '[CVE-2024-41013](https://nvd.nist.gov/vuln/detail/CVE-2024-41013)']
 
 ## Solution
   
