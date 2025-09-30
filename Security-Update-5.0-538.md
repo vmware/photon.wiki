@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'vim', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-esx - ['[CVE-2024-46813](https://nvd.nist.gov/vuln/detail/CVE-2024-46813)']
   
-vim - ['[CVE-2025-27423](https://nvd.nist.gov/vuln/detail/CVE-2025-27423)']
-  
 linux - ['[CVE-2024-46813](https://nvd.nist.gov/vuln/detail/CVE-2024-46813)']
+  
+vim - ['[CVE-2025-27423](https://nvd.nist.gov/vuln/detail/CVE-2025-27423)']
 
 ### Moderate
   
@@ -57,10 +57,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-6.0601141002.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-6.0601141002.ph5.x86_64.rpm | size : 456K , sha256 : a6393c49c2ce63a0eebcf18ca7f1b424bd70aa4b007de5f1e3798ee6a26cb07e , build time : Tue, 24 Jun 2025 08:21:04 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-6.0601141002.ph5.x86_64.rpm | size : 12K , sha256 : df5efa09c28d0faa36572617e59ca3ccbcc307eb80a438f513b9dc61861ef847 , build time : Tue, 24 Jun 2025 08:21:04 UTC
-  
-vim-9.1.1473-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 19c299a1e1aadbf6304974f0709f29263d2fde641b001e82711766395577f93e , build time : Tue, 24 Jun 2025 07:42:14 UTC
-  
-vim-extra-9.1.1473-1.ph5.x86_64.rpm | size : 8.1M , sha256 : aa86c2fd1a37c7d7e526ba2ade9f1e33a5f89f861ca30d222a8ad2d89c68e388 , build time : Tue, 24 Jun 2025 07:42:14 UTC
   
 linux-6.1.141-2.ph5.x86_64.rpm | size : 47M , sha256 : a8a7489d626683e5dc5ffdd21ac3c05177c65ff6a8846518f724896c525dfae7 , build time : Tue, 24 Jun 2025 07:42:37 UTC
   
@@ -105,3 +101,7 @@ linux-esx-drivers-intel-ice-docs-1.13.7-6.0601141002.ph5.x86_64.rpm | size : 12K
 linux-python3-perf-6.1.141-2.ph5.x86_64.rpm | size : 212K , sha256 : d1c4a0e0af042558338fb28a74db0cdb1090adfaf2c297bf859b675739e96e92 , build time : Tue, 24 Jun 2025 07:42:37 UTC
   
 linux-tools-6.1.141-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 3328bef6220e93c9d392f353c1c9a9970b211d824341f111e4218de58207118a , build time : Tue, 24 Jun 2025 07:42:37 UTC
+  
+vim-9.1.1473-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 19c299a1e1aadbf6304974f0709f29263d2fde641b001e82711766395577f93e , build time : Tue, 24 Jun 2025 07:42:14 UTC
+  
+vim-extra-9.1.1473-1.ph5.x86_64.rpm | size : 8.1M , sha256 : aa86c2fd1a37c7d7e526ba2ade9f1e33a5f89f861ca30d222a8ad2d89c68e388 , build time : Tue, 24 Jun 2025 07:42:14 UTC
