@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0726
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2024-12-17
   
@@ -21,9 +21,11 @@ Affected Release: 4.0
 Updates of ['cups', 'squid'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 cups - ['[CVE-2024-47175](https://nvd.nist.gov/vuln/detail/CVE-2024-47175)']
+
+### Important
   
 squid - ['[CVE-2024-45802](https://nvd.nist.gov/vuln/detail/CVE-2024-45802)']
 

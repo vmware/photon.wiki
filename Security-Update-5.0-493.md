@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'apache-tomcat10', 'linux-esx', 'apache-tomcat9'] packages of Photon OS have been released.
+Updates of ['apache-tomcat9', 'apache-tomcat10', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-apache-tomcat10 - ['[CVE-2025-24813](https://nvd.nist.gov/vuln/detail/CVE-2025-24813)']
-  
 apache-tomcat9 - ['[CVE-2025-24813](https://nvd.nist.gov/vuln/detail/CVE-2025-24813)']
+  
+apache-tomcat10 - ['[CVE-2025-24813](https://nvd.nist.gov/vuln/detail/CVE-2025-24813)']
 
 ### Important
   
@@ -39,6 +39,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+apache-tomcat9-9.0.98-2.ph5.noarch.rpm | size : 9.1M , sha256 : e9d6cd372d1f8c48b5414dfffca241c7bee67b868dfdea1c0cd38037c17149e6 , build time : Wed, 02 Apr 2025 07:40:20 UTC
+  
+apache-tomcat9-webapps-9.0.98-2.ph5.noarch.rpm | size : 104K , sha256 : 7c19887b009a786eee34afdf4265640882d9d761b1673439e8ab7d4a5751895d , build time : Wed, 02 Apr 2025 07:40:20 UTC
   
 linux-6.1.131-1.ph5.x86_64.rpm | size : 47M , sha256 : 2bdb90de1fc04250fc21b964b21dce8d9b957c2262e7023f85adda1ead3bf21e , build time : Wed, 02 Apr 2025 07:40:23 UTC
   
@@ -157,7 +161,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-6.0601131001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-6.0601131001.ph5.x86_64.rpm | size : 456K , sha256 : 2b009e8fa23282df734861edd4d0adfcfe3252cc7cb3ba2cb8c828ac0b1c1852 , build time : Wed, 02 Apr 2025 08:23:04 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-6.0601131001.ph5.x86_64.rpm | size : 12K , sha256 : 1f8c506f1d4932b719abfb8168677f21db13b5189b598f24720194abe586ce0d , build time : Wed, 02 Apr 2025 08:23:04 UTC
-  
-apache-tomcat9-9.0.98-2.ph5.noarch.rpm | size : 9.1M , sha256 : e9d6cd372d1f8c48b5414dfffca241c7bee67b868dfdea1c0cd38037c17149e6 , build time : Wed, 02 Apr 2025 07:40:20 UTC
-  
-apache-tomcat9-webapps-9.0.98-2.ph5.noarch.rpm | size : 104K , sha256 : 7c19887b009a786eee34afdf4265640882d9d761b1673439e8ab7d4a5751895d , build time : Wed, 02 Apr 2025 07:40:20 UTC

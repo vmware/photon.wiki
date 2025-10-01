@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0759
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2025-02-24
   
@@ -21,13 +21,11 @@ Affected Release: 4.0
 Updates of ['gnutls', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-linux - ['[CVE-2024-27415](https://nvd.nist.gov/vuln/detail/CVE-2024-27415)']
-
 ### Moderate
   
 gnutls - ['[CVE-2024-12243](https://nvd.nist.gov/vuln/detail/CVE-2024-12243)']
+  
+linux - ['[CVE-2024-27415](https://nvd.nist.gov/vuln/detail/CVE-2024-27415)']
 
 ## Solution
   
