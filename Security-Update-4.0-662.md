@@ -18,41 +18,31 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'linux', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-python3 - ['[CVE-2024-4032](https://nvd.nist.gov/vuln/detail/CVE-2024-4032)']
+linux-secure - ['[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)']
   
 linux-aws - ['[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)']
   
 linux - ['[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)']
   
-linux-secure - ['[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)']
+python3 - ['[CVE-2024-4032](https://nvd.nist.gov/vuln/detail/CVE-2024-4032)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-python3-3.10.11-9.ph4.x86_64.rpm | size : 1.4M , sha256 : e078ab26a90badae3add7eab4d3b57dd7b09aa195e46901c7dde858dbcb9453a , build time : Fri, 02 Aug 2024 04:48:05 UTC
+linux-secure-5.10.222-2.ph4.x86_64.rpm | size : 26M , sha256 : 0f26b2488b9e285f9613a2485f3f072f54dad3e05572a27fab3ed99062cc8ef8 , build time : Fri, 02 Aug 2024 06:15:09 UTC
   
-python3-curses-3.10.11-9.ph4.x86_64.rpm | size : 64K , sha256 : 37956c1874a08b6899c39ddd522c896a362945058706971f90590f65b4d0e3ea , build time : Fri, 02 Aug 2024 04:48:05 UTC
+linux-secure-devel-5.10.222-2.ph4.x86_64.rpm | size : 12M , sha256 : 9030140a1fb7c64b37227844f80afeba86ad2233cfe9ef51a9222d363e383d8f , build time : Fri, 02 Aug 2024 04:56:18 UTC
   
-python3-devel-3.10.11-9.ph4.x86_64.rpm | size : 188K , sha256 : 957eb9dbc1ca50b2ca3a835c0c1dd8215e00112acecb63b79a0c5093902ff4c2 , build time : Fri, 02 Aug 2024 04:48:05 UTC
-  
-python3-libs-3.10.11-9.ph4.x86_64.rpm | size : 8.1M , sha256 : 88b77a9bf8713b66a6ef095677a957b33106e25ececf8e5838e136ec1be16d89 , build time : Fri, 02 Aug 2024 04:48:05 UTC
-  
-python3-macros-3.10.11-9.ph4.noarch.rpm | size : 16K , sha256 : de241dc21dfd311ccaf2510529ffad64d75935ecc2d1b4f6999320c1acfd2f74 , build time : Fri, 02 Aug 2024 04:48:05 UTC
-  
-python3-test-3.10.11-9.ph4.x86_64.rpm | size : 3.2M , sha256 : 920030e038ebdd89be7d64d18940655191f36d594e068ccd78eaf8d76d49705f , build time : Fri, 02 Aug 2024 04:48:05 UTC
-  
-python3-tools-3.10.11-9.ph4.x86_64.rpm | size : 148K , sha256 : b95baecb8edf68926234c97c70f44a888d7ac2e0c282a2b0491613c2ec4f4a28 , build time : Fri, 02 Aug 2024 04:48:05 UTC
-  
-python3-xml-3.10.11-9.ph4.x86_64.rpm | size : 100K , sha256 : ab5fd4865f24cef4f5dc74ca5d0175b548b8cfd7315d4d6fe0c6dfc3ae09a82c , build time : Fri, 02 Aug 2024 04:48:05 UTC
+linux-secure-docs-5.10.222-2.ph4.x86_64.rpm | size : 7.8M , sha256 : c1d186f637776556ea019ca2ed3eba25ffff104a1eab3ac42c33af36c357341b , build time : Fri, 02 Aug 2024 04:56:18 UTC
   
 linux-aws-5.10.222-2.ph4.x86_64.rpm | size : 25M , sha256 : 12ea68e9e1fd3ac8d88b6f41205309991f84bdd5cad89117a340aec597a74de4 , build time : Fri, 02 Aug 2024 04:56:21 UTC
   
@@ -108,8 +98,18 @@ linux-secure-docs-5.10.222-2.ph4.x86_64.rpm | size : 7.8M , sha256 : c1d186f6377
   
 linux-tools-5.10.222-2.ph4.x86_64.rpm | size : 1.7M , sha256 : ae6dc68a9790f413c78fc23b4dd4253e9c3e11e3c3ddc8c6d799348579c7e8a7 , build time : Fri, 02 Aug 2024 04:56:21 UTC
   
-linux-secure-5.10.222-2.ph4.x86_64.rpm | size : 26M , sha256 : 0f26b2488b9e285f9613a2485f3f072f54dad3e05572a27fab3ed99062cc8ef8 , build time : Fri, 02 Aug 2024 06:15:09 UTC
+python3-3.10.11-9.ph4.x86_64.rpm | size : 1.4M , sha256 : e078ab26a90badae3add7eab4d3b57dd7b09aa195e46901c7dde858dbcb9453a , build time : Fri, 02 Aug 2024 04:48:05 UTC
   
-linux-secure-devel-5.10.222-2.ph4.x86_64.rpm | size : 12M , sha256 : 9030140a1fb7c64b37227844f80afeba86ad2233cfe9ef51a9222d363e383d8f , build time : Fri, 02 Aug 2024 04:56:18 UTC
+python3-curses-3.10.11-9.ph4.x86_64.rpm | size : 64K , sha256 : 37956c1874a08b6899c39ddd522c896a362945058706971f90590f65b4d0e3ea , build time : Fri, 02 Aug 2024 04:48:05 UTC
   
-linux-secure-docs-5.10.222-2.ph4.x86_64.rpm | size : 7.8M , sha256 : c1d186f637776556ea019ca2ed3eba25ffff104a1eab3ac42c33af36c357341b , build time : Fri, 02 Aug 2024 04:56:18 UTC
+python3-devel-3.10.11-9.ph4.x86_64.rpm | size : 188K , sha256 : 957eb9dbc1ca50b2ca3a835c0c1dd8215e00112acecb63b79a0c5093902ff4c2 , build time : Fri, 02 Aug 2024 04:48:05 UTC
+  
+python3-libs-3.10.11-9.ph4.x86_64.rpm | size : 8.1M , sha256 : 88b77a9bf8713b66a6ef095677a957b33106e25ececf8e5838e136ec1be16d89 , build time : Fri, 02 Aug 2024 04:48:05 UTC
+  
+python3-macros-3.10.11-9.ph4.noarch.rpm | size : 16K , sha256 : de241dc21dfd311ccaf2510529ffad64d75935ecc2d1b4f6999320c1acfd2f74 , build time : Fri, 02 Aug 2024 04:48:05 UTC
+  
+python3-test-3.10.11-9.ph4.x86_64.rpm | size : 3.2M , sha256 : 920030e038ebdd89be7d64d18940655191f36d594e068ccd78eaf8d76d49705f , build time : Fri, 02 Aug 2024 04:48:05 UTC
+  
+python3-tools-3.10.11-9.ph4.x86_64.rpm | size : 148K , sha256 : b95baecb8edf68926234c97c70f44a888d7ac2e0c282a2b0491613c2ec4f4a28 , build time : Fri, 02 Aug 2024 04:48:05 UTC
+  
+python3-xml-3.10.11-9.ph4.x86_64.rpm | size : 100K , sha256 : ab5fd4865f24cef4f5dc74ca5d0175b548b8cfd7315d4d6fe0c6dfc3ae09a82c , build time : Fri, 02 Aug 2024 04:48:05 UTC

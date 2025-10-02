@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat9', 'bcc', 'expat', 'bpftrace'] packages of Photon OS have been released.
+Updates of ['bpftrace', 'apache-tomcat9', 'bcc', 'expat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,15 +33,17 @@ expat - ['[CVE-2024-50602](https://nvd.nist.gov/vuln/detail/CVE-2024-50602)']
 
 ### Low
   
-bcc - ['[CVE-2024-2314](https://nvd.nist.gov/vuln/detail/CVE-2024-2314)']
-  
 bpftrace - ['[CVE-2024-2313](https://nvd.nist.gov/vuln/detail/CVE-2024-2313)']
+  
+bcc - ['[CVE-2024-2314](https://nvd.nist.gov/vuln/detail/CVE-2024-2314)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+bpftrace-0.16.0-3.ph4.x86_64.rpm | size : 952K , sha256 : 77a41cab1732916c9e62a8166ccd6a6abeff1f4bb89ca5eeb668ec178409d7e7 , build time : Fri, 03 Jan 2025 19:53:13 UTC
   
 apache-tomcat9-9.0.98-1.ph4.noarch.rpm | size : 9.1M , sha256 : 90ab52bbf9573dc7ffcc9d40160c57bf898436f0485e03edbf7b3b308521a506 , build time : Fri, 03 Jan 2025 19:50:06 UTC
   
@@ -62,5 +64,3 @@ expat-devel-2.4.9-4.ph4.x86_64.rpm | size : 28K , sha256 : 298400b9b925fa80dedcb
 expat-docs-2.4.9-4.ph4.x86_64.rpm | size : 32K , sha256 : 6167e142810af689cf6bcabed848b5f8fce2c5c35f481574327b0abb1442b3b6 , build time : Fri, 03 Jan 2025 19:49:38 UTC
   
 expat-libs-2.4.9-4.ph4.x86_64.rpm | size : 80K , sha256 : 9f69978b6302e663ba081571b5ba5127172f28205755e4d3a7e7bdf0c0ad5201 , build time : Fri, 03 Jan 2025 19:49:38 UTC
-  
-bpftrace-0.16.0-3.ph4.x86_64.rpm | size : 952K , sha256 : 77a41cab1732916c9e62a8166ccd6a6abeff1f4bb89ca5eeb668ec178409d7e7 , build time : Fri, 03 Jan 2025 19:53:13 UTC
