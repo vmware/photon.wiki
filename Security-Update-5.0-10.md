@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['strongswan', 'emacs', 'containerd', 'apr', 'libtar', 'libksba'] packages of Photon OS have been released.
+Updates of ['emacs', 'containerd', 'strongswan', 'apr', 'libtar', 'libksba'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-strongswan - ['[CVE-2023-26463](https://nvd.nist.gov/vuln/detail/CVE-2023-26463)']
-  
 emacs - ['[CVE-2022-48337](https://nvd.nist.gov/vuln/detail/CVE-2022-48337)']
+  
+strongswan - ['[CVE-2023-26463](https://nvd.nist.gov/vuln/detail/CVE-2023-26463)']
   
 apr - ['[CVE-2022-24963](https://nvd.nist.gov/vuln/detail/CVE-2022-24963)']
   
@@ -39,7 +39,7 @@ emacs - ['[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', '[
   
 containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
-libtar - ['[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)']
+libtar - ['[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']
 
 ### Moderate
   
@@ -51,8 +51,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-strongswan-5.9.8-3.ph5.x86_64.rpm | size : 1.2M , sha256 : d849d8a1ea5d9c60a2b7f692aa92f699fd65d1270ed7cb161a4ff410048f6826 , build time : Tue, 23 May 2023 19:33:12 UTC
-  
 emacs-28.2-2.ph5.x86_64.rpm | size : 37M , sha256 : 1269fd7d97b8f3fed8a587390ba898c4d41846fe180cf6cd93fc1bc99d06a1bb , build time : Tue, 23 May 2023 19:33:12 UTC
   
 containerd-1.6.21-1.ph5.x86_64.rpm | size : 24M , sha256 : 2d328c2fed75f3bea3c57c5baf6dde151123450a53335bafb396c8bfea3c9c4c , build time : Tue, 23 May 2023 19:33:17 UTC
@@ -60,6 +58,8 @@ containerd-1.6.21-1.ph5.x86_64.rpm | size : 24M , sha256 : 2d328c2fed75f3bea3c57
 containerd-doc-1.6.21-1.ph5.x86_64.rpm | size : 20K , sha256 : d90deedf5925bdb81bec059411af6ebd10f25c2d72e2d737a5c97cc61c5b7c9d , build time : Tue, 23 May 2023 19:33:17 UTC
   
 containerd-extras-1.6.21-1.ph5.x86_64.rpm | size : 12M , sha256 : b934dd1e677c354c483634711265fed783b1c69110ecd8979a08f322596f49a3 , build time : Tue, 23 May 2023 19:33:17 UTC
+  
+strongswan-5.9.8-3.ph5.x86_64.rpm | size : 1.2M , sha256 : d849d8a1ea5d9c60a2b7f692aa92f699fd65d1270ed7cb161a4ff410048f6826 , build time : Tue, 23 May 2023 19:33:12 UTC
   
 apr-1.7.4-1.ph5.x86_64.rpm | size : 200K , sha256 : e78b887a04675310625eb9dd13d6acd965f5b89054109a984768b8fe9942f754 , build time : Tue, 23 May 2023 19:33:01 UTC
   
