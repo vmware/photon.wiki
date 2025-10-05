@@ -18,38 +18,38 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['falco', 'linux', 'linux-secure', 'linux-rt', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'falco', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-falco - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)']
+linux - ['[CVE-2023-38432](https://nvd.nist.gov/vuln/detail/CVE-2023-38432)', '[CVE-2023-38427](https://nvd.nist.gov/vuln/detail/CVE-2023-38427)', '[CVE-2023-38430](https://nvd.nist.gov/vuln/detail/CVE-2023-38430)', '[CVE-2023-38431](https://nvd.nist.gov/vuln/detail/CVE-2023-38431)']
   
-linux - ['[CVE-2023-38432](https://nvd.nist.gov/vuln/detail/CVE-2023-38432)', '[CVE-2023-38427](https://nvd.nist.gov/vuln/detail/CVE-2023-38427)', '[CVE-2023-38431](https://nvd.nist.gov/vuln/detail/CVE-2023-38431)', '[CVE-2023-38430](https://nvd.nist.gov/vuln/detail/CVE-2023-38430)']
+falco - ['[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)']
 
 ### Important
   
-falco - ['[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-41715](https://nvd.nist.gov/vuln/detail/CVE-2022-41715)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-41716](https://nvd.nist.gov/vuln/detail/CVE-2022-41716)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-2879](https://nvd.nist.gov/vuln/detail/CVE-2022-2879)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2022-29804](https://nvd.nist.gov/vuln/detail/CVE-2022-29804)', '[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)', '[CVE-2022-41720](https://nvd.nist.gov/vuln/detail/CVE-2022-41720)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2022-30634](https://nvd.nist.gov/vuln/detail/CVE-2022-30634)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-2880](https://nvd.nist.gov/vuln/detail/CVE-2022-2880)']
+linux-rt - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)']
   
-linux - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)', '[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)']
+linux - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)', '[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)', '[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)']
   
-linux-secure - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)']
+linux-secure - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)']
   
-linux-rt - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)']
+falco - ['[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-29804](https://nvd.nist.gov/vuln/detail/CVE-2022-29804)', '[CVE-2022-30634](https://nvd.nist.gov/vuln/detail/CVE-2022-30634)', '[CVE-2022-41722](https://nvd.nist.gov/vuln/detail/CVE-2022-41722)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2022-41724](https://nvd.nist.gov/vuln/detail/CVE-2022-41724)', '[CVE-2022-41725](https://nvd.nist.gov/vuln/detail/CVE-2022-41725)', '[CVE-2022-2879](https://nvd.nist.gov/vuln/detail/CVE-2022-2879)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-41715](https://nvd.nist.gov/vuln/detail/CVE-2022-41715)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2022-2880](https://nvd.nist.gov/vuln/detail/CVE-2022-2880)', '[CVE-2022-41720](https://nvd.nist.gov/vuln/detail/CVE-2022-41720)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-41716](https://nvd.nist.gov/vuln/detail/CVE-2022-41716)']
   
-linux-esx - ['[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)']
+linux-esx - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2022-48425](https://nvd.nist.gov/vuln/detail/CVE-2022-48425)', '[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)']
 
 ### Moderate
   
-falco - ['[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)']
+linux-rt - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)']
   
-linux - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+linux - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)']
   
-linux-secure - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+linux-secure - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)']
   
-linux-rt - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+falco - ['[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2023-24532](https://nvd.nist.gov/vuln/detail/CVE-2023-24532)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)']
   
-linux-esx - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+linux-esx - ['[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)', '[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)']
 
 ### Low
   
@@ -59,12 +59,14 @@ falco - ['[CVE-2022-30629](https://nvd.nist.gov/vuln/detail/CVE-2022-30629)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-falco-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 8.0M , sha256 : 83792a3b65586d730cb9bd69d55f251ffd493a51590d2c6d70458f98f0184785 , build time : Sun, 09 Jul 2023 08:54:10 UTC
+linux-rt-6.1.37-1.ph5.x86_64.rpm | size : 32M , sha256 : e5fbdbcd328736c77d71d138c40eb10c48cf177e9acd7547cf5309f7283bb389 , build time : Sun, 09 Jul 2023 09:03:24 UTC
   
-falco-devel-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 4.2M , sha256 : cdc5fa3b0ba43a69c79f41785679c742671e305b83f827471b412634621813fa , build time : Sun, 09 Jul 2023 08:54:10 UTC
+linux-rt-devel-6.1.37-1.ph5.x86_64.rpm | size : 12M , sha256 : b9bd1a73eea18925eeaa2d520ad6879ad3d702d40c160123c411d9aa56b90cac , build time : Sun, 09 Jul 2023 07:42:00 UTC
+  
+linux-rt-docs-6.1.37-1.ph5.x86_64.rpm | size : 9.2M , sha256 : a613cdcf9e53fe1cf0afa7f43edb01f64b806420e0b7f7ebcc4561f5aaa10ea1 , build time : Sun, 09 Jul 2023 07:42:00 UTC
   
 linux-6.1.37-1.ph5.x86_64.rpm | size : 34M , sha256 : b4a6b865088df02988f4695b9a0cfaf2217896b737560a1dea81b14df3d95d18 , build time : Sun, 09 Jul 2023 09:01:58 UTC
   
@@ -106,11 +108,9 @@ linux-secure-devel-6.1.37-1.ph5.x86_64.rpm | size : 12M , sha256 : 1e20b7f09369a
   
 linux-secure-docs-6.1.37-1.ph5.x86_64.rpm | size : 9.3M , sha256 : eb1f283f1e4c79be5114c2433fd93e6ec7b51afca3172a4aad6747dea04d2b8f , build time : Sun, 09 Jul 2023 07:41:39 UTC
   
-linux-rt-6.1.37-1.ph5.x86_64.rpm | size : 32M , sha256 : e5fbdbcd328736c77d71d138c40eb10c48cf177e9acd7547cf5309f7283bb389 , build time : Sun, 09 Jul 2023 09:03:24 UTC
+falco-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 8.0M , sha256 : 83792a3b65586d730cb9bd69d55f251ffd493a51590d2c6d70458f98f0184785 , build time : Sun, 09 Jul 2023 08:54:10 UTC
   
-linux-rt-devel-6.1.37-1.ph5.x86_64.rpm | size : 12M , sha256 : b9bd1a73eea18925eeaa2d520ad6879ad3d702d40c160123c411d9aa56b90cac , build time : Sun, 09 Jul 2023 07:42:00 UTC
-  
-linux-rt-docs-6.1.37-1.ph5.x86_64.rpm | size : 9.2M , sha256 : a613cdcf9e53fe1cf0afa7f43edb01f64b806420e0b7f7ebcc4561f5aaa10ea1 , build time : Sun, 09 Jul 2023 07:42:00 UTC
+falco-devel-0.32.2-6.0601037001.ph5.x86_64.rpm | size : 4.2M , sha256 : cdc5fa3b0ba43a69c79f41785679c742671e305b83f827471b412634621813fa , build time : Sun, 09 Jul 2023 08:54:10 UTC
   
 linux-esx-6.1.37-1.ph5.x86_64.rpm | size : 17M , sha256 : b34bbbf6f85cec70e6dc96095956379bd3dbb888e339854c0ca345afd0547e9c , build time : Sun, 09 Jul 2023 09:02:07 UTC
   

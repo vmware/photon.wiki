@@ -24,12 +24,12 @@ Updates of ['python3-pydantic', 'libxml2', 'linux'] packages of Photon OS have b
 ### Important
   
 libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
-  
-linux - ['[CVE-2024-35839](https://nvd.nist.gov/vuln/detail/CVE-2024-35839)']
 
 ### Moderate
   
 python3-pydantic - ['[CVE-2024-3772](https://nvd.nist.gov/vuln/detail/CVE-2024-3772)']
+  
+linux - ['[CVE-2024-35839](https://nvd.nist.gov/vuln/detail/CVE-2024-35839)']
 
 ## Solution
   
