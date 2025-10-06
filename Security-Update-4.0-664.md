@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0664
   
 Type            : Security
   
-Severity        : ['Critical', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-08-05
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['tpm2-tools'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 tpm2-tools - ['[CVE-2024-29039](https://nvd.nist.gov/vuln/detail/CVE-2024-29039)']
 
