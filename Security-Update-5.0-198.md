@@ -18,37 +18,49 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-esx', 'linux', 'linux-secure', 'openssl'] packages of Photon OS have been released.
+Updates of ['openssl', 'linux-rt', 'linux', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
+  
+linux - ['[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2024-22705](https://nvd.nist.gov/vuln/detail/CVE-2024-22705)', '[CVE-2023-52445](https://nvd.nist.gov/vuln/detail/CVE-2023-52445)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-26599](https://nvd.nist.gov/vuln/detail/CVE-2024-26599)', '[CVE-2023-52464](https://nvd.nist.gov/vuln/detail/CVE-2023-52464)', '[CVE-2024-26592](https://nvd.nist.gov/vuln/detail/CVE-2024-26592)', '[CVE-2023-52438](https://nvd.nist.gov/vuln/detail/CVE-2023-52438)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)', '[CVE-2023-52436](https://nvd.nist.gov/vuln/detail/CVE-2023-52436)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-52444](https://nvd.nist.gov/vuln/detail/CVE-2023-52444)', '[CVE-2024-26597](https://nvd.nist.gov/vuln/detail/CVE-2024-26597)', '[CVE-2023-52469](https://nvd.nist.gov/vuln/detail/CVE-2023-52469)', '[CVE-2024-26594](https://nvd.nist.gov/vuln/detail/CVE-2024-26594)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
 linux-esx - ['[CVE-2024-22705](https://nvd.nist.gov/vuln/detail/CVE-2024-22705)']
   
-linux - ['[CVE-2024-26597](https://nvd.nist.gov/vuln/detail/CVE-2024-26597)', '[CVE-2024-26594](https://nvd.nist.gov/vuln/detail/CVE-2024-26594)', '[CVE-2024-26599](https://nvd.nist.gov/vuln/detail/CVE-2024-26599)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-52444](https://nvd.nist.gov/vuln/detail/CVE-2023-52444)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52436](https://nvd.nist.gov/vuln/detail/CVE-2023-52436)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-52451](https://nvd.nist.gov/vuln/detail/CVE-2023-52451)', '[CVE-2023-52438](https://nvd.nist.gov/vuln/detail/CVE-2023-52438)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-52445](https://nvd.nist.gov/vuln/detail/CVE-2023-52445)', '[CVE-2024-26592](https://nvd.nist.gov/vuln/detail/CVE-2024-26592)', '[CVE-2024-22705](https://nvd.nist.gov/vuln/detail/CVE-2024-22705)', '[CVE-2023-52469](https://nvd.nist.gov/vuln/detail/CVE-2023-52469)', '[CVE-2023-52439](https://nvd.nist.gov/vuln/detail/CVE-2023-52439)', '[CVE-2023-52464](https://nvd.nist.gov/vuln/detail/CVE-2023-52464)']
-  
-linux-secure - ['[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)']
+linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2024-1085](https://nvd.nist.gov/vuln/detail/CVE-2024-1085)']
 
 ### Moderate
   
+openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
+  
 linux-rt - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
+  
+linux - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-26591](https://nvd.nist.gov/vuln/detail/CVE-2024-26591)', '[CVE-2023-52470](https://nvd.nist.gov/vuln/detail/CVE-2023-52470)', '[CVE-2023-52448](https://nvd.nist.gov/vuln/detail/CVE-2023-52448)', '[CVE-2023-52463](https://nvd.nist.gov/vuln/detail/CVE-2023-52463)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52449](https://nvd.nist.gov/vuln/detail/CVE-2023-52449)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2023-52462](https://nvd.nist.gov/vuln/detail/CVE-2023-52462)', '[CVE-2023-52443](https://nvd.nist.gov/vuln/detail/CVE-2023-52443)', '[CVE-2023-52456](https://nvd.nist.gov/vuln/detail/CVE-2023-52456)', '[CVE-2023-52467](https://nvd.nist.gov/vuln/detail/CVE-2023-52467)', '[CVE-2023-52454](https://nvd.nist.gov/vuln/detail/CVE-2023-52454)', '[CVE-2023-50431](https://nvd.nist.gov/vuln/detail/CVE-2023-50431)']
   
 linux-esx - ['[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
   
-linux - ['[CVE-2023-52454](https://nvd.nist.gov/vuln/detail/CVE-2023-52454)', '[CVE-2023-52462](https://nvd.nist.gov/vuln/detail/CVE-2023-52462)', '[CVE-2023-52456](https://nvd.nist.gov/vuln/detail/CVE-2023-52456)', '[CVE-2023-50431](https://nvd.nist.gov/vuln/detail/CVE-2023-50431)', '[CVE-2023-52463](https://nvd.nist.gov/vuln/detail/CVE-2023-52463)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26591](https://nvd.nist.gov/vuln/detail/CVE-2024-26591)', '[CVE-2023-52467](https://nvd.nist.gov/vuln/detail/CVE-2023-52467)', '[CVE-2023-52470](https://nvd.nist.gov/vuln/detail/CVE-2023-52470)', '[CVE-2023-52448](https://nvd.nist.gov/vuln/detail/CVE-2023-52448)', '[CVE-2023-52443](https://nvd.nist.gov/vuln/detail/CVE-2023-52443)', '[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)', '[CVE-2023-52449](https://nvd.nist.gov/vuln/detail/CVE-2023-52449)']
-  
 linux-secure - ['[CVE-2024-0193](https://nvd.nist.gov/vuln/detail/CVE-2024-0193)', '[CVE-2024-24860](https://nvd.nist.gov/vuln/detail/CVE-2024-24860)']
-  
-openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+openssl-3.0.9-10.ph5.x86_64.rpm | size : 344K , sha256 : 180a86a770fa5c0d115e98e98bb44a3eed94d57426ad110a32c3a308901580e0 , build time : Sun, 04 Feb 2024 21:33:23 UTC
+  
+openssl-c_rehash-3.0.9-10.ph5.x86_64.rpm | size : 16K , sha256 : fdb010bc88fa4b08d1421507976f2adc605a298b9a970160d091eb73fdfe56e3 , build time : Sun, 04 Feb 2024 21:33:23 UTC
+  
+openssl-devel-3.0.9-10.ph5.x86_64.rpm | size : 4.8M , sha256 : c12bf97a0e53f64b2887cb5cf2d02bfc612b9f5da307b0bef0773d1b1d96b8f0 , build time : Sun, 04 Feb 2024 21:33:23 UTC
+  
+openssl-docs-3.0.9-10.ph5.x86_64.rpm | size : 2.0M , sha256 : fb9f39633e4edda43d79aabf2e444421ccf14d0f1205e9405a443567f88cbd42 , build time : Sun, 04 Feb 2024 21:33:23 UTC
+  
+openssl-libs-3.0.9-10.ph5.x86_64.rpm | size : 1.9M , sha256 : 7094535d6d03fd8416311e6bad1b3411e72bb23a4c86c07de36343f3365413f1 , build time : Sun, 04 Feb 2024 21:33:23 UTC
+  
+openssl-perl-3.0.9-10.ph5.x86_64.rpm | size : 20K , sha256 : 06a8293b66cf1c9dff55dad0ba89af6d2c87f0ade0328ca1b31b614684f72d44 , build time : Sun, 04 Feb 2024 21:33:23 UTC
   
 linux-rt-6.1.75-1.ph5.x86_64.rpm | size : 33M , sha256 : b1df139ce1860042f026e861fc5ff92706c87fff67fc12a0b2f80fa3e724c05c , build time : Sun, 04 Feb 2024 23:36:25 UTC
   
@@ -87,12 +99,6 @@ linux-rt-drivers-intel-ice-docs-1.11.14-1.0601075001.ph5.x86_64.rpm | size : 12K
 linux-rt-drivers-intel-ice-docs-1.12.7-1.0601075001.ph5.x86_64.rpm | size : 12K , sha256 : b4a2f40e5a88a3e8ebd5fc0a29867c25421ff6abb12fd4de3458cf12bc88becd , build time : Sun, 04 Feb 2024 22:46:38 UTC
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601075001.ph5.x86_64.rpm | size : 12K , sha256 : 183ede66fb3a0cbca60152b7c2b0a97f82d6895c3a604d64b0eedbf1ab20808c , build time : Sun, 04 Feb 2024 22:47:33 UTC
-  
-linux-esx-6.1.75-1.ph5.x86_64.rpm | size : 17M , sha256 : 9cc5ea072eee2c6efd281c60f0c6ee22bde6cf2d9529593b1d5100ac7edfc6c2 , build time : Sun, 04 Feb 2024 23:37:53 UTC
-  
-linux-esx-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : c19bd3b51faa304a79c299972e70aa622032ee0cbc599b6762d2d069db2451a8 , build time : Sun, 04 Feb 2024 21:35:59 UTC
-  
-linux-esx-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 31b75f8e479c1763194def45711710af560b461b14b6b03e492003207cb8220b , build time : Sun, 04 Feb 2024 21:35:59 UTC
   
 linux-6.1.75-1.ph5.x86_64.rpm | size : 36M , sha256 : a19c2d9b779e48eeab91a56176782e3e29fc3e3ae39199dbb10d8fa970e216dc , build time : Sun, 04 Feb 2024 23:36:26 UTC
   
@@ -160,20 +166,14 @@ linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e61
   
 linux-tools-6.1.75-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 34d2957088ed2c6308ba5b84125ae25acd9d685d2cd5541b4e0279d9a7681674 , build time : Sun, 04 Feb 2024 21:36:04 UTC
   
+linux-esx-6.1.75-1.ph5.x86_64.rpm | size : 17M , sha256 : 9cc5ea072eee2c6efd281c60f0c6ee22bde6cf2d9529593b1d5100ac7edfc6c2 , build time : Sun, 04 Feb 2024 23:37:53 UTC
+  
+linux-esx-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : c19bd3b51faa304a79c299972e70aa622032ee0cbc599b6762d2d069db2451a8 , build time : Sun, 04 Feb 2024 21:35:59 UTC
+  
+linux-esx-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 31b75f8e479c1763194def45711710af560b461b14b6b03e492003207cb8220b , build time : Sun, 04 Feb 2024 21:35:59 UTC
+  
 linux-secure-6.1.75-1.ph5.x86_64.rpm | size : 30M , sha256 : e4d6b559f3a420da8205484dcb7fe55701965ced8e2031784a97834a694e7db7 , build time : Sun, 04 Feb 2024 23:37:02 UTC
   
 linux-secure-devel-6.1.75-1.ph5.x86_64.rpm | size : 12M , sha256 : ab3cfa73c06627990c56f1e02083941051dd22481c54fb0c116489fc671d41e9 , build time : Sun, 04 Feb 2024 21:35:58 UTC
   
 linux-secure-docs-6.1.75-1.ph5.x86_64.rpm | size : 9.3M , sha256 : db62bc6a98e6138e39f83f8f8b4973ca6c7dfc1b23ffb47e48318ca4014f7fc1 , build time : Sun, 04 Feb 2024 21:35:58 UTC
-  
-openssl-3.0.9-10.ph5.x86_64.rpm | size : 344K , sha256 : 180a86a770fa5c0d115e98e98bb44a3eed94d57426ad110a32c3a308901580e0 , build time : Sun, 04 Feb 2024 21:33:23 UTC
-  
-openssl-c_rehash-3.0.9-10.ph5.x86_64.rpm | size : 16K , sha256 : fdb010bc88fa4b08d1421507976f2adc605a298b9a970160d091eb73fdfe56e3 , build time : Sun, 04 Feb 2024 21:33:23 UTC
-  
-openssl-devel-3.0.9-10.ph5.x86_64.rpm | size : 4.8M , sha256 : c12bf97a0e53f64b2887cb5cf2d02bfc612b9f5da307b0bef0773d1b1d96b8f0 , build time : Sun, 04 Feb 2024 21:33:23 UTC
-  
-openssl-docs-3.0.9-10.ph5.x86_64.rpm | size : 2.0M , sha256 : fb9f39633e4edda43d79aabf2e444421ccf14d0f1205e9405a443567f88cbd42 , build time : Sun, 04 Feb 2024 21:33:23 UTC
-  
-openssl-libs-3.0.9-10.ph5.x86_64.rpm | size : 1.9M , sha256 : 7094535d6d03fd8416311e6bad1b3411e72bb23a4c86c07de36343f3365413f1 , build time : Sun, 04 Feb 2024 21:33:23 UTC
-  
-openssl-perl-3.0.9-10.ph5.x86_64.rpm | size : 20K , sha256 : 06a8293b66cf1c9dff55dad0ba89af6d2c87f0ade0328ca1b31b614684f72d44 , build time : Sun, 04 Feb 2024 21:33:23 UTC

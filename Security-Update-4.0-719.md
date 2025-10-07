@@ -23,7 +23,7 @@ Updates of ['linux', 'grpc'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-50055](https://nvd.nist.gov/vuln/detail/CVE-2024-50055)', '[CVE-2024-50154](https://nvd.nist.gov/vuln/detail/CVE-2024-50154)', '[CVE-2024-50143](https://nvd.nist.gov/vuln/detail/CVE-2024-50143)']
+linux - ['[CVE-2024-50154](https://nvd.nist.gov/vuln/detail/CVE-2024-50154)', '[CVE-2024-50055](https://nvd.nist.gov/vuln/detail/CVE-2024-50055)', '[CVE-2024-50143](https://nvd.nist.gov/vuln/detail/CVE-2024-50143)']
   
 grpc - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
 
