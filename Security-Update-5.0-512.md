@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'libxml2', 'python3-pydantic', 'emacs'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'python3-pydantic', 'libxml2', 'emacs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,13 +29,13 @@ linux-esx - ['[CVE-2024-35866](https://nvd.nist.gov/vuln/detail/CVE-2024-35866)'
   
 libxml2 - ['[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
   
-emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)']
+emacs - ['[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2024-30202](https://nvd.nist.gov/vuln/detail/CVE-2024-30202)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)']
 
 ### Moderate
   
-linux - ['[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2025-22015](https://nvd.nist.gov/vuln/detail/CVE-2025-22015)', '[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)']
+linux - ['[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2025-22015](https://nvd.nist.gov/vuln/detail/CVE-2025-22015)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)']
   
-linux-esx - ['[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)']
+linux-esx - ['[CVE-2023-52857](https://nvd.nist.gov/vuln/detail/CVE-2023-52857)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-27056](https://nvd.nist.gov/vuln/detail/CVE-2024-27056)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2024-42129](https://nvd.nist.gov/vuln/detail/CVE-2024-42129)', '[CVE-2024-47753](https://nvd.nist.gov/vuln/detail/CVE-2024-47753)', '[CVE-2025-21739](https://nvd.nist.gov/vuln/detail/CVE-2025-21739)', '[CVE-2024-46772](https://nvd.nist.gov/vuln/detail/CVE-2024-46772)']
   
 python3-pydantic - ['[CVE-2024-3772](https://nvd.nist.gov/vuln/detail/CVE-2024-3772)']
   
@@ -170,10 +170,10 @@ linux-esx-drivers-intel-ice-1.13.7-6.0601133001.ph5.x86_64.rpm | size : 456K , s
   
 linux-esx-drivers-intel-ice-docs-1.13.7-6.0601133001.ph5.x86_64.rpm | size : 12K , sha256 : 14115cd7995994f2933aaf3fa2c9d249919cd939214eb26420038d95408e004d , build time : Thu, 24 Apr 2025 13:22:13 UTC
   
+python3-pydantic-1.10.1-3.ph5.noarch.rpm | size : 332K , sha256 : ae94a5248b9cd17e8ca5feda4ab5a1e1e5b28d6a06e060ecc08e71629cf83ba5 , build time : Thu, 24 Apr 2025 12:41:51 UTC
+  
 libxml2-2.12.10-2.ph5.x86_64.rpm | size : 608K , sha256 : e02761e94012acab57f57b8eb0526980167d4f30223ef92426a5d88b41b10d24 , build time : Thu, 24 Apr 2025 12:41:51 UTC
   
 libxml2-devel-2.12.10-2.ph5.x86_64.rpm | size : 372K , sha256 : cde95b2d0aa950fe485ccf15752ec66d42621a8e1f33205c0ff3443043e9d302 , build time : Thu, 24 Apr 2025 12:41:51 UTC
-  
-python3-pydantic-1.10.1-3.ph5.noarch.rpm | size : 332K , sha256 : ae94a5248b9cd17e8ca5feda4ab5a1e1e5b28d6a06e060ecc08e71629cf83ba5 , build time : Thu, 24 Apr 2025 12:41:51 UTC
   
 emacs-30.1-1.ph5.x86_64.rpm | size : 41M , sha256 : c3f02889080e11180f2955f1035dca50938e2ddc0a582cd46409a923706511f5 , build time : Thu, 24 Apr 2025 12:41:54 UTC
