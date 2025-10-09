@@ -23,13 +23,13 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-56608](https://nvd.nist.gov/vuln/detail/CVE-2024-56608)', '[CVE-2024-57907](https://nvd.nist.gov/vuln/detail/CVE-2024-57907)', '[CVE-2024-53170](https://nvd.nist.gov/vuln/detail/CVE-2024-53170)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-36899](https://nvd.nist.gov/vuln/detail/CVE-2024-36899)']
+linux - ['[CVE-2024-57907](https://nvd.nist.gov/vuln/detail/CVE-2024-57907)', '[CVE-2024-36899](https://nvd.nist.gov/vuln/detail/CVE-2024-36899)', '[CVE-2024-53170](https://nvd.nist.gov/vuln/detail/CVE-2024-53170)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-56608](https://nvd.nist.gov/vuln/detail/CVE-2024-56608)']
   
-linux-esx - ['[CVE-2024-56608](https://nvd.nist.gov/vuln/detail/CVE-2024-56608)', '[CVE-2024-57907](https://nvd.nist.gov/vuln/detail/CVE-2024-57907)', '[CVE-2024-53170](https://nvd.nist.gov/vuln/detail/CVE-2024-53170)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-36899](https://nvd.nist.gov/vuln/detail/CVE-2024-36899)']
+linux-esx - ['[CVE-2024-57907](https://nvd.nist.gov/vuln/detail/CVE-2024-57907)', '[CVE-2024-36899](https://nvd.nist.gov/vuln/detail/CVE-2024-36899)', '[CVE-2024-53170](https://nvd.nist.gov/vuln/detail/CVE-2024-53170)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-56608](https://nvd.nist.gov/vuln/detail/CVE-2024-56608)']
 
 ### Moderate
   
-linux - ['[CVE-2024-49994](https://nvd.nist.gov/vuln/detail/CVE-2024-49994)']
+linux - ['[CVE-2024-49994](https://nvd.nist.gov/vuln/detail/CVE-2024-49994)', '[CVE-2025-21667](https://nvd.nist.gov/vuln/detail/CVE-2025-21667)']
   
 linux-esx - ['[CVE-2024-49994](https://nvd.nist.gov/vuln/detail/CVE-2024-49994)']
 
