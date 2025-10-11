@@ -23,7 +23,7 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 
 ### Important
   
-bindutils - ['[CVE-2023-5517](https://nvd.nist.gov/vuln/detail/CVE-2023-5517)', '[CVE-2023-4408](https://nvd.nist.gov/vuln/detail/CVE-2023-4408)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-5679](https://nvd.nist.gov/vuln/detail/CVE-2023-5679)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
+bindutils - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-5679](https://nvd.nist.gov/vuln/detail/CVE-2023-5679)', '[CVE-2023-5517](https://nvd.nist.gov/vuln/detail/CVE-2023-5517)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-4408](https://nvd.nist.gov/vuln/detail/CVE-2023-4408)']
 
 ## Solution
   

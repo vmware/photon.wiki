@@ -23,7 +23,7 @@ Updates of ['powershell'] packages of Photon OS have been released.
 
 ### Important
   
-powershell - ['[CVE-2024-26190](https://nvd.nist.gov/vuln/detail/CVE-2024-26190)', '[CVE-2024-21392](https://nvd.nist.gov/vuln/detail/CVE-2024-21392)', '[CVE-2024-21409](https://nvd.nist.gov/vuln/detail/CVE-2024-21409)']
+powershell - ['[CVE-2024-21392](https://nvd.nist.gov/vuln/detail/CVE-2024-21392)', '[CVE-2024-21409](https://nvd.nist.gov/vuln/detail/CVE-2024-21409)', '[CVE-2024-26190](https://nvd.nist.gov/vuln/detail/CVE-2024-26190)']
 
 ### Moderate
   

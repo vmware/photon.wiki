@@ -18,12 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-esx', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+  
+linux-esx - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-rt - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
@@ -33,15 +35,17 @@ linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-secure - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
   
+linux-esx - ['[CVE-2023-52632](https://nvd.nist.gov/vuln/detail/CVE-2023-52632)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52608](https://nvd.nist.gov/vuln/detail/CVE-2023-52608)']
+  
 linux-rt - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
   
-linux - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+linux - ['[CVE-2023-52632](https://nvd.nist.gov/vuln/detail/CVE-2023-52632)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52608](https://nvd.nist.gov/vuln/detail/CVE-2023-52608)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-secure-6.1.77-1.ph5.x86_64.rpm | size : 30M , sha256 : 1ede2b62a469927d0bf7dca7945d1a6c72725b9e3942357c24bf5d5affe4fada , build time : Wed, 14 Feb 2024 06:27:39 UTC
@@ -49,6 +53,12 @@ linux-secure-6.1.77-1.ph5.x86_64.rpm | size : 30M , sha256 : 1ede2b62a469927d0bf
 linux-secure-devel-6.1.77-1.ph5.x86_64.rpm | size : 12M , sha256 : c13b1dd81b77e065731f80ec83d88d146f617ec7faea76ded05d7d2e309ab04a , build time : Wed, 14 Feb 2024 04:15:44 UTC
   
 linux-secure-docs-6.1.77-1.ph5.x86_64.rpm | size : 9.3M , sha256 : df6a4018e04cf2b1bd183233268f63024b9abed794f20c89d4dca99b52ac3bb2 , build time : Wed, 14 Feb 2024 04:15:44 UTC
+  
+linux-esx-6.1.77-1.ph5.x86_64.rpm | size : 17M , sha256 : c753e520fb4f209ead014cf38c2c329f253b6cf69fa158b805d1b4e22c45c0f8 , build time : Wed, 14 Feb 2024 06:26:20 UTC
+  
+linux-esx-devel-6.1.77-1.ph5.x86_64.rpm | size : 12M , sha256 : c5ec11a2fd2e55080ab5233352fbd74e4162678e2ba0bd76762cba2b02f2b652 , build time : Wed, 14 Feb 2024 04:15:45 UTC
+  
+linux-esx-docs-6.1.77-1.ph5.x86_64.rpm | size : 9.3M , sha256 : f1e64f452a9871e1101a8885c184cab5cc41ff2d375762ac23f5bb1c6ff86741 , build time : Wed, 14 Feb 2024 04:15:45 UTC
   
 linux-rt-6.1.77-1.ph5.x86_64.rpm | size : 33M , sha256 : b7643921db2265dc5da2dd9a331877567319cebe9adcabdafc6c7f1d459982c0 , build time : Wed, 14 Feb 2024 06:27:44 UTC
   
