@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['kubernetes', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'kubernetes'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-kubernetes - ['[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)', '[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)']
-  
 linux - ['[CVE-2024-26669](https://nvd.nist.gov/vuln/detail/CVE-2024-26669)']
+  
+kubernetes - ['[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)', '[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)']
 
 ### Moderate
   
@@ -37,12 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-kubernetes-1.27.16-1.ph4.x86_64.rpm | size : 113M , sha256 : 637c2d153a48f43aef7ce4a25782691ac240eec411af402d6f591d3676bd8de1 , build time : Tue, 18 Mar 2025 09:50:10 UTC
-  
-kubernetes-kubeadm-1.27.16-1.ph4.x86_64.rpm | size : 11M , sha256 : 27e0ebf263f7e16d88d13e4efc78e3cdcfe5212fa390fb7f21c48db9d628dd4c , build time : Tue, 18 Mar 2025 09:50:10 UTC
-  
-kubernetes-pause-1.27.16-1.ph4.x86_64.rpm | size : 272K , sha256 : fe9abe84d6b547e2fcf015be6a4bbaee9de241965441af075deb2da11357a331 , build time : Tue, 18 Mar 2025 09:50:10 UTC
   
 linux-5.10.234-9.ph4.x86_64.rpm | size : 32M , sha256 : 91f300bbfa22b2b7c30992d793ac9b63bd7177a82214778cc1ad1d47ed8dc432 , build time : Tue, 18 Mar 2025 11:44:38 UTC
   
@@ -85,3 +79,9 @@ linux-secure-devel-5.10.234-9.ph4.x86_64.rpm | size : 12M , sha256 : ddf5cc79e42
 linux-secure-docs-5.10.234-9.ph4.x86_64.rpm | size : 7.8M , sha256 : 201258eab95351b0a4475417eed931d6c4e3af121478780b13bdf62c0274e688 , build time : Tue, 18 Mar 2025 09:49:59 UTC
   
 linux-tools-5.10.234-9.ph4.x86_64.rpm | size : 1.7M , sha256 : 96816f6c9488353584bba4fc2362ee789a136e338211f853ca8e6b9d7e86d197 , build time : Tue, 18 Mar 2025 09:50:00 UTC
+  
+kubernetes-1.27.16-1.ph4.x86_64.rpm | size : 113M , sha256 : 637c2d153a48f43aef7ce4a25782691ac240eec411af402d6f591d3676bd8de1 , build time : Tue, 18 Mar 2025 09:50:10 UTC
+  
+kubernetes-kubeadm-1.27.16-1.ph4.x86_64.rpm | size : 11M , sha256 : 27e0ebf263f7e16d88d13e4efc78e3cdcfe5212fa390fb7f21c48db9d628dd4c , build time : Tue, 18 Mar 2025 09:50:10 UTC
+  
+kubernetes-pause-1.27.16-1.ph4.x86_64.rpm | size : 272K , sha256 : fe9abe84d6b547e2fcf015be6a4bbaee9de241965441af075deb2da11357a331 , build time : Tue, 18 Mar 2025 09:50:10 UTC

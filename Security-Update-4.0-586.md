@@ -18,34 +18,34 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'linux-aws', 'linux', 'bluez', 'python3-cryptography', 'nodejs'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-rt', 'linux-aws', 'linux', 'python3-cryptography', 'nodejs', 'bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+linux-secure - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
-linux-rt - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+linux-rt - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
-linux-aws - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+linux-aws - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
-linux - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
-  
-bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)', '[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
+linux - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
 python3-cryptography - ['[CVE-2023-50782](https://nvd.nist.gov/vuln/detail/CVE-2023-50782)', '[CVE-2024-26130](https://nvd.nist.gov/vuln/detail/CVE-2024-26130)']
   
 nodejs - ['[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)']
+  
+bluez - ['[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)', '[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-secure - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
-linux-rt - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-rt - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
-linux-aws - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-aws - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
-linux - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
 nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)']
 
@@ -128,12 +128,12 @@ linux-secure-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c2bab433a0b
   
 linux-tools-5.10.212-3.ph4.x86_64.rpm | size : 1.7M , sha256 : e0659b372b743ea23e13071ef74c848b57b93b97ab3ae3d32b1f0ea1bda27abf , build time : Thu, 28 Mar 2024 10:11:18 UTC
   
-bluez-5.65-6.ph4.x86_64.rpm | size : 1.5M , sha256 : 7831169150df9df34bb3f0857b87751dd216b2db0250e86479d676ed46dab1c4 , build time : Thu, 28 Mar 2024 10:23:13 UTC
-  
-bluez-devel-5.65-6.ph4.x86_64.rpm | size : 36K , sha256 : 45b570d8bcada6412445f430d66169ce6853deec094fedf46962ce5093b8d860 , build time : Thu, 28 Mar 2024 10:23:13 UTC
-  
 python3-cryptography-41.0.7-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 4942f5fb10b89442573cee695f3dd8885384e37b70d57b8bc8bc9306691fe55e , build time : Thu, 28 Mar 2024 10:30:30 UTC
   
 nodejs-18.19.1-1.ph4.x86_64.rpm | size : 26M , sha256 : 1d52ed722b8cdc6d555ae5693b4c8c63b32fa0c6fb0ebdc65c968494fb07e110 , build time : Thu, 28 Mar 2024 10:11:12 UTC
   
 nodejs-devel-18.19.1-1.ph4.x86_64.rpm | size : 876K , sha256 : 1fbe5ee6110cacc7c1c05b1fc68ffb0e95ce91e1c09b41145063f27dc3872a17 , build time : Thu, 28 Mar 2024 10:11:12 UTC
+  
+bluez-5.65-6.ph4.x86_64.rpm | size : 1.5M , sha256 : 7831169150df9df34bb3f0857b87751dd216b2db0250e86479d676ed46dab1c4 , build time : Thu, 28 Mar 2024 10:23:13 UTC
+  
+bluez-devel-5.65-6.ph4.x86_64.rpm | size : 36K , sha256 : 45b570d8bcada6412445f430d66169ce6853deec094fedf46962ce5093b8d860 , build time : Thu, 28 Mar 2024 10:23:13 UTC
