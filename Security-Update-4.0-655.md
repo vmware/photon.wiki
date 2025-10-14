@@ -23,13 +23,13 @@ Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2021-4090](https://nvd.nist.gov/vuln/detail/CVE-2021-4090)', '[CVE-2024-39469](https://nvd.nist.gov/vuln/detail/CVE-2024-39469)', '[CVE-2024-37078](https://nvd.nist.gov/vuln/detail/CVE-2024-37078)', '[CVE-2024-36974](https://nvd.nist.gov/vuln/detail/CVE-2024-36974)', '[CVE-2024-36978](https://nvd.nist.gov/vuln/detail/CVE-2024-36978)', '[CVE-2024-36889](https://nvd.nist.gov/vuln/detail/CVE-2024-36889)', '[CVE-2021-38202](https://nvd.nist.gov/vuln/detail/CVE-2021-38202)', '[CVE-2024-39487](https://nvd.nist.gov/vuln/detail/CVE-2024-39487)']
+linux - ['[CVE-2021-4090](https://nvd.nist.gov/vuln/detail/CVE-2021-4090)', '[CVE-2024-36974](https://nvd.nist.gov/vuln/detail/CVE-2024-36974)', '[CVE-2024-36978](https://nvd.nist.gov/vuln/detail/CVE-2024-36978)', '[CVE-2021-38202](https://nvd.nist.gov/vuln/detail/CVE-2021-38202)', '[CVE-2024-37078](https://nvd.nist.gov/vuln/detail/CVE-2024-37078)', '[CVE-2024-39469](https://nvd.nist.gov/vuln/detail/CVE-2024-39469)', '[CVE-2024-39487](https://nvd.nist.gov/vuln/detail/CVE-2024-39487)', '[CVE-2024-36889](https://nvd.nist.gov/vuln/detail/CVE-2024-36889)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)']
   
-linux - ['[CVE-2023-52489](https://nvd.nist.gov/vuln/detail/CVE-2023-52489)', '[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2024-38619](https://nvd.nist.gov/vuln/detail/CVE-2024-38619)', '[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)', '[CVE-2024-39468](https://nvd.nist.gov/vuln/detail/CVE-2024-39468)']
+linux - ['[CVE-2024-36894](https://nvd.nist.gov/vuln/detail/CVE-2024-36894)', '[CVE-2024-39482](https://nvd.nist.gov/vuln/detail/CVE-2024-39482)', '[CVE-2024-39468](https://nvd.nist.gov/vuln/detail/CVE-2024-39468)', '[CVE-2024-39484](https://nvd.nist.gov/vuln/detail/CVE-2024-39484)', '[CVE-2024-38619](https://nvd.nist.gov/vuln/detail/CVE-2024-38619)', '[CVE-2023-52489](https://nvd.nist.gov/vuln/detail/CVE-2023-52489)']
 
 ### Low
   
