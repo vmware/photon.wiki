@@ -18,39 +18,25 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
+linux-esx - ['[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
   
-linux-esx - ['[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
+linux-rt - ['[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
   
-linux-rt - ['[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
+linux-aws - ['[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
   
-linux - ['[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
+linux - ['[CVE-2024-46722](https://nvd.nist.gov/vuln/detail/CVE-2024-46722)', '[CVE-2024-46723](https://nvd.nist.gov/vuln/detail/CVE-2024-46723)', '[CVE-2024-46738](https://nvd.nist.gov/vuln/detail/CVE-2024-46738)', '[CVE-2024-46747](https://nvd.nist.gov/vuln/detail/CVE-2024-46747)', '[CVE-2024-38588](https://nvd.nist.gov/vuln/detail/CVE-2024-38588)', '[CVE-2024-46800](https://nvd.nist.gov/vuln/detail/CVE-2024-46800)', '[CVE-2024-46743](https://nvd.nist.gov/vuln/detail/CVE-2024-46743)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.323-1.ph3.x86_64.rpm | size : 17M , sha256 : b580ff27a6d69e1515d26d80ce55d77f2c1ab3181e3c28a4858ec0191fb673cd , build time : Tue, 19 Nov 2024 02:41:27 UTC
-  
-linux-aws-devel-4.19.323-1.ph3.x86_64.rpm | size : 13M , sha256 : b1e893c6167d779a850879fbeb06233cd10acadebdb3e1cd51d84f4307c6b207 , build time : Tue, 19 Nov 2024 02:41:27 UTC
-  
-linux-aws-docs-4.19.323-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 0e80e936a16b6d1c8027f1db1d62c99e9f0eeaa46ffe40f648b4ab62a72744f0 , build time : Tue, 19 Nov 2024 02:41:27 UTC
-  
-linux-aws-drivers-gpu-4.19.323-1.ph3.x86_64.rpm | size : 1.6M , sha256 : f658119efe85d71d0cde707d95e3c3c551e825304fb90bafc5543c66de915393 , build time : Tue, 19 Nov 2024 02:41:27 UTC
-  
-linux-aws-hmacgen-4.19.323-1.ph3.x86_64.rpm | size : 36K , sha256 : ef89d31668df4b3b829e541f491d9d3853438221b83bb421ee56422e0d13bb1c , build time : Tue, 19 Nov 2024 02:41:27 UTC
-  
-linux-aws-oprofile-4.19.323-1.ph3.x86_64.rpm | size : 48K , sha256 : bb952eabfc50490e1246e2a45b3623b42876192689a7b370193e2712618de5fc , build time : Tue, 19 Nov 2024 02:41:27 UTC
-  
-linux-aws-sound-4.19.323-1.ph3.x86_64.rpm | size : 264K , sha256 : 4b19c8a8578a257645eedcc063b1ce0ec9b09cd7efb6a725dc3d4c68730ce1f7 , build time : Tue, 19 Nov 2024 02:41:27 UTC
   
 linux-esx-4.19.323-1.ph3.x86_64.rpm | size : 12M , sha256 : 9c2ffe74483bb8befbe8945d0585ace1a32936089450d4c3240c1f9208d91337 , build time : Tue, 19 Nov 2024 03:09:07 UTC
   
@@ -97,6 +83,20 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.323-1.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.323-1.ph3.x86_64.rpm | size : 376K , sha256 : 32757845b3d68588b2d97f78603cc5f8190f6f6ff2f10dbd4fee71ec4590c8ac , build time : Tue, 19 Nov 2024 02:44:26 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.323-1.ph3.x86_64.rpm | size : 384K , sha256 : 4aaebf7969c36a88e052fb03413d1b83a6f4ee5d53d1edc4530527790ca5da67 , build time : Tue, 19 Nov 2024 02:44:26 UTC
+  
+linux-aws-4.19.323-1.ph3.x86_64.rpm | size : 17M , sha256 : b580ff27a6d69e1515d26d80ce55d77f2c1ab3181e3c28a4858ec0191fb673cd , build time : Tue, 19 Nov 2024 02:41:27 UTC
+  
+linux-aws-devel-4.19.323-1.ph3.x86_64.rpm | size : 13M , sha256 : b1e893c6167d779a850879fbeb06233cd10acadebdb3e1cd51d84f4307c6b207 , build time : Tue, 19 Nov 2024 02:41:27 UTC
+  
+linux-aws-docs-4.19.323-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 0e80e936a16b6d1c8027f1db1d62c99e9f0eeaa46ffe40f648b4ab62a72744f0 , build time : Tue, 19 Nov 2024 02:41:27 UTC
+  
+linux-aws-drivers-gpu-4.19.323-1.ph3.x86_64.rpm | size : 1.6M , sha256 : f658119efe85d71d0cde707d95e3c3c551e825304fb90bafc5543c66de915393 , build time : Tue, 19 Nov 2024 02:41:27 UTC
+  
+linux-aws-hmacgen-4.19.323-1.ph3.x86_64.rpm | size : 36K , sha256 : ef89d31668df4b3b829e541f491d9d3853438221b83bb421ee56422e0d13bb1c , build time : Tue, 19 Nov 2024 02:41:27 UTC
+  
+linux-aws-oprofile-4.19.323-1.ph3.x86_64.rpm | size : 48K , sha256 : bb952eabfc50490e1246e2a45b3623b42876192689a7b370193e2712618de5fc , build time : Tue, 19 Nov 2024 02:41:27 UTC
+  
+linux-aws-sound-4.19.323-1.ph3.x86_64.rpm | size : 264K , sha256 : 4b19c8a8578a257645eedcc063b1ce0ec9b09cd7efb6a725dc3d4c68730ce1f7 , build time : Tue, 19 Nov 2024 02:41:27 UTC
   
 linux-4.19.323-1.ph3.x86_64.rpm | size : 23M , sha256 : b0b919e66faf6f0d3da22d19d9e857dabd37774310f5c59687c1f61b978d0f14 , build time : Tue, 19 Nov 2024 03:09:40 UTC
   
