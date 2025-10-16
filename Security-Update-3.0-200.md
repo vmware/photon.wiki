@@ -23,15 +23,15 @@ Updates of ['openldap', 'openssl', 'salt3', 'nxtgn-openssl', 'go'] packages of P
 
 ### Critical
   
-salt3 - ['[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)']
+salt3 - ['[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)']
 
 ### Important
   
-openldap - ['[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)']
+openldap - ['[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)']
   
 openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   
-salt3 - ['[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)']
+salt3 - ['[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)']
   
 nxtgn-openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   

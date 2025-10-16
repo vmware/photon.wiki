@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['falco', 'bzip2', 'postgresql', 'wpa_supplicant', 'sysdig', 'go'] packages of Photon OS have been released.
+Updates of ['falco', 'wpa_supplicant', 'bzip2', 'postgresql', 'sysdig', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -51,6 +51,10 @@ falco-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 2.7M , sha256 : 604ec56bc4c01b
   
 falco-debuginfo-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 20M , sha256 : 107f440fec5a93d9ed2a25cd095b31c179841707c231290215ec13a970bf9bc0 , build time : Wed, 03 Jul 2019 04:34:09 UTC
   
+wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
+  
+wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
+  
 bzip2-1.0.6-10.ph3.x86_64.rpm | size : 72K , sha256 : ce465f0ad51f7d467402034344e569cf10d12c64a69cffc9c0cc8d7c5d4e23b5 , build time : Wed, 03 Jul 2019 03:39:50 UTC
   
 bzip2-debuginfo-1.0.6-10.ph3.x86_64.rpm | size : 188K , sha256 : c12dbcb7ad4ad97dc3b28adec1409268c6c04d8bbfe0a3a2f29eb8a3dd945afc , build time : Wed, 03 Jul 2019 03:39:50 UTC
@@ -66,10 +70,6 @@ postgresql-debuginfo-10.9-1.ph3.x86_64.rpm | size : 29M , sha256 : f88b5a05ab2ef
 postgresql-devel-10.9-1.ph3.x86_64.rpm | size : 1.5M , sha256 : d087f213aa30fa5f1a1fdbede4f43248c65fdbd8b8e43abc3b36ca105d0db65e , build time : Wed, 03 Jul 2019 03:44:28 UTC
   
 postgresql-libs-10.9-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 46c8514789921861044efde203bd407d0787a599eccb312aaa856eaa50e18c4e , build time : Wed, 03 Jul 2019 03:44:28 UTC
-  
-wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
-  
-wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
   
 sysdig-0.26.0-1.0419052002.ph3.x86_64.rpm | size : 4.0M , sha256 : 5981057ed8603fb1630e99ccfef1d9e792db484bcff2a0818a76d2a52cad99bf , build time : Wed, 03 Jul 2019 04:20:07 UTC
   
