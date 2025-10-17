@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['wireshark', 'linux-rt', 'linux', 'libtiff', 'procps-ng', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['wireshark', 'linux-rt', 'linux', 'linux-esx', 'libtiff', 'procps-ng', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -154,6 +154,12 @@ linux-secure-docs-6.1.70-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 77bce38fc6ee0
   
 linux-tools-6.1.70-4.ph5.x86_64.rpm | size : 2.2M , sha256 : 90a40d2c142d003f474f87287ab1ff35cef51cb9f202ced042b3a140719d06b1 , build time : Tue, 30 Jan 2024 17:42:44 UTC
   
+linux-esx-6.1.70-4.ph5.x86_64.rpm | size : 17M , sha256 : a1f68156af26c77ee4251fa76b25afdecf59733b9373e5f4ae03c6e537b1b498 , build time : Tue, 30 Jan 2024 19:54:48 UTC
+  
+linux-esx-devel-6.1.70-4.ph5.x86_64.rpm | size : 12M , sha256 : 1b5773dd7a4ac50275ae6549a9b946979584feede960aed83a78037ab045914b , build time : Tue, 30 Jan 2024 17:42:39 UTC
+  
+linux-esx-docs-6.1.70-4.ph5.x86_64.rpm | size : 9.3M , sha256 : dd3d02b8b10ab6e1699e1b5e8fc104c4ac1e44191e649c30b5729e1a0da1e43a , build time : Tue, 30 Jan 2024 17:42:39 UTC
+  
 libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
   
 libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC
@@ -163,12 +169,6 @@ procps-ng-4.0.0-4.ph5.x86_64.rpm | size : 424K , sha256 : bc0e2ac1618a1bbd2264ec
 procps-ng-devel-4.0.0-4.ph5.x86_64.rpm | size : 28K , sha256 : 84c6b1b4a552ecc938b75520e370c5b20a8a4f210bcfba7ae119494873c813da , build time : Tue, 30 Jan 2024 17:41:48 UTC
   
 procps-ng-lang-4.0.0-4.ph5.x86_64.rpm | size : 116K , sha256 : 5d4ffba67c7904ef8199e6c79b74094247bfdc181de4324dbfa1b8e813b8ba26 , build time : Tue, 30 Jan 2024 17:41:48 UTC
-  
-linux-esx-6.1.70-4.ph5.x86_64.rpm | size : 17M , sha256 : a1f68156af26c77ee4251fa76b25afdecf59733b9373e5f4ae03c6e537b1b498 , build time : Tue, 30 Jan 2024 19:54:48 UTC
-  
-linux-esx-devel-6.1.70-4.ph5.x86_64.rpm | size : 12M , sha256 : 1b5773dd7a4ac50275ae6549a9b946979584feede960aed83a78037ab045914b , build time : Tue, 30 Jan 2024 17:42:39 UTC
-  
-linux-esx-docs-6.1.70-4.ph5.x86_64.rpm | size : 9.3M , sha256 : dd3d02b8b10ab6e1699e1b5e8fc104c4ac1e44191e649c30b5729e1a0da1e43a , build time : Tue, 30 Jan 2024 17:42:39 UTC
   
 linux-secure-6.1.70-5.ph5.x86_64.rpm | size : 30M , sha256 : cb0cc810e28fef668bfcfc2aaa7fa9b9c914e451559bd6923f00b3a8260504a1 , build time : Tue, 30 Jan 2024 19:56:32 UTC
   

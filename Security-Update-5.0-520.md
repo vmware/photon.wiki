@@ -23,7 +23,7 @@ Updates of ['frr'] packages of Photon OS have been released.
 
 ### Important
   
-frr - ['[CVE-2024-31948](https://nvd.nist.gov/vuln/detail/CVE-2024-31948)', '[CVE-2024-44070](https://nvd.nist.gov/vuln/detail/CVE-2024-44070)', '[CVE-2024-34088](https://nvd.nist.gov/vuln/detail/CVE-2024-34088)']
+frr - ['[CVE-2024-34088](https://nvd.nist.gov/vuln/detail/CVE-2024-34088)', '[CVE-2024-31948](https://nvd.nist.gov/vuln/detail/CVE-2024-31948)', '[CVE-2024-44070](https://nvd.nist.gov/vuln/detail/CVE-2024-44070)']
 
 ### Moderate
   
