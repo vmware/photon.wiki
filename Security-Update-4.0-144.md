@@ -23,7 +23,7 @@ Updates of ['vim', 'python3-lxml', 'binutils'] packages of Photon OS have been r
 
 ### Important
   
-vim - ['[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)', '[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)']
+vim - ['[CVE-2021-4019](https://nvd.nist.gov/vuln/detail/CVE-2021-4019)', '[CVE-2021-3984](https://nvd.nist.gov/vuln/detail/CVE-2021-3984)']
   
 python3-lxml - ['[CVE-2021-43818](https://nvd.nist.gov/vuln/detail/CVE-2021-43818)']
   
