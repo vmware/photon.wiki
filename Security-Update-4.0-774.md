@@ -23,7 +23,7 @@ Updates of ['curl'] packages of Photon OS have been released.
 
 ### Moderate
   
-curl - ['[CVE-2024-8096](https://nvd.nist.gov/vuln/detail/CVE-2024-8096)', '[CVE-2024-11053](https://nvd.nist.gov/vuln/detail/CVE-2024-11053)']
+curl - ['[CVE-2024-11053](https://nvd.nist.gov/vuln/detail/CVE-2024-11053)', '[CVE-2024-8096](https://nvd.nist.gov/vuln/detail/CVE-2024-8096)']
 
 ### Low
   
