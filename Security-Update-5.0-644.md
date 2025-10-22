@@ -23,15 +23,15 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[CVE-2024-26944](https://nvd.nist.gov/vuln/detail/CVE-2024-26944)']
+linux - ['[CVE-2024-26944](https://nvd.nist.gov/vuln/detail/CVE-2024-26944)', '[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)']
   
-linux-esx - ['[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[CVE-2024-26944](https://nvd.nist.gov/vuln/detail/CVE-2024-26944)']
+linux-esx - ['[CVE-2024-26944](https://nvd.nist.gov/vuln/detail/CVE-2024-26944)', '[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)']
 
 ### Moderate
   
-linux - ['[CVE-2023-52653](https://nvd.nist.gov/vuln/detail/CVE-2023-52653)', '[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)']
+linux - ['[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2023-52653](https://nvd.nist.gov/vuln/detail/CVE-2023-52653)']
   
-linux-esx - ['[CVE-2023-52653](https://nvd.nist.gov/vuln/detail/CVE-2023-52653)', '[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)']
+linux-esx - ['[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2023-52653](https://nvd.nist.gov/vuln/detail/CVE-2023-52653)']
 
 ## Solution
   
