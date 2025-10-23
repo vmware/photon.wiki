@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['ntp', 'glibc'] packages of Photon OS have been released.
+Updates of ['glibc', 'ntp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-ntp - ['[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)']
-  
 glibc - ['[CVE-2022-39046](https://nvd.nist.gov/vuln/detail/CVE-2022-39046)']
+  
+ntp - ['[CVE-2023-26554](https://nvd.nist.gov/vuln/detail/CVE-2023-26554)', '[CVE-2023-26551](https://nvd.nist.gov/vuln/detail/CVE-2023-26551)', '[CVE-2023-26555](https://nvd.nist.gov/vuln/detail/CVE-2023-26555)', '[CVE-2023-26553](https://nvd.nist.gov/vuln/detail/CVE-2023-26553)', '[CVE-2023-26552](https://nvd.nist.gov/vuln/detail/CVE-2023-26552)']
 
 ## Solution
   
@@ -33,10 +33,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-ntp-4.2.8p17-1.ph5.x86_64.rpm | size : 2.0M , sha256 : ab9f131b9c27adb77cc2a2725255c7a21fade5d18394c424d3d2fe8a2cdabcaa , build time : Wed, 28 Jun 2023 18:23:02 UTC
-  
-ntp-perl-4.2.8p17-1.ph5.x86_64.rpm | size : 28K , sha256 : ef37fc9bbef62f673fec9779ed561fca6808342c53fd50eda95e3e4211562758 , build time : Wed, 28 Jun 2023 18:23:02 UTC
   
 glibc-2.36-6.ph5.x86_64.rpm | size : 1.9M , sha256 : 571c6c186b384614364858188dd6b1fca8ef2f634c878096aa5c877d85bdeeee , build time : Wed, 28 Jun 2023 18:18:57 UTC
   
@@ -53,3 +49,7 @@ glibc-libs-2.36-6.ph5.x86_64.rpm | size : 1.7M , sha256 : 0bfe49b077d5c0eeed9b71
 glibc-nscd-2.36-6.ph5.x86_64.rpm | size : 80K , sha256 : 8b7f574c01887eee49922eedb1c551508cd71d204ca7f6f34151db24c193c3f8 , build time : Wed, 28 Jun 2023 18:18:57 UTC
   
 glibc-tools-2.36-6.ph5.x86_64.rpm | size : 348K , sha256 : 32054b51e4748eb25769bd5a2814a2966e40f20ee6c1122bbf63fd6fb7885afd , build time : Wed, 28 Jun 2023 18:18:57 UTC
+  
+ntp-4.2.8p17-1.ph5.x86_64.rpm | size : 2.0M , sha256 : ab9f131b9c27adb77cc2a2725255c7a21fade5d18394c424d3d2fe8a2cdabcaa , build time : Wed, 28 Jun 2023 18:23:02 UTC
+  
+ntp-perl-4.2.8p17-1.ph5.x86_64.rpm | size : 28K , sha256 : ef37fc9bbef62f673fec9779ed561fca6808342c53fd50eda95e3e4211562758 , build time : Wed, 28 Jun 2023 18:23:02 UTC

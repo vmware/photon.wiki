@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0887
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2025-10-10
   
@@ -21,21 +21,17 @@ Affected Release: 4.0
 Updates of ['libxslt', 'linux', 'expat'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-libxslt - ['[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
-
 ### Important
   
-libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)']
+libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)', '[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
   
-linux - ['[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)']
+linux - ['[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)']
   
 expat - ['[CVE-2025-59375](https://nvd.nist.gov/vuln/detail/CVE-2025-59375)']
 
 ### Moderate
   
-linux - ['[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39913](https://nvd.nist.gov/vuln/detail/CVE-2025-39913)', '[CVE-2025-39883](https://nvd.nist.gov/vuln/detail/CVE-2025-39883)', '[CVE-2025-39923](https://nvd.nist.gov/vuln/detail/CVE-2025-39923)', '[CVE-2025-39885](https://nvd.nist.gov/vuln/detail/CVE-2025-39885)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39907](https://nvd.nist.gov/vuln/detail/CVE-2025-39907)', '[CVE-2025-39869](https://nvd.nist.gov/vuln/detail/CVE-2025-39869)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-23143](https://nvd.nist.gov/vuln/detail/CVE-2025-23143)', '[CVE-2025-39876](https://nvd.nist.gov/vuln/detail/CVE-2025-39876)', '[CVE-2025-39911](https://nvd.nist.gov/vuln/detail/CVE-2025-39911)']
+linux - ['[CVE-2025-39883](https://nvd.nist.gov/vuln/detail/CVE-2025-39883)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39885](https://nvd.nist.gov/vuln/detail/CVE-2025-39885)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-39876](https://nvd.nist.gov/vuln/detail/CVE-2025-39876)', '[CVE-2025-39911](https://nvd.nist.gov/vuln/detail/CVE-2025-39911)', '[CVE-2025-39913](https://nvd.nist.gov/vuln/detail/CVE-2025-39913)', '[CVE-2025-23143](https://nvd.nist.gov/vuln/detail/CVE-2025-23143)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39907](https://nvd.nist.gov/vuln/detail/CVE-2025-39907)', '[CVE-2025-39923](https://nvd.nist.gov/vuln/detail/CVE-2025-39923)', '[CVE-2025-39869](https://nvd.nist.gov/vuln/detail/CVE-2025-39869)']
 
 ### Low
   

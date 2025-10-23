@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0330
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-07-24
   
@@ -21,17 +21,13 @@ Affected Release: 5.0
 Updates of ['httpd', 'bindutils'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)']
-
 ### Important
   
-bindutils - ['[CVE-2024-1737](https://nvd.nist.gov/vuln/detail/CVE-2024-1737)', '[CVE-2024-0760](https://nvd.nist.gov/vuln/detail/CVE-2024-0760)', '[CVE-2024-1975](https://nvd.nist.gov/vuln/detail/CVE-2024-1975)', '[CVE-2024-4076](https://nvd.nist.gov/vuln/detail/CVE-2024-4076)']
+bindutils - ['[CVE-2024-1737](https://nvd.nist.gov/vuln/detail/CVE-2024-1737)', '[CVE-2024-4076](https://nvd.nist.gov/vuln/detail/CVE-2024-4076)', '[CVE-2024-0760](https://nvd.nist.gov/vuln/detail/CVE-2024-0760)', '[CVE-2024-1975](https://nvd.nist.gov/vuln/detail/CVE-2024-1975)']
 
 ### Moderate
   
-httpd - ['[CVE-2024-24795](https://nvd.nist.gov/vuln/detail/CVE-2024-24795)']
+httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)', '[CVE-2024-24795](https://nvd.nist.gov/vuln/detail/CVE-2024-24795)']
 
 ## Solution
   

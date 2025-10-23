@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0855
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2025-08-20
   
@@ -23,11 +23,15 @@ Updates of ['git'] packages of Photon OS have been released.
 
 ### Important
   
-git - ['[CVE-2025-27614](https://nvd.nist.gov/vuln/detail/CVE-2025-27614)', '[CVE-2025-46334](https://nvd.nist.gov/vuln/detail/CVE-2025-46334)', '[CVE-2025-48386](https://nvd.nist.gov/vuln/detail/CVE-2025-48386)', '[CVE-2025-27613](https://nvd.nist.gov/vuln/detail/CVE-2025-27613)']
+git - ['[CVE-2025-46334](https://nvd.nist.gov/vuln/detail/CVE-2025-46334)', '[CVE-2025-46835](https://nvd.nist.gov/vuln/detail/CVE-2025-46835)', '[CVE-2025-27614](https://nvd.nist.gov/vuln/detail/CVE-2025-27614)']
 
 ### Moderate
   
-git - ['[CVE-2025-46835](https://nvd.nist.gov/vuln/detail/CVE-2025-46835)']
+git - ['[CVE-2025-48386](https://nvd.nist.gov/vuln/detail/CVE-2025-48386)']
+
+### Low
+  
+git - ['[CVE-2025-27613](https://nvd.nist.gov/vuln/detail/CVE-2025-27613)']
 
 ## Solution
   

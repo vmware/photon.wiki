@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0439
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-01-09
   
@@ -23,11 +23,7 @@ Updates of ['libsoup'] packages of Photon OS have been released.
 
 ### Important
   
-libsoup - ['[CVE-2024-52532](https://nvd.nist.gov/vuln/detail/CVE-2024-52532)', '[CVE-2024-52530](https://nvd.nist.gov/vuln/detail/CVE-2024-52530)']
-
-### Moderate
-  
-libsoup - ['[CVE-2024-52531](https://nvd.nist.gov/vuln/detail/CVE-2024-52531)']
+libsoup - ['[CVE-2024-52530](https://nvd.nist.gov/vuln/detail/CVE-2024-52530)', '[CVE-2024-52532](https://nvd.nist.gov/vuln/detail/CVE-2024-52532)', '[CVE-2024-52531](https://nvd.nist.gov/vuln/detail/CVE-2024-52531)']
 
 ## Solution
   

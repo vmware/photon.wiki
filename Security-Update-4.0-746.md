@@ -2,7 +2,7 @@
 
 
 
-# Low Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0746
   
 Type            : Security
   
-Severity        : ['Low']
+Severity        : ['Moderate']
   
 Issue date      : 2025-01-29
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Low
+### Moderate
   
 libtiff - ['[CVE-2023-6228](https://nvd.nist.gov/vuln/detail/CVE-2023-6228)']
 
