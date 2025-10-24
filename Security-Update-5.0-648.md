@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'openssl', 'samba-client'] packages of Photon OS have been released.
+Updates of ['openssl', 'linux-esx', 'linux', 'samba-client'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ samba-client - ['[BDSA-2025-13946](https://nvd.nist.gov/vuln/detail/BDSA-2025-13
 
 ### Important
   
+openssl - ['[CVE-2025-9230](https://nvd.nist.gov/vuln/detail/CVE-2025-9230)']
+  
 linux-esx - ['[CVE-2024-35949](https://nvd.nist.gov/vuln/detail/CVE-2024-35949)']
   
 linux - ['[CVE-2024-35949](https://nvd.nist.gov/vuln/detail/CVE-2024-35949)']
-  
-openssl - ['[CVE-2025-9230](https://nvd.nist.gov/vuln/detail/CVE-2025-9230)']
 
 ### Moderate
   
@@ -43,6 +43,18 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+openssl-3.0.18-1.ph5.x86_64.rpm | size : 352K , sha256 : 5061b262e7376546fefb0f8fe48a0be1a2857168fbeaab731a3081b44ba73341 , build time : Tue, 21 Oct 2025 12:40:33 UTC
+  
+openssl-c_rehash-3.0.18-1.ph5.x86_64.rpm | size : 20K , sha256 : cb6ff7967907a34998a0986bde888082c58760af2ae211b1fd209f79b05ff74e , build time : Tue, 21 Oct 2025 12:40:33 UTC
+  
+openssl-devel-3.0.18-1.ph5.x86_64.rpm | size : 4.4M , sha256 : 5051509b2fdd4cb529fbb0e6f2ee85eed27b4895ab31500d856a718087c33a8c , build time : Tue, 21 Oct 2025 12:40:33 UTC
+  
+openssl-docs-3.0.18-1.ph5.x86_64.rpm | size : 1.9M , sha256 : ad70770563a0aee42eb0576d2cb7ce94b7eae39b867f4b9755b07829c55a1796 , build time : Tue, 21 Oct 2025 12:40:33 UTC
+  
+openssl-libs-3.0.18-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 6872a857c994e97f2779a41b42bc54d33a109e50acb081824b816e1793030eff , build time : Tue, 21 Oct 2025 12:40:33 UTC
+  
+openssl-perl-3.0.18-1.ph5.x86_64.rpm | size : 24K , sha256 : 12785e3cae73ae44a8715475f54be98717522c57c6fe089fe44c60102ba0dc5a , build time : Tue, 21 Oct 2025 12:40:33 UTC
   
 linux-esx-6.1.155-5.ph5.x86_64.rpm | size : 17M , sha256 : 5dc5d7e77ee62f864623b56ad947c652ce764f24816a6b32abd24cf10c39fbb3 , build time : Tue, 21 Oct 2025 12:56:00 UTC
   
@@ -161,18 +173,6 @@ linux-rt-drivers-intel-ice-docs-1.9.11-7.0601155005.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.155-5.ph5.x86_64.rpm | size : 104K , sha256 : ff4c6b85cb6eaeaf4449965447991e63cf99b7f1cd57c895b6483f2aa1caa959 , build time : Tue, 21 Oct 2025 12:55:47 UTC
   
 linux-tools-6.1.155-5.ph5.x86_64.rpm | size : 2.1M , sha256 : d4639f72734449701a2bdfef81498e260551d2aa1de6acf1d033012bb733ee3c , build time : Tue, 21 Oct 2025 12:55:43 UTC
-  
-openssl-3.0.18-1.ph5.x86_64.rpm | size : 352K , sha256 : 5061b262e7376546fefb0f8fe48a0be1a2857168fbeaab731a3081b44ba73341 , build time : Tue, 21 Oct 2025 12:40:33 UTC
-  
-openssl-c_rehash-3.0.18-1.ph5.x86_64.rpm | size : 20K , sha256 : cb6ff7967907a34998a0986bde888082c58760af2ae211b1fd209f79b05ff74e , build time : Tue, 21 Oct 2025 12:40:33 UTC
-  
-openssl-devel-3.0.18-1.ph5.x86_64.rpm | size : 4.4M , sha256 : 5051509b2fdd4cb529fbb0e6f2ee85eed27b4895ab31500d856a718087c33a8c , build time : Tue, 21 Oct 2025 12:40:33 UTC
-  
-openssl-docs-3.0.18-1.ph5.x86_64.rpm | size : 1.9M , sha256 : ad70770563a0aee42eb0576d2cb7ce94b7eae39b867f4b9755b07829c55a1796 , build time : Tue, 21 Oct 2025 12:40:33 UTC
-  
-openssl-libs-3.0.18-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 6872a857c994e97f2779a41b42bc54d33a109e50acb081824b816e1793030eff , build time : Tue, 21 Oct 2025 12:40:33 UTC
-  
-openssl-perl-3.0.18-1.ph5.x86_64.rpm | size : 24K , sha256 : 12785e3cae73ae44a8715475f54be98717522c57c6fe089fe44c60102ba0dc5a , build time : Tue, 21 Oct 2025 12:40:33 UTC
   
 samba-client-4.19.3-4.ph5.x86_64.rpm | size : 1.2M , sha256 : 000b84d584467d8f973c2326a77818252156cebdda9cfe0eabaf6c0c36d56381 , build time : Tue, 21 Oct 2025 12:45:24 UTC
   

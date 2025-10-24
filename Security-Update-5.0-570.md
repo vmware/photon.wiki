@@ -23,11 +23,11 @@ Updates of ['httpd'] packages of Photon OS have been released.
 
 ### Critical
   
-httpd - ['[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)']
+httpd - ['[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)', '[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)']
 
 ### Important
   
-httpd - ['[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)', '[CVE-2024-42516](https://nvd.nist.gov/vuln/detail/CVE-2024-42516)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)']
+httpd - ['[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2024-42516](https://nvd.nist.gov/vuln/detail/CVE-2024-42516)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)']
 
 ### Moderate
   
