@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libssh', 'postgresql15', 'postgresql14', 'postgresql13'] packages of Photon OS have been released.
+Updates of ['postgresql15', 'postgresql14', 'postgresql13', 'libssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,39 +31,33 @@ postgresql13 - ['[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)
 
 ### Important
   
-libssh - ['[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)']
-  
 postgresql15 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
   
 postgresql14 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
   
 postgresql13 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
+  
+libssh - ['[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)']
 
 ### Moderate
   
-libssh - ['[CVE-2025-4877](https://nvd.nist.gov/vuln/detail/CVE-2025-4877)', '[CVE-2025-5351](https://nvd.nist.gov/vuln/detail/CVE-2025-5351)']
+libssh - ['[CVE-2025-5351](https://nvd.nist.gov/vuln/detail/CVE-2025-5351)', '[CVE-2025-4877](https://nvd.nist.gov/vuln/detail/CVE-2025-4877)']
 
 ### Low
-  
-libssh - ['[CVE-2025-4878](https://nvd.nist.gov/vuln/detail/CVE-2025-4878)']
   
 postgresql15 - ['[CVE-2025-8713](https://nvd.nist.gov/vuln/detail/CVE-2025-8713)']
   
 postgresql14 - ['[CVE-2025-8713](https://nvd.nist.gov/vuln/detail/CVE-2025-8713)']
   
 postgresql13 - ['[CVE-2025-8713](https://nvd.nist.gov/vuln/detail/CVE-2025-8713)']
+  
+libssh - ['[CVE-2025-4878](https://nvd.nist.gov/vuln/detail/CVE-2025-4878)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-libssh-0.11.2-1.ph5.x86_64.rpm | size : 232K , sha256 : 3696c5cccb586c5b8ab36370eb4fee8259e3a474a85c58ab794e6e25653d2b96 , build time : Wed, 20 Aug 2025 10:21:26 UTC
-  
-libssh-config-0.11.2-1.ph5.noarch.rpm | size : 12K , sha256 : fadb26fcc47582062165f3ea54fd166845c024c3d1543e3d5ec36fb3154912f1 , build time : Wed, 20 Aug 2025 10:21:26 UTC
-  
-libssh-devel-0.11.2-1.ph5.x86_64.rpm | size : 44K , sha256 : bbda46df150969cb3d1994d02b14a7783dd75b440ec535d1b70b60bf0f4abf10 , build time : Wed, 20 Aug 2025 10:21:26 UTC
   
 postgresql15-15.14-1.ph5.x86_64.rpm | size : 12K , sha256 : e79509aaf621da3ae0ce93abfdbe631ef032fc9a78f504e31855e54ca4cefad5 , build time : Wed, 20 Aug 2025 11:31:39 UTC
   
@@ -136,3 +130,9 @@ postgresql13-plpython3-13.22-1.ph5.x86_64.rpm | size : 72K , sha256 : 0ea3445648
 postgresql13-pltcl-13.22-1.ph5.x86_64.rpm | size : 40K , sha256 : 0164fe624e1d869cbe6adc3eb2f605d875a18279b98de0193bcc421210a79f29 , build time : Wed, 20 Aug 2025 11:31:40 UTC
   
 postgresql13-server-13.22-1.ph5.x86_64.rpm | size : 4.2M , sha256 : 920bcc97fd6a5ed890260b0069531e1b914d1231dc2382d7f66098a9920d7f26 , build time : Wed, 20 Aug 2025 11:31:40 UTC
+  
+libssh-0.11.2-1.ph5.x86_64.rpm | size : 232K , sha256 : 3696c5cccb586c5b8ab36370eb4fee8259e3a474a85c58ab794e6e25653d2b96 , build time : Wed, 20 Aug 2025 10:21:26 UTC
+  
+libssh-config-0.11.2-1.ph5.noarch.rpm | size : 12K , sha256 : fadb26fcc47582062165f3ea54fd166845c024c3d1543e3d5ec36fb3154912f1 , build time : Wed, 20 Aug 2025 10:21:26 UTC
+  
+libssh-devel-0.11.2-1.ph5.x86_64.rpm | size : 44K , sha256 : bbda46df150969cb3d1994d02b14a7783dd75b440ec535d1b70b60bf0f4abf10 , build time : Wed, 20 Aug 2025 10:21:26 UTC
