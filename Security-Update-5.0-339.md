@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0339
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important', 'Low']
   
 Issue date      : 2024-08-02
   
@@ -25,7 +25,7 @@ Updates of ['tpm2-tools'] packages of Photon OS have been released.
   
 tpm2-tools - ['[CVE-2024-29039](https://nvd.nist.gov/vuln/detail/CVE-2024-29039)']
 
-### Moderate
+### Low
   
 tpm2-tools - ['[CVE-2024-29038](https://nvd.nist.gov/vuln/detail/CVE-2024-29038)']
 

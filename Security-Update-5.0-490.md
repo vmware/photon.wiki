@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['postgresql13', 'postgresql14', 'libxslt', 'postgresql15'] packages of Photon OS have been released.
+Updates of ['postgresql13', 'postgresql14', 'postgresql15', 'libxslt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ postgresql13 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)
   
 postgresql14 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
   
-libxslt - ['[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)', '[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)']
-  
 postgresql15 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
+  
+libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
 
 ## Solution
   
@@ -85,10 +85,6 @@ postgresql14-pltcl-14.17-1.ph5.x86_64.rpm | size : 40K , sha256 : 977f009b831b15
   
 postgresql14-server-14.17-1.ph5.x86_64.rpm | size : 4.4M , sha256 : 1797a9d6712f479d56477fdd20c28c141c9f0276860f7cf936b479dfcf631436 , build time : Wed, 26 Mar 2025 15:40:27 UTC
   
-libxslt-1.1.39-2.ph5.x86_64.rpm | size : 172K , sha256 : 08f576191ac72a7c38401a86b9768d036bbdc0eddc6cdb340796c163b0091ba7 , build time : Wed, 26 Mar 2025 14:08:35 UTC
-  
-libxslt-devel-1.1.39-2.ph5.x86_64.rpm | size : 112K , sha256 : b9ec2dad228628232f8acb118685d6a2ea69bd4605026e54dc2159ff81fae5d1 , build time : Wed, 26 Mar 2025 14:08:35 UTC
-  
 postgresql15-15.12-1.ph5.x86_64.rpm | size : 12K , sha256 : 4792795b029f7104317777322f8f47bc74fe604ba0aa7d703515eb9e08ed5203 , build time : Wed, 26 Mar 2025 15:40:26 UTC
   
 postgresql15-client-15.12-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 09b322105d621435ac1365442366c4d0810078ec7f1a5daa873e2831beecbd91 , build time : Wed, 26 Mar 2025 15:40:26 UTC
@@ -112,3 +108,7 @@ postgresql15-plpython3-15.12-1.ph5.x86_64.rpm | size : 68K , sha256 : 13e2403ee9
 postgresql15-pltcl-15.12-1.ph5.x86_64.rpm | size : 36K , sha256 : 86a0b61814b3876f6d124dc04edd74c7417c0cfbb0846287872155d81289361b , build time : Wed, 26 Mar 2025 15:40:26 UTC
   
 postgresql15-server-15.12-1.ph5.x86_64.rpm | size : 4.5M , sha256 : c6cc7d1ced76287cda678b146c06ffe3dc04903ef0c2874302f48da6b21fcefb , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+libxslt-1.1.39-2.ph5.x86_64.rpm | size : 172K , sha256 : 08f576191ac72a7c38401a86b9768d036bbdc0eddc6cdb340796c163b0091ba7 , build time : Wed, 26 Mar 2025 14:08:35 UTC
+  
+libxslt-devel-1.1.39-2.ph5.x86_64.rpm | size : 112K , sha256 : b9ec2dad228628232f8acb118685d6a2ea69bd4605026e54dc2159ff81fae5d1 , build time : Wed, 26 Mar 2025 14:08:35 UTC

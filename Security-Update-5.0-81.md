@@ -23,7 +23,7 @@ Updates of ['chromium'] packages of Photon OS have been released.
 
 ### Important
   
-chromium - ['[CVE-2023-4353](https://nvd.nist.gov/vuln/detail/CVE-2023-4353)', '[CVE-2023-4072](https://nvd.nist.gov/vuln/detail/CVE-2023-4072)', '[CVE-2023-4073](https://nvd.nist.gov/vuln/detail/CVE-2023-4073)', '[CVE-2023-3727](https://nvd.nist.gov/vuln/detail/CVE-2023-3727)', '[CVE-2023-4354](https://nvd.nist.gov/vuln/detail/CVE-2023-4354)', '[CVE-2023-4076](https://nvd.nist.gov/vuln/detail/CVE-2023-4076)']
+chromium - ['[CVE-2023-4072](https://nvd.nist.gov/vuln/detail/CVE-2023-4072)', '[CVE-2023-3727](https://nvd.nist.gov/vuln/detail/CVE-2023-3727)', '[CVE-2023-4354](https://nvd.nist.gov/vuln/detail/CVE-2023-4354)', '[CVE-2023-4353](https://nvd.nist.gov/vuln/detail/CVE-2023-4353)', '[CVE-2023-4076](https://nvd.nist.gov/vuln/detail/CVE-2023-4076)', '[CVE-2023-4073](https://nvd.nist.gov/vuln/detail/CVE-2023-4073)']
 
 ## Solution
   
