@@ -23,7 +23,7 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[CVE-2024-24791](https://nvd.nist.gov/vuln/detail/CVE-2024-24791)', '[CVE-2024-24784](https://nvd.nist.gov/vuln/detail/CVE-2024-24784)']
+go - ['[CVE-2024-24784](https://nvd.nist.gov/vuln/detail/CVE-2024-24784)', '[CVE-2024-24791](https://nvd.nist.gov/vuln/detail/CVE-2024-24791)']
 
 ### Moderate
   

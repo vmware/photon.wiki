@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'libxml2', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-aws - ['[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)']
   
-libxml2 - ['[CVE-2024-34459](https://nvd.nist.gov/vuln/detail/CVE-2024-34459)']
+linux - ['[CVE-2024-27398](https://nvd.nist.gov/vuln/detail/CVE-2024-27398)', '[CVE-2024-26974](https://nvd.nist.gov/vuln/detail/CVE-2024-26974)', '[CVE-2024-36933](https://nvd.nist.gov/vuln/detail/CVE-2024-36933)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-36939](https://nvd.nist.gov/vuln/detail/CVE-2024-36939)', '[CVE-2024-36016](https://nvd.nist.gov/vuln/detail/CVE-2024-36016)', '[CVE-2024-35848](https://nvd.nist.gov/vuln/detail/CVE-2024-35848)', '[CVE-2024-36960](https://nvd.nist.gov/vuln/detail/CVE-2024-36960)', '[CVE-2024-36929](https://nvd.nist.gov/vuln/detail/CVE-2024-36929)', '[CVE-2024-36015](https://nvd.nist.gov/vuln/detail/CVE-2024-36015)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36017](https://nvd.nist.gov/vuln/detail/CVE-2024-36017)', '[CVE-2024-36883](https://nvd.nist.gov/vuln/detail/CVE-2024-36883)', '[CVE-2022-48655](https://nvd.nist.gov/vuln/detail/CVE-2022-48655)', '[CVE-2024-27401](https://nvd.nist.gov/vuln/detail/CVE-2024-27401)', '[CVE-2024-36886](https://nvd.nist.gov/vuln/detail/CVE-2024-36886)', '[CVE-2024-36946](https://nvd.nist.gov/vuln/detail/CVE-2024-36946)', '[CVE-2024-36904](https://nvd.nist.gov/vuln/detail/CVE-2024-36904)']
   
-linux - ['[CVE-2024-36017](https://nvd.nist.gov/vuln/detail/CVE-2024-36017)', '[CVE-2024-26974](https://nvd.nist.gov/vuln/detail/CVE-2024-26974)', '[CVE-2024-36971](https://nvd.nist.gov/vuln/detail/CVE-2024-36971)', '[CVE-2024-36015](https://nvd.nist.gov/vuln/detail/CVE-2024-36015)', '[CVE-2024-36929](https://nvd.nist.gov/vuln/detail/CVE-2024-36929)', '[CVE-2024-27401](https://nvd.nist.gov/vuln/detail/CVE-2024-27401)', '[CVE-2024-36904](https://nvd.nist.gov/vuln/detail/CVE-2024-36904)', '[CVE-2024-36883](https://nvd.nist.gov/vuln/detail/CVE-2024-36883)', '[CVE-2024-36933](https://nvd.nist.gov/vuln/detail/CVE-2024-36933)', '[CVE-2024-27398](https://nvd.nist.gov/vuln/detail/CVE-2024-27398)', '[CVE-2022-48655](https://nvd.nist.gov/vuln/detail/CVE-2022-48655)', '[CVE-2024-36946](https://nvd.nist.gov/vuln/detail/CVE-2024-36946)', '[CVE-2024-36960](https://nvd.nist.gov/vuln/detail/CVE-2024-36960)', '[CVE-2024-36016](https://nvd.nist.gov/vuln/detail/CVE-2024-36016)', '[CVE-2024-35848](https://nvd.nist.gov/vuln/detail/CVE-2024-35848)', '[CVE-2024-38381](https://nvd.nist.gov/vuln/detail/CVE-2024-38381)', '[CVE-2024-36939](https://nvd.nist.gov/vuln/detail/CVE-2024-36939)', '[CVE-2024-36886](https://nvd.nist.gov/vuln/detail/CVE-2024-36886)']
+libxml2 - ['[CVE-2024-34459](https://nvd.nist.gov/vuln/detail/CVE-2024-34459)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)']
+linux-aws - ['[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)']
   
-linux - ['[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-26994](https://nvd.nist.gov/vuln/detail/CVE-2024-26994)', '[CVE-2024-36957](https://nvd.nist.gov/vuln/detail/CVE-2024-36957)', '[CVE-2024-35895](https://nvd.nist.gov/vuln/detail/CVE-2024-35895)', '[CVE-2024-36954](https://nvd.nist.gov/vuln/detail/CVE-2024-36954)', '[CVE-2023-52882](https://nvd.nist.gov/vuln/detail/CVE-2023-52882)', '[CVE-2024-26735](https://nvd.nist.gov/vuln/detail/CVE-2024-26735)', '[CVE-2024-26778](https://nvd.nist.gov/vuln/detail/CVE-2024-26778)', '[CVE-2024-35915](https://nvd.nist.gov/vuln/detail/CVE-2024-35915)', '[CVE-2024-36288](https://nvd.nist.gov/vuln/detail/CVE-2024-36288)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2023-53357](https://nvd.nist.gov/vuln/detail/CVE-2023-53357)', '[CVE-2024-27399](https://nvd.nist.gov/vuln/detail/CVE-2024-27399)', '[CVE-2024-35936](https://nvd.nist.gov/vuln/detail/CVE-2024-35936)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26816](https://nvd.nist.gov/vuln/detail/CVE-2024-26816)', '[CVE-2024-36953](https://nvd.nist.gov/vuln/detail/CVE-2024-36953)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-35947](https://nvd.nist.gov/vuln/detail/CVE-2024-35947)', '[CVE-2024-36934](https://nvd.nist.gov/vuln/detail/CVE-2024-36934)', '[CVE-2024-36014](https://nvd.nist.gov/vuln/detail/CVE-2024-36014)', '[CVE-2024-36941](https://nvd.nist.gov/vuln/detail/CVE-2024-36941)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)']
+linux - ['[CVE-2024-26900](https://nvd.nist.gov/vuln/detail/CVE-2024-26900)', '[CVE-2024-36941](https://nvd.nist.gov/vuln/detail/CVE-2024-36941)', '[CVE-2023-53357](https://nvd.nist.gov/vuln/detail/CVE-2023-53357)', '[CVE-2024-27019](https://nvd.nist.gov/vuln/detail/CVE-2024-27019)', '[CVE-2024-38780](https://nvd.nist.gov/vuln/detail/CVE-2024-38780)', '[CVE-2024-26816](https://nvd.nist.gov/vuln/detail/CVE-2024-26816)', '[CVE-2024-36954](https://nvd.nist.gov/vuln/detail/CVE-2024-36954)', '[CVE-2024-36902](https://nvd.nist.gov/vuln/detail/CVE-2024-36902)', '[CVE-2024-38662](https://nvd.nist.gov/vuln/detail/CVE-2024-38662)', '[CVE-2024-36953](https://nvd.nist.gov/vuln/detail/CVE-2024-36953)', '[CVE-2024-26778](https://nvd.nist.gov/vuln/detail/CVE-2024-26778)', '[CVE-2024-35947](https://nvd.nist.gov/vuln/detail/CVE-2024-35947)', '[CVE-2023-52882](https://nvd.nist.gov/vuln/detail/CVE-2023-52882)', '[CVE-2024-36934](https://nvd.nist.gov/vuln/detail/CVE-2024-36934)', '[CVE-2024-36288](https://nvd.nist.gov/vuln/detail/CVE-2024-36288)', '[CVE-2024-35936](https://nvd.nist.gov/vuln/detail/CVE-2024-35936)', '[CVE-2024-35895](https://nvd.nist.gov/vuln/detail/CVE-2024-35895)', '[CVE-2024-35915](https://nvd.nist.gov/vuln/detail/CVE-2024-35915)', '[CVE-2024-26735](https://nvd.nist.gov/vuln/detail/CVE-2024-26735)', '[CVE-2024-26994](https://nvd.nist.gov/vuln/detail/CVE-2024-26994)', '[CVE-2024-36014](https://nvd.nist.gov/vuln/detail/CVE-2024-36014)', '[CVE-2024-27399](https://nvd.nist.gov/vuln/detail/CVE-2024-27399)', '[CVE-2024-36957](https://nvd.nist.gov/vuln/detail/CVE-2024-36957)']
 
 ## Solution
   
@@ -53,10 +53,6 @@ linux-aws-drivers-gpu-5.10.219-1.ph4.x86_64.rpm | size : 2.3M , sha256 : c9cc261
 linux-aws-oprofile-5.10.219-1.ph4.x86_64.rpm | size : 52K , sha256 : 70181af8f34115cb01d78e2c24e2aeea9610cf5fe8d14a11a2d782434e229845 , build time : Wed, 26 Jun 2024 09:48:11 UTC
   
 linux-aws-sound-5.10.219-1.ph4.x86_64.rpm | size : 276K , sha256 : 2324eca31dade2d11239527c7ee9ede7798805ee657202e9e4230954eb6608e0 , build time : Wed, 26 Jun 2024 09:48:11 UTC
-  
-libxml2-2.9.12-14.ph4.x86_64.rpm | size : 640K , sha256 : a8620664dff13ce1a1c1ebd33a9012dab8585da5f4f1ca57a6bc778a06958d18 , build time : Wed, 26 Jun 2024 09:47:58 UTC
-  
-libxml2-devel-2.9.12-14.ph4.x86_64.rpm | size : 628K , sha256 : 1b927bfe34f59014e1da4c2ab0b1efd09a9b66d82dfd2a232115d581fefa2d23 , build time : Wed, 26 Jun 2024 09:47:58 UTC
   
 linux-5.10.219-1.ph4.x86_64.rpm | size : 32M , sha256 : 89180a9c240357a03ce0c5ec85b110e64b0e1f4bd4dc0ea01ee459736f1c1c56 , build time : Wed, 26 Jun 2024 11:08:41 UTC
   
@@ -99,3 +95,7 @@ linux-secure-devel-5.10.219-1.ph4.x86_64.rpm | size : 12M , sha256 : cea494d7587
 linux-secure-docs-5.10.219-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 67e09bb1b386f5e9f3f09f5e02247df8b9fb6ca2fbd45cda23830e22b488ab4c , build time : Wed, 26 Jun 2024 09:48:06 UTC
   
 linux-tools-5.10.219-1.ph4.x86_64.rpm | size : 1.7M , sha256 : f12b2f70ab3d726d70a0c03973924b4bb193bc6a85516d42115e1433af620635 , build time : Wed, 26 Jun 2024 09:48:11 UTC
+  
+libxml2-2.9.12-14.ph4.x86_64.rpm | size : 640K , sha256 : a8620664dff13ce1a1c1ebd33a9012dab8585da5f4f1ca57a6bc778a06958d18 , build time : Wed, 26 Jun 2024 09:47:58 UTC
+  
+libxml2-devel-2.9.12-14.ph4.x86_64.rpm | size : 628K , sha256 : 1b927bfe34f59014e1da4c2ab0b1efd09a9b66d82dfd2a232115d581fefa2d23 , build time : Wed, 26 Jun 2024 09:47:58 UTC
