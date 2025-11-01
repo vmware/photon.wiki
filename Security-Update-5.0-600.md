@@ -23,7 +23,7 @@ Updates of ['openjdk21'] packages of Photon OS have been released.
 
 ### Important
   
-openjdk21 - ['[CVE-2025-50059](https://nvd.nist.gov/vuln/detail/CVE-2025-50059)', '[CVE-2025-30749](https://nvd.nist.gov/vuln/detail/CVE-2025-30749)', '[CVE-2025-50106](https://nvd.nist.gov/vuln/detail/CVE-2025-50106)', '[CVE-2025-21587](https://nvd.nist.gov/vuln/detail/CVE-2025-21587)']
+openjdk21 - ['[CVE-2025-30749](https://nvd.nist.gov/vuln/detail/CVE-2025-30749)', '[CVE-2025-50106](https://nvd.nist.gov/vuln/detail/CVE-2025-50106)', '[CVE-2025-50059](https://nvd.nist.gov/vuln/detail/CVE-2025-50059)', '[CVE-2025-21587](https://nvd.nist.gov/vuln/detail/CVE-2025-21587)']
 
 ### Moderate
   
