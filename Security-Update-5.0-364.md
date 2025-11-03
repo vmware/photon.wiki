@@ -23,7 +23,7 @@ Updates of ['libtiff', 'wireshark', 'expat'] packages of Photon OS have been rel
 
 ### Critical
   
-expat - ['[CVE-2024-45492](https://nvd.nist.gov/vuln/detail/CVE-2024-45492)', '[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)']
+expat - ['[CVE-2024-45491](https://nvd.nist.gov/vuln/detail/CVE-2024-45491)', '[CVE-2024-45492](https://nvd.nist.gov/vuln/detail/CVE-2024-45492)']
 
 ### Important
   
