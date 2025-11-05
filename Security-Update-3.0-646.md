@@ -35,7 +35,7 @@ binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
 
 ### Moderate
   
-python3 - ['[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)', '[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)']
+python3 - ['[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)', '[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)']
 
 ## Solution
   
