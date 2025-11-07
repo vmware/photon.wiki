@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0508
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-04-22
   
@@ -20,6 +20,10 @@ Affected Release: 5.0
   
 Updates of ['sqlite'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Important
+  
+sqlite - ['[CVE-2025-52099](https://nvd.nist.gov/vuln/detail/CVE-2025-52099)']
 
 ### Moderate
   
