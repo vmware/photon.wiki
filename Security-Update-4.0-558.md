@@ -18,36 +18,36 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-rt', 'linux', 'linux-secure', 'libtiff'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'libtiff', 'linux', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-aws - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
-linux-rt - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
+libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
   
 linux - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
 linux-secure - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
   
-libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
+linux-rt - ['[CVE-2024-0565](https://nvd.nist.gov/vuln/detail/CVE-2024-0565)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2023-6915](https://nvd.nist.gov/vuln/detail/CVE-2023-6915)']
   
-linux-rt - ['[CVE-2023-6915](https://nvd.nist.gov/vuln/detail/CVE-2023-6915)']
-  
 linux - ['[CVE-2023-6915](https://nvd.nist.gov/vuln/detail/CVE-2023-6915)']
   
 linux-secure - ['[CVE-2023-6915](https://nvd.nist.gov/vuln/detail/CVE-2023-6915)']
+  
+linux-rt - ['[CVE-2023-6915](https://nvd.nist.gov/vuln/detail/CVE-2023-6915)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-aws-5.10.206-5.ph4.x86_64.rpm | size : 25M , sha256 : a9502e45795316fdabacc2a61a44c3ec26d19af6747678fb643c7586bc6aac93 , build time : Wed, 31 Jan 2024 00:18:46 UTC
@@ -62,11 +62,9 @@ linux-aws-oprofile-5.10.206-5.ph4.x86_64.rpm | size : 48K , sha256 : f596d4b64b9
   
 linux-aws-sound-5.10.206-5.ph4.x86_64.rpm | size : 272K , sha256 : 38d6dda6d24b18f95391ee3099edf1838998b99d1f496eacf9fdbc90d2eedc39 , build time : Wed, 31 Jan 2024 00:18:46 UTC
   
-linux-rt-5.10.206-5.ph4.x86_64.rpm | size : 31M , sha256 : e0464b05c84e98633c27ee95160b27033c6bebcc42821e6f2873267dc372d498 , build time : Wed, 31 Jan 2024 02:27:57 UTC
+libtiff-4.5.1-3.ph4.x86_64.rpm | size : 380K , sha256 : 4e9ecc82b6d50aa0a57b5463c146f16062566d6f5cc9ff50664c4b4a2285c16d , build time : Wed, 31 Jan 2024 00:18:38 UTC
   
-linux-rt-devel-5.10.206-5.ph4.x86_64.rpm | size : 12M , sha256 : c282312cda5ce5d94ff4fd35e175d3407eab125114757728f1b2066e9b824c5b , build time : Wed, 31 Jan 2024 00:18:49 UTC
-  
-linux-rt-docs-5.10.206-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 73ac29dea635b15c8a1d8da2cdde0db8c658181d69c8c4ab6d5f842ae6e98fc9 , build time : Wed, 31 Jan 2024 00:18:49 UTC
+libtiff-devel-4.5.1-3.ph4.x86_64.rpm | size : 152K , sha256 : 6fc76f6964302317ae93ccdf90a7790f4c3acb543b0786d12694e82aeb6eb4ef , build time : Wed, 31 Jan 2024 00:18:38 UTC
   
 linux-5.10.206-5.ph4.x86_64.rpm | size : 32M , sha256 : 761cfd00e06ba515d8b3fa199d79dc2520553dda14eeee1cc6c9740421c4cdb9 , build time : Wed, 31 Jan 2024 02:29:27 UTC
   
@@ -122,6 +120,8 @@ linux-secure-devel-5.10.206-5.ph4.x86_64.rpm | size : 12M , sha256 : 1b32b7900ae
   
 linux-secure-docs-5.10.206-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 33cb8b036df47538d7d8c2fde6a80a7c8671702ca1a3b8cf44dedb6b3ee51476 , build time : Wed, 31 Jan 2024 00:18:46 UTC
   
-libtiff-4.5.1-3.ph4.x86_64.rpm | size : 380K , sha256 : 4e9ecc82b6d50aa0a57b5463c146f16062566d6f5cc9ff50664c4b4a2285c16d , build time : Wed, 31 Jan 2024 00:18:38 UTC
+linux-rt-5.10.206-5.ph4.x86_64.rpm | size : 31M , sha256 : e0464b05c84e98633c27ee95160b27033c6bebcc42821e6f2873267dc372d498 , build time : Wed, 31 Jan 2024 02:27:57 UTC
   
-libtiff-devel-4.5.1-3.ph4.x86_64.rpm | size : 152K , sha256 : 6fc76f6964302317ae93ccdf90a7790f4c3acb543b0786d12694e82aeb6eb4ef , build time : Wed, 31 Jan 2024 00:18:38 UTC
+linux-rt-devel-5.10.206-5.ph4.x86_64.rpm | size : 12M , sha256 : c282312cda5ce5d94ff4fd35e175d3407eab125114757728f1b2066e9b824c5b , build time : Wed, 31 Jan 2024 00:18:49 UTC
+  
+linux-rt-docs-5.10.206-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 73ac29dea635b15c8a1d8da2cdde0db8c658181d69c8c4ab6d5f842ae6e98fc9 , build time : Wed, 31 Jan 2024 00:18:49 UTC
