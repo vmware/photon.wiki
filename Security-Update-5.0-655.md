@@ -23,15 +23,15 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux-esx - ['[CVE-2025-39994](https://nvd.nist.gov/vuln/detail/CVE-2025-39994)', '[CVE-2025-39993](https://nvd.nist.gov/vuln/detail/CVE-2025-39993)', '[CVE-2025-40013](https://nvd.nist.gov/vuln/detail/CVE-2025-40013)']
+linux-esx - ['[CVE-2025-40013](https://nvd.nist.gov/vuln/detail/CVE-2025-40013)', '[CVE-2025-39994](https://nvd.nist.gov/vuln/detail/CVE-2025-39994)', '[CVE-2025-39993](https://nvd.nist.gov/vuln/detail/CVE-2025-39993)']
   
-linux - ['[CVE-2025-39994](https://nvd.nist.gov/vuln/detail/CVE-2025-39994)', '[CVE-2025-39993](https://nvd.nist.gov/vuln/detail/CVE-2025-39993)', '[CVE-2025-40013](https://nvd.nist.gov/vuln/detail/CVE-2025-40013)']
+linux - ['[CVE-2025-40013](https://nvd.nist.gov/vuln/detail/CVE-2025-40013)', '[CVE-2025-39994](https://nvd.nist.gov/vuln/detail/CVE-2025-39994)', '[CVE-2025-39993](https://nvd.nist.gov/vuln/detail/CVE-2025-39993)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)']
+linux-esx - ['[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)']
   
-linux - ['[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)']
+linux - ['[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)']
 
 ## Solution
   

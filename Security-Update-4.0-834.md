@@ -33,7 +33,7 @@ kafka - ['[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)', '[
 
 ### Moderate
   
-linux - ['[CVE-2021-46987](https://nvd.nist.gov/vuln/detail/CVE-2021-46987)', '[CVE-2021-47412](https://nvd.nist.gov/vuln/detail/CVE-2021-47412)', '[CVE-2021-47432](https://nvd.nist.gov/vuln/detail/CVE-2021-47432)', '[CVE-2021-47455](https://nvd.nist.gov/vuln/detail/CVE-2021-47455)']
+linux - ['[CVE-2021-47432](https://nvd.nist.gov/vuln/detail/CVE-2021-47432)', '[CVE-2021-47455](https://nvd.nist.gov/vuln/detail/CVE-2021-47455)', '[CVE-2021-46987](https://nvd.nist.gov/vuln/detail/CVE-2021-46987)', '[CVE-2021-47412](https://nvd.nist.gov/vuln/detail/CVE-2021-47412)']
 
 ## Solution
   

@@ -18,37 +18,47 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux', 'apache-tomcat', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'linux-esx', 'apache-tomcat', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+linux-secure - ['[CVE-2020-11884](https://nvd.nist.gov/vuln/detail/CVE-2020-11884)', '[CVE-2019-19768](https://nvd.nist.gov/vuln/detail/CVE-2019-19768)']
   
 linux-aws - ['[CVE-2020-11884](https://nvd.nist.gov/vuln/detail/CVE-2020-11884)', '[CVE-2019-19768](https://nvd.nist.gov/vuln/detail/CVE-2019-19768)']
   
 linux-esx - ['[CVE-2020-11884](https://nvd.nist.gov/vuln/detail/CVE-2020-11884)', '[CVE-2019-19768](https://nvd.nist.gov/vuln/detail/CVE-2019-19768)']
   
-linux - ['[CVE-2020-11884](https://nvd.nist.gov/vuln/detail/CVE-2020-11884)', '[CVE-2019-19768](https://nvd.nist.gov/vuln/detail/CVE-2019-19768)']
-  
 apache-tomcat - ['[CVE-2020-9484](https://nvd.nist.gov/vuln/detail/CVE-2020-9484)']
   
-linux-secure - ['[CVE-2020-11884](https://nvd.nist.gov/vuln/detail/CVE-2020-11884)', '[CVE-2019-19768](https://nvd.nist.gov/vuln/detail/CVE-2019-19768)']
+linux - ['[CVE-2020-11884](https://nvd.nist.gov/vuln/detail/CVE-2020-11884)', '[CVE-2019-19768](https://nvd.nist.gov/vuln/detail/CVE-2019-19768)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12826](https://nvd.nist.gov/vuln/detail/CVE-2020-12826)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)']
+linux-secure - ['[CVE-2020-12826](https://nvd.nist.gov/vuln/detail/CVE-2020-12826)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)']
   
-linux-esx - ['[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)']
+linux-aws - ['[CVE-2020-12826](https://nvd.nist.gov/vuln/detail/CVE-2020-12826)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)']
   
-linux - ['[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12826](https://nvd.nist.gov/vuln/detail/CVE-2020-12826)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)']
+linux-esx - ['[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)']
   
-linux-secure - ['[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12826](https://nvd.nist.gov/vuln/detail/CVE-2020-12826)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)']
+linux - ['[CVE-2020-12826](https://nvd.nist.gov/vuln/detail/CVE-2020-12826)', '[CVE-2020-12464](https://nvd.nist.gov/vuln/detail/CVE-2020-12464)', '[CVE-2020-10751](https://nvd.nist.gov/vuln/detail/CVE-2020-10751)', '[CVE-2020-13143](https://nvd.nist.gov/vuln/detail/CVE-2020-13143)', '[CVE-2020-12114](https://nvd.nist.gov/vuln/detail/CVE-2020-12114)', '[CVE-2020-12770](https://nvd.nist.gov/vuln/detail/CVE-2020-12770)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-4.19.124-1.ph3.x86_64.rpm | size : 23M , sha256 : 67dc1ac552c28e18ee48ddc371920fd9c9bbeae58894a315d9f3d80e4206d007 , build time : Tue, 02 Jun 2020 03:45:30 UTC
+  
+linux-secure-devel-4.19.124-1.ph3.x86_64.rpm | size : 13M , sha256 : bd8c4ac27db34ab8f0e8f68730c5ca684a19aa8462b019d69eb89301037a4963 , build time : Tue, 02 Jun 2020 02:53:56 UTC
+  
+linux-secure-docs-4.19.124-1.ph3.x86_64.rpm | size : 8.2M , sha256 : bc677b77faeddfd484e3ac9aed856a266ae1648b239ee3362161cf58a3cf5c28 , build time : Tue, 02 Jun 2020 02:53:56 UTC
+  
+linux-secure-hmacgen-4.19.124-1.ph3.x86_64.rpm | size : 28K , sha256 : d8d4e7cc77b619d9a4a99c72700cdfd4121761a30fbd95c31e13a12be66eb26f , build time : Tue, 02 Jun 2020 02:53:56 UTC
+  
+linux-secure-lkcm-4.19.124-1.ph3.x86_64.rpm | size : 28K , sha256 : cdcba04a9afc4055a14d1d632335d7ba9acfa851810917cc6904d2f5a5265a92 , build time : Tue, 02 Jun 2020 02:53:56 UTC
   
 linux-aws-4.19.124-1.ph3.x86_64.rpm | size : 17M , sha256 : c0bc2380733a22d2b2628eecde481fe9c8aa46e7beb44da6ede9a32a1e2dd87f , build time : Tue, 02 Jun 2020 02:59:12 UTC
   
@@ -71,6 +81,8 @@ linux-esx-devel-4.19.124-1.ph3.x86_64.rpm | size : 12M , sha256 : c1027db3209a0e
 linux-esx-docs-4.19.124-1.ph3.x86_64.rpm | size : 8.2M , sha256 : e1a3cee85a5e36dad9502d5f023981e34825f80801233db8f67278154ef28c87 , build time : Tue, 02 Jun 2020 02:54:34 UTC
   
 linux-esx-hmacgen-4.19.124-1.ph3.x86_64.rpm | size : 32K , sha256 : 236f28fef9a11ec8ab6ff9e69ab9e667057276c9bcb9f002862c2e79e572aaa3 , build time : Tue, 02 Jun 2020 02:54:34 UTC
+  
+apache-tomcat-8.5.51-2.ph3.noarch.rpm | size : 8.1M , sha256 : 3304347e6d381c57f421fd3776abe13ebf33ab650985eee182e49c01f6a8bd51 , build time : Tue, 02 Jun 2020 02:23:37 UTC
   
 linux-4.19.124-1.ph3.x86_64.rpm | size : 22M , sha256 : 0e6738d3e6ea0cdae6280d4fd65d5c7b1c270665e245e0b4850fbb58fcc7de07 , build time : Tue, 02 Jun 2020 03:45:34 UTC
   
@@ -123,15 +135,3 @@ linux-secure-hmacgen-4.19.124-1.ph3.x86_64.rpm | size : 28K , sha256 : d8d4e7cc7
 linux-secure-lkcm-4.19.124-1.ph3.x86_64.rpm | size : 28K , sha256 : cdcba04a9afc4055a14d1d632335d7ba9acfa851810917cc6904d2f5a5265a92 , build time : Tue, 02 Jun 2020 02:53:56 UTC
   
 linux-tools-4.19.124-1.ph3.x86_64.rpm | size : 9.8M , sha256 : efecce5d5076b71e24d7fdcc3e6fe2fdb4505539e06a18066b0f2f0963a9b1df , build time : Tue, 02 Jun 2020 02:58:43 UTC
-  
-apache-tomcat-8.5.51-2.ph3.noarch.rpm | size : 8.1M , sha256 : 3304347e6d381c57f421fd3776abe13ebf33ab650985eee182e49c01f6a8bd51 , build time : Tue, 02 Jun 2020 02:23:37 UTC
-  
-linux-secure-4.19.124-1.ph3.x86_64.rpm | size : 23M , sha256 : 67dc1ac552c28e18ee48ddc371920fd9c9bbeae58894a315d9f3d80e4206d007 , build time : Tue, 02 Jun 2020 03:45:30 UTC
-  
-linux-secure-devel-4.19.124-1.ph3.x86_64.rpm | size : 13M , sha256 : bd8c4ac27db34ab8f0e8f68730c5ca684a19aa8462b019d69eb89301037a4963 , build time : Tue, 02 Jun 2020 02:53:56 UTC
-  
-linux-secure-docs-4.19.124-1.ph3.x86_64.rpm | size : 8.2M , sha256 : bc677b77faeddfd484e3ac9aed856a266ae1648b239ee3362161cf58a3cf5c28 , build time : Tue, 02 Jun 2020 02:53:56 UTC
-  
-linux-secure-hmacgen-4.19.124-1.ph3.x86_64.rpm | size : 28K , sha256 : d8d4e7cc77b619d9a4a99c72700cdfd4121761a30fbd95c31e13a12be66eb26f , build time : Tue, 02 Jun 2020 02:53:56 UTC
-  
-linux-secure-lkcm-4.19.124-1.ph3.x86_64.rpm | size : 28K , sha256 : cdcba04a9afc4055a14d1d632335d7ba9acfa851810917cc6904d2f5a5265a92 , build time : Tue, 02 Jun 2020 02:53:56 UTC
