@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['netkit-telnet', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'netkit-telnet'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -39,10 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-netkit-telnet-0.17-5.ph4.x86_64.rpm | size : 60K , sha256 : 442085ac9dac05d543deb4b0b57d8572e856fca954d6323100e01978d062dc6b , build time : Tue, 04 Nov 2025 14:48:03 UTC
-  
-netkit-telnet-server-0.17-5.ph4.x86_64.rpm | size : 36K , sha256 : 088ad2b7d8095a39c680be74d18923eeb344e87e61a3ddd97e47e6bcc3185ca0 , build time : Tue, 04 Nov 2025 14:48:03 UTC
   
 linux-5.10.246-1.ph4.x86_64.rpm | size : 32M , sha256 : 3f4c74c08d5dc9f307aa90d195060b340dc2cbae371fe3b4345a441af08e8d9e , build time : Tue, 04 Nov 2025 15:50:14 UTC
   
@@ -73,3 +69,7 @@ linux-secure-devel-5.10.246-1.ph4.x86_64.rpm | size : 12M , sha256 : 5eed42002c9
 linux-secure-docs-5.10.246-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 9aa3c08f63bf69f7552bc885acff8accdb7c74e0848e45c32db4b501275fc3e9 , build time : Tue, 04 Nov 2025 14:48:08 UTC
   
 linux-tools-5.10.246-1.ph4.x86_64.rpm | size : 1.7M , sha256 : dc33d47be53bcc4eaa8fd71a015613b2137a798b6a23781240f56c73ce84464d , build time : Tue, 04 Nov 2025 14:48:10 UTC
+  
+netkit-telnet-0.17-5.ph4.x86_64.rpm | size : 60K , sha256 : 442085ac9dac05d543deb4b0b57d8572e856fca954d6323100e01978d062dc6b , build time : Tue, 04 Nov 2025 14:48:03 UTC
+  
+netkit-telnet-server-0.17-5.ph4.x86_64.rpm | size : 36K , sha256 : 088ad2b7d8095a39c680be74d18923eeb344e87e61a3ddd97e47e6bcc3185ca0 , build time : Tue, 04 Nov 2025 14:48:03 UTC
