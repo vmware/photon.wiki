@@ -23,7 +23,7 @@ Updates of ['mysql'] packages of Photon OS have been released.
 
 ### Moderate
   
-mysql - ['[CVE-2025-53053](https://nvd.nist.gov/vuln/detail/CVE-2025-53053)', '[CVE-2025-53054](https://nvd.nist.gov/vuln/detail/CVE-2025-53054)', '[CVE-2025-53069](https://nvd.nist.gov/vuln/detail/CVE-2025-53069)', '[CVE-2025-53040](https://nvd.nist.gov/vuln/detail/CVE-2025-53040)', '[CVE-2025-53042](https://nvd.nist.gov/vuln/detail/CVE-2025-53042)', '[CVE-2025-53044](https://nvd.nist.gov/vuln/detail/CVE-2025-53044)', '[CVE-2025-53045](https://nvd.nist.gov/vuln/detail/CVE-2025-53045)', '[CVE-2025-53062](https://nvd.nist.gov/vuln/detail/CVE-2025-53062)']
+mysql - ['[CVE-2025-53069](https://nvd.nist.gov/vuln/detail/CVE-2025-53069)', '[CVE-2025-53045](https://nvd.nist.gov/vuln/detail/CVE-2025-53045)', '[CVE-2025-53040](https://nvd.nist.gov/vuln/detail/CVE-2025-53040)', '[CVE-2025-53042](https://nvd.nist.gov/vuln/detail/CVE-2025-53042)', '[CVE-2025-53053](https://nvd.nist.gov/vuln/detail/CVE-2025-53053)', '[CVE-2025-53062](https://nvd.nist.gov/vuln/detail/CVE-2025-53062)', '[CVE-2025-53054](https://nvd.nist.gov/vuln/detail/CVE-2025-53054)', '[CVE-2025-53044](https://nvd.nist.gov/vuln/detail/CVE-2025-53044)']
 
 ## Solution
   

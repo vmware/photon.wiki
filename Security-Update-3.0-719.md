@@ -18,29 +18,37 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'libtiff', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'linux-secure', 'libtiff', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
+linux-esx - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
   
-linux-secure - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
+linux - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-52340](https://nvd.nist.gov/vuln/detail/CVE-2023-52340)']
   
-linux-rt - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
-  
-linux-aws - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
+linux-secure - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
   
 libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
   
-linux-esx - ['[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
+linux-rt - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
+  
+linux-aws - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6606](https://nvd.nist.gov/vuln/detail/CVE-2023-6606)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux', 'linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-4.19.305-1.ph3.x86_64.rpm | size : 12M , sha256 : 60ea96c5ee21910f7ae1451a0636a55b34eedad3e38f234f67fbf16b5016faf0 , build time : Tue, 30 Jan 2024 11:55:15 UTC
+  
+linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f1d0461cdace049b122e147bea7ec9478c80ec3eeb7131cfa7a , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
+  
+linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC
   
 linux-4.19.305-1.ph3.x86_64.rpm | size : 23M , sha256 : a3c82e71c1f4b277cc3ba352bd7d13ca91b7f9b62311675c7fbdad7dfdb93547 , build time : Tue, 30 Jan 2024 11:54:43 UTC
   
@@ -140,6 +148,10 @@ linux-secure-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 40K , sha256 : 62ec309b5
   
 linux-secure-lkcm-4.19.305-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d7588628e605e32df5942d50fff48a5496fd1ca81d7c79201926a6f949ec7ad , build time : Tue, 30 Jan 2024 08:50:04 UTC
   
+libtiff-4.5.1-4.ph3.x86_64.rpm | size : 436K , sha256 : df7ce6c813a8525d64508a5d1060199d787e242651b4e7b251c6ab436433b9f1 , build time : Tue, 30 Jan 2024 08:17:30 UTC
+  
+libtiff-devel-4.5.1-4.ph3.x86_64.rpm | size : 176K , sha256 : a22be706988b5e26adc37be6d16bb58bc35c5c7f3b73ebb27094945750772461 , build time : Tue, 30 Jan 2024 08:17:30 UTC
+  
 linux-rt-4.19.305-1.ph3.x86_64.rpm | size : 21M , sha256 : b919f00055455916335fe3191b134b7676d4134ea322f80fbd996110935dfdb5 , build time : Tue, 30 Jan 2024 11:56:19 UTC
   
 linux-rt-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : a59db4b33369fb7ac61547cdbbf50a92f532b2e634223d24befb8aa0e32bdeea , build time : Tue, 30 Jan 2024 08:52:35 UTC
@@ -187,15 +199,3 @@ linux-aws-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 32K , sha256 : ebbb1a4b2d77
 linux-aws-oprofile-4.19.305-1.ph3.x86_64.rpm | size : 48K , sha256 : 1118dce334c9b69841204c8ad20a0e0dfbd71f9a9146d5fa83f8d167ef09ba02 , build time : Tue, 30 Jan 2024 08:49:21 UTC
   
 linux-aws-sound-4.19.305-1.ph3.x86_64.rpm | size : 260K , sha256 : 9f127f81337245f18e71be8b9968b669d0ab9125720ca8e8f20e4c945bc9c355 , build time : Tue, 30 Jan 2024 08:49:21 UTC
-  
-libtiff-4.5.1-4.ph3.x86_64.rpm | size : 436K , sha256 : df7ce6c813a8525d64508a5d1060199d787e242651b4e7b251c6ab436433b9f1 , build time : Tue, 30 Jan 2024 08:17:30 UTC
-  
-libtiff-devel-4.5.1-4.ph3.x86_64.rpm | size : 176K , sha256 : a22be706988b5e26adc37be6d16bb58bc35c5c7f3b73ebb27094945750772461 , build time : Tue, 30 Jan 2024 08:17:30 UTC
-  
-linux-esx-4.19.305-1.ph3.x86_64.rpm | size : 12M , sha256 : 60ea96c5ee21910f7ae1451a0636a55b34eedad3e38f234f67fbf16b5016faf0 , build time : Tue, 30 Jan 2024 11:55:15 UTC
-  
-linux-esx-devel-4.19.305-1.ph3.x86_64.rpm | size : 13M , sha256 : 575854ffdd495f1d0461cdace049b122e147bea7ec9478c80ec3eeb7131cfa7a , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
-linux-esx-docs-4.19.305-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 657c480f21c921fa7be514a64e4a9ad7521f38009f93b5a8bcb9e15148e9f2dd , build time : Tue, 30 Jan 2024 08:48:22 UTC
-  
-linux-esx-hmacgen-4.19.305-1.ph3.x86_64.rpm | size : 52K , sha256 : 6b6eb511aa4b935ee4d0d024d4ae18b856159552c72b4072749f61e2a3f4dda7 , build time : Tue, 30 Jan 2024 08:48:22 UTC

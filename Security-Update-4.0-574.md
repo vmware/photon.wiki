@@ -29,11 +29,11 @@ apache-tomcat - ['[CVE-2023-46589](https://nvd.nist.gov/vuln/detail/CVE-2023-465
   
 c-ares - ['[CVE-2024-25629](https://nvd.nist.gov/vuln/detail/CVE-2024-25629)']
   
-linux-secure - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
+linux-secure - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)']
   
-linux-rt - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
+linux-rt - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)']
   
-linux-aws - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
+linux-aws - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)']
 
 ## Solution
   
