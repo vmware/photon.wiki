@@ -23,19 +23,19 @@ Updates of ['linux', 'linux-rt', 'unbound', 'linux-esx'] packages of Photon OS h
 
 ### Important
   
-linux - ['[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)']
+linux - ['[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)']
   
 linux-rt - ['[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)']
   
-linux-esx - ['[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)']
+linux-esx - ['[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)']
 
 ### Moderate
   
-linux - ['[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)']
+linux - ['[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)']
   
 unbound - ['[CVE-2024-8508](https://nvd.nist.gov/vuln/detail/CVE-2024-8508)']
   
-linux-esx - ['[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)']
+linux-esx - ['[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)']
 
 ## Solution
   
