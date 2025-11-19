@@ -23,25 +23,25 @@ Updates of ['linux-rt', 'binutils', 'linux', 'linux-esx', 'linux-secure'] packag
 
 ### Important
   
-linux-rt - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
+linux-rt - ['[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
   
-binutils - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
+binutils - ['[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)']
   
-linux - ['[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4206](https://nvd.nist.gov/vuln/detail/CVE-2023-4206)', '[CVE-2023-4015](https://nvd.nist.gov/vuln/detail/CVE-2023-4015)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-34319](https://nvd.nist.gov/vuln/detail/CVE-2023-34319)', '[CVE-2023-4208](https://nvd.nist.gov/vuln/detail/CVE-2023-4208)']
+linux - ['[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-34319](https://nvd.nist.gov/vuln/detail/CVE-2023-34319)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)', '[CVE-2023-4015](https://nvd.nist.gov/vuln/detail/CVE-2023-4015)', '[CVE-2023-4206](https://nvd.nist.gov/vuln/detail/CVE-2023-4206)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-4208](https://nvd.nist.gov/vuln/detail/CVE-2023-4208)']
   
-linux-secure - ['[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
+linux-secure - ['[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)']
+linux-rt - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
   
-binutils - ['[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)']
+binutils - ['[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)']
   
-linux - ['[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)']
+linux - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
   
-linux-esx - ['[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)']
+linux-esx - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
   
-linux-secure - ['[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)']
+linux-secure - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)']
 
 ## Solution
   
