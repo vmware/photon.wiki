@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'lz4', 'linux'] packages of Photon OS have been release
 
 ### Important
   
-linux-esx - ['[CVE-2025-40099](https://nvd.nist.gov/vuln/detail/CVE-2025-40099)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40096](https://nvd.nist.gov/vuln/detail/CVE-2025-40096)']
+linux-esx - ['[CVE-2025-40176](https://nvd.nist.gov/vuln/detail/CVE-2025-40176)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40099](https://nvd.nist.gov/vuln/detail/CVE-2025-40099)', '[CVE-2025-40096](https://nvd.nist.gov/vuln/detail/CVE-2025-40096)']
   
-linux - ['[CVE-2025-40099](https://nvd.nist.gov/vuln/detail/CVE-2025-40099)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40096](https://nvd.nist.gov/vuln/detail/CVE-2025-40096)']
+linux - ['[CVE-2025-40176](https://nvd.nist.gov/vuln/detail/CVE-2025-40176)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40099](https://nvd.nist.gov/vuln/detail/CVE-2025-40099)', '[CVE-2025-40096](https://nvd.nist.gov/vuln/detail/CVE-2025-40096)']
 
 ### Moderate
   

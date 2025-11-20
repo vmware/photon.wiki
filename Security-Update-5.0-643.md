@@ -18,22 +18,22 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'perl', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'perl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)']
+linux-esx - ['[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)', '[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)']
   
-linux - ['[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)']
+linux - ['[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)', '[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)']
+linux-esx - ['[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)']
+  
+linux - ['[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)']
   
 perl - ['[CVE-2025-40909](https://nvd.nist.gov/vuln/detail/CVE-2025-40909)']
-  
-linux - ['[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)']
 
 ### Low
   
@@ -65,8 +65,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-7.0601155001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-7.0601155001.ph5.x86_64.rpm | size : 456K , sha256 : 5f390d3109969045f686d2e609fc8440532f76c024b735526338094fc6d4c7e8 , build time : Mon, 13 Oct 2025 23:17:46 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-7.0601155001.ph5.x86_64.rpm | size : 12K , sha256 : 447bd4dd7698630b15ed69a566c4bb2889f47ebd5ea28695366e687e9fb7c5b6 , build time : Mon, 13 Oct 2025 23:17:46 UTC
-  
-perl-5.36.0-11.ph5.x86_64.rpm | size : 16M , sha256 : 7ad25dbffd8cac3df0eac3101ae3954b725de7f7b344097262c8f47f626ddabc , build time : Mon, 13 Oct 2025 22:43:30 UTC
   
 linux-6.1.155-1.ph5.x86_64.rpm | size : 46M , sha256 : 30a7f909cd44954d579800107b4c2742ae3e5c62c6db0b977d7ef036777ce815 , build time : Mon, 13 Oct 2025 22:47:04 UTC
   
@@ -167,3 +165,5 @@ linux-rt-drivers-intel-ice-docs-1.9.11-7.0601155001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.155-1.ph5.x86_64.rpm | size : 104K , sha256 : f8e70eac761164b1f25990c5281ea77e5b722b4a12cb00675f035240a90e5190 , build time : Mon, 13 Oct 2025 22:47:05 UTC
   
 linux-tools-6.1.155-1.ph5.x86_64.rpm | size : 2.1M , sha256 : dbfff3fc7885699541294a1fc3a4cc5734d0856e2a0aa3ca09b48fcd829e8d67 , build time : Mon, 13 Oct 2025 22:47:04 UTC
+  
+perl-5.36.0-11.ph5.x86_64.rpm | size : 16M , sha256 : 7ad25dbffd8cac3df0eac3101ae3954b725de7f7b344097262c8f47f626ddabc , build time : Mon, 13 Oct 2025 22:43:30 UTC
