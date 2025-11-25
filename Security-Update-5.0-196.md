@@ -18,12 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'procps-ng', 'linux-rt', 'linux-secure', 'libtiff', 'linux-esx', 'wireshark'] packages of Photon OS have been released.
+Updates of ['linux', 'procps-ng', 'linux-rt', 'libtiff', 'linux-secure', 'linux-esx', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libtiff - ['[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)', '[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)']
+libtiff - ['[CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355)', '[CVE-2023-52356](https://nvd.nist.gov/vuln/detail/CVE-2023-52356)']
   
 wireshark - ['[CVE-2024-0208](https://nvd.nist.gov/vuln/detail/CVE-2024-0208)', '[CVE-2024-0209](https://nvd.nist.gov/vuln/detail/CVE-2024-0209)']
 
@@ -156,15 +156,15 @@ linux-rt-drivers-intel-ice-docs-1.12.7-1.0601070005.ph5.x86_64.rpm | size : 12K 
   
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601070005.ph5.x86_64.rpm | size : 12K , sha256 : e6076e7064c176a4069ca23127ce6843e21d8650f2379e89472edae0a32efd9b , build time : Tue, 30 Jan 2024 19:02:00 UTC
   
+libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
+  
+libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC
+  
 linux-secure-6.1.70-5.ph5.x86_64.rpm | size : 30M , sha256 : cb0cc810e28fef668bfcfc2aaa7fa9b9c914e451559bd6923f00b3a8260504a1 , build time : Tue, 30 Jan 2024 19:56:32 UTC
   
 linux-secure-devel-6.1.70-5.ph5.x86_64.rpm | size : 12M , sha256 : 05e578eb34a9b01331f2f122be572cbe3fbcf4242a282847b218728c9be94da9 , build time : Tue, 30 Jan 2024 17:42:39 UTC
   
 linux-secure-docs-6.1.70-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 77bce38fc6ee0f19eaa416d60f362b379a2095ed5b256a906368d0cbed64e952 , build time : Tue, 30 Jan 2024 17:42:39 UTC
-  
-libtiff-4.5.1-3.ph5.x86_64.rpm | size : 380K , sha256 : 0be6edbe1fc69b34b11d995f790f01044894606d8fe865f1ef6eff74f5ba0f04 , build time : Tue, 30 Jan 2024 17:42:29 UTC
-  
-libtiff-devel-4.5.1-3.ph5.x86_64.rpm | size : 152K , sha256 : 9e1ab0999efa23c91af3eaf42be2ccf62ae2914ef272eef915fedc55365567de , build time : Tue, 30 Jan 2024 17:42:29 UTC
   
 linux-esx-6.1.70-4.ph5.x86_64.rpm | size : 17M , sha256 : a1f68156af26c77ee4251fa76b25afdecf59733b9373e5f4ae03c6e537b1b498 , build time : Tue, 30 Jan 2024 19:54:48 UTC
   

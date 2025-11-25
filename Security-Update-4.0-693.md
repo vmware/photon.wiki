@@ -18,39 +18,27 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-41011](https://nvd.nist.gov/vuln/detail/CVE-2024-41011)']
+linux - ['[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-41011](https://nvd.nist.gov/vuln/detail/CVE-2024-41011)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-45026](https://nvd.nist.gov/vuln/detail/CVE-2024-45026)']
   
-linux - ['[CVE-2024-41011](https://nvd.nist.gov/vuln/detail/CVE-2024-41011)', '[CVE-2024-45026](https://nvd.nist.gov/vuln/detail/CVE-2024-45026)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)']
+linux-aws - ['[CVE-2024-41011](https://nvd.nist.gov/vuln/detail/CVE-2024-41011)', '[CVE-2024-44987](https://nvd.nist.gov/vuln/detail/CVE-2024-44987)', '[CVE-2024-44998](https://nvd.nist.gov/vuln/detail/CVE-2024-44998)', '[CVE-2024-44999](https://nvd.nist.gov/vuln/detail/CVE-2024-44999)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2024-44995](https://nvd.nist.gov/vuln/detail/CVE-2024-44995)', '[CVE-2024-41098](https://nvd.nist.gov/vuln/detail/CVE-2024-41098)', '[CVE-2024-43884](https://nvd.nist.gov/vuln/detail/CVE-2024-43884)', '[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)', '[CVE-2024-44990](https://nvd.nist.gov/vuln/detail/CVE-2024-44990)', '[CVE-2024-44946](https://nvd.nist.gov/vuln/detail/CVE-2024-44946)', '[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)']
+linux - ['[CVE-2024-45025](https://nvd.nist.gov/vuln/detail/CVE-2024-45025)', '[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)', '[CVE-2024-44946](https://nvd.nist.gov/vuln/detail/CVE-2024-44946)', '[CVE-2024-41098](https://nvd.nist.gov/vuln/detail/CVE-2024-41098)', '[CVE-2024-44947](https://nvd.nist.gov/vuln/detail/CVE-2024-44947)', '[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)', '[CVE-2024-44990](https://nvd.nist.gov/vuln/detail/CVE-2024-44990)', '[CVE-2024-44995](https://nvd.nist.gov/vuln/detail/CVE-2024-44995)', '[CVE-2024-45003](https://nvd.nist.gov/vuln/detail/CVE-2024-45003)', '[CVE-2024-43884](https://nvd.nist.gov/vuln/detail/CVE-2024-43884)', '[CVE-2024-45008](https://nvd.nist.gov/vuln/detail/CVE-2024-45008)', '[CVE-2020-16120](https://nvd.nist.gov/vuln/detail/CVE-2020-16120)', '[CVE-2024-45016](https://nvd.nist.gov/vuln/detail/CVE-2024-45016)', '[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)']
   
-linux - ['[CVE-2024-45008](https://nvd.nist.gov/vuln/detail/CVE-2024-45008)', '[CVE-2024-41098](https://nvd.nist.gov/vuln/detail/CVE-2024-41098)', '[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)', '[CVE-2024-44990](https://nvd.nist.gov/vuln/detail/CVE-2024-44990)', '[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)', '[CVE-2024-43884](https://nvd.nist.gov/vuln/detail/CVE-2024-43884)', '[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)', '[CVE-2024-45003](https://nvd.nist.gov/vuln/detail/CVE-2024-45003)', '[CVE-2024-45025](https://nvd.nist.gov/vuln/detail/CVE-2024-45025)', '[CVE-2024-44995](https://nvd.nist.gov/vuln/detail/CVE-2024-44995)', '[CVE-2024-45016](https://nvd.nist.gov/vuln/detail/CVE-2024-45016)', '[CVE-2024-44946](https://nvd.nist.gov/vuln/detail/CVE-2024-44946)', '[CVE-2020-16120](https://nvd.nist.gov/vuln/detail/CVE-2020-16120)', '[CVE-2024-44947](https://nvd.nist.gov/vuln/detail/CVE-2024-44947)']
+linux-aws - ['[CVE-2024-44989](https://nvd.nist.gov/vuln/detail/CVE-2024-44989)', '[CVE-2024-44995](https://nvd.nist.gov/vuln/detail/CVE-2024-44995)', '[CVE-2024-44990](https://nvd.nist.gov/vuln/detail/CVE-2024-44990)', '[CVE-2024-44946](https://nvd.nist.gov/vuln/detail/CVE-2024-44946)', '[CVE-2024-41098](https://nvd.nist.gov/vuln/detail/CVE-2024-41098)', '[CVE-2024-43884](https://nvd.nist.gov/vuln/detail/CVE-2024-43884)', '[CVE-2024-45006](https://nvd.nist.gov/vuln/detail/CVE-2024-45006)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-5.10.225-1.ph4.x86_64.rpm | size : 25M , sha256 : 092b8e900adeac6ee988407ee3414e74bff65de963605788420502077005e20c , build time : Fri, 13 Sep 2024 14:48:40 UTC
-  
-linux-aws-devel-5.10.225-1.ph4.x86_64.rpm | size : 12M , sha256 : 4306821fa10975cfa9228c8ab21a9c247a8b964b2a9d7d9d1eb5b4a359662e9e , build time : Fri, 13 Sep 2024 14:48:40 UTC
-  
-linux-aws-docs-5.10.225-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d2e150bd24e81555277a38336faedd484e27dc80de75d3a41ef4ec383eb89dfe , build time : Fri, 13 Sep 2024 14:48:40 UTC
-  
-linux-aws-drivers-gpu-5.10.225-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 9342258e508dc4a8b989e96dc1d2ba6964b9cca2d351ec2a9a50e8bf74b68b35 , build time : Fri, 13 Sep 2024 14:48:40 UTC
-  
-linux-aws-oprofile-5.10.225-1.ph4.x86_64.rpm | size : 52K , sha256 : 56a94d292bbee1088301269d1961d3f9e739c10f58bcacfda9ee7cb34ea13102 , build time : Fri, 13 Sep 2024 14:48:40 UTC
-  
-linux-aws-sound-5.10.225-1.ph4.x86_64.rpm | size : 276K , sha256 : 72191213bd05f201438e5f0127a9a0d5c3fc9bdb21420685af5e6e3a9eb919fe , build time : Fri, 13 Sep 2024 14:48:40 UTC
   
 linux-5.10.225-1.ph4.x86_64.rpm | size : 32M , sha256 : 484334b106e0e70ae7b261090acb309f31fbbc8fe2494bd3c17b3206a12c2550 , build time : Fri, 13 Sep 2024 16:08:00 UTC
   
@@ -93,3 +81,15 @@ linux-secure-devel-5.10.225-1.ph4.x86_64.rpm | size : 12M , sha256 : 4548a9b3483
 linux-secure-docs-5.10.225-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d3e321a39d764374f6edb8e06a66fab70e62cf7206930b23c2676faca86da062 , build time : Fri, 13 Sep 2024 14:48:36 UTC
   
 linux-tools-5.10.225-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 40c189112c17ff5d676496546eaeb51371b1d2fe7cfbdfdab7cc7fd812b72ea7 , build time : Fri, 13 Sep 2024 14:48:40 UTC
+  
+linux-aws-5.10.225-1.ph4.x86_64.rpm | size : 25M , sha256 : 092b8e900adeac6ee988407ee3414e74bff65de963605788420502077005e20c , build time : Fri, 13 Sep 2024 14:48:40 UTC
+  
+linux-aws-devel-5.10.225-1.ph4.x86_64.rpm | size : 12M , sha256 : 4306821fa10975cfa9228c8ab21a9c247a8b964b2a9d7d9d1eb5b4a359662e9e , build time : Fri, 13 Sep 2024 14:48:40 UTC
+  
+linux-aws-docs-5.10.225-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d2e150bd24e81555277a38336faedd484e27dc80de75d3a41ef4ec383eb89dfe , build time : Fri, 13 Sep 2024 14:48:40 UTC
+  
+linux-aws-drivers-gpu-5.10.225-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 9342258e508dc4a8b989e96dc1d2ba6964b9cca2d351ec2a9a50e8bf74b68b35 , build time : Fri, 13 Sep 2024 14:48:40 UTC
+  
+linux-aws-oprofile-5.10.225-1.ph4.x86_64.rpm | size : 52K , sha256 : 56a94d292bbee1088301269d1961d3f9e739c10f58bcacfda9ee7cb34ea13102 , build time : Fri, 13 Sep 2024 14:48:40 UTC
+  
+linux-aws-sound-5.10.225-1.ph4.x86_64.rpm | size : 276K , sha256 : 72191213bd05f201438e5f0127a9a0d5c3fc9bdb21420685af5e6e3a9eb919fe , build time : Fri, 13 Sep 2024 14:48:40 UTC

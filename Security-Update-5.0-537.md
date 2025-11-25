@@ -25,7 +25,7 @@ Updates of ['cpio', 'kafka', 'apache-tomcat10', 'apache-tomcat9', 'wireshark'] p
   
 kafka - ['[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)', '[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)']
   
-apache-tomcat10 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)']
+apache-tomcat10 - ['[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)']
   
 apache-tomcat9 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)']
   
