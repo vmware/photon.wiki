@@ -27,7 +27,7 @@ wireshark - ['[CVE-2024-24476](https://nvd.nist.gov/vuln/detail/CVE-2024-24476)'
 
 ### Moderate
   
-wireshark - ['[CVE-2024-8645](https://nvd.nist.gov/vuln/detail/CVE-2024-8645)', '[CVE-2024-8250](https://nvd.nist.gov/vuln/detail/CVE-2024-8250)']
+wireshark - ['[CVE-2024-8250](https://nvd.nist.gov/vuln/detail/CVE-2024-8250)', '[CVE-2024-8645](https://nvd.nist.gov/vuln/detail/CVE-2024-8645)']
 
 ## Solution
   
