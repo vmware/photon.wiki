@@ -27,7 +27,7 @@ rsync - ['[CVE-2024-12084](https://nvd.nist.gov/vuln/detail/CVE-2024-12084)']
 
 ### Important
   
-rsync - ['[CVE-2024-12088](https://nvd.nist.gov/vuln/detail/CVE-2024-12088)', '[CVE-2024-12085](https://nvd.nist.gov/vuln/detail/CVE-2024-12085)', '[CVE-2024-12087](https://nvd.nist.gov/vuln/detail/CVE-2024-12087)']
+rsync - ['[CVE-2024-12085](https://nvd.nist.gov/vuln/detail/CVE-2024-12085)', '[CVE-2024-12087](https://nvd.nist.gov/vuln/detail/CVE-2024-12087)', '[CVE-2024-12088](https://nvd.nist.gov/vuln/detail/CVE-2024-12088)']
 
 ### Moderate
   
