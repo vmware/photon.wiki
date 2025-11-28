@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0690
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-11-25
   
@@ -18,14 +18,20 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'squid', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2025-40110](https://nvd.nist.gov/vuln/detail/CVE-2025-40110)']
   
+squid - ['[CVE-2025-62168](https://nvd.nist.gov/vuln/detail/CVE-2025-62168)']
+  
 linux-esx - ['[CVE-2025-40110](https://nvd.nist.gov/vuln/detail/CVE-2025-40110)']
+
+### Moderate
+  
+squid - ['[CVE-2025-59362](https://nvd.nist.gov/vuln/detail/CVE-2025-59362)']
 
 ## Solution
   
@@ -133,6 +139,8 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601158005.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.158-5.ph5.x86_64.rpm | size : 80K , sha256 : dec08525c3281f49c7c9f862505938e4ccfca4d4e3e32c9ecca2ca5608f6b436 , build time : Tue, 25 Nov 2025 06:09:17 UTC
   
 linux-tools-6.1.158-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 0508b56be232c3ffa5fdd7fdf556a113e16328ac065bcb25ff3436ef47d1342b , build time : Tue, 25 Nov 2025 06:09:16 UTC
+  
+squid-6.12-5.ph5.x86_64.rpm | size : 3.1M , sha256 : 1d3df8bc2c3d6cc66c1770f0795886ef501d1f8310bccbca02adbfd5ec9acdd4 , build time : Tue, 25 Nov 2025 06:08:45 UTC
   
 linux-esx-6.1.158-5.ph5.x86_64.rpm | size : 17M , sha256 : 79853e9b54b63ed64e0d1bdad5c459c9aab1701144846c2fbe4bd7c4d4b4d76d , build time : Tue, 25 Nov 2025 06:09:15 UTC
   
