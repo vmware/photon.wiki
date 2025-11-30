@@ -18,30 +18,30 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['bindutils', 'etcd', 'calico', 'samba-client', 'cmake', 'go'] packages of Photon OS have been released.
+Updates of ['go', 'etcd', 'calico', 'samba-client', 'bindutils', 'cmake'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-calico - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)']
+go - ['[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)']
+  
+calico - ['[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)']
   
 samba-client - ['[CVE-2022-44640](https://nvd.nist.gov/vuln/detail/CVE-2022-44640)']
   
-cmake - ['[CVE-2019-5482](https://nvd.nist.gov/vuln/detail/CVE-2019-5482)', '[CVE-2019-3822](https://nvd.nist.gov/vuln/detail/CVE-2019-3822)', '[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)', '[CVE-2019-5481](https://nvd.nist.gov/vuln/detail/CVE-2019-5481)']
-  
-go - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)']
+cmake - ['[CVE-2019-3822](https://nvd.nist.gov/vuln/detail/CVE-2019-3822)', '[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)', '[CVE-2019-5482](https://nvd.nist.gov/vuln/detail/CVE-2019-5482)', '[CVE-2019-5481](https://nvd.nist.gov/vuln/detail/CVE-2019-5481)']
 
 ### Important
   
-bindutils - ['[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)', '[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)']
+go - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
   
 calico - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
   
-samba-client - ['[CVE-2022-37966](https://nvd.nist.gov/vuln/detail/CVE-2022-37966)', '[CVE-2020-25720](https://nvd.nist.gov/vuln/detail/CVE-2020-25720)', '[CVE-2022-38023](https://nvd.nist.gov/vuln/detail/CVE-2022-38023)']
+samba-client - ['[CVE-2022-37966](https://nvd.nist.gov/vuln/detail/CVE-2022-37966)', '[CVE-2022-38023](https://nvd.nist.gov/vuln/detail/CVE-2022-38023)', '[CVE-2020-25720](https://nvd.nist.gov/vuln/detail/CVE-2020-25720)']
   
-cmake - ['[CVE-2021-22926](https://nvd.nist.gov/vuln/detail/CVE-2021-22926)', '[CVE-2020-8285](https://nvd.nist.gov/vuln/detail/CVE-2020-8285)', '[CVE-2020-8286](https://nvd.nist.gov/vuln/detail/CVE-2020-8286)', '[CVE-2020-8231](https://nvd.nist.gov/vuln/detail/CVE-2020-8231)', '[CVE-2016-5419](https://nvd.nist.gov/vuln/detail/CVE-2016-5419)', '[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)', '[CVE-2018-16890](https://nvd.nist.gov/vuln/detail/CVE-2018-16890)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)', '[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)', '[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2016-5421](https://nvd.nist.gov/vuln/detail/CVE-2016-5421)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[CVE-2020-8177](https://nvd.nist.gov/vuln/detail/CVE-2020-8177)', '[CVE-2016-0755](https://nvd.nist.gov/vuln/detail/CVE-2016-0755)', '[CVE-2020-8169](https://nvd.nist.gov/vuln/detail/CVE-2020-8169)', '[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)', '[CVE-2019-5443](https://nvd.nist.gov/vuln/detail/CVE-2019-5443)', '[CVE-2016-5420](https://nvd.nist.gov/vuln/detail/CVE-2016-5420)', '[CVE-2019-5436](https://nvd.nist.gov/vuln/detail/CVE-2019-5436)', '[CVE-2019-3823](https://nvd.nist.gov/vuln/detail/CVE-2019-3823)']
+bindutils - ['[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)', '[CVE-2023-2828](https://nvd.nist.gov/vuln/detail/CVE-2023-2828)']
   
-go - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
+cmake - ['[CVE-2019-5436](https://nvd.nist.gov/vuln/detail/CVE-2019-5436)', '[CVE-2018-16890](https://nvd.nist.gov/vuln/detail/CVE-2018-16890)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[CVE-2020-8169](https://nvd.nist.gov/vuln/detail/CVE-2020-8169)', '[CVE-2016-5420](https://nvd.nist.gov/vuln/detail/CVE-2016-5420)', '[CVE-2020-8231](https://nvd.nist.gov/vuln/detail/CVE-2020-8231)', '[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)', '[CVE-2016-5419](https://nvd.nist.gov/vuln/detail/CVE-2016-5419)', '[CVE-2016-0755](https://nvd.nist.gov/vuln/detail/CVE-2016-0755)', '[CVE-2019-5443](https://nvd.nist.gov/vuln/detail/CVE-2019-5443)', '[CVE-2020-8286](https://nvd.nist.gov/vuln/detail/CVE-2020-8286)', '[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)', '[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)', '[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)', '[CVE-2020-8285](https://nvd.nist.gov/vuln/detail/CVE-2020-8285)', '[CVE-2016-5421](https://nvd.nist.gov/vuln/detail/CVE-2016-5421)', '[CVE-2020-8177](https://nvd.nist.gov/vuln/detail/CVE-2020-8177)', '[CVE-2021-22926](https://nvd.nist.gov/vuln/detail/CVE-2021-22926)', '[CVE-2019-3823](https://nvd.nist.gov/vuln/detail/CVE-2019-3823)']
 
 ### Moderate
   
@@ -49,11 +49,11 @@ etcd - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
   
 samba-client - ['[CVE-2023-0614](https://nvd.nist.gov/vuln/detail/CVE-2023-0614)', '[CVE-2022-37967](https://nvd.nist.gov/vuln/detail/CVE-2022-37967)', '[CVE-2023-0225](https://nvd.nist.gov/vuln/detail/CVE-2023-0225)']
   
-cmake - ['[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2013-1944](https://nvd.nist.gov/vuln/detail/CVE-2013-1944)', '[CVE-2016-8616](https://nvd.nist.gov/vuln/detail/CVE-2016-8616)', '[CVE-2014-3620](https://nvd.nist.gov/vuln/detail/CVE-2014-3620)', '[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)', '[CVE-2015-3153](https://nvd.nist.gov/vuln/detail/CVE-2015-3153)', '[CVE-2021-22876](https://nvd.nist.gov/vuln/detail/CVE-2021-22876)', '[CVE-2021-22897](https://nvd.nist.gov/vuln/detail/CVE-2021-22897)', '[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)', '[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)', '[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)', '[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)', '[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2021-22925](https://nvd.nist.gov/vuln/detail/CVE-2021-22925)', '[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)', '[CVE-2014-3613](https://nvd.nist.gov/vuln/detail/CVE-2014-3613)', '[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)', '[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)', '[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)', '[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)']
+cmake - ['[CVE-2021-22897](https://nvd.nist.gov/vuln/detail/CVE-2021-22897)', '[CVE-2015-3153](https://nvd.nist.gov/vuln/detail/CVE-2015-3153)', '[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)', '[CVE-2021-22876](https://nvd.nist.gov/vuln/detail/CVE-2021-22876)', '[CVE-2016-8616](https://nvd.nist.gov/vuln/detail/CVE-2016-8616)', '[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)', '[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)', '[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)', '[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)', '[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)', '[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)', '[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)', '[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)', '[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)', '[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)', '[CVE-2014-3613](https://nvd.nist.gov/vuln/detail/CVE-2014-3613)', '[CVE-2021-22925](https://nvd.nist.gov/vuln/detail/CVE-2021-22925)', '[CVE-2013-1944](https://nvd.nist.gov/vuln/detail/CVE-2013-1944)', '[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)', '[CVE-2014-3620](https://nvd.nist.gov/vuln/detail/CVE-2014-3620)']
 
 ### Low
   
-cmake - ['[CVE-2020-8284](https://nvd.nist.gov/vuln/detail/CVE-2020-8284)', '[CVE-2019-5435](https://nvd.nist.gov/vuln/detail/CVE-2019-5435)', '[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)', '[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)', '[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)', '[CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)']
+cmake - ['[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)', '[CVE-2020-8284](https://nvd.nist.gov/vuln/detail/CVE-2020-8284)', '[CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)', '[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)', '[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)', '[CVE-2019-5435](https://nvd.nist.gov/vuln/detail/CVE-2019-5435)']
 
 ## Solution
   
@@ -61,7 +61,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-bindutils-9.16.38-2.ph3.x86_64.rpm | size : 4.8M , sha256 : b4d6aa72d2cb4ff4b528c6a795b2e869a5f36baf77f1646121203d915a149c61 , build time : Sat, 24 Jun 2023 02:25:33 UTC
+go-1.20.5-1.ph3.x86_64.rpm | size : 96M , sha256 : e029841e7c01fc2de54c80dc2dd8017f50e04bb7b76ebbe7e5e8e62b9629053d , build time : Sat, 24 Jun 2023 02:26:30 UTC
+  
+go-md2man-2.0.0-21.ph3.x86_64.rpm | size : 808K , sha256 : d413d872e33106c4f13e901507edf75e74286c3a5cb997063c07521923bb866f , build time : Sat, 24 Jun 2023 02:27:34 UTC
   
 etcd-3.3.27-13.ph3.x86_64.rpm | size : 12M , sha256 : bb8036c835e29440a76bf56beb8e4f0b375c5106df056fbd825ce99d8c1fb750 , build time : Sat, 24 Jun 2023 02:36:32 UTC
   
@@ -87,8 +89,6 @@ samba-client-devel-4.17.8-1.ph3.x86_64.rpm | size : 248K , sha256 : 90ed51194c99
   
 samba-client-libs-4.17.8-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 1d6effdd7f1616df3f13af5f9ac54e5c6e7b5b0ff31d09f171b26468872ba4fc , build time : Sat, 24 Jun 2023 02:32:05 UTC
   
+bindutils-9.16.38-2.ph3.x86_64.rpm | size : 4.8M , sha256 : b4d6aa72d2cb4ff4b528c6a795b2e869a5f36baf77f1646121203d915a149c61 , build time : Sat, 24 Jun 2023 02:25:33 UTC
+  
 cmake-3.13.5-2.ph3.x86_64.rpm | size : 15M , sha256 : ebc1f9e9d7f291a1c11aa9232cdcae8652cee6206f8047fecc88af87678a9034 , build time : Sat, 24 Jun 2023 02:26:31 UTC
-  
-go-1.20.5-1.ph3.x86_64.rpm | size : 96M , sha256 : e029841e7c01fc2de54c80dc2dd8017f50e04bb7b76ebbe7e5e8e62b9629053d , build time : Sat, 24 Jun 2023 02:26:30 UTC
-  
-go-md2man-2.0.0-21.ph3.x86_64.rpm | size : 808K , sha256 : d413d872e33106c4f13e901507edf75e74286c3a5cb997063c07521923bb866f , build time : Sat, 24 Jun 2023 02:27:34 UTC
