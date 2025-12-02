@@ -27,11 +27,11 @@ openssh - ['[CVE-2023-38408](https://nvd.nist.gov/vuln/detail/CVE-2023-38408)']
 
 ### Important
   
-gdb - ['[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)']
+gdb - ['[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)', '[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)']
 
 ### Moderate
   
-gdb - ['[CVE-2018-9996](https://nvd.nist.gov/vuln/detail/CVE-2018-9996)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2023-25586](https://nvd.nist.gov/vuln/detail/CVE-2023-25586)', '[CVE-2019-9076](https://nvd.nist.gov/vuln/detail/CVE-2019-9076)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)']
+gdb - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)', '[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)', '[CVE-2019-9076](https://nvd.nist.gov/vuln/detail/CVE-2019-9076)', '[CVE-2018-9996](https://nvd.nist.gov/vuln/detail/CVE-2018-9996)', '[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)', '[CVE-2023-25586](https://nvd.nist.gov/vuln/detail/CVE-2023-25586)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
 
 ## Solution
   
