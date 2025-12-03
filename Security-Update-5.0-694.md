@@ -23,11 +23,11 @@ Updates of ['linux-esx', 'linux', 'libpng'] packages of Photon OS have been rele
 
 ### Important
   
-linux-esx - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)']
+linux-esx - ['[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)']
   
-linux - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)']
+linux - ['[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)']
   
-libpng - ['[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)', '[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)']
+libpng - ['[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)', '[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)']
 
 ### Moderate
   
