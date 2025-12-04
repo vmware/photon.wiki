@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['bluez', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'bluez'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -36,10 +36,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-bluez-5.66-3.ph5.x86_64.rpm | size : 1.5M , sha256 : e7b36b951fa9209e6efbc7025c3091b1382c2f8017c04a466dd79a3e35637559 , build time : Mon, 15 May 2023 18:38:38 UTC
-  
-bluez-devel-5.66-3.ph5.x86_64.rpm | size : 60K , sha256 : 397cf011aae1582961e51ec7243aff664887cb7a1ab139ed7c75c95ac3bb4005 , build time : Mon, 15 May 2023 18:38:38 UTC
-  
 linux-6.1.10-13.ph5.x86_64.rpm | size : 34M , sha256 : ae4c17904688a14116dd129caf94124bce60a0f051dd0f66302545c791fe5825 , build time : Mon, 15 May 2023 19:29:39 UTC
   
 linux-devel-6.1.10-13.ph5.x86_64.rpm | size : 12M , sha256 : ca0d23a144915238e814e9b1ea006de86bd4d385f5fbc773f314b721b7b7fbd3 , build time : Mon, 15 May 2023 18:38:43 UTC
@@ -53,3 +49,7 @@ linux-drivers-sound-6.1.10-13.ph5.x86_64.rpm | size : 716K , sha256 : 860629acd9
 linux-python3-perf-6.1.10-13.ph5.x86_64.rpm | size : 196K , sha256 : ca1d710f932a088db4b9f8747490493ddb7aba5145c97e50e4348a13f453c294 , build time : Mon, 15 May 2023 18:38:43 UTC
   
 linux-tools-6.1.10-13.ph5.x86_64.rpm | size : 2.2M , sha256 : 7486a312190eacd775b21e2ed40e9bd691621ad6e4b3ac44d86c392ecaac7326 , build time : Mon, 15 May 2023 18:38:43 UTC
+  
+bluez-5.66-3.ph5.x86_64.rpm | size : 1.5M , sha256 : e7b36b951fa9209e6efbc7025c3091b1382c2f8017c04a466dd79a3e35637559 , build time : Mon, 15 May 2023 18:38:38 UTC
+  
+bluez-devel-5.66-3.ph5.x86_64.rpm | size : 60K , sha256 : 397cf011aae1582961e51ec7243aff664887cb7a1ab139ed7c75c95ac3bb4005 , build time : Mon, 15 May 2023 18:38:38 UTC

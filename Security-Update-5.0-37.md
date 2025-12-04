@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['bindutils', 'samba-client', 'pmd-ng', 'calico', 'go'] packages of Photon OS have been released.
+Updates of ['bindutils', 'samba-client', 'calico', 'pmd-ng', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
+calico - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
+  
 pmd-ng - ['[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)']
   
-calico - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
-  
-go - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
+go - ['[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
 
 ### Important
   
@@ -35,9 +35,9 @@ bindutils - ['[CVE-2023-2911](https://nvd.nist.gov/vuln/detail/CVE-2023-2911)', 
   
 samba-client - ['[CVE-2020-25720](https://nvd.nist.gov/vuln/detail/CVE-2020-25720)']
   
-pmd-ng - ['[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)']
-  
 calico - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
+  
+pmd-ng - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)']
   
 go - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
 
@@ -59,8 +59,6 @@ samba-client-devel-4.18.3-1.ph5.x86_64.rpm | size : 212K , sha256 : 27384e4da635
   
 samba-client-libs-4.18.3-1.ph5.x86_64.rpm | size : 6.2M , sha256 : ed6bbc6e1c46c7520fb8c056c90e03f242e69624ac6d89501e56874757dcc7ef , build time : Fri, 23 Jun 2023 11:41:58 UTC
   
-pmd-ng-0.1-3.ph5.x86_64.rpm | size : 6.8M , sha256 : 1c442d3485467dcd28543ba0ebf8f2e831606e2584b20c67340f23ca07b54f1b , build time : Fri, 23 Jun 2023 11:55:21 UTC
-  
 calico-3.25.0-5.ph5.x86_64.rpm | size : 15M , sha256 : b79233970d882fe71cf734f9ad783e524b8d78a7b9a5c4ca05dc7da12524dc3d , build time : Fri, 23 Jun 2023 11:44:24 UTC
   
 calico-bgp-daemon-0.2.2-12.ph5.x86_64.rpm | size : 7.2M , sha256 : b3e2ebc033e1a65a33c1471061e4459434ffb54f3f1593743e20b19d736ec9f5 , build time : Fri, 23 Jun 2023 11:55:56 UTC
@@ -74,6 +72,8 @@ calico-felix-3.25.0-5.ph5.x86_64.rpm | size : 15M , sha256 : 0cb99f99157e8a4615f
 calico-k8s-policy-3.25.0-5.ph5.x86_64.rpm | size : 11M , sha256 : ec1df02e32af2f2e1895a1a3ef6d205a934cff008d61d06cea7cd881549f0e2a , build time : Fri, 23 Jun 2023 11:44:24 UTC
   
 calico-libnetwork-1.1.3-11.ph5.x86_64.rpm | size : 5.3M , sha256 : 58d8aeb8278f68d300fd5859bb695cc37ea2ae7627399f6df3179d656ac98874 , build time : Fri, 23 Jun 2023 11:55:41 UTC
+  
+pmd-ng-0.1-3.ph5.x86_64.rpm | size : 6.8M , sha256 : 1c442d3485467dcd28543ba0ebf8f2e831606e2584b20c67340f23ca07b54f1b , build time : Fri, 23 Jun 2023 11:55:21 UTC
   
 go-1.20.5-1.ph5.x86_64.rpm | size : 76M , sha256 : 3ac11db9f10225ae1ca2c958e7454328a1b8291590e575fef1e8c69c16aeab4c , build time : Fri, 23 Jun 2023 11:38:59 UTC
   

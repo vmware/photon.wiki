@@ -23,11 +23,11 @@ Updates of ['libmspack', 'docker'] packages of Photon OS have been released.
 
 ### Important
   
-docker - ['[CVE-2019-13509](https://nvd.nist.gov/vuln/detail/CVE-2019-13509)', '[CVE-2019-13139](https://nvd.nist.gov/vuln/detail/CVE-2019-13139)']
+docker - ['[CVE-2019-13139](https://nvd.nist.gov/vuln/detail/CVE-2019-13139)', '[CVE-2019-13509](https://nvd.nist.gov/vuln/detail/CVE-2019-13509)']
 
 ### Moderate
   
-libmspack - ['[CVE-2018-18584](https://nvd.nist.gov/vuln/detail/CVE-2018-18584)', '[CVE-2019-1010305](https://nvd.nist.gov/vuln/detail/CVE-2019-1010305)']
+libmspack - ['[CVE-2019-1010305](https://nvd.nist.gov/vuln/detail/CVE-2019-1010305)', '[CVE-2018-18584](https://nvd.nist.gov/vuln/detail/CVE-2018-18584)']
 
 ## Solution
   

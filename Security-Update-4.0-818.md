@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0818
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2025-06-18
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 wireshark - ['[CVE-2025-5601](https://nvd.nist.gov/vuln/detail/CVE-2025-5601)']
 
