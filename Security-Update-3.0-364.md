@@ -31,7 +31,7 @@ cassandra - ['[CVE-2021-44521](https://nvd.nist.gov/vuln/detail/CVE-2021-44521)'
 
 ### Important
   
-go - ['[CVE-2022-23772](https://nvd.nist.gov/vuln/detail/CVE-2022-23772)', '[CVE-2022-23773](https://nvd.nist.gov/vuln/detail/CVE-2022-23773)']
+go - ['[CVE-2022-23773](https://nvd.nist.gov/vuln/detail/CVE-2022-23773)', '[CVE-2022-23772](https://nvd.nist.gov/vuln/detail/CVE-2022-23772)']
 
 ## Solution
   
