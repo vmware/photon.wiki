@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssl', 'yajl', 'libmicrohttpd', 'binutils', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['yajl', 'libmicrohttpd', 'binutils', 'linux-esx', 'linux', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,7 +31,7 @@ yajl - ['[CVE-2023-33460](https://nvd.nist.gov/vuln/detail/CVE-2023-33460)']
   
 libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
   
-binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)']
+binutils - ['[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)']
   
 linux-esx - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
   
@@ -43,18 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openssl-3.0.9-6.ph5.x86_64.rpm | size : 344K , sha256 : 9bcac41a60f3488ea493fd6b838144a9d2a5665a06e1129ae77d7a6b74c8cc4a , build time : Wed, 20 Sep 2023 02:44:47 UTC
-  
-openssl-c_rehash-3.0.9-6.ph5.x86_64.rpm | size : 16K , sha256 : 80b2444c764b934b2ab26b2dd34760ea93f1cf630a91688d6107a1e745f4643e , build time : Wed, 20 Sep 2023 02:44:47 UTC
-  
-openssl-devel-3.0.9-6.ph5.x86_64.rpm | size : 4.8M , sha256 : 83531a9b97c781e309ba37e6024339be9bad30b4bfd9e87726cc69c8339b3565 , build time : Wed, 20 Sep 2023 02:44:47 UTC
-  
-openssl-docs-3.0.9-6.ph5.x86_64.rpm | size : 2.0M , sha256 : c685c2b5686776d74bdca2c6ceb1134e57f44f58dd6a2fb0e77f8bbc1e2eca91 , build time : Wed, 20 Sep 2023 02:44:47 UTC
-  
-openssl-libs-3.0.9-6.ph5.x86_64.rpm | size : 1.9M , sha256 : 173bd01bf23e420106dfb26d75923d1213a17b0fdce82d64d8e13be1e2e01e14 , build time : Wed, 20 Sep 2023 02:44:47 UTC
-  
-openssl-perl-3.0.9-6.ph5.x86_64.rpm | size : 20K , sha256 : a7d28bd1ca8b994e946efe67afcd1379f9b66adbf99278820c60e20e9beee9c1 , build time : Wed, 20 Sep 2023 02:44:47 UTC
   
 yajl-2.1.0-2.ph5.x86_64.rpm | size : 40K , sha256 : 497025fb3313eba8411fcc390c1d55c37cbc68dfca2ba6b153ca9e8e9928d817 , build time : Wed, 20 Sep 2023 02:50:48 UTC
   
@@ -89,3 +77,15 @@ linux-drivers-sound-6.1.45-8.ph5.x86_64.rpm | size : 720K , sha256 : bade0f225ae
 linux-python3-perf-6.1.45-8.ph5.x86_64.rpm | size : 196K , sha256 : 53053d2017458bcfde4c6b4ab007e918f624365ace8501da6f4be54c2d80bb75 , build time : Wed, 20 Sep 2023 03:02:14 UTC
   
 linux-tools-6.1.45-8.ph5.x86_64.rpm | size : 2.2M , sha256 : a96373cd645b252b4a8c756daa0513f543c03ea9649833e322b60775e5636de2 , build time : Wed, 20 Sep 2023 03:02:14 UTC
+  
+openssl-3.0.9-6.ph5.x86_64.rpm | size : 344K , sha256 : 9bcac41a60f3488ea493fd6b838144a9d2a5665a06e1129ae77d7a6b74c8cc4a , build time : Wed, 20 Sep 2023 02:44:47 UTC
+  
+openssl-c_rehash-3.0.9-6.ph5.x86_64.rpm | size : 16K , sha256 : 80b2444c764b934b2ab26b2dd34760ea93f1cf630a91688d6107a1e745f4643e , build time : Wed, 20 Sep 2023 02:44:47 UTC
+  
+openssl-devel-3.0.9-6.ph5.x86_64.rpm | size : 4.8M , sha256 : 83531a9b97c781e309ba37e6024339be9bad30b4bfd9e87726cc69c8339b3565 , build time : Wed, 20 Sep 2023 02:44:47 UTC
+  
+openssl-docs-3.0.9-6.ph5.x86_64.rpm | size : 2.0M , sha256 : c685c2b5686776d74bdca2c6ceb1134e57f44f58dd6a2fb0e77f8bbc1e2eca91 , build time : Wed, 20 Sep 2023 02:44:47 UTC
+  
+openssl-libs-3.0.9-6.ph5.x86_64.rpm | size : 1.9M , sha256 : 173bd01bf23e420106dfb26d75923d1213a17b0fdce82d64d8e13be1e2e01e14 , build time : Wed, 20 Sep 2023 02:44:47 UTC
+  
+openssl-perl-3.0.9-6.ph5.x86_64.rpm | size : 20K , sha256 : a7d28bd1ca8b994e946efe67afcd1379f9b66adbf99278820c60e20e9beee9c1 , build time : Wed, 20 Sep 2023 02:44:47 UTC

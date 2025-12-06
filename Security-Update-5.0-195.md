@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'gnutls', 'powershell', 'ntpsec', 'linux-secure', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'ntpsec', 'linux-rt', 'gnutls', 'powershell', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,15 +27,15 @@ powershell - ['[CVE-2024-0057](https://nvd.nist.gov/vuln/detail/CVE-2024-0057)']
 
 ### Important
   
-gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
-  
 ntpsec - ['[CVE-2023-4012](https://nvd.nist.gov/vuln/detail/CVE-2023-4012)']
+  
+gnutls - ['[CVE-2024-0567](https://nvd.nist.gov/vuln/detail/CVE-2024-0567)', '[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
-  
 linux-secure - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
+  
+linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
 linux-esx - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
@@ -45,8 +45,16 @@ linux - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-6.1.70-3.ph5.x86_64.rpm | size : 30M , sha256 : efac3ec81d1173d0826868b64b2d1a7ef80a5643c8392a67def4a0a852c1f3a1 , build time : Thu, 25 Jan 2024 05:28:00 UTC
+  
+linux-secure-devel-6.1.70-3.ph5.x86_64.rpm | size : 12M , sha256 : 3851de8d7b8cfcbb122f4ab81936424f716c449d06b140c35106aef4db7de0c7 , build time : Thu, 25 Jan 2024 02:42:50 UTC
+  
+linux-secure-docs-6.1.70-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 65cfe38ff6295891bae8c0dd004ade2a082c33cb56039479add01cbeb3e4d19d , build time : Thu, 25 Jan 2024 02:42:50 UTC
+  
+ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
   
 linux-rt-6.1.70-3.ph5.x86_64.rpm | size : 33M , sha256 : 43e75896f52a34145c26ce0e821c76b5e6344d637cf3adf8be98ad95d9ccaf19 , build time : Thu, 25 Jan 2024 05:29:07 UTC
   
@@ -91,14 +99,6 @@ gnutls-3.7.10-2.ph5.x86_64.rpm | size : 1.5M , sha256 : 9cf44e2c273f590ff96bb7a0
 gnutls-devel-3.7.10-2.ph5.x86_64.rpm | size : 1.2M , sha256 : c65c996191320492a8903008b90b562ccd8f579af5de1e7f6efadd85f895d6a7 , build time : Thu, 25 Jan 2024 02:42:43 UTC
   
 powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
-  
-ntpsec-1.2.3-1.ph5.x86_64.rpm | size : 244K , sha256 : 6e244cd5a8a72eae13d53e4452ab69d0b8bb70216699660ee4f20537582e526c , build time : Thu, 25 Jan 2024 02:53:09 UTC
-  
-linux-secure-6.1.70-3.ph5.x86_64.rpm | size : 30M , sha256 : efac3ec81d1173d0826868b64b2d1a7ef80a5643c8392a67def4a0a852c1f3a1 , build time : Thu, 25 Jan 2024 05:28:00 UTC
-  
-linux-secure-devel-6.1.70-3.ph5.x86_64.rpm | size : 12M , sha256 : 3851de8d7b8cfcbb122f4ab81936424f716c449d06b140c35106aef4db7de0c7 , build time : Thu, 25 Jan 2024 02:42:50 UTC
-  
-linux-secure-docs-6.1.70-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 65cfe38ff6295891bae8c0dd004ade2a082c33cb56039479add01cbeb3e4d19d , build time : Thu, 25 Jan 2024 02:42:50 UTC
   
 linux-esx-6.1.70-2.ph5.x86_64.rpm | size : 17M , sha256 : 6d99a521dcbc3a087ddd8b9cf9fc14baebc14740a587aabcc04edc9143722839 , build time : Thu, 25 Jan 2024 05:29:19 UTC
   

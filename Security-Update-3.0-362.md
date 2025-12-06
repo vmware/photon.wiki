@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['polkit', 'linux-rt', 'vim', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['vim', 'linux-secure', 'linux-rt', 'polkit', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-1678](https://nvd.nist.gov/vuln/detail/CVE-2022-1678)']
-  
-vim - ['[CVE-2022-0359](https://nvd.nist.gov/vuln/detail/CVE-2022-0359)', '[CVE-2021-4173](https://nvd.nist.gov/vuln/detail/CVE-2021-4173)', '[CVE-2022-0408](https://nvd.nist.gov/vuln/detail/CVE-2022-0408)', '[CVE-2022-0361](https://nvd.nist.gov/vuln/detail/CVE-2022-0361)']
+vim - ['[CVE-2022-0408](https://nvd.nist.gov/vuln/detail/CVE-2022-0408)', '[CVE-2021-4173](https://nvd.nist.gov/vuln/detail/CVE-2021-4173)', '[CVE-2022-0361](https://nvd.nist.gov/vuln/detail/CVE-2022-0361)', '[CVE-2022-0359](https://nvd.nist.gov/vuln/detail/CVE-2022-0359)']
   
 linux-secure - ['[CVE-2022-1678](https://nvd.nist.gov/vuln/detail/CVE-2022-1678)']
+  
+linux-rt - ['[CVE-2022-1678](https://nvd.nist.gov/vuln/detail/CVE-2022-1678)']
   
 linux-aws - ['[CVE-2022-1678](https://nvd.nist.gov/vuln/detail/CVE-2022-1678)']
   
@@ -37,34 +37,24 @@ linux - ['[CVE-2022-1678](https://nvd.nist.gov/vuln/detail/CVE-2022-1678)']
 
 ### Moderate
   
-polkit - ['[CVE-2021-4115](https://nvd.nist.gov/vuln/detail/CVE-2021-4115)']
+linux-secure - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
   
 linux-rt - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
   
-linux-secure - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
+polkit - ['[CVE-2021-4115](https://nvd.nist.gov/vuln/detail/CVE-2021-4115)']
   
 linux-aws - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
   
 linux-esx - ['[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)']
   
-linux - ['[CVE-2022-0487](https://nvd.nist.gov/vuln/detail/CVE-2022-0487)', '[CVE-2022-24959](https://nvd.nist.gov/vuln/detail/CVE-2022-24959)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2021-43976](https://nvd.nist.gov/vuln/detail/CVE-2021-43976)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)']
+linux - ['[CVE-2021-43976](https://nvd.nist.gov/vuln/detail/CVE-2021-43976)', '[CVE-2022-24959](https://nvd.nist.gov/vuln/detail/CVE-2022-24959)', '[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)', '[CVE-2022-0617](https://nvd.nist.gov/vuln/detail/CVE-2022-0617)', '[CVE-2022-0487](https://nvd.nist.gov/vuln/detail/CVE-2022-0487)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-polkit-0.116-4.ph3.x86_64.rpm | size : 188K , sha256 : 72fb2698964daf34599d5a5e539dff1038d5aa5806696901f38bcd6a99b48189 , build time : Thu, 17 Feb 2022 05:58:23 UTC
-  
-polkit-devel-0.116-4.ph3.x86_64.rpm | size : 92K , sha256 : e40b98b9b54d06c72e61c6682dc3f46d0a4ea12f7989a7624329899092a4dfce , build time : Thu, 17 Feb 2022 05:58:23 UTC
-  
-linux-rt-4.19.229-1.ph3.x86_64.rpm | size : 22M , sha256 : 6c754ac11abd71d0213489488101f4ffdc644a5d1c84257346b9284e751722b8 , build time : Thu, 17 Feb 2022 07:18:22 UTC
-  
-linux-rt-devel-4.19.229-1.ph3.x86_64.rpm | size : 13M , sha256 : 5967fe8931aad1f1ef05ca5b8aeddd0d484916e00b83702a862203cb647b2eba , build time : Thu, 17 Feb 2022 06:30:49 UTC
-  
-linux-rt-docs-4.19.229-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 94da43404a028db9ae12c2d65db6401081f9a8fb9307d9804aa06af18e1d0057 , build time : Thu, 17 Feb 2022 06:30:49 UTC
   
 vim-8.2.3408-18.ph3.x86_64.rpm | size : 1.7M , sha256 : a588f001e8998317c627965ab29a94479fd908b74512dc77af14600cda67e37f , build time : Thu, 17 Feb 2022 05:51:44 UTC
   
@@ -79,6 +69,16 @@ linux-secure-docs-4.19.229-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 8c8b272e7a9
 linux-secure-hmacgen-4.19.229-1.ph3.x86_64.rpm | size : 32K , sha256 : 2d8a29e1dba0dad9a96f470d51f02cb26fdfe6251e337a881ed3bd9246c0922f , build time : Thu, 17 Feb 2022 06:29:51 UTC
   
 linux-secure-lkcm-4.19.229-1.ph3.x86_64.rpm | size : 36K , sha256 : 106b0a9d0f1616949e0c5a92f6e328597fef306d4557f5137d6f9ebbea206516 , build time : Thu, 17 Feb 2022 06:29:51 UTC
+  
+linux-rt-4.19.229-1.ph3.x86_64.rpm | size : 22M , sha256 : 6c754ac11abd71d0213489488101f4ffdc644a5d1c84257346b9284e751722b8 , build time : Thu, 17 Feb 2022 07:18:22 UTC
+  
+linux-rt-devel-4.19.229-1.ph3.x86_64.rpm | size : 13M , sha256 : 5967fe8931aad1f1ef05ca5b8aeddd0d484916e00b83702a862203cb647b2eba , build time : Thu, 17 Feb 2022 06:30:49 UTC
+  
+linux-rt-docs-4.19.229-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 94da43404a028db9ae12c2d65db6401081f9a8fb9307d9804aa06af18e1d0057 , build time : Thu, 17 Feb 2022 06:30:49 UTC
+  
+polkit-0.116-4.ph3.x86_64.rpm | size : 188K , sha256 : 72fb2698964daf34599d5a5e539dff1038d5aa5806696901f38bcd6a99b48189 , build time : Thu, 17 Feb 2022 05:58:23 UTC
+  
+polkit-devel-0.116-4.ph3.x86_64.rpm | size : 92K , sha256 : e40b98b9b54d06c72e61c6682dc3f46d0a4ea12f7989a7624329899092a4dfce , build time : Thu, 17 Feb 2022 05:58:23 UTC
   
 linux-aws-4.19.229-1.ph3.x86_64.rpm | size : 17M , sha256 : bfb64b4855928a2c68b43392f2b927ea71530692b38e66fb39ec5f9ca3b3a3b7 , build time : Thu, 17 Feb 2022 06:30:15 UTC
   

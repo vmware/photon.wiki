@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['keepalived', 'elfutils', 'mercurial', 'libarchive', 'linux-secure', 'kubernetes', 'mysql', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['keepalived', 'libarchive', 'elfutils', 'linux-secure', 'kubernetes', 'mysql', 'linux-aws', 'mercurial', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,37 +33,37 @@ linux - ['[CVE-2019-18805](https://nvd.nist.gov/vuln/detail/CVE-2019-18805)']
 
 ### Important
   
-linux-secure - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)']
+linux-secure - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)']
   
 mysql - ['[CVE-2019-2632](https://nvd.nist.gov/vuln/detail/CVE-2019-2632)']
   
-linux-aws - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)']
+linux-aws - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)']
   
-linux-esx - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)']
+linux-esx - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)']
   
-linux - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)']
+linux - ['[CVE-2019-11599](https://nvd.nist.gov/vuln/detail/CVE-2019-11599)', '[CVE-2019-14898](https://nvd.nist.gov/vuln/detail/CVE-2019-14898)', '[CVE-2019-11810](https://nvd.nist.gov/vuln/detail/CVE-2019-11810)', '[CVE-2019-11815](https://nvd.nist.gov/vuln/detail/CVE-2019-11815)', '[CVE-2019-11487](https://nvd.nist.gov/vuln/detail/CVE-2019-11487)']
 
 ### Moderate
   
 keepalived - ['[CVE-2018-19044](https://nvd.nist.gov/vuln/detail/CVE-2018-19044)', '[CVE-2018-19046](https://nvd.nist.gov/vuln/detail/CVE-2018-19046)']
   
-elfutils - ['[CVE-2018-18520](https://nvd.nist.gov/vuln/detail/CVE-2018-18520)', '[CVE-2018-18521](https://nvd.nist.gov/vuln/detail/CVE-2018-18521)']
-  
-mercurial - ['[CVE-2019-3902](https://nvd.nist.gov/vuln/detail/CVE-2019-3902)']
-  
 libarchive - ['[CVE-2018-1000880](https://nvd.nist.gov/vuln/detail/CVE-2018-1000880)', '[CVE-2019-1000020](https://nvd.nist.gov/vuln/detail/CVE-2019-1000020)', '[CVE-2019-1000019](https://nvd.nist.gov/vuln/detail/CVE-2019-1000019)', '[CVE-2018-1000879](https://nvd.nist.gov/vuln/detail/CVE-2018-1000879)']
   
-linux-secure - ['[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)']
+elfutils - ['[CVE-2018-18520](https://nvd.nist.gov/vuln/detail/CVE-2018-18520)', '[CVE-2018-18521](https://nvd.nist.gov/vuln/detail/CVE-2018-18521)']
+  
+linux-secure - ['[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']
   
 kubernetes - ['[CVE-2019-11244](https://nvd.nist.gov/vuln/detail/CVE-2019-11244)']
   
-mysql - ['[CVE-2019-2693](https://nvd.nist.gov/vuln/detail/CVE-2019-2693)', '[CVE-2019-2614](https://nvd.nist.gov/vuln/detail/CVE-2019-2614)', '[CVE-2019-2607](https://nvd.nist.gov/vuln/detail/CVE-2019-2607)', '[CVE-2019-2685](https://nvd.nist.gov/vuln/detail/CVE-2019-2685)', '[CVE-2019-2596](https://nvd.nist.gov/vuln/detail/CVE-2019-2596)', '[CVE-2019-2644](https://nvd.nist.gov/vuln/detail/CVE-2019-2644)', '[CVE-2019-2623](https://nvd.nist.gov/vuln/detail/CVE-2019-2623)', '[CVE-2019-2620](https://nvd.nist.gov/vuln/detail/CVE-2019-2620)', '[CVE-2019-2626](https://nvd.nist.gov/vuln/detail/CVE-2019-2626)', '[CVE-2019-2624](https://nvd.nist.gov/vuln/detail/CVE-2019-2624)', '[CVE-2019-2593](https://nvd.nist.gov/vuln/detail/CVE-2019-2593)', '[CVE-2019-2627](https://nvd.nist.gov/vuln/detail/CVE-2019-2627)', '[CVE-2019-2686](https://nvd.nist.gov/vuln/detail/CVE-2019-2686)', '[CVE-2019-2589](https://nvd.nist.gov/vuln/detail/CVE-2019-2589)', '[CVE-2019-2581](https://nvd.nist.gov/vuln/detail/CVE-2019-2581)', '[CVE-2019-2625](https://nvd.nist.gov/vuln/detail/CVE-2019-2625)', '[CVE-2019-2634](https://nvd.nist.gov/vuln/detail/CVE-2019-2634)', '[CVE-2019-2580](https://nvd.nist.gov/vuln/detail/CVE-2019-2580)', '[CVE-2019-2683](https://nvd.nist.gov/vuln/detail/CVE-2019-2683)', '[CVE-2019-2592](https://nvd.nist.gov/vuln/detail/CVE-2019-2592)', '[CVE-2019-2587](https://nvd.nist.gov/vuln/detail/CVE-2019-2587)', '[CVE-2019-2606](https://nvd.nist.gov/vuln/detail/CVE-2019-2606)', '[CVE-2019-2636](https://nvd.nist.gov/vuln/detail/CVE-2019-2636)', '[CVE-2019-2617](https://nvd.nist.gov/vuln/detail/CVE-2019-2617)', '[CVE-2019-2695](https://nvd.nist.gov/vuln/detail/CVE-2019-2695)', '[CVE-2019-2585](https://nvd.nist.gov/vuln/detail/CVE-2019-2585)', '[CVE-2019-2635](https://nvd.nist.gov/vuln/detail/CVE-2019-2635)', '[CVE-2019-2566](https://nvd.nist.gov/vuln/detail/CVE-2019-2566)', '[CVE-2019-2631](https://nvd.nist.gov/vuln/detail/CVE-2019-2631)', '[CVE-2019-2628](https://nvd.nist.gov/vuln/detail/CVE-2019-2628)', '[CVE-2019-2687](https://nvd.nist.gov/vuln/detail/CVE-2019-2687)', '[CVE-2019-2694](https://nvd.nist.gov/vuln/detail/CVE-2019-2694)', '[CVE-2019-2584](https://nvd.nist.gov/vuln/detail/CVE-2019-2584)', '[CVE-2019-2691](https://nvd.nist.gov/vuln/detail/CVE-2019-2691)', '[CVE-2019-2681](https://nvd.nist.gov/vuln/detail/CVE-2019-2681)', '[CVE-2019-2689](https://nvd.nist.gov/vuln/detail/CVE-2019-2689)', '[CVE-2019-2688](https://nvd.nist.gov/vuln/detail/CVE-2019-2688)', '[CVE-2019-2630](https://nvd.nist.gov/vuln/detail/CVE-2019-2630)']
+mysql - ['[CVE-2019-2627](https://nvd.nist.gov/vuln/detail/CVE-2019-2627)', '[CVE-2019-2681](https://nvd.nist.gov/vuln/detail/CVE-2019-2681)', '[CVE-2019-2688](https://nvd.nist.gov/vuln/detail/CVE-2019-2688)', '[CVE-2019-2624](https://nvd.nist.gov/vuln/detail/CVE-2019-2624)', '[CVE-2019-2631](https://nvd.nist.gov/vuln/detail/CVE-2019-2631)', '[CVE-2019-2585](https://nvd.nist.gov/vuln/detail/CVE-2019-2585)', '[CVE-2019-2593](https://nvd.nist.gov/vuln/detail/CVE-2019-2593)', '[CVE-2019-2686](https://nvd.nist.gov/vuln/detail/CVE-2019-2686)', '[CVE-2019-2628](https://nvd.nist.gov/vuln/detail/CVE-2019-2628)', '[CVE-2019-2581](https://nvd.nist.gov/vuln/detail/CVE-2019-2581)', '[CVE-2019-2596](https://nvd.nist.gov/vuln/detail/CVE-2019-2596)', '[CVE-2019-2606](https://nvd.nist.gov/vuln/detail/CVE-2019-2606)', '[CVE-2019-2607](https://nvd.nist.gov/vuln/detail/CVE-2019-2607)', '[CVE-2019-2687](https://nvd.nist.gov/vuln/detail/CVE-2019-2687)', '[CVE-2019-2635](https://nvd.nist.gov/vuln/detail/CVE-2019-2635)', '[CVE-2019-2623](https://nvd.nist.gov/vuln/detail/CVE-2019-2623)', '[CVE-2019-2630](https://nvd.nist.gov/vuln/detail/CVE-2019-2630)', '[CVE-2019-2617](https://nvd.nist.gov/vuln/detail/CVE-2019-2617)', '[CVE-2019-2587](https://nvd.nist.gov/vuln/detail/CVE-2019-2587)', '[CVE-2019-2614](https://nvd.nist.gov/vuln/detail/CVE-2019-2614)', '[CVE-2019-2644](https://nvd.nist.gov/vuln/detail/CVE-2019-2644)', '[CVE-2019-2589](https://nvd.nist.gov/vuln/detail/CVE-2019-2589)', '[CVE-2019-2695](https://nvd.nist.gov/vuln/detail/CVE-2019-2695)', '[CVE-2019-2566](https://nvd.nist.gov/vuln/detail/CVE-2019-2566)', '[CVE-2019-2634](https://nvd.nist.gov/vuln/detail/CVE-2019-2634)', '[CVE-2019-2592](https://nvd.nist.gov/vuln/detail/CVE-2019-2592)', '[CVE-2019-2683](https://nvd.nist.gov/vuln/detail/CVE-2019-2683)', '[CVE-2019-2689](https://nvd.nist.gov/vuln/detail/CVE-2019-2689)', '[CVE-2019-2693](https://nvd.nist.gov/vuln/detail/CVE-2019-2693)', '[CVE-2019-2626](https://nvd.nist.gov/vuln/detail/CVE-2019-2626)', '[CVE-2019-2580](https://nvd.nist.gov/vuln/detail/CVE-2019-2580)', '[CVE-2019-2620](https://nvd.nist.gov/vuln/detail/CVE-2019-2620)', '[CVE-2019-2636](https://nvd.nist.gov/vuln/detail/CVE-2019-2636)', '[CVE-2019-2685](https://nvd.nist.gov/vuln/detail/CVE-2019-2685)', '[CVE-2019-2691](https://nvd.nist.gov/vuln/detail/CVE-2019-2691)', '[CVE-2019-2694](https://nvd.nist.gov/vuln/detail/CVE-2019-2694)', '[CVE-2019-2625](https://nvd.nist.gov/vuln/detail/CVE-2019-2625)', '[CVE-2019-2584](https://nvd.nist.gov/vuln/detail/CVE-2019-2584)']
   
-linux-aws - ['[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)']
+linux-aws - ['[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']
   
-linux-esx - ['[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)']
+mercurial - ['[CVE-2019-3902](https://nvd.nist.gov/vuln/detail/CVE-2019-3902)']
   
-linux - ['[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)']
+linux-esx - ['[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']
+  
+linux - ['[CVE-2019-15214](https://nvd.nist.gov/vuln/detail/CVE-2019-15214)', '[CVE-2019-20054](https://nvd.nist.gov/vuln/detail/CVE-2019-20054)', '[CVE-2019-15921](https://nvd.nist.gov/vuln/detail/CVE-2019-15921)', '[CVE-2019-15924](https://nvd.nist.gov/vuln/detail/CVE-2019-15924)', '[CVE-2019-3460](https://nvd.nist.gov/vuln/detail/CVE-2019-3460)', '[CVE-2019-15920](https://nvd.nist.gov/vuln/detail/CVE-2019-15920)', '[CVE-2019-3887](https://nvd.nist.gov/vuln/detail/CVE-2019-3887)', '[CVE-2019-9857](https://nvd.nist.gov/vuln/detail/CVE-2019-9857)', '[CVE-2019-3459](https://nvd.nist.gov/vuln/detail/CVE-2019-3459)', '[CVE-2019-20811](https://nvd.nist.gov/vuln/detail/CVE-2019-20811)']
 
 ### Low
   
@@ -86,6 +86,12 @@ keepalived-2.0.16-1.ph3.x86_64.rpm | size : 412K , sha256 : 30d01a28d6de00fc8b58
   
 keepalived-debuginfo-2.0.16-1.ph3.x86_64.rpm | size : 1.8M , sha256 : 8d45c46102a4540d170c31c0d49b1e791834f9f1c62099e02771bd6f3441791e , build time : Thu, 23 May 2019 17:44:54 UTC
   
+libarchive-3.3.3-3.ph3.x86_64.rpm | size : 372K , sha256 : aee93a0d746f500548b4ff81eefb7bfd9760e6e808da09cbdc87e063f370c42a , build time : Thu, 23 May 2019 17:44:14 UTC
+  
+libarchive-debuginfo-3.3.3-3.ph3.x86_64.rpm | size : 1.6M , sha256 : 8c6e0a6c597eab46dcd64473d2d9cb0b5d7c712b87cb26b3d648bf37f1283a88 , build time : Thu, 23 May 2019 17:44:14 UTC
+  
+libarchive-devel-3.3.3-3.ph3.x86_64.rpm | size : 164K , sha256 : af84eb9ce5b8d54502d771a6577845e28856dd7150d52d1f5247c175cc3f8b17 , build time : Thu, 23 May 2019 17:44:14 UTC
+  
 elfutils-0.174-3.ph3.x86_64.rpm | size : 712K , sha256 : e278db778e51c4eb1d2f3dd31bf2626cdb46106378d315d949423c567420f1d4 , build time : Thu, 23 May 2019 17:41:03 UTC
   
 elfutils-debuginfo-0.174-3.ph3.x86_64.rpm | size : 3.0M , sha256 : 6990a943118444089c6658cbea9a726895068c72ba67e3fc21ac4d982cefcb63 , build time : Thu, 23 May 2019 17:41:03 UTC
@@ -101,16 +107,6 @@ elfutils-libelf-devel-0.174-3.ph3.x86_64.rpm | size : 40K , sha256 : 9dbc58b5a93
 elfutils-libelf-devel-static-0.174-3.ph3.x86_64.rpm | size : 88K , sha256 : e076ad156d98d96e586001f8efa1e82c06fb5f54676371522f45f6b456a6c4a3 , build time : Thu, 23 May 2019 17:41:03 UTC
   
 elfutils-libelf-lang-0.174-3.ph3.x86_64.rpm | size : 256K , sha256 : 3f4dbc924ccc1c7333e9f2c25b791496da6f43f2dc15ea49eb14c5330d50cb9a , build time : Thu, 23 May 2019 17:41:03 UTC
-  
-mercurial-4.7.1-4.ph3.x86_64.rpm | size : 5.2M , sha256 : 6bda4f2d699d6a3d9bf25ac37d1648249a792ee6ef0e9301319eaaa7cf0b02c2 , build time : Thu, 23 May 2019 17:42:00 UTC
-  
-mercurial-debuginfo-4.7.1-4.ph3.x86_64.rpm | size : 320K , sha256 : ed5dcad0dd15de30d8b697d013f928f45fc9c2be7dd4e6867429d6b3c9b56896 , build time : Thu, 23 May 2019 17:42:00 UTC
-  
-libarchive-3.3.3-3.ph3.x86_64.rpm | size : 372K , sha256 : aee93a0d746f500548b4ff81eefb7bfd9760e6e808da09cbdc87e063f370c42a , build time : Thu, 23 May 2019 17:44:14 UTC
-  
-libarchive-debuginfo-3.3.3-3.ph3.x86_64.rpm | size : 1.6M , sha256 : 8c6e0a6c597eab46dcd64473d2d9cb0b5d7c712b87cb26b3d648bf37f1283a88 , build time : Thu, 23 May 2019 17:44:14 UTC
-  
-libarchive-devel-3.3.3-3.ph3.x86_64.rpm | size : 164K , sha256 : af84eb9ce5b8d54502d771a6577845e28856dd7150d52d1f5247c175cc3f8b17 , build time : Thu, 23 May 2019 17:44:14 UTC
   
 linux-secure-4.19.40-2.ph3.x86_64.rpm | size : 23M , sha256 : 469d2d74fa625a8c1c826b0a2dd993a62c8e027c67a680c67270467573435312 , build time : Thu, 23 May 2019 22:24:16 UTC
   
@@ -153,6 +149,10 @@ linux-aws-oprofile-4.19.40-2.ph3.x86_64.rpm | size : 32K , sha256 : 1fb4652c49c9
 linux-aws-sound-4.19.40-2.ph3.x86_64.rpm | size : 236K , sha256 : fbe4a4580fd192b3bb7059b17548f06fa4650048ebbe4a8fa3bd2465080f16b2 , build time : Thu, 23 May 2019 18:22:03 UTC
   
 linux-aws-tools-4.19.40-2.ph3.x86_64.rpm | size : 9.6M , sha256 : d500e9dcb5a4ad4c2949a8fd934d4a340c8c09dd83385b880aebabff8a32781d , build time : Thu, 23 May 2019 18:22:03 UTC
+  
+mercurial-4.7.1-4.ph3.x86_64.rpm | size : 5.2M , sha256 : 6bda4f2d699d6a3d9bf25ac37d1648249a792ee6ef0e9301319eaaa7cf0b02c2 , build time : Thu, 23 May 2019 17:42:00 UTC
+  
+mercurial-debuginfo-4.7.1-4.ph3.x86_64.rpm | size : 320K , sha256 : ed5dcad0dd15de30d8b697d013f928f45fc9c2be7dd4e6867429d6b3c9b56896 , build time : Thu, 23 May 2019 17:42:00 UTC
   
 linux-esx-4.19.40-2.ph3.x86_64.rpm | size : 8.5M , sha256 : 40be2b8d5ecf735e7c326b14817169758e45f4d9b16cebc75eca66a852efbcc2 , build time : Thu, 23 May 2019 22:24:08 UTC
   

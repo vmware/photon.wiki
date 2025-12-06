@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['git', 'ntp', 'glibc', 'linux-secure', 'json-c', 'linux-aws', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['ntp', 'glibc', 'linux-secure', 'git', 'linux-aws', 'json-c', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-git - ['[CVE-2020-11008](https://nvd.nist.gov/vuln/detail/CVE-2020-11008)']
-  
 ntp - ['[CVE-2020-11868](https://nvd.nist.gov/vuln/detail/CVE-2020-11868)']
+  
+git - ['[CVE-2020-11008](https://nvd.nist.gov/vuln/detail/CVE-2020-11008)']
   
 json-c - ['[CVE-2020-12762](https://nvd.nist.gov/vuln/detail/CVE-2020-12762)']
 
@@ -47,10 +47,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc', 'linux-secure', 'linux-aws', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-git-2.23.3-1.ph3.x86_64.rpm | size : 12M , sha256 : bbad23ccbefd27d74171e5f17b3aec475886caa551b830de14942beb7725ba06 , build time : Wed, 20 May 2020 02:25:00 UTC
-  
-git-lang-2.23.3-1.ph3.x86_64.rpm | size : 2.0M , sha256 : 9a4e148dd61c76fabd501e88292334eb08d82facd30f7e67a0e7826751772c98 , build time : Wed, 20 May 2020 02:25:00 UTC
   
 ntp-4.2.8p14-1.ph3.x86_64.rpm | size : 3.6M , sha256 : 8986b1498df993384c15e755646d20ba9e4d86ecf9c46f25eadd54edf3e326c5 , build time : Wed, 20 May 2020 02:33:05 UTC
   
@@ -80,9 +76,9 @@ linux-secure-hmacgen-4.19.115-4.ph3.x86_64.rpm | size : 28K , sha256 : ce2dd2212
   
 linux-secure-lkcm-4.19.115-4.ph3.x86_64.rpm | size : 28K , sha256 : e58f9baaf0bd9a2a469f997f55137717019abb9a7f5212d91be863187e324804 , build time : Wed, 20 May 2020 02:52:38 UTC
   
-json-c-0.13.1-2.ph3.x86_64.rpm | size : 72K , sha256 : 5819029e37c219ac8212faa757f73537ed87c31360b4e4dd4ecca5bd61968a53 , build time : Wed, 20 May 2020 02:26:25 UTC
+git-2.23.3-1.ph3.x86_64.rpm | size : 12M , sha256 : bbad23ccbefd27d74171e5f17b3aec475886caa551b830de14942beb7725ba06 , build time : Wed, 20 May 2020 02:25:00 UTC
   
-json-c-devel-0.13.1-2.ph3.x86_64.rpm | size : 32K , sha256 : 400077990fca2b4ea4ec703614c906cd8969605b3225354caac4a6d011042b36 , build time : Wed, 20 May 2020 02:26:25 UTC
+git-lang-2.23.3-1.ph3.x86_64.rpm | size : 2.0M , sha256 : 9a4e148dd61c76fabd501e88292334eb08d82facd30f7e67a0e7826751772c98 , build time : Wed, 20 May 2020 02:25:00 UTC
   
 linux-aws-4.19.115-4.ph3.x86_64.rpm | size : 17M , sha256 : e9843698fed8ad3613d1a8816e01bac87b622bc706b0cf06b52ce1179d1ead62 , build time : Wed, 20 May 2020 02:53:38 UTC
   
@@ -97,6 +93,10 @@ linux-aws-hmacgen-4.19.115-4.ph3.x86_64.rpm | size : 20K , sha256 : c525d910e65d
 linux-aws-oprofile-4.19.115-4.ph3.x86_64.rpm | size : 36K , sha256 : 5c9e813547f59c78b0dc412d4d5c74aaefcc112bed5062385976870af7b47e6d , build time : Wed, 20 May 2020 02:53:38 UTC
   
 linux-aws-sound-4.19.115-4.ph3.x86_64.rpm | size : 240K , sha256 : b23eac1b9287ca3b0f78287138d3071e06a500b83a0787098900816180dc9212 , build time : Wed, 20 May 2020 02:53:38 UTC
+  
+json-c-0.13.1-2.ph3.x86_64.rpm | size : 72K , sha256 : 5819029e37c219ac8212faa757f73537ed87c31360b4e4dd4ecca5bd61968a53 , build time : Wed, 20 May 2020 02:26:25 UTC
+  
+json-c-devel-0.13.1-2.ph3.x86_64.rpm | size : 32K , sha256 : 400077990fca2b4ea4ec703614c906cd8969605b3225354caac4a6d011042b36 , build time : Wed, 20 May 2020 02:26:25 UTC
   
 linux-esx-4.19.115-6.ph3.x86_64.rpm | size : 9.9M , sha256 : 0f309ab2e1e4cd8ed2ace46468215b7dd1421193224faa43853d59e3b06c69ed , build time : Wed, 20 May 2020 03:37:02 UTC
   
