@@ -31,11 +31,11 @@ libxml2 - ['[CVE-2024-56171](https://nvd.nist.gov/vuln/detail/CVE-2024-56171)']
 
 ### Important
   
-gettext - ['[CVE-2025-27113](https://nvd.nist.gov/vuln/detail/CVE-2025-27113)', '[CVE-2025-24928](https://nvd.nist.gov/vuln/detail/CVE-2025-24928)']
+gettext - ['[CVE-2025-24928](https://nvd.nist.gov/vuln/detail/CVE-2025-24928)', '[CVE-2025-27113](https://nvd.nist.gov/vuln/detail/CVE-2025-27113)']
   
 rubygem-activesupport - ['[CVE-2024-26142](https://nvd.nist.gov/vuln/detail/CVE-2024-26142)']
   
-libxml2 - ['[CVE-2025-27113](https://nvd.nist.gov/vuln/detail/CVE-2025-27113)', '[CVE-2025-24928](https://nvd.nist.gov/vuln/detail/CVE-2025-24928)']
+libxml2 - ['[CVE-2025-24928](https://nvd.nist.gov/vuln/detail/CVE-2025-24928)', '[CVE-2025-27113](https://nvd.nist.gov/vuln/detail/CVE-2025-27113)']
 
 ### Moderate
   

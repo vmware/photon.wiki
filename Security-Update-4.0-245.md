@@ -23,7 +23,7 @@ Updates of ['libtiff', 'bluez'] packages of Photon OS have been released.
 
 ### Important
   
-bluez - ['[CVE-2022-39176](https://nvd.nist.gov/vuln/detail/CVE-2022-39176)', '[CVE-2022-39177](https://nvd.nist.gov/vuln/detail/CVE-2022-39177)']
+bluez - ['[CVE-2022-39177](https://nvd.nist.gov/vuln/detail/CVE-2022-39177)', '[CVE-2022-39176](https://nvd.nist.gov/vuln/detail/CVE-2022-39176)']
 
 ### Moderate
   
