@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0695
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-11-30
   
@@ -26,6 +26,8 @@ Updates of ['linux-esx', 'linux', 'wireshark'] packages of Photon OS have been r
 linux-esx - ['[CVE-2025-38704](https://nvd.nist.gov/vuln/detail/CVE-2025-38704)']
   
 linux - ['[CVE-2025-38704](https://nvd.nist.gov/vuln/detail/CVE-2025-38704)']
+
+### Moderate
   
 wireshark - ['[CVE-2025-13499](https://nvd.nist.gov/vuln/detail/CVE-2025-13499)']
 
