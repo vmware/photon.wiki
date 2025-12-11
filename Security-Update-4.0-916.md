@@ -23,7 +23,7 @@ Updates of ['cups'] packages of Photon OS have been released.
 
 ### Moderate
   
-cups - ['[CVE-2025-61915](https://nvd.nist.gov/vuln/detail/CVE-2025-61915)']
+cups - ['[CVE-2025-61915](https://nvd.nist.gov/vuln/detail/CVE-2025-61915)', '[CVE-2025-58436](https://nvd.nist.gov/vuln/detail/CVE-2025-58436)']
 
 ## Solution
   
