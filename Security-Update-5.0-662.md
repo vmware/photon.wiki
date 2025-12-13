@@ -18,45 +18,27 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
-  
 linux - ['[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
+  
+linux-esx - ['[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)']
-  
 linux - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)']
+  
+linux-esx - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-6.1.157-2.ph5.x86_64.rpm | size : 17M , sha256 : 476fc1fcf2317c322d864e8129a5bd8f08e8c514da286c7764180872ebc92da5 , build time : Thu, 30 Oct 2025 02:40:14 UTC
-  
-linux-esx-devel-6.1.157-2.ph5.x86_64.rpm | size : 12M , sha256 : 2184587443392ed424b9062e5d46e570c4cc8fc1bed0c33e6d40fb9c4e460b57 , build time : Thu, 30 Oct 2025 02:40:14 UTC
-  
-linux-esx-docs-6.1.157-2.ph5.x86_64.rpm | size : 9.3M , sha256 : d019a231ac0b40768726187112adfb5aa16f387b3a1f7d6549a60b63a4354569 , build time : Thu, 30 Oct 2025 02:40:14 UTC
-  
-linux-esx-drivers-intel-i40e-2.22.18-8.0601157002.ph5.x86_64.rpm | size : 232K , sha256 : 076cc1beb0fe770bd34bff0a7d229216a5d356cf107f5404c78c5f0133516216 , build time : Thu, 30 Oct 2025 03:09:45 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.22.18-8.0601157002.ph5.x86_64.rpm | size : 12K , sha256 : 154533292894bd4837cfc4a671fa19767c05148622f33ecd4c8aabd3234445a5 , build time : Thu, 30 Oct 2025 03:09:45 UTC
-  
-linux-esx-drivers-intel-iavf-4.9.5-8.0601157002.ph5.x86_64.rpm | size : 96K , sha256 : 48e6a346e1b72539886b23790fbdba35e3e40221159ce723060653acf2743bf7 , build time : Thu, 30 Oct 2025 03:09:45 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601157002.ph5.x86_64.rpm | size : 12K , sha256 : 9ab8f2504f7d1b753e18f26f9cac5998183c714797449a6e4dd643b7bb08cf07 , build time : Thu, 30 Oct 2025 03:09:45 UTC
-  
-linux-esx-drivers-intel-ice-1.13.7-8.0601157002.ph5.x86_64.rpm | size : 456K , sha256 : 5d87e1eb830cd7e58d39aba88e4ab576826a4aaae61a9af56d61bc3da8453259 , build time : Thu, 30 Oct 2025 03:10:37 UTC
-  
-linux-esx-drivers-intel-ice-docs-1.13.7-8.0601157002.ph5.x86_64.rpm | size : 12K , sha256 : 8fe821f78c8130c0f6be77f7118f2c6b4423a8874bd3e6aa77c6381531b95d93 , build time : Thu, 30 Oct 2025 03:10:37 UTC
   
 linux-6.1.157-2.ph5.x86_64.rpm | size : 46M , sha256 : c759908e211bfe5ebed27a38a72e7e983ccba42f204166b9fd153ee2011cb079 , build time : Thu, 30 Oct 2025 02:40:14 UTC
   
@@ -157,3 +139,21 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601157002.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.157-2.ph5.x86_64.rpm | size : 80K , sha256 : ea9b2bc61be7251d884320963d210bd082f39212f4540dcb32249976933bb128 , build time : Thu, 30 Oct 2025 02:40:15 UTC
   
 linux-tools-6.1.157-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 5715e85a61fd513cc7a289cbcc555cecf8bbdc199a95e6026e37512a2609b930 , build time : Thu, 30 Oct 2025 02:40:14 UTC
+  
+linux-esx-6.1.157-2.ph5.x86_64.rpm | size : 17M , sha256 : 476fc1fcf2317c322d864e8129a5bd8f08e8c514da286c7764180872ebc92da5 , build time : Thu, 30 Oct 2025 02:40:14 UTC
+  
+linux-esx-devel-6.1.157-2.ph5.x86_64.rpm | size : 12M , sha256 : 2184587443392ed424b9062e5d46e570c4cc8fc1bed0c33e6d40fb9c4e460b57 , build time : Thu, 30 Oct 2025 02:40:14 UTC
+  
+linux-esx-docs-6.1.157-2.ph5.x86_64.rpm | size : 9.3M , sha256 : d019a231ac0b40768726187112adfb5aa16f387b3a1f7d6549a60b63a4354569 , build time : Thu, 30 Oct 2025 02:40:14 UTC
+  
+linux-esx-drivers-intel-i40e-2.22.18-8.0601157002.ph5.x86_64.rpm | size : 232K , sha256 : 076cc1beb0fe770bd34bff0a7d229216a5d356cf107f5404c78c5f0133516216 , build time : Thu, 30 Oct 2025 03:09:45 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.22.18-8.0601157002.ph5.x86_64.rpm | size : 12K , sha256 : 154533292894bd4837cfc4a671fa19767c05148622f33ecd4c8aabd3234445a5 , build time : Thu, 30 Oct 2025 03:09:45 UTC
+  
+linux-esx-drivers-intel-iavf-4.9.5-8.0601157002.ph5.x86_64.rpm | size : 96K , sha256 : 48e6a346e1b72539886b23790fbdba35e3e40221159ce723060653acf2743bf7 , build time : Thu, 30 Oct 2025 03:09:45 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601157002.ph5.x86_64.rpm | size : 12K , sha256 : 9ab8f2504f7d1b753e18f26f9cac5998183c714797449a6e4dd643b7bb08cf07 , build time : Thu, 30 Oct 2025 03:09:45 UTC
+  
+linux-esx-drivers-intel-ice-1.13.7-8.0601157002.ph5.x86_64.rpm | size : 456K , sha256 : 5d87e1eb830cd7e58d39aba88e4ab576826a4aaae61a9af56d61bc3da8453259 , build time : Thu, 30 Oct 2025 03:10:37 UTC
+  
+linux-esx-drivers-intel-ice-docs-1.13.7-8.0601157002.ph5.x86_64.rpm | size : 12K , sha256 : 8fe821f78c8130c0f6be77f7118f2c6b4423a8874bd3e6aa77c6381531b95d93 , build time : Thu, 30 Oct 2025 03:10:37 UTC

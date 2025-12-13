@@ -27,7 +27,7 @@ linux - ['[CVE-2025-38728](https://nvd.nist.gov/vuln/detail/CVE-2025-38728)', '[
 
 ### Moderate
   
-linux - ['[CVE-2022-48816](https://nvd.nist.gov/vuln/detail/CVE-2022-48816)', '[CVE-2022-49226](https://nvd.nist.gov/vuln/detail/CVE-2022-49226)', '[CVE-2022-49743](https://nvd.nist.gov/vuln/detail/CVE-2022-49743)', '[CVE-2024-39490](https://nvd.nist.gov/vuln/detail/CVE-2024-39490)']
+linux - ['[CVE-2022-48816](https://nvd.nist.gov/vuln/detail/CVE-2022-48816)', '[CVE-2024-39490](https://nvd.nist.gov/vuln/detail/CVE-2024-39490)', '[CVE-2022-49743](https://nvd.nist.gov/vuln/detail/CVE-2022-49743)', '[CVE-2022-49226](https://nvd.nist.gov/vuln/detail/CVE-2022-49226)']
 
 ## Solution
   

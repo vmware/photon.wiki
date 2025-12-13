@@ -27,7 +27,7 @@ openvswitch - ['[CVE-2022-4337](https://nvd.nist.gov/vuln/detail/CVE-2022-4337)'
 
 ### Moderate
   
-libssh - ['[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)', '[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)']
+libssh - ['[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)', '[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)']
   
 sqlite - ['[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)']
 

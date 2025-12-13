@@ -27,7 +27,7 @@ httpd - ['[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)']
 
 ### Important
   
-httpd - ['[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)']
+httpd - ['[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)']
   
 Linux-PAM - ['[CVE-2025-6020](https://nvd.nist.gov/vuln/detail/CVE-2025-6020)']
 
