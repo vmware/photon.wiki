@@ -23,11 +23,11 @@ Updates of ['linux-rt', 'openvswitch', 'linux-aws', 'linux-secure'] packages of 
 
 ### Important
   
-linux-rt - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux-rt - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
   
-linux-aws - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux-aws - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
   
-linux-secure - ['[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)', '[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)']
+linux-secure - ['[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)', '[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)', '[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)']
 
 ### Moderate
   

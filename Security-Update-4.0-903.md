@@ -35,7 +35,7 @@ rubygem-yajl-ruby - ['[CVE-2022-24795](https://nvd.nist.gov/vuln/detail/CVE-2022
 
 ### Moderate
   
-curl - ['[CVE-2025-10148](https://nvd.nist.gov/vuln/detail/CVE-2025-10148)', '[CVE-2025-4947](https://nvd.nist.gov/vuln/detail/CVE-2025-4947)', '[CVE-2025-5025](https://nvd.nist.gov/vuln/detail/CVE-2025-5025)']
+curl - ['[CVE-2025-4947](https://nvd.nist.gov/vuln/detail/CVE-2025-4947)', '[CVE-2025-10148](https://nvd.nist.gov/vuln/detail/CVE-2025-10148)', '[CVE-2025-5025](https://nvd.nist.gov/vuln/detail/CVE-2025-5025)']
 
 ## Solution
   

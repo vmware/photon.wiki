@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0662
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-10-30
   
@@ -23,15 +23,9 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
+linux - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)', '[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
   
-linux-esx - ['[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
-
-### Moderate
-  
-linux - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)']
-  
-linux-esx - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)']
+linux-esx - ['[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)', '[CVE-2024-41045](https://nvd.nist.gov/vuln/detail/CVE-2024-41045)']
 
 ## Solution
   

@@ -23,11 +23,11 @@ Updates of ['linux', 'haproxy'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-50067](https://nvd.nist.gov/vuln/detail/CVE-2024-50067)', '[CVE-2023-52531](https://nvd.nist.gov/vuln/detail/CVE-2023-52531)', '[CVE-2024-49991](https://nvd.nist.gov/vuln/detail/CVE-2024-49991)', '[CVE-2023-52621](https://nvd.nist.gov/vuln/detail/CVE-2023-52621)']
+linux - ['[CVE-2024-49991](https://nvd.nist.gov/vuln/detail/CVE-2024-49991)', '[CVE-2024-50067](https://nvd.nist.gov/vuln/detail/CVE-2024-50067)', '[CVE-2023-52621](https://nvd.nist.gov/vuln/detail/CVE-2023-52621)', '[CVE-2023-52531](https://nvd.nist.gov/vuln/detail/CVE-2023-52531)']
 
 ### Moderate
   
-haproxy - ['[CVE-2024-53008](https://nvd.nist.gov/vuln/detail/CVE-2024-53008)', '[CVE-2025-32464](https://nvd.nist.gov/vuln/detail/CVE-2025-32464)']
+haproxy - ['[CVE-2025-32464](https://nvd.nist.gov/vuln/detail/CVE-2025-32464)', '[CVE-2024-53008](https://nvd.nist.gov/vuln/detail/CVE-2024-53008)']
 
 ## Solution
   

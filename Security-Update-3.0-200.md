@@ -18,22 +18,22 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openldap', 'openssl', 'nxtgn-openssl', 'salt3', 'go'] packages of Photon OS have been released.
+Updates of ['openldap', 'openssl', 'salt3', 'nxtgn-openssl', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-salt3 - ['[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
+salt3 - ['[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
 
 ### Important
   
-openldap - ['[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)']
+openldap - ['[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)']
   
 openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   
-nxtgn-openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
+salt3 - ['[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)']
   
-salt3 - ['[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)']
+nxtgn-openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   
 go - ['[CVE-2021-3115](https://nvd.nist.gov/vuln/detail/CVE-2021-3115)']
 
@@ -41,9 +41,9 @@ go - ['[CVE-2021-3115](https://nvd.nist.gov/vuln/detail/CVE-2021-3115)']
   
 openssl - ['[CVE-2021-23841](https://nvd.nist.gov/vuln/detail/CVE-2021-23841)']
   
-nxtgn-openssl - ['[CVE-2021-23841](https://nvd.nist.gov/vuln/detail/CVE-2021-23841)']
-  
 salt3 - ['[CVE-2020-28972](https://nvd.nist.gov/vuln/detail/CVE-2020-28972)']
+  
+nxtgn-openssl - ['[CVE-2021-23841](https://nvd.nist.gov/vuln/detail/CVE-2021-23841)']
 
 ### Low
   
@@ -65,14 +65,6 @@ openssl-devel-1.0.2y-1.ph3.x86_64.rpm | size : 3.2M , sha256 : 7370ca939073fc9e1
   
 openssl-perl-1.0.2y-1.ph3.x86_64.rpm | size : 16K , sha256 : e4eea8edb3dd806b03ec15d86316949fa1f7baf1094589b85fdc9ec60b64651d , build time : Fri, 26 Feb 2021 12:01:43 UTC
   
-nxtgn-openssl-1.1.1j-1.ph3.x86_64.rpm | size : 1.9M , sha256 : cc7aeabeae68a1bb82ed3a08bed0c92026f426fc6673d0ede7f9c4dbf80efc59 , build time : Fri, 26 Feb 2021 12:08:57 UTC
-  
-nxtgn-openssl-c_rehash-1.1.1j-1.ph3.x86_64.rpm | size : 16K , sha256 : 0de97e0c3bcb653438e32822e0c45a17aa2bcc799751b748bcdae8908f015748 , build time : Fri, 26 Feb 2021 12:08:57 UTC
-  
-nxtgn-openssl-devel-1.1.1j-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 196def3ce7fd52833169219365493be688def728e45315104592afa777f0a7ef , build time : Fri, 26 Feb 2021 12:08:57 UTC
-  
-nxtgn-openssl-perl-1.1.1j-1.ph3.x86_64.rpm | size : 16K , sha256 : c163f406a553a93c1f84d7596b83821896de70ce3fa4c5778d80fbcb69791e41 , build time : Fri, 26 Feb 2021 12:08:57 UTC
-  
 salt3-2019.2.8-3.ph3.noarch.rpm | size : 14M , sha256 : 39d51931f65657428c2374725033190c3e3a3a5909d6b23dade4a5c811041c9b , build time : Fri, 26 Feb 2021 12:04:50 UTC
   
 salt3-api-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : 1c67624dfbe3047309a7fe7c9503fb1dd1c4539be9f1b5cc062f2d3e981e3013 , build time : Fri, 26 Feb 2021 12:04:50 UTC
@@ -90,6 +82,14 @@ salt3-spm-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : 84bf00d04887add82439
 salt3-ssh-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : 0c94ea594ff2d35364e7b75376995ea3315bee537013bf6edeb060501c206828 , build time : Fri, 26 Feb 2021 12:04:50 UTC
   
 salt3-syndic-2019.2.8-3.ph3.noarch.rpm | size : 12K , sha256 : c752a79a798a0af9d4e0202db306431f74a089c142a8175eaf5dac341e84113e , build time : Fri, 26 Feb 2021 12:04:50 UTC
+  
+nxtgn-openssl-1.1.1j-1.ph3.x86_64.rpm | size : 1.9M , sha256 : cc7aeabeae68a1bb82ed3a08bed0c92026f426fc6673d0ede7f9c4dbf80efc59 , build time : Fri, 26 Feb 2021 12:08:57 UTC
+  
+nxtgn-openssl-c_rehash-1.1.1j-1.ph3.x86_64.rpm | size : 16K , sha256 : 0de97e0c3bcb653438e32822e0c45a17aa2bcc799751b748bcdae8908f015748 , build time : Fri, 26 Feb 2021 12:08:57 UTC
+  
+nxtgn-openssl-devel-1.1.1j-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 196def3ce7fd52833169219365493be688def728e45315104592afa777f0a7ef , build time : Fri, 26 Feb 2021 12:08:57 UTC
+  
+nxtgn-openssl-perl-1.1.1j-1.ph3.x86_64.rpm | size : 16K , sha256 : c163f406a553a93c1f84d7596b83821896de70ce3fa4c5778d80fbcb69791e41 , build time : Fri, 26 Feb 2021 12:08:57 UTC
   
 go-1.13.15-3.ph3.x86_64.rpm | size : 119M , sha256 : 613a4f9d995dd3e824ab5d51773c65dbaaa5279811d0af489f0f3a47ecca9cc9 , build time : Fri, 26 Feb 2021 12:08:29 UTC
   

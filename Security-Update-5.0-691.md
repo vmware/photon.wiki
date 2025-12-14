@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'cifs-utils'] packages of Photon OS have been released.
+Updates of ['linux', 'cifs-utils', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)', '[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)']
+linux - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)']
   
-linux-esx - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)', '[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)']
+linux-esx - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)']
 
 ### Moderate
   
@@ -138,6 +138,10 @@ linux-rt-stalld-ebpf-plugin-6.1.158-7.ph5.x86_64.rpm | size : 80K , sha256 : a60
   
 linux-tools-6.1.158-7.ph5.x86_64.rpm | size : 2.1M , sha256 : 034e9cd9820c642f93136166096f3d856b9a73d540aa9afbcc4d5d7eff5b32bb , build time : Thu, 27 Nov 2025 12:41:04 UTC
   
+cifs-utils-7.4-1.ph5.x86_64.rpm | size : 40K , sha256 : c32716799e7eabdbaff04a4037ff6447a5b27cf72296e76c575b9048d9208085 , build time : Thu, 27 Nov 2025 12:40:31 UTC
+  
+cifs-utils-devel-7.4-1.ph5.x86_64.rpm | size : 12K , sha256 : 8c860f154d8b87400238c5ab5c508a19a2c19f3c8011a4ea96ddb4b2ffb8624d , build time : Thu, 27 Nov 2025 12:40:31 UTC
+  
 linux-esx-6.1.158-7.ph5.x86_64.rpm | size : 17M , sha256 : 793d5f83fa20e7c7b9e07e16a8c91897d86ef4c0e84d707772970b43294326a7 , build time : Thu, 27 Nov 2025 12:41:05 UTC
   
 linux-esx-devel-6.1.158-7.ph5.x86_64.rpm | size : 12M , sha256 : b784c2d866bbd93a78e03850c557f914cf26e948c88665d23e3f57fb0eb4835e , build time : Thu, 27 Nov 2025 12:41:05 UTC
@@ -155,7 +159,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601158007.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601158007.ph5.x86_64.rpm | size : 456K , sha256 : 50eee1faa1db67afb2ebb91d936a032565b9ccdc3983c6d6bdedfcd614b0b731 , build time : Thu, 27 Nov 2025 13:15:18 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601158007.ph5.x86_64.rpm | size : 12K , sha256 : b33291f4f96d51f9bc67627147666eab737a36672ceef593a9053e8a07ae52c4 , build time : Thu, 27 Nov 2025 13:15:18 UTC
-  
-cifs-utils-7.4-1.ph5.x86_64.rpm | size : 40K , sha256 : c32716799e7eabdbaff04a4037ff6447a5b27cf72296e76c575b9048d9208085 , build time : Thu, 27 Nov 2025 12:40:31 UTC
-  
-cifs-utils-devel-7.4-1.ph5.x86_64.rpm | size : 12K , sha256 : 8c860f154d8b87400238c5ab5c508a19a2c19f3c8011a4ea96ddb4b2ffb8624d , build time : Thu, 27 Nov 2025 12:40:31 UTC
