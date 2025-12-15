@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['containerd', 'python3', 'u-boot', 'cups'] packages of Photon OS have been released.
+Updates of ['cups', 'python3', 'u-boot', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,9 +29,9 @@ u-boot - ['[CVE-2022-2347](https://nvd.nist.gov/vuln/detail/CVE-2022-2347)']
 
 ### Moderate
   
-containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
+cups - ['[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)', '[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)']
   
-cups - ['[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)', '[CVE-2018-4300](https://nvd.nist.gov/vuln/detail/CVE-2018-4300)']
+containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
 
 ## Solution
   
@@ -39,11 +39,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-containerd-1.6.8-3.ph4.x86_64.rpm | size : 23M , sha256 : 547d85db78dfe251b22c899238ba46fb26d6071203da23159d1e2efe3674c741 , build time : Tue, 07 Feb 2023 18:37:32 UTC
+cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
   
-containerd-doc-1.6.8-3.ph4.x86_64.rpm | size : 20K , sha256 : e4671444cddec2dc2f01b5a4acc6bbcdcaccb6e84293c651fb291bef6c1d16a0 , build time : Tue, 07 Feb 2023 18:37:32 UTC
-  
-containerd-extras-1.6.8-3.ph4.x86_64.rpm | size : 12M , sha256 : 51968b82c7ff2de925ec94b3cf9b0591ab1c0351f96a75cf72973919e40db5e1 , build time : Tue, 07 Feb 2023 18:37:32 UTC
+cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
   
 python3-3.10.0-10.ph4.x86_64.rpm | size : 1.4M , sha256 : 81a0e8bd210817bda4acb266e2bfcb88ee129a10dbd00018a861d70d8a4ccdc2 , build time : Tue, 07 Feb 2023 18:17:02 UTC
   
@@ -77,6 +75,8 @@ u-boot-rpi4-2020.07-7.ph4.aarch64.rpm | size : 232K , sha256 : 4f1ec1410be8cabc0
   
 u-boot-utils-2020.07-7.ph4.aarch64.rpm | size : 28K , sha256 : ec2481a45dacd45c58c5762fb5048d1ea4ff947ea6334604f7ab03ece9c31914 , build time : Tue, 07 Feb 2023 18:19:18 UTC
   
-cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
+containerd-1.6.8-3.ph4.x86_64.rpm | size : 23M , sha256 : 547d85db78dfe251b22c899238ba46fb26d6071203da23159d1e2efe3674c741 , build time : Tue, 07 Feb 2023 18:37:32 UTC
   
-cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
+containerd-doc-1.6.8-3.ph4.x86_64.rpm | size : 20K , sha256 : e4671444cddec2dc2f01b5a4acc6bbcdcaccb6e84293c651fb291bef6c1d16a0 , build time : Tue, 07 Feb 2023 18:37:32 UTC
+  
+containerd-extras-1.6.8-3.ph4.x86_64.rpm | size : 12M , sha256 : 51968b82c7ff2de925ec94b3cf9b0591ab1c0351f96a75cf72973919e40db5e1 , build time : Tue, 07 Feb 2023 18:37:32 UTC

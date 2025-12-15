@@ -23,7 +23,7 @@ Updates of ['net-snmp'] packages of Photon OS have been released.
 
 ### Important
   
-net-snmp - ['[CVE-2022-24805](https://nvd.nist.gov/vuln/detail/CVE-2022-24805)', '[CVE-2022-24810](https://nvd.nist.gov/vuln/detail/CVE-2022-24810)']
+net-snmp - ['[CVE-2022-24810](https://nvd.nist.gov/vuln/detail/CVE-2022-24810)', '[CVE-2022-24805](https://nvd.nist.gov/vuln/detail/CVE-2022-24805)']
 
 ### Moderate
   
