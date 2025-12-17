@@ -23,7 +23,7 @@ Updates of ['samba-client'] packages of Photon OS have been released.
 
 ### Moderate
   
-samba-client - ['[CVE-2018-14628](https://nvd.nist.gov/vuln/detail/CVE-2018-14628)', '[CVE-2023-5568](https://nvd.nist.gov/vuln/detail/CVE-2023-5568)']
+samba-client - ['[CVE-2023-5568](https://nvd.nist.gov/vuln/detail/CVE-2023-5568)', '[CVE-2018-14628](https://nvd.nist.gov/vuln/detail/CVE-2018-14628)']
 
 ## Solution
   
