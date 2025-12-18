@@ -31,11 +31,11 @@ rubygem-yajl-ruby - ['[CVE-2022-24795](https://nvd.nist.gov/vuln/detail/CVE-2022
   
 curl - ['[CVE-2025-9086](https://nvd.nist.gov/vuln/detail/CVE-2025-9086)']
   
-lasso - ['[CVE-2025-46404](https://nvd.nist.gov/vuln/detail/CVE-2025-46404)', '[CVE-2025-46705](https://nvd.nist.gov/vuln/detail/CVE-2025-46705)', '[CVE-2025-46784](https://nvd.nist.gov/vuln/detail/CVE-2025-46784)']
+lasso - ['[CVE-2025-46705](https://nvd.nist.gov/vuln/detail/CVE-2025-46705)', '[CVE-2025-46404](https://nvd.nist.gov/vuln/detail/CVE-2025-46404)', '[CVE-2025-46784](https://nvd.nist.gov/vuln/detail/CVE-2025-46784)']
 
 ### Moderate
   
-curl - ['[CVE-2025-5025](https://nvd.nist.gov/vuln/detail/CVE-2025-5025)', '[CVE-2025-10148](https://nvd.nist.gov/vuln/detail/CVE-2025-10148)', '[CVE-2025-4947](https://nvd.nist.gov/vuln/detail/CVE-2025-4947)']
+curl - ['[CVE-2025-10148](https://nvd.nist.gov/vuln/detail/CVE-2025-10148)', '[CVE-2025-5025](https://nvd.nist.gov/vuln/detail/CVE-2025-5025)', '[CVE-2025-4947](https://nvd.nist.gov/vuln/detail/CVE-2025-4947)']
 
 ## Solution
   
