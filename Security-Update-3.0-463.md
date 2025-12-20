@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python3', 'python2'] packages of Photon OS have been released.
+Updates of ['python2', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,6 +35,16 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+python2-2.7.17-7.ph3.x86_64.rpm | size : 764K , sha256 : f57d1569d2e3156f5e0da3eb5194f94ef36ceea61a74b3eca89315de551fbf63 , build time : Tue, 04 Oct 2022 20:41:57 UTC
+  
+python2-devel-2.7.17-7.ph3.x86_64.rpm | size : 1.1M , sha256 : b8190b615c11ba654f16ea4d5b23f1af3ed6eaac1fd7937e170ed5f0f40b2fa7 , build time : Tue, 04 Oct 2022 20:41:57 UTC
+  
+python2-libs-2.7.17-7.ph3.x86_64.rpm | size : 5.7M , sha256 : abcd412985cd2a072ab7dd66122d98b68d52a71fb3ec55150ce0c41b0449f689 , build time : Tue, 04 Oct 2022 20:41:57 UTC
+  
+python2-test-2.7.17-7.ph3.x86_64.rpm | size : 2.7M , sha256 : b54508ddd6c794e8d90e777cd645d9ca354fe1ff3f1b8687f1adf9a3ae4e83fb , build time : Tue, 04 Oct 2022 20:41:57 UTC
+  
+python2-tools-2.7.17-7.ph3.x86_64.rpm | size : 12K , sha256 : 19ccad918a1a26f86589154a00653e60251506d7a302f2090688f2b39f119008 , build time : Tue, 04 Oct 2022 20:41:57 UTC
+  
 python3-3.7.5-22.ph3.x86_64.rpm | size : 1.2M , sha256 : c962a7d3d79ffbf6ef49f91388d855eacb07911d033db0acd97e1deda0443f0e , build time : Tue, 04 Oct 2022 20:46:19 UTC
   
 python3-curses-3.7.5-22.ph3.x86_64.rpm | size : 60K , sha256 : 9839b0a070b626cda5033c713dc74ea207fbf0e0c00c0bb1d783b4f62b2842ce , build time : Tue, 04 Oct 2022 20:46:19 UTC
@@ -50,13 +60,3 @@ python3-test-3.7.5-22.ph3.x86_64.rpm | size : 3.7M , sha256 : 5fa293c8b4b2fb568a
 python3-tools-3.7.5-22.ph3.x86_64.rpm | size : 16K , sha256 : 6e8436fe96a3202b56af0eb6b3aa72aab0d03bd3ab7be1593c9a5fdabb961453 , build time : Tue, 04 Oct 2022 20:46:19 UTC
   
 python3-xml-3.7.5-22.ph3.x86_64.rpm | size : 100K , sha256 : aa2d0f2867d6ebb30ffbeeb5900239b7c5ed4b96c4b02f0dbbca55d0f2d38825 , build time : Tue, 04 Oct 2022 20:46:19 UTC
-  
-python2-2.7.17-7.ph3.x86_64.rpm | size : 764K , sha256 : f57d1569d2e3156f5e0da3eb5194f94ef36ceea61a74b3eca89315de551fbf63 , build time : Tue, 04 Oct 2022 20:41:57 UTC
-  
-python2-devel-2.7.17-7.ph3.x86_64.rpm | size : 1.1M , sha256 : b8190b615c11ba654f16ea4d5b23f1af3ed6eaac1fd7937e170ed5f0f40b2fa7 , build time : Tue, 04 Oct 2022 20:41:57 UTC
-  
-python2-libs-2.7.17-7.ph3.x86_64.rpm | size : 5.7M , sha256 : abcd412985cd2a072ab7dd66122d98b68d52a71fb3ec55150ce0c41b0449f689 , build time : Tue, 04 Oct 2022 20:41:57 UTC
-  
-python2-test-2.7.17-7.ph3.x86_64.rpm | size : 2.7M , sha256 : b54508ddd6c794e8d90e777cd645d9ca354fe1ff3f1b8687f1adf9a3ae4e83fb , build time : Tue, 04 Oct 2022 20:41:57 UTC
-  
-python2-tools-2.7.17-7.ph3.x86_64.rpm | size : 12K , sha256 : 19ccad918a1a26f86589154a00653e60251506d7a302f2090688f2b39f119008 , build time : Tue, 04 Oct 2022 20:41:57 UTC
