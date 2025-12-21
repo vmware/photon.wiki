@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openldap', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'openldap', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -47,8 +47,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC
   
 linux-esx-4.19.288-1.ph3.x86_64.rpm | size : 11M , sha256 : 21a95125cd0cc5c626067be22988d2945cb915b461c3a189f082c333f40cbd58 , build time : Fri, 28 Jul 2023 21:16:57 UTC
   
@@ -85,6 +83,8 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.288-1.ph3.x86_64.rpm | size : 344K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.288-1.ph3.x86_64.rpm | size : 368K , sha256 : d848ef371b96282d00bdc2058a5b4925f2937b844ce78fdcd62929f37aa38bfa , build time : Fri, 28 Jul 2023 20:30:33 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.288-1.ph3.x86_64.rpm | size : 380K , sha256 : 1f5a22cb7b5b14ed0b26cb63441b1a1a0bbd14be6d0395f761a271740cff3a4f , build time : Fri, 28 Jul 2023 20:30:33 UTC
+  
+openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC
   
 linux-secure-4.19.288-1.ph3.x86_64.rpm | size : 24M , sha256 : 512366393f3a014d09c317c55702794fbe06dcb3af919d604ae16b0e5b8964e3 , build time : Fri, 28 Jul 2023 21:15:12 UTC
   

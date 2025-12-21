@@ -23,15 +23,15 @@ Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] packa
 
 ### Important
   
-linux-esx - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-esx - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-rt - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-rt - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-secure - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-secure - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux-aws - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux-aws - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
   
-linux - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+linux - ['[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)', '[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)']
 
 ### Moderate
   

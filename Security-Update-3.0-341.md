@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['wireshark', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'wireshark', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-wireshark - ['[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)']
+wireshark - ['[CVE-2021-39922](https://nvd.nist.gov/vuln/detail/CVE-2021-39922)', '[CVE-2021-39929](https://nvd.nist.gov/vuln/detail/CVE-2021-39929)', '[CVE-2021-39928](https://nvd.nist.gov/vuln/detail/CVE-2021-39928)', '[CVE-2021-39923](https://nvd.nist.gov/vuln/detail/CVE-2021-39923)', '[CVE-2021-39924](https://nvd.nist.gov/vuln/detail/CVE-2021-39924)', '[CVE-2021-39925](https://nvd.nist.gov/vuln/detail/CVE-2021-39925)', '[CVE-2021-39921](https://nvd.nist.gov/vuln/detail/CVE-2021-39921)', '[CVE-2021-39920](https://nvd.nist.gov/vuln/detail/CVE-2021-39920)', '[CVE-2021-39926](https://nvd.nist.gov/vuln/detail/CVE-2021-39926)']
   
-linux - ['[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)', '[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)']
+linux - ['[CVE-2021-3752](https://nvd.nist.gov/vuln/detail/CVE-2021-3752)', '[CVE-2021-3640](https://nvd.nist.gov/vuln/detail/CVE-2021-3640)']
 
 ### Moderate
   
@@ -45,10 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
-  
-wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
   
 linux-esx-4.19.219-1.ph3.x86_64.rpm | size : 11M , sha256 : 62954fcc7201ad977b15ea1bbbc537b6a9236e2a50ff57fb69ecd64fc6af9fd1 , build time : Sat, 11 Dec 2021 00:04:25 UTC
   
@@ -73,6 +69,10 @@ linux-secure-docs-4.19.219-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 6489d535ea3
 linux-secure-hmacgen-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 94c50763a6f6d090a7c7b9ff643629b0707e11ce4c8dad3fd5001edb9056bf1e , build time : Fri, 10 Dec 2021 23:14:56 UTC
   
 linux-secure-lkcm-4.19.219-1.ph3.x86_64.rpm | size : 32K , sha256 : 4dd3aac429444bface093b183461dc40919d26c00c0a1f9269824752ab54a176 , build time : Fri, 10 Dec 2021 23:14:56 UTC
+  
+wireshark-3.6.0-1.ph3.x86_64.rpm | size : 30M , sha256 : 5274fc37c3edc31903aed3c2a7e02b9bf701fb91855c23c27197a91b07af9b5d , build time : Fri, 10 Dec 2021 22:48:48 UTC
+  
+wireshark-devel-3.6.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 4f4238234ddca9b731c4f4aafa6445d50529f4e71a35e0afa47b697ff0581111 , build time : Fri, 10 Dec 2021 22:48:48 UTC
   
 linux-aws-4.19.219-1.ph3.x86_64.rpm | size : 17M , sha256 : c7fc4de15105f63dd7e9adff5cd529959ee5adb877fce7c25d85ef520e075c7c , build time : Fri, 10 Dec 2021 23:16:11 UTC
   

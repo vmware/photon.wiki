@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libxml2', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'libxml2', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -38,10 +38,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-libxml2-2.12.10-8.ph5.x86_64.rpm | size : 612K , sha256 : 420b6a4c6cd4b4ffab7f80a7330bb5925e6d2e20e8a80483f739f51aa4b4b30e , build time : Mon, 10 Nov 2025 07:44:06 UTC
-  
-libxml2-devel-2.12.10-8.ph5.x86_64.rpm | size : 372K , sha256 : da9d754fe237cc021a710550214a1e0cdc640f8b60624217434e46d9beebc998 , build time : Mon, 10 Nov 2025 07:44:06 UTC
-  
 linux-esx-6.1.157-5.ph5.x86_64.rpm | size : 17M , sha256 : 962416058e2d839b46c755cb2651eb590afb25dfb1f45625b719efd1f281d2d2 , build time : Mon, 10 Nov 2025 07:44:30 UTC
   
 linux-esx-devel-6.1.157-5.ph5.x86_64.rpm | size : 12M , sha256 : 3651ff538c49e4d03196dbe8d25a3162aac311c5f0e4b24aec066c9090229bbe , build time : Mon, 10 Nov 2025 07:44:30 UTC
@@ -59,6 +55,10 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601157005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601157005.ph5.x86_64.rpm | size : 456K , sha256 : bd5a5396c7f8847ee792c353d2d7f67a2471c19b9db497b040acb66002028977 , build time : Mon, 10 Nov 2025 08:13:31 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601157005.ph5.x86_64.rpm | size : 12K , sha256 : 5fe47e87ce6c15663de830decf7d8a4aea49fd7ff01e48d7abb425fb2bf8e2a6 , build time : Mon, 10 Nov 2025 08:13:31 UTC
+  
+libxml2-2.12.10-8.ph5.x86_64.rpm | size : 612K , sha256 : 420b6a4c6cd4b4ffab7f80a7330bb5925e6d2e20e8a80483f739f51aa4b4b30e , build time : Mon, 10 Nov 2025 07:44:06 UTC
+  
+libxml2-devel-2.12.10-8.ph5.x86_64.rpm | size : 372K , sha256 : da9d754fe237cc021a710550214a1e0cdc640f8b60624217434e46d9beebc998 , build time : Mon, 10 Nov 2025 07:44:06 UTC
   
 linux-6.1.157-5.ph5.x86_64.rpm | size : 46M , sha256 : 21d822a21fd22580a6b263fc211bf99ced10fe544da7909c80eaae508bec7f36 , build time : Mon, 10 Nov 2025 07:44:31 UTC
   

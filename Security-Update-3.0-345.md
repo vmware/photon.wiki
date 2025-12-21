@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['runc', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'runc', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -44,10 +44,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-runc-1.0.0.rc93-9.ph3.x86_64.rpm | size : 3.6M , sha256 : 9c7829070d8167c904e1ec8963aec0a5b4d115ecc6d817a58435bd3290d3ac05 , build time : Mon, 20 Dec 2021 02:18:37 UTC
-  
-runc-doc-1.0.0.rc93-9.ph3.x86_64.rpm | size : 16K , sha256 : 0810d4092269e5e220d5be10608fe5715b6d2aa6fc2e91ff5ee65890540a5bb0 , build time : Mon, 20 Dec 2021 02:18:37 UTC
-  
 linux-esx-4.19.219-4.ph3.x86_64.rpm | size : 11M , sha256 : 88a74abbd30001fdaa895fc782cddb6165449b7f64ecd8402829485cda41029b , build time : Mon, 20 Dec 2021 03:46:51 UTC
   
 linux-esx-devel-4.19.219-4.ph3.x86_64.rpm | size : 12M , sha256 : 466b7985f1c34fe34e1e2929f28ab4b7ae5a903c54917d3c1058210f0540e3ba , build time : Mon, 20 Dec 2021 02:53:38 UTC
@@ -61,6 +57,10 @@ linux-rt-4.19.219-3.ph3.x86_64.rpm | size : 22M , sha256 : 0bac0d2b0d03ffa39b8b6
 linux-rt-devel-4.19.219-3.ph3.x86_64.rpm | size : 13M , sha256 : 76390386234f0dd65fc84dae7df72982f5cb700eeb302ea66c7d2c36da542fcb , build time : Mon, 20 Dec 2021 02:56:09 UTC
   
 linux-rt-docs-4.19.219-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 522f47aa5d849e979efa901db77976270585e10618ed759ec0f10ffcd1faa044 , build time : Mon, 20 Dec 2021 02:56:09 UTC
+  
+runc-1.0.0.rc93-9.ph3.x86_64.rpm | size : 3.6M , sha256 : 9c7829070d8167c904e1ec8963aec0a5b4d115ecc6d817a58435bd3290d3ac05 , build time : Mon, 20 Dec 2021 02:18:37 UTC
+  
+runc-doc-1.0.0.rc93-9.ph3.x86_64.rpm | size : 16K , sha256 : 0810d4092269e5e220d5be10608fe5715b6d2aa6fc2e91ff5ee65890540a5bb0 , build time : Mon, 20 Dec 2021 02:18:37 UTC
   
 linux-secure-4.19.219-3.ph3.x86_64.rpm | size : 24M , sha256 : 2e0358cb9392fa5448645c1e959b19cd237ea4e4ce8a7b81b16109035271d78b , build time : Mon, 20 Dec 2021 03:46:49 UTC
   

@@ -18,38 +18,38 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'openvswitch', 'nodejs', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'nodejs', 'openvswitch', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
+linux-esx - ['[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
   
-linux-rt - ['[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
-  
-linux-secure - ['[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
-  
-linux-aws - ['[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
+linux-rt - ['[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
   
 nodejs - ['[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)']
   
-linux - ['[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
+linux-secure - ['[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
+  
+linux-aws - ['[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
+  
+linux - ['[CVE-2023-52603](https://nvd.nist.gov/vuln/detail/CVE-2023-52603)', '[CVE-2023-52600](https://nvd.nist.gov/vuln/detail/CVE-2023-52600)', '[CVE-2023-52594](https://nvd.nist.gov/vuln/detail/CVE-2023-52594)', '[CVE-2023-52599](https://nvd.nist.gov/vuln/detail/CVE-2023-52599)', '[CVE-2023-52602](https://nvd.nist.gov/vuln/detail/CVE-2023-52602)', '[CVE-2023-52601](https://nvd.nist.gov/vuln/detail/CVE-2023-52601)', '[CVE-2023-52604](https://nvd.nist.gov/vuln/detail/CVE-2023-52604)', '[CVE-2023-52605](https://nvd.nist.gov/vuln/detail/CVE-2023-52605)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)']
+linux-esx - ['[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
   
-linux-rt - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)']
-  
-linux-secure - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)']
-  
-linux-aws - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)']
-  
-openvswitch - ['[CVE-2024-2182](https://nvd.nist.gov/vuln/detail/CVE-2024-2182)']
+linux-rt - ['[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
   
 nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)']
   
-linux - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2021-33630](https://nvd.nist.gov/vuln/detail/CVE-2021-33630)', '[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)']
+openvswitch - ['[CVE-2024-2182](https://nvd.nist.gov/vuln/detail/CVE-2024-2182)']
+  
+linux-secure - ['[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+  
+linux-aws - ['[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+  
+linux - ['[CVE-2023-52607](https://nvd.nist.gov/vuln/detail/CVE-2023-52607)', '[CVE-2023-52583](https://nvd.nist.gov/vuln/detail/CVE-2023-52583)', '[CVE-2023-52606](https://nvd.nist.gov/vuln/detail/CVE-2023-52606)', '[CVE-2021-33630](https://nvd.nist.gov/vuln/detail/CVE-2021-33630)', '[CVE-2024-26606](https://nvd.nist.gov/vuln/detail/CVE-2024-26606)', '[CVE-2024-26602](https://nvd.nist.gov/vuln/detail/CVE-2024-26602)', '[CVE-2023-52597](https://nvd.nist.gov/vuln/detail/CVE-2023-52597)', '[CVE-2024-26615](https://nvd.nist.gov/vuln/detail/CVE-2024-26615)', '[CVE-2023-52587](https://nvd.nist.gov/vuln/detail/CVE-2023-52587)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
 
 ## Solution
   
@@ -104,6 +104,18 @@ linux-rt-drivers-intel-ice-1.8.3-4.19.307-1.ph3.x86_64.rpm | size : 372K , sha25
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.307-1.ph3.x86_64.rpm | size : 380K , sha256 : 24e1379ef30af77978ab3936ac26099a463f0c669e3a5698c70d022ee10c323d , build time : Mon, 18 Mar 2024 19:43:21 UTC
   
+nodejs-16.20.2-2.ph3.x86_64.rpm | size : 31M , sha256 : 21ab8614fa1609756ffe62e1d68fd54a9ffe2d4a67118efd0b7e9533a32c60a1 , build time : Mon, 18 Mar 2024 19:39:22 UTC
+  
+nodejs-devel-16.20.2-2.ph3.x86_64.rpm | size : 648K , sha256 : 453dc065f9d94e105e26959d204748d816bfc01184b22d4b54f071725d626695 , build time : Mon, 18 Mar 2024 19:39:22 UTC
+  
+openvswitch-2.12.0-9.ph3.x86_64.rpm | size : 4.1M , sha256 : 213e54abb33d79c8c454882d61d5b414b51558c3e3ff6de8bc88c46fb31dbce2 , build time : Mon, 18 Mar 2024 18:54:15 UTC
+  
+openvswitch-devel-2.12.0-9.ph3.x86_64.rpm | size : 164K , sha256 : de5f4c3a5c9b33ea839b00966915604c8bbc91a7b982515fcccaa41c8f69af8b , build time : Mon, 18 Mar 2024 18:54:15 UTC
+  
+openvswitch-devel-static-2.12.0-9.ph3.x86_64.rpm | size : 2.0M , sha256 : dde9cff0f59f5b63410be5c4efe383312989abee0b699ed1f54f5f181600916f , build time : Mon, 18 Mar 2024 18:54:15 UTC
+  
+openvswitch-doc-2.12.0-9.ph3.x86_64.rpm | size : 304K , sha256 : b99cec2675f8fddb69a243f8e24c27496d5b30795dde589429e800d73cc319d8 , build time : Mon, 18 Mar 2024 18:54:15 UTC
+  
 linux-secure-4.19.307-1.ph3.x86_64.rpm | size : 24M , sha256 : 6109139b0b4d9a69dc5460197431732ac7b9553dc3e7dd93e44898300754e141 , build time : Mon, 18 Mar 2024 22:36:32 UTC
   
 linux-secure-devel-4.19.307-1.ph3.x86_64.rpm | size : 13M , sha256 : 3d35d7060adb80b789e26bca00d86c31c64b1220c62dac59641044b42d112986 , build time : Mon, 18 Mar 2024 19:39:38 UTC
@@ -127,18 +139,6 @@ linux-aws-hmacgen-4.19.307-1.ph3.x86_64.rpm | size : 32K , sha256 : da48737deafe
 linux-aws-oprofile-4.19.307-1.ph3.x86_64.rpm | size : 48K , sha256 : c94d53bcaea06f3533ae1e394ec7727cdda941a7eff3b19a0f12092afc7852c0 , build time : Mon, 18 Mar 2024 19:38:58 UTC
   
 linux-aws-sound-4.19.307-1.ph3.x86_64.rpm | size : 264K , sha256 : 07f2d95da6b71ecc598be29e179f910bab882f36eb369a202741fd4885475d68 , build time : Mon, 18 Mar 2024 19:38:58 UTC
-  
-openvswitch-2.12.0-9.ph3.x86_64.rpm | size : 4.1M , sha256 : 213e54abb33d79c8c454882d61d5b414b51558c3e3ff6de8bc88c46fb31dbce2 , build time : Mon, 18 Mar 2024 18:54:15 UTC
-  
-openvswitch-devel-2.12.0-9.ph3.x86_64.rpm | size : 164K , sha256 : de5f4c3a5c9b33ea839b00966915604c8bbc91a7b982515fcccaa41c8f69af8b , build time : Mon, 18 Mar 2024 18:54:15 UTC
-  
-openvswitch-devel-static-2.12.0-9.ph3.x86_64.rpm | size : 2.0M , sha256 : dde9cff0f59f5b63410be5c4efe383312989abee0b699ed1f54f5f181600916f , build time : Mon, 18 Mar 2024 18:54:15 UTC
-  
-openvswitch-doc-2.12.0-9.ph3.x86_64.rpm | size : 304K , sha256 : b99cec2675f8fddb69a243f8e24c27496d5b30795dde589429e800d73cc319d8 , build time : Mon, 18 Mar 2024 18:54:15 UTC
-  
-nodejs-16.20.2-2.ph3.x86_64.rpm | size : 31M , sha256 : 21ab8614fa1609756ffe62e1d68fd54a9ffe2d4a67118efd0b7e9533a32c60a1 , build time : Mon, 18 Mar 2024 19:39:22 UTC
-  
-nodejs-devel-16.20.2-2.ph3.x86_64.rpm | size : 648K , sha256 : 453dc065f9d94e105e26959d204748d816bfc01184b22d4b54f071725d626695 , build time : Mon, 18 Mar 2024 19:39:22 UTC
   
 linux-4.19.307-1.ph3.x86_64.rpm | size : 23M , sha256 : a58030e53d27742dd9efb460c04be97483b06fd7c79aacdc51bd194d0f409b0d , build time : Mon, 18 Mar 2024 22:37:08 UTC
   

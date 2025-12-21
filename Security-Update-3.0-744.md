@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['tcpdump', 'linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'tcpdump', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
-  
 linux-esx - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
 linux-rt - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
+  
+tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
   
 linux-secure - ['[CVE-2022-48627](https://nvd.nist.gov/vuln/detail/CVE-2022-48627)']
   
@@ -41,8 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-tcpdump-4.99.4-2.ph3.x86_64.rpm | size : 1000K , sha256 : 1b8746b1186eeac58b3eda2eb144bac5bdf31d0771f1936d5eb154082654800e , build time : Sun, 31 Mar 2024 16:18:06 UTC
   
 linux-esx-4.19.307-4.ph3.x86_64.rpm | size : 12M , sha256 : d871a6e8354a0ed778799996691cf76744cbe10e4ddfe97791ad9e98a1faeeb0 , build time : Sun, 31 Mar 2024 19:26:43 UTC
   
@@ -89,6 +87,8 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.307-4.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.307-4.ph3.x86_64.rpm | size : 376K , sha256 : 55d974836e917ee6425ad8755fc99a58cc6fa5e3ff30dfeb7bfbcaa1729ca92c , build time : Sun, 31 Mar 2024 16:57:21 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.307-4.ph3.x86_64.rpm | size : 380K , sha256 : fd0ec61163748fd018171bc49c77d92e36674d50236575823fe8b2fd69c9126b , build time : Sun, 31 Mar 2024 16:57:21 UTC
+  
+tcpdump-4.99.4-2.ph3.x86_64.rpm | size : 1000K , sha256 : 1b8746b1186eeac58b3eda2eb144bac5bdf31d0771f1936d5eb154082654800e , build time : Sun, 31 Mar 2024 16:18:06 UTC
   
 linux-secure-4.19.307-4.ph3.x86_64.rpm | size : 24M , sha256 : 550710fba53a8d8fe094a01107ee6e9c19ccfdb64a82fe58b43f0199068f4638 , build time : Sun, 31 Mar 2024 19:24:57 UTC
   
