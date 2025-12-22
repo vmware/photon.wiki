@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'krb5', 'gdb', 'samba-client', 'openssl', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'samba-client', 'openssl', 'linux', 'krb5', 'gdb'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,17 +29,17 @@ samba-client - ['[CVE-2025-10230](https://nvd.nist.gov/vuln/detail/CVE-2025-1023
   
 linux-esx - ['[CVE-2024-35949](https://nvd.nist.gov/vuln/detail/CVE-2024-35949)']
   
-krb5 - ['[BDSA-2025-0719](https://nvd.nist.gov/vuln/detail/BDSA-2025-0719)']
-  
 openssl - ['[CVE-2025-9230](https://nvd.nist.gov/vuln/detail/CVE-2025-9230)']
   
 linux - ['[CVE-2024-35949](https://nvd.nist.gov/vuln/detail/CVE-2024-35949)']
+  
+krb5 - ['[BDSA-2025-0719](https://nvd.nist.gov/vuln/detail/BDSA-2025-0719)']
 
 ### Moderate
   
-gdb - ['[CVE-2023-39128](https://nvd.nist.gov/vuln/detail/CVE-2023-39128)']
-  
 openssl - ['[CVE-2025-9232](https://nvd.nist.gov/vuln/detail/CVE-2025-9232)']
+  
+gdb - ['[CVE-2023-39128](https://nvd.nist.gov/vuln/detail/CVE-2023-39128)']
 
 ## Solution
   
@@ -65,18 +65,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-7.0601155005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-7.0601155005.ph5.x86_64.rpm | size : 456K , sha256 : b408dcc76f68e32c609d2f22458c1ac74f28c619da0a9ac1e77083ac6507b469 , build time : Tue, 21 Oct 2025 13:28:45 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-7.0601155005.ph5.x86_64.rpm | size : 12K , sha256 : 5e8b35c381cfaa835b3d82c6997956f4a1c595ca208d93141a1ea0f5df408b8a , build time : Tue, 21 Oct 2025 13:28:45 UTC
-  
-krb5-1.20.2-10.ph5.x86_64.rpm | size : 1.1M , sha256 : ea6c6a662a50c0bc815f8952a5b106b011997a3e47da9605b5cc6dbed620007e , build time : Tue, 21 Oct 2025 12:43:22 UTC
-  
-krb5-devel-1.20.2-10.ph5.x86_64.rpm | size : 140K , sha256 : 72b16a291e652911824068c8615b170d16da3e9e615c54ce82e6e75b76537232 , build time : Tue, 21 Oct 2025 12:43:22 UTC
-  
-krb5-doc-1.20.2-10.ph5.x86_64.rpm | size : 96K , sha256 : 1215dac82e0ec16f067e3f2cd3cb46f813c5395bbae01d943fb814a9e64594c7 , build time : Tue, 21 Oct 2025 12:43:22 UTC
-  
-krb5-lang-1.20.2-10.ph5.x86_64.rpm | size : 68K , sha256 : 64d23d6845ffef3ba1bf68d5ac19f0752440ca723015d33c70a135b3d2a5bdd0 , build time : Tue, 21 Oct 2025 12:43:22 UTC
-  
-gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
-  
-gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC
   
 samba-client-4.19.3-4.ph5.x86_64.rpm | size : 1.2M , sha256 : 000b84d584467d8f973c2326a77818252156cebdda9cfe0eabaf6c0c36d56381 , build time : Tue, 21 Oct 2025 12:45:24 UTC
   
@@ -195,3 +183,15 @@ linux-rt-drivers-intel-ice-docs-1.9.11-7.0601155005.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.155-5.ph5.x86_64.rpm | size : 104K , sha256 : ff4c6b85cb6eaeaf4449965447991e63cf99b7f1cd57c895b6483f2aa1caa959 , build time : Tue, 21 Oct 2025 12:55:47 UTC
   
 linux-tools-6.1.155-5.ph5.x86_64.rpm | size : 2.1M , sha256 : d4639f72734449701a2bdfef81498e260551d2aa1de6acf1d033012bb733ee3c , build time : Tue, 21 Oct 2025 12:55:43 UTC
+  
+krb5-1.20.2-10.ph5.x86_64.rpm | size : 1.1M , sha256 : ea6c6a662a50c0bc815f8952a5b106b011997a3e47da9605b5cc6dbed620007e , build time : Tue, 21 Oct 2025 12:43:22 UTC
+  
+krb5-devel-1.20.2-10.ph5.x86_64.rpm | size : 140K , sha256 : 72b16a291e652911824068c8615b170d16da3e9e615c54ce82e6e75b76537232 , build time : Tue, 21 Oct 2025 12:43:22 UTC
+  
+krb5-doc-1.20.2-10.ph5.x86_64.rpm | size : 96K , sha256 : 1215dac82e0ec16f067e3f2cd3cb46f813c5395bbae01d943fb814a9e64594c7 , build time : Tue, 21 Oct 2025 12:43:22 UTC
+  
+krb5-lang-1.20.2-10.ph5.x86_64.rpm | size : 68K , sha256 : 64d23d6845ffef3ba1bf68d5ac19f0752440ca723015d33c70a135b3d2a5bdd0 , build time : Tue, 21 Oct 2025 12:43:22 UTC
+  
+gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
+  
+gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC

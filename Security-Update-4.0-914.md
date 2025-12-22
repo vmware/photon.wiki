@@ -27,7 +27,7 @@ linux - ['[CVE-2022-49961](https://nvd.nist.gov/vuln/detail/CVE-2022-49961)', '[
 
 ### Moderate
   
-linux - ['[CVE-2025-38119](https://nvd.nist.gov/vuln/detail/CVE-2025-38119)', '[CVE-2025-37830](https://nvd.nist.gov/vuln/detail/CVE-2025-37830)']
+linux - ['[CVE-2025-37830](https://nvd.nist.gov/vuln/detail/CVE-2025-37830)', '[CVE-2025-38119](https://nvd.nist.gov/vuln/detail/CVE-2025-38119)']
 
 ## Solution
   
