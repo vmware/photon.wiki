@@ -25,7 +25,7 @@ Updates of ['protobuf', 'chromium'] packages of Photon OS have been released.
   
 protobuf - ['[CVE-2024-7254](https://nvd.nist.gov/vuln/detail/CVE-2024-7254)']
   
-chromium - ['[CVE-2024-10488](https://nvd.nist.gov/vuln/detail/CVE-2024-10488)', '[CVE-2024-10487](https://nvd.nist.gov/vuln/detail/CVE-2024-10487)']
+chromium - ['[CVE-2024-10487](https://nvd.nist.gov/vuln/detail/CVE-2024-10487)', '[CVE-2024-10488](https://nvd.nist.gov/vuln/detail/CVE-2024-10488)']
 
 ## Solution
   
