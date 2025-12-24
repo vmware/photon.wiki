@@ -29,7 +29,7 @@ kubernetes - ['[CVE-2024-10220](https://nvd.nist.gov/vuln/detail/CVE-2024-10220)
 
 ### Moderate
   
-linux - ['[CVE-2024-26668](https://nvd.nist.gov/vuln/detail/CVE-2024-26668)', '[CVE-2024-26718](https://nvd.nist.gov/vuln/detail/CVE-2024-26718)']
+linux - ['[CVE-2024-26718](https://nvd.nist.gov/vuln/detail/CVE-2024-26718)', '[CVE-2024-26668](https://nvd.nist.gov/vuln/detail/CVE-2024-26668)']
   
 kubernetes - ['[CVE-2024-5321](https://nvd.nist.gov/vuln/detail/CVE-2024-5321)']
 
