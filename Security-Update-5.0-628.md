@@ -23,7 +23,7 @@ Updates of ['python3-requests'] packages of Photon OS have been released.
 
 ### Moderate
   
-python3-requests - ['[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)', '[CVE-2024-47081](https://nvd.nist.gov/vuln/detail/CVE-2024-47081)', '[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)']
+python3-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)', '[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)', '[CVE-2024-47081](https://nvd.nist.gov/vuln/detail/CVE-2024-47081)']
 
 ## Solution
   
