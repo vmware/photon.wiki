@@ -23,23 +23,23 @@ Updates of ['linux-esx', 'perl', 'linux'] packages of Photon OS have been releas
 
 ### Important
   
-linux-esx - ['[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)']
+linux-esx - ['[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)']
   
-linux - ['[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)']
+linux - ['[CVE-2025-39934](https://nvd.nist.gov/vuln/detail/CVE-2025-39934)', '[CVE-2024-8805](https://nvd.nist.gov/vuln/detail/CVE-2024-8805)', '[CVE-2025-39929](https://nvd.nist.gov/vuln/detail/CVE-2025-39929)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39942](https://nvd.nist.gov/vuln/detail/CVE-2025-39942)', '[CVE-2025-39943](https://nvd.nist.gov/vuln/detail/CVE-2025-39943)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39938](https://nvd.nist.gov/vuln/detail/CVE-2025-39938)', '[CVE-2025-39946](https://nvd.nist.gov/vuln/detail/CVE-2025-39946)', '[CVE-2024-49854](https://nvd.nist.gov/vuln/detail/CVE-2024-49854)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)']
+linux-esx - ['[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)']
   
 perl - ['[CVE-2025-40909](https://nvd.nist.gov/vuln/detail/CVE-2025-40909)']
   
-linux - ['[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)']
+linux - ['[CVE-2024-38548](https://nvd.nist.gov/vuln/detail/CVE-2024-38548)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39931](https://nvd.nist.gov/vuln/detail/CVE-2025-39931)', '[CVE-2025-39944](https://nvd.nist.gov/vuln/detail/CVE-2025-39944)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)']
 
 ### Low
   
-linux-esx - ['[CVE-2025-39957](https://nvd.nist.gov/vuln/detail/CVE-2025-39957)', '[CVE-2025-39955](https://nvd.nist.gov/vuln/detail/CVE-2025-39955)']
+linux-esx - ['[CVE-2025-39955](https://nvd.nist.gov/vuln/detail/CVE-2025-39955)', '[CVE-2025-39957](https://nvd.nist.gov/vuln/detail/CVE-2025-39957)']
   
-linux - ['[CVE-2025-39957](https://nvd.nist.gov/vuln/detail/CVE-2025-39957)', '[CVE-2025-39955](https://nvd.nist.gov/vuln/detail/CVE-2025-39955)']
+linux - ['[CVE-2025-39955](https://nvd.nist.gov/vuln/detail/CVE-2025-39955)', '[CVE-2025-39957](https://nvd.nist.gov/vuln/detail/CVE-2025-39957)']
 
 ## Solution
   
