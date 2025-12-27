@@ -18,12 +18,10 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'redis', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-aws', 'redis', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
-  
-linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-secure - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
@@ -31,20 +29,16 @@ linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
   
+linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
+  
 linux - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-aws', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.118-19.ph4.x86_64.rpm | size : 29M , sha256 : 3cbd226787d858a1730bd767d22b0d669ddddf043ccdbf2a09c8c1a3298ffee1 , build time : Tue, 16 Aug 2022 18:48:04 UTC
-  
-linux-rt-devel-5.10.118-19.ph4.x86_64.rpm | size : 12M , sha256 : 44daf8ce3ee39bf7f7da4d01fab46f34b1669164d306f69a720e03264dfd0fbc , build time : Tue, 16 Aug 2022 17:00:11 UTC
-  
-linux-rt-docs-5.10.118-19.ph4.x86_64.rpm | size : 7.8M , sha256 : f724724d32c647419a23c6987c1f30915bb5e7868d76c0aa91080254a3ec35c1 , build time : Tue, 16 Aug 2022 17:00:11 UTC
   
 linux-secure-5.10.118-10.ph4.x86_64.rpm | size : 26M , sha256 : 8b0d20c45fffe20152c029bfe614b20d5b9eee332b4278572a79770c6ee2a998 , build time : Tue, 16 Aug 2022 18:50:09 UTC
   
@@ -65,6 +59,12 @@ linux-aws-oprofile-5.10.118-10.ph4.x86_64.rpm | size : 44K , sha256 : 6acfca7e9a
 linux-aws-sound-5.10.118-10.ph4.x86_64.rpm | size : 256K , sha256 : a28024a73a7fa42b20d7c836ad1a4ee53b2d363d2af7f7e9b71307cb3659b964 , build time : Tue, 16 Aug 2022 17:00:01 UTC
   
 redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
+  
+linux-rt-5.10.118-19.ph4.x86_64.rpm | size : 29M , sha256 : 3cbd226787d858a1730bd767d22b0d669ddddf043ccdbf2a09c8c1a3298ffee1 , build time : Tue, 16 Aug 2022 18:48:04 UTC
+  
+linux-rt-devel-5.10.118-19.ph4.x86_64.rpm | size : 12M , sha256 : 44daf8ce3ee39bf7f7da4d01fab46f34b1669164d306f69a720e03264dfd0fbc , build time : Tue, 16 Aug 2022 17:00:11 UTC
+  
+linux-rt-docs-5.10.118-19.ph4.x86_64.rpm | size : 7.8M , sha256 : f724724d32c647419a23c6987c1f30915bb5e7868d76c0aa91080254a3ec35c1 , build time : Tue, 16 Aug 2022 17:00:11 UTC
   
 linux-5.10.118-14.ph4.x86_64.rpm | size : 30M , sha256 : e640ae6d689e90b5a1efc65f91b56774863f49ae37edb38e09351ae850d1f2ea , build time : Tue, 16 Aug 2022 18:47:56 UTC
   

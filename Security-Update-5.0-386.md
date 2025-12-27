@@ -25,7 +25,7 @@ Updates of ['go', 'python3'] packages of Photon OS have been released.
   
 go - ['[CVE-2024-34156](https://nvd.nist.gov/vuln/detail/CVE-2024-34156)', '[CVE-2024-34158](https://nvd.nist.gov/vuln/detail/CVE-2024-34158)']
   
-python3 - ['[CVE-2024-6232](https://nvd.nist.gov/vuln/detail/CVE-2024-6232)', '[CVE-2024-7592](https://nvd.nist.gov/vuln/detail/CVE-2024-7592)']
+python3 - ['[CVE-2024-7592](https://nvd.nist.gov/vuln/detail/CVE-2024-7592)', '[CVE-2024-6232](https://nvd.nist.gov/vuln/detail/CVE-2024-6232)']
 
 ### Moderate
   
