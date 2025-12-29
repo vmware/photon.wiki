@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'binutils'] packages of Photon OS have been released.
+Updates of ['linux', 'binutils', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -138,6 +138,12 @@ linux-rt-stalld-ebpf-plugin-6.1.157-4.ph5.x86_64.rpm | size : 80K , sha256 : 3bf
   
 linux-tools-6.1.157-4.ph5.x86_64.rpm | size : 2.1M , sha256 : 76b2a5d4dd225625367a9ba32d67ba6ee34cbd64b42a96b58bbcbbeb4808134e , build time : Thu, 06 Nov 2025 21:51:01 UTC
   
+binutils-2.39-14.ph5.x86_64.rpm | size : 4.6M , sha256 : 9e8f2ef80b389d671014409b7c0fef4a89a9d0f2c19cbd7b812c07e4c70a39fc , build time : Thu, 06 Nov 2025 21:46:55 UTC
+  
+binutils-devel-2.39-14.ph5.x86_64.rpm | size : 1.2M , sha256 : 9a5087a2e5447b4e817bdb57fe6415c93bf2e744bd5bbe8f08ad7701c0c00f81 , build time : Thu, 06 Nov 2025 21:46:55 UTC
+  
+binutils-libs-2.39-14.ph5.x86_64.rpm | size : 956K , sha256 : d9432ccb3521fc46fae0d5e456b742aa7257d9ef5bb7aa4cbd5bb0dc66c50080 , build time : Thu, 06 Nov 2025 21:46:55 UTC
+  
 linux-esx-6.1.157-4.ph5.x86_64.rpm | size : 17M , sha256 : a42c41ab6115a0a67bbed3b6f720e96d3bc2b0bd589947206d1664ba5c7dfec6 , build time : Thu, 06 Nov 2025 21:51:00 UTC
   
 linux-esx-devel-6.1.157-4.ph5.x86_64.rpm | size : 12M , sha256 : ac6f1a83bd1a0766368fe591cfa4d47ba4f3811a852cbaf04e86b83b5c104089 , build time : Thu, 06 Nov 2025 21:51:00 UTC
@@ -155,9 +161,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601157004.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601157004.ph5.x86_64.rpm | size : 456K , sha256 : 2fb8b3013ce9dba1fc6af851d0c3a51678fc5566c112b5ca6d8c827d87bf41b3 , build time : Thu, 06 Nov 2025 22:26:02 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601157004.ph5.x86_64.rpm | size : 12K , sha256 : ad08d18cb611701cc4beca4013d11d9e08c870025df4a9996b9dd58c1e026d9e , build time : Thu, 06 Nov 2025 22:26:02 UTC
-  
-binutils-2.39-14.ph5.x86_64.rpm | size : 4.6M , sha256 : 9e8f2ef80b389d671014409b7c0fef4a89a9d0f2c19cbd7b812c07e4c70a39fc , build time : Thu, 06 Nov 2025 21:46:55 UTC
-  
-binutils-devel-2.39-14.ph5.x86_64.rpm | size : 1.2M , sha256 : 9a5087a2e5447b4e817bdb57fe6415c93bf2e744bd5bbe8f08ad7701c0c00f81 , build time : Thu, 06 Nov 2025 21:46:55 UTC
-  
-binutils-libs-2.39-14.ph5.x86_64.rpm | size : 956K , sha256 : d9432ccb3521fc46fae0d5e456b742aa7257d9ef5bb7aa4cbd5bb0dc66c50080 , build time : Thu, 06 Nov 2025 21:46:55 UTC
