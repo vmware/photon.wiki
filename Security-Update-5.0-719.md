@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0719
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2025-12-24
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['linux'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 linux - ['[CVE-2025-40362](https://nvd.nist.gov/vuln/detail/CVE-2025-40362)']
 

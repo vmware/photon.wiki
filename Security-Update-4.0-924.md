@@ -27,7 +27,7 @@ linux - ['[CVE-2025-40271](https://nvd.nist.gov/vuln/detail/CVE-2025-40271)', '[
 
 ### Moderate
   
-linux - ['[CVE-2025-38678](https://nvd.nist.gov/vuln/detail/CVE-2025-38678)', '[CVE-2025-40211](https://nvd.nist.gov/vuln/detail/CVE-2025-40211)', '[CVE-2024-47666](https://nvd.nist.gov/vuln/detail/CVE-2024-47666)', '[CVE-2024-57947](https://nvd.nist.gov/vuln/detail/CVE-2024-57947)', '[CVE-2025-39866](https://nvd.nist.gov/vuln/detail/CVE-2025-39866)', '[CVE-2025-40273](https://nvd.nist.gov/vuln/detail/CVE-2025-40273)']
+linux - ['[CVE-2024-47666](https://nvd.nist.gov/vuln/detail/CVE-2024-47666)', '[CVE-2025-39866](https://nvd.nist.gov/vuln/detail/CVE-2025-39866)', '[CVE-2025-40273](https://nvd.nist.gov/vuln/detail/CVE-2025-40273)', '[CVE-2024-57947](https://nvd.nist.gov/vuln/detail/CVE-2024-57947)', '[CVE-2025-38678](https://nvd.nist.gov/vuln/detail/CVE-2025-38678)', '[CVE-2025-40211](https://nvd.nist.gov/vuln/detail/CVE-2025-40211)']
 
 ## Solution
   

@@ -23,11 +23,11 @@ Updates of ['curl'] packages of Photon OS have been released.
 
 ### Important
   
-curl - ['[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)', '[CVE-2022-27780](https://nvd.nist.gov/vuln/detail/CVE-2022-27780)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)']
+curl - ['[CVE-2022-27780](https://nvd.nist.gov/vuln/detail/CVE-2022-27780)', '[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)', '[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)', '[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)']
 
 ### Moderate
   
-curl - ['[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)', '[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)', '[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)']
+curl - ['[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)', '[CVE-2022-27779](https://nvd.nist.gov/vuln/detail/CVE-2022-27779)', '[CVE-2022-30115](https://nvd.nist.gov/vuln/detail/CVE-2022-30115)']
 
 ## Solution
   
