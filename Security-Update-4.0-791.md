@@ -27,7 +27,7 @@ emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[
 
 ### Moderate
   
-gnuplot - ['[CVE-2025-31179](https://nvd.nist.gov/vuln/detail/CVE-2025-31179)', '[CVE-2025-31181](https://nvd.nist.gov/vuln/detail/CVE-2025-31181)', '[CVE-2025-31178](https://nvd.nist.gov/vuln/detail/CVE-2025-31178)', '[CVE-2025-31176](https://nvd.nist.gov/vuln/detail/CVE-2025-31176)', '[CVE-2025-31180](https://nvd.nist.gov/vuln/detail/CVE-2025-31180)']
+gnuplot - ['[CVE-2025-31179](https://nvd.nist.gov/vuln/detail/CVE-2025-31179)', '[CVE-2025-31180](https://nvd.nist.gov/vuln/detail/CVE-2025-31180)', '[CVE-2025-31181](https://nvd.nist.gov/vuln/detail/CVE-2025-31181)', '[CVE-2025-31176](https://nvd.nist.gov/vuln/detail/CVE-2025-31176)', '[CVE-2025-31178](https://nvd.nist.gov/vuln/detail/CVE-2025-31178)']
 
 ## Solution
   
