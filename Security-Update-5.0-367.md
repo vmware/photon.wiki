@@ -23,9 +23,9 @@ Updates of ['linux', 'linux-esx', 'linux-rt'] packages of Photon OS have been re
 
 ### Moderate
   
-linux - ['[CVE-2024-43835](https://nvd.nist.gov/vuln/detail/CVE-2024-43835)', '[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)']
+linux - ['[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)', '[CVE-2024-43835](https://nvd.nist.gov/vuln/detail/CVE-2024-43835)']
   
-linux-esx - ['[CVE-2024-43835](https://nvd.nist.gov/vuln/detail/CVE-2024-43835)', '[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)']
+linux-esx - ['[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)', '[CVE-2024-43835](https://nvd.nist.gov/vuln/detail/CVE-2024-43835)']
   
 linux-rt - ['[CVE-2024-43859](https://nvd.nist.gov/vuln/detail/CVE-2024-43859)']
 
