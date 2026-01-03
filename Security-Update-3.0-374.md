@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libtiff', 'bluez', 'consul', 'haproxy', 'kubernetes', 'vim'] packages of Photon OS have been released.
+Updates of ['libtiff', 'bluez', 'haproxy', 'consul', 'kubernetes', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -51,11 +51,11 @@ bluez-5.58-3.ph3.x86_64.rpm | size : 2.4M , sha256 : 66f59d9e5ab8f94bf8629040454
   
 bluez-devel-5.58-3.ph3.x86_64.rpm | size : 52K , sha256 : f5129e2e0ed7e39a529437cc588f8dce4c6b9cb86b7472e7b999fbfe6d88057f , build time : Mon, 21 Mar 2022 19:00:02 UTC
   
-consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
-  
 haproxy-2.2.6-4.ph3.x86_64.rpm | size : 1.1M , sha256 : d0534e36219d1f26980f8cfa0d4adb793f3ba119f1d57ad991bcbe8b27eccf92 , build time : Mon, 21 Mar 2022 18:59:47 UTC
   
 haproxy-doc-2.2.6-4.ph3.x86_64.rpm | size : 436K , sha256 : ce77443c60d718c86c1a6befa5e14612efe96ab406d8b5e013d2ba9b2e24d774 , build time : Mon, 21 Mar 2022 18:59:47 UTC
+  
+consul-1.9.15-1.ph3.x86_64.rpm | size : 19M , sha256 : f89b90fcee5439e89657a4d75928f8d6c5e16b0a5dcd8e1faa13a37a58e615e5 , build time : Mon, 21 Mar 2022 19:00:04 UTC
   
 kubernetes-1.18.19-12.ph3.x86_64.rpm | size : 124M , sha256 : a923da5849f340ce8cec76c8967163844de5157e35d5fb695f2812c7b305b6bf , build time : Mon, 21 Mar 2022 19:04:05 UTC
   

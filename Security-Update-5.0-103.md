@@ -18,25 +18,31 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
+  
+linux-rt - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
   
 linux - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
   
 linux-secure - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
   
 linux-esx - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
-  
-linux-rt - ['[CVE-2023-42756](https://nvd.nist.gov/vuln/detail/CVE-2023-42756)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-rt-6.1.53-3.ph5.x86_64.rpm | size : 34M , sha256 : cff1502ad74fdde3cb413f72e361218a0e7e194deaed471b37995d9f419a38c0 , build time : Thu, 28 Sep 2023 20:51:27 UTC
+  
+linux-rt-devel-6.1.53-3.ph5.x86_64.rpm | size : 12M , sha256 : 066d2cdecdee54cfc7d82bbfefc18dd7cdece3b030dd1d1ef6d03c5ea07624d8 , build time : Thu, 28 Sep 2023 19:27:39 UTC
+  
+linux-rt-docs-6.1.53-3.ph5.x86_64.rpm | size : 9.3M , sha256 : f0e2fc589154c92639de6b01c85a8db1f7ddaf4aebb545a32d66cd97b3d47c0f , build time : Thu, 28 Sep 2023 19:27:39 UTC
   
 linux-6.1.53-3.ph5.x86_64.rpm | size : 35M , sha256 : 3f2d687b7c257047c6e0bab277ff0d5e87b991019058d06519f406f4ebc9f89f , build time : Thu, 28 Sep 2023 20:52:07 UTC
   
@@ -81,9 +87,3 @@ linux-esx-6.1.53-3.ph5.x86_64.rpm | size : 17M , sha256 : 53b5c34e9d1ca8ff770ec0
 linux-esx-devel-6.1.53-3.ph5.x86_64.rpm | size : 12M , sha256 : a79a96d23929d2ce464a577e113eedcf3826255fc2cae41fc13ce7ddde45ad62 , build time : Thu, 28 Sep 2023 19:19:03 UTC
   
 linux-esx-docs-6.1.53-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 78073970191ae78ab660ccf39a5679900ee6d0d5d7c15a54a4522e4e30468028 , build time : Thu, 28 Sep 2023 19:19:03 UTC
-  
-linux-rt-6.1.53-3.ph5.x86_64.rpm | size : 34M , sha256 : cff1502ad74fdde3cb413f72e361218a0e7e194deaed471b37995d9f419a38c0 , build time : Thu, 28 Sep 2023 20:51:27 UTC
-  
-linux-rt-devel-6.1.53-3.ph5.x86_64.rpm | size : 12M , sha256 : 066d2cdecdee54cfc7d82bbfefc18dd7cdece3b030dd1d1ef6d03c5ea07624d8 , build time : Thu, 28 Sep 2023 19:27:39 UTC
-  
-linux-rt-docs-6.1.53-3.ph5.x86_64.rpm | size : 9.3M , sha256 : f0e2fc589154c92639de6b01c85a8db1f7ddaf4aebb545a32d66cd97b3d47c0f , build time : Thu, 28 Sep 2023 19:27:39 UTC
