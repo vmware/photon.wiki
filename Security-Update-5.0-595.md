@@ -18,12 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python-tornado', 'bindutils'] packages of Photon OS have been released.
+Updates of ['python-tornado', 'python3-tornado', 'bindutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 python-tornado - ['[CVE-2025-47287](https://nvd.nist.gov/vuln/detail/CVE-2025-47287)']
+  
+python3-tornado - ['[CVE-2025-47287](https://nvd.nist.gov/vuln/detail/CVE-2025-47287)']
   
 bindutils - ['[CVE-2025-40777](https://nvd.nist.gov/vuln/detail/CVE-2025-40777)']
 
@@ -32,6 +34,8 @@ bindutils - ['[CVE-2025-40777](https://nvd.nist.gov/vuln/detail/CVE-2025-40777)'
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+python3-tornado-6.2-6.ph5.x86_64.rpm | size : 844K , sha256 : 4ee026836139a27397c43dccb0e6fb840ceb85c4753c601beb66b8ad4bfaea7c , build time : Tue, 19 Aug 2025 12:40:55 UTC
   
 bindutils-9.20.7-4.ph5.x86_64.rpm | size : 564K , sha256 : 606d1d49a0c4df18d9c5449d557dae7d0dc591eaf2cb6b872d92d9e352c4da47 , build time : Tue, 19 Aug 2025 12:40:54 UTC
   
