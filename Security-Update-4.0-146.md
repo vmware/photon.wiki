@@ -29,17 +29,17 @@ linux-rt - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)',
   
 pkg-config - ['[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)', '[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)']
   
-linux-aws - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-aws - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
   
-linux-esx - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-esx - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', '[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
+linux-secure - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', '[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
-linux-rt - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', '[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
+linux-rt - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', '[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
   
-linux-aws - ['[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)', '[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)']
+linux-aws - ['[CVE-2021-43975](https://nvd.nist.gov/vuln/detail/CVE-2021-43975)', '[CVE-2021-45095](https://nvd.nist.gov/vuln/detail/CVE-2021-45095)']
 
 ## Solution
   

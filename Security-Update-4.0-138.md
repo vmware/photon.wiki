@@ -23,7 +23,7 @@ Updates of ['linux-secure', 'linux-rt', 'linux-aws', 'linux-esx', 'vim'] package
 
 ### Important
   
-vim - ['[CVE-2021-3973](https://nvd.nist.gov/vuln/detail/CVE-2021-3973)', '[CVE-2021-3974](https://nvd.nist.gov/vuln/detail/CVE-2021-3974)']
+vim - ['[CVE-2021-3974](https://nvd.nist.gov/vuln/detail/CVE-2021-3974)', '[CVE-2021-3973](https://nvd.nist.gov/vuln/detail/CVE-2021-3973)']
 
 ### Moderate
   
