@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'openjdk11', 'sysstat', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['sysstat', 'linux', 'openjdk11', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ linux - ['[CVE-2023-38426](https://nvd.nist.gov/vuln/detail/CVE-2023-38426)', '[
 
 ### Important
   
+sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)', '[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
+  
 linux - ['[CVE-2024-0775](https://nvd.nist.gov/vuln/detail/CVE-2024-0775)']
   
-openjdk11 - ['[CVE-2020-14152](https://nvd.nist.gov/vuln/detail/CVE-2020-14152)', '[CVE-2020-14153](https://nvd.nist.gov/vuln/detail/CVE-2020-14153)', '[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)', '[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)']
-  
-sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)', '[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
+openjdk11 - ['[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)', '[CVE-2020-14153](https://nvd.nist.gov/vuln/detail/CVE-2020-14153)', '[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)', '[CVE-2020-14152](https://nvd.nist.gov/vuln/detail/CVE-2020-14152)']
   
 linux-esx - ['[CVE-2024-0775](https://nvd.nist.gov/vuln/detail/CVE-2024-0775)']
 
@@ -39,13 +39,13 @@ linux-esx - ['[CVE-2024-0775](https://nvd.nist.gov/vuln/detail/CVE-2024-0775)']
   
 linux - ['[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
   
-openjdk11 - ['[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)']
+openjdk11 - ['[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)', '[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)', '[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)', '[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)']
   
 linux-esx - ['[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)']
 
 ### Low
   
-openjdk11 - ['[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
+openjdk11 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
 
 ## Solution
   
@@ -53,6 +53,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+sysstat-12.7.2-1.ph5.x86_64.rpm | size : 480K , sha256 : a0d994fa673334c67adfd15760e20576bbca141d4c5a5659c9ba3082f785af5b , build time : Mon, 19 Jun 2023 18:47:31 UTC
   
 linux-6.1.32-1.ph5.x86_64.rpm | size : 34M , sha256 : 8c9b7639b672196525d56dfddc385c8b7274a3ad87ea572bd11e3f06c69fcbb3 , build time : Mon, 19 Jun 2023 20:23:52 UTC
   
@@ -93,8 +95,6 @@ openjdk11-11.0.20-1.ph5.x86_64.rpm | size : 163M , sha256 : 67e73e7f18f01807f451
 openjdk11-doc-11.0.20-1.ph5.x86_64.rpm | size : 4.3M , sha256 : 7fb220b20d19a5094eafe5d1daa362ae29f7ba818dc07974a419b5e1c026d90d , build time : Mon, 19 Jun 2023 18:48:16 UTC
   
 openjdk11-src-11.0.20-1.ph5.x86_64.rpm | size : 50M , sha256 : babaa5b151dfb57d14195bd2b0ef0e9045c4615bd753b4149eacf3fb47e06063 , build time : Mon, 19 Jun 2023 18:48:16 UTC
-  
-sysstat-12.7.2-1.ph5.x86_64.rpm | size : 480K , sha256 : a0d994fa673334c67adfd15760e20576bbca141d4c5a5659c9ba3082f785af5b , build time : Mon, 19 Jun 2023 18:47:31 UTC
   
 linux-esx-6.1.32-1.ph5.x86_64.rpm | size : 17M , sha256 : a5c23d94ac3c032ee2f2dddbbd6f1b8abf865e58238bb534e86c6635c5fedf70 , build time : Mon, 19 Jun 2023 20:24:00 UTC
   

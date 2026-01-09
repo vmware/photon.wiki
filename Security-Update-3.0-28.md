@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-aws', 'linux-esx', 'go', 'tcpdump'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-aws', 'tcpdump', 'linux-esx', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,13 +37,13 @@ linux-esx - ['[CVE-2019-15538](https://nvd.nist.gov/vuln/detail/CVE-2019-15538)'
 
 ### Moderate
   
-linux - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
+linux - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
   
-linux-secure - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
+linux-secure - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
   
-linux-aws - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
+linux-aws - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
   
-linux-esx - ['[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)', '[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)']
+linux-esx - ['[CVE-2019-15118](https://nvd.nist.gov/vuln/detail/CVE-2019-15118)', '[CVE-2019-19527](https://nvd.nist.gov/vuln/detail/CVE-2019-19527)']
 
 ### Low
   
@@ -132,6 +132,10 @@ linux-aws-oprofile-4.19.69-1.ph3.x86_64.rpm | size : 32K , sha256 : dc035dc9f627
   
 linux-aws-sound-4.19.69-1.ph3.x86_64.rpm | size : 240K , sha256 : 13aa9033cb04465d599eef62f2c46b94165968268df517710166ecad5c52b688 , build time : Fri, 06 Sep 2019 00:22:48 UTC
   
+tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
+  
+tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC
+  
 linux-esx-4.19.69-1.ph3.x86_64.rpm | size : 9.7M , sha256 : f31f812137b43543d3a9680c66184307bf29d9cc4050ee561baf72630ecce54a , build time : Fri, 06 Sep 2019 02:33:10 UTC
   
 linux-esx-debuginfo-4.19.69-1.ph3.x86_64.rpm | size : 246M , sha256 : 5aef9a9074063c00bc90e3028d67e377d8ff46ea205e74bfa1cfeee312c681f9 , build time : Thu, 05 Sep 2019 23:54:59 UTC
@@ -149,7 +153,3 @@ go-1.9.7-6.ph3.x86_64.rpm | size : 67M , sha256 : 62136559dc934ea2d42dd843d00dca
 go-debuginfo-1.10.7-3.ph3.x86_64.rpm | size : 16M , sha256 : 1149414a14c48e4ecf013af2cf623033199076136b515a55bf9be5566667624a , build time : Thu, 05 Sep 2019 23:49:57 UTC
   
 go-debuginfo-1.9.7-6.ph3.x86_64.rpm | size : 11M , sha256 : 3b64c0dec791e0eebe8f404eba4fc36a5d622c3a47a8dba44562140c39906107 , build time : Thu, 05 Sep 2019 23:48:34 UTC
-  
-tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
-  
-tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC

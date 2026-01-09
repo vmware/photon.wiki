@@ -23,11 +23,11 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2025-40248](https://nvd.nist.gov/vuln/detail/CVE-2025-40248)', '[CVE-2025-40254](https://nvd.nist.gov/vuln/detail/CVE-2025-40254)', '[CVE-2025-40083](https://nvd.nist.gov/vuln/detail/CVE-2025-40083)', '[CVE-2025-40258](https://nvd.nist.gov/vuln/detail/CVE-2025-40258)', '[CVE-2025-40281](https://nvd.nist.gov/vuln/detail/CVE-2025-40281)', '[CVE-2025-40271](https://nvd.nist.gov/vuln/detail/CVE-2025-40271)', '[CVE-2025-40264](https://nvd.nist.gov/vuln/detail/CVE-2025-40264)', '[CVE-2025-40277](https://nvd.nist.gov/vuln/detail/CVE-2025-40277)', '[CVE-2025-40257](https://nvd.nist.gov/vuln/detail/CVE-2025-40257)']
+linux - ['[CVE-2025-40257](https://nvd.nist.gov/vuln/detail/CVE-2025-40257)', '[CVE-2025-40258](https://nvd.nist.gov/vuln/detail/CVE-2025-40258)', '[CVE-2025-40254](https://nvd.nist.gov/vuln/detail/CVE-2025-40254)', '[CVE-2025-40277](https://nvd.nist.gov/vuln/detail/CVE-2025-40277)', '[CVE-2025-40281](https://nvd.nist.gov/vuln/detail/CVE-2025-40281)', '[CVE-2025-40248](https://nvd.nist.gov/vuln/detail/CVE-2025-40248)', '[CVE-2025-40083](https://nvd.nist.gov/vuln/detail/CVE-2025-40083)', '[CVE-2025-40264](https://nvd.nist.gov/vuln/detail/CVE-2025-40264)', '[CVE-2025-40271](https://nvd.nist.gov/vuln/detail/CVE-2025-40271)']
 
 ### Moderate
   
-linux - ['[CVE-2025-38678](https://nvd.nist.gov/vuln/detail/CVE-2025-38678)', '[CVE-2024-47666](https://nvd.nist.gov/vuln/detail/CVE-2024-47666)', '[CVE-2025-40259](https://nvd.nist.gov/vuln/detail/CVE-2025-40259)', '[CVE-2025-40262](https://nvd.nist.gov/vuln/detail/CVE-2025-40262)', '[CVE-2024-57947](https://nvd.nist.gov/vuln/detail/CVE-2024-57947)', '[CVE-2025-39866](https://nvd.nist.gov/vuln/detail/CVE-2025-39866)', '[CVE-2025-40211](https://nvd.nist.gov/vuln/detail/CVE-2025-40211)', '[CVE-2025-40273](https://nvd.nist.gov/vuln/detail/CVE-2025-40273)', '[CVE-2025-40263](https://nvd.nist.gov/vuln/detail/CVE-2025-40263)']
+linux - ['[CVE-2024-47666](https://nvd.nist.gov/vuln/detail/CVE-2024-47666)', '[CVE-2024-57947](https://nvd.nist.gov/vuln/detail/CVE-2024-57947)', '[CVE-2025-40273](https://nvd.nist.gov/vuln/detail/CVE-2025-40273)', '[CVE-2025-40263](https://nvd.nist.gov/vuln/detail/CVE-2025-40263)', '[CVE-2025-38678](https://nvd.nist.gov/vuln/detail/CVE-2025-38678)', '[CVE-2025-39866](https://nvd.nist.gov/vuln/detail/CVE-2025-39866)', '[CVE-2025-40259](https://nvd.nist.gov/vuln/detail/CVE-2025-40259)', '[CVE-2025-40262](https://nvd.nist.gov/vuln/detail/CVE-2025-40262)', '[CVE-2025-40211](https://nvd.nist.gov/vuln/detail/CVE-2025-40211)']
 
 ## Solution
   

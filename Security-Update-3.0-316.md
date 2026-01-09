@@ -18,40 +18,40 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'linux-esx', 'redis'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-aws', 'linux-esx', 'redis', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-3743](https://nvd.nist.gov/vuln/detail/CVE-2021-3743)', '[CVE-2022-20141](https://nvd.nist.gov/vuln/detail/CVE-2022-20141)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)']
+linux - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-3743](https://nvd.nist.gov/vuln/detail/CVE-2021-3743)', '[CVE-2022-20141](https://nvd.nist.gov/vuln/detail/CVE-2022-20141)']
   
 linux-secure - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
-  
-linux-rt - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
   
 linux-aws - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
   
 linux-esx - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
+  
+linux-rt - ['[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)']
 
 ### Moderate
   
-linux - ['[CVE-2021-3753](https://nvd.nist.gov/vuln/detail/CVE-2021-3753)', '[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-39633](https://nvd.nist.gov/vuln/detail/CVE-2021-39633)', '[CVE-2021-20320](https://nvd.nist.gov/vuln/detail/CVE-2021-20320)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
+linux - ['[CVE-2021-3753](https://nvd.nist.gov/vuln/detail/CVE-2021-3753)', '[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-20320](https://nvd.nist.gov/vuln/detail/CVE-2021-20320)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-39633](https://nvd.nist.gov/vuln/detail/CVE-2021-39633)']
   
-linux-secure - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
+linux-secure - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)']
   
-linux-rt - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
+linux-aws - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)']
   
-linux-aws - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
-  
-linux-esx - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)']
+linux-esx - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)']
   
 redis - ['[CVE-2021-32672](https://nvd.nist.gov/vuln/detail/CVE-2021-32672)']
+  
+linux-rt - ['[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)', '[CVE-2021-34556](https://nvd.nist.gov/vuln/detail/CVE-2021-34556)', '[CVE-2021-35477](https://nvd.nist.gov/vuln/detail/CVE-2021-35477)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-secure', 'linux-rt', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.208-1.ph3.x86_64.rpm | size : 23M , sha256 : 3888654f94409fec13666f5a9fd352e8e82e71e4cceb1fe8bc2f02c715d8990f , build time : Tue, 19 Oct 2021 04:37:23 UTC
@@ -124,12 +124,6 @@ linux-secure-hmacgen-4.19.208-1.ph3.x86_64.rpm | size : 32K , sha256 : 7cb507254
   
 linux-secure-lkcm-4.19.208-1.ph3.x86_64.rpm | size : 32K , sha256 : 9df8831a664d63f7e5e87ecdb883610d1a3355362bf8f72f141f415b87af1c77 , build time : Tue, 19 Oct 2021 03:29:32 UTC
   
-linux-rt-4.19.208-1.ph3.x86_64.rpm | size : 22M , sha256 : 56ac407e1cc94cb00f5499a1f493267f10b67bceedf30d364600b1d7f2ccaed4 , build time : Tue, 19 Oct 2021 04:35:41 UTC
-  
-linux-rt-devel-4.19.208-1.ph3.x86_64.rpm | size : 13M , sha256 : 9d319daea5e55f0599649e3753eb3bfb43ae160eb16560efcf9e5d93d908f559 , build time : Tue, 19 Oct 2021 03:31:14 UTC
-  
-linux-rt-docs-4.19.208-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 573b61e9974fd62d0a45fd18b3d4e13cde6410cb87bdf6b6e3ef5991a7aaf073 , build time : Tue, 19 Oct 2021 03:31:14 UTC
-  
 linux-aws-4.19.208-1.ph3.x86_64.rpm | size : 17M , sha256 : a65b15e36132c8f833d42994d2db4671a81d3921c30ab241f29fd192c3984b5f , build time : Tue, 19 Oct 2021 03:30:56 UTC
   
 linux-aws-devel-4.19.208-1.ph3.x86_64.rpm | size : 17M , sha256 : 13031ff581a295e8041bb4972da331f7697cf7625a5bd059161830e167fc0f7c , build time : Tue, 19 Oct 2021 03:30:56 UTC
@@ -153,3 +147,9 @@ linux-esx-docs-4.19.208-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 8315924079dc26
 linux-esx-hmacgen-4.19.208-1.ph3.x86_64.rpm | size : 40K , sha256 : 291c231e26d0915c3fdfd57f180ba8eadb717d10a71c3944fcf0b28106a2127e , build time : Tue, 19 Oct 2021 03:27:57 UTC
   
 redis-6.0.15-2.ph3.x86_64.rpm | size : 3.5M , sha256 : 1c14d12c857dc5800bfac7fbfd84955db9cc4f25bc150a7ea93998375be6ebef , build time : Tue, 19 Oct 2021 02:54:02 UTC
+  
+linux-rt-4.19.208-1.ph3.x86_64.rpm | size : 22M , sha256 : 56ac407e1cc94cb00f5499a1f493267f10b67bceedf30d364600b1d7f2ccaed4 , build time : Tue, 19 Oct 2021 04:35:41 UTC
+  
+linux-rt-devel-4.19.208-1.ph3.x86_64.rpm | size : 13M , sha256 : 9d319daea5e55f0599649e3753eb3bfb43ae160eb16560efcf9e5d93d908f559 , build time : Tue, 19 Oct 2021 03:31:14 UTC
+  
+linux-rt-docs-4.19.208-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 573b61e9974fd62d0a45fd18b3d4e13cde6410cb87bdf6b6e3ef5991a7aaf073 , build time : Tue, 19 Oct 2021 03:31:14 UTC

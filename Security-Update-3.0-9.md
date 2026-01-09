@@ -18,12 +18,10 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libssh2', 'linux', 'linux-secure', 'linux-aws', 'linux-esx', 'python2', 'libseccomp', 'python-requests'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-secure', 'linux-aws', 'linux-esx', 'libssh2', 'python2', 'libseccomp', 'python-requests'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
-  
-libssh2 - ['[CVE-2019-3858](https://nvd.nist.gov/vuln/detail/CVE-2019-3858)', '[CVE-2019-3859](https://nvd.nist.gov/vuln/detail/CVE-2019-3859)', '[CVE-2019-3861](https://nvd.nist.gov/vuln/detail/CVE-2019-3861)', '[CVE-2019-3862](https://nvd.nist.gov/vuln/detail/CVE-2019-3862)', '[CVE-2019-3860](https://nvd.nist.gov/vuln/detail/CVE-2019-3860)']
   
 linux - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
   
@@ -33,21 +31,23 @@ linux-aws - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)'
   
 linux-esx - ['[CVE-2019-10125](https://nvd.nist.gov/vuln/detail/CVE-2019-10125)']
   
+libssh2 - ['[CVE-2019-3860](https://nvd.nist.gov/vuln/detail/CVE-2019-3860)', '[CVE-2019-3862](https://nvd.nist.gov/vuln/detail/CVE-2019-3862)', '[CVE-2019-3861](https://nvd.nist.gov/vuln/detail/CVE-2019-3861)', '[CVE-2019-3858](https://nvd.nist.gov/vuln/detail/CVE-2019-3858)', '[CVE-2019-3859](https://nvd.nist.gov/vuln/detail/CVE-2019-3859)']
+  
 python2 - ['[CVE-2019-9948](https://nvd.nist.gov/vuln/detail/CVE-2019-9948)']
   
 libseccomp - ['[CVE-2019-9893](https://nvd.nist.gov/vuln/detail/CVE-2019-9893)']
 
 ### Important
   
-libssh2 - ['[CVE-2019-3857](https://nvd.nist.gov/vuln/detail/CVE-2019-3857)', '[CVE-2019-3856](https://nvd.nist.gov/vuln/detail/CVE-2019-3856)', '[CVE-2019-3863](https://nvd.nist.gov/vuln/detail/CVE-2019-3863)']
+linux - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)']
   
-linux - ['[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
+linux-secure - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)']
   
-linux-secure - ['[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
+linux-aws - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)']
   
-linux-aws - ['[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
+linux-esx - ['[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)']
   
-linux-esx - ['[CVE-2019-11811](https://nvd.nist.gov/vuln/detail/CVE-2019-11811)', '[CVE-2019-10124](https://nvd.nist.gov/vuln/detail/CVE-2019-10124)', '[CVE-2019-15917](https://nvd.nist.gov/vuln/detail/CVE-2019-15917)']
+libssh2 - ['[CVE-2019-3857](https://nvd.nist.gov/vuln/detail/CVE-2019-3857)', '[CVE-2019-3863](https://nvd.nist.gov/vuln/detail/CVE-2019-3863)', '[CVE-2019-3856](https://nvd.nist.gov/vuln/detail/CVE-2019-3856)']
   
 python-requests - ['[CVE-2018-18074](https://nvd.nist.gov/vuln/detail/CVE-2018-18074)']
 
@@ -67,12 +67,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libssh2-1.8.2-1.ph3.x86_64.rpm | size : 88K , sha256 : a227341341e0374d93e77073a238135d6d43f247d824a42b7843d9503d289eb2 , build time : Thu, 11 Apr 2019 22:09:52 UTC
-  
-libssh2-debuginfo-1.8.2-1.ph3.x86_64.rpm | size : 432K , sha256 : e3d1ae2864b8a0c63fcd1217b1c4a45d529974c56bba34901e2240be08089c52 , build time : Thu, 11 Apr 2019 22:09:52 UTC
-  
-libssh2-devel-1.8.2-1.ph3.x86_64.rpm | size : 136K , sha256 : 27ec4dbb2b063acd4973efff7b3a9c6b35da7179d6041d4359bb50a15bb33225 , build time : Thu, 11 Apr 2019 22:09:52 UTC
   
 linux-4.19.32-3.ph3.x86_64.rpm | size : 21M , sha256 : 53e1bba18139ccd265413622e69e38a393f88b67ceccc198f41c6a315a402697 , build time : Fri, 12 Apr 2019 00:10:28 UTC
   
@@ -159,6 +153,12 @@ linux-esx-debuginfo-4.19.32-2.ph3.x86_64.rpm | size : 242M , sha256 : a462055748
 linux-esx-devel-4.19.32-2.ph3.x86_64.rpm | size : 12M , sha256 : 66fcdc16495713140e7ce7374f765b4bcfe78651933a3686be783601083df532 , build time : Thu, 11 Apr 2019 22:37:08 UTC
   
 linux-esx-docs-4.19.32-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 827581a30662edccf7b970a32fb92278fd06deb4b0e6baee194fbfdb83e153a9 , build time : Thu, 11 Apr 2019 22:37:08 UTC
+  
+libssh2-1.8.2-1.ph3.x86_64.rpm | size : 88K , sha256 : a227341341e0374d93e77073a238135d6d43f247d824a42b7843d9503d289eb2 , build time : Thu, 11 Apr 2019 22:09:52 UTC
+  
+libssh2-debuginfo-1.8.2-1.ph3.x86_64.rpm | size : 432K , sha256 : e3d1ae2864b8a0c63fcd1217b1c4a45d529974c56bba34901e2240be08089c52 , build time : Thu, 11 Apr 2019 22:09:52 UTC
+  
+libssh2-devel-1.8.2-1.ph3.x86_64.rpm | size : 136K , sha256 : 27ec4dbb2b063acd4973efff7b3a9c6b35da7179d6041d4359bb50a15bb33225 , build time : Thu, 11 Apr 2019 22:09:52 UTC
   
 python2-2.7.15-5.ph3.x86_64.rpm | size : 764K , sha256 : cad20ffaf7fc6726027545c5f751fa4d58c96405f7b6b0fad7e63602d2cb39d4 , build time : Thu, 11 Apr 2019 22:07:54 UTC
   
