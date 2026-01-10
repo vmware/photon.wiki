@@ -29,9 +29,9 @@ linux-esx - ['[CVE-2025-39993](https://nvd.nist.gov/vuln/detail/CVE-2025-39993)'
 
 ### Moderate
   
-linux - ['[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)']
+linux - ['[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)']
   
-linux-esx - ['[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)']
+linux-esx - ['[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)']
 
 ## Solution
   

@@ -23,7 +23,7 @@ Updates of ['libtiff'] packages of Photon OS have been released.
 
 ### Moderate
   
-libtiff - ['[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)', '[CVE-2022-0908](https://nvd.nist.gov/vuln/detail/CVE-2022-0908)', '[CVE-2022-0909](https://nvd.nist.gov/vuln/detail/CVE-2022-0909)', '[CVE-2022-0865](https://nvd.nist.gov/vuln/detail/CVE-2022-0865)', '[CVE-2022-22844](https://nvd.nist.gov/vuln/detail/CVE-2022-22844)', '[CVE-2022-0907](https://nvd.nist.gov/vuln/detail/CVE-2022-0907)', '[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)', '[CVE-2022-0924](https://nvd.nist.gov/vuln/detail/CVE-2022-0924)']
+libtiff - ['[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)', '[CVE-2022-0909](https://nvd.nist.gov/vuln/detail/CVE-2022-0909)', '[CVE-2022-22844](https://nvd.nist.gov/vuln/detail/CVE-2022-22844)', '[CVE-2022-0924](https://nvd.nist.gov/vuln/detail/CVE-2022-0924)', '[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)', '[CVE-2022-0907](https://nvd.nist.gov/vuln/detail/CVE-2022-0907)', '[CVE-2022-0908](https://nvd.nist.gov/vuln/detail/CVE-2022-0908)', '[CVE-2022-0865](https://nvd.nist.gov/vuln/detail/CVE-2022-0865)']
 
 ## Solution
   
