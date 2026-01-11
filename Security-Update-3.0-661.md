@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'bindutils', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'bindutils', 'linux', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,13 +27,13 @@ bindutils - ['[CVE-2023-3341](https://nvd.nist.gov/vuln/detail/CVE-2023-3341)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
-  
 linux-esx - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux-rt - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
+  
+linux-aws - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux-secure - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
 
@@ -41,22 +41,8 @@ linux-secure - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-4275
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-esx', 'linux-rt', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.295-3.ph3.x86_64.rpm | size : 17M , sha256 : 49b448b0c1f11672908bbda53ba2391e81a0a449820d648a035db9c67e94d839 , build time : Wed, 04 Oct 2023 17:57:32 UTC
-  
-linux-aws-devel-4.19.295-3.ph3.x86_64.rpm | size : 13M , sha256 : 318ec1cef83e6f1e678d667a270702f0d0680f261cc75bef6c93af0f9a5f7c71 , build time : Wed, 04 Oct 2023 17:57:32 UTC
-  
-linux-aws-docs-4.19.295-3.ph3.x86_64.rpm | size : 8.2M , sha256 : e74e9e66fa2f4b287e511cd38e5f286c6528da8e5e49919df33b02211dba7be7 , build time : Wed, 04 Oct 2023 17:57:32 UTC
-  
-linux-aws-drivers-gpu-4.19.295-3.ph3.x86_64.rpm | size : 1.6M , sha256 : 989684934bc2b061b7319ea339cb260d4c56c4388dcdef3dd733affec71e4564 , build time : Wed, 04 Oct 2023 17:57:32 UTC
-  
-linux-aws-hmacgen-4.19.295-3.ph3.x86_64.rpm | size : 32K , sha256 : 0aef77a926d48a47e2323fa2f98c10fec5396bd01deb02b17098a471b3786a43 , build time : Wed, 04 Oct 2023 17:57:32 UTC
-  
-linux-aws-oprofile-4.19.295-3.ph3.x86_64.rpm | size : 48K , sha256 : 63db518f6886422286b830b644ab6add4b73491862f4b8c943bbadee251fd6f6 , build time : Wed, 04 Oct 2023 17:57:32 UTC
-  
-linux-aws-sound-4.19.295-3.ph3.x86_64.rpm | size : 260K , sha256 : 77c623e4951251bc268a116bd44118bf6462fdf2907633634dc4dbe819798552 , build time : Wed, 04 Oct 2023 17:57:32 UTC
   
 linux-esx-4.19.295-3.ph3.x86_64.rpm | size : 12M , sha256 : df0033fde614e87ef84b5b4573ea6f5040af1f0e3b4b7d2a459b06c4057b510e , build time : Wed, 04 Oct 2023 18:44:49 UTC
   
@@ -99,6 +85,8 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.295-3.ph3.x86_64.rpm | size : 348K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.295-3.ph3.x86_64.rpm | size : 372K , sha256 : 5880b5ab5474979a34ec40f4fd10001686498308303715589d75b8eaed7c605d , build time : Wed, 04 Oct 2023 18:01:56 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.295-3.ph3.x86_64.rpm | size : 380K , sha256 : 2c87cc21480071d8084324f4d86ecf36d07688be0dcbab4288d295e88a95e2ec , build time : Wed, 04 Oct 2023 18:01:56 UTC
+  
+bindutils-9.16.42-2.ph3.x86_64.rpm | size : 4.8M , sha256 : d318c0a10d3fab61dbeed196152927188146717b70743c1dc94384c879f69aac , build time : Wed, 04 Oct 2023 17:29:43 UTC
   
 linux-4.19.295-3.ph3.x86_64.rpm | size : 23M , sha256 : 3491507b04b59c80dd624140c7e98227c1eaa6f077b5c37fa09200e9e3e5977c , build time : Wed, 04 Oct 2023 18:46:17 UTC
   
@@ -186,7 +174,19 @@ linux-secure-lkcm-4.19.295-3.ph3.x86_64.rpm | size : 40K , sha256 : 36b4364339a5
   
 linux-tools-4.19.295-3.ph3.x86_64.rpm | size : 9.8M , sha256 : 2d0db3a59f9cbd7876a6c10f69cede79ec581e8df5fdd7c9142baa3c3c5079b1 , build time : Wed, 04 Oct 2023 18:01:16 UTC
   
-bindutils-9.16.42-2.ph3.x86_64.rpm | size : 4.8M , sha256 : d318c0a10d3fab61dbeed196152927188146717b70743c1dc94384c879f69aac , build time : Wed, 04 Oct 2023 17:29:43 UTC
+linux-aws-4.19.295-3.ph3.x86_64.rpm | size : 17M , sha256 : 49b448b0c1f11672908bbda53ba2391e81a0a449820d648a035db9c67e94d839 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+linux-aws-devel-4.19.295-3.ph3.x86_64.rpm | size : 13M , sha256 : 318ec1cef83e6f1e678d667a270702f0d0680f261cc75bef6c93af0f9a5f7c71 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+linux-aws-docs-4.19.295-3.ph3.x86_64.rpm | size : 8.2M , sha256 : e74e9e66fa2f4b287e511cd38e5f286c6528da8e5e49919df33b02211dba7be7 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+linux-aws-drivers-gpu-4.19.295-3.ph3.x86_64.rpm | size : 1.6M , sha256 : 989684934bc2b061b7319ea339cb260d4c56c4388dcdef3dd733affec71e4564 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+linux-aws-hmacgen-4.19.295-3.ph3.x86_64.rpm | size : 32K , sha256 : 0aef77a926d48a47e2323fa2f98c10fec5396bd01deb02b17098a471b3786a43 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+linux-aws-oprofile-4.19.295-3.ph3.x86_64.rpm | size : 48K , sha256 : 63db518f6886422286b830b644ab6add4b73491862f4b8c943bbadee251fd6f6 , build time : Wed, 04 Oct 2023 17:57:32 UTC
+  
+linux-aws-sound-4.19.295-3.ph3.x86_64.rpm | size : 260K , sha256 : 77c623e4951251bc268a116bd44118bf6462fdf2907633634dc4dbe819798552 , build time : Wed, 04 Oct 2023 17:57:32 UTC
   
 linux-secure-4.19.295-3.ph3.x86_64.rpm | size : 24M , sha256 : 24c90af7b2c660abaefcfc0c6255282c8c2a6845495a560adfd5aa46b2cad335 , build time : Wed, 04 Oct 2023 18:46:12 UTC
   

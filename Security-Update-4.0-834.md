@@ -23,17 +23,17 @@ Updates of ['libxml2', 'linux', 'kafka'] packages of Photon OS have been release
 
 ### Critical
   
-libxml2 - ['[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)', '[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)']
+libxml2 - ['[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)', '[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)']
 
 ### Important
   
-libxml2 - ['[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)']
+libxml2 - ['[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)']
   
 kafka - ['[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)', '[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)']
 
 ### Moderate
   
-linux - ['[CVE-2021-46987](https://nvd.nist.gov/vuln/detail/CVE-2021-46987)', '[CVE-2021-47432](https://nvd.nist.gov/vuln/detail/CVE-2021-47432)', '[CVE-2021-47412](https://nvd.nist.gov/vuln/detail/CVE-2021-47412)', '[CVE-2021-47455](https://nvd.nist.gov/vuln/detail/CVE-2021-47455)']
+linux - ['[CVE-2021-47412](https://nvd.nist.gov/vuln/detail/CVE-2021-47412)', '[CVE-2021-47455](https://nvd.nist.gov/vuln/detail/CVE-2021-47455)', '[CVE-2021-47432](https://nvd.nist.gov/vuln/detail/CVE-2021-47432)', '[CVE-2021-46987](https://nvd.nist.gov/vuln/detail/CVE-2021-46987)']
 
 ## Solution
   

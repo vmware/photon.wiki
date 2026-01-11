@@ -29,7 +29,7 @@ python3-setuptools - ['[CVE-2024-6345](https://nvd.nist.gov/vuln/detail/CVE-2024
 
 ### Moderate
   
-shim-signed - ['[CVE-2023-40550](https://nvd.nist.gov/vuln/detail/CVE-2023-40550)', '[CVE-2023-40546](https://nvd.nist.gov/vuln/detail/CVE-2023-40546)', '[CVE-2023-40551](https://nvd.nist.gov/vuln/detail/CVE-2023-40551)', '[CVE-2023-40549](https://nvd.nist.gov/vuln/detail/CVE-2023-40549)']
+shim-signed - ['[CVE-2023-40551](https://nvd.nist.gov/vuln/detail/CVE-2023-40551)', '[CVE-2023-40549](https://nvd.nist.gov/vuln/detail/CVE-2023-40549)', '[CVE-2023-40546](https://nvd.nist.gov/vuln/detail/CVE-2023-40546)', '[CVE-2023-40550](https://nvd.nist.gov/vuln/detail/CVE-2023-40550)']
 
 ## Solution
   
