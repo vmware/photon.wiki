@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0728
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-01-06
   
@@ -21,9 +21,13 @@ Affected Release: 5.0
 Updates of ['ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+ImageMagick - ['[CVE-2025-68618](https://nvd.nist.gov/vuln/detail/CVE-2025-68618)', '[CVE-2025-69204](https://nvd.nist.gov/vuln/detail/CVE-2025-69204)']
+
 ### Moderate
   
-ImageMagick - ['[CVE-2025-68618](https://nvd.nist.gov/vuln/detail/CVE-2025-68618)', '[CVE-2025-69204](https://nvd.nist.gov/vuln/detail/CVE-2025-69204)', '[CVE-2025-68950](https://nvd.nist.gov/vuln/detail/CVE-2025-68950)']
+ImageMagick - ['[CVE-2025-68950](https://nvd.nist.gov/vuln/detail/CVE-2025-68950)']
 
 ## Solution
   
