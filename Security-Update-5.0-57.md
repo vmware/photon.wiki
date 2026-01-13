@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssl', 'libvirt', 'unzip', 'openssh'] packages of Photon OS have been released.
+Updates of ['unzip', 'openssl', 'libvirt', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,7 +27,7 @@ openssh - ['[CVE-2023-38408](https://nvd.nist.gov/vuln/detail/CVE-2023-38408)']
 
 ### Important
   
-unzip - ['[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)', '[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)']
+unzip - ['[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)', '[CVE-2014-8139](https://nvd.nist.gov/vuln/detail/CVE-2014-8139)']
 
 ### Moderate
   
@@ -44,6 +44,8 @@ unzip - ['[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+unzip-6.0-16.ph5.x86_64.rpm | size : 104K , sha256 : f633cc146cf7dd4d01fbe37e529e0a05f33bcbcd49f6e2c54e08b1d8c94f08e7 , build time : Wed, 26 Jul 2023 00:02:19 UTC
   
 openssl-3.0.9-3.ph5.x86_64.rpm | size : 344K , sha256 : f7eb6e48c5303ef5cc213fa2c2673efab9912a0bbc322511f2395f3f180faa32 , build time : Tue, 25 Jul 2023 23:58:48 UTC
   
@@ -62,8 +64,6 @@ libvirt-9.3.0-2.ph5.x86_64.rpm | size : 2.8M , sha256 : 450cf883ada5c40a318a86b6
 libvirt-devel-9.3.0-2.ph5.x86_64.rpm | size : 76K , sha256 : 5e26944ba5d0505ffa0b88e0d311399fcb39271a1a89d0983fbbccc8b1c7ce66 , build time : Wed, 26 Jul 2023 00:02:32 UTC
   
 libvirt-docs-9.3.0-2.ph5.x86_64.rpm | size : 3.3M , sha256 : 6bad80fcd4fe70876045143b5098cc64b39b7ff6f636f932941b4802996babf5 , build time : Wed, 26 Jul 2023 00:02:32 UTC
-  
-unzip-6.0-16.ph5.x86_64.rpm | size : 104K , sha256 : f633cc146cf7dd4d01fbe37e529e0a05f33bcbcd49f6e2c54e08b1d8c94f08e7 , build time : Wed, 26 Jul 2023 00:02:19 UTC
   
 openssh-9.3p2-1.ph5.x86_64.rpm | size : 12K , sha256 : 1c04ee7c53e8180de53e87abbf4a3184abdae13c2b15f551737ce9bd18382d83 , build time : Wed, 26 Jul 2023 00:02:28 UTC
   

@@ -23,7 +23,7 @@ Updates of ['ImageMagick'] packages of Photon OS have been released.
 
 ### Important
   
-ImageMagick - ['[CVE-2025-68618](https://nvd.nist.gov/vuln/detail/CVE-2025-68618)', '[CVE-2025-69204](https://nvd.nist.gov/vuln/detail/CVE-2025-69204)']
+ImageMagick - ['[CVE-2025-69204](https://nvd.nist.gov/vuln/detail/CVE-2025-69204)', '[CVE-2025-68618](https://nvd.nist.gov/vuln/detail/CVE-2025-68618)']
 
 ### Moderate
   

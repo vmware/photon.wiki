@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0732
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate', 'Low']
   
 Issue date      : 2026-01-08
   
@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['capstone', 'aws-sdk-cpp'] packages of Photon OS have been released.
+Updates of ['curl', 'capstone', 'aws-sdk-cpp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,17 +27,33 @@ capstone - ['[CVE-2025-68114](https://nvd.nist.gov/vuln/detail/CVE-2025-68114)']
 
 ### Important
   
+curl - ['[CVE-2025-14017](https://nvd.nist.gov/vuln/detail/CVE-2025-14017)']
+  
 capstone - ['[CVE-2025-67873](https://nvd.nist.gov/vuln/detail/CVE-2025-67873)']
 
 ### Moderate
   
+curl - ['[CVE-2025-15079](https://nvd.nist.gov/vuln/detail/CVE-2025-15079)', '[CVE-2025-10966](https://nvd.nist.gov/vuln/detail/CVE-2025-10966)', '[CVE-2025-14819](https://nvd.nist.gov/vuln/detail/CVE-2025-14819)', '[CVE-2025-13034](https://nvd.nist.gov/vuln/detail/CVE-2025-13034)', '[CVE-2025-14524](https://nvd.nist.gov/vuln/detail/CVE-2025-14524)']
+  
 aws-sdk-cpp - ['[CVE-2025-14760](https://nvd.nist.gov/vuln/detail/CVE-2025-14760)']
+
+### Low
+  
+curl - ['[CVE-2025-15224](https://nvd.nist.gov/vuln/detail/CVE-2025-15224)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+curl-8.18.0-1.ph5.x86_64.rpm | size : 276K , sha256 : 86ec4580f56b5fd6cf0b5b6e1212eee49bd598bdb5417b2a89cf7d62a5848ef7 , build time : Thu, 08 Jan 2026 18:17:19 UTC
+  
+curl-debuginfo-8.18.0-1.ph5.x86_64.rpm | size : 2.6M , sha256 : 173a1c0e90fa2a779ed1926b6bc70574a81c2be2d254e823e189d635bcc53afa , build time : Thu, 08 Jan 2026 18:17:19 UTC
+  
+curl-devel-8.18.0-1.ph5.x86_64.rpm | size : 748K , sha256 : 9556a376b14e326c1ed0f71dec93ff8ff01506f47b2db5d4c45f77732e87e4ef , build time : Thu, 08 Jan 2026 18:17:19 UTC
+  
+curl-libs-8.18.0-1.ph5.x86_64.rpm | size : 380K , sha256 : 8323746d03a1171ca0b2c0671e64e94dc92d286221218d692cd8935e972d089f , build time : Thu, 08 Jan 2026 18:17:19 UTC
   
 capstone-4.0.2-3.ph5.x86_64.rpm | size : 784K , sha256 : 5eafda24424b5a374750efd8319c2add6854c7a9e1a9a1454cc97661f5e095f4 , build time : Thu, 08 Jan 2026 18:17:09 UTC
   
