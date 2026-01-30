@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'openldap', 'linux-aws', 'linux-rt', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-rt', 'linux-secure', 'linux-esx', 'openldap'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
   
-openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
-  
 linux-aws - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
+  
+openldap - ['[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)']
 
 ### Moderate
   
@@ -130,8 +130,6 @@ linux-secure-lkcm-4.19.288-1.ph3.x86_64.rpm | size : 40K , sha256 : 6d2b7ec63f63
   
 linux-tools-4.19.288-1.ph3.x86_64.rpm | size : 9.8M , sha256 : bf767cd494591ee9305bb90b0141ec41a8643b464cc799a755ff8d3427f02d08 , build time : Fri, 28 Jul 2023 20:30:38 UTC
   
-openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC
-  
 linux-aws-4.19.288-1.ph3.x86_64.rpm | size : 17M , sha256 : d2930a178461a8312a2fbdfdee01d9c23d8ca786b9c339faefb21695da944b2b , build time : Fri, 28 Jul 2023 20:27:34 UTC
   
 linux-aws-devel-4.19.288-1.ph3.x86_64.rpm | size : 17M , sha256 : 2aef25f88414c9a37a75a1dfa5976ef9357ec18b31dc3159c3f5d8b7b9a5b01c , build time : Fri, 28 Jul 2023 20:27:34 UTC
@@ -191,3 +189,5 @@ linux-esx-devel-4.19.288-1.ph3.x86_64.rpm | size : 13M , sha256 : 4831a55c7e5cf7
 linux-esx-docs-4.19.288-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 31ab333d40b2b0121dedf01ea4e4d4c0fa9fc696dad961a90b42a61b6c295a49 , build time : Fri, 28 Jul 2023 20:16:04 UTC
   
 linux-esx-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 48K , sha256 : 2affd7a90ef42e6d44cd093fbe4fe1196de2e8e1a469bdb44dd625f8ea5c9764 , build time : Fri, 28 Jul 2023 20:16:04 UTC
+  
+openldap-2.4.57-4.ph3.x86_64.rpm | size : 888K , sha256 : 422de808354e98e22b1814936a3249e151900ee7df05c6e24981e07e060f287a , build time : Fri, 28 Jul 2023 19:52:57 UTC

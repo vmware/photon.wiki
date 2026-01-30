@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libtiff', 'linux', 'mysql', 'linux-aws', 'linux-rt', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws', 'linux-rt', 'linux-secure', 'linux-esx', 'mysql', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,19 +27,19 @@ linux - ['[CVE-2022-4095](https://nvd.nist.gov/vuln/detail/CVE-2022-4095)']
 
 ### Moderate
   
-libtiff - ['[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)']
-  
-linux - ['[CVE-2022-4662](https://nvd.nist.gov/vuln/detail/CVE-2022-4662)', '[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)', '[CVE-2022-3586](https://nvd.nist.gov/vuln/detail/CVE-2022-3586)']
-  
-mysql - ['[CVE-2022-21617](https://nvd.nist.gov/vuln/detail/CVE-2022-21617)', '[CVE-2022-21637](https://nvd.nist.gov/vuln/detail/CVE-2022-21637)', '[CVE-2022-21599](https://nvd.nist.gov/vuln/detail/CVE-2022-21599)', '[CVE-2022-21632](https://nvd.nist.gov/vuln/detail/CVE-2022-21632)', '[CVE-2022-21640](https://nvd.nist.gov/vuln/detail/CVE-2022-21640)', '[CVE-2022-21608](https://nvd.nist.gov/vuln/detail/CVE-2022-21608)', '[CVE-2022-39408](https://nvd.nist.gov/vuln/detail/CVE-2022-39408)', '[CVE-2022-39402](https://nvd.nist.gov/vuln/detail/CVE-2022-39402)', '[CVE-2022-21604](https://nvd.nist.gov/vuln/detail/CVE-2022-21604)', '[CVE-2022-21638](https://nvd.nist.gov/vuln/detail/CVE-2022-21638)', '[CVE-2022-39410](https://nvd.nist.gov/vuln/detail/CVE-2022-39410)', '[CVE-2022-21625](https://nvd.nist.gov/vuln/detail/CVE-2022-21625)', '[CVE-2022-21633](https://nvd.nist.gov/vuln/detail/CVE-2022-21633)', '[CVE-2022-21635](https://nvd.nist.gov/vuln/detail/CVE-2022-21635)', '[CVE-2022-39400](https://nvd.nist.gov/vuln/detail/CVE-2022-39400)', '[CVE-2022-21641](https://nvd.nist.gov/vuln/detail/CVE-2022-21641)', '[CVE-2022-21611](https://nvd.nist.gov/vuln/detail/CVE-2022-21611)', '[CVE-2022-21592](https://nvd.nist.gov/vuln/detail/CVE-2022-21592)', '[CVE-2022-21594](https://nvd.nist.gov/vuln/detail/CVE-2022-21594)']
+linux - ['[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-3586](https://nvd.nist.gov/vuln/detail/CVE-2022-3586)', '[CVE-2022-4662](https://nvd.nist.gov/vuln/detail/CVE-2022-4662)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)']
   
 linux-aws - ['[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)']
   
-linux-rt - ['[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)', '[CVE-2022-3586](https://nvd.nist.gov/vuln/detail/CVE-2022-3586)']
+linux-rt - ['[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-3586](https://nvd.nist.gov/vuln/detail/CVE-2022-3586)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)']
   
 linux-secure - ['[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)']
   
 linux-esx - ['[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)', '[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)']
+  
+mysql - ['[CVE-2022-21604](https://nvd.nist.gov/vuln/detail/CVE-2022-21604)', '[CVE-2022-39408](https://nvd.nist.gov/vuln/detail/CVE-2022-39408)', '[CVE-2022-21611](https://nvd.nist.gov/vuln/detail/CVE-2022-21611)', '[CVE-2022-21633](https://nvd.nist.gov/vuln/detail/CVE-2022-21633)', '[CVE-2022-21635](https://nvd.nist.gov/vuln/detail/CVE-2022-21635)', '[CVE-2022-21637](https://nvd.nist.gov/vuln/detail/CVE-2022-21637)', '[CVE-2022-39410](https://nvd.nist.gov/vuln/detail/CVE-2022-39410)', '[CVE-2022-21617](https://nvd.nist.gov/vuln/detail/CVE-2022-21617)', '[CVE-2022-39402](https://nvd.nist.gov/vuln/detail/CVE-2022-39402)', '[CVE-2022-21594](https://nvd.nist.gov/vuln/detail/CVE-2022-21594)', '[CVE-2022-21640](https://nvd.nist.gov/vuln/detail/CVE-2022-21640)', '[CVE-2022-21625](https://nvd.nist.gov/vuln/detail/CVE-2022-21625)', '[CVE-2022-39400](https://nvd.nist.gov/vuln/detail/CVE-2022-39400)', '[CVE-2022-21599](https://nvd.nist.gov/vuln/detail/CVE-2022-21599)', '[CVE-2022-21632](https://nvd.nist.gov/vuln/detail/CVE-2022-21632)', '[CVE-2022-21638](https://nvd.nist.gov/vuln/detail/CVE-2022-21638)', '[CVE-2022-21641](https://nvd.nist.gov/vuln/detail/CVE-2022-21641)', '[CVE-2022-21608](https://nvd.nist.gov/vuln/detail/CVE-2022-21608)', '[CVE-2022-21592](https://nvd.nist.gov/vuln/detail/CVE-2022-21592)']
+  
+libtiff - ['[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)']
 
 ### Low
   
@@ -51,10 +51,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-rt', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libtiff-4.4.0-6.ph3.x86_64.rpm | size : 472K , sha256 : 89896ec08463ba7425ebc3006769a68e183fa8be0c6dfcc15f38c88409360a8e , build time : Wed, 26 Oct 2022 02:22:19 UTC
-  
-libtiff-devel-4.4.0-6.ph3.x86_64.rpm | size : 604K , sha256 : 34e814ed996e3fb568438a80a9aa207a05946f52b35f7c89071da98cb7444e39 , build time : Wed, 26 Oct 2022 02:22:19 UTC
   
 linux-4.19.261-1.ph3.x86_64.rpm | size : 23M , sha256 : 42a9740a81b6a1db3b16c8ac846e148246c682936d141dfdf7124a4f713aa3c5 , build time : Wed, 26 Oct 2022 03:54:20 UTC
   
@@ -116,12 +112,6 @@ linux-secure-lkcm-4.19.261-1.ph3.x86_64.rpm | size : 36K , sha256 : 7f27206bdb80
   
 linux-tools-4.19.261-1.ph3.x86_64.rpm | size : 9.8M , sha256 : 0181325a368100e66485d8a2733e042ec4401efa4062a32a10285757842a7ac0 , build time : Wed, 26 Oct 2022 03:07:08 UTC
   
-mysql-8.0.31-1.ph3.x86_64.rpm | size : 88M , sha256 : c7fe68f7fef786e9f13571cb32b15931e4a35dc9afa34ba04e4be11f8f669782 , build time : Wed, 26 Oct 2022 03:09:10 UTC
-  
-mysql-devel-8.0.31-1.ph3.x86_64.rpm | size : 2.7M , sha256 : 5608d8059925bef2413ccf2e4e98389beb3737148a1afc0c7945baba75e35ab2 , build time : Wed, 26 Oct 2022 03:09:10 UTC
-  
-mysql-icu-data-files-8.0.31-1.ph3.x86_64.rpm | size : 2.4M , sha256 : dee87a255cae3fa3003fd47056ebb39f4645828ff03c85c44a8f3c7a5bf46709 , build time : Wed, 26 Oct 2022 03:09:10 UTC
-  
 linux-aws-4.19.261-1.ph3.x86_64.rpm | size : 17M , sha256 : cf106a304cd95656e0a7565f8b161455e7e8d76eb98101badd467566ef8fb92b , build time : Wed, 26 Oct 2022 03:02:27 UTC
   
 linux-aws-devel-4.19.261-1.ph3.x86_64.rpm | size : 17M , sha256 : 9572208026ed1b2296ef0dd6691104092ac9c959ea1834664ab597f9f4638b3e , build time : Wed, 26 Oct 2022 03:02:27 UTC
@@ -159,3 +149,13 @@ linux-esx-devel-4.19.261-1.ph3.x86_64.rpm | size : 13M , sha256 : e6233f3def0348
 linux-esx-docs-4.19.261-1.ph3.x86_64.rpm | size : 8.3M , sha256 : c2d5f660bc395bbaea5e5366b45cd8768b9eab345711412c92b6de88775349b7 , build time : Wed, 26 Oct 2022 02:58:08 UTC
   
 linux-esx-hmacgen-4.19.261-1.ph3.x86_64.rpm | size : 48K , sha256 : ad11aaae2528b76d536ffdcb935b3073db1bf4f0e68bc4d4f723c782c4788cc1 , build time : Wed, 26 Oct 2022 02:58:08 UTC
+  
+mysql-8.0.31-1.ph3.x86_64.rpm | size : 88M , sha256 : c7fe68f7fef786e9f13571cb32b15931e4a35dc9afa34ba04e4be11f8f669782 , build time : Wed, 26 Oct 2022 03:09:10 UTC
+  
+mysql-devel-8.0.31-1.ph3.x86_64.rpm | size : 2.7M , sha256 : 5608d8059925bef2413ccf2e4e98389beb3737148a1afc0c7945baba75e35ab2 , build time : Wed, 26 Oct 2022 03:09:10 UTC
+  
+mysql-icu-data-files-8.0.31-1.ph3.x86_64.rpm | size : 2.4M , sha256 : dee87a255cae3fa3003fd47056ebb39f4645828ff03c85c44a8f3c7a5bf46709 , build time : Wed, 26 Oct 2022 03:09:10 UTC
+  
+libtiff-4.4.0-6.ph3.x86_64.rpm | size : 472K , sha256 : 89896ec08463ba7425ebc3006769a68e183fa8be0c6dfcc15f38c88409360a8e , build time : Wed, 26 Oct 2022 02:22:19 UTC
+  
+libtiff-devel-4.4.0-6.ph3.x86_64.rpm | size : 604K , sha256 : 34e814ed996e3fb568438a80a9aa207a05946f52b35f7c89071da98cb7444e39 , build time : Wed, 26 Oct 2022 02:22:19 UTC

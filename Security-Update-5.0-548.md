@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0548
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2025-07-02
   
@@ -24,6 +24,10 @@ Updates of ['gobgp'] packages of Photon OS have been released.
 ### Critical
   
 gobgp - ['[CVE-2025-43973](https://nvd.nist.gov/vuln/detail/CVE-2025-43973)']
+
+### Important
+  
+gobgp - ['[CVE-2025-43972](https://nvd.nist.gov/vuln/detail/CVE-2025-43972)']
 
 ## Solution
   
