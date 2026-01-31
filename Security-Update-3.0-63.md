@@ -23,7 +23,7 @@ Updates of ['bindutils', 'libjpeg-turbo', 'libgd', 'unzip'] packages of Photon O
 
 ### Important
   
-bindutils - ['[CVE-2019-6470](https://nvd.nist.gov/vuln/detail/CVE-2019-6470)', '[CVE-2019-6477](https://nvd.nist.gov/vuln/detail/CVE-2019-6477)']
+bindutils - ['[CVE-2019-6477](https://nvd.nist.gov/vuln/detail/CVE-2019-6477)', '[CVE-2019-6470](https://nvd.nist.gov/vuln/detail/CVE-2019-6470)']
   
 libgd - ['[CVE-2018-14553](https://nvd.nist.gov/vuln/detail/CVE-2018-14553)']
   

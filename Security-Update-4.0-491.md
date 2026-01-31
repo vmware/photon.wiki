@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['go', 'linux-rt', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'go', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -40,15 +40,15 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
-  
-go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC
-  
 linux-rt-5.10.198-1.ph4.x86_64.rpm | size : 31M , sha256 : e06581021654c48acfb7fbc7d0d5d997c87e74a22336a80fe3b96d3036ac20b3 , build time : Tue, 17 Oct 2023 04:47:35 UTC
   
 linux-rt-devel-5.10.198-1.ph4.x86_64.rpm | size : 12M , sha256 : 9eb2f8fe8f5d66a59ef4aae157f3f9fa28762de39149225be1b5342125e22c35 , build time : Tue, 17 Oct 2023 02:53:53 UTC
   
 linux-rt-docs-5.10.198-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 18ec6d1349507a6a1118a697b5bc8f577aad6c9282966aac1d31940156212f27 , build time : Tue, 17 Oct 2023 02:53:53 UTC
+  
+go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
+  
+go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC
   
 linux-secure-5.10.198-1.ph4.x86_64.rpm | size : 26M , sha256 : 2fe37b8fe38883b069123f51a4ec2471061f717684f7d00d735edbd4b67ae99c , build time : Tue, 17 Oct 2023 04:45:40 UTC
   

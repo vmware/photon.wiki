@@ -1,0 +1,71 @@
+
+
+
+
+# Important Photon OS Security Update
+
+## Summary
+  
+Advisory Id     : PHSA-2026-4.0-0953
+  
+Type            : Security
+  
+Severity        : ['Important', 'Moderate', 'Low']
+  
+Issue date      : 2026-01-30
+  
+Affected Release: 4.0
+
+## Details
+  
+Updates of ['linux'] packages of Photon OS have been released.
+## Affected Packages
+
+### Important
+  
+linux - ['[CVE-2025-68799](https://nvd.nist.gov/vuln/detail/CVE-2025-68799)', '[CVE-2025-68783](https://nvd.nist.gov/vuln/detail/CVE-2025-68783)', '[CVE-2025-68282](https://nvd.nist.gov/vuln/detail/CVE-2025-68282)', '[CVE-2026-22990](https://nvd.nist.gov/vuln/detail/CVE-2026-22990)', '[CVE-2025-71127](https://nvd.nist.gov/vuln/detail/CVE-2025-71127)', '[CVE-2025-71120](https://nvd.nist.gov/vuln/detail/CVE-2025-71120)', '[CVE-2025-68325](https://nvd.nist.gov/vuln/detail/CVE-2025-68325)', '[CVE-2025-68803](https://nvd.nist.gov/vuln/detail/CVE-2025-68803)', '[CVE-2025-68366](https://nvd.nist.gov/vuln/detail/CVE-2025-68366)', '[CVE-2025-68813](https://nvd.nist.gov/vuln/detail/CVE-2025-68813)', '[CVE-2026-22991](https://nvd.nist.gov/vuln/detail/CVE-2026-22991)', '[CVE-2025-68724](https://nvd.nist.gov/vuln/detail/CVE-2025-68724)', '[CVE-2026-22976](https://nvd.nist.gov/vuln/detail/CVE-2026-22976)', '[CVE-2025-68349](https://nvd.nist.gov/vuln/detail/CVE-2025-68349)', '[CVE-2025-68354](https://nvd.nist.gov/vuln/detail/CVE-2025-68354)', '[CVE-2025-71116](https://nvd.nist.gov/vuln/detail/CVE-2025-71116)']
+
+### Moderate
+  
+linux - ['[CVE-2025-68337](https://nvd.nist.gov/vuln/detail/CVE-2025-68337)', '[CVE-2025-68344](https://nvd.nist.gov/vuln/detail/CVE-2025-68344)', '[CVE-2025-71087](https://nvd.nist.gov/vuln/detail/CVE-2025-71087)', '[CVE-2026-22980](https://nvd.nist.gov/vuln/detail/CVE-2026-22980)', '[CVE-2025-68764](https://nvd.nist.gov/vuln/detail/CVE-2025-68764)', '[CVE-2024-36903](https://nvd.nist.gov/vuln/detail/CVE-2024-36903)', '[CVE-2026-22977](https://nvd.nist.gov/vuln/detail/CVE-2026-22977)', '[CVE-2024-36927](https://nvd.nist.gov/vuln/detail/CVE-2024-36927)', '[CVE-2025-68346](https://nvd.nist.gov/vuln/detail/CVE-2025-68346)', '[CVE-2025-68261](https://nvd.nist.gov/vuln/detail/CVE-2025-68261)', '[CVE-2025-71084](https://nvd.nist.gov/vuln/detail/CVE-2025-71084)', '[CVE-2025-68258](https://nvd.nist.gov/vuln/detail/CVE-2025-68258)', '[CVE-2025-68336](https://nvd.nist.gov/vuln/detail/CVE-2025-68336)', '[CVE-2025-68740](https://nvd.nist.gov/vuln/detail/CVE-2025-68740)', '[CVE-2025-68733](https://nvd.nist.gov/vuln/detail/CVE-2025-68733)', '[CVE-2025-71154](https://nvd.nist.gov/vuln/detail/CVE-2025-71154)', '[CVE-2025-68264](https://nvd.nist.gov/vuln/detail/CVE-2025-68264)', '[CVE-2025-68266](https://nvd.nist.gov/vuln/detail/CVE-2025-68266)', '[CVE-2025-68776](https://nvd.nist.gov/vuln/detail/CVE-2025-68776)', '[CVE-2025-71085](https://nvd.nist.gov/vuln/detail/CVE-2025-71085)']
+
+### Low
+  
+linux - ['[CVE-2025-68332](https://nvd.nist.gov/vuln/detail/CVE-2025-68332)', '[CVE-2026-22978](https://nvd.nist.gov/vuln/detail/CVE-2026-22978)', '[CVE-2025-68367](https://nvd.nist.gov/vuln/detail/CVE-2025-68367)', '[CVE-2025-68364](https://nvd.nist.gov/vuln/detail/CVE-2025-68364)', '[CVE-2025-40215](https://nvd.nist.gov/vuln/detail/CVE-2025-40215)']
+
+## Solution
+  
+Update the affected packages (tdnf update package)
+  
+Note: For packages ['linux'] after updating, a reboot is required for taking effect.
+## Updated Packages Information
+  
+linux-5.10.247-12.ph4.x86_64.rpm | size : 32M , sha256 : 9707455f7ad6ed58db0b25e00d05d1cfaf322c593a205479988dfb578a207f33 , build time : Fri, 30 Jan 2026 07:29:50 UTC
+  
+linux-devel-5.10.247-12.ph4.x86_64.rpm | size : 12M , sha256 : e3c044cb01adb6d07bb106541ac75674d1297f180333fb9ce8f702fcd69f9a41 , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-docs-5.10.247-12.ph4.x86_64.rpm | size : 7.9M , sha256 : 69a38bce4561109ce361fda29c0a56b35c4d37bcc6a00a4c9da8c5acfd5c2bb4 , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-drivers-gpu-5.10.247-12.ph4.x86_64.rpm | size : 3.8M , sha256 : 688c3fc3245d701f25b07f89ed9641ea3e3b03859553fda062d85c113b7b71e3 , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-drivers-intel-sgx-5.10.247-12.ph4.x86_64.rpm | size : 76K , sha256 : 9573874203d1573ab1638bc6c5ad8544bd0087063c0b6b12f67a11f035a1c56d , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-drivers-sound-5.10.247-12.ph4.x86_64.rpm | size : 680K , sha256 : cdc742f1cc4fe65c4b989fdacb1dd162c9fba62af5ba793a9a2a743df94325d0 , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-esx-5.10.247-12.ph4.x86_64.rpm | size : 14M , sha256 : 357c8b4c867f8b300bc34f1ced5908bbd2ef8778dd7cafe59beeee0cddce1d4c , build time : Fri, 30 Jan 2026 07:30:19 UTC
+  
+linux-esx-devel-5.10.247-12.ph4.x86_64.rpm | size : 11M , sha256 : 59d1b6bea4a794c689d5f516cda595bdbe2970ed250a013381930e1e4d6eb57d , build time : Fri, 30 Jan 2026 06:34:14 UTC
+  
+linux-esx-docs-5.10.247-12.ph4.x86_64.rpm | size : 7.9M , sha256 : f75198eb2c4cfc4c0ebd6561c783450909fa1d5bc6c5aa8571138e9422ded32d , build time : Fri, 30 Jan 2026 06:34:14 UTC
+  
+linux-oprofile-5.10.247-12.ph4.x86_64.rpm | size : 84K , sha256 : 450c5ce43b064e1a9924428966ad8ff7d94c50ed93e522b31a4441b321984e50 , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-python3-perf-5.10.247-12.ph4.x86_64.rpm | size : 188K , sha256 : 76630a77279655dcc252e82470754ba026c68140c18c435159a9dcd1ec25c9f7 , build time : Fri, 30 Jan 2026 06:34:16 UTC
+  
+linux-secure-5.10.247-12.ph4.x86_64.rpm | size : 26M , sha256 : c55f02d80d308b15a1ffaf268b8223dbe83d2b929ceac2d8aa07232622788334 , build time : Fri, 30 Jan 2026 07:29:54 UTC
+  
+linux-secure-devel-5.10.247-12.ph4.x86_64.rpm | size : 12M , sha256 : 981d64b0aeacf8c8c35919893427fbee815f219d4c9dd1ceced840b56ae4fe62 , build time : Fri, 30 Jan 2026 06:34:14 UTC
+  
+linux-secure-docs-5.10.247-12.ph4.x86_64.rpm | size : 7.9M , sha256 : b9eb826d66c2b63204bce5d5764916a4c915bc8feb88080573ac3ac831c2dd75 , build time : Fri, 30 Jan 2026 06:34:14 UTC
+  
+linux-tools-5.10.247-12.ph4.x86_64.rpm | size : 1.7M , sha256 : e41cff9e555fd48c4b71006dd05e4f06c936337d5d47bf712bd4cff8e9ba8067 , build time : Fri, 30 Jan 2026 06:34:16 UTC
