@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'apache-tomcat', 'linux-secure', 'c-ares'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'apache-tomcat', 'linux-secure', 'c-ares'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ apache-tomcat - ['[CVE-2023-46589](https://nvd.nist.gov/vuln/detail/CVE-2023-465
 
 ### Moderate
   
-linux-rt - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+linux-aws - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
   
-linux-aws - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+linux-rt - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
   
-linux-secure - ['[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)']
+linux-secure - ['[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
   
 c-ares - ['[CVE-2024-25629](https://nvd.nist.gov/vuln/detail/CVE-2024-25629)']
 
@@ -39,14 +39,8 @@ c-ares - ['[CVE-2024-25629](https://nvd.nist.gov/vuln/detail/CVE-2024-25629)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-5.10.210-1.ph4.x86_64.rpm | size : 31M , sha256 : df9e129da51315d83ee5a6d358455d23ed541a5d5fc1aca26e338c69e33c8e28 , build time : Thu, 29 Feb 2024 16:07:32 UTC
-  
-linux-rt-devel-5.10.210-1.ph4.x86_64.rpm | size : 12M , sha256 : 3aed5d4922179208d98b6fffa8d7d93b94ff26242d7e4db5fb1de2ce374b11e1 , build time : Thu, 29 Feb 2024 11:26:52 UTC
-  
-linux-rt-docs-5.10.210-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d51c919021626407e94ac7921d171af8da0a0d928deee910592fa9c805740464 , build time : Thu, 29 Feb 2024 11:26:52 UTC
   
 linux-aws-5.10.210-1.ph4.x86_64.rpm | size : 25M , sha256 : 2481dc11a4ecf69236e0d25f422752c2d1f216e6dfb9e59dda69ad929bcd1648 , build time : Thu, 29 Feb 2024 11:20:31 UTC
   
@@ -59,6 +53,12 @@ linux-aws-drivers-gpu-5.10.210-1.ph4.x86_64.rpm | size : 2.3M , sha256 : b43d69c
 linux-aws-oprofile-5.10.210-1.ph4.x86_64.rpm | size : 48K , sha256 : 33e8e0750b8c3780e29d22cf57f8bac576bc4039528df4d1deb72d774aa6f770 , build time : Thu, 29 Feb 2024 11:20:31 UTC
   
 linux-aws-sound-5.10.210-1.ph4.x86_64.rpm | size : 272K , sha256 : 5d09e40489f1437f0363ec012854273450016a83a5783c328e2b34eb27a065c8 , build time : Thu, 29 Feb 2024 11:20:31 UTC
+  
+linux-rt-5.10.210-1.ph4.x86_64.rpm | size : 31M , sha256 : df9e129da51315d83ee5a6d358455d23ed541a5d5fc1aca26e338c69e33c8e28 , build time : Thu, 29 Feb 2024 16:07:32 UTC
+  
+linux-rt-devel-5.10.210-1.ph4.x86_64.rpm | size : 12M , sha256 : 3aed5d4922179208d98b6fffa8d7d93b94ff26242d7e4db5fb1de2ce374b11e1 , build time : Thu, 29 Feb 2024 11:26:52 UTC
+  
+linux-rt-docs-5.10.210-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d51c919021626407e94ac7921d171af8da0a0d928deee910592fa9c805740464 , build time : Thu, 29 Feb 2024 11:26:52 UTC
   
 apache-tomcat-8.5.96-1.ph4.noarch.rpm | size : 8.0M , sha256 : 83ca5dd875ba5315e44c8288790a02a6c96109c199dcdacc6cbc71e0d612a23d , build time : Thu, 29 Feb 2024 11:20:30 UTC
   
