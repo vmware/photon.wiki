@@ -31,7 +31,7 @@ binutils - ['[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)']
 
 ### Moderate
   
-elfutils - ['[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)', '[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)']
+elfutils - ['[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)', '[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)']
   
 ruby - ['[CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)']
   
