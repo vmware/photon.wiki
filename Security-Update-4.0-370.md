@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['httpd', 'dnsmasq', 'linux'] packages of Photon OS have been released.
+Updates of ['httpd', 'linux', 'dnsmasq'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,13 +29,13 @@ httpd - ['[CVE-2023-25690](https://nvd.nist.gov/vuln/detail/CVE-2023-25690)']
   
 httpd - ['[CVE-2023-27522](https://nvd.nist.gov/vuln/detail/CVE-2023-27522)']
   
-dnsmasq - ['[CVE-2023-28450](https://nvd.nist.gov/vuln/detail/CVE-2023-28450)']
-  
 linux - ['[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)']
+  
+dnsmasq - ['[CVE-2023-28450](https://nvd.nist.gov/vuln/detail/CVE-2023-28450)']
 
 ### Moderate
   
-linux - ['[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)', '[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)', '[CVE-2023-3161](https://nvd.nist.gov/vuln/detail/CVE-2023-3161)', '[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)', '[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)']
+linux - ['[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)', '[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)', '[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)', '[CVE-2023-3161](https://nvd.nist.gov/vuln/detail/CVE-2023-3161)']
 
 ## Solution
   
@@ -53,10 +53,6 @@ httpd-docs-2.4.56-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 0797121c6b2575302964
 httpd-mod_jk-1.2.48-7.ph4.x86_64.rpm | size : 184K , sha256 : ec9f87d7a0c3b27e385907bd405eb3b9cea6adc01e61a305bd24c9add52d36ce , build time : Wed, 05 Apr 2023 03:08:53 UTC
   
 httpd-tools-2.4.56-1.ph4.x86_64.rpm | size : 24K , sha256 : 301788b663f361404804b8355d50ac849649a43e4f84366aaa82d7677543a3d9 , build time : Wed, 05 Apr 2023 02:57:09 UTC
-  
-dnsmasq-2.85-4.ph4.x86_64.rpm | size : 256K , sha256 : 335d7ad977b1925463b362cdac473f86a5bbe665f6f1a8197f2fa5a05de9c083 , build time : Wed, 05 Apr 2023 02:56:57 UTC
-  
-dnsmasq-utils-2.85-4.ph4.x86_64.rpm | size : 24K , sha256 : a736c2414d316f66f8abed2cc6c518d83a4649ad2798702132a958f4b61003a8 , build time : Wed, 05 Apr 2023 02:56:57 UTC
   
 linux-5.10.168-6.ph4.x86_64.rpm | size : 31M , sha256 : b5f1a8a6191b235f94377168c85fb41981c7d8816e44c97c0534abc4a6e02ac0 , build time : Wed, 05 Apr 2023 04:24:53 UTC
   
@@ -105,3 +101,7 @@ linux-secure-devel-5.10.168-2.ph4.x86_64.rpm | size : 12M , sha256 : 48b17cd24b6
 linux-secure-docs-5.10.168-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 8e260f644bb942d4a4f296c2a8a0957361195a8119ee92fc17e5c8d425e82881 , build time : Wed, 05 Apr 2023 02:57:24 UTC
   
 linux-tools-5.10.168-6.ph4.x86_64.rpm | size : 1.7M , sha256 : 98233ae1581a871b5ceca8af39d181158128e36b4baf53698340787dcf138d94 , build time : Wed, 05 Apr 2023 02:57:29 UTC
+  
+dnsmasq-2.85-4.ph4.x86_64.rpm | size : 256K , sha256 : 335d7ad977b1925463b362cdac473f86a5bbe665f6f1a8197f2fa5a05de9c083 , build time : Wed, 05 Apr 2023 02:56:57 UTC
+  
+dnsmasq-utils-2.85-4.ph4.x86_64.rpm | size : 24K , sha256 : a736c2414d316f66f8abed2cc6c518d83a4649ad2798702132a958f4b61003a8 , build time : Wed, 05 Apr 2023 02:56:57 UTC
