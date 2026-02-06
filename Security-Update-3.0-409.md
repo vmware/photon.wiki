@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx', 'httpd'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'linux-secure', 'linux', 'linux-esx', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2022-31813](https://nvd.nist.gov/vuln/detail/CVE-2022-31813)', '[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)']
+httpd - ['[CVE-2022-28615](https://nvd.nist.gov/vuln/detail/CVE-2022-28615)', '[CVE-2022-31813](https://nvd.nist.gov/vuln/detail/CVE-2022-31813)']
 
 ### Important
   
-linux-rt - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
-  
 linux-aws - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
+  
+linux-rt - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
   
 linux-secure - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
   
@@ -37,17 +37,17 @@ linux - ['[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)', '[CV
   
 linux-esx - ['[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)']
   
-httpd - ['[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)', '[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)']
+httpd - ['[CVE-2022-30522](https://nvd.nist.gov/vuln/detail/CVE-2022-30522)', '[CVE-2022-30556](https://nvd.nist.gov/vuln/detail/CVE-2022-30556)', '[CVE-2022-29404](https://nvd.nist.gov/vuln/detail/CVE-2022-29404)', '[CVE-2022-26377](https://nvd.nist.gov/vuln/detail/CVE-2022-26377)']
 
 ### Moderate
   
-linux-rt - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
-  
 linux-aws - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
+  
+linux-rt - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
   
 linux-secure - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
   
-linux - ['[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)', '[CVE-2022-2503](https://nvd.nist.gov/vuln/detail/CVE-2022-2503)']
+linux - ['[CVE-2022-2503](https://nvd.nist.gov/vuln/detail/CVE-2022-2503)', '[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)', '[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
   
 linux-esx - ['[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)', '[CVE-2022-2991](https://nvd.nist.gov/vuln/detail/CVE-2022-2991)']
   
@@ -57,14 +57,8 @@ httpd - ['[CVE-2022-28330](https://nvd.nist.gov/vuln/detail/CVE-2022-28330)', '[
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-4.19.247-2.ph3.x86_64.rpm | size : 22M , sha256 : 83263bb25d91695259a472be3fc497101573644a8fe90e0bd3ee16087976126a , build time : Thu, 23 Jun 2022 03:52:10 UTC
-  
-linux-rt-devel-4.19.247-2.ph3.x86_64.rpm | size : 13M , sha256 : 6e0f1feb86acedb701f30978c4e3e77ea8ccf41309891f44a32ecadb6f32fb42 , build time : Thu, 23 Jun 2022 03:08:29 UTC
-  
-linux-rt-docs-4.19.247-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7ba5aeb34e47a61bcf4841375fed4f2c0be653d2fd0692183b14dfc630fa8921 , build time : Thu, 23 Jun 2022 03:08:29 UTC
   
 linux-aws-4.19.247-2.ph3.x86_64.rpm | size : 17M , sha256 : 922cdaab73c53390341c133baa89fe4d4441744ceb2d3ef6d8e2343e4f34f857 , build time : Thu, 23 Jun 2022 03:08:40 UTC
   
@@ -79,6 +73,12 @@ linux-aws-hmacgen-4.19.247-2.ph3.x86_64.rpm | size : 28K , sha256 : 2d7763db2ed9
 linux-aws-oprofile-4.19.247-2.ph3.x86_64.rpm | size : 44K , sha256 : 7abd0a8251120c1ddc9d969da65c1a7f8bae29cb8033054d8cc08b5b10cb22f3 , build time : Thu, 23 Jun 2022 03:08:40 UTC
   
 linux-aws-sound-4.19.247-2.ph3.x86_64.rpm | size : 256K , sha256 : bea4cdcce110867590220a93825eff29fc01313c1287410b9667ece251823343 , build time : Thu, 23 Jun 2022 03:08:40 UTC
+  
+linux-rt-4.19.247-2.ph3.x86_64.rpm | size : 22M , sha256 : 83263bb25d91695259a472be3fc497101573644a8fe90e0bd3ee16087976126a , build time : Thu, 23 Jun 2022 03:52:10 UTC
+  
+linux-rt-devel-4.19.247-2.ph3.x86_64.rpm | size : 13M , sha256 : 6e0f1feb86acedb701f30978c4e3e77ea8ccf41309891f44a32ecadb6f32fb42 , build time : Thu, 23 Jun 2022 03:08:29 UTC
+  
+linux-rt-docs-4.19.247-2.ph3.x86_64.rpm | size : 8.2M , sha256 : 7ba5aeb34e47a61bcf4841375fed4f2c0be653d2fd0692183b14dfc630fa8921 , build time : Thu, 23 Jun 2022 03:08:29 UTC
   
 linux-secure-4.19.247-1.ph3.x86_64.rpm | size : 24M , sha256 : d519d96d31562f3ca72d8a356303a6725a3a5c5e29613044c93865a9513dab3c , build time : Thu, 23 Jun 2022 03:52:06 UTC
   

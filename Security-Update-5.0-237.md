@@ -18,20 +18,20 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'linux', 'linux-esx', 'tcpdump'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'tcpdump', 'linux-secure', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
 linux-rt - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
+tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
+  
 linux-secure - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
 linux - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
 linux-esx - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
-  
-tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
 
 ## Solution
   
@@ -83,6 +83,8 @@ linux-rt-drivers-intel-ice-docs-1.13.7-3.0601081004.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-3.0601081004.ph5.x86_64.rpm | size : 12K , sha256 : 1ff31d9bb0651a8db110490750e24f57e0621171b4bc76a34a8ad0b5242c317d , build time : Tue, 02 Apr 2024 12:51:22 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.81-4.ph5.x86_64.rpm | size : 96K , sha256 : ddb73363a24ba140cb4423b996163724cbb0c3e7a2312938c73c95888c4338a1 , build time : Tue, 02 Apr 2024 11:36:22 UTC
+  
+tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
   
 linux-secure-6.1.81-3.ph5.x86_64.rpm | size : 30M , sha256 : fec53c7c006ae261806baa7f7b7e6a33a4e53325247e734a4f9bc7364461dc57 , build time : Tue, 02 Apr 2024 15:16:35 UTC
   
@@ -201,5 +203,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-3.0601081003.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-3.0601081003.ph5.x86_64.rpm | size : 7.0M , sha256 : e56e5e3b7bd51e235c741064381285a935d1566e7f5b828fcbf3f6088818987a , build time : Tue, 02 Apr 2024 12:34:16 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-3.0601081003.ph5.x86_64.rpm | size : 12K , sha256 : b0da987b6890cb2ebe7cfccd5461a219cc3595ec1faefc86b635fd5e28848e66 , build time : Tue, 02 Apr 2024 12:34:16 UTC
-  
-tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC

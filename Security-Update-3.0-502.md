@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-rt', 'linux-secure', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
-  
 linux-aws - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
+  
+linux-rt - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
   
 linux-secure - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)']
   
@@ -37,8 +37,22 @@ linux-esx - ['[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)'
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux-rt', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-aws-4.19.264-3.ph3.x86_64.rpm | size : 17M , sha256 : b7d891c76b8a6e9503076ac9d988bf4d723dfd3ab94ce5d53506fc1bbeef1485 , build time : Mon, 12 Dec 2022 16:52:16 UTC
+  
+linux-aws-devel-4.19.264-3.ph3.x86_64.rpm | size : 17M , sha256 : 3e73aebbe495175415d43a0f32cc342eca7013eeb7d407ab5921170f5f1af763 , build time : Mon, 12 Dec 2022 16:52:16 UTC
+  
+linux-aws-docs-4.19.264-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 2a02631a6ae6d825629acdf39ef7b52340d9a8d02fd0d3bb679ae52042412f03 , build time : Mon, 12 Dec 2022 16:52:16 UTC
+  
+linux-aws-drivers-gpu-4.19.264-3.ph3.x86_64.rpm | size : 1.6M , sha256 : 4b2e5cabb0bd8f4358079993426d9469f83072d387181263a83c94a1a4c673d3 , build time : Mon, 12 Dec 2022 16:52:16 UTC
+  
+linux-aws-hmacgen-4.19.264-3.ph3.x86_64.rpm | size : 28K , sha256 : 330e7072e3227870edc6f8f708ca28b53133e7fa325ddd488c25432fdc6130b3 , build time : Mon, 12 Dec 2022 16:52:16 UTC
+  
+linux-aws-oprofile-4.19.264-3.ph3.x86_64.rpm | size : 44K , sha256 : 89b1de6edae1cb032e29c1d1014f3d77538758a1e3054434ce313837204fe0ee , build time : Mon, 12 Dec 2022 16:52:16 UTC
+  
+linux-aws-sound-4.19.264-3.ph3.x86_64.rpm | size : 260K , sha256 : 47b046a12a7fa1be6ab9ffd618278bc0270ba633f326cbed9342356bd0f77520 , build time : Mon, 12 Dec 2022 16:52:16 UTC
   
 linux-rt-4.19.264-7.ph3.x86_64.rpm | size : 21M , sha256 : f988c123b156a15ec8bb90a9eb36572cdb0bcceb91f77b9c1e287ff82ca86811 , build time : Mon, 12 Dec 2022 17:54:51 UTC
   
@@ -61,20 +75,6 @@ linux-rt-drivers-intel-ice-1.6.4-4.19.264-7.ph3.x86_64.rpm | size : 340K , sha25
 linux-rt-drivers-intel-ice-1.8.3-4.19.264-7.ph3.x86_64.rpm | size : 368K , sha256 : 3fa49f4b7e3057b5af223be670d4588c2a5b85be796621f5448cf4df985325fc , build time : Mon, 12 Dec 2022 16:54:19 UTC
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.264-7.ph3.x86_64.rpm | size : 372K , sha256 : 2a807a46f904be317a19e6247590595b10c4265d3e6de0f9e7ef4d955ea21ec4 , build time : Mon, 12 Dec 2022 16:54:19 UTC
-  
-linux-aws-4.19.264-3.ph3.x86_64.rpm | size : 17M , sha256 : b7d891c76b8a6e9503076ac9d988bf4d723dfd3ab94ce5d53506fc1bbeef1485 , build time : Mon, 12 Dec 2022 16:52:16 UTC
-  
-linux-aws-devel-4.19.264-3.ph3.x86_64.rpm | size : 17M , sha256 : 3e73aebbe495175415d43a0f32cc342eca7013eeb7d407ab5921170f5f1af763 , build time : Mon, 12 Dec 2022 16:52:16 UTC
-  
-linux-aws-docs-4.19.264-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 2a02631a6ae6d825629acdf39ef7b52340d9a8d02fd0d3bb679ae52042412f03 , build time : Mon, 12 Dec 2022 16:52:16 UTC
-  
-linux-aws-drivers-gpu-4.19.264-3.ph3.x86_64.rpm | size : 1.6M , sha256 : 4b2e5cabb0bd8f4358079993426d9469f83072d387181263a83c94a1a4c673d3 , build time : Mon, 12 Dec 2022 16:52:16 UTC
-  
-linux-aws-hmacgen-4.19.264-3.ph3.x86_64.rpm | size : 28K , sha256 : 330e7072e3227870edc6f8f708ca28b53133e7fa325ddd488c25432fdc6130b3 , build time : Mon, 12 Dec 2022 16:52:16 UTC
-  
-linux-aws-oprofile-4.19.264-3.ph3.x86_64.rpm | size : 44K , sha256 : 89b1de6edae1cb032e29c1d1014f3d77538758a1e3054434ce313837204fe0ee , build time : Mon, 12 Dec 2022 16:52:16 UTC
-  
-linux-aws-sound-4.19.264-3.ph3.x86_64.rpm | size : 260K , sha256 : 47b046a12a7fa1be6ab9ffd618278bc0270ba633f326cbed9342356bd0f77520 , build time : Mon, 12 Dec 2022 16:52:16 UTC
   
 linux-secure-4.19.264-3.ph3.x86_64.rpm | size : 24M , sha256 : bed1ea7972bd59ae8c95f55d77cdb0e89ae81224284de7f7e11d25763d096911 , build time : Mon, 12 Dec 2022 17:50:43 UTC
   

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['ruby', 'linux-aws', 'linux-secure', 'openldap', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['ruby', 'linux-aws', 'linux-secure', 'linux', 'linux-esx', 'openldap'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -71,8 +71,6 @@ linux-secure-docs-4.19.115-3.ph3.x86_64.rpm | size : 8.2M , sha256 : fa58e00971b
 linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 46f5d74a30b6e1b7e40e6ef360828db15c2df13475b0fd4e0320e9ed07530b22 , build time : Tue, 12 May 2020 20:57:00 UTC
   
 linux-secure-lkcm-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 00030b0f0e187c11d534f3ba737fcca9367f9ae6e5b5fcaaa47c14825281da9d , build time : Tue, 12 May 2020 20:57:00 UTC
-  
-openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC
   
 linux-4.19.115-5.ph3.x86_64.rpm | size : 22M , sha256 : ba7ac1339b5143165d3b3dffb88bf05530e5ff603a0b255ece30263c8281307f , build time : Tue, 12 May 2020 21:42:47 UTC
   
@@ -129,3 +127,5 @@ linux-esx-devel-4.19.115-5.ph3.x86_64.rpm | size : 12M , sha256 : 04d34f28584899
 linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
   
 linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
+  
+openldap-2.4.48-2.ph3.x86_64.rpm | size : 884K , sha256 : 4e79e7701451f2c8ef150f1883d5a6a8e2e8b76c36f141041dd8581a91d5d12c , build time : Tue, 12 May 2020 20:31:48 UTC

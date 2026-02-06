@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['powershell', 'linux-rt', 'gnutls', 'ntpsec', 'linux-secure', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'gnutls', 'ntpsec', 'linux-secure', 'linux', 'powershell', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -47,8 +47,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 linux-rt-6.1.70-3.ph5.x86_64.rpm | size : 33M , sha256 : 43e75896f52a34145c26ce0e821c76b5e6344d637cf3adf8be98ad95d9ccaf19 , build time : Thu, 25 Jan 2024 05:29:07 UTC
   
@@ -163,6 +161,8 @@ linux-secure-devel-6.1.70-3.ph5.x86_64.rpm | size : 12M , sha256 : 3851de8d7b8cf
 linux-secure-docs-6.1.70-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 65cfe38ff6295891bae8c0dd004ade2a082c33cb56039479add01cbeb3e4d19d , build time : Thu, 25 Jan 2024 02:42:50 UTC
   
 linux-tools-6.1.70-2.ph5.x86_64.rpm | size : 2.2M , sha256 : a299b8b35faa866cd767493d716ff49bc64daf9e0a59cc28f67ed4529085bd3b , build time : Thu, 25 Jan 2024 02:51:46 UTC
+  
+powershell-7.4.1-1.ph5.x86_64.rpm | size : 14M , sha256 : b86aa8777dfee04e9c54286021b2426b14d3b8d295b3445689dc3f3be8b5b493 , build time : Thu, 25 Jan 2024 03:05:53 UTC
   
 linux-esx-6.1.70-2.ph5.x86_64.rpm | size : 17M , sha256 : 6d99a521dcbc3a087ddd8b9cf9fc14baebc14740a587aabcc04edc9143722839 , build time : Thu, 25 Jan 2024 05:29:19 UTC
   
