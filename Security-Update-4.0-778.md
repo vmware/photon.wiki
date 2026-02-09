@@ -23,9 +23,9 @@ Updates of ['linux', 'libxslt'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2021-47101](https://nvd.nist.gov/vuln/detail/CVE-2021-47101)', '[CVE-2021-47200](https://nvd.nist.gov/vuln/detail/CVE-2021-47200)']
+linux - ['[CVE-2021-47200](https://nvd.nist.gov/vuln/detail/CVE-2021-47200)', '[CVE-2021-47101](https://nvd.nist.gov/vuln/detail/CVE-2021-47101)']
   
-libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
+libxslt - ['[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)', '[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)']
 
 ## Solution
   
