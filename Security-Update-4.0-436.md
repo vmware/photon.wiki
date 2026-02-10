@@ -18,24 +18,24 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['wireshark', 'linux-aws', 'linux-rt', 'linux-secure', 'grub2', 'openssl'] packages of Photon OS have been released.
+Updates of ['grub2', 'wireshark', 'linux-aws', 'linux-rt', 'linux-secure', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
-  
-linux-rt - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
-  
-linux-secure - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', '[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)']
-  
 grub2 - ['[CVE-2022-28734](https://nvd.nist.gov/vuln/detail/CVE-2022-28734)']
+  
+linux-aws - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
+  
+linux-rt - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
+  
+linux-secure - ['[CVE-2023-3389](https://nvd.nist.gov/vuln/detail/CVE-2023-3389)', '[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)']
 
 ### Moderate
   
-wireshark - ['[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
-  
 grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
+  
+wireshark - ['[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)', '[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)']
   
 openssl - ['[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)']
 
@@ -45,6 +45,16 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+grub2-2.06-7.ph4.x86_64.rpm | size : 1.7M , sha256 : b319584b4cf967aaa5f3cbe3425488b30b4e0bafb880891ac5e9ec82ddd4d810 , build time : Mon, 24 Jul 2023 20:11:01 UTC
+  
+grub2-efi-2.06-7.ph4.x86_64.rpm | size : 900K , sha256 : cd295c46ee93709e8c556a6df681db794712edd61a67b03ada1b995fdfd7f9e8 , build time : Mon, 24 Jul 2023 20:11:01 UTC
+  
+grub2-efi-image-2.06-7.ph4.x86_64.rpm | size : 308K , sha256 : ebd29a70976e6c13461f2b9b2fb4bb67aa87ae390d9dbecfbcca3e2db8ae18fc , build time : Mon, 24 Jul 2023 20:11:01 UTC
+  
+grub2-lang-2.06-7.ph4.x86_64.rpm | size : 764K , sha256 : dd7f7782ff1b8453e4af01e5d7350e188eb1a05becf958d24e997144c76d6a32 , build time : Mon, 24 Jul 2023 20:11:01 UTC
+  
+grub2-pc-2.06-7.ph4.x86_64.rpm | size : 872K , sha256 : be02e83bf196f272bc1d84fbe3e5e1a484688a9aad221231b4b4c4a59720f997 , build time : Mon, 24 Jul 2023 20:11:01 UTC
   
 wireshark-4.0.7-1.ph4.x86_64.rpm | size : 26M , sha256 : 0bc09ab11f4abff22ef1f392b1d09cf55a8fb3d189b82041dc9405345aeced7e , build time : Mon, 24 Jul 2023 20:11:08 UTC
   
@@ -73,16 +83,6 @@ linux-secure-5.10.186-1.ph4.x86_64.rpm | size : 26M , sha256 : a8911061f76cdcc34
 linux-secure-devel-5.10.186-1.ph4.x86_64.rpm | size : 12M , sha256 : 6c7f3e983236d0c273857e8b40ba9619d92a71cfab4699f4dad9c514bf51ad34 , build time : Mon, 24 Jul 2023 20:10:54 UTC
   
 linux-secure-docs-5.10.186-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 34886c3ba04055edd7525b798148198ed95aace9d9373bc82a98466a01dac400 , build time : Mon, 24 Jul 2023 20:10:54 UTC
-  
-grub2-2.06-7.ph4.x86_64.rpm | size : 1.7M , sha256 : b319584b4cf967aaa5f3cbe3425488b30b4e0bafb880891ac5e9ec82ddd4d810 , build time : Mon, 24 Jul 2023 20:11:01 UTC
-  
-grub2-efi-2.06-7.ph4.x86_64.rpm | size : 900K , sha256 : cd295c46ee93709e8c556a6df681db794712edd61a67b03ada1b995fdfd7f9e8 , build time : Mon, 24 Jul 2023 20:11:01 UTC
-  
-grub2-efi-image-2.06-7.ph4.x86_64.rpm | size : 308K , sha256 : ebd29a70976e6c13461f2b9b2fb4bb67aa87ae390d9dbecfbcca3e2db8ae18fc , build time : Mon, 24 Jul 2023 20:11:01 UTC
-  
-grub2-lang-2.06-7.ph4.x86_64.rpm | size : 764K , sha256 : dd7f7782ff1b8453e4af01e5d7350e188eb1a05becf958d24e997144c76d6a32 , build time : Mon, 24 Jul 2023 20:11:01 UTC
-  
-grub2-pc-2.06-7.ph4.x86_64.rpm | size : 872K , sha256 : be02e83bf196f272bc1d84fbe3e5e1a484688a9aad221231b4b4c4a59720f997 , build time : Mon, 24 Jul 2023 20:11:01 UTC
   
 openssl-3.0.9-3.ph4.x86_64.rpm | size : 2.3M , sha256 : cf1bf172e09124460a7bb73968e8a9994972decad5d1ae8b509712e0f47778fc , build time : Mon, 24 Jul 2023 20:06:32 UTC
   

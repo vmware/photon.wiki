@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'rubygem-protocol-http1', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'rubygem-protocol-http1'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
 linux - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
   
-rubygem-protocol-http1 - ['[CVE-2023-38697](https://nvd.nist.gov/vuln/detail/CVE-2023-38697)']
-  
 linux-esx - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
+  
+rubygem-protocol-http1 - ['[CVE-2023-38697](https://nvd.nist.gov/vuln/detail/CVE-2023-38697)']
 
 ## Solution
   
@@ -136,8 +136,6 @@ linux-rt-stalld-ebpf-plugin-6.1.114-4.ph5.x86_64.rpm | size : 96K , sha256 : 719
   
 linux-tools-6.1.114-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 061b17af0e9e4011bd31580b8d51be474cd401f26bc0b9a0daac4f2e401da0c7 , build time : Tue, 19 Nov 2024 12:38:43 UTC
   
-rubygem-protocol-http1-0.15.1-1.ph5.noarch.rpm | size : 48K , sha256 : f62b84abe1fb6e99a285fba1e3d3b01739de88397fd6960533c906863f8ae821 , build time : Tue, 19 Nov 2024 12:39:16 UTC
-  
 linux-esx-6.1.114-5.ph5.x86_64.rpm | size : 16M , sha256 : d602233466f0545f4c6ac7f4de5a02249a0b0e210a64a26ff5fe1dcba44b8bce , build time : Tue, 19 Nov 2024 13:58:50 UTC
   
 linux-esx-devel-6.1.114-5.ph5.x86_64.rpm | size : 12M , sha256 : e89747439aabbfe56c2a81fcb1813abbb8cd14523bc7f9a30cd54dadc470aeeb , build time : Tue, 19 Nov 2024 12:38:35 UTC
@@ -155,3 +153,5 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-4.0601114005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-4.0601114005.ph5.x86_64.rpm | size : 456K , sha256 : 339cfcdeac6a7210fde8d51efba4546472b7695c199500038e2ec7faab20a10a , build time : Tue, 19 Nov 2024 13:11:25 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-4.0601114005.ph5.x86_64.rpm | size : 12K , sha256 : 58039c963c8ab62d19be985122f139f91e4d50bfbe5e039d65efa89d12ccbc45 , build time : Tue, 19 Nov 2024 13:11:25 UTC
+  
+rubygem-protocol-http1-0.15.1-1.ph5.noarch.rpm | size : 48K , sha256 : f62b84abe1fb6e99a285fba1e3d3b01739de88397fd6960533c906863f8ae821 , build time : Tue, 19 Nov 2024 12:39:16 UTC
