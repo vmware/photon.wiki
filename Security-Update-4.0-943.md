@@ -23,7 +23,7 @@ Updates of ['glib'] packages of Photon OS have been released.
 
 ### Moderate
   
-glib - ['[CVE-2025-14087](https://nvd.nist.gov/vuln/detail/CVE-2025-14087)', '[CVE-2025-14512](https://nvd.nist.gov/vuln/detail/CVE-2025-14512)']
+glib - ['[CVE-2025-14512](https://nvd.nist.gov/vuln/detail/CVE-2025-14512)', '[CVE-2025-14087](https://nvd.nist.gov/vuln/detail/CVE-2025-14087)']
 
 ## Solution
   
