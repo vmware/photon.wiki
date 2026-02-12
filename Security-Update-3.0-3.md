@@ -37,7 +37,7 @@ python3 - ['[CVE-2018-20406](https://nvd.nist.gov/vuln/detail/CVE-2018-20406)']
   
 openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
   
-libsolv - ['[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)']
+libsolv - ['[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)']
 
 ## Solution
   

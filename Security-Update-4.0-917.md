@@ -31,7 +31,7 @@ wireshark - ['[CVE-2025-13499](https://nvd.nist.gov/vuln/detail/CVE-2025-13499)'
   
 lz4 - ['[CVE-2025-62813](https://nvd.nist.gov/vuln/detail/CVE-2025-62813)']
   
-libpng - ['[CVE-2025-64505](https://nvd.nist.gov/vuln/detail/CVE-2025-64505)', '[CVE-2025-64506](https://nvd.nist.gov/vuln/detail/CVE-2025-64506)']
+libpng - ['[CVE-2025-64506](https://nvd.nist.gov/vuln/detail/CVE-2025-64506)', '[CVE-2025-64505](https://nvd.nist.gov/vuln/detail/CVE-2025-64505)']
 
 ## Solution
   

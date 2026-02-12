@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0943
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical', 'Moderate']
   
 Issue date      : 2026-01-09
   
@@ -21,9 +21,13 @@ Affected Release: 4.0
 Updates of ['glib'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+glib - ['[CVE-2025-14087](https://nvd.nist.gov/vuln/detail/CVE-2025-14087)']
+
 ### Moderate
   
-glib - ['[CVE-2025-14512](https://nvd.nist.gov/vuln/detail/CVE-2025-14512)', '[CVE-2025-14087](https://nvd.nist.gov/vuln/detail/CVE-2025-14087)']
+glib - ['[CVE-2025-14512](https://nvd.nist.gov/vuln/detail/CVE-2025-14512)']
 
 ## Solution
   

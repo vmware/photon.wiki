@@ -27,7 +27,7 @@ netkit-telnet - ['[CVE-2022-39028](https://nvd.nist.gov/vuln/detail/CVE-2022-390
 
 ### Moderate
   
-go - ['[CVE-2023-39319](https://nvd.nist.gov/vuln/detail/CVE-2023-39319)', '[CVE-2023-39318](https://nvd.nist.gov/vuln/detail/CVE-2023-39318)']
+go - ['[CVE-2023-39318](https://nvd.nist.gov/vuln/detail/CVE-2023-39318)', '[CVE-2023-39319](https://nvd.nist.gov/vuln/detail/CVE-2023-39319)']
 
 ## Solution
   

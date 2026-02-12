@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['go', 'linux-rt', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -39,10 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
-  
-go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC
   
 linux-rt-5.10.198-1.ph4.x86_64.rpm | size : 31M , sha256 : e06581021654c48acfb7fbc7d0d5d997c87e74a22336a80fe3b96d3036ac20b3 , build time : Tue, 17 Oct 2023 04:47:35 UTC
   
@@ -67,3 +63,7 @@ linux-aws-drivers-gpu-5.10.198-1.ph4.x86_64.rpm | size : 2.3M , sha256 : ad6bce1
 linux-aws-oprofile-5.10.198-1.ph4.x86_64.rpm | size : 48K , sha256 : bdba1118cf2657893f95b7ebacdbe541cf2fc2b93a0ed69e32eb50f25a8e345e , build time : Tue, 17 Oct 2023 02:53:38 UTC
   
 linux-aws-sound-5.10.198-1.ph4.x86_64.rpm | size : 272K , sha256 : 6828a0e0fb792ba693f1f1abfe7e7abade39673b4c9a1aab878053900c2b3bc3 , build time : Tue, 17 Oct 2023 02:53:38 UTC
+  
+go-1.20.10-1.ph4.x86_64.rpm | size : 77M , sha256 : 5913d905e48e713a5bd419ea774d15f2b622be424e13c30f62361c856f5888f1 , build time : Tue, 17 Oct 2023 02:51:57 UTC
+  
+go-md2man-2.0.0-21.ph4.x86_64.rpm | size : 724K , sha256 : aab8310f52ca22f7dc65114cf17d181ad58a85aa38e46613c302e8074eea901a , build time : Tue, 17 Oct 2023 03:14:57 UTC

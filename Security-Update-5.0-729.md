@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0729
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2026-01-07
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['python3'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 python3 - ['[CVE-2025-13836](https://nvd.nist.gov/vuln/detail/CVE-2025-13836)']
 

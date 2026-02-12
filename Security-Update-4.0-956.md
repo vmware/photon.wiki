@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0956
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate', 'Low']
   
 Issue date      : 2026-02-03
   
@@ -23,17 +23,19 @@ Updates of ['expat', 'nodejs'] packages of Photon OS have been released.
 
 ### Critical
   
-expat - ['[CVE-2026-24515](https://nvd.nist.gov/vuln/detail/CVE-2026-24515)']
-  
 nodejs - ['[CVE-2025-55130](https://nvd.nist.gov/vuln/detail/CVE-2025-55130)']
 
 ### Important
   
-nodejs - ['[CVE-2026-21637](https://nvd.nist.gov/vuln/detail/CVE-2026-21637)', '[CVE-2025-55131](https://nvd.nist.gov/vuln/detail/CVE-2025-55131)', '[CVE-2025-59465](https://nvd.nist.gov/vuln/detail/CVE-2025-59465)', '[CVE-2025-59466](https://nvd.nist.gov/vuln/detail/CVE-2025-59466)']
+nodejs - ['[CVE-2025-59466](https://nvd.nist.gov/vuln/detail/CVE-2025-59466)', '[CVE-2025-59465](https://nvd.nist.gov/vuln/detail/CVE-2025-59465)', '[CVE-2026-21637](https://nvd.nist.gov/vuln/detail/CVE-2026-21637)', '[CVE-2025-55131](https://nvd.nist.gov/vuln/detail/CVE-2025-55131)']
 
 ### Moderate
   
 nodejs - ['[CVE-2025-55132](https://nvd.nist.gov/vuln/detail/CVE-2025-55132)']
+
+### Low
+  
+expat - ['[CVE-2026-24515](https://nvd.nist.gov/vuln/detail/CVE-2026-24515)']
 
 ## Solution
   
