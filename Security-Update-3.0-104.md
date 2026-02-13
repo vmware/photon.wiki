@@ -23,7 +23,7 @@ Updates of ['libvirt', 'perl', 'libjpeg-turbo'] packages of Photon OS have been 
 
 ### Important
   
-perl - ['[CVE-2020-10543](https://nvd.nist.gov/vuln/detail/CVE-2020-10543)', '[CVE-2020-12723](https://nvd.nist.gov/vuln/detail/CVE-2020-12723)', '[CVE-2020-10878](https://nvd.nist.gov/vuln/detail/CVE-2020-10878)']
+perl - ['[CVE-2020-10878](https://nvd.nist.gov/vuln/detail/CVE-2020-10878)', '[CVE-2020-12723](https://nvd.nist.gov/vuln/detail/CVE-2020-12723)', '[CVE-2020-10543](https://nvd.nist.gov/vuln/detail/CVE-2020-10543)']
   
 libjpeg-turbo - ['[CVE-2020-13790](https://nvd.nist.gov/vuln/detail/CVE-2020-13790)']
 

@@ -27,7 +27,7 @@ haproxy - ['[CVE-2022-0711](https://nvd.nist.gov/vuln/detail/CVE-2022-0711)']
 
 ### Moderate
   
-vim - ['[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', '[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)', '[CVE-2022-0714](https://nvd.nist.gov/vuln/detail/CVE-2022-0714)']
+vim - ['[CVE-2022-0319](https://nvd.nist.gov/vuln/detail/CVE-2022-0319)', '[CVE-2021-4193](https://nvd.nist.gov/vuln/detail/CVE-2021-4193)', '[CVE-2022-0714](https://nvd.nist.gov/vuln/detail/CVE-2022-0714)']
   
 bluez - ['[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)']
   

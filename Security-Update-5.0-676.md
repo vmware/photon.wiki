@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openjdk21', 'runc', 'openjdk11', 'Linux-PAM', 'redis'] packages of Photon OS have been released.
+Updates of ['openjdk21', 'runc', 'redis', 'openjdk11', 'Linux-PAM'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,21 +29,21 @@ redis - ['[CVE-2025-27151](https://nvd.nist.gov/vuln/detail/CVE-2025-27151)', '[
   
 openjdk21 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
   
-runc - ['[CVE-2025-31133](https://nvd.nist.gov/vuln/detail/CVE-2025-31133)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565)', '[CVE-2025-52881](https://nvd.nist.gov/vuln/detail/CVE-2025-52881)']
+runc - ['[CVE-2025-52881](https://nvd.nist.gov/vuln/detail/CVE-2025-52881)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2025-31133](https://nvd.nist.gov/vuln/detail/CVE-2025-31133)', '[CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565)']
+  
+redis - ['[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)', '[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)']
   
 openjdk11 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
   
 Linux-PAM - ['[CVE-2024-10963](https://nvd.nist.gov/vuln/detail/CVE-2024-10963)']
-  
-redis - ['[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)']
 
 ### Moderate
   
 openjdk21 - ['[CVE-2025-53057](https://nvd.nist.gov/vuln/detail/CVE-2025-53057)']
   
-openjdk11 - ['[CVE-2025-53057](https://nvd.nist.gov/vuln/detail/CVE-2025-53057)']
-  
 redis - ['[CVE-2024-51741](https://nvd.nist.gov/vuln/detail/CVE-2024-51741)']
+  
+openjdk11 - ['[CVE-2025-53057](https://nvd.nist.gov/vuln/detail/CVE-2025-53057)']
 
 ### Low
   
@@ -69,6 +69,8 @@ runc-1.2.8-1.ph5.x86_64.rpm | size : 3.9M , sha256 : 327d0e44cfc8586734c4d4f37c1
   
 runc-doc-1.2.8-1.ph5.x86_64.rpm | size : 20K , sha256 : 94d6aa8987ab964ba3b37c6f86e91446d58f5ae674e94a4b4cd58dbea454e987 , build time : Wed, 12 Nov 2025 12:42:21 UTC
   
+redis-7.2.11-1.ph5.x86_64.rpm | size : 1.8M , sha256 : 73a6ef9b25c5c11ccf128174005297908b8615d547c066ac1a4ef2341267da61 , build time : Wed, 12 Nov 2025 12:45:12 UTC
+  
 openjdk11-11.0.29-1.ph5.x86_64.rpm | size : 3.2M , sha256 : 8737396ba72c2a0da21e02a993593986f7f9c6fd7b898df3856681eec0f1d726 , build time : Wed, 12 Nov 2025 12:45:18 UTC
   
 openjdk11-doc-11.0.29-1.ph5.x86_64.rpm | size : 4.3M , sha256 : 15cce1952bafef6334bc831cf99e1a6cc714b67eaba8bbac541dc5b3ff5a625c , build time : Wed, 12 Nov 2025 12:45:18 UTC
@@ -82,5 +84,3 @@ Linux-PAM-1.5.3-9.ph5.x86_64.rpm | size : 372K , sha256 : 4f62187c6f48f842c9335a
 Linux-PAM-devel-1.5.3-9.ph5.x86_64.rpm | size : 108K , sha256 : 5a42207bb6c09142dcd4c6d1d15fa1baa598c6488da97d81aeefb6aaba777d47 , build time : Wed, 12 Nov 2025 12:42:19 UTC
   
 Linux-PAM-lang-1.5.3-9.ph5.x86_64.rpm | size : 120K , sha256 : 5e1dbefc1e7d8b533a2745782de7e100f07bb87435c58f788c9043a027284e86 , build time : Wed, 12 Nov 2025 12:42:19 UTC
-  
-redis-7.2.11-1.ph5.x86_64.rpm | size : 1.8M , sha256 : 73a6ef9b25c5c11ccf128174005297908b8615d547c066ac1a4ef2341267da61 , build time : Wed, 12 Nov 2025 12:45:12 UTC
