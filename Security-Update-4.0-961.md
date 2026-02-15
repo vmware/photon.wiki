@@ -23,11 +23,11 @@ Updates of ['openjdk21'] packages of Photon OS have been released.
 
 ### Important
   
-openjdk21 - ['[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)', '[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)']
+openjdk21 - ['[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)', '[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)']
 
 ### Moderate
   
-openjdk21 - ['[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)', '[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)']
+openjdk21 - ['[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)', '[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)']
 
 ## Solution
   

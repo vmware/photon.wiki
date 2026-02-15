@@ -23,7 +23,7 @@ Updates of ['gstreamer'] packages of Photon OS have been released.
 
 ### Important
   
-gstreamer - ['[CVE-2022-1925](https://nvd.nist.gov/vuln/detail/CVE-2022-1925)', '[CVE-2022-1924](https://nvd.nist.gov/vuln/detail/CVE-2022-1924)', '[CVE-2021-3498](https://nvd.nist.gov/vuln/detail/CVE-2021-3498)', '[CVE-2021-3497](https://nvd.nist.gov/vuln/detail/CVE-2021-3497)', '[CVE-2022-1920](https://nvd.nist.gov/vuln/detail/CVE-2022-1920)', '[CVE-2022-1922](https://nvd.nist.gov/vuln/detail/CVE-2022-1922)', '[CVE-2022-1923](https://nvd.nist.gov/vuln/detail/CVE-2022-1923)', '[CVE-2022-2122](https://nvd.nist.gov/vuln/detail/CVE-2022-2122)', '[CVE-2022-1921](https://nvd.nist.gov/vuln/detail/CVE-2022-1921)']
+gstreamer - ['[CVE-2021-3498](https://nvd.nist.gov/vuln/detail/CVE-2021-3498)', '[CVE-2022-1922](https://nvd.nist.gov/vuln/detail/CVE-2022-1922)', '[CVE-2021-3497](https://nvd.nist.gov/vuln/detail/CVE-2021-3497)', '[CVE-2022-1920](https://nvd.nist.gov/vuln/detail/CVE-2022-1920)', '[CVE-2022-1921](https://nvd.nist.gov/vuln/detail/CVE-2022-1921)', '[CVE-2022-1924](https://nvd.nist.gov/vuln/detail/CVE-2022-1924)', '[CVE-2022-2122](https://nvd.nist.gov/vuln/detail/CVE-2022-2122)', '[CVE-2022-1923](https://nvd.nist.gov/vuln/detail/CVE-2022-1923)', '[CVE-2022-1925](https://nvd.nist.gov/vuln/detail/CVE-2022-1925)']
 
 ### Moderate
   
