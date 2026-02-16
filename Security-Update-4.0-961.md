@@ -27,7 +27,7 @@ openjdk21 - ['[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)'
 
 ### Moderate
   
-openjdk21 - ['[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)', '[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)']
+openjdk21 - ['[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)', '[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)']
 
 ## Solution
   
