@@ -23,7 +23,7 @@ Updates of ['kubernetes'] packages of Photon OS have been released.
 
 ### Moderate
   
-kubernetes - ['[CVE-2025-1767](https://nvd.nist.gov/vuln/detail/CVE-2025-1767)', '[CVE-2025-5187](https://nvd.nist.gov/vuln/detail/CVE-2025-5187)']
+kubernetes - ['[CVE-2025-5187](https://nvd.nist.gov/vuln/detail/CVE-2025-5187)', '[CVE-2025-1767](https://nvd.nist.gov/vuln/detail/CVE-2025-1767)']
 
 ### Low
   

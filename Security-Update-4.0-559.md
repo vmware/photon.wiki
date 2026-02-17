@@ -23,11 +23,11 @@ Updates of ['linux-secure', 'linux-aws', 'openssl', 'linux-rt'] packages of Phot
 
 ### Important
   
-linux-secure - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)']
+linux-secure - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
-linux-aws - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)']
+linux-aws - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
   
-linux-rt - ['[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)']
+linux-rt - ['[CVE-2023-46838](https://nvd.nist.gov/vuln/detail/CVE-2023-46838)', '[CVE-2024-0646](https://nvd.nist.gov/vuln/detail/CVE-2024-0646)', '[CVE-2023-6536](https://nvd.nist.gov/vuln/detail/CVE-2023-6536)', '[CVE-2023-6040](https://nvd.nist.gov/vuln/detail/CVE-2023-6040)']
 
 ### Moderate
   

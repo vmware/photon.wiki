@@ -23,7 +23,7 @@ Updates of ['apache-tomcat9', 'chromium'] packages of Photon OS have been releas
 
 ### Critical
   
-apache-tomcat9 - ['[CVE-2024-50379](https://nvd.nist.gov/vuln/detail/CVE-2024-50379)', '[CVE-2024-56337](https://nvd.nist.gov/vuln/detail/CVE-2024-56337)']
+apache-tomcat9 - ['[CVE-2024-56337](https://nvd.nist.gov/vuln/detail/CVE-2024-56337)', '[CVE-2024-50379](https://nvd.nist.gov/vuln/detail/CVE-2024-50379)']
 
 ### Important
   

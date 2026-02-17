@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'libarchive', 'krb5'] packages of Photon OS have been released.
+Updates of ['linux', 'krb5', 'linux-esx', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -140,6 +140,12 @@ linux-rt-stalld-ebpf-plugin-6.1.141-4.ph5.x86_64.rpm | size : 104K , sha256 : 12
   
 linux-tools-6.1.141-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 1135e1632843ef567c4bcb68f783c37bd595117ab5fde1e9c2f8b7edfdd2f7db , build time : Tue, 01 Jul 2025 11:07:42 UTC
   
+krb5-1.20.2-7.ph5.x86_64.rpm | size : 1.2M , sha256 : eafdd256d041f3e31a3ef450f9037d558d4bd6921bf852d0e631b3f3c88760ed , build time : Tue, 01 Jul 2025 11:05:15 UTC
+  
+krb5-devel-1.20.2-7.ph5.x86_64.rpm | size : 140K , sha256 : e34935dbf8abfc0f92bd454c32e301242bb2ae0d4ed73f6f902c23bfa3507589 , build time : Tue, 01 Jul 2025 11:05:15 UTC
+  
+krb5-lang-1.20.2-7.ph5.x86_64.rpm | size : 64K , sha256 : 62039113c2ee02ab54e0d40ed5ea8072bf2930dbaec11ded738fdcc3cdafc37b , build time : Tue, 01 Jul 2025 11:05:15 UTC
+  
 linux-esx-6.1.141-5.ph5.x86_64.rpm | size : 17M , sha256 : 07e8a99438be47bb2e4187c41fccf8caa7982536f178ac8e78559276fc985c71 , build time : Tue, 01 Jul 2025 11:07:41 UTC
   
 linux-esx-devel-6.1.141-5.ph5.x86_64.rpm | size : 12M , sha256 : a20ebce0fe0b5360aa4b6907094f064d62f3e73c683f3d980e49cd1a726390d6 , build time : Tue, 01 Jul 2025 11:07:41 UTC
@@ -161,9 +167,3 @@ linux-esx-drivers-intel-ice-docs-1.13.7-6.0601141005.ph5.x86_64.rpm | size : 12K
 libarchive-3.7.1-7.ph5.x86_64.rpm | size : 384K , sha256 : 90c60a88831bace07ee9e6ab38dd151f4fcfd98e4f69a35aef91eabf6457f2ee , build time : Tue, 01 Jul 2025 11:05:15 UTC
   
 libarchive-devel-3.7.1-7.ph5.x86_64.rpm | size : 172K , sha256 : 8fe89558552a9eba197b0d4a6629fb223cf01a15313cced24accc37069a2fb9f , build time : Tue, 01 Jul 2025 11:05:15 UTC
-  
-krb5-1.20.2-7.ph5.x86_64.rpm | size : 1.2M , sha256 : eafdd256d041f3e31a3ef450f9037d558d4bd6921bf852d0e631b3f3c88760ed , build time : Tue, 01 Jul 2025 11:05:15 UTC
-  
-krb5-devel-1.20.2-7.ph5.x86_64.rpm | size : 140K , sha256 : e34935dbf8abfc0f92bd454c32e301242bb2ae0d4ed73f6f902c23bfa3507589 , build time : Tue, 01 Jul 2025 11:05:15 UTC
-  
-krb5-lang-1.20.2-7.ph5.x86_64.rpm | size : 64K , sha256 : 62039113c2ee02ab54e0d40ed5ea8072bf2930dbaec11ded738fdcc3cdafc37b , build time : Tue, 01 Jul 2025 11:05:15 UTC

@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['redis', 'libxml2', 'libvirt', 'linux', 'mozjs'] packages of Photon OS have been released.
+Updates of ['libxml2', 'redis', 'libvirt', 'linux', 'mozjs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)']
   
-mozjs - ['[CVE-2021-23960](https://nvd.nist.gov/vuln/detail/CVE-2021-23960)', '[CVE-2021-23954](https://nvd.nist.gov/vuln/detail/CVE-2021-23954)', '[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)']
+mozjs - ['[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)', '[CVE-2021-23954](https://nvd.nist.gov/vuln/detail/CVE-2021-23954)', '[CVE-2021-23960](https://nvd.nist.gov/vuln/detail/CVE-2021-23960)']
 
 ### Moderate
   
@@ -44,11 +44,11 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-redis-7.0.12-2.ph4.x86_64.rpm | size : 1.4M , sha256 : 1eed12cf68df9338523ad415f44be24ae39517d59d6da23b6622d8c47f10ce4c , build time : Tue, 12 Sep 2023 21:29:54 UTC
-  
 libxml2-2.9.12-11.ph4.x86_64.rpm | size : 640K , sha256 : a468ac82bdb6f9ff3c767cd364892d032abbb084d57cb188922431206bb92eec , build time : Tue, 12 Sep 2023 21:27:59 UTC
   
 libxml2-devel-2.9.12-11.ph4.x86_64.rpm | size : 628K , sha256 : 0cfe265f406dcec60417a2324a3ab9ac2dc648b0a165ab160119daf8c79760c2 , build time : Tue, 12 Sep 2023 21:27:59 UTC
+  
+redis-7.0.12-2.ph4.x86_64.rpm | size : 1.4M , sha256 : 1eed12cf68df9338523ad415f44be24ae39517d59d6da23b6622d8c47f10ce4c , build time : Tue, 12 Sep 2023 21:29:54 UTC
   
 libvirt-7.10.0-6.ph4.x86_64.rpm | size : 2.6M , sha256 : 8a66870d17b4f48fdbc827660fae52ce6d8122e78049017d2623e5dcd6022ceb , build time : Tue, 12 Sep 2023 21:57:03 UTC
   
