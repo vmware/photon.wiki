@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'traceroute', 'linux-secure', 'linux', 'coredns', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['coredns', 'linux-esx', 'traceroute', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -26,6 +26,8 @@ Updates of ['linux-esx', 'traceroute', 'linux-secure', 'linux', 'coredns', 'linu
 coredns - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Moderate
+  
+coredns - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
   
 linux-esx - ['[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)']
   
@@ -35,8 +37,6 @@ linux-secure - ['[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)
   
 linux - ['[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)']
   
-coredns - ['[CVE-2023-32082](https://nvd.nist.gov/vuln/detail/CVE-2023-32082)']
-  
 linux-rt - ['[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)']
 
 ## Solution
@@ -45,6 +45,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+coredns-1.11.1-1.ph5.x86_64.rpm | size : 12M , sha256 : f3e27880fda31b004d471c74d2b2cb07f0f365608771644b2175ab54875842ab , build time : Fri, 03 Nov 2023 15:58:49 UTC
   
 linux-esx-6.1.60-4.ph5.x86_64.rpm | size : 17M , sha256 : 59d660b0ed3d21b3e40a8010c30100ab28c7b22d0eaa4d62b6667e0b112ddc8c , build time : Fri, 03 Nov 2023 17:41:38 UTC
   
@@ -91,8 +93,6 @@ linux-secure-devel-6.1.60-5.ph5.x86_64.rpm | size : 12M , sha256 : 463e8c48bf0bf
 linux-secure-docs-6.1.60-5.ph5.x86_64.rpm | size : 9.3M , sha256 : b006eb5e0a211b9976711a9263f5af17898a48a76e66f032d8f406ec67345df5 , build time : Fri, 03 Nov 2023 15:58:46 UTC
   
 linux-tools-6.1.60-4.ph5.x86_64.rpm | size : 2.2M , sha256 : 2626885653a6cde32254761f7e59b647136c1324ae60f6b4b83e0180e4a34edc , build time : Fri, 03 Nov 2023 15:59:05 UTC
-  
-coredns-1.11.1-1.ph5.x86_64.rpm | size : 12M , sha256 : f3e27880fda31b004d471c74d2b2cb07f0f365608771644b2175ab54875842ab , build time : Fri, 03 Nov 2023 15:58:49 UTC
   
 linux-rt-6.1.60-4.ph5.x86_64.rpm | size : 34M , sha256 : 26e9e0244a7677d3303e94dcb53e2bed1441d0c2db51ba7b5672b57103bbaca7 , build time : Fri, 03 Nov 2023 17:41:57 UTC
   

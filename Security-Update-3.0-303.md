@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['consul', 'haproxy', 'kubernetes', 'libsepol', 'libtiff'] packages of Photon OS have been released.
+Updates of ['haproxy', 'consul', 'kubernetes', 'libsepol', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-consul - ['[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)', '[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)']
-  
 haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']
+  
+consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
   
 kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)']
 
@@ -37,7 +37,7 @@ libtiff - ['[CVE-2020-35521](https://nvd.nist.gov/vuln/detail/CVE-2020-35521)', 
 
 ### Low
   
-libsepol - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)']
+libsepol - ['[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)']
 
 ## Solution
   
@@ -45,11 +45,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
-  
 haproxy-2.2.6-3.ph3.x86_64.rpm | size : 1.1M , sha256 : d1ce25408354c7e48fa58e37975bd0306539f97d07c3a9ba3381be651a7784d9 , build time : Wed, 22 Sep 2021 02:18:43 UTC
   
 haproxy-doc-2.2.6-3.ph3.x86_64.rpm | size : 436K , sha256 : 8545e74f580dc81b27e544656ab108a75d2da169f9d30a378d45ffd103b62a49 , build time : Wed, 22 Sep 2021 02:18:43 UTC
+  
+consul-1.8.14-3.ph3.x86_64.rpm | size : 20M , sha256 : b684b1de7d2db83450f27dd52d1e440a8b21c2319dbbdd7996932cb48a98b750 , build time : Wed, 22 Sep 2021 02:19:41 UTC
   
 kubernetes-1.18.19-7.ph3.x86_64.rpm | size : 128M , sha256 : ec432c6de9621ddf628f27417f7575acddff0210d8bc3c97190e84db8c33e916 , build time : Wed, 22 Sep 2021 02:23:34 UTC
   
