@@ -18,35 +18,47 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-secure', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
-  
-linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
+linux-esx - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
 linux-secure - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
   
-linux-esx - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
+linux - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
+  
+linux-rt - ['[CVE-2024-23307](https://nvd.nist.gov/vuln/detail/CVE-2024-23307)']
 
 ### Moderate
+  
+linux-esx - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
+  
+linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
 linux - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
   
 linux-rt - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
-  
-linux-secure - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
-  
-linux-esx - ['[CVE-2024-22099](https://nvd.nist.gov/vuln/detail/CVE-2024-22099)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-secure', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-6.1.79-2.ph5.x86_64.rpm | size : 17M , sha256 : 7b6840739224f87050f15b60e87a40d198ae8c736e0146bb77650c1137dfce54 , build time : Sat, 16 Mar 2024 03:18:37 UTC
+  
+linux-esx-devel-6.1.79-2.ph5.x86_64.rpm | size : 12M , sha256 : 956f37b782408b80c4c1b683aefc19df157319d6c5f7d0a01a478636b2dd33f8 , build time : Fri, 15 Mar 2024 19:16:24 UTC
+  
+linux-esx-docs-6.1.79-2.ph5.x86_64.rpm | size : 9.3M , sha256 : ead6dc277993ef6db17afd602de29a78e0f08958dddf29c42512c1c57d3f74fb , build time : Fri, 15 Mar 2024 19:16:24 UTC
+  
+linux-secure-6.1.79-3.ph5.x86_64.rpm | size : 30M , sha256 : a46a7100296ed397a85f39ebf48c125bb77c3446574b9459f5b8d6165c0e77b0 , build time : Sat, 16 Mar 2024 03:19:45 UTC
+  
+linux-secure-devel-6.1.79-3.ph5.x86_64.rpm | size : 12M , sha256 : a565380d7e7bec44ec7fb3d5e50e23af512bd3357e6f7d0e8aaf4376ca7f8a12 , build time : Fri, 15 Mar 2024 19:17:40 UTC
+  
+linux-secure-docs-6.1.79-3.ph5.x86_64.rpm | size : 9.3M , sha256 : d3028defdc12cf677fe92732e1cb5952277f5cacb639212f121654ed41a24fb4 , build time : Fri, 15 Mar 2024 19:17:40 UTC
   
 linux-6.1.79-2.ph5.x86_64.rpm | size : 36M , sha256 : 27340c4c95a885402c95ca569d8648dbcb82ae34e45fedd03ec297172a7a36b9 , build time : Sat, 16 Mar 2024 03:19:13 UTC
   
@@ -169,15 +181,3 @@ linux-rt-drivers-intel-ice-docs-1.13.7-1.0601079003.ph5.x86_64.rpm | size : 12K 
 linux-rt-drivers-intel-ice-docs-1.9.11-1.0601079003.ph5.x86_64.rpm | size : 12K , sha256 : 5c5892544aa27ec66985af5d9c1b7e7ef89f56c95d604bc26a74ec2dfd60577a , build time : Fri, 15 Mar 2024 20:37:59 UTC
   
 linux-rt-stalld-ebpf-plugin-6.1.79-3.ph5.x86_64.rpm | size : 92K , sha256 : 2f73a0914ddf0d4901eb0fe822e08df2179da6e7615b0748a03f68eb8213a8a5 , build time : Fri, 15 Mar 2024 19:18:54 UTC
-  
-linux-secure-6.1.79-3.ph5.x86_64.rpm | size : 30M , sha256 : a46a7100296ed397a85f39ebf48c125bb77c3446574b9459f5b8d6165c0e77b0 , build time : Sat, 16 Mar 2024 03:19:45 UTC
-  
-linux-secure-devel-6.1.79-3.ph5.x86_64.rpm | size : 12M , sha256 : a565380d7e7bec44ec7fb3d5e50e23af512bd3357e6f7d0e8aaf4376ca7f8a12 , build time : Fri, 15 Mar 2024 19:17:40 UTC
-  
-linux-secure-docs-6.1.79-3.ph5.x86_64.rpm | size : 9.3M , sha256 : d3028defdc12cf677fe92732e1cb5952277f5cacb639212f121654ed41a24fb4 , build time : Fri, 15 Mar 2024 19:17:40 UTC
-  
-linux-esx-6.1.79-2.ph5.x86_64.rpm | size : 17M , sha256 : 7b6840739224f87050f15b60e87a40d198ae8c736e0146bb77650c1137dfce54 , build time : Sat, 16 Mar 2024 03:18:37 UTC
-  
-linux-esx-devel-6.1.79-2.ph5.x86_64.rpm | size : 12M , sha256 : 956f37b782408b80c4c1b683aefc19df157319d6c5f7d0a01a478636b2dd33f8 , build time : Fri, 15 Mar 2024 19:16:24 UTC
-  
-linux-esx-docs-6.1.79-2.ph5.x86_64.rpm | size : 9.3M , sha256 : ead6dc277993ef6db17afd602de29a78e0f08958dddf29c42512c1c57d3f74fb , build time : Fri, 15 Mar 2024 19:16:24 UTC
