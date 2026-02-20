@@ -29,17 +29,17 @@ netkit-telnet - ['[CVE-2020-10188](https://nvd.nist.gov/vuln/detail/CVE-2020-101
   
 docker-compose - ['[CVE-2025-62725](https://nvd.nist.gov/vuln/detail/CVE-2025-62725)']
   
-linux - ['[CVE-2025-40070](https://nvd.nist.gov/vuln/detail/CVE-2025-40070)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40018](https://nvd.nist.gov/vuln/detail/CVE-2025-40018)', '[CVE-2025-40030](https://nvd.nist.gov/vuln/detail/CVE-2025-40030)', '[CVE-2025-40044](https://nvd.nist.gov/vuln/detail/CVE-2025-40044)', '[CVE-2025-40055](https://nvd.nist.gov/vuln/detail/CVE-2025-40055)', '[CVE-2025-40053](https://nvd.nist.gov/vuln/detail/CVE-2025-40053)', '[CVE-2025-40027](https://nvd.nist.gov/vuln/detail/CVE-2025-40027)', '[CVE-2025-40088](https://nvd.nist.gov/vuln/detail/CVE-2025-40088)']
+linux - ['[CVE-2025-40018](https://nvd.nist.gov/vuln/detail/CVE-2025-40018)', '[CVE-2025-40030](https://nvd.nist.gov/vuln/detail/CVE-2025-40030)', '[CVE-2025-40070](https://nvd.nist.gov/vuln/detail/CVE-2025-40070)', '[CVE-2025-40088](https://nvd.nist.gov/vuln/detail/CVE-2025-40088)', '[CVE-2025-40055](https://nvd.nist.gov/vuln/detail/CVE-2025-40055)', '[CVE-2025-40044](https://nvd.nist.gov/vuln/detail/CVE-2025-40044)', '[CVE-2025-40027](https://nvd.nist.gov/vuln/detail/CVE-2025-40027)', '[CVE-2025-40053](https://nvd.nist.gov/vuln/detail/CVE-2025-40053)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)']
 
 ### Moderate
   
-linux - ['[CVE-2025-40105](https://nvd.nist.gov/vuln/detail/CVE-2025-40105)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2023-53498](https://nvd.nist.gov/vuln/detail/CVE-2023-53498)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-22058](https://nvd.nist.gov/vuln/detail/CVE-2025-22058)', '[CVE-2025-40019](https://nvd.nist.gov/vuln/detail/CVE-2025-40019)', '[CVE-2025-40048](https://nvd.nist.gov/vuln/detail/CVE-2025-40048)', '[CVE-2025-40081](https://nvd.nist.gov/vuln/detail/CVE-2025-40081)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-40042](https://nvd.nist.gov/vuln/detail/CVE-2025-40042)', '[CVE-2025-40026](https://nvd.nist.gov/vuln/detail/CVE-2025-40026)', '[CVE-2025-40029](https://nvd.nist.gov/vuln/detail/CVE-2025-40029)']
+linux - ['[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-40048](https://nvd.nist.gov/vuln/detail/CVE-2025-40048)', '[CVE-2023-53498](https://nvd.nist.gov/vuln/detail/CVE-2023-53498)', '[CVE-2025-40105](https://nvd.nist.gov/vuln/detail/CVE-2025-40105)', '[CVE-2025-40019](https://nvd.nist.gov/vuln/detail/CVE-2025-40019)', '[CVE-2025-40026](https://nvd.nist.gov/vuln/detail/CVE-2025-40026)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-40081](https://nvd.nist.gov/vuln/detail/CVE-2025-40081)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40042](https://nvd.nist.gov/vuln/detail/CVE-2025-40042)', '[CVE-2025-22058](https://nvd.nist.gov/vuln/detail/CVE-2025-22058)', '[CVE-2025-40029](https://nvd.nist.gov/vuln/detail/CVE-2025-40029)']
 
 ### Low
   
 netkit-telnet - ['[CVE-2004-0911](https://nvd.nist.gov/vuln/detail/CVE-2004-0911)']
   
-linux - ['[CVE-2025-40035](https://nvd.nist.gov/vuln/detail/CVE-2025-40035)', '[CVE-2025-40078](https://nvd.nist.gov/vuln/detail/CVE-2025-40078)', '[CVE-2025-40049](https://nvd.nist.gov/vuln/detail/CVE-2025-40049)']
+linux - ['[CVE-2025-40078](https://nvd.nist.gov/vuln/detail/CVE-2025-40078)', '[CVE-2025-40035](https://nvd.nist.gov/vuln/detail/CVE-2025-40035)', '[CVE-2025-40049](https://nvd.nist.gov/vuln/detail/CVE-2025-40049)']
 
 ## Solution
   

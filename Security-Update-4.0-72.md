@@ -23,7 +23,7 @@ Updates of ['python3-lxml'] packages of Photon OS have been released.
 
 ### Moderate
   
-python3-lxml - ['[CVE-2021-28957](https://nvd.nist.gov/vuln/detail/CVE-2021-28957)', '[CVE-2020-27783](https://nvd.nist.gov/vuln/detail/CVE-2020-27783)']
+python3-lxml - ['[CVE-2020-27783](https://nvd.nist.gov/vuln/detail/CVE-2020-27783)', '[CVE-2021-28957](https://nvd.nist.gov/vuln/detail/CVE-2021-28957)']
 
 ## Solution
   
