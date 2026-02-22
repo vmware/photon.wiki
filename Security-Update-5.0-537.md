@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['cpio', 'wireshark', 'apache-tomcat10', 'kafka', 'apache-tomcat9'] packages of Photon OS have been released.
+Updates of ['cpio', 'wireshark', 'apache-tomcat10', 'apache-tomcat9', 'kafka'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-apache-tomcat10 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)']
-  
-kafka - ['[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)', '[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)']
+apache-tomcat10 - ['[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)', '[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)']
   
 apache-tomcat9 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)']
+  
+kafka - ['[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)', '[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)']
 
 ### Moderate
   
@@ -53,8 +53,8 @@ apache-tomcat10-10.1.42-1.ph5.noarch.rpm | size : 11M , sha256 : c2438cfe8abc97d
   
 apache-tomcat10-webapps-10.1.42-1.ph5.noarch.rpm | size : 104K , sha256 : ef73665bbb3f4ee63ae3720fc86aaeebb805fb91527fb821575ecbe5025ae758 , build time : Mon, 23 Jun 2025 07:21:21 UTC
   
-kafka-3.9.1-1.ph5.x86_64.rpm | size : 119M , sha256 : 97aa4002895224956e870433d933a681569928f2e772293f1bc9ea37a255cdba , build time : Mon, 23 Jun 2025 07:22:29 UTC
-  
 apache-tomcat9-9.0.106-1.ph5.noarch.rpm | size : 9.1M , sha256 : 3f853263e456854b5bc118d5b9742fa1b596e31470ca8308386b88483f113db6 , build time : Mon, 23 Jun 2025 07:21:21 UTC
   
 apache-tomcat9-webapps-9.0.106-1.ph5.noarch.rpm | size : 104K , sha256 : ccd400847aaebace5fe494a0b80e22ff125462d6b52996f946fe362b97fb00b1 , build time : Mon, 23 Jun 2025 07:21:21 UTC
+  
+kafka-3.9.1-1.ph5.x86_64.rpm | size : 119M , sha256 : 97aa4002895224956e870433d933a681569928f2e772293f1bc9ea37a255cdba , build time : Mon, 23 Jun 2025 07:22:29 UTC

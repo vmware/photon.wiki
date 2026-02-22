@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'glibc'] packages of Photon OS have been released.
+Updates of ['linux', 'glibc', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,7 +35,7 @@ linux-rt - ['[CVE-2021-3573](https://nvd.nist.gov/vuln/detail/CVE-2021-3573)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'glibc'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'glibc', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-4.19.190-3.ph3.x86_64.rpm | size : 22M , sha256 : f7df9d1b372603f1c6a6af60537b911163a5f57f512fb0d370e904fa321f3ef1 , build time : Tue, 08 Jun 2021 18:57:11 UTC
@@ -64,12 +64,6 @@ linux-rt-docs-4.19.190-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 8e1ebce81787392
   
 linux-tools-4.19.190-3.ph3.x86_64.rpm | size : 9.8M , sha256 : 29f0b753ac4634209ef738f97744daed9e4496e61744c78a85dba2c0f62d2c78 , build time : Tue, 08 Jun 2021 17:59:52 UTC
   
-linux-rt-4.19.190-5.ph3.x86_64.rpm | size : 22M , sha256 : 5019eb917f37b7904fde7b14e218c155a8be0809d88854fcdd9ff3cdd5438a24 , build time : Tue, 08 Jun 2021 18:57:10 UTC
-  
-linux-rt-devel-4.19.190-5.ph3.x86_64.rpm | size : 13M , sha256 : 2c04903a3eae0a4f593219749e959334e68b87642ee16117792a9d9e7fb60fd3 , build time : Tue, 08 Jun 2021 17:55:53 UTC
-  
-linux-rt-docs-4.19.190-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 8e1ebce8178739213b224882b1ee50d0da66fbf19f6d452ed783b3fef5f500e1 , build time : Tue, 08 Jun 2021 17:55:53 UTC
-  
 glibc-2.28-13.ph3.x86_64.rpm | size : 3.9M , sha256 : 23dd3e8b0ecdd462927ebf3d6e15b86a919af09b6c8d7438cf4977090a947ef4 , build time : Tue, 08 Jun 2021 17:30:04 UTC
   
 glibc-devel-2.28-13.ph3.x86_64.rpm | size : 3.0M , sha256 : 1767b496383a179d1e078f455637a362c839284e92f3910f47a6ffc707f0b3c3 , build time : Tue, 08 Jun 2021 17:30:04 UTC
@@ -83,3 +77,9 @@ glibc-lang-2.28-13.ph3.x86_64.rpm | size : 1.4M , sha256 : 829f7e1065c5a49ec7a90
 glibc-nscd-2.28-13.ph3.x86_64.rpm | size : 80K , sha256 : 08b768409c2a6ab94503522ea83c3a82cc5eefb66909473366aceb988f8c9411 , build time : Tue, 08 Jun 2021 17:30:04 UTC
   
 glibc-tools-2.28-13.ph3.x86_64.rpm | size : 356K , sha256 : cccb58ace677088fb44a44b1b72ade6c89670820ecb9b9d2657a93fbb1b9c1e1 , build time : Tue, 08 Jun 2021 17:30:04 UTC
+  
+linux-rt-4.19.190-5.ph3.x86_64.rpm | size : 22M , sha256 : 5019eb917f37b7904fde7b14e218c155a8be0809d88854fcdd9ff3cdd5438a24 , build time : Tue, 08 Jun 2021 18:57:10 UTC
+  
+linux-rt-devel-4.19.190-5.ph3.x86_64.rpm | size : 13M , sha256 : 2c04903a3eae0a4f593219749e959334e68b87642ee16117792a9d9e7fb60fd3 , build time : Tue, 08 Jun 2021 17:55:53 UTC
+  
+linux-rt-docs-4.19.190-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 8e1ebce8178739213b224882b1ee50d0da66fbf19f6d452ed783b3fef5f500e1 , build time : Tue, 08 Jun 2021 17:55:53 UTC
