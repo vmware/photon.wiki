@@ -23,7 +23,7 @@ Updates of ['python3', 'openvswitch', 'redis', 'syslog-ng', 'apache-tomcat'] pac
 
 ### Important
   
-python3 - ['[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)', '[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)', '[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)']
+python3 - ['[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)', '[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)', '[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)']
   
 openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
   
