@@ -18,10 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['strongswan', 'containerd', 'libksba', 'emacs', 'apr', 'libtar'] packages of Photon OS have been released.
+Updates of ['containerd', 'libtar', 'strongswan', 'libksba', 'emacs', 'apr'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
+  
+libtar - ['[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)']
   
 strongswan - ['[CVE-2023-26463](https://nvd.nist.gov/vuln/detail/CVE-2023-26463)']
   
@@ -30,16 +32,14 @@ libksba - ['[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)']
 emacs - ['[CVE-2022-48337](https://nvd.nist.gov/vuln/detail/CVE-2022-48337)']
   
 apr - ['[CVE-2022-24963](https://nvd.nist.gov/vuln/detail/CVE-2022-24963)']
-  
-libtar - ['[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)']
 
 ### Important
   
 containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
   
-emacs - ['[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', '[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)']
+libtar - ['[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)']
   
-libtar - ['[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']
+emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)', '[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)']
 
 ### Moderate
   
@@ -51,13 +51,17 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-strongswan-5.9.8-3.ph5.x86_64.rpm | size : 1.2M , sha256 : d849d8a1ea5d9c60a2b7f692aa92f699fd65d1270ed7cb161a4ff410048f6826 , build time : Tue, 23 May 2023 19:33:12 UTC
-  
 containerd-1.6.21-1.ph5.x86_64.rpm | size : 24M , sha256 : 2d328c2fed75f3bea3c57c5baf6dde151123450a53335bafb396c8bfea3c9c4c , build time : Tue, 23 May 2023 19:33:17 UTC
   
 containerd-doc-1.6.21-1.ph5.x86_64.rpm | size : 20K , sha256 : d90deedf5925bdb81bec059411af6ebd10f25c2d72e2d737a5c97cc61c5b7c9d , build time : Tue, 23 May 2023 19:33:17 UTC
   
 containerd-extras-1.6.21-1.ph5.x86_64.rpm | size : 12M , sha256 : b934dd1e677c354c483634711265fed783b1c69110ecd8979a08f322596f49a3 , build time : Tue, 23 May 2023 19:33:17 UTC
+  
+libtar-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 548d211ab40c8a94895458cc992c00e7769dcdb814fb1a358014749c9cf0239e , build time : Tue, 23 May 2023 19:33:01 UTC
+  
+libtar-devel-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 438a4a4f6c1fe256841e09d7658aa079ec29add313daee17c985048468515571 , build time : Tue, 23 May 2023 19:33:01 UTC
+  
+strongswan-5.9.8-3.ph5.x86_64.rpm | size : 1.2M , sha256 : d849d8a1ea5d9c60a2b7f692aa92f699fd65d1270ed7cb161a4ff410048f6826 , build time : Tue, 23 May 2023 19:33:12 UTC
   
 libksba-1.6.3-1.ph5.x86_64.rpm | size : 120K , sha256 : efbf616f01d4b1ee574d1dafd75fba0abf964db4d2f9c9bd4abb6df7645c4e10 , build time : Tue, 23 May 2023 19:33:01 UTC
   
@@ -78,7 +82,3 @@ apr-util-ldap-1.6.1-11.ph5.x86_64.rpm | size : 16K , sha256 : dc61bcbe1968bcea1f
 apr-util-pgsql-1.6.1-11.ph5.x86_64.rpm | size : 24K , sha256 : 3816c7f7a86533f83b730f7088018808aaa392743d734120047090bcc352f038 , build time : Tue, 23 May 2023 19:35:23 UTC
   
 apr-util-sqlite-1.6.1-11.ph5.x86_64.rpm | size : 20K , sha256 : 2e3b78996fd7644c774dfcd06cfed39f14a41a04d130aace1b026dd496d278e6 , build time : Tue, 23 May 2023 19:35:23 UTC
-  
-libtar-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 548d211ab40c8a94895458cc992c00e7769dcdb814fb1a358014749c9cf0239e , build time : Tue, 23 May 2023 19:33:01 UTC
-  
-libtar-devel-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 438a4a4f6c1fe256841e09d7658aa079ec29add313daee17c985048468515571 , build time : Tue, 23 May 2023 19:33:01 UTC
