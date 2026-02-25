@@ -29,7 +29,7 @@ linux - ['[CVE-2022-48872](https://nvd.nist.gov/vuln/detail/CVE-2022-48872)', '[
 
 ### Moderate
   
-linux - ['[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)', '[CVE-2022-3533](https://nvd.nist.gov/vuln/detail/CVE-2022-3533)', '[CVE-2022-2785](https://nvd.nist.gov/vuln/detail/CVE-2022-2785)', '[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)', '[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)']
+linux - ['[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)', '[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)', '[CVE-2022-3533](https://nvd.nist.gov/vuln/detail/CVE-2022-3533)', '[CVE-2022-2785](https://nvd.nist.gov/vuln/detail/CVE-2022-2785)', '[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)']
 
 ## Solution
   

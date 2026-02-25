@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'python3', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-aws', 'linux-secure', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,13 +27,13 @@ python3 - ['[CVE-2007-4559](https://nvd.nist.gov/vuln/detail/CVE-2007-4559)']
 
 ### Important
   
-linux-rt - ['[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)']
+linux-rt - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
   
-linux-aws - ['[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)']
+linux-aws - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
+  
+linux-secure - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)']
   
 python3 - ['[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)']
-  
-linux-secure - ['[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)', '[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)']
 
 ## Solution
   
@@ -60,6 +60,12 @@ linux-aws-oprofile-5.10.188-1.ph4.x86_64.rpm | size : 48K , sha256 : 663e707f327
   
 linux-aws-sound-5.10.188-1.ph4.x86_64.rpm | size : 272K , sha256 : 0915304f8598eda4de0e5577a7aa2da3d05b3c268fd61a25bbd9aba51b7f5b75 , build time : Thu, 24 Aug 2023 17:39:59 UTC
   
+linux-secure-5.10.188-1.ph4.x86_64.rpm | size : 26M , sha256 : 7b3d0e5c63e4f6d00538a0659d06deecb0c683d866dd27b010b1a09768bb9048 , build time : Thu, 24 Aug 2023 19:14:34 UTC
+  
+linux-secure-devel-5.10.188-1.ph4.x86_64.rpm | size : 12M , sha256 : c53313a7219cb0ac328556676583bf3e44937bbd608090f17658ebe4bd389f46 , build time : Thu, 24 Aug 2023 17:39:42 UTC
+  
+linux-secure-docs-5.10.188-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 48a81f6921f4e53524a801cc4e70d7593a01f7bd0d25e021f26bfe1231edfd15 , build time : Thu, 24 Aug 2023 17:39:42 UTC
+  
 python3-3.10.11-3.ph4.x86_64.rpm | size : 1.4M , sha256 : f4170cc1ea321d154f37016a4469b772ad31199cb1ffcda67ff3f68bb46398a4 , build time : Thu, 24 Aug 2023 17:29:37 UTC
   
 python3-curses-3.10.11-3.ph4.x86_64.rpm | size : 64K , sha256 : c4fca1a8f4de17bab0552f07b8331c364ed1e103d9e5f3dd04ee153d4567c05f , build time : Thu, 24 Aug 2023 17:29:37 UTC
@@ -77,9 +83,3 @@ python3-test-3.10.11-3.ph4.x86_64.rpm | size : 3.2M , sha256 : 3fb9935350b55e309
 python3-tools-3.10.11-3.ph4.x86_64.rpm | size : 148K , sha256 : cb24a6d4943b894e8bdaddc4f6f616569a1228e9fa1421de1c9ece579017a2e8 , build time : Thu, 24 Aug 2023 17:29:37 UTC
   
 python3-xml-3.10.11-3.ph4.x86_64.rpm | size : 96K , sha256 : 70748a90d2f788a1dad67daf53d976117dedb1f28fad9571aeaddae8e6e5a1dc , build time : Thu, 24 Aug 2023 17:29:37 UTC
-  
-linux-secure-5.10.188-1.ph4.x86_64.rpm | size : 26M , sha256 : 7b3d0e5c63e4f6d00538a0659d06deecb0c683d866dd27b010b1a09768bb9048 , build time : Thu, 24 Aug 2023 19:14:34 UTC
-  
-linux-secure-devel-5.10.188-1.ph4.x86_64.rpm | size : 12M , sha256 : c53313a7219cb0ac328556676583bf3e44937bbd608090f17658ebe4bd389f46 , build time : Thu, 24 Aug 2023 17:39:42 UTC
-  
-linux-secure-docs-5.10.188-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 48a81f6921f4e53524a801cc4e70d7593a01f7bd0d25e021f26bfe1231edfd15 , build time : Thu, 24 Aug 2023 17:39:42 UTC
