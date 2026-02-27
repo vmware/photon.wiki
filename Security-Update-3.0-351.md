@@ -18,16 +18,16 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-rt', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
-  
 linux-rt - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
 linux-esx - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
+  
+linux-aws - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
 linux - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)', '[CVE-2022-23222](https://nvd.nist.gov/vuln/detail/CVE-2022-23222)']
   
@@ -35,11 +35,11 @@ linux-secure - ['[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)
 
 ### Moderate
   
-linux-aws - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
-  
 linux-rt - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
 linux-esx - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
+  
+linux-aws - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
 linux - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)']
   
@@ -49,22 +49,8 @@ linux-secure - ['[CVE-2021-4155](https://nvd.nist.gov/vuln/detail/CVE-2021-4155)
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-4.19.224-2.ph3.x86_64.rpm | size : 17M , sha256 : b82ca575287ab7f51d07bbeca8db001cf0fd3cb54853714fc4165c64fe9791f2 , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-aws-devel-4.19.224-2.ph3.x86_64.rpm | size : 17M , sha256 : 63c8f247c1d8eee1f30559eb5c1220b9bdc4df5cef50708d2ccec3a47ea094d6 , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-aws-docs-4.19.224-2.ph3.x86_64.rpm | size : 8.2M , sha256 : f13209edee9861324279dd6d097d683b378ac45804b3f863dac76aecfd4fd850 , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-aws-drivers-gpu-4.19.224-2.ph3.x86_64.rpm | size : 1.5M , sha256 : 2f302e4da677b1acf4278c9bca61b250b48794a853c9631f97ee91413a09db20 , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-aws-hmacgen-4.19.224-2.ph3.x86_64.rpm | size : 24K , sha256 : 457b9c4a0e67d7514a45b2c31e9f572356bc1020db87502480af8ff936ccdb5a , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-aws-oprofile-4.19.224-2.ph3.x86_64.rpm | size : 40K , sha256 : 9fff04e32f411dcf34d90d3bbfe973319f4e7a4d597c554e4ac1c4bd648c0033 , build time : Wed, 12 Jan 2022 02:57:01 UTC
-  
-linux-aws-sound-4.19.224-2.ph3.x86_64.rpm | size : 248K , sha256 : a684c0afea0164bec66d1c94d5f09e8c2544ee6530d209246d21501aef7c7f06 , build time : Wed, 12 Jan 2022 02:57:01 UTC
   
 linux-rt-4.19.224-2.ph3.x86_64.rpm | size : 22M , sha256 : 7f98885f91806c682686222a375326c1722220bed390041405cae529f48ab2b6 , build time : Wed, 12 Jan 2022 03:51:03 UTC
   
@@ -79,6 +65,20 @@ linux-esx-devel-4.19.224-3.ph3.x86_64.rpm | size : 12M , sha256 : e3a5cb73146d6d
 linux-esx-docs-4.19.224-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 0b8463cc19b34203e605fe44956070ff183055279daafc32b040fe2d16d6170f , build time : Wed, 12 Jan 2022 02:54:20 UTC
   
 linux-esx-hmacgen-4.19.224-3.ph3.x86_64.rpm | size : 44K , sha256 : 21c373fde44b2d1d12c2dd089735cbe5605bf6f5e52038d2f00e41db7b654ea8 , build time : Wed, 12 Jan 2022 02:54:20 UTC
+  
+linux-aws-4.19.224-2.ph3.x86_64.rpm | size : 17M , sha256 : b82ca575287ab7f51d07bbeca8db001cf0fd3cb54853714fc4165c64fe9791f2 , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-aws-devel-4.19.224-2.ph3.x86_64.rpm | size : 17M , sha256 : 63c8f247c1d8eee1f30559eb5c1220b9bdc4df5cef50708d2ccec3a47ea094d6 , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-aws-docs-4.19.224-2.ph3.x86_64.rpm | size : 8.2M , sha256 : f13209edee9861324279dd6d097d683b378ac45804b3f863dac76aecfd4fd850 , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-aws-drivers-gpu-4.19.224-2.ph3.x86_64.rpm | size : 1.5M , sha256 : 2f302e4da677b1acf4278c9bca61b250b48794a853c9631f97ee91413a09db20 , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-aws-hmacgen-4.19.224-2.ph3.x86_64.rpm | size : 24K , sha256 : 457b9c4a0e67d7514a45b2c31e9f572356bc1020db87502480af8ff936ccdb5a , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-aws-oprofile-4.19.224-2.ph3.x86_64.rpm | size : 40K , sha256 : 9fff04e32f411dcf34d90d3bbfe973319f4e7a4d597c554e4ac1c4bd648c0033 , build time : Wed, 12 Jan 2022 02:57:01 UTC
+  
+linux-aws-sound-4.19.224-2.ph3.x86_64.rpm | size : 248K , sha256 : a684c0afea0164bec66d1c94d5f09e8c2544ee6530d209246d21501aef7c7f06 , build time : Wed, 12 Jan 2022 02:57:01 UTC
   
 linux-4.19.224-2.ph3.x86_64.rpm | size : 23M , sha256 : ad8c6abf0cc44d6508dcc7a495857a3ac8d54e651c5d49eb2852631281db3258 , build time : Wed, 12 Jan 2022 03:51:05 UTC
   

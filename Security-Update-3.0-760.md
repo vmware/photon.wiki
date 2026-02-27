@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-aws', 'linux-esx', 'linux', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-rt - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux-aws - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-esx - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux-esx - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-aws - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-26934](https://nvd.nist.gov/vuln/detail/CVE-2024-26934)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
   
-linux-secure - ['[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)', '[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)']
+linux-secure - ['[CVE-2024-27395](https://nvd.nist.gov/vuln/detail/CVE-2024-27395)', '[CVE-2024-27396](https://nvd.nist.gov/vuln/detail/CVE-2024-27396)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-esx', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux-aws', 'linux', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-rt-4.19.311-5.ph3.x86_64.rpm | size : 21M , sha256 : 4a8cccb602e3179b334e5af07a0907efb091f35f964f6f9de12b789faadc2f1e , build time : Thu, 23 May 2024 16:50:01 UTC
@@ -78,6 +78,14 @@ linux-rt-drivers-intel-ice-1.8.3-4.19.311-5.ph3.x86_64.rpm | size : 376K , sha25
   
 linux-rt-drivers-intel-ice-1.9.11-4.19.311-5.ph3.x86_64.rpm | size : 384K , sha256 : 68ccc801289c876a8bb1566049f1fbfe790a1c166947030a0b17aaa83f2f955d , build time : Thu, 23 May 2024 16:23:24 UTC
   
+linux-esx-4.19.313-1.ph3.x86_64.rpm | size : 12M , sha256 : 156c81963742f70d69a27c68d4c409beff991a313b0444c51042972791f82b39 , build time : Thu, 23 May 2024 16:49:54 UTC
+  
+linux-esx-devel-4.19.313-1.ph3.x86_64.rpm | size : 13M , sha256 : d01af41d3c77cb03bfa09e538bafa69b44dac4d7e9f86c4f302edf370b85d537 , build time : Thu, 23 May 2024 16:19:30 UTC
+  
+linux-esx-docs-4.19.313-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 918aa452d053dc2f81b158085b32a42feb67fdc884d20158a528d8c90fea3e41 , build time : Thu, 23 May 2024 16:19:30 UTC
+  
+linux-esx-hmacgen-4.19.313-1.ph3.x86_64.rpm | size : 52K , sha256 : 8272703a4cc197b756836d594f8b9c1d4c146521ec3d3cb7e0ea6273aa11ad26 , build time : Thu, 23 May 2024 16:19:30 UTC
+  
 linux-aws-4.19.313-1.ph3.x86_64.rpm | size : 17M , sha256 : e2762c18da88a77589cd292f138ffa01e8368a2549227801a7d1a82c721bf004 , build time : Thu, 23 May 2024 16:20:12 UTC
   
 linux-aws-devel-4.19.313-1.ph3.x86_64.rpm | size : 13M , sha256 : d5d546a7b13920daefd7069fe12c9c89d2ff4d65f2f218929e7986de4806cb5d , build time : Thu, 23 May 2024 16:20:12 UTC
@@ -91,14 +99,6 @@ linux-aws-hmacgen-4.19.313-1.ph3.x86_64.rpm | size : 32K , sha256 : 8eb61c958b5e
 linux-aws-oprofile-4.19.313-1.ph3.x86_64.rpm | size : 48K , sha256 : cdcb98162f0163d7331e934a3cd336071bd4252b969ca05cbeb4ef5aaf2602b4 , build time : Thu, 23 May 2024 16:20:12 UTC
   
 linux-aws-sound-4.19.313-1.ph3.x86_64.rpm | size : 264K , sha256 : d235def6a77929507fa9457dcfc0cc1bf3f188f1c066761d2cffcb712a714a7f , build time : Thu, 23 May 2024 16:20:12 UTC
-  
-linux-esx-4.19.313-1.ph3.x86_64.rpm | size : 12M , sha256 : 156c81963742f70d69a27c68d4c409beff991a313b0444c51042972791f82b39 , build time : Thu, 23 May 2024 16:49:54 UTC
-  
-linux-esx-devel-4.19.313-1.ph3.x86_64.rpm | size : 13M , sha256 : d01af41d3c77cb03bfa09e538bafa69b44dac4d7e9f86c4f302edf370b85d537 , build time : Thu, 23 May 2024 16:19:30 UTC
-  
-linux-esx-docs-4.19.313-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 918aa452d053dc2f81b158085b32a42feb67fdc884d20158a528d8c90fea3e41 , build time : Thu, 23 May 2024 16:19:30 UTC
-  
-linux-esx-hmacgen-4.19.313-1.ph3.x86_64.rpm | size : 52K , sha256 : 8272703a4cc197b756836d594f8b9c1d4c146521ec3d3cb7e0ea6273aa11ad26 , build time : Thu, 23 May 2024 16:19:30 UTC
   
 linux-4.19.313-1.ph3.x86_64.rpm | size : 23M , sha256 : 7de7ba907b3d64e3863bdc083cb0972eccd5a82a5a953a00437711ee22a601c4 , build time : Thu, 23 May 2024 16:51:24 UTC
   
