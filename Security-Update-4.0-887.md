@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'expat', 'libxslt'] packages of Photon OS have been released.
+Updates of ['libxslt', 'linux', 'expat'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2025-39869](https://nvd.nist.gov/vuln/detail/CVE-2025-39869)', '[CVE-2025-39911](https://nvd.nist.gov/vuln/detail/CVE-2025-39911)', '[CVE-2025-39913](https://nvd.nist.gov/vuln/detail/CVE-2025-39913)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39955](https://nvd.nist.gov/vuln/detail/CVE-2025-39955)', '[CVE-2025-39883](https://nvd.nist.gov/vuln/detail/CVE-2025-39883)']
+libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)', '[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
+  
+linux - ['[CVE-2025-39869](https://nvd.nist.gov/vuln/detail/CVE-2025-39869)', '[CVE-2025-39913](https://nvd.nist.gov/vuln/detail/CVE-2025-39913)', '[CVE-2025-39945](https://nvd.nist.gov/vuln/detail/CVE-2025-39945)', '[CVE-2025-39883](https://nvd.nist.gov/vuln/detail/CVE-2025-39883)', '[CVE-2025-39911](https://nvd.nist.gov/vuln/detail/CVE-2025-39911)', '[CVE-2025-39951](https://nvd.nist.gov/vuln/detail/CVE-2025-39951)', '[CVE-2025-39955](https://nvd.nist.gov/vuln/detail/CVE-2025-39955)']
   
 expat - ['[CVE-2025-59375](https://nvd.nist.gov/vuln/detail/CVE-2025-59375)']
-  
-libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)', '[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
 
 ### Moderate
   
-linux - ['[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39923](https://nvd.nist.gov/vuln/detail/CVE-2025-39923)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-23143](https://nvd.nist.gov/vuln/detail/CVE-2025-23143)', '[CVE-2025-39876](https://nvd.nist.gov/vuln/detail/CVE-2025-39876)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39885](https://nvd.nist.gov/vuln/detail/CVE-2025-39885)', '[CVE-2025-39907](https://nvd.nist.gov/vuln/detail/CVE-2025-39907)']
+linux - ['[CVE-2025-21861](https://nvd.nist.gov/vuln/detail/CVE-2025-21861)', '[CVE-2025-39937](https://nvd.nist.gov/vuln/detail/CVE-2025-39937)', '[CVE-2025-39907](https://nvd.nist.gov/vuln/detail/CVE-2025-39907)', '[CVE-2025-23143](https://nvd.nist.gov/vuln/detail/CVE-2025-23143)', '[CVE-2025-39885](https://nvd.nist.gov/vuln/detail/CVE-2025-39885)', '[CVE-2025-39949](https://nvd.nist.gov/vuln/detail/CVE-2025-39949)', '[CVE-2025-39953](https://nvd.nist.gov/vuln/detail/CVE-2025-39953)', '[CVE-2025-39876](https://nvd.nist.gov/vuln/detail/CVE-2025-39876)', '[CVE-2025-39923](https://nvd.nist.gov/vuln/detail/CVE-2025-39923)']
 
 ## Solution
   
@@ -39,6 +39,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libxslt-1.1.39-2.ph4.x86_64.rpm | size : 168K , sha256 : d8235e59a8161ad4255b6051bdd85061d79c291fdf0300d266aa86ec4241fbdd , build time : Fri, 10 Oct 2025 09:53:14 UTC
+  
+libxslt-devel-1.1.39-2.ph4.x86_64.rpm | size : 108K , sha256 : 22886c5f376f0e64ced3883401f604391473ad713d75be3357457e3a630660b9 , build time : Fri, 10 Oct 2025 09:53:14 UTC
   
 linux-5.10.245-1.ph4.x86_64.rpm | size : 32M , sha256 : 5ecfe15f8880fda9bff4363d52d0e2448dc9bc7dbd8c168fb417a63a35098a4c , build time : Fri, 10 Oct 2025 11:00:26 UTC
   
@@ -89,7 +93,3 @@ expat-devel-2.7.3-1.ph4.x86_64.rpm | size : 28K , sha256 : 38d82627549f9baf8aedf
 expat-docs-2.7.3-1.ph4.x86_64.rpm | size : 36K , sha256 : e1dc2b1ddb271687c35fa25f77391dd51f7868424613b176e569266cb222698b , build time : Fri, 10 Oct 2025 09:48:51 UTC
   
 expat-libs-2.7.3-1.ph4.x86_64.rpm | size : 84K , sha256 : 504e176d1c4f1c60c9e31ffe076c0c8608ca9f5043400b6b3bb6434d144bc38b , build time : Fri, 10 Oct 2025 09:48:51 UTC
-  
-libxslt-1.1.39-2.ph4.x86_64.rpm | size : 168K , sha256 : d8235e59a8161ad4255b6051bdd85061d79c291fdf0300d266aa86ec4241fbdd , build time : Fri, 10 Oct 2025 09:53:14 UTC
-  
-libxslt-devel-1.1.39-2.ph4.x86_64.rpm | size : 108K , sha256 : 22886c5f376f0e64ced3883401f604391473ad713d75be3357457e3a630660b9 , build time : Fri, 10 Oct 2025 09:53:14 UTC

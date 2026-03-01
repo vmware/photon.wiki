@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'netkit-telnet', 'docker-compose'] packages of Photon OS have been released.
+Updates of ['linux', 'docker-compose', 'netkit-telnet'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,17 +27,17 @@ netkit-telnet - ['[CVE-2020-10188](https://nvd.nist.gov/vuln/detail/CVE-2020-101
 
 ### Important
   
-linux - ['[CVE-2025-40044](https://nvd.nist.gov/vuln/detail/CVE-2025-40044)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40030](https://nvd.nist.gov/vuln/detail/CVE-2025-40030)', '[CVE-2025-40088](https://nvd.nist.gov/vuln/detail/CVE-2025-40088)', '[CVE-2025-40027](https://nvd.nist.gov/vuln/detail/CVE-2025-40027)', '[CVE-2025-40055](https://nvd.nist.gov/vuln/detail/CVE-2025-40055)', '[CVE-2025-40053](https://nvd.nist.gov/vuln/detail/CVE-2025-40053)', '[CVE-2025-40018](https://nvd.nist.gov/vuln/detail/CVE-2025-40018)', '[CVE-2025-40070](https://nvd.nist.gov/vuln/detail/CVE-2025-40070)']
+linux - ['[CVE-2025-40018](https://nvd.nist.gov/vuln/detail/CVE-2025-40018)', '[CVE-2025-40053](https://nvd.nist.gov/vuln/detail/CVE-2025-40053)', '[CVE-2025-40070](https://nvd.nist.gov/vuln/detail/CVE-2025-40070)', '[CVE-2025-40088](https://nvd.nist.gov/vuln/detail/CVE-2025-40088)', '[CVE-2025-40087](https://nvd.nist.gov/vuln/detail/CVE-2025-40087)', '[CVE-2025-40055](https://nvd.nist.gov/vuln/detail/CVE-2025-40055)', '[CVE-2025-40030](https://nvd.nist.gov/vuln/detail/CVE-2025-40030)', '[CVE-2025-40044](https://nvd.nist.gov/vuln/detail/CVE-2025-40044)', '[CVE-2025-40027](https://nvd.nist.gov/vuln/detail/CVE-2025-40027)']
   
 docker-compose - ['[CVE-2025-62725](https://nvd.nist.gov/vuln/detail/CVE-2025-62725)']
 
 ### Moderate
   
-linux - ['[CVE-2025-40048](https://nvd.nist.gov/vuln/detail/CVE-2025-40048)', '[CVE-2025-40105](https://nvd.nist.gov/vuln/detail/CVE-2025-40105)', '[CVE-2025-40081](https://nvd.nist.gov/vuln/detail/CVE-2025-40081)', '[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-40029](https://nvd.nist.gov/vuln/detail/CVE-2025-40029)', '[CVE-2025-40019](https://nvd.nist.gov/vuln/detail/CVE-2025-40019)', '[CVE-2025-40042](https://nvd.nist.gov/vuln/detail/CVE-2025-40042)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40026](https://nvd.nist.gov/vuln/detail/CVE-2025-40026)', '[CVE-2023-53498](https://nvd.nist.gov/vuln/detail/CVE-2023-53498)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-22058](https://nvd.nist.gov/vuln/detail/CVE-2025-22058)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)']
+linux - ['[CVE-2025-39998](https://nvd.nist.gov/vuln/detail/CVE-2025-39998)', '[CVE-2025-40042](https://nvd.nist.gov/vuln/detail/CVE-2025-40042)', '[CVE-2023-53498](https://nvd.nist.gov/vuln/detail/CVE-2023-53498)', '[CVE-2025-39996](https://nvd.nist.gov/vuln/detail/CVE-2025-39996)', '[CVE-2025-40029](https://nvd.nist.gov/vuln/detail/CVE-2025-40029)', '[CVE-2025-40019](https://nvd.nist.gov/vuln/detail/CVE-2025-40019)', '[CVE-2025-40105](https://nvd.nist.gov/vuln/detail/CVE-2025-40105)', '[CVE-2025-40026](https://nvd.nist.gov/vuln/detail/CVE-2025-40026)', '[CVE-2025-39995](https://nvd.nist.gov/vuln/detail/CVE-2025-39995)', '[CVE-2025-22058](https://nvd.nist.gov/vuln/detail/CVE-2025-22058)', '[CVE-2025-40048](https://nvd.nist.gov/vuln/detail/CVE-2025-40048)', '[CVE-2025-40001](https://nvd.nist.gov/vuln/detail/CVE-2025-40001)', '[CVE-2025-40081](https://nvd.nist.gov/vuln/detail/CVE-2025-40081)']
 
 ### Low
   
-linux - ['[CVE-2025-40049](https://nvd.nist.gov/vuln/detail/CVE-2025-40049)', '[CVE-2025-40035](https://nvd.nist.gov/vuln/detail/CVE-2025-40035)', '[CVE-2025-40078](https://nvd.nist.gov/vuln/detail/CVE-2025-40078)']
+linux - ['[CVE-2025-40035](https://nvd.nist.gov/vuln/detail/CVE-2025-40035)', '[CVE-2025-40078](https://nvd.nist.gov/vuln/detail/CVE-2025-40078)', '[CVE-2025-40049](https://nvd.nist.gov/vuln/detail/CVE-2025-40049)']
   
 netkit-telnet - ['[CVE-2004-0911](https://nvd.nist.gov/vuln/detail/CVE-2004-0911)']
 
@@ -78,8 +78,8 @@ linux-secure-docs-5.10.246-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 9aa3c08f63b
   
 linux-tools-5.10.246-1.ph4.x86_64.rpm | size : 1.7M , sha256 : dc33d47be53bcc4eaa8fd71a015613b2137a798b6a23781240f56c73ce84464d , build time : Tue, 04 Nov 2025 14:48:10 UTC
   
+docker-compose-2.33.1-2.ph4.x86_64.rpm | size : 15M , sha256 : 0d920228b6fdfeb81099b591463391001148f35b6c29e88fe13f3935cfc04e94 , build time : Tue, 04 Nov 2025 14:48:06 UTC
+  
 netkit-telnet-0.17-5.ph4.x86_64.rpm | size : 60K , sha256 : 442085ac9dac05d543deb4b0b57d8572e856fca954d6323100e01978d062dc6b , build time : Tue, 04 Nov 2025 14:48:03 UTC
   
 netkit-telnet-server-0.17-5.ph4.x86_64.rpm | size : 36K , sha256 : 088ad2b7d8095a39c680be74d18923eeb344e87e61a3ddd97e47e6bcc3185ca0 , build time : Tue, 04 Nov 2025 14:48:03 UTC
-  
-docker-compose-2.33.1-2.ph4.x86_64.rpm | size : 15M , sha256 : 0d920228b6fdfeb81099b591463391001148f35b6c29e88fe13f3935cfc04e94 , build time : Tue, 04 Nov 2025 14:48:06 UTC
