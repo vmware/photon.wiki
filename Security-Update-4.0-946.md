@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['net-snmp', 'python3-tornado', 'linux', 'libtasn1', 'gnupg'] packages of Photon OS have been released.
+Updates of ['net-snmp', 'python3-tornado', 'linux', 'gnupg', 'libtasn1'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,13 +27,13 @@ net-snmp - ['[CVE-2025-68615](https://nvd.nist.gov/vuln/detail/CVE-2025-68615)']
 
 ### Important
   
-python3-tornado - ['[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)', '[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)']
+python3-tornado - ['[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)', '[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)']
   
 linux - ['[CVE-2025-68188](https://nvd.nist.gov/vuln/detail/CVE-2025-68188)']
   
-libtasn1 - ['[CVE-2025-13151](https://nvd.nist.gov/vuln/detail/CVE-2025-13151)']
-  
 gnupg - ['[CVE-2025-68973](https://nvd.nist.gov/vuln/detail/CVE-2025-68973)']
+  
+libtasn1 - ['[CVE-2025-13151](https://nvd.nist.gov/vuln/detail/CVE-2025-13151)']
 
 ## Solution
   
@@ -80,8 +80,8 @@ linux-secure-docs-5.10.247-9.ph4.x86_64.rpm | size : 7.9M , sha256 : 5db453fd17f
   
 linux-tools-5.10.247-9.ph4.x86_64.rpm | size : 1.7M , sha256 : 2ca2794913851b0d2a52f75e1b0c1fbc787f70a9ad1d9e77433e2e98c2d18bbe , build time : Tue, 13 Jan 2026 14:51:33 UTC
   
+gnupg-2.2.23-5.ph4.x86_64.rpm | size : 2.4M , sha256 : 11428f2dcc1c7503e387c9d62374a6e77352a5886dd32380ecaf7b957a389230 , build time : Tue, 13 Jan 2026 14:51:30 UTC
+  
 libtasn1-4.14-4.ph4.x86_64.rpm | size : 60K , sha256 : 4ff2c8ae1356a89ac03d7b5a2a7cb458a2be076e6c953d5f3407bae1b545f748 , build time : Tue, 13 Jan 2026 14:51:11 UTC
   
 libtasn1-devel-4.14-4.ph4.x86_64.rpm | size : 96K , sha256 : e6771f363a728dc598a584dc93b701ac8ceb4f88d9367751da682e6435a8287f , build time : Tue, 13 Jan 2026 14:51:11 UTC
-  
-gnupg-2.2.23-5.ph4.x86_64.rpm | size : 2.4M , sha256 : 11428f2dcc1c7503e387c9d62374a6e77352a5886dd32380ecaf7b957a389230 , build time : Tue, 13 Jan 2026 14:51:30 UTC

@@ -37,7 +37,7 @@ glib - ['[CVE-2025-14512](https://nvd.nist.gov/vuln/detail/CVE-2025-14512)']
   
 aws-sdk-cpp - ['[CVE-2025-14760](https://nvd.nist.gov/vuln/detail/CVE-2025-14760)']
   
-curl - ['[CVE-2025-13034](https://nvd.nist.gov/vuln/detail/CVE-2025-13034)', '[CVE-2025-14524](https://nvd.nist.gov/vuln/detail/CVE-2025-14524)', '[CVE-2025-14017](https://nvd.nist.gov/vuln/detail/CVE-2025-14017)', '[CVE-2025-10966](https://nvd.nist.gov/vuln/detail/CVE-2025-10966)', '[CVE-2025-14819](https://nvd.nist.gov/vuln/detail/CVE-2025-14819)', '[CVE-2025-15079](https://nvd.nist.gov/vuln/detail/CVE-2025-15079)']
+curl - ['[CVE-2025-10966](https://nvd.nist.gov/vuln/detail/CVE-2025-10966)', '[CVE-2025-13034](https://nvd.nist.gov/vuln/detail/CVE-2025-13034)', '[CVE-2025-14819](https://nvd.nist.gov/vuln/detail/CVE-2025-14819)', '[CVE-2025-14017](https://nvd.nist.gov/vuln/detail/CVE-2025-14017)', '[CVE-2025-14524](https://nvd.nist.gov/vuln/detail/CVE-2025-14524)', '[CVE-2025-15079](https://nvd.nist.gov/vuln/detail/CVE-2025-15079)']
 
 ### Low
   

@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['zlib', 'ImageMagick', 'vim'] packages of Photon OS have been released.
+Updates of ['vim', 'zlib', 'ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-zlib - ['[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)']
-  
 vim - ['[CVE-2022-1160](https://nvd.nist.gov/vuln/detail/CVE-2022-1160)']
+  
+zlib - ['[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)']
 
 ### Moderate
   
@@ -36,6 +36,10 @@ ImageMagick - ['[CVE-2021-4219](https://nvd.nist.gov/vuln/detail/CVE-2021-4219)'
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+vim-8.2.4647-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 90e0cfdc1ffd31241910bf98ed186bc779f62f674ea845a891e0185013be5c45 , build time : Mon, 11 Apr 2022 02:53:12 UTC
+  
+vim-extra-8.2.4647-1.ph4.x86_64.rpm | size : 7.1M , sha256 : b4d0883af07652376de3c029abc1cf4632ed308f3385ed85a6345a2ad6f2a582 , build time : Mon, 11 Apr 2022 02:53:12 UTC
   
 zlib-1.2.11-3.ph4.x86_64.rpm | size : 64K , sha256 : bfee2d5f7252faeb05ae6ec81136411c8664077e40ea95d528af3c4e51428f9c , build time : Mon, 11 Apr 2022 02:52:48 UTC
   
@@ -52,7 +56,3 @@ ImageMagick-devel-7.1.0.19-1.ph4.x86_64.rpm | size : 88K , sha256 : 41bb69f49a43
 ImageMagick-doc-7.1.0.19-1.ph4.x86_64.rpm | size : 5.6M , sha256 : 6586bdd001953b56692282ebc5b68ba51e7e449e0ce3b78324b5f3350cc2990a , build time : Mon, 11 Apr 2022 02:53:12 UTC
   
 ImageMagick-libs-7.1.0.19-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 6d657df7053f3876b32eb11b6d7c9c6828552a6980644cbc2d50274583791619 , build time : Mon, 11 Apr 2022 02:53:12 UTC
-  
-vim-8.2.4647-1.ph4.x86_64.rpm | size : 1.6M , sha256 : 90e0cfdc1ffd31241910bf98ed186bc779f62f674ea845a891e0185013be5c45 , build time : Mon, 11 Apr 2022 02:53:12 UTC
-  
-vim-extra-8.2.4647-1.ph4.x86_64.rpm | size : 7.1M , sha256 : b4d0883af07652376de3c029abc1cf4632ed308f3385ed85a6345a2ad6f2a582 , build time : Mon, 11 Apr 2022 02:53:12 UTC
