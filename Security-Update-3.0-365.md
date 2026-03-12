@@ -25,7 +25,7 @@ Updates of ['wireshark', 'expat'] packages of Photon OS have been released.
   
 wireshark - ['[CVE-2022-0582](https://nvd.nist.gov/vuln/detail/CVE-2022-0582)']
   
-expat - ['[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)', '[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)']
+expat - ['[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)', '[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)']
 
 ### Important
   
