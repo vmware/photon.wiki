@@ -23,13 +23,13 @@ Updates of ['openvswitch', 'sqlite', 'libssh'] packages of Photon OS have been r
 
 ### Critical
   
-openvswitch - ['[CVE-2022-4338](https://nvd.nist.gov/vuln/detail/CVE-2022-4338)', '[CVE-2022-4337](https://nvd.nist.gov/vuln/detail/CVE-2022-4337)']
+openvswitch - ['[CVE-2022-4337](https://nvd.nist.gov/vuln/detail/CVE-2022-4337)', '[CVE-2022-4338](https://nvd.nist.gov/vuln/detail/CVE-2022-4338)']
 
 ### Moderate
   
 sqlite - ['[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)']
   
-libssh - ['[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)', '[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)']
+libssh - ['[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)', '[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)']
 
 ## Solution
   
