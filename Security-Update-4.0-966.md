@@ -23,7 +23,7 @@ Updates of ['libpng'] packages of Photon OS have been released.
 
 ### Important
   
-libpng - ['[CVE-2026-22801](https://nvd.nist.gov/vuln/detail/CVE-2026-22801)', '[CVE-2026-25646](https://nvd.nist.gov/vuln/detail/CVE-2026-25646)', '[CVE-2026-22695](https://nvd.nist.gov/vuln/detail/CVE-2026-22695)']
+libpng - ['[CVE-2026-22695](https://nvd.nist.gov/vuln/detail/CVE-2026-22695)', '[CVE-2026-25646](https://nvd.nist.gov/vuln/detail/CVE-2026-25646)', '[CVE-2026-22801](https://nvd.nist.gov/vuln/detail/CVE-2026-22801)']
 
 ## Solution
   

@@ -25,7 +25,7 @@ Updates of ['rubygem-webrick', 'nodejs'] packages of Photon OS have been release
   
 rubygem-webrick - ['[CVE-2024-47220](https://nvd.nist.gov/vuln/detail/CVE-2024-47220)']
   
-nodejs - ['[CVE-2025-23090](https://nvd.nist.gov/vuln/detail/CVE-2025-23090)', '[CVE-2025-23167](https://nvd.nist.gov/vuln/detail/CVE-2025-23167)']
+nodejs - ['[CVE-2025-23167](https://nvd.nist.gov/vuln/detail/CVE-2025-23167)', '[CVE-2025-23090](https://nvd.nist.gov/vuln/detail/CVE-2025-23090)']
 
 ## Solution
   
