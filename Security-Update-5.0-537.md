@@ -23,11 +23,11 @@ Updates of ['apache-tomcat10', 'kafka', 'apache-tomcat9', 'cpio', 'wireshark'] p
 
 ### Important
   
-apache-tomcat10 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)']
+apache-tomcat10 - ['[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)']
   
-kafka - ['[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)', '[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)']
+kafka - ['[CVE-2025-27818](https://nvd.nist.gov/vuln/detail/CVE-2025-27818)', '[CVE-2025-27817](https://nvd.nist.gov/vuln/detail/CVE-2025-27817)']
   
-apache-tomcat9 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)']
+apache-tomcat9 - ['[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)']
 
 ### Moderate
   

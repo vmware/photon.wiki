@@ -23,11 +23,11 @@ Updates of ['linux-rt', 'linux-aws', 'linux-secure', 'apache-tomcat'] packages o
 
 ### Important
   
-linux-rt - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
+linux-rt - ['[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
   
-linux-aws - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
+linux-aws - ['[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
   
-linux-secure - ['[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
+linux-secure - ['[CVE-2021-42252](https://nvd.nist.gov/vuln/detail/CVE-2021-42252)', '[CVE-2021-41864](https://nvd.nist.gov/vuln/detail/CVE-2021-41864)', '[CVE-2021-40490](https://nvd.nist.gov/vuln/detail/CVE-2021-40490)', '[CVE-2020-16119](https://nvd.nist.gov/vuln/detail/CVE-2020-16119)', '[CVE-2021-41073](https://nvd.nist.gov/vuln/detail/CVE-2021-41073)']
   
 apache-tomcat - ['[CVE-2021-42340](https://nvd.nist.gov/vuln/detail/CVE-2021-42340)']
 
