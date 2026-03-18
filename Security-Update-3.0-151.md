@@ -23,7 +23,7 @@ Updates of ['consul', 'powershell'] packages of Photon OS have been released.
 
 ### Important
   
-consul - ['[CVE-2020-13250](https://nvd.nist.gov/vuln/detail/CVE-2020-13250)', '[CVE-2020-12758](https://nvd.nist.gov/vuln/detail/CVE-2020-12758)', '[CVE-2020-13170](https://nvd.nist.gov/vuln/detail/CVE-2020-13170)']
+consul - ['[CVE-2020-13170](https://nvd.nist.gov/vuln/detail/CVE-2020-13170)', '[CVE-2020-12758](https://nvd.nist.gov/vuln/detail/CVE-2020-12758)', '[CVE-2020-13250](https://nvd.nist.gov/vuln/detail/CVE-2020-13250)']
   
 powershell - ['[CVE-2020-1108](https://nvd.nist.gov/vuln/detail/CVE-2020-1108)']
 
