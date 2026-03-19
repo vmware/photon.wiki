@@ -18,28 +18,28 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['rubygem-faraday', 'postgresql15', 'postgresql14'] packages of Photon OS have been released.
+Updates of ['rubygem-faraday', 'postgresql14', 'postgresql15'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-postgresql15 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
-  
 postgresql14 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
+  
+postgresql15 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
 
 ### Important
   
-postgresql15 - ['[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)']
+postgresql14 - ['[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)']
   
-postgresql14 - ['[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)']
+postgresql15 - ['[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)']
 
 ### Moderate
   
 rubygem-faraday - ['[CVE-2026-25765](https://nvd.nist.gov/vuln/detail/CVE-2026-25765)']
   
-postgresql15 - ['[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)']
-  
 postgresql14 - ['[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)']
+  
+postgresql15 - ['[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)']
 
 ## Solution
   
@@ -48,30 +48,6 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
   
 rubygem-faraday-2.14.1-1.ph5.x86_64.rpm | size : 152K , sha256 : 0f47687524e8a917f2d485824fa6d2e5da7b68e80b84c44a145121ffce71f980 , build time : Fri, 13 Feb 2026 17:52:05 UTC
-  
-postgresql15-15.16-1.ph5.x86_64.rpm | size : 12K , sha256 : 03116ac7815c301df4e4ac9c0da31c2ee496f717d1c0a21e0bba7877c25d1511 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-client-15.16-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 5b437374f09dcddca327db6d7dad8e7ac55c11e21a5ebafc1482014ebd4977aa , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-contrib-15.16-1.ph5.x86_64.rpm | size : 644K , sha256 : 9ccd273067e467c62c8640e84eb50c64175038af4c7b0b9dcf5ca02e299f7e80 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-devel-15.16-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 6713d7bdf261571795be94a79b09c8da483a66c52b543083941b402ec60d95dc , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-docs-15.16-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 46652663b0e0b4e39021c44111952c1bc0c7a92f596c2ed9404b471d7c0aa4d7 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-i18n-15.16-1.ph5.x86_64.rpm | size : 2.3M , sha256 : 187691da79ec8a08defa3f0b85da789ab5bf00a605a196160d236c05e088c85a , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-libs-15.16-1.ph5.x86_64.rpm | size : 228K , sha256 : b23c6fedba02041225f7d5cb74c41f9f0c049694dc174df351594e6590a44e02 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-llvmjit-15.16-1.ph5.x86_64.rpm | size : 9.3M , sha256 : c4c3390b629952a78994e220c0ef08018fd5987363beeb6f4f1a1e24828cf049 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-plperl-15.16-1.ph5.x86_64.rpm | size : 60K , sha256 : 381952f0fd133b420d722b0e55249adacda9771ea24a90d594294e1cc9093322 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-plpython3-15.16-1.ph5.x86_64.rpm | size : 68K , sha256 : 7019a0ac8592cf6fe5c8dff3b98fc1dec1e1d8a0a0dae7f12317400c549f5b96 , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-pltcl-15.16-1.ph5.x86_64.rpm | size : 36K , sha256 : 35464ffde684f59e4f65a32ef9deb7000969d5bfec10c1efb18576ef6624e5cd , build time : Fri, 13 Feb 2026 17:52:22 UTC
-  
-postgresql15-server-15.16-1.ph5.x86_64.rpm | size : 4.5M , sha256 : be2a2b2cab1849cbbbb3fe070808614871f61c54de88cba613bf9e6679c4a682 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
 postgresql14-14.21-1.ph5.x86_64.rpm | size : 16K , sha256 : 1e835606bec75c49ef4d37b00046f46089c04caa922c424ecef0912e2bc92d97 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
@@ -96,3 +72,27 @@ postgresql14-plpython3-14.21-1.ph5.x86_64.rpm | size : 76K , sha256 : 6dad705ba5
 postgresql14-pltcl-14.21-1.ph5.x86_64.rpm | size : 44K , sha256 : 12b4c0038f8dbf58f43310d48586a1666ecd9f5a6019ea4f6c10113489baf444 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
 postgresql14-server-14.21-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 45db4666b55912d8730e4f591e6c03536d006512789c41730f877e9d98dafa41 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-15.16-1.ph5.x86_64.rpm | size : 12K , sha256 : 03116ac7815c301df4e4ac9c0da31c2ee496f717d1c0a21e0bba7877c25d1511 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-client-15.16-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 5b437374f09dcddca327db6d7dad8e7ac55c11e21a5ebafc1482014ebd4977aa , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-contrib-15.16-1.ph5.x86_64.rpm | size : 644K , sha256 : 9ccd273067e467c62c8640e84eb50c64175038af4c7b0b9dcf5ca02e299f7e80 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-devel-15.16-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 6713d7bdf261571795be94a79b09c8da483a66c52b543083941b402ec60d95dc , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-docs-15.16-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 46652663b0e0b4e39021c44111952c1bc0c7a92f596c2ed9404b471d7c0aa4d7 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-i18n-15.16-1.ph5.x86_64.rpm | size : 2.3M , sha256 : 187691da79ec8a08defa3f0b85da789ab5bf00a605a196160d236c05e088c85a , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-libs-15.16-1.ph5.x86_64.rpm | size : 228K , sha256 : b23c6fedba02041225f7d5cb74c41f9f0c049694dc174df351594e6590a44e02 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-llvmjit-15.16-1.ph5.x86_64.rpm | size : 9.3M , sha256 : c4c3390b629952a78994e220c0ef08018fd5987363beeb6f4f1a1e24828cf049 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-plperl-15.16-1.ph5.x86_64.rpm | size : 60K , sha256 : 381952f0fd133b420d722b0e55249adacda9771ea24a90d594294e1cc9093322 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-plpython3-15.16-1.ph5.x86_64.rpm | size : 68K , sha256 : 7019a0ac8592cf6fe5c8dff3b98fc1dec1e1d8a0a0dae7f12317400c549f5b96 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-pltcl-15.16-1.ph5.x86_64.rpm | size : 36K , sha256 : 35464ffde684f59e4f65a32ef9deb7000969d5bfec10c1efb18576ef6624e5cd , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+postgresql15-server-15.16-1.ph5.x86_64.rpm | size : 4.5M , sha256 : be2a2b2cab1849cbbbb3fe070808614871f61c54de88cba613bf9e6679c4a682 , build time : Fri, 13 Feb 2026 17:52:22 UTC

@@ -29,7 +29,7 @@ linux - ['[CVE-2024-57798](https://nvd.nist.gov/vuln/detail/CVE-2024-57798)']
   
 linux-aws - ['[CVE-2024-38608](https://nvd.nist.gov/vuln/detail/CVE-2024-38608)']
   
-linux - ['[CVE-2024-42321](https://nvd.nist.gov/vuln/detail/CVE-2024-42321)', '[CVE-2024-38608](https://nvd.nist.gov/vuln/detail/CVE-2024-38608)']
+linux - ['[CVE-2024-38608](https://nvd.nist.gov/vuln/detail/CVE-2024-38608)', '[CVE-2024-42321](https://nvd.nist.gov/vuln/detail/CVE-2024-42321)']
 
 ## Solution
   
