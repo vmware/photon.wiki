@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'libpng', 'linux'] packages of Photon OS have been released.
+Updates of ['libpng', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)']
+libpng - ['[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)', '[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)']
   
-libpng - ['[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)', '[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)']
+linux-esx - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)']
   
-linux - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)']
+linux - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)']
 
 ### Moderate
   
@@ -39,6 +39,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libpng-1.6.51-1.ph5.x86_64.rpm | size : 140K , sha256 : 97cd2110a2a6d85360e4cfe2f71d41f00e03e7f73e62669652e8ba063d6e0203 , build time : Fri, 28 Nov 2025 07:40:09 UTC
+  
+libpng-devel-1.6.51-1.ph5.x86_64.rpm | size : 240K , sha256 : 39cc5b7d771c04ff8c4edf4d4179d6972376d0f4d3c3f6965af865b800692d62 , build time : Fri, 28 Nov 2025 07:40:09 UTC
   
 linux-esx-6.1.158-8.ph5.x86_64.rpm | size : 17M , sha256 : 0e307b6fdfa494bd960880e971589bb71a363c4488b2cdf16b5d66d18e75d90b , build time : Fri, 28 Nov 2025 07:40:42 UTC
   
@@ -57,10 +61,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601158008.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601158008.ph5.x86_64.rpm | size : 456K , sha256 : 4896395d438872078550fa036ae174346f19a05fc7837dfab4e3068ca8e01cca , build time : Fri, 28 Nov 2025 08:14:31 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601158008.ph5.x86_64.rpm | size : 12K , sha256 : 52bebbd98cab71d734c79cc11d4ce942645a399145c5eb4d2a5c585ec586b5a9 , build time : Fri, 28 Nov 2025 08:14:31 UTC
-  
-libpng-1.6.51-1.ph5.x86_64.rpm | size : 140K , sha256 : 97cd2110a2a6d85360e4cfe2f71d41f00e03e7f73e62669652e8ba063d6e0203 , build time : Fri, 28 Nov 2025 07:40:09 UTC
-  
-libpng-devel-1.6.51-1.ph5.x86_64.rpm | size : 240K , sha256 : 39cc5b7d771c04ff8c4edf4d4179d6972376d0f4d3c3f6965af865b800692d62 , build time : Fri, 28 Nov 2025 07:40:09 UTC
   
 linux-6.1.158-8.ph5.x86_64.rpm | size : 46M , sha256 : 5531f128ab917c2bad2dfdef4f6736ac88cbfdd3a1febf0c2e4921de6b10eb80 , build time : Fri, 28 Nov 2025 07:40:44 UTC
   

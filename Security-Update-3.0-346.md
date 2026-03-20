@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['pkg-config', 'bluez', 'httpd', 'vim', 'consul'] packages of Photon OS have been released.
+Updates of ['bluez', 'pkg-config', 'httpd', 'vim', 'consul'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -43,11 +43,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-pkg-config-0.29.2-3.ph3.x86_64.rpm | size : 264K , sha256 : eb62950af384fe0207fa271365f30bdfe8ab1e14cb55b5dcb6c8c91c52a850ef , build time : Sun, 26 Dec 2021 02:18:39 UTC
-  
 bluez-5.58-2.ph3.x86_64.rpm | size : 2.4M , sha256 : 558e4f8974d61071b485f20d37efcce5872a63a20730b441237c61f79f3aabee , build time : Sun, 26 Dec 2021 02:25:10 UTC
   
 bluez-devel-5.58-2.ph3.x86_64.rpm | size : 52K , sha256 : 00a88c082c5b5d3ef57fa518fc01aa54e2001b4246be06e10b6f42eea3560fba , build time : Sun, 26 Dec 2021 02:25:10 UTC
+  
+pkg-config-0.29.2-3.ph3.x86_64.rpm | size : 264K , sha256 : eb62950af384fe0207fa271365f30bdfe8ab1e14cb55b5dcb6c8c91c52a850ef , build time : Sun, 26 Dec 2021 02:18:39 UTC
   
 httpd-2.4.52-1.ph3.x86_64.rpm | size : 2.0M , sha256 : 29b534db0bd6f07dbaafc1b215b134b2dbd166251ea1e85af32dc34af63e795d , build time : Sun, 26 Dec 2021 02:27:41 UTC
   
