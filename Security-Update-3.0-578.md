@@ -18,30 +18,30 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['open-iscsi', 'mysql', 'cloud-init', 'runc', 'etcd', 'gnuplot'] packages of Photon OS have been released.
+Updates of ['gnuplot', 'mysql', 'cloud-init', 'runc', 'etcd', 'open-iscsi'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
-  
 gnuplot - ['[CVE-2020-25412](https://nvd.nist.gov/vuln/detail/CVE-2020-25412)']
+  
+etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
 
 ### Important
   
-open-iscsi - ['[CVE-2020-13988](https://nvd.nist.gov/vuln/detail/CVE-2020-13988)']
+gnuplot - ['[CVE-2020-25559](https://nvd.nist.gov/vuln/detail/CVE-2020-25559)']
   
 mysql - ['[CVE-2023-21980](https://nvd.nist.gov/vuln/detail/CVE-2023-21980)']
   
 runc - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
   
-gnuplot - ['[CVE-2020-25559](https://nvd.nist.gov/vuln/detail/CVE-2020-25559)']
+open-iscsi - ['[CVE-2020-13988](https://nvd.nist.gov/vuln/detail/CVE-2020-13988)']
 
 ### Moderate
   
-cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
-  
 gnuplot - ['[CVE-2021-44917](https://nvd.nist.gov/vuln/detail/CVE-2021-44917)']
+  
+cloud-init - ['[CVE-2023-1786](https://nvd.nist.gov/vuln/detail/CVE-2023-1786)']
 
 ## Solution
   
@@ -49,9 +49,7 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-open-iscsi-2.1.1-3.ph3.x86_64.rpm | size : 812K , sha256 : ed512c1b5d001871a64f27ca481f55e008d3062c91de98d61dd4a5b2317ca6c6 , build time : Thu, 11 May 2023 20:38:50 UTC
-  
-open-iscsi-devel-2.1.1-3.ph3.x86_64.rpm | size : 16K , sha256 : 32a1f75973c5b0592e41e0a49ad73d1e389131cb4aa5752d66a97d7fa862c5b1 , build time : Thu, 11 May 2023 20:38:50 UTC
+gnuplot-5.4.6-1.ph3.x86_64.rpm | size : 1012K , sha256 : 3c849971970e33bb18aca23b172a067fef75c5f41ffb7a793e336ab04d5cf0d9 , build time : Thu, 11 May 2023 20:38:33 UTC
   
 mysql-8.0.33-1.ph3.x86_64.rpm | size : 88M , sha256 : 8494517c8df06c0869486b3a02ba000d3a1899db65453cd069373d52c0021dc6 , build time : Thu, 11 May 2023 20:55:34 UTC
   
@@ -67,4 +65,6 @@ runc-doc-1.1.4-4.ph3.x86_64.rpm | size : 20K , sha256 : 5b5f9ae212a277114293e8aa
   
 etcd-3.5.1-10.ph3.x86_64.rpm | size : 14M , sha256 : 549e68fad94f93a98150a56ff46b36f00002db15028ab9d0ed256a0087e279db , build time : Thu, 11 May 2023 20:39:12 UTC
   
-gnuplot-5.4.6-1.ph3.x86_64.rpm | size : 1012K , sha256 : 3c849971970e33bb18aca23b172a067fef75c5f41ffb7a793e336ab04d5cf0d9 , build time : Thu, 11 May 2023 20:38:33 UTC
+open-iscsi-2.1.1-3.ph3.x86_64.rpm | size : 812K , sha256 : ed512c1b5d001871a64f27ca481f55e008d3062c91de98d61dd4a5b2317ca6c6 , build time : Thu, 11 May 2023 20:38:50 UTC
+  
+open-iscsi-devel-2.1.1-3.ph3.x86_64.rpm | size : 16K , sha256 : 32a1f75973c5b0592e41e0a49ad73d1e389131cb4aa5752d66a97d7fa862c5b1 , build time : Thu, 11 May 2023 20:38:50 UTC

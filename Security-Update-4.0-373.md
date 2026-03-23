@@ -25,7 +25,7 @@ Updates of ['haproxy', 'consul'] packages of Photon OS have been released.
   
 haproxy - ['[CVE-2023-0836](https://nvd.nist.gov/vuln/detail/CVE-2023-0836)']
   
-consul - ['[CVE-2021-41803](https://nvd.nist.gov/vuln/detail/CVE-2021-41803)', '[CVE-2022-29153](https://nvd.nist.gov/vuln/detail/CVE-2022-29153)']
+consul - ['[CVE-2022-29153](https://nvd.nist.gov/vuln/detail/CVE-2022-29153)', '[CVE-2021-41803](https://nvd.nist.gov/vuln/detail/CVE-2021-41803)']
 
 ### Moderate
   
