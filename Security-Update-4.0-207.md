@@ -33,7 +33,7 @@ redis - ['[CVE-2022-33105](https://nvd.nist.gov/vuln/detail/CVE-2022-33105)']
   
 openssl - ['[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)']
   
-curl - ['[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)', '[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)', '[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)']
+curl - ['[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)', '[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)', '[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)']
 
 ## Solution
   

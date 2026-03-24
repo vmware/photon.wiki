@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['samba-client', 'linux', 'krb5', 'linux-esx', 'gdb', 'openssl'] packages of Photon OS have been released.
+Updates of ['samba-client', 'linux', 'gdb', 'krb5', 'linux-esx', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -154,6 +154,10 @@ linux-rt-stalld-ebpf-plugin-6.1.155-5.ph5.x86_64.rpm | size : 104K , sha256 : ff
   
 linux-tools-6.1.155-5.ph5.x86_64.rpm | size : 2.1M , sha256 : d4639f72734449701a2bdfef81498e260551d2aa1de6acf1d033012bb733ee3c , build time : Tue, 21 Oct 2025 12:55:43 UTC
   
+gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
+  
+gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC
+  
 krb5-1.20.2-10.ph5.x86_64.rpm | size : 1.1M , sha256 : ea6c6a662a50c0bc815f8952a5b106b011997a3e47da9605b5cc6dbed620007e , build time : Tue, 21 Oct 2025 12:43:22 UTC
   
 krb5-devel-1.20.2-10.ph5.x86_64.rpm | size : 140K , sha256 : 72b16a291e652911824068c8615b170d16da3e9e615c54ce82e6e75b76537232 , build time : Tue, 21 Oct 2025 12:43:22 UTC
@@ -179,10 +183,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-7.0601155005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-7.0601155005.ph5.x86_64.rpm | size : 456K , sha256 : b408dcc76f68e32c609d2f22458c1ac74f28c619da0a9ac1e77083ac6507b469 , build time : Tue, 21 Oct 2025 13:28:45 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-7.0601155005.ph5.x86_64.rpm | size : 12K , sha256 : 5e8b35c381cfaa835b3d82c6997956f4a1c595ca208d93141a1ea0f5df408b8a , build time : Tue, 21 Oct 2025 13:28:45 UTC
-  
-gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
-  
-gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC
   
 openssl-3.0.18-1.ph5.x86_64.rpm | size : 352K , sha256 : 5061b262e7376546fefb0f8fe48a0be1a2857168fbeaab731a3081b44ba73341 , build time : Tue, 21 Oct 2025 12:40:33 UTC
   

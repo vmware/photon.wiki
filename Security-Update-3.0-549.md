@@ -23,7 +23,7 @@ Updates of ['redis'] packages of Photon OS have been released.
 
 ### Moderate
   
-redis - ['[CVE-2022-36021](https://nvd.nist.gov/vuln/detail/CVE-2022-36021)', '[CVE-2023-25155](https://nvd.nist.gov/vuln/detail/CVE-2023-25155)']
+redis - ['[CVE-2023-25155](https://nvd.nist.gov/vuln/detail/CVE-2023-25155)', '[CVE-2022-36021](https://nvd.nist.gov/vuln/detail/CVE-2022-36021)']
 
 ## Solution
   
