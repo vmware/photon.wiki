@@ -18,24 +18,24 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['subversion', 'ruby', 'openvswitch', 'openldap', 'glibc', 'redis'] packages of Photon OS have been released.
+Updates of ['subversion', 'redis', 'openvswitch', 'openldap', 'glibc', 'ruby'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 subversion - ['[CVE-2020-17525](https://nvd.nist.gov/vuln/detail/CVE-2020-17525)']
   
-ruby - ['[CVE-2013-1655](https://nvd.nist.gov/vuln/detail/CVE-2013-1655)']
-  
 openvswitch - ['[CVE-2020-27827](https://nvd.nist.gov/vuln/detail/CVE-2020-27827)']
   
-openldap - ['[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-25692](https://nvd.nist.gov/vuln/detail/CVE-2020-25692)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2021-27212](https://nvd.nist.gov/vuln/detail/CVE-2021-27212)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)']
+openldap - ['[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2021-27212](https://nvd.nist.gov/vuln/detail/CVE-2021-27212)', '[CVE-2020-25692](https://nvd.nist.gov/vuln/detail/CVE-2020-25692)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)']
+  
+ruby - ['[CVE-2013-1655](https://nvd.nist.gov/vuln/detail/CVE-2013-1655)']
 
 ### Moderate
   
-glibc - ['[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)']
-  
 redis - ['[CVE-2021-3470](https://nvd.nist.gov/vuln/detail/CVE-2021-3470)']
+  
+glibc - ['[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)']
 
 ## Solution
   
@@ -50,7 +50,7 @@ subversion-devel-1.14.1-1.ph4.x86_64.rpm | size : 312K , sha256 : 3dc965de1ca04d
   
 subversion-perl-1.14.1-1.ph4.x86_64.rpm | size : 1.1M , sha256 : 737214083ca6efe20440e3870576a86cbcc522e2d70cbbf6198ec7cb0789a2b7 , build time : Mon, 12 Apr 2021 16:42:40 UTC
   
-ruby-2.7.3-1.ph4.x86_64.rpm | size : 9.3M , sha256 : 1987e57d92ce1608595fc99c88f706dce7cb9a5d0f0cad38a17bd4205ca1ece2 , build time : Mon, 12 Apr 2021 16:40:55 UTC
+redis-6.0.9-1.ph4.x86_64.rpm | size : 1.2M , sha256 : b1644d435178c10ea7bc4db5b500821b0e5e2dd1ff7c3e89aa61160f0801e5b7 , build time : Mon, 12 Apr 2021 16:40:59 UTC
   
 openvswitch-2.14.0-5.ph4.x86_64.rpm | size : 2.5M , sha256 : b51ee2693305e0be034da7b21e5b17bfd6ffb5efa2e1689963bb96589345a600 , build time : Mon, 12 Apr 2021 16:49:23 UTC
   
@@ -76,4 +76,4 @@ glibc-nscd-2.32-5.ph4.x86_64.rpm | size : 76K , sha256 : f958eb9a46e3aa728444aca
   
 glibc-tools-2.32-5.ph4.x86_64.rpm | size : 328K , sha256 : c6c55c52fbfa20366e8170a83ab15dbf4d9aa63eb9060d979f74b0a8c48d0e5e , build time : Mon, 12 Apr 2021 16:39:43 UTC
   
-redis-6.0.9-1.ph4.x86_64.rpm | size : 1.2M , sha256 : b1644d435178c10ea7bc4db5b500821b0e5e2dd1ff7c3e89aa61160f0801e5b7 , build time : Mon, 12 Apr 2021 16:40:59 UTC
+ruby-2.7.3-1.ph4.x86_64.rpm | size : 9.3M , sha256 : 1987e57d92ce1608595fc99c88f706dce7cb9a5d0f0cad38a17bd4205ca1ece2 , build time : Mon, 12 Apr 2021 16:40:55 UTC

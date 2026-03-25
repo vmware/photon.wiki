@@ -29,7 +29,7 @@ wireshark - ['[CVE-2022-0582](https://nvd.nist.gov/vuln/detail/CVE-2022-0582)']
 
 ### Important
   
-vim - ['[CVE-2022-0128](https://nvd.nist.gov/vuln/detail/CVE-2022-0128)', '[CVE-2022-0554](https://nvd.nist.gov/vuln/detail/CVE-2022-0554)']
+vim - ['[CVE-2022-0554](https://nvd.nist.gov/vuln/detail/CVE-2022-0554)', '[CVE-2022-0128](https://nvd.nist.gov/vuln/detail/CVE-2022-0128)']
   
 expat - ['[CVE-2022-25314](https://nvd.nist.gov/vuln/detail/CVE-2022-25314)']
   
