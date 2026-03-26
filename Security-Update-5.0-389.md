@@ -18,24 +18,24 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['unbound', 'linux', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'unbound', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)']
+linux - ['[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)']
   
-linux-esx - ['[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)']
+linux-esx - ['[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)']
   
 linux-rt - ['[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)']
 
 ### Moderate
   
+linux - ['[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)']
+  
 unbound - ['[CVE-2024-8508](https://nvd.nist.gov/vuln/detail/CVE-2024-8508)']
   
-linux - ['[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)']
-  
-linux-esx - ['[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)']
+linux-esx - ['[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)']
 
 ## Solution
   
@@ -43,12 +43,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-unbound-1.21.0-2.ph5.x86_64.rpm | size : 876K , sha256 : 28a13c9e3218bbba31b6a6e1e56d8e00ec479549c4024410571ecf2cc6ffa77f , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
-unbound-devel-1.21.0-2.ph5.x86_64.rpm | size : 20K , sha256 : 5a2c3426ae0e3a87b322829156390fc5423b0475968adad6d377080884e95ae4 , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
-unbound-docs-1.21.0-2.ph5.x86_64.rpm | size : 80K , sha256 : bdb895665eb04ab3a741fd5cfac85433e9cbaafccb36729278ce24f65a795770 , build time : Fri, 25 Oct 2024 12:39:42 UTC
   
 linux-6.1.112-1.ph5.x86_64.rpm | size : 47M , sha256 : 7cd389118fb13a921f9dd1ce3ba236ede3fc691c5762c6c05e9ef8e751ff2998 , build time : Fri, 25 Oct 2024 13:56:14 UTC
   
@@ -149,6 +143,12 @@ linux-rt-drivers-intel-ice-docs-1.9.11-4.0601112001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.112-1.ph5.x86_64.rpm | size : 96K , sha256 : 3a77d624e23d783fc8d7adebd470319331e00e08c847491a349368195f8ab710 , build time : Fri, 25 Oct 2024 12:40:14 UTC
   
 linux-tools-6.1.112-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 58772ca7b1797a3bdd97901c99b9df89860dd07fa5a0bbb3b3140b7e32b7894a , build time : Fri, 25 Oct 2024 12:39:48 UTC
+  
+unbound-1.21.0-2.ph5.x86_64.rpm | size : 876K , sha256 : 28a13c9e3218bbba31b6a6e1e56d8e00ec479549c4024410571ecf2cc6ffa77f , build time : Fri, 25 Oct 2024 12:39:42 UTC
+  
+unbound-devel-1.21.0-2.ph5.x86_64.rpm | size : 20K , sha256 : 5a2c3426ae0e3a87b322829156390fc5423b0475968adad6d377080884e95ae4 , build time : Fri, 25 Oct 2024 12:39:42 UTC
+  
+unbound-docs-1.21.0-2.ph5.x86_64.rpm | size : 80K , sha256 : bdb895665eb04ab3a741fd5cfac85433e9cbaafccb36729278ce24f65a795770 , build time : Fri, 25 Oct 2024 12:39:42 UTC
   
 linux-esx-6.1.112-1.ph5.x86_64.rpm | size : 16M , sha256 : 80cd94253646589932d3e2d6944ee8b0c44056ccf116d2b194abd0be023211c5 , build time : Fri, 25 Oct 2024 13:56:15 UTC
   

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['xerces-c', 'openssl', 'gnutls', 'iniparser'] packages of Photon OS have been released.
+Updates of ['openssl', 'gnutls', 'iniparser', 'xerces-c'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -43,10 +43,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-xerces-c-3.3.0-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 27cb5dd23ceafaa46a2a8dda874430a51ac6794ab5c1ed40ba61fcaa1916f15a , build time : Thu, 27 Feb 2025 00:54:21 UTC
-  
-xerces-c-devel-3.3.0-1.ph5.x86_64.rpm | size : 440K , sha256 : 7992b7f9e239e364427736f0139b5f58779e6fb325a351f611e2d525d2be078a , build time : Thu, 27 Feb 2025 00:54:21 UTC
-  
 openssl-3.0.16-1.ph5.x86_64.rpm | size : 352K , sha256 : 1d6d36154868d0976e987eb026c2252c3cf05ff708849c04921784801b70d8b9 , build time : Thu, 27 Feb 2025 00:50:43 UTC
   
 openssl-c_rehash-3.0.16-1.ph5.x86_64.rpm | size : 20K , sha256 : e97762ce5b4523ab74188adce5875aca143a98b749cc87fdc65c1e314a66c2bc , build time : Thu, 27 Feb 2025 00:50:43 UTC
@@ -66,3 +62,7 @@ gnutls-devel-3.7.10-6.ph5.x86_64.rpm | size : 1.2M , sha256 : 36db29e758ba5fe487
 iniparser-4.1-3.ph5.x86_64.rpm | size : 20K , sha256 : d323a1534c6d2dfc3f3c7873d1d022a5364efd56e52284fa14f54882426096cb , build time : Thu, 27 Feb 2025 00:54:21 UTC
   
 iniparser-devel-4.1-3.ph5.x86_64.rpm | size : 16K , sha256 : 2d0d01ffc4981b6ff67f43e8346dec3dba9a8e5d9ea9d5dd767ac558b1bce5a9 , build time : Thu, 27 Feb 2025 00:54:21 UTC
+  
+xerces-c-3.3.0-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 27cb5dd23ceafaa46a2a8dda874430a51ac6794ab5c1ed40ba61fcaa1916f15a , build time : Thu, 27 Feb 2025 00:54:21 UTC
+  
+xerces-c-devel-3.3.0-1.ph5.x86_64.rpm | size : 440K , sha256 : 7992b7f9e239e364427736f0139b5f58779e6fb325a351f611e2d525d2be078a , build time : Thu, 27 Feb 2025 00:54:21 UTC

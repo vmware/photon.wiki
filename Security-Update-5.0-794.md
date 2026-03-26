@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['coredns', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'coredns', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
+  
 coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
   
-linux - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)']
-  
-linux-esx - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)']
+linux-esx - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
 
 ### Moderate
   
@@ -39,8 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-coredns-1.11.1-16.ph5.x86_64.rpm | size : 13M , sha256 : 36c33602d051fe2040ef32a90fc2274a9d0a17cd502f68d62ee7110d55e817cb , build time : Tue, 24 Mar 2026 13:15:57 UTC
   
 linux-6.1.166-1.ph5.x86_64.rpm | size : 46M , sha256 : 2ce26ae150583aa118e33c5649ed9050405f18662fc2629483205456729dbe46 , build time : Tue, 24 Mar 2026 13:16:09 UTC
   
@@ -105,6 +103,8 @@ linux-rt-drivers-intel-ice-docs-1.14.9-7.0601166001.ph5.x86_64.rpm | size : 48K 
 linux-rt-stalld-ebpf-plugin-6.1.166-1.ph5.x86_64.rpm | size : 80K , sha256 : 63da08932f2dd17a079cc80e9bd1103fa4f0ccaf002f95f4becd6a11430b6ff5 , build time : Tue, 24 Mar 2026 13:16:16 UTC
   
 linux-tools-6.1.166-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 1c8aceb4eacef21c7e26d7ac8450044de424087d1644ff88ee9b76c8f5f5c391 , build time : Tue, 24 Mar 2026 13:16:09 UTC
+  
+coredns-1.11.1-16.ph5.x86_64.rpm | size : 13M , sha256 : 36c33602d051fe2040ef32a90fc2274a9d0a17cd502f68d62ee7110d55e817cb , build time : Tue, 24 Mar 2026 13:15:57 UTC
   
 linux-esx-6.1.166-1.ph5.x86_64.rpm | size : 17M , sha256 : 27a7d0fb2e3b916d7aa7cdd676200af72e7f5fdd4e2115bcdcc3c250af4cf15b , build time : Tue, 24 Mar 2026 13:16:10 UTC
   
