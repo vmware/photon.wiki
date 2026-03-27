@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python3-filelock', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'python3-filelock', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -29,11 +29,11 @@ linux-esx - ['[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)'
 
 ### Moderate
   
+linux - ['[CVE-2025-68358](https://nvd.nist.gov/vuln/detail/CVE-2025-68358)', '[CVE-2025-22026](https://nvd.nist.gov/vuln/detail/CVE-2025-22026)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-38643](https://nvd.nist.gov/vuln/detail/CVE-2025-38643)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)', '[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2026-23169](https://nvd.nist.gov/vuln/detail/CVE-2026-23169)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2025-23155](https://nvd.nist.gov/vuln/detail/CVE-2025-23155)']
+  
 python3-filelock - ['[CVE-2026-22701](https://nvd.nist.gov/vuln/detail/CVE-2026-22701)']
   
-linux - ['[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-38643](https://nvd.nist.gov/vuln/detail/CVE-2025-38643)', '[CVE-2026-23169](https://nvd.nist.gov/vuln/detail/CVE-2026-23169)', '[CVE-2025-68358](https://nvd.nist.gov/vuln/detail/CVE-2025-68358)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2025-22026](https://nvd.nist.gov/vuln/detail/CVE-2025-22026)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)', '[CVE-2025-23155](https://nvd.nist.gov/vuln/detail/CVE-2025-23155)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)']
-  
-linux-esx - ['[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-38643](https://nvd.nist.gov/vuln/detail/CVE-2025-38643)', '[CVE-2026-23169](https://nvd.nist.gov/vuln/detail/CVE-2026-23169)', '[CVE-2025-68358](https://nvd.nist.gov/vuln/detail/CVE-2025-68358)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2025-22026](https://nvd.nist.gov/vuln/detail/CVE-2025-22026)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)', '[CVE-2025-23155](https://nvd.nist.gov/vuln/detail/CVE-2025-23155)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)']
+linux-esx - ['[CVE-2025-68358](https://nvd.nist.gov/vuln/detail/CVE-2025-68358)', '[CVE-2025-22026](https://nvd.nist.gov/vuln/detail/CVE-2025-22026)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-38643](https://nvd.nist.gov/vuln/detail/CVE-2025-38643)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)', '[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2026-23169](https://nvd.nist.gov/vuln/detail/CVE-2026-23169)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2025-23155](https://nvd.nist.gov/vuln/detail/CVE-2025-23155)']
 
 ## Solution
   
@@ -41,8 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-python3-filelock-3.8.0-3.ph5.noarch.rpm | size : 28K , sha256 : ed21774068fc0ad104a134ff21d06e0394966265272a0112d4f8dcdadeab6ffb , build time : Mon, 02 Mar 2026 17:54:31 UTC
   
 linux-6.1.164-1.ph5.x86_64.rpm | size : 46M , sha256 : 5624648e1be29f489a7f0287277deb95e42e651f296a6f34959d1df8a6c25058 , build time : Mon, 02 Mar 2026 17:55:09 UTC
   
@@ -107,6 +105,8 @@ linux-rt-drivers-intel-ice-docs-1.14.9-7.0601164001.ph5.x86_64.rpm | size : 48K 
 linux-rt-stalld-ebpf-plugin-6.1.164-1.ph5.x86_64.rpm | size : 80K , sha256 : bf3b48aa82ea2b0ea191bcd78070d592811c11668c76ba131a7cdc07f671c486 , build time : Mon, 02 Mar 2026 17:55:11 UTC
   
 linux-tools-6.1.164-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 5a42c35aac622218fe25475a4789190d0e852a659eaca6c23154bfdfb8cb89a4 , build time : Mon, 02 Mar 2026 17:55:09 UTC
+  
+python3-filelock-3.8.0-3.ph5.noarch.rpm | size : 28K , sha256 : ed21774068fc0ad104a134ff21d06e0394966265272a0112d4f8dcdadeab6ffb , build time : Mon, 02 Mar 2026 17:54:31 UTC
   
 linux-esx-6.1.164-1.ph5.x86_64.rpm | size : 17M , sha256 : 389d118931f60a062bdab81f6fe684027ab82a22fb14f7a946db566dc887bcee , build time : Mon, 02 Mar 2026 17:55:07 UTC
   

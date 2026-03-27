@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'coredns', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'coredns'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
+linux - ['[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
+  
+linux-esx - ['[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
   
 coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
-  
-linux-esx - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
 
 ### Moderate
   
@@ -104,8 +104,6 @@ linux-rt-stalld-ebpf-plugin-6.1.166-1.ph5.x86_64.rpm | size : 80K , sha256 : 63d
   
 linux-tools-6.1.166-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 1c8aceb4eacef21c7e26d7ac8450044de424087d1644ff88ee9b76c8f5f5c391 , build time : Tue, 24 Mar 2026 13:16:09 UTC
   
-coredns-1.11.1-16.ph5.x86_64.rpm | size : 13M , sha256 : 36c33602d051fe2040ef32a90fc2274a9d0a17cd502f68d62ee7110d55e817cb , build time : Tue, 24 Mar 2026 13:15:57 UTC
-  
 linux-esx-6.1.166-1.ph5.x86_64.rpm | size : 17M , sha256 : 27a7d0fb2e3b916d7aa7cdd676200af72e7f5fdd4e2115bcdcc3c250af4cf15b , build time : Tue, 24 Mar 2026 13:16:10 UTC
   
 linux-esx-devel-6.1.166-1.ph5.x86_64.rpm | size : 12M , sha256 : e711bfab2f10f4b080b1a97b175b0373b4b538cdcc0b8c0013566d7bd4cc415a , build time : Tue, 24 Mar 2026 13:16:10 UTC
@@ -123,3 +121,5 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601166001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601166001.ph5.x86_64.rpm | size : 456K , sha256 : 629ee84fb804cff202fd473f5733c068c512428a89cbde7c4feabd8942a44f04 , build time : Tue, 24 Mar 2026 13:54:01 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601166001.ph5.x86_64.rpm | size : 12K , sha256 : 08b1b796682e953cae3f84efff8c0e7172eb7ffcce6593f660f09c2caf12ccd2 , build time : Tue, 24 Mar 2026 13:54:01 UTC
+  
+coredns-1.11.1-16.ph5.x86_64.rpm | size : 13M , sha256 : 36c33602d051fe2040ef32a90fc2274a9d0a17cd502f68d62ee7110d55e817cb , build time : Tue, 24 Mar 2026 13:15:57 UTC

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'wireshark', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['wireshark', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -37,6 +37,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+wireshark-4.2.8-1.ph5.x86_64.rpm | size : 28M , sha256 : 4a7f5612fc24671c1404e8689ad574f7871dd23cf72111b0c30a2c5c6ef7740f , build time : Thu, 17 Oct 2024 23:20:21 UTC
+  
+wireshark-devel-4.2.8-1.ph5.x86_64.rpm | size : 112K , sha256 : 7d7bdc0ffc3fe3d710576c08bdeaf850cb7320155bdb2a2c1ff8f662fb7b70f0 , build time : Thu, 17 Oct 2024 23:20:21 UTC
   
 linux-6.1.111-3.ph5.x86_64.rpm | size : 47M , sha256 : 7b0a73ba9f0166eb71f44b25ba4e8c53971b6664fb271b05017ce920e6be0397 , build time : Fri, 18 Oct 2024 03:49:17 UTC
   
@@ -137,10 +141,6 @@ linux-rt-drivers-intel-ice-docs-1.9.11-4.0601111003.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.111-3.ph5.x86_64.rpm | size : 96K , sha256 : 3bc374241b3f59a8054421b0cc03c5ae3a261a740ab781e49f503263ab444e55 , build time : Thu, 17 Oct 2024 23:20:41 UTC
   
 linux-tools-6.1.111-3.ph5.x86_64.rpm | size : 2.2M , sha256 : 6e942fa0c295576e981bf5149f21c7d1299766f70df9f5a4382d64abdff11da7 , build time : Thu, 17 Oct 2024 23:20:23 UTC
-  
-wireshark-4.2.8-1.ph5.x86_64.rpm | size : 28M , sha256 : 4a7f5612fc24671c1404e8689ad574f7871dd23cf72111b0c30a2c5c6ef7740f , build time : Thu, 17 Oct 2024 23:20:21 UTC
-  
-wireshark-devel-4.2.8-1.ph5.x86_64.rpm | size : 112K , sha256 : 7d7bdc0ffc3fe3d710576c08bdeaf850cb7320155bdb2a2c1ff8f662fb7b70f0 , build time : Thu, 17 Oct 2024 23:20:21 UTC
   
 linux-esx-6.1.111-3.ph5.x86_64.rpm | size : 17M , sha256 : 6f452ae0b4ebea14ebae07a6fa5c16953d11d994efc871956f856df282b90dd3 , build time : Fri, 18 Oct 2024 03:49:54 UTC
   
