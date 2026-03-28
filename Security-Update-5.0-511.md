@@ -25,7 +25,7 @@ Updates of ['python3-werkzeug', 'bindutils'] packages of Photon OS have been rel
   
 python3-werkzeug - ['[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)', '[CVE-2023-46136](https://nvd.nist.gov/vuln/detail/CVE-2023-46136)', '[CVE-2024-49767](https://nvd.nist.gov/vuln/detail/CVE-2024-49767)']
   
-bindutils - ['[CVE-2024-12705](https://nvd.nist.gov/vuln/detail/CVE-2024-12705)', '[CVE-2024-11187](https://nvd.nist.gov/vuln/detail/CVE-2024-11187)']
+bindutils - ['[CVE-2024-11187](https://nvd.nist.gov/vuln/detail/CVE-2024-11187)', '[CVE-2024-12705](https://nvd.nist.gov/vuln/detail/CVE-2024-12705)']
 
 ### Low
   
