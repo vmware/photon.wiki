@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-secure', 'powershell', 'linux', 'gnutls', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['powershell', 'linux-rt', 'linux-secure', 'linux', 'gnutls', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,13 +31,13 @@ gnutls - ['[CVE-2024-0553](https://nvd.nist.gov/vuln/detail/CVE-2024-0553)', '[C
 
 ### Moderate
   
-linux-rt - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)', '[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)']
+linux-rt - ['[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)', '[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
-linux-secure - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)', '[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)']
+linux-secure - ['[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)', '[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
-linux - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)', '[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)']
+linux - ['[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)', '[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
   
-linux-aws - ['[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)', '[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)']
+linux-aws - ['[CVE-2024-0607](https://nvd.nist.gov/vuln/detail/CVE-2024-0607)', '[CVE-2024-0340](https://nvd.nist.gov/vuln/detail/CVE-2024-0340)']
 
 ## Solution
   
@@ -45,6 +45,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+powershell-7.2.18-1.ph4.x86_64.rpm | size : 54M , sha256 : d1fc8635c517934b11cad1567371adc20e9d74d39e0ae7c644badec748c31ffb , build time : Thu, 25 Jan 2024 03:16:15 UTC
   
 linux-rt-5.10.206-4.ph4.x86_64.rpm | size : 31M , sha256 : f0270db5fdebedebb31b7c1585828a4b997cc918d9647bc49ba054d7a21080fc , build time : Thu, 25 Jan 2024 06:38:16 UTC
   
@@ -57,8 +59,6 @@ linux-secure-5.10.206-4.ph4.x86_64.rpm | size : 26M , sha256 : 97952900950a68a58
 linux-secure-devel-5.10.206-4.ph4.x86_64.rpm | size : 12M , sha256 : 3b6965799729d54ed7b0b9ba10a7fa7f55b02e83da8854cc7f1a95212eddc4c9 , build time : Thu, 25 Jan 2024 02:53:07 UTC
   
 linux-secure-docs-5.10.206-4.ph4.x86_64.rpm | size : 7.8M , sha256 : 1fe1488ab35c01a6db695f60406163421febed70050cbfd60296008aedee5250 , build time : Thu, 25 Jan 2024 02:53:07 UTC
-  
-powershell-7.2.18-1.ph4.x86_64.rpm | size : 54M , sha256 : d1fc8635c517934b11cad1567371adc20e9d74d39e0ae7c644badec748c31ffb , build time : Thu, 25 Jan 2024 03:16:15 UTC
   
 linux-5.10.206-4.ph4.x86_64.rpm | size : 32M , sha256 : eda05e6059345389be4fe90b793b25103d3a0350030960fadf9620dd7261bdc4 , build time : Thu, 25 Jan 2024 06:37:14 UTC
   

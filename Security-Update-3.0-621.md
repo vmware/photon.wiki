@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux', 'openldap', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux', 'openldap', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,8 +31,6 @@ linux-aws - ['[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
-  
 linux-rt - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
   
 linux-secure - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
@@ -40,21 +38,15 @@ linux-secure - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)
 linux - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
   
 linux-aws - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
+  
+linux-esx - ['[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-4.19.288-1.ph3.x86_64.rpm | size : 11M , sha256 : 21a95125cd0cc5c626067be22988d2945cb915b461c3a189f082c333f40cbd58 , build time : Fri, 28 Jul 2023 21:16:57 UTC
-  
-linux-esx-devel-4.19.288-1.ph3.x86_64.rpm | size : 13M , sha256 : 4831a55c7e5cf7c1f6af3300fbc41f39539cff6c2b87582a5b97b80755de2f77 , build time : Fri, 28 Jul 2023 20:16:04 UTC
-  
-linux-esx-docs-4.19.288-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 31ab333d40b2b0121dedf01ea4e4d4c0fa9fc696dad961a90b42a61b6c295a49 , build time : Fri, 28 Jul 2023 20:16:04 UTC
-  
-linux-esx-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 48K , sha256 : 2affd7a90ef42e6d44cd093fbe4fe1196de2e8e1a469bdb44dd625f8ea5c9764 , build time : Fri, 28 Jul 2023 20:16:04 UTC
   
 linux-rt-4.19.288-1.ph3.x86_64.rpm | size : 22M , sha256 : 005ba39af8f09dc5a725529b017b6bbfafdea280461350b9931acbed58f08620 , build time : Fri, 28 Jul 2023 21:15:47 UTC
   
@@ -191,3 +183,11 @@ linux-aws-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 32K , sha256 : 35cacf0ec689
 linux-aws-oprofile-4.19.288-1.ph3.x86_64.rpm | size : 44K , sha256 : d6e7492020e8772e58837e3777a572c8df666f19572b3e058aea03252d889845 , build time : Fri, 28 Jul 2023 20:27:34 UTC
   
 linux-aws-sound-4.19.288-1.ph3.x86_64.rpm | size : 260K , sha256 : d8d74f2ee646ff6399805b33af4e9757ddcdc7a78d728e193d3feefb711e820f , build time : Fri, 28 Jul 2023 20:27:34 UTC
+  
+linux-esx-4.19.288-1.ph3.x86_64.rpm | size : 11M , sha256 : 21a95125cd0cc5c626067be22988d2945cb915b461c3a189f082c333f40cbd58 , build time : Fri, 28 Jul 2023 21:16:57 UTC
+  
+linux-esx-devel-4.19.288-1.ph3.x86_64.rpm | size : 13M , sha256 : 4831a55c7e5cf7c1f6af3300fbc41f39539cff6c2b87582a5b97b80755de2f77 , build time : Fri, 28 Jul 2023 20:16:04 UTC
+  
+linux-esx-docs-4.19.288-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 31ab333d40b2b0121dedf01ea4e4d4c0fa9fc696dad961a90b42a61b6c295a49 , build time : Fri, 28 Jul 2023 20:16:04 UTC
+  
+linux-esx-hmacgen-4.19.288-1.ph3.x86_64.rpm | size : 48K , sha256 : 2affd7a90ef42e6d44cd093fbe4fe1196de2e8e1a469bdb44dd625f8ea5c9764 , build time : Fri, 28 Jul 2023 20:16:04 UTC

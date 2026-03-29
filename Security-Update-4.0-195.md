@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux', 'ImageMagick', 'containerd', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux', 'ImageMagick', 'linux-aws', 'containerd', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
+linux-rt - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)']
   
-linux-rt - ['[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
+linux-secure - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)']
   
-linux-secure - ['[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
-  
-linux - ['[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
+linux - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)']
   
 ImageMagick - ['[CVE-2022-1114](https://nvd.nist.gov/vuln/detail/CVE-2022-1114)']
   
-linux-aws - ['[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)', '[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)']
+linux-aws - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)']
+  
+linux-esx - ['[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)', '[CVE-2022-1966](https://nvd.nist.gov/vuln/detail/CVE-2022-1966)', '[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)']
 
 ### Moderate
   
@@ -43,14 +43,8 @@ containerd - ['[CVE-2022-31030](https://nvd.nist.gov/vuln/detail/CVE-2022-31030)
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-5.10.109-4.ph4.x86_64.rpm | size : 13M , sha256 : da105ee44cd955b8799c57a60ef4fd22cfcdb24a2bb20e96d2394b1c23c32471 , build time : Tue, 07 Jun 2022 13:45:46 UTC
-  
-linux-esx-devel-5.10.109-4.ph4.x86_64.rpm | size : 11M , sha256 : 4e0adc4773b9a24eeba0b4ed5578a9aa666d6f74003d3be87c32a096c9d18365 , build time : Tue, 07 Jun 2022 11:52:39 UTC
-  
-linux-esx-docs-5.10.109-4.ph4.x86_64.rpm | size : 7.8M , sha256 : bcaeb71aedd6540747b8d32dbda66d5378e6721017a4ff54065abdc9d94ce4b5 , build time : Tue, 07 Jun 2022 11:52:39 UTC
   
 linux-rt-5.10.109-4.ph4.x86_64.rpm | size : 28M , sha256 : cc0350c86319f08f6f958195e067e7ff4414a2a4278f6474e6adab53f9c3eb26 , build time : Tue, 07 Jun 2022 13:43:26 UTC
   
@@ -124,12 +118,6 @@ ImageMagick-doc-7.1.0.19-2.ph4.x86_64.rpm | size : 5.6M , sha256 : 9dde0e0d9e4cc
   
 ImageMagick-libs-7.1.0.19-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 7ca8c71aead38e06ce19e3a70455fdfd9087d4c11a480178e4de8bfbb2f84a40 , build time : Tue, 07 Jun 2022 11:52:31 UTC
   
-containerd-1.4.13-1.ph4.x86_64.rpm | size : 19M , sha256 : 0c3cfeac4be36fc296a90a0f75a7d47bc199ea6314f345696d379c11a9886425 , build time : Tue, 07 Jun 2022 11:54:58 UTC
-  
-containerd-doc-1.4.13-1.ph4.x86_64.rpm | size : 20K , sha256 : 1b173929ab4af6bb8ac8195e83945c48f630bfee034c31c43f2ba3df53b4c422 , build time : Tue, 07 Jun 2022 11:54:58 UTC
-  
-containerd-extras-1.4.13-1.ph4.x86_64.rpm | size : 8.4M , sha256 : cb1201762836b8241c07308eebee1447bafdd2d238281c4834c108ec0cfd014d , build time : Tue, 07 Jun 2022 11:54:58 UTC
-  
 linux-aws-5.10.109-4.ph4.x86_64.rpm | size : 23M , sha256 : 4ec7e295a9e26346d20eb59efc74ffbe0573b5b1e81a3307a88b20db85a5c19d , build time : Tue, 07 Jun 2022 11:52:53 UTC
   
 linux-aws-devel-5.10.109-4.ph4.x86_64.rpm | size : 12M , sha256 : 89142eba381661b74e0bf47e5b0c937ee7181ae6f3926bfc5bd9bcfca509b97a , build time : Tue, 07 Jun 2022 11:52:53 UTC
@@ -141,3 +129,15 @@ linux-aws-drivers-gpu-5.10.109-4.ph4.x86_64.rpm | size : 2.2M , sha256 : cc92346
 linux-aws-oprofile-5.10.109-4.ph4.x86_64.rpm | size : 40K , sha256 : 1547fcf44242182344370e8ae4846d4228e5c5f3e3c9cba774cef8701709b302 , build time : Tue, 07 Jun 2022 11:52:53 UTC
   
 linux-aws-sound-5.10.109-4.ph4.x86_64.rpm | size : 256K , sha256 : 15f6805eccc6281aefa6caebc18d320b88a410c5feae4615049b1d47446b64ba , build time : Tue, 07 Jun 2022 11:52:53 UTC
+  
+containerd-1.4.13-1.ph4.x86_64.rpm | size : 19M , sha256 : 0c3cfeac4be36fc296a90a0f75a7d47bc199ea6314f345696d379c11a9886425 , build time : Tue, 07 Jun 2022 11:54:58 UTC
+  
+containerd-doc-1.4.13-1.ph4.x86_64.rpm | size : 20K , sha256 : 1b173929ab4af6bb8ac8195e83945c48f630bfee034c31c43f2ba3df53b4c422 , build time : Tue, 07 Jun 2022 11:54:58 UTC
+  
+containerd-extras-1.4.13-1.ph4.x86_64.rpm | size : 8.4M , sha256 : cb1201762836b8241c07308eebee1447bafdd2d238281c4834c108ec0cfd014d , build time : Tue, 07 Jun 2022 11:54:58 UTC
+  
+linux-esx-5.10.109-4.ph4.x86_64.rpm | size : 13M , sha256 : da105ee44cd955b8799c57a60ef4fd22cfcdb24a2bb20e96d2394b1c23c32471 , build time : Tue, 07 Jun 2022 13:45:46 UTC
+  
+linux-esx-devel-5.10.109-4.ph4.x86_64.rpm | size : 11M , sha256 : 4e0adc4773b9a24eeba0b4ed5578a9aa666d6f74003d3be87c32a096c9d18365 , build time : Tue, 07 Jun 2022 11:52:39 UTC
+  
+linux-esx-docs-5.10.109-4.ph4.x86_64.rpm | size : 7.8M , sha256 : bcaeb71aedd6540747b8d32dbda66d5378e6721017a4ff54065abdc9d94ce4b5 , build time : Tue, 07 Jun 2022 11:52:39 UTC

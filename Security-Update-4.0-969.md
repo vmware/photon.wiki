@@ -27,7 +27,7 @@ rubygem-nokogiri - ['[BDSA-2026-2412](https://nvd.nist.gov/vuln/detail/BDSA-2026
 
 ### Important
   
-linux - ['[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)']
+linux - ['[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)']
 
 ### Moderate
   
