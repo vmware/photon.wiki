@@ -23,7 +23,7 @@ Updates of ['c-ares'] packages of Photon OS have been released.
 
 ### Moderate
   
-c-ares - ['[CVE-2021-3672](https://nvd.nist.gov/vuln/detail/CVE-2021-3672)', '[CVE-2023-31130](https://nvd.nist.gov/vuln/detail/CVE-2023-31130)']
+c-ares - ['[CVE-2023-31130](https://nvd.nist.gov/vuln/detail/CVE-2023-31130)', '[CVE-2021-3672](https://nvd.nist.gov/vuln/detail/CVE-2021-3672)']
 
 ### Low
   
