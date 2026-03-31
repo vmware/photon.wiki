@@ -18,27 +18,45 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-56664](https://nvd.nist.gov/vuln/detail/CVE-2024-56664)', '[CVE-2024-57892](https://nvd.nist.gov/vuln/detail/CVE-2024-57892)', '[CVE-2024-57910](https://nvd.nist.gov/vuln/detail/CVE-2024-57910)', '[CVE-2024-57887](https://nvd.nist.gov/vuln/detail/CVE-2024-57887)', '[CVE-2024-50164](https://nvd.nist.gov/vuln/detail/CVE-2024-50164)', '[CVE-2024-57917](https://nvd.nist.gov/vuln/detail/CVE-2024-57917)', '[CVE-2024-57904](https://nvd.nist.gov/vuln/detail/CVE-2024-57904)', '[CVE-2024-46828](https://nvd.nist.gov/vuln/detail/CVE-2024-46828)', '[CVE-2024-57912](https://nvd.nist.gov/vuln/detail/CVE-2024-57912)', '[CVE-2024-57906](https://nvd.nist.gov/vuln/detail/CVE-2024-57906)', '[CVE-2024-57908](https://nvd.nist.gov/vuln/detail/CVE-2024-57908)', '[CVE-2024-57925](https://nvd.nist.gov/vuln/detail/CVE-2024-57925)', '[CVE-2024-57911](https://nvd.nist.gov/vuln/detail/CVE-2024-57911)', '[CVE-2024-38556](https://nvd.nist.gov/vuln/detail/CVE-2024-38556)', '[CVE-2024-57929](https://nvd.nist.gov/vuln/detail/CVE-2024-57929)']
+linux-esx - ['[CVE-2024-57904](https://nvd.nist.gov/vuln/detail/CVE-2024-57904)', '[CVE-2024-57911](https://nvd.nist.gov/vuln/detail/CVE-2024-57911)', '[CVE-2024-57908](https://nvd.nist.gov/vuln/detail/CVE-2024-57908)', '[CVE-2024-57912](https://nvd.nist.gov/vuln/detail/CVE-2024-57912)', '[CVE-2024-57887](https://nvd.nist.gov/vuln/detail/CVE-2024-57887)', '[CVE-2024-57929](https://nvd.nist.gov/vuln/detail/CVE-2024-57929)', '[CVE-2024-56664](https://nvd.nist.gov/vuln/detail/CVE-2024-56664)', '[CVE-2024-57892](https://nvd.nist.gov/vuln/detail/CVE-2024-57892)', '[CVE-2024-50164](https://nvd.nist.gov/vuln/detail/CVE-2024-50164)', '[CVE-2024-57910](https://nvd.nist.gov/vuln/detail/CVE-2024-57910)', '[CVE-2024-46828](https://nvd.nist.gov/vuln/detail/CVE-2024-46828)', '[CVE-2024-57925](https://nvd.nist.gov/vuln/detail/CVE-2024-57925)', '[CVE-2024-57917](https://nvd.nist.gov/vuln/detail/CVE-2024-57917)', '[CVE-2024-38556](https://nvd.nist.gov/vuln/detail/CVE-2024-38556)', '[CVE-2024-57906](https://nvd.nist.gov/vuln/detail/CVE-2024-57906)']
   
-linux-esx - ['[CVE-2024-56664](https://nvd.nist.gov/vuln/detail/CVE-2024-56664)', '[CVE-2024-57892](https://nvd.nist.gov/vuln/detail/CVE-2024-57892)', '[CVE-2024-57910](https://nvd.nist.gov/vuln/detail/CVE-2024-57910)', '[CVE-2024-57887](https://nvd.nist.gov/vuln/detail/CVE-2024-57887)', '[CVE-2024-50164](https://nvd.nist.gov/vuln/detail/CVE-2024-50164)', '[CVE-2024-57917](https://nvd.nist.gov/vuln/detail/CVE-2024-57917)', '[CVE-2024-57904](https://nvd.nist.gov/vuln/detail/CVE-2024-57904)', '[CVE-2024-46828](https://nvd.nist.gov/vuln/detail/CVE-2024-46828)', '[CVE-2024-57912](https://nvd.nist.gov/vuln/detail/CVE-2024-57912)', '[CVE-2024-57906](https://nvd.nist.gov/vuln/detail/CVE-2024-57906)', '[CVE-2024-57908](https://nvd.nist.gov/vuln/detail/CVE-2024-57908)', '[CVE-2024-57925](https://nvd.nist.gov/vuln/detail/CVE-2024-57925)', '[CVE-2024-57911](https://nvd.nist.gov/vuln/detail/CVE-2024-57911)', '[CVE-2024-38556](https://nvd.nist.gov/vuln/detail/CVE-2024-38556)', '[CVE-2024-57929](https://nvd.nist.gov/vuln/detail/CVE-2024-57929)']
+linux - ['[CVE-2024-57904](https://nvd.nist.gov/vuln/detail/CVE-2024-57904)', '[CVE-2024-57911](https://nvd.nist.gov/vuln/detail/CVE-2024-57911)', '[CVE-2024-57908](https://nvd.nist.gov/vuln/detail/CVE-2024-57908)', '[CVE-2024-57912](https://nvd.nist.gov/vuln/detail/CVE-2024-57912)', '[CVE-2024-57887](https://nvd.nist.gov/vuln/detail/CVE-2024-57887)', '[CVE-2024-57929](https://nvd.nist.gov/vuln/detail/CVE-2024-57929)', '[CVE-2024-56664](https://nvd.nist.gov/vuln/detail/CVE-2024-56664)', '[CVE-2024-57892](https://nvd.nist.gov/vuln/detail/CVE-2024-57892)', '[CVE-2024-50164](https://nvd.nist.gov/vuln/detail/CVE-2024-50164)', '[CVE-2024-57910](https://nvd.nist.gov/vuln/detail/CVE-2024-57910)', '[CVE-2024-46828](https://nvd.nist.gov/vuln/detail/CVE-2024-46828)', '[CVE-2024-57925](https://nvd.nist.gov/vuln/detail/CVE-2024-57925)', '[CVE-2024-57917](https://nvd.nist.gov/vuln/detail/CVE-2024-57917)', '[CVE-2024-38556](https://nvd.nist.gov/vuln/detail/CVE-2024-38556)', '[CVE-2024-57906](https://nvd.nist.gov/vuln/detail/CVE-2024-57906)']
 
 ### Moderate
   
-linux - ['[CVE-2025-21653](https://nvd.nist.gov/vuln/detail/CVE-2025-21653)', '[CVE-2025-21638](https://nvd.nist.gov/vuln/detail/CVE-2025-21638)', '[CVE-2025-21662](https://nvd.nist.gov/vuln/detail/CVE-2025-21662)', '[CVE-2024-57922](https://nvd.nist.gov/vuln/detail/CVE-2024-57922)', '[CVE-2025-21655](https://nvd.nist.gov/vuln/detail/CVE-2025-21655)', '[CVE-2024-53128](https://nvd.nist.gov/vuln/detail/CVE-2024-53128)', '[CVE-2024-57916](https://nvd.nist.gov/vuln/detail/CVE-2024-57916)', '[CVE-2025-21640](https://nvd.nist.gov/vuln/detail/CVE-2025-21640)', '[CVE-2024-57913](https://nvd.nist.gov/vuln/detail/CVE-2024-57913)', '[CVE-2025-21648](https://nvd.nist.gov/vuln/detail/CVE-2025-21648)', '[CVE-2025-21664](https://nvd.nist.gov/vuln/detail/CVE-2025-21664)', '[CVE-2025-21646](https://nvd.nist.gov/vuln/detail/CVE-2025-21646)', '[CVE-2024-53685](https://nvd.nist.gov/vuln/detail/CVE-2024-53685)', '[CVE-2024-57939](https://nvd.nist.gov/vuln/detail/CVE-2024-57939)', '[CVE-2024-57940](https://nvd.nist.gov/vuln/detail/CVE-2024-57940)', '[CVE-2025-21637](https://nvd.nist.gov/vuln/detail/CVE-2025-21637)', '[CVE-2025-21639](https://nvd.nist.gov/vuln/detail/CVE-2025-21639)', '[CVE-2024-47728](https://nvd.nist.gov/vuln/detail/CVE-2024-47728)', '[CVE-2025-21636](https://nvd.nist.gov/vuln/detail/CVE-2025-21636)']
+linux-esx - ['[CVE-2025-21653](https://nvd.nist.gov/vuln/detail/CVE-2025-21653)', '[CVE-2024-57940](https://nvd.nist.gov/vuln/detail/CVE-2024-57940)', '[CVE-2025-21640](https://nvd.nist.gov/vuln/detail/CVE-2025-21640)', '[CVE-2024-57939](https://nvd.nist.gov/vuln/detail/CVE-2024-57939)', '[CVE-2025-21636](https://nvd.nist.gov/vuln/detail/CVE-2025-21636)', '[CVE-2025-21648](https://nvd.nist.gov/vuln/detail/CVE-2025-21648)', '[CVE-2024-57913](https://nvd.nist.gov/vuln/detail/CVE-2024-57913)', '[CVE-2025-21637](https://nvd.nist.gov/vuln/detail/CVE-2025-21637)', '[CVE-2025-21646](https://nvd.nist.gov/vuln/detail/CVE-2025-21646)', '[CVE-2025-21664](https://nvd.nist.gov/vuln/detail/CVE-2025-21664)', '[CVE-2025-21639](https://nvd.nist.gov/vuln/detail/CVE-2025-21639)', '[CVE-2025-21655](https://nvd.nist.gov/vuln/detail/CVE-2025-21655)', '[CVE-2024-53128](https://nvd.nist.gov/vuln/detail/CVE-2024-53128)', '[CVE-2024-47728](https://nvd.nist.gov/vuln/detail/CVE-2024-47728)', '[CVE-2024-57922](https://nvd.nist.gov/vuln/detail/CVE-2024-57922)', '[CVE-2024-57916](https://nvd.nist.gov/vuln/detail/CVE-2024-57916)', '[CVE-2024-53685](https://nvd.nist.gov/vuln/detail/CVE-2024-53685)', '[CVE-2025-21638](https://nvd.nist.gov/vuln/detail/CVE-2025-21638)']
   
-linux-esx - ['[CVE-2025-21653](https://nvd.nist.gov/vuln/detail/CVE-2025-21653)', '[CVE-2025-21638](https://nvd.nist.gov/vuln/detail/CVE-2025-21638)', '[CVE-2024-57922](https://nvd.nist.gov/vuln/detail/CVE-2024-57922)', '[CVE-2025-21655](https://nvd.nist.gov/vuln/detail/CVE-2025-21655)', '[CVE-2024-53128](https://nvd.nist.gov/vuln/detail/CVE-2024-53128)', '[CVE-2024-57916](https://nvd.nist.gov/vuln/detail/CVE-2024-57916)', '[CVE-2025-21640](https://nvd.nist.gov/vuln/detail/CVE-2025-21640)', '[CVE-2024-57913](https://nvd.nist.gov/vuln/detail/CVE-2024-57913)', '[CVE-2025-21648](https://nvd.nist.gov/vuln/detail/CVE-2025-21648)', '[CVE-2025-21664](https://nvd.nist.gov/vuln/detail/CVE-2025-21664)', '[CVE-2025-21646](https://nvd.nist.gov/vuln/detail/CVE-2025-21646)', '[CVE-2024-53685](https://nvd.nist.gov/vuln/detail/CVE-2024-53685)', '[CVE-2024-57939](https://nvd.nist.gov/vuln/detail/CVE-2024-57939)', '[CVE-2024-57940](https://nvd.nist.gov/vuln/detail/CVE-2024-57940)', '[CVE-2025-21637](https://nvd.nist.gov/vuln/detail/CVE-2025-21637)', '[CVE-2025-21639](https://nvd.nist.gov/vuln/detail/CVE-2025-21639)', '[CVE-2024-47728](https://nvd.nist.gov/vuln/detail/CVE-2024-47728)', '[CVE-2025-21636](https://nvd.nist.gov/vuln/detail/CVE-2025-21636)']
+linux - ['[CVE-2025-21653](https://nvd.nist.gov/vuln/detail/CVE-2025-21653)', '[CVE-2024-57940](https://nvd.nist.gov/vuln/detail/CVE-2024-57940)', '[CVE-2025-21640](https://nvd.nist.gov/vuln/detail/CVE-2025-21640)', '[CVE-2024-57939](https://nvd.nist.gov/vuln/detail/CVE-2024-57939)', '[CVE-2025-21636](https://nvd.nist.gov/vuln/detail/CVE-2025-21636)', '[CVE-2025-21648](https://nvd.nist.gov/vuln/detail/CVE-2025-21648)', '[CVE-2024-57913](https://nvd.nist.gov/vuln/detail/CVE-2024-57913)', '[CVE-2025-21662](https://nvd.nist.gov/vuln/detail/CVE-2025-21662)', '[CVE-2025-21637](https://nvd.nist.gov/vuln/detail/CVE-2025-21637)', '[CVE-2025-21646](https://nvd.nist.gov/vuln/detail/CVE-2025-21646)', '[CVE-2025-21664](https://nvd.nist.gov/vuln/detail/CVE-2025-21664)', '[CVE-2025-21639](https://nvd.nist.gov/vuln/detail/CVE-2025-21639)', '[CVE-2025-21655](https://nvd.nist.gov/vuln/detail/CVE-2025-21655)', '[CVE-2024-53128](https://nvd.nist.gov/vuln/detail/CVE-2024-53128)', '[CVE-2024-47728](https://nvd.nist.gov/vuln/detail/CVE-2024-47728)', '[CVE-2024-57922](https://nvd.nist.gov/vuln/detail/CVE-2024-57922)', '[CVE-2024-57916](https://nvd.nist.gov/vuln/detail/CVE-2024-57916)', '[CVE-2024-53685](https://nvd.nist.gov/vuln/detail/CVE-2024-53685)', '[CVE-2025-21638](https://nvd.nist.gov/vuln/detail/CVE-2025-21638)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-6.1.126-1.ph5.x86_64.rpm | size : 16M , sha256 : 95a214ffcc1fb88bdc4e7cf727f1779e940f07ab20f182a1eaadaaf644314881 , build time : Thu, 23 Jan 2025 14:10:01 UTC
+  
+linux-esx-devel-6.1.126-1.ph5.x86_64.rpm | size : 12M , sha256 : 8e7b713497ff2d4673fb14b045da16325eb01f88b90a1aebf44151603700845f , build time : Thu, 23 Jan 2025 12:41:35 UTC
+  
+linux-esx-docs-6.1.126-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 7d0de46a548f79123d55bf59cb5869c038e4696be9ae5928fcd308acab872a5b , build time : Thu, 23 Jan 2025 12:41:35 UTC
+  
+linux-esx-drivers-intel-i40e-2.22.18-5.0601126001.ph5.x86_64.rpm | size : 232K , sha256 : 6803762fbdaa2830bf9ac0e1eb920667bbfa907ff4ab53abf23ba2a450cebc0c , build time : Thu, 23 Jan 2025 13:16:24 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.22.18-5.0601126001.ph5.x86_64.rpm | size : 12K , sha256 : fde5fa4a686f1810f63146b9b61445bb9a02b760d7db74ceef460218d4ebdd61 , build time : Thu, 23 Jan 2025 13:16:24 UTC
+  
+linux-esx-drivers-intel-iavf-4.9.5-5.0601126001.ph5.x86_64.rpm | size : 96K , sha256 : e468fc4a30aab2b2ee44c29e04ebe8fda820ebfe23b70f7f7b63a4aba41156e0 , build time : Thu, 23 Jan 2025 13:16:24 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.9.5-5.0601126001.ph5.x86_64.rpm | size : 12K , sha256 : 14cea29153a6a4404463d8689c5d300beaa02a794511f9395b084c76c49f5f05 , build time : Thu, 23 Jan 2025 13:16:24 UTC
+  
+linux-esx-drivers-intel-ice-1.13.7-5.0601126001.ph5.x86_64.rpm | size : 456K , sha256 : d83471326aa852a002f198da829a72d80e374785cbc9544a537ab1ad019a4070 , build time : Thu, 23 Jan 2025 13:16:24 UTC
+  
+linux-esx-drivers-intel-ice-docs-1.13.7-5.0601126001.ph5.x86_64.rpm | size : 12K , sha256 : 650607bf62d5cc208de48fc676e77b44ac1ce829df3544e9b66bd4121574db84 , build time : Thu, 23 Jan 2025 13:16:24 UTC
   
 linux-6.1.126-1.ph5.x86_64.rpm | size : 47M , sha256 : f6922547e8c842b6bd40b7526f797595fa2db0e5e352c3d350de635b7ad07255 , build time : Thu, 23 Jan 2025 14:09:02 UTC
   
@@ -139,21 +157,3 @@ linux-rt-drivers-intel-ice-docs-1.9.11-5.0601126001.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.126-1.ph5.x86_64.rpm | size : 100K , sha256 : 550fef093ca387062cc63e26cbd6a05249adfa1ca8025efeb9b64c876286c471 , build time : Thu, 23 Jan 2025 12:42:16 UTC
   
 linux-tools-6.1.126-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 9f501818ccc3a5c977d0123c739dbebba379882ceebd9b3e24bbb2ea5157cf49 , build time : Thu, 23 Jan 2025 12:41:45 UTC
-  
-linux-esx-6.1.126-1.ph5.x86_64.rpm | size : 16M , sha256 : 95a214ffcc1fb88bdc4e7cf727f1779e940f07ab20f182a1eaadaaf644314881 , build time : Thu, 23 Jan 2025 14:10:01 UTC
-  
-linux-esx-devel-6.1.126-1.ph5.x86_64.rpm | size : 12M , sha256 : 8e7b713497ff2d4673fb14b045da16325eb01f88b90a1aebf44151603700845f , build time : Thu, 23 Jan 2025 12:41:35 UTC
-  
-linux-esx-docs-6.1.126-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 7d0de46a548f79123d55bf59cb5869c038e4696be9ae5928fcd308acab872a5b , build time : Thu, 23 Jan 2025 12:41:35 UTC
-  
-linux-esx-drivers-intel-i40e-2.22.18-5.0601126001.ph5.x86_64.rpm | size : 232K , sha256 : 6803762fbdaa2830bf9ac0e1eb920667bbfa907ff4ab53abf23ba2a450cebc0c , build time : Thu, 23 Jan 2025 13:16:24 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.22.18-5.0601126001.ph5.x86_64.rpm | size : 12K , sha256 : fde5fa4a686f1810f63146b9b61445bb9a02b760d7db74ceef460218d4ebdd61 , build time : Thu, 23 Jan 2025 13:16:24 UTC
-  
-linux-esx-drivers-intel-iavf-4.9.5-5.0601126001.ph5.x86_64.rpm | size : 96K , sha256 : e468fc4a30aab2b2ee44c29e04ebe8fda820ebfe23b70f7f7b63a4aba41156e0 , build time : Thu, 23 Jan 2025 13:16:24 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.9.5-5.0601126001.ph5.x86_64.rpm | size : 12K , sha256 : 14cea29153a6a4404463d8689c5d300beaa02a794511f9395b084c76c49f5f05 , build time : Thu, 23 Jan 2025 13:16:24 UTC
-  
-linux-esx-drivers-intel-ice-1.13.7-5.0601126001.ph5.x86_64.rpm | size : 456K , sha256 : d83471326aa852a002f198da829a72d80e374785cbc9544a537ab1ad019a4070 , build time : Thu, 23 Jan 2025 13:16:24 UTC
-  
-linux-esx-drivers-intel-ice-docs-1.13.7-5.0601126001.ph5.x86_64.rpm | size : 12K , sha256 : 650607bf62d5cc208de48fc676e77b44ac1ce829df3544e9b66bd4121574db84 , build time : Thu, 23 Jan 2025 13:16:24 UTC
