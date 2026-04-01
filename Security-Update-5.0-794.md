@@ -25,9 +25,9 @@ Updates of ['coredns', 'linux-esx', 'linux'] packages of Photon OS have been rel
   
 coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
   
-linux-esx - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
+linux-esx - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)']
   
-linux - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
+linux - ['[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)']
 
 ### Moderate
   

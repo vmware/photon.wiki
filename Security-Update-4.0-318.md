@@ -18,47 +18,35 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'krb5', 'linux-rt', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['krb5', 'linux-rt', 'linux-secure', 'linux-esx', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-aws - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
-  
 krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
   
-linux-rt - ['[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)', '[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)']
+linux-rt - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
   
 linux-secure - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
+  
+linux-aws - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
 
 ### Moderate
   
-linux-aws - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
-  
 linux-rt - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
-linux-secure - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-secure - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)']
   
-linux-esx - ['[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-esx - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)']
+  
+linux-aws - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-aws', 'linux-rt', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-aws-5.10.162-1.ph4.x86_64.rpm | size : 24M , sha256 : 607c7f04437745e97f75644234761c630bf4188ad72a1dc38015dfbe57cafab0 , build time : Sat, 21 Jan 2023 03:02:01 UTC
-  
-linux-aws-devel-5.10.162-1.ph4.x86_64.rpm | size : 12M , sha256 : ab864b7d87cf757aeb0c1f610ea681d8f41e16a7b0f89076ca610dd6f1504113 , build time : Sat, 21 Jan 2023 03:02:01 UTC
-  
-linux-aws-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1f7fd877bced8a45157164381379630f22cc74003024ea48a88a06cddf287e0f , build time : Sat, 21 Jan 2023 03:02:01 UTC
-  
-linux-aws-drivers-gpu-5.10.162-1.ph4.x86_64.rpm | size : 2.3M , sha256 : d1a7e66fee7c1d2ee2f2f499bdf3ed80db150e23683b021993b45e765f4ef0f5 , build time : Sat, 21 Jan 2023 03:02:01 UTC
-  
-linux-aws-oprofile-5.10.162-1.ph4.x86_64.rpm | size : 44K , sha256 : 318436718683b803e1e94fa804b4cf50c872f9312484fe94726d371b8ba80168 , build time : Sat, 21 Jan 2023 03:02:01 UTC
-  
-linux-aws-sound-5.10.162-1.ph4.x86_64.rpm | size : 268K , sha256 : c3427ec037ab2caff4ffa28160c1de934ee250d250c7f97f4e7cae92e76fddaf , build time : Sat, 21 Jan 2023 03:02:01 UTC
   
 krb5-1.17-9.ph4.x86_64.rpm | size : 1.2M , sha256 : 31f2512d8c92c59926fca9c5668a86a4a2adf2cf701e5dd8e9d0f3d83af52069 , build time : Sat, 21 Jan 2023 02:56:08 UTC
   
@@ -83,3 +71,15 @@ linux-esx-5.10.162-1.ph4.x86_64.rpm | size : 14M , sha256 : b211ec5c0d126d99d132
 linux-esx-devel-5.10.162-1.ph4.x86_64.rpm | size : 11M , sha256 : 1890138a5937fd9b824186fbeae90bd4319b40e9f75071c087766946194ed2fb , build time : Sat, 21 Jan 2023 02:56:15 UTC
   
 linux-esx-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : c37dc255021e0bdc29cb844d5f853a9d586f70539a7ddb1e893cc69bef11bd52 , build time : Sat, 21 Jan 2023 02:56:15 UTC
+  
+linux-aws-5.10.162-1.ph4.x86_64.rpm | size : 24M , sha256 : 607c7f04437745e97f75644234761c630bf4188ad72a1dc38015dfbe57cafab0 , build time : Sat, 21 Jan 2023 03:02:01 UTC
+  
+linux-aws-devel-5.10.162-1.ph4.x86_64.rpm | size : 12M , sha256 : ab864b7d87cf757aeb0c1f610ea681d8f41e16a7b0f89076ca610dd6f1504113 , build time : Sat, 21 Jan 2023 03:02:01 UTC
+  
+linux-aws-docs-5.10.162-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1f7fd877bced8a45157164381379630f22cc74003024ea48a88a06cddf287e0f , build time : Sat, 21 Jan 2023 03:02:01 UTC
+  
+linux-aws-drivers-gpu-5.10.162-1.ph4.x86_64.rpm | size : 2.3M , sha256 : d1a7e66fee7c1d2ee2f2f499bdf3ed80db150e23683b021993b45e765f4ef0f5 , build time : Sat, 21 Jan 2023 03:02:01 UTC
+  
+linux-aws-oprofile-5.10.162-1.ph4.x86_64.rpm | size : 44K , sha256 : 318436718683b803e1e94fa804b4cf50c872f9312484fe94726d371b8ba80168 , build time : Sat, 21 Jan 2023 03:02:01 UTC
+  
+linux-aws-sound-5.10.162-1.ph4.x86_64.rpm | size : 268K , sha256 : c3427ec037ab2caff4ffa28160c1de934ee250d250c7f97f4e7cae92e76fddaf , build time : Sat, 21 Jan 2023 03:02:01 UTC
