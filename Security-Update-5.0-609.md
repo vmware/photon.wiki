@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0609
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2025-09-01
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 glibc - ['[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)']
 

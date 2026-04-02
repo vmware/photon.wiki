@@ -23,7 +23,7 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[CVE-2020-28367](https://nvd.nist.gov/vuln/detail/CVE-2020-28367)', '[CVE-2020-28366](https://nvd.nist.gov/vuln/detail/CVE-2020-28366)']
+go - ['[CVE-2020-28366](https://nvd.nist.gov/vuln/detail/CVE-2020-28366)', '[CVE-2020-28367](https://nvd.nist.gov/vuln/detail/CVE-2020-28367)']
 
 ## Solution
   
