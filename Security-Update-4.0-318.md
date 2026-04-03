@@ -25,7 +25,7 @@ Updates of ['linux-aws', 'linux-rt', 'linux-esx', 'krb5', 'linux-secure'] packag
   
 linux-aws - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
   
-linux-rt - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)', '[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)']
+linux-rt - ['[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)', '[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)']
   
 krb5 - ['[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)']
   
@@ -33,13 +33,13 @@ linux-secure - ['[CVE-2023-1295](https://nvd.nist.gov/vuln/detail/CVE-2023-1295)
 
 ### Moderate
   
-linux-aws - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)']
+linux-aws - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
 linux-rt - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
 linux-esx - ['[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
-linux-secure - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)']
+linux-secure - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
 
 ## Solution
   
