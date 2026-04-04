@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python3', 'wpa_supplicant', 'linux-aws', 'python2', 'linux-esx', 'linux-secure', 'linux'] packages of Photon OS have been released.
+Updates of ['wpa_supplicant', 'linux-aws', 'python2', 'linux-esx', 'linux-secure', 'python3', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-python3 - ['[CVE-2019-17514](https://nvd.nist.gov/vuln/detail/CVE-2019-17514)']
-  
 python2 - ['[CVE-2019-17514](https://nvd.nist.gov/vuln/detail/CVE-2019-17514)']
+  
+python3 - ['[CVE-2019-17514](https://nvd.nist.gov/vuln/detail/CVE-2019-17514)']
 
 ### Moderate
   
 wpa_supplicant - ['[CVE-2019-16275](https://nvd.nist.gov/vuln/detail/CVE-2019-16275)']
   
-linux-aws - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux-aws - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
   
-linux-esx - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux-esx - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
   
-linux-secure - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux-secure - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
   
-linux - ['[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)']
+linux - ['[CVE-2019-19526](https://nvd.nist.gov/vuln/detail/CVE-2019-19526)', '[CVE-2019-19528](https://nvd.nist.gov/vuln/detail/CVE-2019-19528)', '[CVE-2019-19523](https://nvd.nist.gov/vuln/detail/CVE-2019-19523)']
 
 ## Solution
   
@@ -45,26 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux-esx', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-python3-3.7.5-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 872516691567604e00cb2b3f150ab3122d4e6df75ff69459703e7723ceed6365 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-curses-3.7.5-1.ph3.x86_64.rpm | size : 52K , sha256 : bc92f139106229b41d11503829fc1cb3bc326a35e5e1e12765c5bf7da7af11b9 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-debuginfo-3.7.5-1.ph3.x86_64.rpm | size : 8.7M , sha256 : 0921fb9569cb78844a273efc7d420dcdd88c6d565debad21e96a1fec6e0a49bf , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-devel-3.7.5-1.ph3.x86_64.rpm | size : 188K , sha256 : 3234517d0523716edcdec118e838dbc26dbdcdb4c4ad62d0ff81519aa133ad47 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-libs-3.7.5-1.ph3.x86_64.rpm | size : 7.7M , sha256 : 04dc0819617ae54f82f3b016e16deb5c51cb6dc7abf483e432150778e974fd66 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-pip-3.7.5-1.ph3.noarch.rpm | size : 1.3M , sha256 : ed3a1ea66ff0b8bac914b459995ff6675af8e83b47dbc556cfb4470956f15663 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-setuptools-3.7.5-1.ph3.noarch.rpm | size : 556K , sha256 : 7a244200ff85d320a1423b1ec1f2ae07957e807a15e618dcac37dc3a69e321e0 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-test-3.7.5-1.ph3.x86_64.rpm | size : 3.7M , sha256 : 35ee6a180a154640d69c2f4db98926aa3424da0b755bfa7a700bffcef2c5bf60 , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-tools-3.7.5-1.ph3.x86_64.rpm | size : 172K , sha256 : 9b4d83e6167c4d9b7b5cb605dfdd73c61950d0ff28c7d8d09995dcaaaeca5f6c , build time : Thu, 14 Nov 2019 00:46:32 UTC
-  
-python3-xml-3.7.5-1.ph3.x86_64.rpm | size : 96K , sha256 : e43f0650481278d5ef76f3d9f3a286c46465aafa3439270d059dca87e15ef3e5 , build time : Thu, 14 Nov 2019 00:46:32 UTC
   
 wpa_supplicant-2.7-5.ph3.x86_64.rpm | size : 456K , sha256 : 21d090e5277a9ca2b002a95479d33825d7848df87dbd27feddafbebe18541072 , build time : Thu, 14 Nov 2019 01:01:57 UTC
   
@@ -113,6 +93,26 @@ linux-secure-devel-4.19.82-1.ph3.x86_64.rpm | size : 13M , sha256 : 1c673cd6f37e
 linux-secure-docs-4.19.82-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 1a298ad101cc69df73eff2db48dc5963f44b84f3eb9b2b7930d73c7bad73de7c , build time : Thu, 14 Nov 2019 01:21:20 UTC
   
 linux-secure-lkcm-4.19.82-1.ph3.x86_64.rpm | size : 24K , sha256 : 6dac70c36ddbf0936e808358c512dbaefc07ac23ce241a62a8d7f4a26433f589 , build time : Thu, 14 Nov 2019 01:21:20 UTC
+  
+python3-3.7.5-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 872516691567604e00cb2b3f150ab3122d4e6df75ff69459703e7723ceed6365 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-curses-3.7.5-1.ph3.x86_64.rpm | size : 52K , sha256 : bc92f139106229b41d11503829fc1cb3bc326a35e5e1e12765c5bf7da7af11b9 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-debuginfo-3.7.5-1.ph3.x86_64.rpm | size : 8.7M , sha256 : 0921fb9569cb78844a273efc7d420dcdd88c6d565debad21e96a1fec6e0a49bf , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-devel-3.7.5-1.ph3.x86_64.rpm | size : 188K , sha256 : 3234517d0523716edcdec118e838dbc26dbdcdb4c4ad62d0ff81519aa133ad47 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-libs-3.7.5-1.ph3.x86_64.rpm | size : 7.7M , sha256 : 04dc0819617ae54f82f3b016e16deb5c51cb6dc7abf483e432150778e974fd66 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-pip-3.7.5-1.ph3.noarch.rpm | size : 1.3M , sha256 : ed3a1ea66ff0b8bac914b459995ff6675af8e83b47dbc556cfb4470956f15663 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-setuptools-3.7.5-1.ph3.noarch.rpm | size : 556K , sha256 : 7a244200ff85d320a1423b1ec1f2ae07957e807a15e618dcac37dc3a69e321e0 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-test-3.7.5-1.ph3.x86_64.rpm | size : 3.7M , sha256 : 35ee6a180a154640d69c2f4db98926aa3424da0b755bfa7a700bffcef2c5bf60 , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-tools-3.7.5-1.ph3.x86_64.rpm | size : 172K , sha256 : 9b4d83e6167c4d9b7b5cb605dfdd73c61950d0ff28c7d8d09995dcaaaeca5f6c , build time : Thu, 14 Nov 2019 00:46:32 UTC
+  
+python3-xml-3.7.5-1.ph3.x86_64.rpm | size : 96K , sha256 : e43f0650481278d5ef76f3d9f3a286c46465aafa3439270d059dca87e15ef3e5 , build time : Thu, 14 Nov 2019 00:46:32 UTC
   
 linux-4.19.82-1.ph3.x86_64.rpm | size : 21M , sha256 : 51fd505434bf7739dab9639252d1d9bcfd9720aa472398c88c31d6fa58a2d152 , build time : Thu, 14 Nov 2019 04:15:39 UTC
   
