@@ -27,25 +27,25 @@ go - ['[CVE-2025-68121](https://nvd.nist.gov/vuln/detail/CVE-2025-68121)']
 
 ### Important
   
-go - ['[CVE-2025-61723](https://nvd.nist.gov/vuln/detail/CVE-2025-61723)', '[CVE-2025-61731](https://nvd.nist.gov/vuln/detail/CVE-2025-61731)', '[CVE-2025-68119](https://nvd.nist.gov/vuln/detail/CVE-2025-68119)', '[CVE-2025-61732](https://nvd.nist.gov/vuln/detail/CVE-2025-61732)', '[CVE-2025-61725](https://nvd.nist.gov/vuln/detail/CVE-2025-61725)', '[CVE-2025-61729](https://nvd.nist.gov/vuln/detail/CVE-2025-61729)', '[CVE-2025-61726](https://nvd.nist.gov/vuln/detail/CVE-2025-61726)', '[CVE-2025-58188](https://nvd.nist.gov/vuln/detail/CVE-2025-58188)', '[CVE-2025-47907](https://nvd.nist.gov/vuln/detail/CVE-2025-47907)', '[CVE-2025-58187](https://nvd.nist.gov/vuln/detail/CVE-2025-58187)']
+go - ['[CVE-2025-68119](https://nvd.nist.gov/vuln/detail/CVE-2025-68119)', '[CVE-2025-58188](https://nvd.nist.gov/vuln/detail/CVE-2025-58188)', '[CVE-2025-61731](https://nvd.nist.gov/vuln/detail/CVE-2025-61731)', '[CVE-2025-61732](https://nvd.nist.gov/vuln/detail/CVE-2025-61732)', '[CVE-2025-61726](https://nvd.nist.gov/vuln/detail/CVE-2025-61726)', '[CVE-2025-61723](https://nvd.nist.gov/vuln/detail/CVE-2025-61723)', '[CVE-2025-47907](https://nvd.nist.gov/vuln/detail/CVE-2025-47907)', '[CVE-2025-61729](https://nvd.nist.gov/vuln/detail/CVE-2025-61729)', '[CVE-2025-58187](https://nvd.nist.gov/vuln/detail/CVE-2025-58187)', '[CVE-2025-61725](https://nvd.nist.gov/vuln/detail/CVE-2025-61725)']
   
 python-wheel - ['[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)']
   
 python3-wheel - ['[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)']
   
-linux-esx - ['[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)', '[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)']
+linux-esx - ['[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)', '[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)']
   
-openjdk21 - ['[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)', '[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)']
+openjdk21 - ['[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)', '[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)']
   
-linux - ['[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)', '[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)']
+linux - ['[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)', '[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)']
 
 ### Moderate
   
-go - ['[CVE-2025-61727](https://nvd.nist.gov/vuln/detail/CVE-2025-61727)', '[CVE-2025-47906](https://nvd.nist.gov/vuln/detail/CVE-2025-47906)', '[CVE-2025-58183](https://nvd.nist.gov/vuln/detail/CVE-2025-58183)', '[CVE-2025-61724](https://nvd.nist.gov/vuln/detail/CVE-2025-61724)', '[CVE-2025-61730](https://nvd.nist.gov/vuln/detail/CVE-2025-61730)', '[CVE-2025-58189](https://nvd.nist.gov/vuln/detail/CVE-2025-58189)', '[CVE-2025-61728](https://nvd.nist.gov/vuln/detail/CVE-2025-61728)', '[CVE-2025-58186](https://nvd.nist.gov/vuln/detail/CVE-2025-58186)', '[CVE-2025-58185](https://nvd.nist.gov/vuln/detail/CVE-2025-58185)', '[CVE-2025-47912](https://nvd.nist.gov/vuln/detail/CVE-2025-47912)']
+go - ['[CVE-2025-61728](https://nvd.nist.gov/vuln/detail/CVE-2025-61728)', '[CVE-2025-58185](https://nvd.nist.gov/vuln/detail/CVE-2025-58185)', '[CVE-2025-58189](https://nvd.nist.gov/vuln/detail/CVE-2025-58189)', '[CVE-2025-47912](https://nvd.nist.gov/vuln/detail/CVE-2025-47912)', '[CVE-2025-58183](https://nvd.nist.gov/vuln/detail/CVE-2025-58183)', '[CVE-2025-61724](https://nvd.nist.gov/vuln/detail/CVE-2025-61724)', '[CVE-2025-47906](https://nvd.nist.gov/vuln/detail/CVE-2025-47906)', '[CVE-2025-61730](https://nvd.nist.gov/vuln/detail/CVE-2025-61730)', '[CVE-2025-61727](https://nvd.nist.gov/vuln/detail/CVE-2025-61727)', '[CVE-2025-58186](https://nvd.nist.gov/vuln/detail/CVE-2025-58186)']
   
 linux-esx - ['[CVE-2024-25742](https://nvd.nist.gov/vuln/detail/CVE-2024-25742)']
   
-openjdk21 - ['[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)', '[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)']
+openjdk21 - ['[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)', '[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)']
   
 glib - ['[CVE-2026-1484](https://nvd.nist.gov/vuln/detail/CVE-2026-1484)']
   
