@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-esx', 'ImageMagick', 'strongswan', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'ImageMagick', 'linux', 'strongswan'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,7 +29,7 @@ strongswan - ['[BDSA-2025-14741](https://nvd.nist.gov/vuln/detail/BDSA-2025-1474
 
 ### Important
   
-ImageMagick - ['[CVE-2025-62171](https://nvd.nist.gov/vuln/detail/CVE-2025-62171)', '[CVE-2025-55212](https://nvd.nist.gov/vuln/detail/CVE-2025-55212)', '[CVE-2025-43965](https://nvd.nist.gov/vuln/detail/CVE-2025-43965)', '[CVE-2025-57803](https://nvd.nist.gov/vuln/detail/CVE-2025-57803)', '[CVE-2025-53015](https://nvd.nist.gov/vuln/detail/CVE-2025-53015)', '[CVE-2025-55298](https://nvd.nist.gov/vuln/detail/CVE-2025-55298)', '[CVE-2025-55154](https://nvd.nist.gov/vuln/detail/CVE-2025-55154)', '[CVE-2025-53019](https://nvd.nist.gov/vuln/detail/CVE-2025-53019)']
+ImageMagick - ['[CVE-2025-57803](https://nvd.nist.gov/vuln/detail/CVE-2025-57803)', '[CVE-2025-55298](https://nvd.nist.gov/vuln/detail/CVE-2025-55298)', '[CVE-2025-43965](https://nvd.nist.gov/vuln/detail/CVE-2025-43965)', '[CVE-2025-55154](https://nvd.nist.gov/vuln/detail/CVE-2025-55154)', '[CVE-2025-62171](https://nvd.nist.gov/vuln/detail/CVE-2025-62171)', '[CVE-2025-53015](https://nvd.nist.gov/vuln/detail/CVE-2025-53015)', '[CVE-2025-53019](https://nvd.nist.gov/vuln/detail/CVE-2025-53019)', '[CVE-2025-55212](https://nvd.nist.gov/vuln/detail/CVE-2025-55212)']
   
 strongswan - ['[CVE-2025-62291](https://nvd.nist.gov/vuln/detail/CVE-2025-62291)']
 
@@ -37,11 +37,11 @@ strongswan - ['[CVE-2025-62291](https://nvd.nist.gov/vuln/detail/CVE-2025-62291)
   
 linux-rt - ['[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)']
   
-linux-esx - ['[CVE-2024-49968](https://nvd.nist.gov/vuln/detail/CVE-2024-49968)', '[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)', '[CVE-2024-49922](https://nvd.nist.gov/vuln/detail/CVE-2024-49922)', '[CVE-2024-49988](https://nvd.nist.gov/vuln/detail/CVE-2024-49988)']
+linux-esx - ['[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)', '[CVE-2024-49988](https://nvd.nist.gov/vuln/detail/CVE-2024-49988)', '[CVE-2024-49922](https://nvd.nist.gov/vuln/detail/CVE-2024-49922)', '[CVE-2024-49968](https://nvd.nist.gov/vuln/detail/CVE-2024-49968)']
   
-ImageMagick - ['[CVE-2025-46393](https://nvd.nist.gov/vuln/detail/CVE-2025-46393)', '[CVE-2025-55160](https://nvd.nist.gov/vuln/detail/CVE-2025-55160)', '[CVE-2025-55004](https://nvd.nist.gov/vuln/detail/CVE-2025-55004)', '[CVE-2025-62594](https://nvd.nist.gov/vuln/detail/CVE-2025-62594)', '[CVE-2025-55005](https://nvd.nist.gov/vuln/detail/CVE-2025-55005)']
+ImageMagick - ['[CVE-2025-55005](https://nvd.nist.gov/vuln/detail/CVE-2025-55005)', '[CVE-2025-55004](https://nvd.nist.gov/vuln/detail/CVE-2025-55004)', '[CVE-2025-62594](https://nvd.nist.gov/vuln/detail/CVE-2025-62594)', '[CVE-2025-55160](https://nvd.nist.gov/vuln/detail/CVE-2025-55160)', '[CVE-2025-46393](https://nvd.nist.gov/vuln/detail/CVE-2025-46393)']
   
-linux - ['[CVE-2024-49968](https://nvd.nist.gov/vuln/detail/CVE-2024-49968)', '[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)', '[CVE-2024-49922](https://nvd.nist.gov/vuln/detail/CVE-2024-49922)', '[CVE-2024-49988](https://nvd.nist.gov/vuln/detail/CVE-2024-49988)']
+linux - ['[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)', '[CVE-2024-49988](https://nvd.nist.gov/vuln/detail/CVE-2024-49988)', '[CVE-2024-49922](https://nvd.nist.gov/vuln/detail/CVE-2024-49922)', '[CVE-2024-49968](https://nvd.nist.gov/vuln/detail/CVE-2024-49968)']
 
 ## Solution
   
@@ -135,8 +135,6 @@ ImageMagick-devel-7.1.2.8-1.ph5.x86_64.rpm | size : 92K , sha256 : 24bdc56710cc9
 ImageMagick-doc-7.1.2.8-1.ph5.x86_64.rpm | size : 5.9M , sha256 : 489977c3ffefdcd7de2124c4d58fcf71bba0fa3f4c12379e729deb1a8270220c , build time : Fri, 31 Oct 2025 07:48:44 UTC
   
 ImageMagick-libs-7.1.2.8-1.ph5.x86_64.rpm | size : 1.8M , sha256 : c36f486b001aedbff31a575bcb9672bc515117ddc40f9ada2bfac8ba7f80a5ac , build time : Fri, 31 Oct 2025 07:48:44 UTC
-  
-strongswan-5.9.8-6.ph5.x86_64.rpm | size : 1.2M , sha256 : e8b83a48a98269e29a06d2962acf0de82b8cd5549286156cccedc34e544a7765 , build time : Fri, 31 Oct 2025 07:39:29 UTC
   
 linux-6.1.157-3.ph5.x86_64.rpm | size : 46M , sha256 : c16041997eed867e4a2440bc925e680a2dc9efa79b91c8054ef902634ea1d5db , build time : Fri, 31 Oct 2025 07:39:59 UTC
   
@@ -237,3 +235,5 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601157003.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.157-3.ph5.x86_64.rpm | size : 80K , sha256 : 403403e1a692a3c712da89026922519d9983f98e3e0bea0b64f9fdfb6f9d5555 , build time : Fri, 31 Oct 2025 07:40:00 UTC
   
 linux-tools-6.1.157-3.ph5.x86_64.rpm | size : 2.1M , sha256 : b281737b53350d24a7485d53f717c3c349871999ac2d5a37d034c3d59e958d64 , build time : Fri, 31 Oct 2025 07:39:59 UTC
+  
+strongswan-5.9.8-6.ph5.x86_64.rpm | size : 1.2M , sha256 : e8b83a48a98269e29a06d2962acf0de82b8cd5549286156cccedc34e544a7765 , build time : Fri, 31 Oct 2025 07:39:29 UTC
