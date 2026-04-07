@@ -23,7 +23,7 @@ Updates of ['git'] packages of Photon OS have been released.
 
 ### Important
   
-git - ['[CVE-2025-46334](https://nvd.nist.gov/vuln/detail/CVE-2025-46334)', '[CVE-2025-46835](https://nvd.nist.gov/vuln/detail/CVE-2025-46835)', '[CVE-2025-27614](https://nvd.nist.gov/vuln/detail/CVE-2025-27614)']
+git - ['[CVE-2025-46835](https://nvd.nist.gov/vuln/detail/CVE-2025-46835)', '[CVE-2025-46334](https://nvd.nist.gov/vuln/detail/CVE-2025-46334)', '[CVE-2025-27614](https://nvd.nist.gov/vuln/detail/CVE-2025-27614)']
 
 ### Moderate
   
