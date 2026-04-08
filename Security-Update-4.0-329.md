@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3', 'cups', 'containerd', 'u-boot'] packages of Photon OS have been released.
+Updates of ['cups', 'python3', 'containerd', 'u-boot'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -38,6 +38,10 @@ containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
+  
+cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
   
 python3-3.10.0-10.ph4.x86_64.rpm | size : 1.4M , sha256 : 81a0e8bd210817bda4acb266e2bfcb88ee129a10dbd00018a861d70d8a4ccdc2 , build time : Tue, 07 Feb 2023 18:17:02 UTC
   
@@ -62,10 +66,6 @@ python3-test-3.10.0-10.ph4.x86_64.rpm | size : 3.1M , sha256 : c4e18ff3b6931519c
 python3-tools-3.10.0-10.ph4.x86_64.rpm | size : 148K , sha256 : a6ee222e14e59ea2b4e340c2a2539b51211588b0490b102319b17b3b06aa5467 , build time : Tue, 07 Feb 2023 18:17:02 UTC
   
 python3-xml-3.10.0-10.ph4.x86_64.rpm | size : 96K , sha256 : 470a11b3a2e42a21b6e069eb83c61317f90ee17cce0758d6aa11c7c5f56a3afc , build time : Tue, 07 Feb 2023 18:17:02 UTC
-  
-cups-2.2.7-2.ph4.x86_64.rpm | size : 7.3M , sha256 : 32eabe53ff0747442949f17b8fe337cb5ef2592999bcbd95812d183cce10c5f5 , build time : Tue, 07 Feb 2023 18:36:50 UTC
-  
-cups-devel-2.2.7-2.ph4.x86_64.rpm | size : 44K , sha256 : 0350e5e6ea2434602b39d387c885598e7fa86989fdb794089d9a994144f34a6d , build time : Tue, 07 Feb 2023 18:36:50 UTC
   
 containerd-1.6.8-3.ph4.x86_64.rpm | size : 23M , sha256 : 547d85db78dfe251b22c899238ba46fb26d6071203da23159d1e2efe3674c741 , build time : Tue, 07 Feb 2023 18:37:32 UTC
   

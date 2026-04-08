@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libsolv', 'python3', 'openssh', 'perl', 'kubernetes', 'nginx'] packages of Photon OS have been released.
+Updates of ['libsolv', 'python3', 'nginx', 'openssh', 'perl', 'kubernetes'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,7 +35,7 @@ nginx - ['[CVE-2018-16843](https://nvd.nist.gov/vuln/detail/CVE-2018-16843)', '[
 
 ### Moderate
   
-libsolv - ['[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)', '[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)']
+libsolv - ['[CVE-2018-20532](https://nvd.nist.gov/vuln/detail/CVE-2018-20532)', '[CVE-2018-20534](https://nvd.nist.gov/vuln/detail/CVE-2018-20534)', '[CVE-2018-20533](https://nvd.nist.gov/vuln/detail/CVE-2018-20533)']
   
 openssh - ['[CVE-2018-20685](https://nvd.nist.gov/vuln/detail/CVE-2018-20685)']
 
@@ -71,6 +71,10 @@ python3-tools-3.7.0-4.ph3.x86_64.rpm | size : 172K , sha256 : 1e95c82645998db5af
   
 python3-xml-3.7.0-4.ph3.x86_64.rpm | size : 96K , sha256 : ee3758d435c00d949fdff7297dfc78d507098e26d949ddc8bc42321d028ecc87 , build time : Wed, 06 Mar 2019 14:48:14 UTC
   
+nginx-1.15.3-5.ph3.x86_64.rpm | size : 544K , sha256 : b4d32a9bf112070c8c89e607c05e135c91013524fd96051d836d169eccc6578b , build time : Wed, 06 Mar 2019 14:45:35 UTC
+  
+nginx-debuginfo-1.15.3-5.ph3.x86_64.rpm | size : 4.4M , sha256 : 2725a824caaf7e2572e0cf0bc0b94d015b685aafa4bbfb2d6412bd5c1d66a268 , build time : Wed, 06 Mar 2019 14:45:35 UTC
+  
 openssh-7.8p1-2.ph3.x86_64.rpm | size : 12K , sha256 : 369685ff5a7f298c685a1c5c160930f32b586d16fae4d36c19fd11f3c3542670 , build time : Wed, 06 Mar 2019 14:50:10 UTC
   
 openssh-clients-7.8p1-2.ph3.x86_64.rpm | size : 1.4M , sha256 : 9f38b57b19fb6491877599c47d40219917f5f0cb8c0b9111f0d9e7619770d0c9 , build time : Wed, 06 Mar 2019 14:50:10 UTC
@@ -92,7 +96,3 @@ kubernetes-kubeadm-1.12.5-2.ph3.x86_64.rpm | size : 9.2M , sha256 : 5e03fc18bc67
 kubernetes-kubectl-extras-1.12.5-2.ph3.x86_64.rpm | size : 37M , sha256 : 266bcaba77fb9599edac80fab80d893dd96a7716ea7d57ca374146b6005e0b95 , build time : Wed, 06 Mar 2019 14:57:07 UTC
   
 kubernetes-pause-1.12.5-2.ph3.x86_64.rpm | size : 284K , sha256 : 3d4b6363149a68728d04a73cc8b24908872aa3fa5238609738940f04ec465f25 , build time : Wed, 06 Mar 2019 14:57:07 UTC
-  
-nginx-1.15.3-5.ph3.x86_64.rpm | size : 544K , sha256 : b4d32a9bf112070c8c89e607c05e135c91013524fd96051d836d169eccc6578b , build time : Wed, 06 Mar 2019 14:45:35 UTC
-  
-nginx-debuginfo-1.15.3-5.ph3.x86_64.rpm | size : 4.4M , sha256 : 2725a824caaf7e2572e0cf0bc0b94d015b685aafa4bbfb2d6412bd5c1d66a268 , build time : Wed, 06 Mar 2019 14:45:35 UTC
