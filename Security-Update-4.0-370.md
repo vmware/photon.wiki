@@ -29,13 +29,13 @@ httpd - ['[CVE-2023-25690](https://nvd.nist.gov/vuln/detail/CVE-2023-25690)']
   
 httpd - ['[CVE-2023-27522](https://nvd.nist.gov/vuln/detail/CVE-2023-27522)']
   
-linux - ['[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)', '[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)']
+linux - ['[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)', '[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)']
   
 dnsmasq - ['[CVE-2023-28450](https://nvd.nist.gov/vuln/detail/CVE-2023-28450)']
 
 ### Moderate
   
-linux - ['[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)', '[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)', '[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)', '[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2023-3161](https://nvd.nist.gov/vuln/detail/CVE-2023-3161)']
+linux - ['[CVE-2023-3161](https://nvd.nist.gov/vuln/detail/CVE-2023-3161)', '[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)', '[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)', '[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)']
 
 ## Solution
   

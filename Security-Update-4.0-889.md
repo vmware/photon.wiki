@@ -23,7 +23,7 @@ Updates of ['erlang'] packages of Photon OS have been released.
 
 ### Moderate
   
-erlang - ['[CVE-2025-48038](https://nvd.nist.gov/vuln/detail/CVE-2025-48038)', '[CVE-2025-48040](https://nvd.nist.gov/vuln/detail/CVE-2025-48040)', '[CVE-2025-48041](https://nvd.nist.gov/vuln/detail/CVE-2025-48041)', '[CVE-2025-48039](https://nvd.nist.gov/vuln/detail/CVE-2025-48039)']
+erlang - ['[CVE-2025-48038](https://nvd.nist.gov/vuln/detail/CVE-2025-48038)', '[CVE-2025-48040](https://nvd.nist.gov/vuln/detail/CVE-2025-48040)', '[CVE-2025-48039](https://nvd.nist.gov/vuln/detail/CVE-2025-48039)', '[CVE-2025-48041](https://nvd.nist.gov/vuln/detail/CVE-2025-48041)']
 
 ## Solution
   
