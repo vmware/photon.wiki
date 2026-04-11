@@ -18,18 +18,18 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['postgresql13', 'postgresql15', 'libxslt', 'postgresql14'] packages of Photon OS have been released.
+Updates of ['postgresql13', 'libxslt', 'postgresql14', 'postgresql15'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 postgresql13 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
   
-postgresql15 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
-  
-libxslt - ['[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)', '[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)']
+libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
   
 postgresql14 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
+  
+postgresql15 - ['[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)']
 
 ## Solution
   
@@ -61,30 +61,6 @@ postgresql13-pltcl-13.20-1.ph5.x86_64.rpm | size : 36K , sha256 : fc8aee0bf9cae0
   
 postgresql13-server-13.20-1.ph5.x86_64.rpm | size : 4.2M , sha256 : 71c6f5a9b584056d00bafbc208db6fc944cab2be343d0e1f1a81a1bd5b0050a1 , build time : Wed, 26 Mar 2025 15:40:26 UTC
   
-postgresql15-15.12-1.ph5.x86_64.rpm | size : 12K , sha256 : 4792795b029f7104317777322f8f47bc74fe604ba0aa7d703515eb9e08ed5203 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-client-15.12-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 09b322105d621435ac1365442366c4d0810078ec7f1a5daa873e2831beecbd91 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-contrib-15.12-1.ph5.x86_64.rpm | size : 636K , sha256 : 3379fc318b6f50790b9a471d3f9f4c98235549a2f3e649fabeba96e5bbf1b36e , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-devel-15.12-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 71bb8a96ef875f0187ff79b5c9f8177004917edd32e2219b2964c79fc7cb86a6 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-docs-15.12-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 6d2e34b6fdc37fd9bb432ce507a63eaefebdb293451f42b273c9ec675ad65796 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-i18n-15.12-1.ph5.x86_64.rpm | size : 2.3M , sha256 : 06131eec7d6bf62f9bc37d201abbbece7c7d5023fca457bedcea2288d043c548 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-libs-15.12-1.ph5.x86_64.rpm | size : 224K , sha256 : d53575dd5e2475eacd8360969d19db0b722058faef33d6d97030cb79c03296bc , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-llvmjit-15.12-1.ph5.x86_64.rpm | size : 32M , sha256 : 3c93e739e4528450beb625894e3d69ff6a41c6e1b128f718b30365134993369c , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-plperl-15.12-1.ph5.x86_64.rpm | size : 60K , sha256 : b0bc2a95f0892f528e6c340ffdeeb405da7c671d54d3cc6d52e6ebbcabc1d784 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-plpython3-15.12-1.ph5.x86_64.rpm | size : 68K , sha256 : 13e2403ee9a8355d65cf31ab381521b6399f6c8a3a0c79e06ed0e9ef2c79bc72 , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-pltcl-15.12-1.ph5.x86_64.rpm | size : 36K , sha256 : 86a0b61814b3876f6d124dc04edd74c7417c0cfbb0846287872155d81289361b , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
-postgresql15-server-15.12-1.ph5.x86_64.rpm | size : 4.5M , sha256 : c6cc7d1ced76287cda678b146c06ffe3dc04903ef0c2874302f48da6b21fcefb , build time : Wed, 26 Mar 2025 15:40:26 UTC
-  
 libxslt-1.1.39-2.ph5.x86_64.rpm | size : 172K , sha256 : 08f576191ac72a7c38401a86b9768d036bbdc0eddc6cdb340796c163b0091ba7 , build time : Wed, 26 Mar 2025 14:08:35 UTC
   
 libxslt-devel-1.1.39-2.ph5.x86_64.rpm | size : 112K , sha256 : b9ec2dad228628232f8acb118685d6a2ea69bd4605026e54dc2159ff81fae5d1 , build time : Wed, 26 Mar 2025 14:08:35 UTC
@@ -112,3 +88,27 @@ postgresql14-plpython3-14.17-1.ph5.x86_64.rpm | size : 72K , sha256 : aa5deee1db
 postgresql14-pltcl-14.17-1.ph5.x86_64.rpm | size : 40K , sha256 : 977f009b831b15694414b26d43fc57a347fc993f39da7de26ecbf771e3077d8a , build time : Wed, 26 Mar 2025 15:40:27 UTC
   
 postgresql14-server-14.17-1.ph5.x86_64.rpm | size : 4.4M , sha256 : 1797a9d6712f479d56477fdd20c28c141c9f0276860f7cf936b479dfcf631436 , build time : Wed, 26 Mar 2025 15:40:27 UTC
+  
+postgresql15-15.12-1.ph5.x86_64.rpm | size : 12K , sha256 : 4792795b029f7104317777322f8f47bc74fe604ba0aa7d703515eb9e08ed5203 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-client-15.12-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 09b322105d621435ac1365442366c4d0810078ec7f1a5daa873e2831beecbd91 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-contrib-15.12-1.ph5.x86_64.rpm | size : 636K , sha256 : 3379fc318b6f50790b9a471d3f9f4c98235549a2f3e649fabeba96e5bbf1b36e , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-devel-15.12-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 71bb8a96ef875f0187ff79b5c9f8177004917edd32e2219b2964c79fc7cb86a6 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-docs-15.12-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 6d2e34b6fdc37fd9bb432ce507a63eaefebdb293451f42b273c9ec675ad65796 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-i18n-15.12-1.ph5.x86_64.rpm | size : 2.3M , sha256 : 06131eec7d6bf62f9bc37d201abbbece7c7d5023fca457bedcea2288d043c548 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-libs-15.12-1.ph5.x86_64.rpm | size : 224K , sha256 : d53575dd5e2475eacd8360969d19db0b722058faef33d6d97030cb79c03296bc , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-llvmjit-15.12-1.ph5.x86_64.rpm | size : 32M , sha256 : 3c93e739e4528450beb625894e3d69ff6a41c6e1b128f718b30365134993369c , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-plperl-15.12-1.ph5.x86_64.rpm | size : 60K , sha256 : b0bc2a95f0892f528e6c340ffdeeb405da7c671d54d3cc6d52e6ebbcabc1d784 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-plpython3-15.12-1.ph5.x86_64.rpm | size : 68K , sha256 : 13e2403ee9a8355d65cf31ab381521b6399f6c8a3a0c79e06ed0e9ef2c79bc72 , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-pltcl-15.12-1.ph5.x86_64.rpm | size : 36K , sha256 : 86a0b61814b3876f6d124dc04edd74c7417c0cfbb0846287872155d81289361b , build time : Wed, 26 Mar 2025 15:40:26 UTC
+  
+postgresql15-server-15.12-1.ph5.x86_64.rpm | size : 4.5M , sha256 : c6cc7d1ced76287cda678b146c06ffe3dc04903ef0c2874302f48da6b21fcefb , build time : Wed, 26 Mar 2025 15:40:26 UTC

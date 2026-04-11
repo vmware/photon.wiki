@@ -29,7 +29,7 @@ linux-esx - ['[CVE-2025-38022](https://nvd.nist.gov/vuln/detail/CVE-2025-38022)'
 
 ### Moderate
   
-binutils - ['[CVE-2025-11840](https://nvd.nist.gov/vuln/detail/CVE-2025-11840)', '[CVE-2025-11839](https://nvd.nist.gov/vuln/detail/CVE-2025-11839)']
+binutils - ['[CVE-2025-11839](https://nvd.nist.gov/vuln/detail/CVE-2025-11839)', '[CVE-2025-11840](https://nvd.nist.gov/vuln/detail/CVE-2025-11840)']
 
 ## Solution
   
