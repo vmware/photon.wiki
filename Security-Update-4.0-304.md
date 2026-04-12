@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['systemd', 'curl', 'linux-secure', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['systemd', 'curl', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 curl - ['[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)']
   
-linux-secure - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+linux-secure - ['[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
-linux-rt - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+linux-aws - ['[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
-linux-aws - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+linux-rt - ['[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
 
 ### Moderate
   
@@ -39,15 +39,15 @@ curl - ['[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)']
   
 linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
-linux-rt - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
-  
 linux-aws - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
+  
+linux-rt - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['systemd', 'linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['systemd', 'linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 systemd-247.11-6.ph4.x86_64.rpm | size : 7.3M , sha256 : 29f655a78deadfa8c11305fa5fe4b85ea969a952e9d9b0f30e766d1bef86e0f6 , build time : Wed, 21 Dec 2022 07:48:44 UTC
@@ -82,12 +82,6 @@ linux-secure-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 71f5231216f
   
 linux-secure-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d38b75dae514ada4f9339a77d098b015638eef28fd8d36788d4d2c1ef2b81543 , build time : Wed, 21 Dec 2022 13:54:23 UTC
   
-linux-rt-5.10.159-1.ph4.x86_64.rpm | size : 30M , sha256 : c7f84b9bb940d2d687cf469620c89af30d0fc5eb6c115925e47ed55d0af61e8f , build time : Wed, 21 Dec 2022 15:53:31 UTC
-  
-linux-rt-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : f33b46396dc137a12cf55739af183b4409947cb50bc09fb809719add9714c8cf , build time : Wed, 21 Dec 2022 14:13:43 UTC
-  
-linux-rt-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 0ea89fc5637a0d359fea412da0cdefebe2492d9ef3857851e50d482c91273239 , build time : Wed, 21 Dec 2022 14:13:43 UTC
-  
 linux-aws-5.10.159-1.ph4.x86_64.rpm | size : 24M , sha256 : b3e4d98b37c43d81f5d806b52068405377a3e104624968eb313af798dc356622 , build time : Wed, 21 Dec 2022 14:12:34 UTC
   
 linux-aws-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 192f33d9097c505dc927d10492927384e34515b491a081bb3077c11112ff2ec4 , build time : Wed, 21 Dec 2022 14:12:34 UTC
@@ -99,3 +93,9 @@ linux-aws-drivers-gpu-5.10.159-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 6c0afed
 linux-aws-oprofile-5.10.159-1.ph4.x86_64.rpm | size : 44K , sha256 : 6d3627d9afea19df8ed5cd73020d8a7bee83ce15bc4203b8f7c492836f5b7bfc , build time : Wed, 21 Dec 2022 14:12:34 UTC
   
 linux-aws-sound-5.10.159-1.ph4.x86_64.rpm | size : 268K , sha256 : 826775a1941266a94353f3fef643ff5f0bc7a2f90747e4f05ffc788c622b0e1c , build time : Wed, 21 Dec 2022 14:12:34 UTC
+  
+linux-rt-5.10.159-1.ph4.x86_64.rpm | size : 30M , sha256 : c7f84b9bb940d2d687cf469620c89af30d0fc5eb6c115925e47ed55d0af61e8f , build time : Wed, 21 Dec 2022 15:53:31 UTC
+  
+linux-rt-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : f33b46396dc137a12cf55739af183b4409947cb50bc09fb809719add9714c8cf , build time : Wed, 21 Dec 2022 14:13:43 UTC
+  
+linux-rt-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 0ea89fc5637a0d359fea412da0cdefebe2492d9ef3857851e50d482c91273239 , build time : Wed, 21 Dec 2022 14:13:43 UTC
