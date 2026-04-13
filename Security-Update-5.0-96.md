@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['binutils', 'openssl', 'linux', 'linux-esx', 'libmicrohttpd', 'yajl'] packages of Photon OS have been released.
+Updates of ['libmicrohttpd', 'yajl', 'binutils', 'openssl', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,15 +27,15 @@ openssl - ['[CVE-2023-4807](https://nvd.nist.gov/vuln/detail/CVE-2023-4807)']
 
 ### Moderate
   
-binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)']
+libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
+  
+yajl - ['[CVE-2023-33460](https://nvd.nist.gov/vuln/detail/CVE-2023-33460)']
+  
+binutils - ['[CVE-2022-48063](https://nvd.nist.gov/vuln/detail/CVE-2022-48063)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)']
   
 linux - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
   
 linux-esx - ['[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)']
-  
-libmicrohttpd - ['[CVE-2023-27371](https://nvd.nist.gov/vuln/detail/CVE-2023-27371)']
-  
-yajl - ['[CVE-2023-33460](https://nvd.nist.gov/vuln/detail/CVE-2023-33460)']
 
 ## Solution
   
@@ -43,6 +43,14 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libmicrohttpd-0.9.76-1.ph5.x86_64.rpm | size : 84K , sha256 : 66dba92d78a3a7747e0f5a0f3df473f2f222408416f1d2223d255ef5a2449627 , build time : Wed, 20 Sep 2023 02:48:34 UTC
+  
+libmicrohttpd-devel-0.9.76-1.ph5.x86_64.rpm | size : 176K , sha256 : 4cde30720882efa57483440e37c052e762e0938728fce074e022d5107334f753 , build time : Wed, 20 Sep 2023 02:48:34 UTC
+  
+yajl-2.1.0-2.ph5.x86_64.rpm | size : 40K , sha256 : 497025fb3313eba8411fcc390c1d55c37cbc68dfca2ba6b153ca9e8e9928d817 , build time : Wed, 20 Sep 2023 02:50:48 UTC
+  
+yajl-devel-2.1.0-2.ph5.x86_64.rpm | size : 32K , sha256 : 5cf81cc83de37349393ef3b8bfcee000c6e25a91e2cc7a9eb7631c4b25fbc220 , build time : Wed, 20 Sep 2023 02:50:48 UTC
   
 binutils-2.39-7.ph5.x86_64.rpm | size : 4.6M , sha256 : e074b46a5a96f3c72f598d34b902d18b72219fbf8043c8b9cb613e54bbb6a43c , build time : Wed, 20 Sep 2023 02:41:19 UTC
   
@@ -81,11 +89,3 @@ linux-esx-6.1.45-8.ph5.x86_64.rpm | size : 17M , sha256 : 1bd59d93a17ea60ab0d572
 linux-esx-devel-6.1.45-8.ph5.x86_64.rpm | size : 12M , sha256 : b74b1911f70a39d751bd0800c5a149befddf7408a574274c3345588d36f62773 , build time : Wed, 20 Sep 2023 02:50:57 UTC
   
 linux-esx-docs-6.1.45-8.ph5.x86_64.rpm | size : 9.3M , sha256 : 9782c10c3c522424f895e1b7faca55d2dd29a0be054f812fa2a14af37d3fa2ae , build time : Wed, 20 Sep 2023 02:50:57 UTC
-  
-libmicrohttpd-0.9.76-1.ph5.x86_64.rpm | size : 84K , sha256 : 66dba92d78a3a7747e0f5a0f3df473f2f222408416f1d2223d255ef5a2449627 , build time : Wed, 20 Sep 2023 02:48:34 UTC
-  
-libmicrohttpd-devel-0.9.76-1.ph5.x86_64.rpm | size : 176K , sha256 : 4cde30720882efa57483440e37c052e762e0938728fce074e022d5107334f753 , build time : Wed, 20 Sep 2023 02:48:34 UTC
-  
-yajl-2.1.0-2.ph5.x86_64.rpm | size : 40K , sha256 : 497025fb3313eba8411fcc390c1d55c37cbc68dfca2ba6b153ca9e8e9928d817 , build time : Wed, 20 Sep 2023 02:50:48 UTC
-  
-yajl-devel-2.1.0-2.ph5.x86_64.rpm | size : 32K , sha256 : 5cf81cc83de37349393ef3b8bfcee000c6e25a91e2cc7a9eb7631c4b25fbc220 , build time : Wed, 20 Sep 2023 02:50:48 UTC
