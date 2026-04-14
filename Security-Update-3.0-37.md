@@ -27,7 +27,7 @@ libxslt - ['[CVE-2019-18197](https://nvd.nist.gov/vuln/detail/CVE-2019-18197)']
   
 file - ['[CVE-2019-18218](https://nvd.nist.gov/vuln/detail/CVE-2019-18218)']
   
-go - ['[CVE-2019-16276](https://nvd.nist.gov/vuln/detail/CVE-2019-16276)', '[CVE-2019-17596](https://nvd.nist.gov/vuln/detail/CVE-2019-17596)']
+go - ['[CVE-2019-17596](https://nvd.nist.gov/vuln/detail/CVE-2019-17596)', '[CVE-2019-16276](https://nvd.nist.gov/vuln/detail/CVE-2019-16276)']
 
 ### Moderate
   

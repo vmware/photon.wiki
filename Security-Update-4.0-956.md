@@ -27,7 +27,7 @@ nodejs - ['[CVE-2025-55130](https://nvd.nist.gov/vuln/detail/CVE-2025-55130)']
 
 ### Important
   
-nodejs - ['[CVE-2026-21637](https://nvd.nist.gov/vuln/detail/CVE-2026-21637)', '[CVE-2025-59465](https://nvd.nist.gov/vuln/detail/CVE-2025-59465)', '[CVE-2025-55131](https://nvd.nist.gov/vuln/detail/CVE-2025-55131)', '[CVE-2025-59466](https://nvd.nist.gov/vuln/detail/CVE-2025-59466)']
+nodejs - ['[CVE-2025-59466](https://nvd.nist.gov/vuln/detail/CVE-2025-59466)', '[CVE-2025-55131](https://nvd.nist.gov/vuln/detail/CVE-2025-55131)', '[CVE-2026-21637](https://nvd.nist.gov/vuln/detail/CVE-2026-21637)', '[CVE-2025-59465](https://nvd.nist.gov/vuln/detail/CVE-2025-59465)']
 
 ### Moderate
   
