@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['apache-tomcat10', 'apache-tomcat9', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'apache-tomcat9', 'apache-tomcat10', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-apache-tomcat10 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-24734)']
+linux-esx - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)', '[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
   
 apache-tomcat9 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-24734)']
   
-linux-esx - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)', '[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
+apache-tomcat10 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-24734)']
   
 linux - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)', '[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
 
@@ -37,14 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-apache-tomcat10-10.1.53-1.ph5.noarch.rpm | size : 11M , sha256 : 0140757c7e1894775f38f3d94771c5aea64d2f9ef8ba7fc0c0e2de6bbce2e962 , build time : Fri, 27 Mar 2026 07:49:38 UTC
-  
-apache-tomcat10-webapps-10.1.53-1.ph5.noarch.rpm | size : 96K , sha256 : cc9bfa99d378ab1591ea49ca57c8d4bba2cf3324e52b801baa99d60e7dd42690 , build time : Fri, 27 Mar 2026 07:49:38 UTC
-  
-apache-tomcat9-9.0.116-1.ph5.noarch.rpm | size : 9.2M , sha256 : 3a316cc347c12b6ba56215dec140c01ddb55f8862582baf7281de97ddf30eb36 , build time : Fri, 27 Mar 2026 07:49:52 UTC
-  
-apache-tomcat9-webapps-9.0.116-1.ph5.noarch.rpm | size : 96K , sha256 : 1c13fb34aefc55be32826562b1c59e163d4ee1a73ce23d7ed560161984dc1087 , build time : Fri, 27 Mar 2026 07:49:52 UTC
   
 linux-esx-6.1.166-2.ph5.x86_64.rpm | size : 17M , sha256 : 6e070e1df7a2ec79b6bf3fd18d08199cb9bc28cd7e4a5fd88d6c23d13076cc6a , build time : Fri, 27 Mar 2026 07:49:35 UTC
   
@@ -63,6 +55,14 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601166002.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601166002.ph5.x86_64.rpm | size : 456K , sha256 : 7d6712c4cf8bfd4760fa43d8a22dd04a91348e24ae9946a56a8b39c566cee351 , build time : Fri, 27 Mar 2026 08:24:20 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601166002.ph5.x86_64.rpm | size : 12K , sha256 : 9700368f695df7cb870fddbf05331b9c19479231173a259dada32d24851ccbc6 , build time : Fri, 27 Mar 2026 08:24:20 UTC
+  
+apache-tomcat9-9.0.116-1.ph5.noarch.rpm | size : 9.2M , sha256 : 3a316cc347c12b6ba56215dec140c01ddb55f8862582baf7281de97ddf30eb36 , build time : Fri, 27 Mar 2026 07:49:52 UTC
+  
+apache-tomcat9-webapps-9.0.116-1.ph5.noarch.rpm | size : 96K , sha256 : 1c13fb34aefc55be32826562b1c59e163d4ee1a73ce23d7ed560161984dc1087 , build time : Fri, 27 Mar 2026 07:49:52 UTC
+  
+apache-tomcat10-10.1.53-1.ph5.noarch.rpm | size : 11M , sha256 : 0140757c7e1894775f38f3d94771c5aea64d2f9ef8ba7fc0c0e2de6bbce2e962 , build time : Fri, 27 Mar 2026 07:49:38 UTC
+  
+apache-tomcat10-webapps-10.1.53-1.ph5.noarch.rpm | size : 96K , sha256 : cc9bfa99d378ab1591ea49ca57c8d4bba2cf3324e52b801baa99d60e7dd42690 , build time : Fri, 27 Mar 2026 07:49:38 UTC
   
 linux-6.1.166-2.ph5.x86_64.rpm | size : 46M , sha256 : 1f13fa8e64914d426f138d6129965142a8553ea104cbe6c946a49474fab25f61 , build time : Fri, 27 Mar 2026 07:49:58 UTC
   

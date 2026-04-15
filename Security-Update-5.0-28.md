@@ -31,7 +31,7 @@ openjdk17 - ['[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)'
 
 ### Low
   
-openjdk17 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)']
+openjdk17 - ['[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)', '[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)', '[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)', '[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)']
 
 ## Solution
   
