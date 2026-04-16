@@ -27,7 +27,7 @@ glibc - ['[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)']
 
 ### Moderate
   
-glibc - ['[CVE-2020-29562](https://nvd.nist.gov/vuln/detail/CVE-2020-29562)', '[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)']
+glibc - ['[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)', '[CVE-2020-29562](https://nvd.nist.gov/vuln/detail/CVE-2020-29562)']
 
 ## Solution
   
