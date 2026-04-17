@@ -18,26 +18,26 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-secure', 'linux-rt', 'tcpdump', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux', 'tcpdump'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
 linux-esx - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
-linux-secure - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
-  
 linux-rt - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
-tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
+linux-secure - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
   
 linux - ['[CVE-2023-52585](https://nvd.nist.gov/vuln/detail/CVE-2023-52585)']
+  
+tcpdump - ['[CVE-2024-2397](https://nvd.nist.gov/vuln/detail/CVE-2024-2397)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-secure', 'linux-rt', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-esx-6.1.81-3.ph5.x86_64.rpm | size : 17M , sha256 : e560bb458a5c9f062d178001c25f69d844276157e56e4199bc8877a8106a6b5a , build time : Tue, 02 Apr 2024 15:16:40 UTC
@@ -57,12 +57,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-3.0601081003.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-3.0601081003.ph5.x86_64.rpm | size : 7.0M , sha256 : e56e5e3b7bd51e235c741064381285a935d1566e7f5b828fcbf3f6088818987a , build time : Tue, 02 Apr 2024 12:34:16 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-3.0601081003.ph5.x86_64.rpm | size : 12K , sha256 : b0da987b6890cb2ebe7cfccd5461a219cc3595ec1faefc86b635fd5e28848e66 , build time : Tue, 02 Apr 2024 12:34:16 UTC
-  
-linux-secure-6.1.81-3.ph5.x86_64.rpm | size : 30M , sha256 : fec53c7c006ae261806baa7f7b7e6a33a4e53325247e734a4f9bc7364461dc57 , build time : Tue, 02 Apr 2024 15:16:35 UTC
-  
-linux-secure-devel-6.1.81-3.ph5.x86_64.rpm | size : 12M , sha256 : aade213af1555c89446f78793d41e25aa4327225326e1fdab707f583aa419de6 , build time : Tue, 02 Apr 2024 11:32:07 UTC
-  
-linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd19382ad034127f00ec46ee2c4dd6c4b5a33c684e146f538841a1 , build time : Tue, 02 Apr 2024 11:32:07 UTC
   
 linux-rt-6.1.81-4.ph5.x86_64.rpm | size : 33M , sha256 : 7e5582e91511ec9e77e5a313c9b733d3bef3fedd86bdfc6bfa018bfa578bb38d , build time : Tue, 02 Apr 2024 15:16:40 UTC
   
@@ -108,7 +102,11 @@ linux-rt-drivers-intel-ice-docs-1.9.11-3.0601081004.ph5.x86_64.rpm | size : 12K 
   
 linux-rt-stalld-ebpf-plugin-6.1.81-4.ph5.x86_64.rpm | size : 96K , sha256 : ddb73363a24ba140cb4423b996163724cbb0c3e7a2312938c73c95888c4338a1 , build time : Tue, 02 Apr 2024 11:36:22 UTC
   
-tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
+linux-secure-6.1.81-3.ph5.x86_64.rpm | size : 30M , sha256 : fec53c7c006ae261806baa7f7b7e6a33a4e53325247e734a4f9bc7364461dc57 , build time : Tue, 02 Apr 2024 15:16:35 UTC
+  
+linux-secure-devel-6.1.81-3.ph5.x86_64.rpm | size : 12M , sha256 : aade213af1555c89446f78793d41e25aa4327225326e1fdab707f583aa419de6 , build time : Tue, 02 Apr 2024 11:32:07 UTC
+  
+linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd19382ad034127f00ec46ee2c4dd6c4b5a33c684e146f538841a1 , build time : Tue, 02 Apr 2024 11:32:07 UTC
   
 linux-6.1.81-3.ph5.x86_64.rpm | size : 35M , sha256 : 1c3e965514c7f7bca70e0e2b57ace402af5fa62f49db6caaab8c35e74a7e5a46 , build time : Tue, 02 Apr 2024 15:18:00 UTC
   
@@ -203,3 +201,5 @@ linux-secure-devel-6.1.81-3.ph5.x86_64.rpm | size : 12M , sha256 : aade213af1555
 linux-secure-docs-6.1.81-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8fe16eb3f8dd19382ad034127f00ec46ee2c4dd6c4b5a33c684e146f538841a1 , build time : Tue, 02 Apr 2024 11:32:07 UTC
   
 linux-tools-6.1.81-3.ph5.x86_64.rpm | size : 2.2M , sha256 : cd5be98849bec279ec1714cb5400b9db2cfbef78bd0ffadb415eec7995e191d6 , build time : Tue, 02 Apr 2024 11:32:26 UTC
+  
+tcpdump-4.99.4-2.ph5.x86_64.rpm | size : 468K , sha256 : 31c8e67b3bc1c44db22618372b98104ccd947334b718e3c95868de6c983de1e3 , build time : Tue, 02 Apr 2024 11:31:53 UTC
