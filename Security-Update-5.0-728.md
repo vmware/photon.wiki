@@ -25,7 +25,7 @@ Updates of ['libpng', 'ImageMagick', 'gst-plugins-bad'] packages of Photon OS ha
   
 libpng - ['[CVE-2025-66293](https://nvd.nist.gov/vuln/detail/CVE-2025-66293)']
   
-ImageMagick - ['[CVE-2025-68618](https://nvd.nist.gov/vuln/detail/CVE-2025-68618)', '[CVE-2025-69204](https://nvd.nist.gov/vuln/detail/CVE-2025-69204)']
+ImageMagick - ['[CVE-2025-69204](https://nvd.nist.gov/vuln/detail/CVE-2025-69204)', '[CVE-2025-68618](https://nvd.nist.gov/vuln/detail/CVE-2025-68618)']
   
 gst-plugins-bad - ['[CVE-2025-3887](https://nvd.nist.gov/vuln/detail/CVE-2025-3887)']
 

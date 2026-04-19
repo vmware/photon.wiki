@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux', 'cifs-utils'] packages of Photon OS have been 
 
 ### Important
   
-linux-esx - ['[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)']
+linux-esx - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)']
   
-linux - ['[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)']
+linux - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-37750](https://nvd.nist.gov/vuln/detail/CVE-2025-37750)', '[CVE-2025-40149](https://nvd.nist.gov/vuln/detail/CVE-2025-40149)']
 
 ### Moderate
   
