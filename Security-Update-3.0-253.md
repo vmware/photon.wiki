@@ -23,7 +23,7 @@ Updates of ['libsolv', 'python-Pygments', 'zeromq'] packages of Photon OS have b
 
 ### Critical
   
-zeromq - ['[CVE-2020-36400](https://nvd.nist.gov/vuln/detail/CVE-2020-36400)', '[CVE-2021-20236](https://nvd.nist.gov/vuln/detail/CVE-2021-20236)']
+zeromq - ['[CVE-2021-20236](https://nvd.nist.gov/vuln/detail/CVE-2021-20236)', '[CVE-2020-36400](https://nvd.nist.gov/vuln/detail/CVE-2020-36400)']
 
 ### Important
   

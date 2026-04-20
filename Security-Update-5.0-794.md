@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux', 'libtiff', 'coredns'] packages of Photon OS ha
 
 ### Important
   
-linux-esx - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)']
+linux-esx - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)']
   
-linux - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)']
+linux - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)']
   
 libtiff - ['[CVE-2025-61144](https://nvd.nist.gov/vuln/detail/CVE-2025-61144)']
   
@@ -33,9 +33,9 @@ coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)']
+linux-esx - ['[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)']
   
-linux - ['[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)']
+linux - ['[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)']
   
 coredns - ['[CVE-2026-26017](https://nvd.nist.gov/vuln/detail/CVE-2026-26017)']
 
