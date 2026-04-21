@@ -18,24 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['go', 'python3'] packages of Photon OS have been released.
+Updates of ['python3', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-go - ['[CVE-2024-34156](https://nvd.nist.gov/vuln/detail/CVE-2024-34156)', '[CVE-2024-34158](https://nvd.nist.gov/vuln/detail/CVE-2024-34158)']
-  
 python3 - ['[CVE-2024-6232](https://nvd.nist.gov/vuln/detail/CVE-2024-6232)', '[CVE-2024-7592](https://nvd.nist.gov/vuln/detail/CVE-2024-7592)']
+  
+go - ['[CVE-2024-34156](https://nvd.nist.gov/vuln/detail/CVE-2024-34156)', '[CVE-2024-34158](https://nvd.nist.gov/vuln/detail/CVE-2024-34158)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-go-1.21.13-1.ph4.x86_64.rpm | size : 44M , sha256 : 0ce6a66702259694763f494446f81e8d52b0b09c2f32e3f82d87864d2fdc06bf , build time : Tue, 22 Oct 2024 09:50:00 UTC
-  
-go-md2man-2.0.0-26.ph4.x86_64.rpm | size : 728K , sha256 : f138ef0c5292c5619444751c5a44aecae921755b44cfe53775325c8d032ce0e1 , build time : Tue, 22 Oct 2024 09:53:20 UTC
   
 python3-3.10.11-11.ph4.x86_64.rpm | size : 1.4M , sha256 : aa5245592da9a28da439efa6c379ae453b17d10ff69906211484f5206b895820 , build time : Tue, 22 Oct 2024 09:49:54 UTC
   
@@ -56,3 +52,7 @@ python3-test-3.10.11-11.ph4.x86_64.rpm | size : 3.2M , sha256 : bf15b7282e6af706
 python3-tools-3.10.11-11.ph4.x86_64.rpm | size : 148K , sha256 : 3f282fe6f85247fcc3d80e834be100349640746dfdfb5d5f06b6de2b444c3308 , build time : Tue, 22 Oct 2024 09:49:54 UTC
   
 python3-xml-3.10.11-11.ph4.x86_64.rpm | size : 100K , sha256 : 97229831f6ad53299432ff8f2e1bdb10c0f800a18a94e4b23808c7aedbbff572 , build time : Tue, 22 Oct 2024 09:49:54 UTC
+  
+go-1.21.13-1.ph4.x86_64.rpm | size : 44M , sha256 : 0ce6a66702259694763f494446f81e8d52b0b09c2f32e3f82d87864d2fdc06bf , build time : Tue, 22 Oct 2024 09:50:00 UTC
+  
+go-md2man-2.0.0-26.ph4.x86_64.rpm | size : 728K , sha256 : f138ef0c5292c5619444751c5a44aecae921755b44cfe53775325c8d032ce0e1 , build time : Tue, 22 Oct 2024 09:53:20 UTC

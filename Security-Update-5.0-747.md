@@ -23,11 +23,11 @@ Updates of ['openssl'] packages of Photon OS have been released.
 
 ### Important
   
-openssl - ['[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)', '[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-15467](https://nvd.nist.gov/vuln/detail/CVE-2025-15467)', '[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)']
+openssl - ['[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-15467](https://nvd.nist.gov/vuln/detail/CVE-2025-15467)', '[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)', '[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)']
 
 ### Moderate
   
-openssl - ['[CVE-2025-15468](https://nvd.nist.gov/vuln/detail/CVE-2025-15468)', '[CVE-2025-68160](https://nvd.nist.gov/vuln/detail/CVE-2025-68160)', '[CVE-2026-22796](https://nvd.nist.gov/vuln/detail/CVE-2026-22796)', '[CVE-2025-15469](https://nvd.nist.gov/vuln/detail/CVE-2025-15469)', '[CVE-2025-66199](https://nvd.nist.gov/vuln/detail/CVE-2025-66199)', '[CVE-2026-22795](https://nvd.nist.gov/vuln/detail/CVE-2026-22795)', '[CVE-2025-69418](https://nvd.nist.gov/vuln/detail/CVE-2025-69418)']
+openssl - ['[CVE-2025-68160](https://nvd.nist.gov/vuln/detail/CVE-2025-68160)', '[CVE-2026-22796](https://nvd.nist.gov/vuln/detail/CVE-2026-22796)', '[CVE-2025-69418](https://nvd.nist.gov/vuln/detail/CVE-2025-69418)', '[CVE-2025-15469](https://nvd.nist.gov/vuln/detail/CVE-2025-15469)', '[CVE-2025-15468](https://nvd.nist.gov/vuln/detail/CVE-2025-15468)', '[CVE-2025-66199](https://nvd.nist.gov/vuln/detail/CVE-2025-66199)', '[CVE-2026-22795](https://nvd.nist.gov/vuln/detail/CVE-2026-22795)']
 
 ## Solution
   
