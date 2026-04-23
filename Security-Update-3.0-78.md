@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['libvirt', 'python2', 'python3', 'haproxy', 'libtiff', 'yarn', 'ansible', 'bubblewrap'] packages of Photon OS have been released.
+Updates of ['libvirt', 'python2', 'yarn', 'python3', 'haproxy', 'libtiff', 'ansible', 'bubblewrap'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,17 +35,17 @@ libvirt - ['[CVE-2019-20485](https://nvd.nist.gov/vuln/detail/CVE-2019-20485)']
   
 python2 - ['[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)']
   
+yarn - ['[CVE-2019-15608](https://nvd.nist.gov/vuln/detail/CVE-2019-15608)']
+  
 python3 - ['[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)']
   
 libtiff - ['[CVE-2019-14973](https://nvd.nist.gov/vuln/detail/CVE-2019-14973)']
   
-yarn - ['[CVE-2019-15608](https://nvd.nist.gov/vuln/detail/CVE-2019-15608)']
-  
-ansible - ['[CVE-2019-10206](https://nvd.nist.gov/vuln/detail/CVE-2019-10206)', '[CVE-2019-10217](https://nvd.nist.gov/vuln/detail/CVE-2019-10217)', '[CVE-2019-14856](https://nvd.nist.gov/vuln/detail/CVE-2019-14856)', '[CVE-2020-1735](https://nvd.nist.gov/vuln/detail/CVE-2020-1735)', '[CVE-2020-1740](https://nvd.nist.gov/vuln/detail/CVE-2020-1740)']
+ansible - ['[CVE-2019-10217](https://nvd.nist.gov/vuln/detail/CVE-2019-10217)', '[CVE-2020-1740](https://nvd.nist.gov/vuln/detail/CVE-2020-1740)', '[CVE-2019-14856](https://nvd.nist.gov/vuln/detail/CVE-2019-14856)', '[CVE-2020-1735](https://nvd.nist.gov/vuln/detail/CVE-2020-1735)', '[CVE-2019-10206](https://nvd.nist.gov/vuln/detail/CVE-2019-10206)']
 
 ### Low
   
-ansible - ['[CVE-2020-1738](https://nvd.nist.gov/vuln/detail/CVE-2020-1738)', '[CVE-2020-1739](https://nvd.nist.gov/vuln/detail/CVE-2020-1739)']
+ansible - ['[CVE-2020-1739](https://nvd.nist.gov/vuln/detail/CVE-2020-1739)', '[CVE-2020-1738](https://nvd.nist.gov/vuln/detail/CVE-2020-1738)']
 
 ## Solution
   
@@ -72,6 +72,8 @@ python2-libs-2.7.17-4.ph3.x86_64.rpm | size : 5.6M , sha256 : aa56a87473fb9c2066
 python2-test-2.7.17-4.ph3.x86_64.rpm | size : 2.7M , sha256 : a24858bf7d3db98789925f7ac4c6973080af3448153f76afb897ee70f8fb6924 , build time : Wed, 08 Apr 2020 02:18:24 UTC
   
 python2-tools-2.7.17-4.ph3.x86_64.rpm | size : 12K , sha256 : 0e4b963997109cf79595ceafe705817357ae18bba5cb68df2e4143fa2900c20c , build time : Wed, 08 Apr 2020 02:18:24 UTC
+  
+yarn-1.10.1-8.ph3.noarch.rpm | size : 4.5M , sha256 : 749c2911b687623fa8b41fbff766cc1193f59107d515af8e6a740e7cadb5ec7a , build time : Wed, 08 Apr 2020 02:22:05 UTC
   
 python3-3.7.5-3.ph3.x86_64.rpm | size : 1.1M , sha256 : 7ebe05cc851e69cc1b11634e7d0eda58bb8a020f923b8a41e1fb646e57b18ce0 , build time : Wed, 08 Apr 2020 02:22:45 UTC
   
@@ -106,8 +108,6 @@ libtiff-4.1.0-1.ph3.x86_64.rpm | size : 432K , sha256 : 9914137f2ffd165e4dfe6d35
 libtiff-debuginfo-4.1.0-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 880e2d59947977a3525374dc835da70fc4d3d287f790ea2fff4c89cd9cce5219 , build time : Wed, 08 Apr 2020 02:19:35 UTC
   
 libtiff-devel-4.1.0-1.ph3.x86_64.rpm | size : 576K , sha256 : f5557d362816e3faa7c17bcbe973400e5d1f01a1c1df249da91bbb145a0aea13 , build time : Wed, 08 Apr 2020 02:19:35 UTC
-  
-yarn-1.10.1-8.ph3.noarch.rpm | size : 4.5M , sha256 : 749c2911b687623fa8b41fbff766cc1193f59107d515af8e6a740e7cadb5ec7a , build time : Wed, 08 Apr 2020 02:22:05 UTC
   
 ansible-2.8.10-1.ph3.noarch.rpm | size : 21M , sha256 : 526b1ed22c815e1fecc442d6e77707dde38cbb049ead8ee8cc2ca8953a6fc4ae , build time : Wed, 08 Apr 2020 02:28:37 UTC
   

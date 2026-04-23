@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['vim', 'containerd', 'docker', 'openssh'] packages of Photon OS have been released.
+Updates of ['containerd', 'vim', 'docker', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-vim - ['[CVE-2021-3796](https://nvd.nist.gov/vuln/detail/CVE-2021-3796)']
-  
 containerd - ['[CVE-2021-41103](https://nvd.nist.gov/vuln/detail/CVE-2021-41103)']
+  
+vim - ['[CVE-2021-3796](https://nvd.nist.gov/vuln/detail/CVE-2021-3796)']
   
 openssh - ['[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)']
 
@@ -41,15 +41,15 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-vim-8.2.3428-1.ph4.x86_64.rpm | size : 1.5M , sha256 : de7a2f1cda1293c42481d8f42ec611dd3c75a3e031f1099db14d92c65334026b , build time : Fri, 08 Oct 2021 02:54:23 UTC
-  
-vim-extra-8.2.3428-1.ph4.x86_64.rpm | size : 6.9M , sha256 : 6f18ee3808e5c5b1167b857780e3f2eea3496aab80d5a7313a1e037ac423c69d , build time : Fri, 08 Oct 2021 02:54:23 UTC
-  
 containerd-1.4.4-6.ph4.x86_64.rpm | size : 19M , sha256 : 11d54e56b394989a6b6e79b2df6f81fb853b3c65e6f5d3fd57ae38db3c3c4c95 , build time : Fri, 08 Oct 2021 02:58:28 UTC
   
 containerd-doc-1.4.4-6.ph4.x86_64.rpm | size : 20K , sha256 : f73019a8a09e544646f13aa054a4a8fb1aa547bb809595803187268a2c38fad1 , build time : Fri, 08 Oct 2021 02:58:28 UTC
   
 containerd-extras-1.4.4-6.ph4.x86_64.rpm | size : 9.8M , sha256 : 97042ce5483ae76cd0feaa13c6133a9734388fd4cfb7cab113e23ce7fffcf399 , build time : Fri, 08 Oct 2021 02:58:28 UTC
+  
+vim-8.2.3428-1.ph4.x86_64.rpm | size : 1.5M , sha256 : de7a2f1cda1293c42481d8f42ec611dd3c75a3e031f1099db14d92c65334026b , build time : Fri, 08 Oct 2021 02:54:23 UTC
+  
+vim-extra-8.2.3428-1.ph4.x86_64.rpm | size : 6.9M , sha256 : 6f18ee3808e5c5b1167b857780e3f2eea3496aab80d5a7313a1e037ac423c69d , build time : Fri, 08 Oct 2021 02:54:23 UTC
   
 docker-19.03.15-5.ph4.x86_64.rpm | size : 8.0K , sha256 : f446c34a27e21f7c98dbe49392e2c7542e72e147806519c77310208929992763 , build time : Fri, 08 Oct 2021 03:16:30 UTC
   
