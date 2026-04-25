@@ -23,7 +23,7 @@ Updates of ['linux', 'systemd'] packages of Photon OS have been released.
 
 ### Critical
   
-linux - ['[CVE-2026-31392](https://nvd.nist.gov/vuln/detail/CVE-2026-31392)', '[CVE-2026-31405](https://nvd.nist.gov/vuln/detail/CVE-2026-31405)']
+linux - ['[CVE-2026-31405](https://nvd.nist.gov/vuln/detail/CVE-2026-31405)', '[CVE-2026-31392](https://nvd.nist.gov/vuln/detail/CVE-2026-31392)']
 
 ### Important
   

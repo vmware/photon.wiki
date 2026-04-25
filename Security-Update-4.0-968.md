@@ -23,7 +23,7 @@ Updates of ['vim', 'linux', 'go'] packages of Photon OS have been released.
 
 ### Critical
   
-go - ['[CVE-2025-22871](https://nvd.nist.gov/vuln/detail/CVE-2025-22871)', '[CVE-2025-68121](https://nvd.nist.gov/vuln/detail/CVE-2025-68121)']
+go - ['[CVE-2025-68121](https://nvd.nist.gov/vuln/detail/CVE-2025-68121)', '[CVE-2025-22871](https://nvd.nist.gov/vuln/detail/CVE-2025-22871)']
 
 ### Important
   
