@@ -29,7 +29,7 @@ libtiff - ['[CVE-2025-8851](https://nvd.nist.gov/vuln/detail/CVE-2025-8851)']
   
 ncurses - ['[CVE-2025-6141](https://nvd.nist.gov/vuln/detail/CVE-2025-6141)']
   
-libtiff - ['[CVE-2025-8534](https://nvd.nist.gov/vuln/detail/CVE-2025-8534)', '[CVE-2025-9165](https://nvd.nist.gov/vuln/detail/CVE-2025-9165)']
+libtiff - ['[CVE-2025-9165](https://nvd.nist.gov/vuln/detail/CVE-2025-9165)', '[CVE-2025-8534](https://nvd.nist.gov/vuln/detail/CVE-2025-8534)']
 
 ## Solution
   

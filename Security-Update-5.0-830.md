@@ -18,40 +18,46 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['openssh', 'python3-tornado', 'expat', 'go', 'xz', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['openssh', 'vim', 'expat', 'linux', 'linux-esx', 'xz', 'go', 'python3-tornado'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-go - ['[CVE-2026-32289](https://nvd.nist.gov/vuln/detail/CVE-2026-32289)', '[CVE-2026-27144](https://nvd.nist.gov/vuln/detail/CVE-2026-27144)']
+go - ['[CVE-2026-27144](https://nvd.nist.gov/vuln/detail/CVE-2026-27144)', '[CVE-2026-32289](https://nvd.nist.gov/vuln/detail/CVE-2026-32289)']
 
 ### Important
   
 openssh - ['[CVE-2026-35385](https://nvd.nist.gov/vuln/detail/CVE-2026-35385)']
   
+vim - ['[CVE-2026-34982](https://nvd.nist.gov/vuln/detail/CVE-2026-34982)', '[CVE-2026-34714](https://nvd.nist.gov/vuln/detail/CVE-2026-34714)']
+  
+linux - ['[CVE-2026-31424](https://nvd.nist.gov/vuln/detail/CVE-2026-31424)', '[CVE-2026-31422](https://nvd.nist.gov/vuln/detail/CVE-2026-31422)', '[CVE-2026-23442](https://nvd.nist.gov/vuln/detail/CVE-2026-23442)', '[CVE-2026-31426](https://nvd.nist.gov/vuln/detail/CVE-2026-31426)', '[CVE-2026-31417](https://nvd.nist.gov/vuln/detail/CVE-2026-31417)', '[CVE-2026-23444](https://nvd.nist.gov/vuln/detail/CVE-2026-23444)', '[CVE-2026-31425](https://nvd.nist.gov/vuln/detail/CVE-2026-31425)', '[CVE-2026-31421](https://nvd.nist.gov/vuln/detail/CVE-2026-31421)']
+  
+linux-esx - ['[CVE-2026-31424](https://nvd.nist.gov/vuln/detail/CVE-2026-31424)', '[CVE-2026-31422](https://nvd.nist.gov/vuln/detail/CVE-2026-31422)', '[CVE-2026-23442](https://nvd.nist.gov/vuln/detail/CVE-2026-23442)', '[CVE-2026-31426](https://nvd.nist.gov/vuln/detail/CVE-2026-31426)', '[CVE-2026-31417](https://nvd.nist.gov/vuln/detail/CVE-2026-31417)', '[CVE-2026-23444](https://nvd.nist.gov/vuln/detail/CVE-2026-23444)', '[CVE-2026-31425](https://nvd.nist.gov/vuln/detail/CVE-2026-31425)', '[CVE-2026-31421](https://nvd.nist.gov/vuln/detail/CVE-2026-31421)']
+  
+go - ['[CVE-2026-27143](https://nvd.nist.gov/vuln/detail/CVE-2026-27143)', '[CVE-2026-32288](https://nvd.nist.gov/vuln/detail/CVE-2026-32288)']
+  
 python3-tornado - ['[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)']
-  
-go - ['[CVE-2026-32288](https://nvd.nist.gov/vuln/detail/CVE-2026-32288)', '[CVE-2026-27143](https://nvd.nist.gov/vuln/detail/CVE-2026-27143)']
-  
-linux - ['[CVE-2026-31421](https://nvd.nist.gov/vuln/detail/CVE-2026-31421)', '[CVE-2026-31417](https://nvd.nist.gov/vuln/detail/CVE-2026-31417)', '[CVE-2026-23444](https://nvd.nist.gov/vuln/detail/CVE-2026-23444)', '[CVE-2026-31426](https://nvd.nist.gov/vuln/detail/CVE-2026-31426)', '[CVE-2026-31425](https://nvd.nist.gov/vuln/detail/CVE-2026-31425)', '[CVE-2026-31424](https://nvd.nist.gov/vuln/detail/CVE-2026-31424)', '[CVE-2026-23442](https://nvd.nist.gov/vuln/detail/CVE-2026-23442)', '[CVE-2026-31422](https://nvd.nist.gov/vuln/detail/CVE-2026-31422)']
-  
-linux-esx - ['[CVE-2026-31421](https://nvd.nist.gov/vuln/detail/CVE-2026-31421)', '[CVE-2026-31417](https://nvd.nist.gov/vuln/detail/CVE-2026-31417)', '[CVE-2026-23444](https://nvd.nist.gov/vuln/detail/CVE-2026-23444)', '[CVE-2026-31426](https://nvd.nist.gov/vuln/detail/CVE-2026-31426)', '[CVE-2026-31425](https://nvd.nist.gov/vuln/detail/CVE-2026-31425)', '[CVE-2026-31424](https://nvd.nist.gov/vuln/detail/CVE-2026-31424)', '[CVE-2026-23442](https://nvd.nist.gov/vuln/detail/CVE-2026-23442)', '[CVE-2026-31422](https://nvd.nist.gov/vuln/detail/CVE-2026-31422)']
 
 ### Moderate
   
 openssh - ['[CVE-2026-35414](https://nvd.nist.gov/vuln/detail/CVE-2026-35414)']
   
-expat - ['[CVE-2026-32776](https://nvd.nist.gov/vuln/detail/CVE-2026-32776)', '[CVE-2026-32778](https://nvd.nist.gov/vuln/detail/CVE-2026-32778)', '[CVE-2026-32777](https://nvd.nist.gov/vuln/detail/CVE-2026-32777)']
+vim - ['[CVE-2026-35177](https://nvd.nist.gov/vuln/detail/CVE-2026-35177)']
+  
+expat - ['[CVE-2026-32778](https://nvd.nist.gov/vuln/detail/CVE-2026-32778)', '[CVE-2026-32777](https://nvd.nist.gov/vuln/detail/CVE-2026-32777)', '[CVE-2026-32776](https://nvd.nist.gov/vuln/detail/CVE-2026-32776)']
+  
+linux - ['[CVE-2026-31415](https://nvd.nist.gov/vuln/detail/CVE-2026-31415)', '[CVE-2026-23404](https://nvd.nist.gov/vuln/detail/CVE-2026-23404)', '[CVE-2025-71269](https://nvd.nist.gov/vuln/detail/CVE-2025-71269)', '[CVE-2026-31428](https://nvd.nist.gov/vuln/detail/CVE-2026-31428)', '[CVE-2025-40016](https://nvd.nist.gov/vuln/detail/CVE-2025-40016)', '[CVE-2026-23409](https://nvd.nist.gov/vuln/detail/CVE-2026-23409)', '[CVE-2025-37980](https://nvd.nist.gov/vuln/detail/CVE-2025-37980)', '[CVE-2026-23405](https://nvd.nist.gov/vuln/detail/CVE-2026-23405)', '[CVE-2026-31423](https://nvd.nist.gov/vuln/detail/CVE-2026-31423)', '[CVE-2026-23401](https://nvd.nist.gov/vuln/detail/CVE-2026-23401)', '[CVE-2026-31414](https://nvd.nist.gov/vuln/detail/CVE-2026-31414)', '[CVE-2026-23360](https://nvd.nist.gov/vuln/detail/CVE-2026-23360)', '[CVE-2025-38436](https://nvd.nist.gov/vuln/detail/CVE-2025-38436)', '[CVE-2026-23403](https://nvd.nist.gov/vuln/detail/CVE-2026-23403)', '[CVE-2026-31427](https://nvd.nist.gov/vuln/detail/CVE-2026-31427)', '[CVE-2026-23406](https://nvd.nist.gov/vuln/detail/CVE-2026-23406)', '[CVE-2026-31418](https://nvd.nist.gov/vuln/detail/CVE-2026-31418)', '[CVE-2026-23269](https://nvd.nist.gov/vuln/detail/CVE-2026-23269)', '[CVE-2024-47736](https://nvd.nist.gov/vuln/detail/CVE-2024-47736)', '[CVE-2025-37945](https://nvd.nist.gov/vuln/detail/CVE-2025-37945)', '[CVE-2025-40242](https://nvd.nist.gov/vuln/detail/CVE-2025-40242)', '[CVE-2026-23414](https://nvd.nist.gov/vuln/detail/CVE-2026-23414)']
+  
+linux-esx - ['[CVE-2026-31415](https://nvd.nist.gov/vuln/detail/CVE-2026-31415)', '[CVE-2026-23404](https://nvd.nist.gov/vuln/detail/CVE-2026-23404)', '[CVE-2025-71269](https://nvd.nist.gov/vuln/detail/CVE-2025-71269)', '[CVE-2026-31428](https://nvd.nist.gov/vuln/detail/CVE-2026-31428)', '[CVE-2025-40016](https://nvd.nist.gov/vuln/detail/CVE-2025-40016)', '[CVE-2026-23409](https://nvd.nist.gov/vuln/detail/CVE-2026-23409)', '[CVE-2025-37980](https://nvd.nist.gov/vuln/detail/CVE-2025-37980)', '[CVE-2026-23405](https://nvd.nist.gov/vuln/detail/CVE-2026-23405)', '[CVE-2026-31423](https://nvd.nist.gov/vuln/detail/CVE-2026-31423)', '[CVE-2026-23401](https://nvd.nist.gov/vuln/detail/CVE-2026-23401)', '[CVE-2026-31414](https://nvd.nist.gov/vuln/detail/CVE-2026-31414)', '[CVE-2026-23360](https://nvd.nist.gov/vuln/detail/CVE-2026-23360)', '[CVE-2025-38436](https://nvd.nist.gov/vuln/detail/CVE-2025-38436)', '[CVE-2026-23403](https://nvd.nist.gov/vuln/detail/CVE-2026-23403)', '[CVE-2026-31427](https://nvd.nist.gov/vuln/detail/CVE-2026-31427)', '[CVE-2026-23406](https://nvd.nist.gov/vuln/detail/CVE-2026-23406)', '[CVE-2026-31418](https://nvd.nist.gov/vuln/detail/CVE-2026-31418)', '[CVE-2026-23269](https://nvd.nist.gov/vuln/detail/CVE-2026-23269)', '[CVE-2024-47736](https://nvd.nist.gov/vuln/detail/CVE-2024-47736)', '[CVE-2025-37945](https://nvd.nist.gov/vuln/detail/CVE-2025-37945)', '[CVE-2025-40242](https://nvd.nist.gov/vuln/detail/CVE-2025-40242)', '[CVE-2026-23414](https://nvd.nist.gov/vuln/detail/CVE-2026-23414)']
   
 xz - ['[CVE-2026-34743](https://nvd.nist.gov/vuln/detail/CVE-2026-34743)']
-  
-linux - ['[CVE-2026-23360](https://nvd.nist.gov/vuln/detail/CVE-2026-23360)', '[CVE-2026-31428](https://nvd.nist.gov/vuln/detail/CVE-2026-31428)', '[CVE-2026-23409](https://nvd.nist.gov/vuln/detail/CVE-2026-23409)', '[CVE-2026-31414](https://nvd.nist.gov/vuln/detail/CVE-2026-31414)', '[CVE-2026-23414](https://nvd.nist.gov/vuln/detail/CVE-2026-23414)', '[CVE-2026-31418](https://nvd.nist.gov/vuln/detail/CVE-2026-31418)', '[CVE-2024-47736](https://nvd.nist.gov/vuln/detail/CVE-2024-47736)', '[CVE-2026-31427](https://nvd.nist.gov/vuln/detail/CVE-2026-31427)', '[CVE-2026-31415](https://nvd.nist.gov/vuln/detail/CVE-2026-31415)', '[CVE-2026-23406](https://nvd.nist.gov/vuln/detail/CVE-2026-23406)', '[CVE-2026-23405](https://nvd.nist.gov/vuln/detail/CVE-2026-23405)', '[CVE-2026-31423](https://nvd.nist.gov/vuln/detail/CVE-2026-31423)', '[CVE-2026-23404](https://nvd.nist.gov/vuln/detail/CVE-2026-23404)', '[CVE-2025-71269](https://nvd.nist.gov/vuln/detail/CVE-2025-71269)', '[CVE-2026-23403](https://nvd.nist.gov/vuln/detail/CVE-2026-23403)', '[CVE-2026-23269](https://nvd.nist.gov/vuln/detail/CVE-2026-23269)', '[CVE-2026-23401](https://nvd.nist.gov/vuln/detail/CVE-2026-23401)']
-  
-linux-esx - ['[CVE-2026-23360](https://nvd.nist.gov/vuln/detail/CVE-2026-23360)', '[CVE-2026-31428](https://nvd.nist.gov/vuln/detail/CVE-2026-31428)', '[CVE-2026-23409](https://nvd.nist.gov/vuln/detail/CVE-2026-23409)', '[CVE-2026-31414](https://nvd.nist.gov/vuln/detail/CVE-2026-31414)', '[CVE-2026-23414](https://nvd.nist.gov/vuln/detail/CVE-2026-23414)', '[CVE-2026-31418](https://nvd.nist.gov/vuln/detail/CVE-2026-31418)', '[CVE-2024-47736](https://nvd.nist.gov/vuln/detail/CVE-2024-47736)', '[CVE-2026-31427](https://nvd.nist.gov/vuln/detail/CVE-2026-31427)', '[CVE-2026-31415](https://nvd.nist.gov/vuln/detail/CVE-2026-31415)', '[CVE-2026-23406](https://nvd.nist.gov/vuln/detail/CVE-2026-23406)', '[CVE-2026-23405](https://nvd.nist.gov/vuln/detail/CVE-2026-23405)', '[CVE-2026-31423](https://nvd.nist.gov/vuln/detail/CVE-2026-31423)', '[CVE-2026-23404](https://nvd.nist.gov/vuln/detail/CVE-2026-23404)', '[CVE-2025-71269](https://nvd.nist.gov/vuln/detail/CVE-2025-71269)', '[CVE-2026-23403](https://nvd.nist.gov/vuln/detail/CVE-2026-23403)', '[CVE-2026-23269](https://nvd.nist.gov/vuln/detail/CVE-2026-23269)', '[CVE-2026-23401](https://nvd.nist.gov/vuln/detail/CVE-2026-23401)']
 
 ### Low
   
-openssh - ['[CVE-2026-35386](https://nvd.nist.gov/vuln/detail/CVE-2026-35386)', '[CVE-2026-35388](https://nvd.nist.gov/vuln/detail/CVE-2026-35388)', '[CVE-2026-35387](https://nvd.nist.gov/vuln/detail/CVE-2026-35387)']
+openssh - ['[CVE-2026-35387](https://nvd.nist.gov/vuln/detail/CVE-2026-35387)', '[CVE-2026-35386](https://nvd.nist.gov/vuln/detail/CVE-2026-35386)', '[CVE-2026-35388](https://nvd.nist.gov/vuln/detail/CVE-2026-35388)']
+  
+vim - ['[CVE-2026-32249](https://nvd.nist.gov/vuln/detail/CVE-2026-32249)']
   
 linux - ['[CVE-2026-31416](https://nvd.nist.gov/vuln/detail/CVE-2026-31416)']
   
@@ -72,7 +78,9 @@ openssh-server-9.3p2-21.ph5.x86_64.rpm | size : 500K , sha256 : 6727432a3a3b6e2f
   
 openssh-socket-9.3p2-21.ph5.x86_64.rpm | size : 16K , sha256 : bb4bbcbaae22fd5cff385a47502cf87daa8f2a021dc138ba5dc346761cbab50e , build time : Thu, 23 Apr 2026 13:53:02 UTC
   
-python3-tornado-6.2-7.2.ph5.x86_64.rpm | size : 848K , sha256 : ec3b8a41748bb3598ea1d09de8c1d625d63a18d4158d1212cd5de82f11724612 , build time : Thu, 23 Apr 2026 13:55:27 UTC
+vim-9.2.0136-2.2.ph5.x86_64.rpm | size : 1.8M , sha256 : 2b15c5cec60eb12f8adf3f942a9b757162d3ca80e9d8f2c35fb692aff9f8860e , build time : Thu, 23 Apr 2026 13:53:19 UTC
+  
+vim-extra-9.2.0136-2.2.ph5.x86_64.rpm | size : 8.2M , sha256 : bb8f4673238c2a4432dcdfed5a442db2a58ad6722eda5b9c3794dac49776b47f , build time : Thu, 23 Apr 2026 13:53:19 UTC
   
 expat-2.7.5-1.ph5.x86_64.rpm | size : 28K , sha256 : 28d7a028cdba89b14a62990baef03a0d174cdf269be77f1e2fbdec16da09816f , build time : Thu, 23 Apr 2026 13:51:45 UTC
   
@@ -81,16 +89,6 @@ expat-devel-2.7.5-1.ph5.x86_64.rpm | size : 28K , sha256 : 3ed92f77991cc50456773
 expat-docs-2.7.5-1.ph5.x86_64.rpm | size : 40K , sha256 : 81b079605e8d1a4bba778a39a35f817c049d3c0c68252f6ef9cfa84345c74021 , build time : Thu, 23 Apr 2026 13:51:45 UTC
   
 expat-libs-2.7.5-1.ph5.x86_64.rpm | size : 80K , sha256 : 06152fff522f94e558cf6173ef98a334649666f2b6efe359ca30a62a450b6406 , build time : Thu, 23 Apr 2026 13:51:45 UTC
-  
-go-1.24.13-2.2.ph5.x86_64.rpm | size : 46M , sha256 : c4f0418af7396cba2d6a95479d9bb1dd8c5de55db8089f3e278db38240576dc3 , build time : Thu, 23 Apr 2026 13:52:48 UTC
-  
-xz-5.4.0-6.ph5.x86_64.rpm | size : 92K , sha256 : 4b29c88a93022ebf2b9c6a5dcd3296ebdfda3da4b502429fa5fcf20bdb833a4b , build time : Thu, 23 Apr 2026 13:51:43 UTC
-  
-xz-devel-5.4.0-6.ph5.x86_64.rpm | size : 108K , sha256 : c9d5922132017f2662c0adee574465bab8e02eecf1921a37622b5c649ec76d2e , build time : Thu, 23 Apr 2026 13:51:43 UTC
-  
-xz-lang-5.4.0-6.ph5.x86_64.rpm | size : 112K , sha256 : e4b26a48fbe187cc15b7e65a02019a1d30cb0a200426756ae957f5aaadb74223 , build time : Thu, 23 Apr 2026 13:51:43 UTC
-  
-xz-libs-5.4.0-6.ph5.x86_64.rpm | size : 104K , sha256 : 0aebba170c777cc30ec611f842c630bbf3f0f217c163366ce4d3dd4cd57cf038 , build time : Thu, 23 Apr 2026 13:51:43 UTC
   
 linux-6.1.169-1.ph5.x86_64.rpm | size : 46M , sha256 : 15daf76b688ab20f70d97d8db776e60fa4174084069a92f21bca8c3358e1c271 , build time : Thu, 23 Apr 2026 13:53:40 UTC
   
@@ -173,3 +171,15 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601169001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601169001.ph5.x86_64.rpm | size : 456K , sha256 : 085175bab913d78cb46d502dfbc25086e91b47c23a4c1dae066aca2f9a482d23 , build time : Thu, 23 Apr 2026 14:46:20 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601169001.ph5.x86_64.rpm | size : 12K , sha256 : 64b377604e7388c7879a9a20d94a52e3486682b666cf09827c240a4b902dbae3 , build time : Thu, 23 Apr 2026 14:46:20 UTC
+  
+xz-5.4.0-6.ph5.x86_64.rpm | size : 92K , sha256 : 4b29c88a93022ebf2b9c6a5dcd3296ebdfda3da4b502429fa5fcf20bdb833a4b , build time : Thu, 23 Apr 2026 13:51:43 UTC
+  
+xz-devel-5.4.0-6.ph5.x86_64.rpm | size : 108K , sha256 : c9d5922132017f2662c0adee574465bab8e02eecf1921a37622b5c649ec76d2e , build time : Thu, 23 Apr 2026 13:51:43 UTC
+  
+xz-lang-5.4.0-6.ph5.x86_64.rpm | size : 112K , sha256 : e4b26a48fbe187cc15b7e65a02019a1d30cb0a200426756ae957f5aaadb74223 , build time : Thu, 23 Apr 2026 13:51:43 UTC
+  
+xz-libs-5.4.0-6.ph5.x86_64.rpm | size : 104K , sha256 : 0aebba170c777cc30ec611f842c630bbf3f0f217c163366ce4d3dd4cd57cf038 , build time : Thu, 23 Apr 2026 13:51:43 UTC
+  
+go-1.24.13-2.2.ph5.x86_64.rpm | size : 46M , sha256 : c4f0418af7396cba2d6a95479d9bb1dd8c5de55db8089f3e278db38240576dc3 , build time : Thu, 23 Apr 2026 13:52:48 UTC
+  
+python3-tornado-6.2-7.2.ph5.x86_64.rpm | size : 848K , sha256 : ec3b8a41748bb3598ea1d09de8c1d625d63a18d4158d1212cd5de82f11724612 , build time : Thu, 23 Apr 2026 13:55:27 UTC
