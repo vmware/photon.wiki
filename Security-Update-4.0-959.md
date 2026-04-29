@@ -18,12 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['ImageMagick', 'linux', 'libtiff'] packages of Photon OS have been released.
+Updates of ['libtiff', 'ImageMagick', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-ImageMagick - ['[CVE-2026-22770](https://nvd.nist.gov/vuln/detail/CVE-2026-22770)', '[CVE-2026-23876](https://nvd.nist.gov/vuln/detail/CVE-2026-23876)']
+ImageMagick - ['[CVE-2026-23876](https://nvd.nist.gov/vuln/detail/CVE-2026-23876)', '[CVE-2026-22770](https://nvd.nist.gov/vuln/detail/CVE-2026-22770)']
 
 ### Important
   
@@ -45,6 +45,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libtiff-4.5.1-10.ph4.x86_64.rpm | size : 380K , sha256 : 0269a39ff56d6b10583f169ffe0cfb37b7f436969fec068fa51960b14dfb466c , build time : Mon, 09 Feb 2026 14:48:51 UTC
+  
+libtiff-devel-4.5.1-10.ph4.x86_64.rpm | size : 856K , sha256 : 4fedaaa511b9e0faacca7d14912d4faccab9033dbbfd5211a994c937f6b90da5 , build time : Mon, 09 Feb 2026 14:48:51 UTC
   
 ImageMagick-7.1.2.13-1.ph4.x86_64.rpm | size : 64K , sha256 : ae11af58348b78c0948fa72ad89065407704ac7271a4eb69285f9b4aa4864382 , build time : Mon, 09 Feb 2026 14:48:51 UTC
   
@@ -87,7 +91,3 @@ linux-secure-devel-5.10.248-1.ph4.x86_64.rpm | size : 12M , sha256 : 9694840bc35
 linux-secure-docs-5.10.248-1.ph4.x86_64.rpm | size : 7.9M , sha256 : f8a3d3b1332986eb80bf11f2f5d2de27105babbacfecb8a692bd713e4a6fdf31 , build time : Mon, 09 Feb 2026 14:48:57 UTC
   
 linux-tools-5.10.248-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 335451e59b13bf73b4d35f5bda19d104719839a86b5d6201fe6294d47f301ffe , build time : Mon, 09 Feb 2026 14:48:59 UTC
-  
-libtiff-4.5.1-10.ph4.x86_64.rpm | size : 380K , sha256 : 0269a39ff56d6b10583f169ffe0cfb37b7f436969fec068fa51960b14dfb466c , build time : Mon, 09 Feb 2026 14:48:51 UTC
-  
-libtiff-devel-4.5.1-10.ph4.x86_64.rpm | size : 856K , sha256 : 4fedaaa511b9e0faacca7d14912d4faccab9033dbbfd5211a994c937f6b90da5 , build time : Mon, 09 Feb 2026 14:48:51 UTC

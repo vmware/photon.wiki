@@ -23,15 +23,15 @@ Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux-aws - ['[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)']
+linux-aws - ['[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)']
   
-linux - ['[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)', '[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)']
+linux - ['[CVE-2024-38538](https://nvd.nist.gov/vuln/detail/CVE-2024-38538)', '[CVE-2024-44934](https://nvd.nist.gov/vuln/detail/CVE-2024-44934)', '[CVE-2024-44986](https://nvd.nist.gov/vuln/detail/CVE-2024-44986)']
 
 ### Moderate
   
 linux-aws - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
   
-linux - ['[CVE-2024-42322](https://nvd.nist.gov/vuln/detail/CVE-2024-42322)', '[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)']
+linux - ['[CVE-2024-38591](https://nvd.nist.gov/vuln/detail/CVE-2024-38591)', '[CVE-2024-42322](https://nvd.nist.gov/vuln/detail/CVE-2024-42322)']
 
 ## Solution
   

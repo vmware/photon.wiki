@@ -18,18 +18,18 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-secure', 'yarn', 'linux-rt', 'linux-esx', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux-secure', 'yarn', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
-  
-yarn - ['[CVE-2021-4435](https://nvd.nist.gov/vuln/detail/CVE-2021-4435)']
-  
 linux-rt - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
 linux-esx - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
+  
+linux-secure - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
+  
+yarn - ['[CVE-2021-4435](https://nvd.nist.gov/vuln/detail/CVE-2021-4435)']
   
 linux-aws - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
@@ -39,20 +39,8 @@ linux - ['[CVE-2023-39197](https://nvd.nist.gov/vuln/detail/CVE-2023-39197)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux-esx', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-4.19.305-3.ph3.x86_64.rpm | size : 24M , sha256 : ffb96bdfb6beab873d30f159136a0688a84448112ded0f5b67e4f406bb784434 , build time : Sat, 10 Feb 2024 04:44:30 UTC
-  
-linux-secure-devel-4.19.305-3.ph3.x86_64.rpm | size : 13M , sha256 : 84e0a7fa23f646c22f1370f9581d73ed2ba138741ab5110114968dc5f6f9fc2f , build time : Sat, 10 Feb 2024 02:50:22 UTC
-  
-linux-secure-docs-4.19.305-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 44225ff045a4644a32ecfb303779eec06c54bdc8a5458d26baddcaa857651c26 , build time : Sat, 10 Feb 2024 02:50:22 UTC
-  
-linux-secure-hmacgen-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 79b4fe9d1a044e8b1b9144d89e442e85fd21ce71e645bd032d9f441e233bc131 , build time : Sat, 10 Feb 2024 02:50:22 UTC
-  
-linux-secure-lkcm-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 070f9efa27a233bfb01ce6b59c9e713953efddda60ccaa8d3be553d338502a2a , build time : Sat, 10 Feb 2024 02:50:22 UTC
-  
-yarn-1.21.1-2.ph3.noarch.rpm | size : 6.3M , sha256 : 62721295a32e38be997b0ae3fa4a2d1da08c1141ed9814abdee1024546b3ae76 , build time : Sat, 10 Feb 2024 02:29:21 UTC
   
 linux-rt-4.19.305-4.ph3.x86_64.rpm | size : 21M , sha256 : 28851d8b5fc22cf654bf3224c8a935ac66e7b78e8322094b842ec23389e8a61e , build time : Sat, 10 Feb 2024 04:43:44 UTC
   
@@ -99,6 +87,18 @@ linux-esx-devel-4.19.305-4.ph3.x86_64.rpm | size : 13M , sha256 : 2e0bce58472f12
 linux-esx-docs-4.19.305-4.ph3.x86_64.rpm | size : 8.3M , sha256 : 49fd0bd0ee02b4cad933febe88caf6b231dad0b575efff30139c454d2cc57a82 , build time : Sat, 10 Feb 2024 02:48:55 UTC
   
 linux-esx-hmacgen-4.19.305-4.ph3.x86_64.rpm | size : 52K , sha256 : 1dc4b31f8c415ebc5a937b9db269f511d40eb65c2dc8602355eab6cbe2c778ba , build time : Sat, 10 Feb 2024 02:48:55 UTC
+  
+linux-secure-4.19.305-3.ph3.x86_64.rpm | size : 24M , sha256 : ffb96bdfb6beab873d30f159136a0688a84448112ded0f5b67e4f406bb784434 , build time : Sat, 10 Feb 2024 04:44:30 UTC
+  
+linux-secure-devel-4.19.305-3.ph3.x86_64.rpm | size : 13M , sha256 : 84e0a7fa23f646c22f1370f9581d73ed2ba138741ab5110114968dc5f6f9fc2f , build time : Sat, 10 Feb 2024 02:50:22 UTC
+  
+linux-secure-docs-4.19.305-3.ph3.x86_64.rpm | size : 8.2M , sha256 : 44225ff045a4644a32ecfb303779eec06c54bdc8a5458d26baddcaa857651c26 , build time : Sat, 10 Feb 2024 02:50:22 UTC
+  
+linux-secure-hmacgen-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 79b4fe9d1a044e8b1b9144d89e442e85fd21ce71e645bd032d9f441e233bc131 , build time : Sat, 10 Feb 2024 02:50:22 UTC
+  
+linux-secure-lkcm-4.19.305-3.ph3.x86_64.rpm | size : 40K , sha256 : 070f9efa27a233bfb01ce6b59c9e713953efddda60ccaa8d3be553d338502a2a , build time : Sat, 10 Feb 2024 02:50:22 UTC
+  
+yarn-1.21.1-2.ph3.noarch.rpm | size : 6.3M , sha256 : 62721295a32e38be997b0ae3fa4a2d1da08c1141ed9814abdee1024546b3ae76 , build time : Sat, 10 Feb 2024 02:29:21 UTC
   
 linux-aws-4.19.305-3.ph3.x86_64.rpm | size : 17M , sha256 : eac57cea6ed7476de91c85ba759bcf7a877e75f1b2da34c8918e86a1dafca3cd , build time : Sat, 10 Feb 2024 02:49:37 UTC
   

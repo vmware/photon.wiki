@@ -27,7 +27,7 @@ libpng - ['[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)', '
 
 ### Moderate
   
-libpng - ['[CVE-2025-64505](https://nvd.nist.gov/vuln/detail/CVE-2025-64505)', '[CVE-2025-64506](https://nvd.nist.gov/vuln/detail/CVE-2025-64506)']
+libpng - ['[CVE-2025-64506](https://nvd.nist.gov/vuln/detail/CVE-2025-64506)', '[CVE-2025-64505](https://nvd.nist.gov/vuln/detail/CVE-2025-64505)']
   
 lz4 - ['[CVE-2025-62813](https://nvd.nist.gov/vuln/detail/CVE-2025-62813)']
   
