@@ -27,7 +27,7 @@ linux - ['[CVE-2024-50067](https://nvd.nist.gov/vuln/detail/CVE-2024-50067)', '[
 
 ### Moderate
   
-haproxy - ['[CVE-2024-53008](https://nvd.nist.gov/vuln/detail/CVE-2024-53008)', '[CVE-2025-32464](https://nvd.nist.gov/vuln/detail/CVE-2025-32464)']
+haproxy - ['[CVE-2025-32464](https://nvd.nist.gov/vuln/detail/CVE-2025-32464)', '[CVE-2024-53008](https://nvd.nist.gov/vuln/detail/CVE-2024-53008)']
 
 ## Solution
   

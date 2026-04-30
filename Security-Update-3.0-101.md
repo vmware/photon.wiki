@@ -31,7 +31,7 @@ sqlite - ['[CVE-2020-13630](https://nvd.nist.gov/vuln/detail/CVE-2020-13630)']
   
 bindutils - ['[CVE-2020-8617](https://nvd.nist.gov/vuln/detail/CVE-2020-8617)']
   
-sqlite - ['[CVE-2020-13434](https://nvd.nist.gov/vuln/detail/CVE-2020-13434)', '[CVE-2020-13632](https://nvd.nist.gov/vuln/detail/CVE-2020-13632)', '[CVE-2020-13435](https://nvd.nist.gov/vuln/detail/CVE-2020-13435)', '[CVE-2020-13631](https://nvd.nist.gov/vuln/detail/CVE-2020-13631)']
+sqlite - ['[CVE-2020-13435](https://nvd.nist.gov/vuln/detail/CVE-2020-13435)', '[CVE-2020-13631](https://nvd.nist.gov/vuln/detail/CVE-2020-13631)', '[CVE-2020-13632](https://nvd.nist.gov/vuln/detail/CVE-2020-13632)', '[CVE-2020-13434](https://nvd.nist.gov/vuln/detail/CVE-2020-13434)']
 
 ## Solution
   

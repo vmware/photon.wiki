@@ -27,9 +27,9 @@ apache-tomcat10 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-2
   
 apache-tomcat9 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-24734)']
   
-linux-esx - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)', '[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
+linux-esx - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)', '[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)']
   
-linux - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)', '[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
+linux - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)', '[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)']
 
 ## Solution
   

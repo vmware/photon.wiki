@@ -23,7 +23,7 @@ Updates of ['bindutils', 'sqlite'] packages of Photon OS have been released.
 
 ### Critical
   
-sqlite - ['[CVE-2019-19646](https://nvd.nist.gov/vuln/detail/CVE-2019-19646)', '[CVE-2019-19317](https://nvd.nist.gov/vuln/detail/CVE-2019-19317)']
+sqlite - ['[CVE-2019-19317](https://nvd.nist.gov/vuln/detail/CVE-2019-19317)', '[CVE-2019-19646](https://nvd.nist.gov/vuln/detail/CVE-2019-19646)']
 
 ### Important
   

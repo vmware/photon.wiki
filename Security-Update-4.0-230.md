@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'redis', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'redis', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-secure - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
-linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
-  
 redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
+  
+linux-rt - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
 linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
@@ -46,13 +46,13 @@ linux-secure-devel-5.10.118-10.ph4.x86_64.rpm | size : 12M , sha256 : 89e8ae9eee
   
 linux-secure-docs-5.10.118-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 90015e5aec6c963f34876595ae2c4d9d4703e0cfb08640384349ebb13c0bdd20 , build time : Tue, 16 Aug 2022 16:59:59 UTC
   
+redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
+  
 linux-rt-5.10.118-19.ph4.x86_64.rpm | size : 29M , sha256 : 3cbd226787d858a1730bd767d22b0d669ddddf043ccdbf2a09c8c1a3298ffee1 , build time : Tue, 16 Aug 2022 18:48:04 UTC
   
 linux-rt-devel-5.10.118-19.ph4.x86_64.rpm | size : 12M , sha256 : 44daf8ce3ee39bf7f7da4d01fab46f34b1669164d306f69a720e03264dfd0fbc , build time : Tue, 16 Aug 2022 17:00:11 UTC
   
 linux-rt-docs-5.10.118-19.ph4.x86_64.rpm | size : 7.8M , sha256 : f724724d32c647419a23c6987c1f30915bb5e7868d76c0aa91080254a3ec35c1 , build time : Tue, 16 Aug 2022 17:00:11 UTC
-  
-redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-aws-5.10.118-10.ph4.x86_64.rpm | size : 23M , sha256 : dc0b1f6c7c7fbc707fae19e10c06bda04e9b6fd655f9514ab17240102716625b , build time : Tue, 16 Aug 2022 17:00:01 UTC
   
