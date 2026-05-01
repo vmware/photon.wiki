@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openssl', 'linux-secure', 'wireshark', 'grub2', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'wireshark', 'grub2', 'openssl', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -33,11 +33,11 @@ linux-aws - ['[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)', 
 
 ### Moderate
   
-openssl - ['[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)']
-  
 wireshark - ['[CVE-2023-3648](https://nvd.nist.gov/vuln/detail/CVE-2023-3648)', '[CVE-2023-3649](https://nvd.nist.gov/vuln/detail/CVE-2023-3649)']
   
 grub2 - ['[CVE-2021-3695](https://nvd.nist.gov/vuln/detail/CVE-2021-3695)']
+  
+openssl - ['[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)']
 
 ## Solution
   
@@ -45,16 +45,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openssl-3.0.9-3.ph4.x86_64.rpm | size : 2.3M , sha256 : cf1bf172e09124460a7bb73968e8a9994972decad5d1ae8b509712e0f47778fc , build time : Mon, 24 Jul 2023 20:06:32 UTC
-  
-openssl-c_rehash-3.0.9-3.ph4.x86_64.rpm | size : 16K , sha256 : afc8b322c65aa619ff4d82c94a84912faf4bcc86d511ff46e4a53065b690c878 , build time : Mon, 24 Jul 2023 20:06:32 UTC
-  
-openssl-devel-3.0.9-3.ph4.x86_64.rpm | size : 4.8M , sha256 : 8e128b8b378920ad7cefd41171cc1c5ee2ec2002d431707b9c84f0a45a466991 , build time : Mon, 24 Jul 2023 20:06:32 UTC
-  
-openssl-docs-3.0.9-3.ph4.x86_64.rpm | size : 2.0M , sha256 : d56d0073ed6853963efd5c07410fbc49f18aac085be4bf9b43882c2302ebeecf , build time : Mon, 24 Jul 2023 20:06:32 UTC
-  
-openssl-perl-3.0.9-3.ph4.x86_64.rpm | size : 20K , sha256 : 3482203bf25aa8112ff4a99f57d12f150ee481d020b28c27d2f0a551c888c7f5 , build time : Mon, 24 Jul 2023 20:06:32 UTC
   
 linux-secure-5.10.186-1.ph4.x86_64.rpm | size : 26M , sha256 : a8911061f76cdcc34024e5ef4f8486542d32189bab81a9b1151b0c4cb8c838c3 , build time : Mon, 24 Jul 2023 21:46:33 UTC
   
@@ -75,6 +65,16 @@ grub2-efi-image-2.06-7.ph4.x86_64.rpm | size : 308K , sha256 : ebd29a70976e6c134
 grub2-lang-2.06-7.ph4.x86_64.rpm | size : 764K , sha256 : dd7f7782ff1b8453e4af01e5d7350e188eb1a05becf958d24e997144c76d6a32 , build time : Mon, 24 Jul 2023 20:11:01 UTC
   
 grub2-pc-2.06-7.ph4.x86_64.rpm | size : 872K , sha256 : be02e83bf196f272bc1d84fbe3e5e1a484688a9aad221231b4b4c4a59720f997 , build time : Mon, 24 Jul 2023 20:11:01 UTC
+  
+openssl-3.0.9-3.ph4.x86_64.rpm | size : 2.3M , sha256 : cf1bf172e09124460a7bb73968e8a9994972decad5d1ae8b509712e0f47778fc , build time : Mon, 24 Jul 2023 20:06:32 UTC
+  
+openssl-c_rehash-3.0.9-3.ph4.x86_64.rpm | size : 16K , sha256 : afc8b322c65aa619ff4d82c94a84912faf4bcc86d511ff46e4a53065b690c878 , build time : Mon, 24 Jul 2023 20:06:32 UTC
+  
+openssl-devel-3.0.9-3.ph4.x86_64.rpm | size : 4.8M , sha256 : 8e128b8b378920ad7cefd41171cc1c5ee2ec2002d431707b9c84f0a45a466991 , build time : Mon, 24 Jul 2023 20:06:32 UTC
+  
+openssl-docs-3.0.9-3.ph4.x86_64.rpm | size : 2.0M , sha256 : d56d0073ed6853963efd5c07410fbc49f18aac085be4bf9b43882c2302ebeecf , build time : Mon, 24 Jul 2023 20:06:32 UTC
+  
+openssl-perl-3.0.9-3.ph4.x86_64.rpm | size : 20K , sha256 : 3482203bf25aa8112ff4a99f57d12f150ee481d020b28c27d2f0a551c888c7f5 , build time : Mon, 24 Jul 2023 20:06:32 UTC
   
 linux-rt-5.10.186-1.ph4.x86_64.rpm | size : 31M , sha256 : 4a4f682030a1465b6dedf71bb23e806836528532e6bcf28220236532fc3c91c3 , build time : Mon, 24 Jul 2023 21:44:41 UTC
   
