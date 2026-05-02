@@ -25,7 +25,7 @@ Updates of ['libpng', 'binutils'] packages of Photon OS have been released.
   
 libpng - ['[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)']
   
-binutils - ['[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2020-21490](https://nvd.nist.gov/vuln/detail/CVE-2020-21490)', '[CVE-2020-19724](https://nvd.nist.gov/vuln/detail/CVE-2020-19724)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)']
+binutils - ['[CVE-2022-48065](https://nvd.nist.gov/vuln/detail/CVE-2022-48065)', '[CVE-2020-21490](https://nvd.nist.gov/vuln/detail/CVE-2020-21490)', '[CVE-2022-48064](https://nvd.nist.gov/vuln/detail/CVE-2022-48064)', '[CVE-2020-19724](https://nvd.nist.gov/vuln/detail/CVE-2020-19724)']
 
 ## Solution
   

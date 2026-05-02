@@ -25,7 +25,7 @@ Updates of ['systemd', 'squid'] packages of Photon OS have been released.
   
 systemd - ['[CVE-2026-29111](https://nvd.nist.gov/vuln/detail/CVE-2026-29111)']
   
-squid - ['[CVE-2026-32748](https://nvd.nist.gov/vuln/detail/CVE-2026-32748)', '[CVE-2026-33526](https://nvd.nist.gov/vuln/detail/CVE-2026-33526)']
+squid - ['[CVE-2026-33526](https://nvd.nist.gov/vuln/detail/CVE-2026-33526)', '[CVE-2026-32748](https://nvd.nist.gov/vuln/detail/CVE-2026-32748)']
 
 ### Moderate
   
