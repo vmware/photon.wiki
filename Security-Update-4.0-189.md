@@ -18,16 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'vim', 'subversion', 'linux-rt', 'linux-aws', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'vim', 'subversion', 'linux-rt', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-vim - ['[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)', '[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)', '[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)', '[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)', '[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)']
+vim - ['[CVE-2022-1621](https://nvd.nist.gov/vuln/detail/CVE-2022-1621)', '[CVE-2022-1619](https://nvd.nist.gov/vuln/detail/CVE-2022-1619)', '[CVE-2022-1620](https://nvd.nist.gov/vuln/detail/CVE-2022-1620)', '[CVE-2022-1616](https://nvd.nist.gov/vuln/detail/CVE-2022-1616)', '[CVE-2022-1629](https://nvd.nist.gov/vuln/detail/CVE-2022-1629)']
   
 subversion - ['[CVE-2022-24070](https://nvd.nist.gov/vuln/detail/CVE-2022-24070)']
 
 ### Moderate
+  
+linux-esx - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
   
 linux - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
   
@@ -35,18 +37,22 @@ subversion - ['[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)
   
 linux-rt - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
   
-linux-aws - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
-  
-linux-esx - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
-  
 linux-secure - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
+  
+linux-aws - ['[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-5.10.109-3.ph4.x86_64.rpm | size : 13M , sha256 : 12c24a37863b6f327a6aeb9af0c8a6688c5727303697f8d7af361d8f1f0eea82 , build time : Fri, 27 May 2022 04:08:49 UTC
+  
+linux-esx-devel-5.10.109-3.ph4.x86_64.rpm | size : 11M , sha256 : 85b42e0ed53d8bbb0c05d2ff35cb512da77990c192c3892b6d398e56edc03f38 , build time : Fri, 27 May 2022 02:19:17 UTC
+  
+linux-esx-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 45df4c8bc6f9e5be7857e39232943c6c0c8083e74e916171803924d86e692014 , build time : Fri, 27 May 2022 02:19:17 UTC
   
 linux-5.10.109-3.ph4.x86_64.rpm | size : 29M , sha256 : e232159351a7608048d78fd0c6730f0fb07d75c2862895d44486cd80379db49f , build time : Fri, 27 May 2022 04:06:14 UTC
   
@@ -112,6 +118,12 @@ linux-rt-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : d21fc2e11925862
   
 linux-rt-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : fc4e7b7c1dbc0586e2fcd8f710df7e3cebfc64f531293ae1b60d4231ab10f19e , build time : Fri, 27 May 2022 02:19:34 UTC
   
+linux-secure-5.10.109-3.ph4.x86_64.rpm | size : 26M , sha256 : cb244236adeb9406e41999c70618289b4ae0543746443ea9b99db2e44f384edd , build time : Fri, 27 May 2022 04:08:47 UTC
+  
+linux-secure-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : 266550b34b1df69b4ead2d80b2e6d93bfb8190764ceb02d188a5b9826d289dc9 , build time : Fri, 27 May 2022 02:19:10 UTC
+  
+linux-secure-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c21f73e77c83e00ecfe0398f6db99b8b6827a750d740aa43db0959d8f951b57a , build time : Fri, 27 May 2022 02:19:10 UTC
+  
 linux-aws-5.10.109-3.ph4.x86_64.rpm | size : 23M , sha256 : c15060c4620a4dfaa57ecbb2a9c1780af39650040beb72ceee312b4d6661a87a , build time : Fri, 27 May 2022 02:19:21 UTC
   
 linux-aws-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : 5cfaff083af95e15643c4be15429995f58c995f99478d9b339066f087d858e31 , build time : Fri, 27 May 2022 02:19:21 UTC
@@ -123,15 +135,3 @@ linux-aws-drivers-gpu-5.10.109-3.ph4.x86_64.rpm | size : 2.2M , sha256 : d2004d1
 linux-aws-oprofile-5.10.109-3.ph4.x86_64.rpm | size : 40K , sha256 : 22ebd7d7f034965421a8b8877333f82e21fceea90516071291fd8346074ebb02 , build time : Fri, 27 May 2022 02:19:21 UTC
   
 linux-aws-sound-5.10.109-3.ph4.x86_64.rpm | size : 256K , sha256 : abda706ea4777b4bbb156fc79bcfe10be6ce7552d1c2a4282e73139c67edd426 , build time : Fri, 27 May 2022 02:19:21 UTC
-  
-linux-esx-5.10.109-3.ph4.x86_64.rpm | size : 13M , sha256 : 12c24a37863b6f327a6aeb9af0c8a6688c5727303697f8d7af361d8f1f0eea82 , build time : Fri, 27 May 2022 04:08:49 UTC
-  
-linux-esx-devel-5.10.109-3.ph4.x86_64.rpm | size : 11M , sha256 : 85b42e0ed53d8bbb0c05d2ff35cb512da77990c192c3892b6d398e56edc03f38 , build time : Fri, 27 May 2022 02:19:17 UTC
-  
-linux-esx-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 45df4c8bc6f9e5be7857e39232943c6c0c8083e74e916171803924d86e692014 , build time : Fri, 27 May 2022 02:19:17 UTC
-  
-linux-secure-5.10.109-3.ph4.x86_64.rpm | size : 26M , sha256 : cb244236adeb9406e41999c70618289b4ae0543746443ea9b99db2e44f384edd , build time : Fri, 27 May 2022 04:08:47 UTC
-  
-linux-secure-devel-5.10.109-3.ph4.x86_64.rpm | size : 12M , sha256 : 266550b34b1df69b4ead2d80b2e6d93bfb8190764ceb02d188a5b9826d289dc9 , build time : Fri, 27 May 2022 02:19:10 UTC
-  
-linux-secure-docs-5.10.109-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c21f73e77c83e00ecfe0398f6db99b8b6827a750d740aa43db0959d8f951b57a , build time : Fri, 27 May 2022 02:19:10 UTC
