@@ -27,7 +27,7 @@ grub2 - ['[CVE-2025-61662](https://nvd.nist.gov/vuln/detail/CVE-2025-61662)']
 
 ### Moderate
   
-grub2 - ['[CVE-2025-61664](https://nvd.nist.gov/vuln/detail/CVE-2025-61664)', '[CVE-2025-61663](https://nvd.nist.gov/vuln/detail/CVE-2025-61663)']
+grub2 - ['[CVE-2025-61663](https://nvd.nist.gov/vuln/detail/CVE-2025-61663)', '[CVE-2025-61664](https://nvd.nist.gov/vuln/detail/CVE-2025-61664)']
 
 ## Solution
   
