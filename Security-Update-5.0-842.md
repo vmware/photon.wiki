@@ -27,7 +27,7 @@ dotnet-runtime - ['[CVE-2026-32178](https://nvd.nist.gov/vuln/detail/CVE-2026-32
 
 ### Important
   
-dotnet-runtime - ['[CVE-2026-33116](https://nvd.nist.gov/vuln/detail/CVE-2026-33116)', '[CVE-2026-32203](https://nvd.nist.gov/vuln/detail/CVE-2026-32203)', '[CVE-2026-26171](https://nvd.nist.gov/vuln/detail/CVE-2026-26171)']
+dotnet-runtime - ['[CVE-2026-26171](https://nvd.nist.gov/vuln/detail/CVE-2026-26171)', '[CVE-2026-33116](https://nvd.nist.gov/vuln/detail/CVE-2026-33116)', '[CVE-2026-32203](https://nvd.nist.gov/vuln/detail/CVE-2026-32203)']
 
 ### Moderate
   

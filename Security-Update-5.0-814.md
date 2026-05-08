@@ -23,7 +23,7 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Important
   
-nodejs - ['[BDSA-2026-5573](https://nvd.nist.gov/vuln/detail/BDSA-2026-5573)', '[CVE-2026-21714](https://nvd.nist.gov/vuln/detail/CVE-2026-21714)', '[BDSA-2026-5571](https://nvd.nist.gov/vuln/detail/BDSA-2026-5571)', '[CVE-2026-21710](https://nvd.nist.gov/vuln/detail/CVE-2026-21710)']
+nodejs - ['[BDSA-2026-5571](https://nvd.nist.gov/vuln/detail/BDSA-2026-5571)', '[CVE-2026-21710](https://nvd.nist.gov/vuln/detail/CVE-2026-21710)', '[CVE-2026-21714](https://nvd.nist.gov/vuln/detail/CVE-2026-21714)', '[BDSA-2026-5573](https://nvd.nist.gov/vuln/detail/BDSA-2026-5573)']
 
 ### Moderate
   

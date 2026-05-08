@@ -31,7 +31,7 @@ libtiff - ['[CVE-2025-61144](https://nvd.nist.gov/vuln/detail/CVE-2025-61144)']
 
 ### Moderate
   
-glibc - ['[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)', '[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
+glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)', '[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)']
 
 ## Solution
   
