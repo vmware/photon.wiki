@@ -18,20 +18,20 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['protobuf', 'linux-esx', 'libarchive', 'linux'] packages of Photon OS have been released.
+Updates of ['libarchive', 'protobuf', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-protobuf - ['[CVE-2026-0994](https://nvd.nist.gov/vuln/detail/CVE-2026-0994)']
+libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
   
-libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)', '[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
+protobuf - ['[CVE-2026-0994](https://nvd.nist.gov/vuln/detail/CVE-2026-0994)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
-  
 libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)']
+  
+linux-esx - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   
 linux - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
 
@@ -41,6 +41,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libarchive-3.8.7-1.ph5.x86_64.rpm | size : 400K , sha256 : 321868aa09dcca7a4a2728c4c7e5bdde04206ae8815f07db6ee47c32c9bec9c3 , build time : Fri, 17 Apr 2026 00:28:20 UTC
+  
+libarchive-devel-3.8.7-1.ph5.x86_64.rpm | size : 172K , sha256 : 4708eac939db4966b85830b0d6102677eb9b3ec9ffebd4980911d68571b4818f , build time : Fri, 17 Apr 2026 00:28:20 UTC
   
 protobuf-3.23.3-5.2.ph5.x86_64.rpm | size : 2.1M , sha256 : 48bc11559f35a17c08cbf1200bd7c6fb07b195ff8bf5e0ec5dc9756dd740dfce , build time : Fri, 17 Apr 2026 00:33:23 UTC
   
@@ -69,10 +73,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601167002.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601167002.ph5.x86_64.rpm | size : 456K , sha256 : 13857c4d1a09b9db6ba6857610d84ed1fd70366d3e51fdacf627c26dc1fd4038 , build time : Fri, 17 Apr 2026 01:14:32 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601167002.ph5.x86_64.rpm | size : 12K , sha256 : 346ca2aab2e323ea20fe4c700f2daf953eaee62e82212751025afff8d52cba53 , build time : Fri, 17 Apr 2026 01:14:32 UTC
-  
-libarchive-3.8.7-1.ph5.x86_64.rpm | size : 400K , sha256 : 321868aa09dcca7a4a2728c4c7e5bdde04206ae8815f07db6ee47c32c9bec9c3 , build time : Fri, 17 Apr 2026 00:28:20 UTC
-  
-libarchive-devel-3.8.7-1.ph5.x86_64.rpm | size : 172K , sha256 : 4708eac939db4966b85830b0d6102677eb9b3ec9ffebd4980911d68571b4818f , build time : Fri, 17 Apr 2026 00:28:20 UTC
   
 linux-6.1.167-2.ph5.x86_64.rpm | size : 46M , sha256 : b59737a2240b1b6ea53a6d616e18fa623428c2776f7ed8e6472bed228372071f , build time : Fri, 17 Apr 2026 00:33:43 UTC
   

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['go', 'glib', 'python-wheel', 'openjdk21', 'linux-esx', 'python3-wheel', 'linux'] packages of Photon OS have been released.
+Updates of ['python-wheel', 'go', 'python3-wheel', 'glib', 'openjdk21', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,25 +27,25 @@ go - ['[CVE-2025-68121](https://nvd.nist.gov/vuln/detail/CVE-2025-68121)']
 
 ### Important
   
-go - ['[CVE-2025-58187](https://nvd.nist.gov/vuln/detail/CVE-2025-58187)', '[CVE-2025-68119](https://nvd.nist.gov/vuln/detail/CVE-2025-68119)', '[CVE-2025-58188](https://nvd.nist.gov/vuln/detail/CVE-2025-58188)', '[CVE-2025-61732](https://nvd.nist.gov/vuln/detail/CVE-2025-61732)', '[CVE-2025-61725](https://nvd.nist.gov/vuln/detail/CVE-2025-61725)', '[CVE-2025-61723](https://nvd.nist.gov/vuln/detail/CVE-2025-61723)', '[CVE-2025-61726](https://nvd.nist.gov/vuln/detail/CVE-2025-61726)', '[CVE-2025-61731](https://nvd.nist.gov/vuln/detail/CVE-2025-61731)', '[CVE-2025-61729](https://nvd.nist.gov/vuln/detail/CVE-2025-61729)', '[CVE-2025-47907](https://nvd.nist.gov/vuln/detail/CVE-2025-47907)']
-  
 python-wheel - ['[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)']
   
-openjdk21 - ['[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)', '[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)']
-  
-linux-esx - ['[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)', '[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)']
+go - ['[CVE-2025-61731](https://nvd.nist.gov/vuln/detail/CVE-2025-61731)', '[CVE-2025-61723](https://nvd.nist.gov/vuln/detail/CVE-2025-61723)', '[CVE-2025-58187](https://nvd.nist.gov/vuln/detail/CVE-2025-58187)', '[CVE-2025-61732](https://nvd.nist.gov/vuln/detail/CVE-2025-61732)', '[CVE-2025-61729](https://nvd.nist.gov/vuln/detail/CVE-2025-61729)', '[CVE-2025-58188](https://nvd.nist.gov/vuln/detail/CVE-2025-58188)', '[CVE-2025-47907](https://nvd.nist.gov/vuln/detail/CVE-2025-47907)', '[CVE-2025-68119](https://nvd.nist.gov/vuln/detail/CVE-2025-68119)', '[CVE-2025-61725](https://nvd.nist.gov/vuln/detail/CVE-2025-61725)', '[CVE-2025-61726](https://nvd.nist.gov/vuln/detail/CVE-2025-61726)']
   
 python3-wheel - ['[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)']
   
-linux - ['[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)', '[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)']
+openjdk21 - ['[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)', '[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)']
+  
+linux-esx - ['[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)', '[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)']
+  
+linux - ['[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)', '[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)']
 
 ### Moderate
   
-go - ['[CVE-2025-47912](https://nvd.nist.gov/vuln/detail/CVE-2025-47912)', '[CVE-2025-47906](https://nvd.nist.gov/vuln/detail/CVE-2025-47906)', '[CVE-2025-61728](https://nvd.nist.gov/vuln/detail/CVE-2025-61728)', '[CVE-2025-58185](https://nvd.nist.gov/vuln/detail/CVE-2025-58185)', '[CVE-2025-61730](https://nvd.nist.gov/vuln/detail/CVE-2025-61730)', '[CVE-2025-58183](https://nvd.nist.gov/vuln/detail/CVE-2025-58183)', '[CVE-2025-58189](https://nvd.nist.gov/vuln/detail/CVE-2025-58189)', '[CVE-2025-58186](https://nvd.nist.gov/vuln/detail/CVE-2025-58186)', '[CVE-2025-61724](https://nvd.nist.gov/vuln/detail/CVE-2025-61724)', '[CVE-2025-61727](https://nvd.nist.gov/vuln/detail/CVE-2025-61727)']
+go - ['[CVE-2025-58183](https://nvd.nist.gov/vuln/detail/CVE-2025-58183)', '[CVE-2025-47906](https://nvd.nist.gov/vuln/detail/CVE-2025-47906)', '[CVE-2025-58185](https://nvd.nist.gov/vuln/detail/CVE-2025-58185)', '[CVE-2025-47912](https://nvd.nist.gov/vuln/detail/CVE-2025-47912)', '[CVE-2025-61730](https://nvd.nist.gov/vuln/detail/CVE-2025-61730)', '[CVE-2025-61727](https://nvd.nist.gov/vuln/detail/CVE-2025-61727)', '[CVE-2025-58189](https://nvd.nist.gov/vuln/detail/CVE-2025-58189)', '[CVE-2025-61728](https://nvd.nist.gov/vuln/detail/CVE-2025-61728)', '[CVE-2025-61724](https://nvd.nist.gov/vuln/detail/CVE-2025-61724)', '[CVE-2025-58186](https://nvd.nist.gov/vuln/detail/CVE-2025-58186)']
   
 glib - ['[CVE-2026-1484](https://nvd.nist.gov/vuln/detail/CVE-2026-1484)']
   
-openjdk21 - ['[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)', '[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)']
+openjdk21 - ['[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)', '[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)']
   
 linux-esx - ['[CVE-2024-25742](https://nvd.nist.gov/vuln/detail/CVE-2024-25742)']
   
@@ -59,6 +59,8 @@ Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required f
 ## Updated Packages Information
   
 go-1.24.13-1.ph5.x86_64.rpm | size : 46M , sha256 : b45bd5239fcb937a9b24e065244f28dbb1da42dc730a26c706287074d7162a20 , build time : Mon, 16 Feb 2026 11:23:36 UTC
+  
+python3-wheel-0.37.1-4.ph5.noarch.rpm | size : 92K , sha256 : fd52b6633091a33ff4cecf374b3f3fbb4a521a7b897026756155f511b521ff9c , build time : Mon, 16 Feb 2026 11:23:49 UTC
   
 glib-2.75.2-14.ph5.x86_64.rpm | size : 1.3M , sha256 : 0f9246c67877063d3e018782fb69fffbed9a28894b337cbb5d527ee0f5803a9c , build time : Mon, 16 Feb 2026 11:23:51 UTC
   
@@ -91,8 +93,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601161007.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601161007.ph5.x86_64.rpm | size : 456K , sha256 : 4df9bd3931284de222313426a8b50e0e2f2509038332f91cea709931d28938d2 , build time : Mon, 16 Feb 2026 12:37:50 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601161007.ph5.x86_64.rpm | size : 12K , sha256 : 0b25348bb71813069f9bf3fc69361475987ad19771026547d8f3bbd0e9c8c177 , build time : Mon, 16 Feb 2026 12:37:50 UTC
-  
-python3-wheel-0.37.1-4.ph5.noarch.rpm | size : 92K , sha256 : fd52b6633091a33ff4cecf374b3f3fbb4a521a7b897026756155f511b521ff9c , build time : Mon, 16 Feb 2026 11:23:49 UTC
   
 linux-6.1.161-8.ph5.x86_64.rpm | size : 46M , sha256 : 9eff5608559498da8e7d4966f401ce6877cb15a28f5ee66b412414233ccc9f8d , build time : Mon, 16 Feb 2026 11:26:15 UTC
   

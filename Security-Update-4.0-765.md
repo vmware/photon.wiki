@@ -39,7 +39,7 @@ rubygem-activesupport - ['[CVE-2024-26142](https://nvd.nist.gov/vuln/detail/CVE-
 
 ### Moderate
   
-rubygem-activesupport - ['[CVE-2024-26143](https://nvd.nist.gov/vuln/detail/CVE-2024-26143)', '[CVE-2024-32464](https://nvd.nist.gov/vuln/detail/CVE-2024-32464)']
+rubygem-activesupport - ['[CVE-2024-32464](https://nvd.nist.gov/vuln/detail/CVE-2024-32464)', '[CVE-2024-26143](https://nvd.nist.gov/vuln/detail/CVE-2024-26143)']
 
 ## Solution
   

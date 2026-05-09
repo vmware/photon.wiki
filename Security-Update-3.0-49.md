@@ -33,7 +33,7 @@ sqlite - ['[CVE-2019-19603](https://nvd.nist.gov/vuln/detail/CVE-2019-19603)', '
 
 ### Moderate
   
-bindutils - ['[CVE-2019-6465](https://nvd.nist.gov/vuln/detail/CVE-2019-6465)', '[CVE-2018-5745](https://nvd.nist.gov/vuln/detail/CVE-2018-5745)', '[CVE-2019-6471](https://nvd.nist.gov/vuln/detail/CVE-2019-6471)']
+bindutils - ['[CVE-2019-6471](https://nvd.nist.gov/vuln/detail/CVE-2019-6471)', '[CVE-2018-5745](https://nvd.nist.gov/vuln/detail/CVE-2018-5745)', '[CVE-2019-6465](https://nvd.nist.gov/vuln/detail/CVE-2019-6465)']
   
 sqlite - ['[CVE-2019-19645](https://nvd.nist.gov/vuln/detail/CVE-2019-19645)']
 
