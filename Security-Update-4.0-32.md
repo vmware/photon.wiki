@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['nginx', 'redis', 'linux-rt', 'linux'] packages of Photon OS have been released.
+Updates of ['redis', 'nginx', 'linux-rt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-nginx - ['[CVE-2021-23017](https://nvd.nist.gov/vuln/detail/CVE-2021-23017)']
-  
 redis - ['[CVE-2021-29477](https://nvd.nist.gov/vuln/detail/CVE-2021-29477)']
+  
+nginx - ['[CVE-2021-23017](https://nvd.nist.gov/vuln/detail/CVE-2021-23017)']
 
 ### Moderate
   
@@ -40,9 +40,9 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-rt', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-nginx-1.19.3-2.ph4.x86_64.rpm | size : 640K , sha256 : b9bb985975fff6fed25c36a07e92046864615942accf88110d493ba0cd2350b7 , build time : Wed, 26 May 2021 11:59:52 UTC
-  
 redis-6.0.13-1.ph4.x86_64.rpm | size : 1.2M , sha256 : 0a7bc63595b4d252f72d1bf759b96c0ff6f220a007ec2a71d28040a610feabb7 , build time : Wed, 26 May 2021 12:00:02 UTC
+  
+nginx-1.19.3-2.ph4.x86_64.rpm | size : 640K , sha256 : b9bb985975fff6fed25c36a07e92046864615942accf88110d493ba0cd2350b7 , build time : Wed, 26 May 2021 11:59:52 UTC
   
 linux-rt-5.10.35-2.ph4.x86_64.rpm | size : 28M , sha256 : 101182d735664e3f9cf1457d8a0177619c3ec195cc7a1bc44df5cc88d66a67d5 , build time : Wed, 26 May 2021 13:25:22 UTC
   

@@ -31,7 +31,7 @@ bluez - ['[CVE-2023-45866](https://nvd.nist.gov/vuln/detail/CVE-2023-45866)']
   
 python3-paramiko - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
   
-libssh - ['[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)', '[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)']
+libssh - ['[CVE-2023-48795](https://nvd.nist.gov/vuln/detail/CVE-2023-48795)', '[CVE-2023-6918](https://nvd.nist.gov/vuln/detail/CVE-2023-6918)']
 
 ## Solution
   
