@@ -18,33 +18,27 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'unbound', 'linux', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['unbound', 'linux', 'linux-rt', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
-  
-unbound - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)']
+unbound - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
   
 linux - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-rt - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
   
 linux-aws - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
+  
+linux-secure - ['[CVE-2024-1086](https://nvd.nist.gov/vuln/detail/CVE-2024-1086)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.209-2.ph4.x86_64.rpm | size : 26M , sha256 : 96823670e801e9627c3311a45cb8f3d3f1e6b2a12c43875f9dd72d3c9b8f1b0b , build time : Wed, 14 Feb 2024 20:29:38 UTC
-  
-linux-secure-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : b96052f3c208795b772c05e2ff793db34aed0bda572999e5d90b6e74704865f7 , build time : Wed, 14 Feb 2024 17:33:29 UTC
-  
-linux-secure-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bd73f956b883b10ce5b01e6da92dfe209d7cdd1a5f227e8babb05f840b695d83 , build time : Wed, 14 Feb 2024 17:33:29 UTC
   
 unbound-1.16.3-1.ph4.x86_64.rpm | size : 828K , sha256 : 98bbdd1f08f20a091a0ba2f0ed3b346edbad77adfc470bb35b51659f3c48b715 , build time : Wed, 14 Feb 2024 17:33:22 UTC
   
@@ -117,3 +111,9 @@ linux-aws-drivers-gpu-5.10.209-2.ph4.x86_64.rpm | size : 2.3M , sha256 : 0e55b8c
 linux-aws-oprofile-5.10.209-2.ph4.x86_64.rpm | size : 48K , sha256 : 5f598c6b6882b469fdadca3ab0ff1fc03e36bb3b7b7839c6efda6537e761509c , build time : Wed, 14 Feb 2024 17:33:29 UTC
   
 linux-aws-sound-5.10.209-2.ph4.x86_64.rpm | size : 272K , sha256 : 7eda936683ff72db0a0bdba4071ffccc5225683dd34e16b53de46d200672f2c8 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-secure-5.10.209-2.ph4.x86_64.rpm | size : 26M , sha256 : 96823670e801e9627c3311a45cb8f3d3f1e6b2a12c43875f9dd72d3c9b8f1b0b , build time : Wed, 14 Feb 2024 20:29:38 UTC
+  
+linux-secure-devel-5.10.209-2.ph4.x86_64.rpm | size : 12M , sha256 : b96052f3c208795b772c05e2ff793db34aed0bda572999e5d90b6e74704865f7 , build time : Wed, 14 Feb 2024 17:33:29 UTC
+  
+linux-secure-docs-5.10.209-2.ph4.x86_64.rpm | size : 7.8M , sha256 : bd73f956b883b10ce5b01e6da92dfe209d7cdd1a5f227e8babb05f840b695d83 , build time : Wed, 14 Feb 2024 17:33:29 UTC

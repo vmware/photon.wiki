@@ -25,11 +25,11 @@ Updates of ['curl', 'libarchive'] packages of Photon OS have been released.
   
 curl - ['[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)', '[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)']
   
-libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)', '[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
+libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
 
 ### Moderate
   
-curl - ['[CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276)', '[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)']
+curl - ['[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)', '[CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276)']
 
 ## Solution
   

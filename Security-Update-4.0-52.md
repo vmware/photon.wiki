@@ -18,14 +18,12 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-secure', 'linux', 'rpm', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'rpm', 'linux-rt', 'linux-aws', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-esx - ['[CVE-2021-3609](https://nvd.nist.gov/vuln/detail/CVE-2021-3609)']
-  
-linux-secure - ['[CVE-2021-3609](https://nvd.nist.gov/vuln/detail/CVE-2021-3609)']
   
 linux - ['[CVE-2021-3609](https://nvd.nist.gov/vuln/detail/CVE-2021-3609)']
   
@@ -34,6 +32,8 @@ rpm - ['[CVE-2021-20271](https://nvd.nist.gov/vuln/detail/CVE-2021-20271)']
 linux-rt - ['[CVE-2021-3609](https://nvd.nist.gov/vuln/detail/CVE-2021-3609)']
   
 linux-aws - ['[CVE-2021-3609](https://nvd.nist.gov/vuln/detail/CVE-2021-3609)']
+  
+linux-secure - ['[CVE-2021-3609](https://nvd.nist.gov/vuln/detail/CVE-2021-3609)']
 
 ### Moderate
   
@@ -43,7 +43,7 @@ rpm - ['[CVE-2021-3421](https://nvd.nist.gov/vuln/detail/CVE-2021-3421)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-secure', 'linux', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-esx-5.10.42-3.ph4.x86_64.rpm | size : 12M , sha256 : 2bee04d7845c676b725ccb9b85679d2adcd6fdb3be0bc9635f10bddf0202ebd1 , build time : Thu, 24 Jun 2021 21:11:49 UTC
@@ -51,12 +51,6 @@ linux-esx-5.10.42-3.ph4.x86_64.rpm | size : 12M , sha256 : 2bee04d7845c676b725cc
 linux-esx-devel-5.10.42-3.ph4.x86_64.rpm | size : 11M , sha256 : e0e89033b730d969b7ef2ad57bba6f9aaaf86d42271ac46fcb1b0d312d5e38c2 , build time : Thu, 24 Jun 2021 19:22:31 UTC
   
 linux-esx-docs-5.10.42-3.ph4.x86_64.rpm | size : 7.8M , sha256 : b9c7cf31c0382b44988e4e4e1d73f554e54620d47e495d9ebd356fb575668e1a , build time : Thu, 24 Jun 2021 19:22:31 UTC
-  
-linux-secure-5.10.42-3.ph4.x86_64.rpm | size : 26M , sha256 : 38e11358a2eb06522748190a3148ad2540e2f0ccef54913cfb88230aee6f659e , build time : Thu, 24 Jun 2021 21:14:17 UTC
-  
-linux-secure-devel-5.10.42-3.ph4.x86_64.rpm | size : 12M , sha256 : 84f8cc10bff7e7d7a2ab67fb466cdf3af8544cc1bfec9bd69e7db674aa182396 , build time : Thu, 24 Jun 2021 19:22:29 UTC
-  
-linux-secure-docs-5.10.42-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 22877ea293bde9ffa1cfe24bbb522d86929ef4fb125ae396f1920cbce34f8451 , build time : Thu, 24 Jun 2021 19:22:29 UTC
   
 linux-5.10.42-3.ph4.x86_64.rpm | size : 29M , sha256 : 59661375a085282222aa46a1a1465e088ba5a37d45492a48a1b0035c2219da03 , build time : Thu, 24 Jun 2021 21:10:31 UTC
   
@@ -133,3 +127,9 @@ linux-aws-drivers-gpu-5.10.42-2.ph4.x86_64.rpm | size : 2.2M , sha256 : 71594e44
 linux-aws-oprofile-5.10.42-2.ph4.x86_64.rpm | size : 40K , sha256 : b07813914eaac48cc882a9ed4d1e34a0891e0717ae0f3425882094e16b3c0c98 , build time : Thu, 24 Jun 2021 19:22:29 UTC
   
 linux-aws-sound-5.10.42-2.ph4.x86_64.rpm | size : 252K , sha256 : 6d2a234a39558c4503f8abeda49dc12edae3d8faa0b2b9a5e451efff38855650 , build time : Thu, 24 Jun 2021 19:22:29 UTC
+  
+linux-secure-5.10.42-3.ph4.x86_64.rpm | size : 26M , sha256 : 38e11358a2eb06522748190a3148ad2540e2f0ccef54913cfb88230aee6f659e , build time : Thu, 24 Jun 2021 21:14:17 UTC
+  
+linux-secure-devel-5.10.42-3.ph4.x86_64.rpm | size : 12M , sha256 : 84f8cc10bff7e7d7a2ab67fb466cdf3af8544cc1bfec9bd69e7db674aa182396 , build time : Thu, 24 Jun 2021 19:22:29 UTC
+  
+linux-secure-docs-5.10.42-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 22877ea293bde9ffa1cfe24bbb522d86929ef4fb125ae396f1920cbce34f8451 , build time : Thu, 24 Jun 2021 19:22:29 UTC

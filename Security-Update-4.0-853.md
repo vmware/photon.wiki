@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python-tornado', 'python3-tornado'] packages of Photon OS have been released.
+Updates of ['python3-tornado', 'python-tornado'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-python-tornado - ['[CVE-2025-47287](https://nvd.nist.gov/vuln/detail/CVE-2025-47287)']
-  
 python3-tornado - ['[CVE-2025-47287](https://nvd.nist.gov/vuln/detail/CVE-2025-47287)']
+  
+python-tornado - ['[CVE-2025-47287](https://nvd.nist.gov/vuln/detail/CVE-2025-47287)']
 
 ## Solution
   

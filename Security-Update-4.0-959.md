@@ -23,7 +23,7 @@ Updates of ['ImageMagick', 'libtiff', 'linux'] packages of Photon OS have been r
 
 ### Critical
   
-ImageMagick - ['[CVE-2026-23876](https://nvd.nist.gov/vuln/detail/CVE-2026-23876)', '[CVE-2026-22770](https://nvd.nist.gov/vuln/detail/CVE-2026-22770)']
+ImageMagick - ['[CVE-2026-22770](https://nvd.nist.gov/vuln/detail/CVE-2026-22770)', '[CVE-2026-23876](https://nvd.nist.gov/vuln/detail/CVE-2026-23876)']
 
 ### Important
   
