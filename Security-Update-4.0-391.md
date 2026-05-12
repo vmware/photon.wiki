@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['nss', 'protobuf-c', 'mysql', 'openvswitch', 'etcd', 'runc'] packages of Photon OS have been released.
+Updates of ['openvswitch', 'etcd', 'nss', 'protobuf-c', 'mysql', 'runc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
-  
 etcd - ['[CVE-2021-28235](https://nvd.nist.gov/vuln/detail/CVE-2021-28235)']
+  
+nss - ['[CVE-2022-36320](https://nvd.nist.gov/vuln/detail/CVE-2022-36320)']
 
 ### Important
   
-mysql - ['[CVE-2023-21980](https://nvd.nist.gov/vuln/detail/CVE-2023-21980)']
-  
 openvswitch - ['[CVE-2023-1668](https://nvd.nist.gov/vuln/detail/CVE-2023-1668)']
   
-runc - ['[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)']
+mysql - ['[CVE-2023-21980](https://nvd.nist.gov/vuln/detail/CVE-2023-21980)']
+  
+runc - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)']
 
 ### Moderate
   
@@ -44,6 +44,16 @@ protobuf-c - ['[CVE-2022-33070](https://nvd.nist.gov/vuln/detail/CVE-2022-33070)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+openvswitch-2.14.0-13.ph4.x86_64.rpm | size : 1.7M , sha256 : fc0b3462a56335b09d28dbe2a903fa8c7ba5ab135008cd583425c4ffd69020d9 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+openvswitch-devel-2.14.0-13.ph4.x86_64.rpm | size : 128K , sha256 : 9da62128c2282c86e23d9e31d4969655e404f8647338712196597c627b141766 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+openvswitch-devel-static-2.14.0-13.ph4.x86_64.rpm | size : 1.4M , sha256 : ecd6dacfd6519377d144aba8a0c726b5edc16f1383c2cda84b0d0e8cbfdcab97 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+openvswitch-doc-2.14.0-13.ph4.x86_64.rpm | size : 292K , sha256 : 745f3627b09394a9b0e8eb3efda8b53e9a9561f5d809dafc30435cd261e04663 , build time : Thu, 11 May 2023 18:08:41 UTC
+  
+etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
   
 nss-3.72-3.ph4.x86_64.rpm | size : 620K , sha256 : 1981c0804e9de3bf5facca5736e20ae3c01ca5cb678f2215ce0c434bc78b6c25 , build time : Thu, 11 May 2023 18:02:45 UTC
   
@@ -62,16 +72,6 @@ mysql-8.0.33-1.ph4.x86_64.rpm | size : 51M , sha256 : 26af7767a0f46b14f8aca14207
 mysql-devel-8.0.33-1.ph4.x86_64.rpm | size : 2.0M , sha256 : c5feb595916ed45fadfd73c5ccdf00b45905e2f1fa22f802fbd3d6601972ab0c , build time : Thu, 11 May 2023 18:08:47 UTC
   
 mysql-icu-data-files-8.0.33-1.ph4.x86_64.rpm | size : 2.2M , sha256 : 8e36aed675af10735a7647d9731e690258c250536ae2300154d0735786a8a87f , build time : Thu, 11 May 2023 18:08:47 UTC
-  
-openvswitch-2.14.0-13.ph4.x86_64.rpm | size : 1.7M , sha256 : fc0b3462a56335b09d28dbe2a903fa8c7ba5ab135008cd583425c4ffd69020d9 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-openvswitch-devel-2.14.0-13.ph4.x86_64.rpm | size : 128K , sha256 : 9da62128c2282c86e23d9e31d4969655e404f8647338712196597c627b141766 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-openvswitch-devel-static-2.14.0-13.ph4.x86_64.rpm | size : 1.4M , sha256 : ecd6dacfd6519377d144aba8a0c726b5edc16f1383c2cda84b0d0e8cbfdcab97 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-openvswitch-doc-2.14.0-13.ph4.x86_64.rpm | size : 292K , sha256 : 745f3627b09394a9b0e8eb3efda8b53e9a9561f5d809dafc30435cd261e04663 , build time : Thu, 11 May 2023 18:08:41 UTC
-  
-etcd-3.5.1-13.ph4.x86_64.rpm | size : 12M , sha256 : 61c624ff182aadcb231db97ec4f95b770fc95e9eb75d2ed9d74671aa2817014c , build time : Thu, 11 May 2023 18:08:41 UTC
   
 runc-1.1.4-7.ph4.x86_64.rpm | size : 3.1M , sha256 : 604f7c38a3c03a360d9e099113ac66caf51e6fedca3827c5d2a623f343317948 , build time : Thu, 11 May 2023 18:08:37 UTC
   

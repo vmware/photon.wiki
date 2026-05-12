@@ -23,7 +23,7 @@ Updates of ['binutils'] packages of Photon OS have been released.
 
 ### Moderate
   
-binutils - ['[CVE-2025-11494](https://nvd.nist.gov/vuln/detail/CVE-2025-11494)', '[CVE-2024-57360](https://nvd.nist.gov/vuln/detail/CVE-2024-57360)', '[CVE-2025-3198](https://nvd.nist.gov/vuln/detail/CVE-2025-3198)', '[CVE-2025-11412](https://nvd.nist.gov/vuln/detail/CVE-2025-11412)', '[CVE-2025-11414](https://nvd.nist.gov/vuln/detail/CVE-2025-11414)', '[CVE-2025-1176](https://nvd.nist.gov/vuln/detail/CVE-2025-1176)', '[CVE-2025-1147](https://nvd.nist.gov/vuln/detail/CVE-2025-1147)']
+binutils - ['[CVE-2025-1147](https://nvd.nist.gov/vuln/detail/CVE-2025-1147)', '[CVE-2025-11412](https://nvd.nist.gov/vuln/detail/CVE-2025-11412)', '[CVE-2024-57360](https://nvd.nist.gov/vuln/detail/CVE-2024-57360)', '[CVE-2025-3198](https://nvd.nist.gov/vuln/detail/CVE-2025-3198)', '[CVE-2025-1176](https://nvd.nist.gov/vuln/detail/CVE-2025-1176)', '[CVE-2025-11494](https://nvd.nist.gov/vuln/detail/CVE-2025-11494)', '[CVE-2025-11414](https://nvd.nist.gov/vuln/detail/CVE-2025-11414)']
 
 ### Low
   

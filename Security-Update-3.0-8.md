@@ -25,11 +25,11 @@ Updates of ['libssh2', 'cairo', 'binutils'] packages of Photon OS have been rele
   
 libssh2 - ['[CVE-2019-3855](https://nvd.nist.gov/vuln/detail/CVE-2019-3855)']
   
-binutils - ['[CVE-2019-9075](https://nvd.nist.gov/vuln/detail/CVE-2019-9075)', '[CVE-2019-9077](https://nvd.nist.gov/vuln/detail/CVE-2019-9077)']
+binutils - ['[CVE-2019-9077](https://nvd.nist.gov/vuln/detail/CVE-2019-9077)', '[CVE-2019-9075](https://nvd.nist.gov/vuln/detail/CVE-2019-9075)']
 
 ### Moderate
   
-cairo - ['[CVE-2018-19876](https://nvd.nist.gov/vuln/detail/CVE-2018-19876)', '[CVE-2018-18064](https://nvd.nist.gov/vuln/detail/CVE-2018-18064)', '[CVE-2019-6462](https://nvd.nist.gov/vuln/detail/CVE-2019-6462)', '[CVE-2019-6461](https://nvd.nist.gov/vuln/detail/CVE-2019-6461)']
+cairo - ['[CVE-2019-6461](https://nvd.nist.gov/vuln/detail/CVE-2019-6461)', '[CVE-2018-19876](https://nvd.nist.gov/vuln/detail/CVE-2018-19876)', '[CVE-2018-18064](https://nvd.nist.gov/vuln/detail/CVE-2018-18064)', '[CVE-2019-6462](https://nvd.nist.gov/vuln/detail/CVE-2019-6462)']
 
 ## Solution
   
