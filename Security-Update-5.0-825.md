@@ -18,22 +18,22 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libarchive', 'protobuf', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['protobuf', 'linux-esx', 'linux', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)', '[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
-  
 protobuf - ['[CVE-2026-0994](https://nvd.nist.gov/vuln/detail/CVE-2026-0994)']
+  
+libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)', '[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
 
 ### Moderate
-  
-libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)']
   
 linux-esx - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   
 linux - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
+  
+libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)']
 
 ## Solution
   
@@ -41,10 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-libarchive-3.8.7-1.ph5.x86_64.rpm | size : 400K , sha256 : 321868aa09dcca7a4a2728c4c7e5bdde04206ae8815f07db6ee47c32c9bec9c3 , build time : Fri, 17 Apr 2026 00:28:20 UTC
-  
-libarchive-devel-3.8.7-1.ph5.x86_64.rpm | size : 172K , sha256 : 4708eac939db4966b85830b0d6102677eb9b3ec9ffebd4980911d68571b4818f , build time : Fri, 17 Apr 2026 00:28:20 UTC
   
 protobuf-3.23.3-5.2.ph5.x86_64.rpm | size : 2.1M , sha256 : 48bc11559f35a17c08cbf1200bd7c6fb07b195ff8bf5e0ec5dc9756dd740dfce , build time : Fri, 17 Apr 2026 00:33:23 UTC
   
@@ -137,3 +133,7 @@ linux-rt-drivers-intel-ice-docs-1.14.9-7.0601167002.ph5.x86_64.rpm | size : 48K 
 linux-rt-stalld-ebpf-plugin-6.1.167-2.ph5.x86_64.rpm | size : 84K , sha256 : c342c4d3e0080434871fcdc17465364b97c25e38fbfe28992ba7862356db34b2 , build time : Fri, 17 Apr 2026 00:34:21 UTC
   
 linux-tools-6.1.167-2.ph5.x86_64.rpm | size : 2.1M , sha256 : feb8e3afe340741a5ce50ce778202b8d5c9abf9272b9a0d31820482fe9b7f012 , build time : Fri, 17 Apr 2026 00:33:43 UTC
+  
+libarchive-3.8.7-1.ph5.x86_64.rpm | size : 400K , sha256 : 321868aa09dcca7a4a2728c4c7e5bdde04206ae8815f07db6ee47c32c9bec9c3 , build time : Fri, 17 Apr 2026 00:28:20 UTC
+  
+libarchive-devel-3.8.7-1.ph5.x86_64.rpm | size : 172K , sha256 : 4708eac939db4966b85830b0d6102677eb9b3ec9ffebd4980911d68571b4818f , build time : Fri, 17 Apr 2026 00:28:20 UTC

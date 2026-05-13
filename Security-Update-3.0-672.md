@@ -27,7 +27,7 @@ nginx - ['[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)']
 
 ### Moderate
   
-binutils - ['[CVE-2022-47011](https://nvd.nist.gov/vuln/detail/CVE-2022-47011)', '[CVE-2022-47010](https://nvd.nist.gov/vuln/detail/CVE-2022-47010)', '[CVE-2022-35205](https://nvd.nist.gov/vuln/detail/CVE-2022-35205)']
+binutils - ['[CVE-2022-35205](https://nvd.nist.gov/vuln/detail/CVE-2022-35205)', '[CVE-2022-47011](https://nvd.nist.gov/vuln/detail/CVE-2022-47011)', '[CVE-2022-47010](https://nvd.nist.gov/vuln/detail/CVE-2022-47010)']
 
 ## Solution
   

@@ -23,7 +23,7 @@ Updates of ['python3-tornado'] packages of Photon OS have been released.
 
 ### Important
   
-python3-tornado - ['[CVE-2026-35536](https://nvd.nist.gov/vuln/detail/CVE-2026-35536)', '[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)']
+python3-tornado - ['[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)', '[CVE-2026-35536](https://nvd.nist.gov/vuln/detail/CVE-2026-35536)']
 
 ## Solution
   

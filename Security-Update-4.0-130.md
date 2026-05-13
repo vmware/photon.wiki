@@ -29,7 +29,7 @@ go - ['[CVE-2021-38297](https://nvd.nist.gov/vuln/detail/CVE-2021-38297)']
 
 ### Important
   
-go - ['[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)']
+go - ['[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', '[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)']
 
 ### Moderate
   
@@ -37,7 +37,7 @@ kafka - ['[CVE-2021-38153](https://nvd.nist.gov/vuln/detail/CVE-2021-38153)']
   
 lua - ['[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)']
   
-go - ['[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)', '[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)']
+go - ['[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)', '[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)']
 
 ## Solution
   
