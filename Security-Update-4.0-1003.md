@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-1003
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-04-24
   
@@ -23,7 +23,11 @@ Updates of ['python3-tornado'] packages of Photon OS have been released.
 
 ### Important
   
-python3-tornado - ['[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)', '[CVE-2026-35536](https://nvd.nist.gov/vuln/detail/CVE-2026-35536)']
+python3-tornado - ['[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)']
+
+### Moderate
+  
+python3-tornado - ['[CVE-2026-35536](https://nvd.nist.gov/vuln/detail/CVE-2026-35536)']
 
 ## Solution
   

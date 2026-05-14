@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0812
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2026-04-09
   
@@ -21,9 +21,11 @@ Affected Release: 5.0
 Updates of ['perl', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 perl - ['[CVE-2026-4176](https://nvd.nist.gov/vuln/detail/CVE-2026-4176)']
+
+### Important
   
 vim - ['[CVE-2026-33412](https://nvd.nist.gov/vuln/detail/CVE-2026-33412)']
 

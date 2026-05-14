@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0839
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2025-07-23
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 nodejs - ['[CVE-2025-27210](https://nvd.nist.gov/vuln/detail/CVE-2025-27210)']
 

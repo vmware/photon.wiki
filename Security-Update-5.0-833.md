@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0833
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2026-04-27
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['mesa'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 mesa - ['[CVE-2026-40393](https://nvd.nist.gov/vuln/detail/CVE-2026-40393)']
 

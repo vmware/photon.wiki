@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0990
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Low']
   
 Issue date      : 2026-03-31
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['python3'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Low
   
 python3 - ['[CVE-2026-4519](https://nvd.nist.gov/vuln/detail/CVE-2026-4519)']
 

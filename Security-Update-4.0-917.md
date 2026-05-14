@@ -23,7 +23,7 @@ Updates of ['lz4', 'wireshark', 'libpng'] packages of Photon OS have been releas
 
 ### Important
   
-libpng - ['[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)', '[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)']
+libpng - ['[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)', '[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)']
 
 ### Moderate
   

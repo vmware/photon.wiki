@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-1012
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-05-07
   
@@ -25,15 +25,11 @@ Updates of ['etcd', 'vim'] packages of Photon OS have been released.
   
 etcd - ['[CVE-2026-33413](https://nvd.nist.gov/vuln/detail/CVE-2026-33413)']
   
-vim - ['[CVE-2026-33412](https://nvd.nist.gov/vuln/detail/CVE-2026-33412)', '[CVE-2026-34982](https://nvd.nist.gov/vuln/detail/CVE-2026-34982)', '[CVE-2026-34714](https://nvd.nist.gov/vuln/detail/CVE-2026-34714)']
+vim - ['[CVE-2026-35177](https://nvd.nist.gov/vuln/detail/CVE-2026-35177)', '[CVE-2026-33412](https://nvd.nist.gov/vuln/detail/CVE-2026-33412)', '[CVE-2026-34982](https://nvd.nist.gov/vuln/detail/CVE-2026-34982)', '[CVE-2026-34714](https://nvd.nist.gov/vuln/detail/CVE-2026-34714)']
 
 ### Moderate
   
 etcd - ['[CVE-2026-33343](https://nvd.nist.gov/vuln/detail/CVE-2026-33343)']
-  
-vim - ['[CVE-2026-35177](https://nvd.nist.gov/vuln/detail/CVE-2026-35177)']
-
-### Low
   
 vim - ['[CVE-2026-32249](https://nvd.nist.gov/vuln/detail/CVE-2026-32249)']
 

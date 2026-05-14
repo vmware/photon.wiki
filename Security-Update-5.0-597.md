@@ -23,17 +23,17 @@ Updates of ['libssh', 'postgresql14', 'postgresql13', 'postgresql15'] packages o
 
 ### Important
   
-libssh - ['[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)']
+libssh - ['[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)']
   
-postgresql14 - ['[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)', '[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
+postgresql14 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)', '[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)']
   
-postgresql13 - ['[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)', '[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
+postgresql13 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)', '[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)']
   
-postgresql15 - ['[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)', '[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)']
+postgresql15 - ['[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)', '[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)']
 
 ### Moderate
   
-libssh - ['[CVE-2025-5351](https://nvd.nist.gov/vuln/detail/CVE-2025-5351)', '[CVE-2025-4877](https://nvd.nist.gov/vuln/detail/CVE-2025-4877)']
+libssh - ['[CVE-2025-4877](https://nvd.nist.gov/vuln/detail/CVE-2025-4877)', '[CVE-2025-5351](https://nvd.nist.gov/vuln/detail/CVE-2025-5351)']
 
 ### Low
   

@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-1007
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2026-04-30
   
@@ -21,15 +21,21 @@ Affected Release: 4.0
 Updates of ['curl', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
+
 ### Important
   
-curl - ['[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)', '[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)']
+curl - ['[CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276)', '[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)']
   
-libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
+libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
 
 ### Moderate
   
-curl - ['[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)', '[CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276)']
+curl - ['[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)', '[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)', '[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)']
+  
+libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
 
 ## Solution
   

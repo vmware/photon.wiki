@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-1010
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Important']
   
 Issue date      : 2026-05-05
   
@@ -21,15 +21,11 @@ Affected Release: 4.0
 Updates of ['docker', 'dotnet-runtime'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-dotnet-runtime - ['[CVE-2026-32178](https://nvd.nist.gov/vuln/detail/CVE-2026-32178)']
-
 ### Important
   
-docker - ['[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)', '[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)']
+docker - ['[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)', '[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)']
   
-dotnet-runtime - ['[CVE-2026-26171](https://nvd.nist.gov/vuln/detail/CVE-2026-26171)', '[CVE-2026-33116](https://nvd.nist.gov/vuln/detail/CVE-2026-33116)']
+dotnet-runtime - ['[CVE-2026-32178](https://nvd.nist.gov/vuln/detail/CVE-2026-32178)', '[CVE-2026-26171](https://nvd.nist.gov/vuln/detail/CVE-2026-26171)', '[CVE-2026-33116](https://nvd.nist.gov/vuln/detail/CVE-2026-33116)']
 
 ## Solution
   

@@ -18,26 +18,26 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['coredns', 'libtiff', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['coredns', 'linux', 'libtiff', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
   
+linux - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)']
+  
 libtiff - ['[CVE-2025-61144](https://nvd.nist.gov/vuln/detail/CVE-2025-61144)']
   
-linux - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
-  
-linux-esx - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)']
+linux-esx - ['[CVE-2026-23243](https://nvd.nist.gov/vuln/detail/CVE-2026-23243)', '[CVE-2026-23273](https://nvd.nist.gov/vuln/detail/CVE-2026-23273)', '[CVE-2026-23242](https://nvd.nist.gov/vuln/detail/CVE-2026-23242)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)']
 
 ### Moderate
   
 coredns - ['[CVE-2026-26017](https://nvd.nist.gov/vuln/detail/CVE-2026-26017)']
   
-linux - ['[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)']
+linux - ['[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)']
   
-linux-esx - ['[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)']
+linux-esx - ['[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)']
 
 ## Solution
   
@@ -47,10 +47,6 @@ Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required f
 ## Updated Packages Information
   
 coredns-1.11.1-16.ph5.x86_64.rpm | size : 13M , sha256 : 36c33602d051fe2040ef32a90fc2274a9d0a17cd502f68d62ee7110d55e817cb , build time : Tue, 24 Mar 2026 13:15:57 UTC
-  
-libtiff-4.5.1-12.ph5.x86_64.rpm | size : 384K , sha256 : d4b6bd488f327da3a6cef9179e9901d5a71fd78ae84e34439da31b95e69e4cf6 , build time : Tue, 24 Mar 2026 13:15:30 UTC
-  
-libtiff-devel-4.5.1-12.ph5.x86_64.rpm | size : 856K , sha256 : 1dc0567cd1f2151fd0e704854b795f297075ad65b129dbee4b25c405c77882e6 , build time : Tue, 24 Mar 2026 13:15:30 UTC
   
 linux-6.1.166-1.ph5.x86_64.rpm | size : 46M , sha256 : 2ce26ae150583aa118e33c5649ed9050405f18662fc2629483205456729dbe46 , build time : Tue, 24 Mar 2026 13:16:09 UTC
   
@@ -115,6 +111,10 @@ linux-rt-drivers-intel-ice-docs-1.14.9-7.0601166001.ph5.x86_64.rpm | size : 48K 
 linux-rt-stalld-ebpf-plugin-6.1.166-1.ph5.x86_64.rpm | size : 80K , sha256 : 63da08932f2dd17a079cc80e9bd1103fa4f0ccaf002f95f4becd6a11430b6ff5 , build time : Tue, 24 Mar 2026 13:16:16 UTC
   
 linux-tools-6.1.166-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 1c8aceb4eacef21c7e26d7ac8450044de424087d1644ff88ee9b76c8f5f5c391 , build time : Tue, 24 Mar 2026 13:16:09 UTC
+  
+libtiff-4.5.1-12.ph5.x86_64.rpm | size : 384K , sha256 : d4b6bd488f327da3a6cef9179e9901d5a71fd78ae84e34439da31b95e69e4cf6 , build time : Tue, 24 Mar 2026 13:15:30 UTC
+  
+libtiff-devel-4.5.1-12.ph5.x86_64.rpm | size : 856K , sha256 : 1dc0567cd1f2151fd0e704854b795f297075ad65b129dbee4b25c405c77882e6 , build time : Tue, 24 Mar 2026 13:15:30 UTC
   
 linux-esx-6.1.166-1.ph5.x86_64.rpm | size : 17M , sha256 : 27a7d0fb2e3b916d7aa7cdd676200af72e7f5fdd4e2115bcdcc3c250af4cf15b , build time : Tue, 24 Mar 2026 13:16:10 UTC
   
