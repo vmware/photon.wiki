@@ -29,7 +29,7 @@ libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
   
 linux - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   
-libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)', '[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)']
+libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
   
 linux-esx - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   

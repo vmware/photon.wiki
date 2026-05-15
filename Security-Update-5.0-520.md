@@ -27,7 +27,7 @@ frr - ['[CVE-2024-44070](https://nvd.nist.gov/vuln/detail/CVE-2024-44070)', '[CV
 
 ### Moderate
   
-frr - ['[CVE-2024-31951](https://nvd.nist.gov/vuln/detail/CVE-2024-31951)', '[CVE-2024-27913](https://nvd.nist.gov/vuln/detail/CVE-2024-27913)', '[CVE-2024-31948](https://nvd.nist.gov/vuln/detail/CVE-2024-31948)', '[CVE-2024-31950](https://nvd.nist.gov/vuln/detail/CVE-2024-31950)', '[CVE-2024-31949](https://nvd.nist.gov/vuln/detail/CVE-2024-31949)']
+frr - ['[CVE-2024-31949](https://nvd.nist.gov/vuln/detail/CVE-2024-31949)', '[CVE-2024-31950](https://nvd.nist.gov/vuln/detail/CVE-2024-31950)', '[CVE-2024-27913](https://nvd.nist.gov/vuln/detail/CVE-2024-27913)', '[CVE-2024-31951](https://nvd.nist.gov/vuln/detail/CVE-2024-31951)', '[CVE-2024-31948](https://nvd.nist.gov/vuln/detail/CVE-2024-31948)']
 
 ## Solution
   

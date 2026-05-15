@@ -18,14 +18,14 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python3-idna', 'python-idna', 'frr'] packages of Photon OS have been released.
+Updates of ['python-idna', 'python3-idna', 'frr'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-python3-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
-  
 python-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
+  
+python3-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
   
 frr - ['[CVE-2024-55553](https://nvd.nist.gov/vuln/detail/CVE-2024-55553)']
 
