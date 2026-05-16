@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'libarchive', 'linux-esx', 'protobuf'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'protobuf', 'libarchive'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,11 +29,11 @@ libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
   
 linux - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   
-libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
-  
 linux-esx - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   
 protobuf - ['[CVE-2026-0994](https://nvd.nist.gov/vuln/detail/CVE-2026-0994)']
+  
+libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
 
 ### Moderate
   
@@ -110,10 +110,6 @@ linux-rt-stalld-ebpf-plugin-6.1.167-2.ph5.x86_64.rpm | size : 84K , sha256 : c34
   
 linux-tools-6.1.167-2.ph5.x86_64.rpm | size : 2.1M , sha256 : feb8e3afe340741a5ce50ce778202b8d5c9abf9272b9a0d31820482fe9b7f012 , build time : Fri, 17 Apr 2026 00:33:43 UTC
   
-libarchive-3.8.7-1.ph5.x86_64.rpm | size : 400K , sha256 : 321868aa09dcca7a4a2728c4c7e5bdde04206ae8815f07db6ee47c32c9bec9c3 , build time : Fri, 17 Apr 2026 00:28:20 UTC
-  
-libarchive-devel-3.8.7-1.ph5.x86_64.rpm | size : 172K , sha256 : 4708eac939db4966b85830b0d6102677eb9b3ec9ffebd4980911d68571b4818f , build time : Fri, 17 Apr 2026 00:28:20 UTC
-  
 linux-esx-6.1.167-2.ph5.x86_64.rpm | size : 17M , sha256 : fb0eb8fcc2c3d8571ff311679306d1c5c0ab6a35b97aaf33d061a9b59bb74b4f , build time : Fri, 17 Apr 2026 00:33:51 UTC
   
 linux-esx-devel-6.1.167-2.ph5.x86_64.rpm | size : 12M , sha256 : 0eb7bfffeac1bc5b112a6907e0a0559afdc4e338976dda90bb5808e1454e821b , build time : Fri, 17 Apr 2026 00:33:51 UTC
@@ -141,3 +137,7 @@ protobuf-java-3.23.3-5.2.ph5.x86_64.rpm | size : 2.2M , sha256 : 233d06fbaf396f7
 protobuf-python3-3.23.3-5.2.ph5.x86_64.rpm | size : 300K , sha256 : b45be7540f1c4098f9131416a9352e269e04097049a05f3a49034bd5f2787416 , build time : Fri, 17 Apr 2026 00:33:23 UTC
   
 protobuf-static-3.23.3-5.2.ph5.x86_64.rpm | size : 12K , sha256 : b334d48a1dbb6622923c91f7e8eec57e19cd30d460f18caa2f2f68e03638987f , build time : Fri, 17 Apr 2026 00:33:23 UTC
+  
+libarchive-3.8.7-1.ph5.x86_64.rpm | size : 400K , sha256 : 321868aa09dcca7a4a2728c4c7e5bdde04206ae8815f07db6ee47c32c9bec9c3 , build time : Fri, 17 Apr 2026 00:28:20 UTC
+  
+libarchive-devel-3.8.7-1.ph5.x86_64.rpm | size : 172K , sha256 : 4708eac939db4966b85830b0d6102677eb9b3ec9ffebd4980911d68571b4818f , build time : Fri, 17 Apr 2026 00:28:20 UTC

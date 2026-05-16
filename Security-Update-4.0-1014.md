@@ -23,19 +23,19 @@ Updates of ['httpd', 'systemd', 'python3'] packages of Photon OS have been relea
 
 ### Important
   
-httpd - ['[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)']
+httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)']
   
-python3 - ['[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)']
+python3 - ['[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)']
 
 ### Moderate
   
 systemd - ['[CVE-2026-40225](https://nvd.nist.gov/vuln/detail/CVE-2026-40225)', '[CVE-2026-40226](https://nvd.nist.gov/vuln/detail/CVE-2026-40226)']
   
-python3 - ['[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)']
+python3 - ['[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)']
 
 ### Low
   
-python3 - ['[CVE-2024-11168](https://nvd.nist.gov/vuln/detail/CVE-2024-11168)', '[CVE-2025-1795](https://nvd.nist.gov/vuln/detail/CVE-2025-1795)']
+python3 - ['[CVE-2025-1795](https://nvd.nist.gov/vuln/detail/CVE-2025-1795)', '[CVE-2024-11168](https://nvd.nist.gov/vuln/detail/CVE-2024-11168)']
 
 ## Solution
   

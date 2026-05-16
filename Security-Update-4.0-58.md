@@ -23,7 +23,7 @@ Updates of ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] packages of Photon
 
 ### Important
   
-linux - ['[CVE-2021-28691](https://nvd.nist.gov/vuln/detail/CVE-2021-28691)', '[CVE-2021-38207](https://nvd.nist.gov/vuln/detail/CVE-2021-38207)']
+linux - ['[CVE-2021-38207](https://nvd.nist.gov/vuln/detail/CVE-2021-38207)', '[CVE-2021-28691](https://nvd.nist.gov/vuln/detail/CVE-2021-28691)']
   
 linux-rt - ['[CVE-2021-28691](https://nvd.nist.gov/vuln/detail/CVE-2021-28691)']
   
@@ -33,7 +33,7 @@ linux-secure - ['[CVE-2021-28691](https://nvd.nist.gov/vuln/detail/CVE-2021-2869
 
 ### Moderate
   
-linux - ['[CVE-2021-38208](https://nvd.nist.gov/vuln/detail/CVE-2021-38208)', '[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', '[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-38206](https://nvd.nist.gov/vuln/detail/CVE-2021-38206)']
+linux - ['[CVE-2021-38208](https://nvd.nist.gov/vuln/detail/CVE-2021-38208)', '[CVE-2021-38206](https://nvd.nist.gov/vuln/detail/CVE-2021-38206)', '[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)', '[CVE-2021-33624](https://nvd.nist.gov/vuln/detail/CVE-2021-33624)', '[CVE-2021-38198](https://nvd.nist.gov/vuln/detail/CVE-2021-38198)']
   
 linux-rt - ['[CVE-2021-34693](https://nvd.nist.gov/vuln/detail/CVE-2021-34693)']
   
