@@ -23,7 +23,7 @@ Updates of ['dnsmasq', 'nodejs', 'sudo', 'atftp'] packages of Photon OS have bee
 
 ### Important
   
-dnsmasq - ['[CVE-2020-25681](https://nvd.nist.gov/vuln/detail/CVE-2020-25681)', '[CVE-2020-25682](https://nvd.nist.gov/vuln/detail/CVE-2020-25682)']
+dnsmasq - ['[CVE-2020-25682](https://nvd.nist.gov/vuln/detail/CVE-2020-25682)', '[CVE-2020-25681](https://nvd.nist.gov/vuln/detail/CVE-2020-25681)']
   
 nodejs - ['[CVE-2020-8265](https://nvd.nist.gov/vuln/detail/CVE-2020-8265)']
   
@@ -33,11 +33,11 @@ atftp - ['[CVE-2020-6097](https://nvd.nist.gov/vuln/detail/CVE-2020-6097)']
 
 ### Moderate
   
-dnsmasq - ['[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)', '[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)']
+dnsmasq - ['[CVE-2020-25687](https://nvd.nist.gov/vuln/detail/CVE-2020-25687)', '[CVE-2020-25683](https://nvd.nist.gov/vuln/detail/CVE-2020-25683)']
 
 ### Low
   
-dnsmasq - ['[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)', '[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)']
+dnsmasq - ['[CVE-2020-25684](https://nvd.nist.gov/vuln/detail/CVE-2020-25684)', '[CVE-2020-25686](https://nvd.nist.gov/vuln/detail/CVE-2020-25686)', '[CVE-2020-25685](https://nvd.nist.gov/vuln/detail/CVE-2020-25685)']
 
 ## Solution
   
