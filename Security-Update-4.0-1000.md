@@ -27,7 +27,7 @@ python3-pyOpenSSL - ['[CVE-2026-27459](https://nvd.nist.gov/vuln/detail/CVE-2026
 
 ### Important
   
-python3-ujson - ['[CVE-2026-32875](https://nvd.nist.gov/vuln/detail/CVE-2026-32875)', '[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-32874)']
+python3-ujson - ['[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-32874)', '[CVE-2026-32875](https://nvd.nist.gov/vuln/detail/CVE-2026-32875)']
   
 python3-pyasn1 - ['[CVE-2026-23490](https://nvd.nist.gov/vuln/detail/CVE-2026-23490)']
   
@@ -35,7 +35,7 @@ jq - ['[CVE-2026-40164](https://nvd.nist.gov/vuln/detail/CVE-2026-40164)', '[CVE
 
 ### Moderate
   
-jq - ['[CVE-2026-39956](https://nvd.nist.gov/vuln/detail/CVE-2026-39956)', '[CVE-2026-39979](https://nvd.nist.gov/vuln/detail/CVE-2026-39979)', '[CVE-2026-33947](https://nvd.nist.gov/vuln/detail/CVE-2026-33947)', '[CVE-2026-33948](https://nvd.nist.gov/vuln/detail/CVE-2026-33948)']
+jq - ['[CVE-2026-33947](https://nvd.nist.gov/vuln/detail/CVE-2026-33947)', '[CVE-2026-39979](https://nvd.nist.gov/vuln/detail/CVE-2026-39979)', '[CVE-2026-39956](https://nvd.nist.gov/vuln/detail/CVE-2026-39956)', '[CVE-2026-33948](https://nvd.nist.gov/vuln/detail/CVE-2026-33948)']
 
 ## Solution
   

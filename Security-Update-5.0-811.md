@@ -27,7 +27,7 @@ nginx - ['[CVE-2026-27654](https://nvd.nist.gov/vuln/detail/CVE-2026-27654)', '[
 
 ### Moderate
   
-nginx - ['[CVE-2026-1642](https://nvd.nist.gov/vuln/detail/CVE-2026-1642)', '[CVE-2026-27784](https://nvd.nist.gov/vuln/detail/CVE-2026-27784)']
+nginx - ['[CVE-2026-27784](https://nvd.nist.gov/vuln/detail/CVE-2026-27784)', '[CVE-2026-1642](https://nvd.nist.gov/vuln/detail/CVE-2026-1642)']
 
 ## Solution
   

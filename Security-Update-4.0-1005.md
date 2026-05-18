@@ -27,7 +27,7 @@ erlang - ['[CVE-2026-28808](https://nvd.nist.gov/vuln/detail/CVE-2026-28808)']
 
 ### Important
   
-erlang - ['[CVE-2026-32144](https://nvd.nist.gov/vuln/detail/CVE-2026-32144)', '[CVE-2026-23941](https://nvd.nist.gov/vuln/detail/CVE-2026-23941)']
+erlang - ['[CVE-2026-23941](https://nvd.nist.gov/vuln/detail/CVE-2026-23941)', '[CVE-2026-32144](https://nvd.nist.gov/vuln/detail/CVE-2026-32144)']
   
 rubygem-addressable - ['[CVE-2026-35611](https://nvd.nist.gov/vuln/detail/CVE-2026-35611)']
 

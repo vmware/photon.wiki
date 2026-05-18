@@ -18,62 +18,38 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['postgresql14', 'postgresql13', 'postgresql15'] packages of Photon OS have been released.
+Updates of ['postgresql13', 'postgresql15', 'postgresql14'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-postgresql14 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
-  
 postgresql13 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
   
 postgresql15 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
+  
+postgresql14 - ['[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)']
 
 ### Moderate
   
-postgresql14 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)', '[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+postgresql13 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
   
-postgresql13 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)', '[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+postgresql15 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
   
-postgresql15 - ['[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)', '[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)']
+postgresql14 - ['[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
 
 ### Low
-  
-postgresql14 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
   
 postgresql13 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
   
 postgresql15 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
+  
+postgresql14 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-postgresql14-14.15-1.ph5.x86_64.rpm | size : 16K , sha256 : 81f42a86639c4b16211f8f559007a1cfd9b2433fabdb2d4651d4319f524d17d5 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-client-14.15-1.ph5.x86_64.rpm | size : 996K , sha256 : 8b52163e650d4d17482c306f8d1c4c75c46066fb25d5f6676a3c7213a233b465 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-contrib-14.15-1.ph5.x86_64.rpm | size : 624K , sha256 : 7565b4986df568c7b6525795ac98d7337f8a54e33df0f8ca82128ebb6d13ad43 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-devel-14.15-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 27e3a036f4a688bd7aec43158f2aaa0b3e1196a62173edb11b47346a658c9cb0 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-docs-14.15-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 3bc60f457adc19d32ccb7674eea1ee793348db558d7093f5fecb3e7e5eccfeca , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-i18n-14.15-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 3c5bbbbc37ebac04484cf45a63e14ef1f92013921d1e09c2003d0819a851a262 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-libs-14.15-1.ph5.x86_64.rpm | size : 228K , sha256 : bd205a3cf8cf3c2d9dfaa5a45573b5ba7bcb44aa445dfc0f298e6accfe0902d6 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-llvmjit-14.15-1.ph5.x86_64.rpm | size : 25M , sha256 : abfa87bbb540ac6ca3ea5ab1429c79763261d45930a1e181d226350adaab15c8 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-plperl-14.15-1.ph5.x86_64.rpm | size : 64K , sha256 : a9ab78831e2f1ca11f370ec7c50f721e901f520167f7bff723c703a7187e6304 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-plpython3-14.15-1.ph5.x86_64.rpm | size : 72K , sha256 : aea9a9ee9a62721f2a00cc2a401691461362d471de3a79a9ec66c0f151d7a65b , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-pltcl-14.15-1.ph5.x86_64.rpm | size : 40K , sha256 : 37e68b5c2c33e3567fdc44d26f3dd743647442cc02df16d11e081fabb96f15f3 , build time : Fri, 06 Dec 2024 12:45:48 UTC
-  
-postgresql14-server-14.15-1.ph5.x86_64.rpm | size : 4.4M , sha256 : a5da86b6d1565d8b1d0354022422cb585fc2e42921ef0dfe9cad66c21b8499ec , build time : Fri, 06 Dec 2024 12:45:48 UTC
   
 postgresql13-13.18-1.ph5.x86_64.rpm | size : 12K , sha256 : 269502c29b202c2bed548f6bd38520c37d1438d62184953d7808c018887dd448 , build time : Fri, 06 Dec 2024 12:45:46 UTC
   
@@ -122,3 +98,27 @@ postgresql15-plpython3-15.10-1.ph5.x86_64.rpm | size : 68K , sha256 : e2e892f427
 postgresql15-pltcl-15.10-1.ph5.x86_64.rpm | size : 36K , sha256 : b184a4035c9a98b895a015fd38feea968b4d8dbd9ff0cc1d7783827b1ca594a9 , build time : Fri, 06 Dec 2024 12:45:46 UTC
   
 postgresql15-server-15.10-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 37b292fb31b995a5edd07a8388e743d5ca417b8d01e909bc7f9cb1642d52bed3 , build time : Fri, 06 Dec 2024 12:45:46 UTC
+  
+postgresql14-14.15-1.ph5.x86_64.rpm | size : 16K , sha256 : 81f42a86639c4b16211f8f559007a1cfd9b2433fabdb2d4651d4319f524d17d5 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-client-14.15-1.ph5.x86_64.rpm | size : 996K , sha256 : 8b52163e650d4d17482c306f8d1c4c75c46066fb25d5f6676a3c7213a233b465 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-contrib-14.15-1.ph5.x86_64.rpm | size : 624K , sha256 : 7565b4986df568c7b6525795ac98d7337f8a54e33df0f8ca82128ebb6d13ad43 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-devel-14.15-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 27e3a036f4a688bd7aec43158f2aaa0b3e1196a62173edb11b47346a658c9cb0 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-docs-14.15-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 3bc60f457adc19d32ccb7674eea1ee793348db558d7093f5fecb3e7e5eccfeca , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-i18n-14.15-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 3c5bbbbc37ebac04484cf45a63e14ef1f92013921d1e09c2003d0819a851a262 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-libs-14.15-1.ph5.x86_64.rpm | size : 228K , sha256 : bd205a3cf8cf3c2d9dfaa5a45573b5ba7bcb44aa445dfc0f298e6accfe0902d6 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-llvmjit-14.15-1.ph5.x86_64.rpm | size : 25M , sha256 : abfa87bbb540ac6ca3ea5ab1429c79763261d45930a1e181d226350adaab15c8 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-plperl-14.15-1.ph5.x86_64.rpm | size : 64K , sha256 : a9ab78831e2f1ca11f370ec7c50f721e901f520167f7bff723c703a7187e6304 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-plpython3-14.15-1.ph5.x86_64.rpm | size : 72K , sha256 : aea9a9ee9a62721f2a00cc2a401691461362d471de3a79a9ec66c0f151d7a65b , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-pltcl-14.15-1.ph5.x86_64.rpm | size : 40K , sha256 : 37e68b5c2c33e3567fdc44d26f3dd743647442cc02df16d11e081fabb96f15f3 , build time : Fri, 06 Dec 2024 12:45:48 UTC
+  
+postgresql14-server-14.15-1.ph5.x86_64.rpm | size : 4.4M , sha256 : a5da86b6d1565d8b1d0354022422cb585fc2e42921ef0dfe9cad66c21b8499ec , build time : Fri, 06 Dec 2024 12:45:48 UTC

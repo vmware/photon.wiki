@@ -25,7 +25,7 @@ Updates of ['linux', 'libssh'] packages of Photon OS have been released.
   
 linux - ['[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)']
   
-libssh - ['[BDSA-2026-1843](https://nvd.nist.gov/vuln/detail/BDSA-2026-1843)', '[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)', '[BDSA-2026-1841](https://nvd.nist.gov/vuln/detail/BDSA-2026-1841)']
+libssh - ['[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)', '[BDSA-2026-1843](https://nvd.nist.gov/vuln/detail/BDSA-2026-1843)', '[BDSA-2026-1841](https://nvd.nist.gov/vuln/detail/BDSA-2026-1841)']
 
 ## Solution
   
