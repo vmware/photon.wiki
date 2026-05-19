@@ -29,7 +29,7 @@ libxml2 - ['[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)', '[
 
 ### Moderate
   
-python-urllib3 - ['[CVE-2020-26137](https://nvd.nist.gov/vuln/detail/CVE-2020-26137)', '[CVE-2019-11236](https://nvd.nist.gov/vuln/detail/CVE-2019-11236)']
+python-urllib3 - ['[CVE-2019-11236](https://nvd.nist.gov/vuln/detail/CVE-2019-11236)', '[CVE-2020-26137](https://nvd.nist.gov/vuln/detail/CVE-2020-26137)']
   
 libxml2 - ['[CVE-2021-3537](https://nvd.nist.gov/vuln/detail/CVE-2021-3537)']
 

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'ruby', 'linux-secure', 'linux', 'linux-aws', 'openldap'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-secure', 'linux', 'ruby', 'linux-aws', 'openldap'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,11 +31,11 @@ openldap - ['[CVE-2020-12243](https://nvd.nist.gov/vuln/detail/CVE-2020-12243)']
   
 linux-esx - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
-ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
-  
 linux-secure - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
   
 linux - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
+  
+ruby - ['[CVE-2020-10933](https://nvd.nist.gov/vuln/detail/CVE-2020-10933)']
   
 linux-aws - ['[CVE-2020-10711](https://nvd.nist.gov/vuln/detail/CVE-2020-10711)']
 
@@ -53,8 +53,6 @@ linux-esx-devel-4.19.115-5.ph3.x86_64.rpm | size : 12M , sha256 : 04d34f28584899
 linux-esx-docs-4.19.115-5.ph3.x86_64.rpm | size : 8.2M , sha256 : 839ff6e4fda1f70a0cc104a2d8a312e36183339abf681be0be7aec8ea8f40075 , build time : Tue, 12 May 2020 20:49:29 UTC
   
 linux-esx-hmacgen-4.19.115-5.ph3.x86_64.rpm | size : 32K , sha256 : fbd59aa8f16be9d4af0df5e0ff59649d9e7f99396397fbd0eaa153a4125a8177 , build time : Tue, 12 May 2020 20:49:29 UTC
-  
-ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC
   
 linux-secure-4.19.115-3.ph3.x86_64.rpm | size : 23M , sha256 : e8f1c83a07d758f7054176a9e8c8cb35d307c0bdb60d94d6627d31f6db2a80dd , build time : Tue, 12 May 2020 21:42:47 UTC
   
@@ -113,6 +111,8 @@ linux-secure-hmacgen-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 46f5d74a3
 linux-secure-lkcm-4.19.115-3.ph3.x86_64.rpm | size : 28K , sha256 : 00030b0f0e187c11d534f3ba737fcca9367f9ae6e5b5fcaaa47c14825281da9d , build time : Tue, 12 May 2020 20:57:00 UTC
   
 linux-tools-4.19.115-5.ph3.x86_64.rpm | size : 9.7M , sha256 : 3b5b142d41b4b6da8435c4545e22cee7c453d53bafde6669df22b5b7d906a216 , build time : Tue, 12 May 2020 20:59:56 UTC
+  
+ruby-2.5.8-1.ph3.x86_64.rpm | size : 9.6M , sha256 : e321defe80453f08a5348c98eea6a249d6730c6917e74442f702c96e0d0f02e8 , build time : Tue, 12 May 2020 20:32:46 UTC
   
 linux-aws-4.19.115-3.ph3.x86_64.rpm | size : 17M , sha256 : 22dcdcbd3b1ceaddf4460e8727f40df2ef1240b46590be90abc17229e4c37695 , build time : Tue, 12 May 2020 21:01:11 UTC
   
