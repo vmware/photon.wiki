@@ -27,7 +27,7 @@ docker - ['[CVE-2024-41110](https://nvd.nist.gov/vuln/detail/CVE-2024-41110)']
 
 ### Important
   
-libssh - ['[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)']
+libssh - ['[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)']
 
 ### Low
   

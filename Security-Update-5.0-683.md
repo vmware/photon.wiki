@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0683
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2025-11-18
   
@@ -21,21 +21,13 @@ Affected Release: 5.0
 Updates of ['postgresql14', 'postgresql13', 'postgresql15'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-postgresql14 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
-  
-postgresql13 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
-  
-postgresql15 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
-
 ### Moderate
   
-postgresql14 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)']
+postgresql14 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
   
-postgresql13 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)']
+postgresql13 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
   
-postgresql15 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)']
+postgresql15 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
 
 ### Low
   

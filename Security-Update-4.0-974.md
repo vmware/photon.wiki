@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0974
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-03-07
   
@@ -23,9 +23,13 @@ Updates of ['libssh', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-libssh - ['[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)', '[BDSA-2026-1843](https://nvd.nist.gov/vuln/detail/BDSA-2026-1843)', '[BDSA-2026-1841](https://nvd.nist.gov/vuln/detail/BDSA-2026-1841)']
+libssh - ['[BDSA-2026-1843](https://nvd.nist.gov/vuln/detail/BDSA-2026-1843)', '[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)']
   
 linux - ['[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)']
+
+### Moderate
+  
+libssh - ['[BDSA-2026-1841](https://nvd.nist.gov/vuln/detail/BDSA-2026-1841)']
 
 ## Solution
   
