@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['capstone', 'sssd', 'gst-plugins-bad', 'python3-urllib3'] packages of Photon OS have been released.
+Updates of ['sssd', 'gst-plugins-bad', 'python3-urllib3', 'capstone'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,23 +27,19 @@ capstone - ['[CVE-2025-68114](https://nvd.nist.gov/vuln/detail/CVE-2025-68114)']
 
 ### Important
   
-capstone - ['[CVE-2025-67873](https://nvd.nist.gov/vuln/detail/CVE-2025-67873)']
-  
 sssd - ['[CVE-2025-11561](https://nvd.nist.gov/vuln/detail/CVE-2025-11561)']
   
 gst-plugins-bad - ['[CVE-2025-3887](https://nvd.nist.gov/vuln/detail/CVE-2025-3887)']
   
 python3-urllib3 - ['[CVE-2025-66418](https://nvd.nist.gov/vuln/detail/CVE-2025-66418)']
+  
+capstone - ['[CVE-2025-67873](https://nvd.nist.gov/vuln/detail/CVE-2025-67873)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-capstone-4.0.2-2.ph4.x86_64.rpm | size : 776K , sha256 : 69f5649217c3c407a7a4a5e27f7e38eee3844aefd9727424ba4ec6f1ae141857 , build time : Tue, 06 Jan 2026 21:24:52 UTC
-  
-capstone-devel-4.0.2-2.ph4.x86_64.rpm | size : 52K , sha256 : baa750a8791321c65fefa3229d1060999d59419a988ba9d063120cd81e6446ad , build time : Tue, 06 Jan 2026 21:24:52 UTC
   
 sssd-2.8.2-15.ph4.x86_64.rpm | size : 24K , sha256 : 04724a9de574f0d510eb9615f43744eddf2ba3adaec747e2a388ee4c7a47aed3 , build time : Tue, 06 Jan 2026 21:25:02 UTC
   
@@ -84,3 +80,7 @@ gst-plugins-bad-1.25.1-2.ph4.x86_64.rpm | size : 784K , sha256 : 8552849556dcacc
 gst-plugins-bad-devel-1.25.1-2.ph4.x86_64.rpm | size : 2.5M , sha256 : 2ac5cfeb2120cc3dc692fb046016b611a83c8b7bc561ae51da3fce09924461fd , build time : Tue, 06 Jan 2026 21:24:57 UTC
   
 python3-urllib3-1.26.19-3.ph4.noarch.rpm | size : 204K , sha256 : fcf89f8ac266e532ecafa767bfec82f0f74009956eb7a7a6f81eb32dbba56759 , build time : Tue, 06 Jan 2026 21:24:55 UTC
+  
+capstone-4.0.2-2.ph4.x86_64.rpm | size : 776K , sha256 : 69f5649217c3c407a7a4a5e27f7e38eee3844aefd9727424ba4ec6f1ae141857 , build time : Tue, 06 Jan 2026 21:24:52 UTC
+  
+capstone-devel-4.0.2-2.ph4.x86_64.rpm | size : 52K , sha256 : baa750a8791321c65fefa3229d1060999d59419a988ba9d063120cd81e6446ad , build time : Tue, 06 Jan 2026 21:24:52 UTC

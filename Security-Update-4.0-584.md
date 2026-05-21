@@ -18,18 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-rt', 'nss', 'linux-aws', 'linux-secure', 'file'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-rt', 'nss', 'linux-aws', 'file'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux-secure - ['[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)']
+  
 linux-rt - ['[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)']
   
 linux-aws - ['[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)']
-  
-linux-secure - ['[CVE-2023-52434](https://nvd.nist.gov/vuln/detail/CVE-2023-52434)']
 
 ### Moderate
+  
+linux-secure - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
   
 linux-rt - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
   
@@ -37,16 +39,20 @@ nss - ['[CVE-2023-5388](https://nvd.nist.gov/vuln/detail/CVE-2023-5388)']
   
 linux-aws - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
   
-linux-secure - ['[CVE-2024-26584](https://nvd.nist.gov/vuln/detail/CVE-2024-26584)']
-  
 file - ['[CVE-2022-48554](https://nvd.nist.gov/vuln/detail/CVE-2022-48554)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-secure-5.10.212-1.ph4.x86_64.rpm | size : 26M , sha256 : 378cef66ebe524f0b975b3b4c9b42fb2172ec94ffa324220123b2c2156b3e12c , build time : Sat, 23 Mar 2024 05:43:42 UTC
+  
+linux-secure-devel-5.10.212-1.ph4.x86_64.rpm | size : 12M , sha256 : 76670cf1d8e03577fbd8137865c8dfcd00c93f72df77619971e75547318e4719 , build time : Sat, 23 Mar 2024 02:51:06 UTC
+  
+linux-secure-docs-5.10.212-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1beb5bc4acfe5eb08c91a614bc82460ca72aa4df4aef0e5126e3b04e1eb5db37 , build time : Sat, 23 Mar 2024 02:51:06 UTC
   
 linux-rt-5.10.212-1.ph4.x86_64.rpm | size : 31M , sha256 : 2ba8f2fb6cf9e1704ff0c2bf931ae6a17f07f9d45bb574a0810ab0611d7deca5 , build time : Sat, 23 Mar 2024 05:44:42 UTC
   
@@ -71,12 +77,6 @@ linux-aws-drivers-gpu-5.10.212-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 8f8fd37
 linux-aws-oprofile-5.10.212-1.ph4.x86_64.rpm | size : 48K , sha256 : 568d669b8debc4140e5a2fed41113c4504eb5c7135dba8709fd2070d8605ba17 , build time : Sat, 23 Mar 2024 02:51:13 UTC
   
 linux-aws-sound-5.10.212-1.ph4.x86_64.rpm | size : 272K , sha256 : 94dd867b3bc3f15e3328caeb598430fcbf249b7652e37c7bb4eddd7f59bdead1 , build time : Sat, 23 Mar 2024 02:51:13 UTC
-  
-linux-secure-5.10.212-1.ph4.x86_64.rpm | size : 26M , sha256 : 378cef66ebe524f0b975b3b4c9b42fb2172ec94ffa324220123b2c2156b3e12c , build time : Sat, 23 Mar 2024 05:43:42 UTC
-  
-linux-secure-devel-5.10.212-1.ph4.x86_64.rpm | size : 12M , sha256 : 76670cf1d8e03577fbd8137865c8dfcd00c93f72df77619971e75547318e4719 , build time : Sat, 23 Mar 2024 02:51:06 UTC
-  
-linux-secure-docs-5.10.212-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 1beb5bc4acfe5eb08c91a614bc82460ca72aa4df4aef0e5126e3b04e1eb5db37 , build time : Sat, 23 Mar 2024 02:51:06 UTC
   
 file-5.39-3.ph4.x86_64.rpm | size : 36K , sha256 : 5c2aae4d2a11e58a90e191627400f8126715c90c338fdb5c8f83b93f56f977e2 , build time : Sat, 23 Mar 2024 02:42:26 UTC
   

@@ -23,7 +23,7 @@ Updates of ['gnuplot', 'emacs'] packages of Photon OS have been released.
 
 ### Important
   
-emacs - ['[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)', '[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)']
+emacs - ['[CVE-2025-1244](https://nvd.nist.gov/vuln/detail/CVE-2025-1244)', '[CVE-2024-53920](https://nvd.nist.gov/vuln/detail/CVE-2024-53920)']
 
 ### Moderate
   
