@@ -18,30 +18,30 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['httpd', 'systemd', 'python3'] packages of Photon OS have been released.
+Updates of ['systemd', 'httpd', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)', '[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)']
+httpd - ['[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)', '[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)']
 
 ### Important
   
-httpd - ['[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2024-47252](https://nvd.nist.gov/vuln/detail/CVE-2024-47252)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)']
+httpd - ['[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)', '[CVE-2024-47252](https://nvd.nist.gov/vuln/detail/CVE-2024-47252)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)']
   
-python3 - ['[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)', '[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)']
+python3 - ['[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)']
 
 ### Moderate
   
-httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)']
-  
 systemd - ['[CVE-2026-40225](https://nvd.nist.gov/vuln/detail/CVE-2026-40225)', '[CVE-2026-40226](https://nvd.nist.gov/vuln/detail/CVE-2026-40226)']
   
-python3 - ['[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)']
+httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)']
+  
+python3 - ['[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)']
 
 ### Low
   
-python3 - ['[CVE-2024-11168](https://nvd.nist.gov/vuln/detail/CVE-2024-11168)', '[CVE-2025-1795](https://nvd.nist.gov/vuln/detail/CVE-2025-1795)']
+python3 - ['[CVE-2025-1795](https://nvd.nist.gov/vuln/detail/CVE-2025-1795)', '[CVE-2024-11168](https://nvd.nist.gov/vuln/detail/CVE-2024-11168)']
 
 ## Solution
   
@@ -49,14 +49,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-httpd-2.4.67-1.ph4.x86_64.rpm | size : 1.7M , sha256 : e174e337381b3bb58b731a60496c0cf09668840ba2c628a1dd0d4fddc34432a6 , build time : Wed, 13 May 2026 10:05:49 UTC
-  
-httpd-devel-2.4.67-1.ph4.x86_64.rpm | size : 180K , sha256 : cba548fac2f5e93a6da60441b2c709e19328bb3ce05e6499d476d273963461e5 , build time : Wed, 13 May 2026 10:05:49 UTC
-  
-httpd-docs-2.4.67-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 2d68de0a14b0111e5cc11f89c9989e85d70c03770f2e0c076200e6efd8aff144 , build time : Wed, 13 May 2026 10:05:49 UTC
-  
-httpd-tools-2.4.67-1.ph4.x86_64.rpm | size : 24K , sha256 : d6947ed3629968bbbe7aecb95edbaef6ff40997c6b3cc6ed9039a330a9708774 , build time : Wed, 13 May 2026 10:05:49 UTC
   
 systemd-247.13-20.ph4.x86_64.rpm | size : 3.6M , sha256 : 527aaddd25855bf3ce3f14cd1ba6ab7a6516593dac84beb72471a178965a0c4e , build time : Wed, 13 May 2026 09:58:20 UTC
   
@@ -77,6 +69,14 @@ systemd-rpm-macros-247.13-20.ph4.noarch.rpm | size : 24K , sha256 : 3cb8039aeb68
 systemd-tests-247.13-20.ph4.x86_64.rpm | size : 4.0M , sha256 : c1e85b0df4fcf4874c6addebd4b0d8f231b214f6e4c65960b30e4ee4be32b570 , build time : Wed, 13 May 2026 09:58:20 UTC
   
 systemd-udev-247.13-20.ph4.x86_64.rpm | size : 1.3M , sha256 : c070f1e8ec137a655abf3f8dbc452f3f0ad170312b1f961759d55c6d2f4c99b0 , build time : Wed, 13 May 2026 09:58:20 UTC
+  
+httpd-2.4.67-1.ph4.x86_64.rpm | size : 1.7M , sha256 : e174e337381b3bb58b731a60496c0cf09668840ba2c628a1dd0d4fddc34432a6 , build time : Wed, 13 May 2026 10:05:49 UTC
+  
+httpd-devel-2.4.67-1.ph4.x86_64.rpm | size : 180K , sha256 : cba548fac2f5e93a6da60441b2c709e19328bb3ce05e6499d476d273963461e5 , build time : Wed, 13 May 2026 10:05:49 UTC
+  
+httpd-docs-2.4.67-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 2d68de0a14b0111e5cc11f89c9989e85d70c03770f2e0c076200e6efd8aff144 , build time : Wed, 13 May 2026 10:05:49 UTC
+  
+httpd-tools-2.4.67-1.ph4.x86_64.rpm | size : 24K , sha256 : d6947ed3629968bbbe7aecb95edbaef6ff40997c6b3cc6ed9039a330a9708774 , build time : Wed, 13 May 2026 10:05:49 UTC
   
 python3-3.10.20-1.ph4.x86_64.rpm | size : 1.4M , sha256 : b534e5f970e3e3b631f0b82db0b461d99f6aa0679810be354c71e057f83d433d , build time : Wed, 13 May 2026 09:50:56 UTC
   

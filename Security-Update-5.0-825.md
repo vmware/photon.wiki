@@ -33,7 +33,7 @@ protobuf - ['[CVE-2026-0994](https://nvd.nist.gov/vuln/detail/CVE-2026-0994)']
   
 linux - ['[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)']
   
-libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
+libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)', '[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)']
 
 ### Moderate
   

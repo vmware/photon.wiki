@@ -23,11 +23,11 @@ Updates of ['gnutls'] packages of Photon OS have been released.
 
 ### Critical
   
-gnutls - ['[BDSA-2026-8695](https://nvd.nist.gov/vuln/detail/BDSA-2026-8695)', '[BDSA-2026-8687](https://nvd.nist.gov/vuln/detail/BDSA-2026-8687)', '[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)', '[BDSA-2026-8632](https://nvd.nist.gov/vuln/detail/BDSA-2026-8632)', '[CVE-2026-42010](https://nvd.nist.gov/vuln/detail/CVE-2026-42010)']
+gnutls - ['[BDSA-2026-8695](https://nvd.nist.gov/vuln/detail/BDSA-2026-8695)', '[BDSA-2026-8632](https://nvd.nist.gov/vuln/detail/BDSA-2026-8632)', '[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)', '[CVE-2026-42010](https://nvd.nist.gov/vuln/detail/CVE-2026-42010)', '[BDSA-2026-8687](https://nvd.nist.gov/vuln/detail/BDSA-2026-8687)']
 
 ### Important
   
-gnutls - ['[BDSA-2026-8649](https://nvd.nist.gov/vuln/detail/BDSA-2026-8649)', '[BDSA-2026-8694](https://nvd.nist.gov/vuln/detail/BDSA-2026-8694)', '[BDSA-2026-8636](https://nvd.nist.gov/vuln/detail/BDSA-2026-8636)', '[BDSA-2026-8691](https://nvd.nist.gov/vuln/detail/BDSA-2026-8691)']
+gnutls - ['[BDSA-2026-8691](https://nvd.nist.gov/vuln/detail/BDSA-2026-8691)', '[BDSA-2026-8649](https://nvd.nist.gov/vuln/detail/BDSA-2026-8649)', '[BDSA-2026-8636](https://nvd.nist.gov/vuln/detail/BDSA-2026-8636)', '[BDSA-2026-8694](https://nvd.nist.gov/vuln/detail/BDSA-2026-8694)']
 
 ## Solution
   

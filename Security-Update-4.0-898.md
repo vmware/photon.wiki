@@ -27,7 +27,7 @@ ImageMagick - ['[CVE-2025-53014](https://nvd.nist.gov/vuln/detail/CVE-2025-53014
 
 ### Important
   
-ImageMagick - ['[CVE-2025-53015](https://nvd.nist.gov/vuln/detail/CVE-2025-53015)', '[CVE-2025-53019](https://nvd.nist.gov/vuln/detail/CVE-2025-53019)', '[CVE-2025-43965](https://nvd.nist.gov/vuln/detail/CVE-2025-43965)', '[CVE-2025-55212](https://nvd.nist.gov/vuln/detail/CVE-2025-55212)', '[CVE-2025-55298](https://nvd.nist.gov/vuln/detail/CVE-2025-55298)', '[CVE-2025-62171](https://nvd.nist.gov/vuln/detail/CVE-2025-62171)', '[CVE-2025-57803](https://nvd.nist.gov/vuln/detail/CVE-2025-57803)', '[CVE-2025-55154](https://nvd.nist.gov/vuln/detail/CVE-2025-55154)']
+ImageMagick - ['[CVE-2025-53019](https://nvd.nist.gov/vuln/detail/CVE-2025-53019)', '[CVE-2025-43965](https://nvd.nist.gov/vuln/detail/CVE-2025-43965)', '[CVE-2025-55154](https://nvd.nist.gov/vuln/detail/CVE-2025-55154)', '[CVE-2025-62171](https://nvd.nist.gov/vuln/detail/CVE-2025-62171)', '[CVE-2025-57803](https://nvd.nist.gov/vuln/detail/CVE-2025-57803)', '[CVE-2025-55298](https://nvd.nist.gov/vuln/detail/CVE-2025-55298)', '[CVE-2025-53015](https://nvd.nist.gov/vuln/detail/CVE-2025-53015)', '[CVE-2025-55212](https://nvd.nist.gov/vuln/detail/CVE-2025-55212)']
 
 ### Moderate
   
