@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['redis', 'linux', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'redis', 'linux-aws', 'linux-secure', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
-  
 linux - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
+  
+redis - ['[CVE-2022-31144](https://nvd.nist.gov/vuln/detail/CVE-2022-31144)']
   
 linux-aws - ['[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)']
   
@@ -39,8 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-5.10.118-14.ph4.x86_64.rpm | size : 30M , sha256 : e640ae6d689e90b5a1efc65f91b56774863f49ae37edb38e09351ae850d1f2ea , build time : Tue, 16 Aug 2022 18:47:56 UTC
   
@@ -91,6 +89,8 @@ linux-secure-devel-5.10.118-10.ph4.x86_64.rpm | size : 12M , sha256 : 89e8ae9eee
 linux-secure-docs-5.10.118-10.ph4.x86_64.rpm | size : 7.8M , sha256 : 90015e5aec6c963f34876595ae2c4d9d4703e0cfb08640384349ebb13c0bdd20 , build time : Tue, 16 Aug 2022 16:59:59 UTC
   
 linux-tools-5.10.118-14.ph4.x86_64.rpm | size : 1.7M , sha256 : 5d36fb8d064c67b9140371ad7c4c3138516d49fe014a4d99f950b5fe41fdf826 , build time : Tue, 16 Aug 2022 17:00:04 UTC
+  
+redis-7.0.0-3.ph4.x86_64.rpm | size : 1.5M , sha256 : ed29631bc0bfb45654194645d8c40b2959414f3d862077e74eb554f95ca9d9c0 , build time : Tue, 16 Aug 2022 16:59:56 UTC
   
 linux-aws-5.10.118-10.ph4.x86_64.rpm | size : 23M , sha256 : dc0b1f6c7c7fbc707fae19e10c06bda04e9b6fd655f9514ab17240102716625b , build time : Tue, 16 Aug 2022 17:00:01 UTC
   

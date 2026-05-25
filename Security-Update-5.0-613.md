@@ -23,7 +23,7 @@ Updates of ['mariadb'] packages of Photon OS have been released.
 
 ### Moderate
   
-mariadb - ['[CVE-2023-52968](https://nvd.nist.gov/vuln/detail/CVE-2023-52968)', '[CVE-2023-52969](https://nvd.nist.gov/vuln/detail/CVE-2023-52969)', '[CVE-2023-52970](https://nvd.nist.gov/vuln/detail/CVE-2023-52970)']
+mariadb - ['[CVE-2023-52970](https://nvd.nist.gov/vuln/detail/CVE-2023-52970)', '[CVE-2023-52969](https://nvd.nist.gov/vuln/detail/CVE-2023-52969)', '[CVE-2023-52968](https://nvd.nist.gov/vuln/detail/CVE-2023-52968)']
 
 ## Solution
   

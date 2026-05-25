@@ -35,7 +35,7 @@ ruby - ['[CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)']
   
 elfutils - ['[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)', '[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)']
   
-binutils - ['[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)']
+binutils - ['[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
 
 ## Solution
   
