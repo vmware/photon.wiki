@@ -18,38 +18,38 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'wireshark', 'linux-rt', 'procps-ng', 'go'] packages of Photon OS have been released.
+Updates of ['go', 'wireshark', 'linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt', 'procps-ng'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
+wireshark - ['[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)', '[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)']
   
-linux-aws - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
+linux - ['[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
   
-linux-secure - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
+linux-aws - ['[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
   
-linux-esx - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
+linux-secure - ['[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
   
-wireshark - ['[CVE-2023-4513](https://nvd.nist.gov/vuln/detail/CVE-2023-4513)', '[CVE-2023-4511](https://nvd.nist.gov/vuln/detail/CVE-2023-4511)']
+linux-esx - ['[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
   
-linux-rt - ['[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)']
+linux-rt - ['[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)', '[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)', '[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)', '[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)', '[CVE-2023-3609](https://nvd.nist.gov/vuln/detail/CVE-2023-3609)', '[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)', '[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)', '[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)']
 
 ### Moderate
   
-linux - ['[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
-  
-linux-aws - ['[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
-  
-linux-secure - ['[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
-  
-linux-esx - ['[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+go - ['[CVE-2023-29406](https://nvd.nist.gov/vuln/detail/CVE-2023-29406)', '[CVE-2023-29409](https://nvd.nist.gov/vuln/detail/CVE-2023-29409)']
   
 wireshark - ['[CVE-2023-2906](https://nvd.nist.gov/vuln/detail/CVE-2023-2906)']
   
-linux-rt - ['[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+linux - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
   
-go - ['[CVE-2023-29406](https://nvd.nist.gov/vuln/detail/CVE-2023-29406)', '[CVE-2023-29409](https://nvd.nist.gov/vuln/detail/CVE-2023-29409)']
+linux-aws - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+  
+linux-secure - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+  
+linux-esx - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
+  
+linux-rt - ['[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)', '[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)', '[CVE-2022-20166](https://nvd.nist.gov/vuln/detail/CVE-2022-20166)', '[CVE-2023-3117](https://nvd.nist.gov/vuln/detail/CVE-2023-3117)']
 
 ### Low
   
@@ -61,6 +61,14 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+go-1.20.7-1.ph3.x86_64.rpm | size : 96M , sha256 : 7a8a85621bc2fbb73af54e244f48440f12c8570312a349f04e45cc6c889729c4 , build time : Tue, 05 Sep 2023 15:30:23 UTC
+  
+go-md2man-2.0.0-22.ph3.x86_64.rpm | size : 812K , sha256 : fd0d2850420ae37851e0911d64fb4c843e1e2bb2f303a4366901cd5aa7c1fd4e , build time : Tue, 05 Sep 2023 15:32:19 UTC
+  
+wireshark-3.6.16-1.ph3.x86_64.rpm | size : 31M , sha256 : be57e9ad49be144651836ddf5dbfe62f27537d961a29dc9a8afb6187062d19e3 , build time : Tue, 05 Sep 2023 15:28:21 UTC
+  
+wireshark-devel-3.6.16-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 7b8c132996c4ffb1985d6fea1437807606fa63a59e94ab14e5f5454649fcf813 , build time : Tue, 05 Sep 2023 15:28:21 UTC
   
 linux-4.19.292-2.ph3.x86_64.rpm | size : 23M , sha256 : ff366701abfe38f9d9c2318d72b587477c8926750a6df7c4bc1473e76c77d974 , build time : Tue, 05 Sep 2023 17:05:28 UTC
   
@@ -182,10 +190,6 @@ linux-esx-docs-4.19.292-1.ph3.x86_64.rpm | size : 8.3M , sha256 : f1ee3fc07457a9
   
 linux-esx-hmacgen-4.19.292-1.ph3.x86_64.rpm | size : 48K , sha256 : 2565d39af08e76ff7da2841b59648b4fbb1e87a78d488777691054fd95b2abd8 , build time : Tue, 05 Sep 2023 15:41:05 UTC
   
-wireshark-3.6.16-1.ph3.x86_64.rpm | size : 31M , sha256 : be57e9ad49be144651836ddf5dbfe62f27537d961a29dc9a8afb6187062d19e3 , build time : Tue, 05 Sep 2023 15:28:21 UTC
-  
-wireshark-devel-3.6.16-1.ph3.x86_64.rpm | size : 1.1M , sha256 : 7b8c132996c4ffb1985d6fea1437807606fa63a59e94ab14e5f5454649fcf813 , build time : Tue, 05 Sep 2023 15:28:21 UTC
-  
 linux-rt-4.19.292-2.ph3.x86_64.rpm | size : 21M , sha256 : 241df1a4c29b071d5ca22b036f64f4716fae0d4d14de9a2a06fcbd9f7f00dce6 , build time : Tue, 05 Sep 2023 17:05:38 UTC
   
 linux-rt-devel-4.19.292-2.ph3.x86_64.rpm | size : 13M , sha256 : ab1a01aae3d30f105a3781ec7198967a286f16d8c0a4356e3bc55daf8096455d , build time : Tue, 05 Sep 2023 16:20:32 UTC
@@ -225,7 +229,3 @@ procps-ng-3.3.15-4.ph3.x86_64.rpm | size : 568K , sha256 : 56177b77d206ff32c9f4b
 procps-ng-devel-3.3.15-4.ph3.x86_64.rpm | size : 28K , sha256 : f1e90a9f060e57414f2f2f2c690efd4cc9b2b4d09de3543abf65c165d0a5479d , build time : Tue, 05 Sep 2023 15:22:07 UTC
   
 procps-ng-lang-3.3.15-4.ph3.x86_64.rpm | size : 240K , sha256 : bfa6b40c9e1740cac5a018c9de7465d176af8e23edfad7dc7e331ea19a3b9611 , build time : Tue, 05 Sep 2023 15:22:07 UTC
-  
-go-1.20.7-1.ph3.x86_64.rpm | size : 96M , sha256 : 7a8a85621bc2fbb73af54e244f48440f12c8570312a349f04e45cc6c889729c4 , build time : Tue, 05 Sep 2023 15:30:23 UTC
-  
-go-md2man-2.0.0-22.ph3.x86_64.rpm | size : 812K , sha256 : fd0d2850420ae37851e0911d64fb4c843e1e2bb2f303a4366901cd5aa7c1fd4e , build time : Tue, 05 Sep 2023 15:32:19 UTC

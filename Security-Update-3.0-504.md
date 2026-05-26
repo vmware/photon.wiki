@@ -18,22 +18,22 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'nodejs', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['nodejs', 'linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2023-26607](https://nvd.nist.gov/vuln/detail/CVE-2023-26607)']
-  
-linux-aws - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
-  
-linux-secure - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
-  
-linux-esx - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
-  
 nodejs - ['[CVE-2022-43548](https://nvd.nist.gov/vuln/detail/CVE-2022-43548)']
   
-linux-rt - ['[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
+linux - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)', '[CVE-2023-26607](https://nvd.nist.gov/vuln/detail/CVE-2023-26607)']
+  
+linux-aws - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+  
+linux-secure - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+  
+linux-esx - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)']
+  
+linux-rt - ['[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)', '[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)', '[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
 
 ### Moderate
   
@@ -57,6 +57,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+nodejs-16.18.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 5992487914674486d80cf55e682a9a8c0bf201edfa31b9567c855edd158d911e , build time : Sat, 17 Dec 2022 03:35:55 UTC
+  
+nodejs-devel-16.18.1-1.ph3.x86_64.rpm | size : 648K , sha256 : 32aab117b0cda03676f3ef18d0c338f87395d902197c497c81f06ac7379f5bf1 , build time : Sat, 17 Dec 2022 03:35:55 UTC
   
 linux-4.19.268-2.ph3.x86_64.rpm | size : 23M , sha256 : f2e581cdabfd252d6465d9f6bb25579a51712b03821c2e6605bab05f97f04b2a , build time : Sat, 17 Dec 2022 05:12:39 UTC
   
@@ -165,10 +169,6 @@ linux-esx-devel-4.19.268-2.ph3.x86_64.rpm | size : 13M , sha256 : 82abc9616f2b32
 linux-esx-docs-4.19.268-2.ph3.x86_64.rpm | size : 8.3M , sha256 : a88ad86c9188723aa13f55979855cd7e31fdcd9262cabc0f3370557713cbb94e , build time : Sat, 17 Dec 2022 03:30:29 UTC
   
 linux-esx-hmacgen-4.19.268-2.ph3.x86_64.rpm | size : 48K , sha256 : 3824284d17a5f16adbf6dd9cb65992ffeedaf4041d6f9c818adf3bfb65caa0f4 , build time : Sat, 17 Dec 2022 03:30:29 UTC
-  
-nodejs-16.18.1-1.ph3.x86_64.rpm | size : 32M , sha256 : 5992487914674486d80cf55e682a9a8c0bf201edfa31b9567c855edd158d911e , build time : Sat, 17 Dec 2022 03:35:55 UTC
-  
-nodejs-devel-16.18.1-1.ph3.x86_64.rpm | size : 648K , sha256 : 32aab117b0cda03676f3ef18d0c338f87395d902197c497c81f06ac7379f5bf1 , build time : Sat, 17 Dec 2022 03:35:55 UTC
   
 linux-rt-4.19.268-1.ph3.x86_64.rpm | size : 21M , sha256 : 40d52a9b7dd49104fc3dac4192c6e79eee7ad10751257cd033fc66422a724e1e , build time : Sat, 17 Dec 2022 05:12:41 UTC
   

@@ -23,15 +23,15 @@ Updates of ['linux', 'openssl', 'linux-secure', 'linux-esx', 'linux-rt'] package
 
 ### Moderate
   
-linux - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-52528](https://nvd.nist.gov/vuln/detail/CVE-2023-52528)', '[CVE-2023-52877](https://nvd.nist.gov/vuln/detail/CVE-2023-52877)', '[CVE-2023-52872](https://nvd.nist.gov/vuln/detail/CVE-2023-52872)']
+linux - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-52528](https://nvd.nist.gov/vuln/detail/CVE-2023-52528)', '[CVE-2023-52877](https://nvd.nist.gov/vuln/detail/CVE-2023-52877)', '[CVE-2023-52872](https://nvd.nist.gov/vuln/detail/CVE-2023-52872)']
   
 openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
   
-linux-secure - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+linux-secure - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
   
-linux-esx - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+linux-esx - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
   
-linux-rt - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+linux-rt - ['[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)']
 
 ## Solution
   

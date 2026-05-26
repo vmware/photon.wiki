@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'glib', 'linux-aws', 'openldap', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['linux', 'glib', 'openldap', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ linux - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
   
 glib - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2021-27219](https://nvd.nist.gov/vuln/detail/CVE-2021-27219)']
   
-linux-aws - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
-  
 openldap - ['[CVE-2021-27212](https://nvd.nist.gov/vuln/detail/CVE-2021-27212)']
+  
+linux-aws - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
   
 linux-secure - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
   
@@ -39,15 +39,15 @@ linux-rt - ['[CVE-2021-26930](https://nvd.nist.gov/vuln/detail/CVE-2021-26930)']
 
 ### Moderate
   
-linux - ['[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)', '[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)']
+linux - ['[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)', '[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)']
   
-linux-aws - ['[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)', '[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)']
+linux-aws - ['[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)', '[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)']
   
-linux-secure - ['[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)', '[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)']
+linux-secure - ['[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)', '[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)']
   
-linux-esx - ['[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)', '[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)']
+linux-esx - ['[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)', '[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)']
   
-linux-rt - ['[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)', '[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)']
+linux-rt - ['[CVE-2021-26932](https://nvd.nist.gov/vuln/detail/CVE-2021-26932)', '[CVE-2021-26931](https://nvd.nist.gov/vuln/detail/CVE-2021-26931)']
 
 ## Solution
   
@@ -122,6 +122,8 @@ glib-devel-2.58.0-6.ph3.x86_64.rpm | size : 3.1M , sha256 : efd27706c4cd99b0e862
   
 glib-schemas-2.58.0-6.ph3.x86_64.rpm | size : 40K , sha256 : ce3e2091904592e4df04be1e44c2e49f97ba0a6b51a8e3960a90ddd8968814f9 , build time : Tue, 02 Mar 2021 02:21:16 UTC
   
+openldap-2.4.57-2.ph3.x86_64.rpm | size : 888K , sha256 : eaa82195a00497370481058fb16c96241ce153245d626aefb30b5acec27a16bf , build time : Tue, 02 Mar 2021 02:30:51 UTC
+  
 linux-aws-4.19.177-1.ph3.x86_64.rpm | size : 17M , sha256 : a064257fca01f0eea347395e5d0b2309ce36414810133ffd80171a62f601d44a , build time : Tue, 02 Mar 2021 03:03:25 UTC
   
 linux-aws-devel-4.19.177-1.ph3.x86_64.rpm | size : 16M , sha256 : 19087de7b6236bc2795f653ee297d9a45bdccd5f4f6bb421dc3ef1427ba6e630 , build time : Tue, 02 Mar 2021 03:03:25 UTC
@@ -135,8 +137,6 @@ linux-aws-hmacgen-4.19.177-1.ph3.x86_64.rpm | size : 24K , sha256 : 80c7b1e01b34
 linux-aws-oprofile-4.19.177-1.ph3.x86_64.rpm | size : 36K , sha256 : 82abb2d697efc76beab889649d919e2a0febdb92fe2ff40728cf1c2a1d7b85b5 , build time : Tue, 02 Mar 2021 03:03:25 UTC
   
 linux-aws-sound-4.19.177-1.ph3.x86_64.rpm | size : 244K , sha256 : 581a6161a1df15040ef6a65e7d24cd6fa401305724fb7666da325f06ee7937da , build time : Tue, 02 Mar 2021 03:03:25 UTC
-  
-openldap-2.4.57-2.ph3.x86_64.rpm | size : 888K , sha256 : eaa82195a00497370481058fb16c96241ce153245d626aefb30b5acec27a16bf , build time : Tue, 02 Mar 2021 02:30:51 UTC
   
 linux-secure-4.19.177-1.ph3.x86_64.rpm | size : 23M , sha256 : 928cec0debc9576b68fcbd80ba5e80a0d849af5519f0492a93fb69bc2ee1ce3a , build time : Tue, 02 Mar 2021 04:11:28 UTC
   

@@ -18,42 +18,42 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'linux-aws', 'openssl', 'harfbuzz', 'linux-secure', 'linux-esx', 'containerd', 'gnutls', 'telegraf', 'bindutils', 'linux-rt', 'python3', 'kafka'] packages of Photon OS have been released.
+Updates of ['containerd', 'linux', 'linux-aws', 'openssl', 'linux-secure', 'kafka', 'bindutils', 'linux-esx', 'linux-rt', 'python3', 'telegraf', 'gnutls', 'harfbuzz'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux - ['[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)']
   
-openssl - ['[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)', '[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', '[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)']
+openssl - ['[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', '[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)', '[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)']
   
-harfbuzz - ['[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)']
+kafka - ['[CVE-2023-25194](https://nvd.nist.gov/vuln/detail/CVE-2023-25194)']
+  
+bindutils - ['[CVE-2022-3924](https://nvd.nist.gov/vuln/detail/CVE-2022-3924)', '[CVE-2022-3736](https://nvd.nist.gov/vuln/detail/CVE-2022-3736)', '[CVE-2022-3094](https://nvd.nist.gov/vuln/detail/CVE-2022-3094)']
   
 gnutls - ['[CVE-2023-0361](https://nvd.nist.gov/vuln/detail/CVE-2023-0361)']
   
-bindutils - ['[CVE-2022-3094](https://nvd.nist.gov/vuln/detail/CVE-2022-3094)', '[CVE-2022-3736](https://nvd.nist.gov/vuln/detail/CVE-2022-3736)', '[CVE-2022-3924](https://nvd.nist.gov/vuln/detail/CVE-2022-3924)']
-  
-kafka - ['[CVE-2023-25194](https://nvd.nist.gov/vuln/detail/CVE-2023-25194)']
+harfbuzz - ['[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)']
 
 ### Moderate
   
-linux - ['[CVE-2021-44879](https://nvd.nist.gov/vuln/detail/CVE-2021-44879)', '[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)', '[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)', '[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)', '[CVE-2022-3303](https://nvd.nist.gov/vuln/detail/CVE-2022-3303)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)', '[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)']
+containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
   
-linux-aws - ['[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)', '[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)']
+linux - ['[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)', '[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)', '[CVE-2022-3303](https://nvd.nist.gov/vuln/detail/CVE-2022-3303)', '[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)', '[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)', '[CVE-2021-44879](https://nvd.nist.gov/vuln/detail/CVE-2021-44879)']
+  
+linux-aws - ['[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)', '[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)']
   
 openssl - ['[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)']
   
-linux-secure - ['[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)', '[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)']
+linux-secure - ['[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)', '[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)']
   
-linux-esx - ['[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)', '[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)']
+linux-esx - ['[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)', '[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)']
   
-containerd - ['[CVE-2022-23471](https://nvd.nist.gov/vuln/detail/CVE-2022-23471)']
-  
-telegraf - ['[CVE-2022-40716](https://nvd.nist.gov/vuln/detail/CVE-2022-40716)']
-  
-linux-rt - ['[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)', '[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)']
+linux-rt - ['[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)', '[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)', '[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)']
   
 python3 - ['[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)']
+  
+telegraf - ['[CVE-2022-40716](https://nvd.nist.gov/vuln/detail/CVE-2022-40716)']
 
 ## Solution
   
@@ -61,6 +61,12 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-aws', 'linux-secure', 'linux-esx', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+containerd-1.6.8-2.ph3.x86_64.rpm | size : 28M , sha256 : 46f9987f1c85b6c5036519bbb851b90df16dbc0772960970779b6fb5139e2e03 , build time : Sun, 26 Feb 2023 02:46:50 UTC
+  
+containerd-doc-1.6.8-2.ph3.x86_64.rpm | size : 20K , sha256 : ab140f7ec9e52d08ffbffbe446c92efce51242089a21c8667c670d13786b0856 , build time : Sun, 26 Feb 2023 02:46:50 UTC
+  
+containerd-extras-1.6.8-2.ph3.x86_64.rpm | size : 14M , sha256 : 43c33c856b6b635a78b46c7d5ef8a67d4b87e7b41a71f11dd6376be7faa8bc5e , build time : Sun, 26 Feb 2023 02:46:50 UTC
   
 linux-4.19.272-1.ph3.x86_64.rpm | size : 23M , sha256 : 0ec17cddb157ff349ca37079e1f77a5d5279ed586043b72e33eea92b640b5203 , build time : Sun, 26 Feb 2023 04:02:08 UTC
   
@@ -160,10 +166,6 @@ openssl-devel-1.0.2zg-1.ph3.x86_64.rpm | size : 3.2M , sha256 : d4404af754dc3f54
   
 openssl-perl-1.0.2zg-1.ph3.x86_64.rpm | size : 16K , sha256 : 81a0133ffc102c4a6c8105ea226a8da69fe68abdf3d15c8dfe689a50118e5d06 , build time : Sun, 26 Feb 2023 02:27:39 UTC
   
-harfbuzz-7.0.1-1.ph3.x86_64.rpm | size : 1.3M , sha256 : cc78216392b5af0f9fee5dc3f6800cd589096ce380434a1ed43cee66958fece4 , build time : Sun, 26 Feb 2023 02:36:40 UTC
-  
-harfbuzz-devel-7.0.1-1.ph3.x86_64.rpm | size : 400K , sha256 : f26f3d0b39bb118bd763c5e201db6ba6f84e718e8a2c47ae979362ede5d5000e , build time : Sun, 26 Feb 2023 02:36:40 UTC
-  
 linux-secure-4.19.272-1.ph3.x86_64.rpm | size : 24M , sha256 : 36f05f93be47fc28614e38bb2bcc44ca7b5ed138748d99d9facb550699d68cce , build time : Sun, 26 Feb 2023 04:00:31 UTC
   
 linux-secure-devel-4.19.272-1.ph3.x86_64.rpm | size : 13M , sha256 : 71ec62200e3f67f1c859017325b63417a519d3cdbf3508f4bea56891aae5c6a8 , build time : Sun, 26 Feb 2023 03:09:16 UTC
@@ -174,6 +176,10 @@ linux-secure-hmacgen-4.19.272-1.ph3.x86_64.rpm | size : 36K , sha256 : f268847d5
   
 linux-secure-lkcm-4.19.272-1.ph3.x86_64.rpm | size : 36K , sha256 : 69ac8edec6d917ea69b5ab510b530e79ea0ebe9c7472944649518a52de6b6c39 , build time : Sun, 26 Feb 2023 03:09:16 UTC
   
+kafka-3.4.0-1.ph3.x86_64.rpm | size : 106M , sha256 : 282f273cdc8dff601c864ae4683079bb8993d7e1a0a95a540e5ae502401ba419 , build time : Sun, 26 Feb 2023 02:46:42 UTC
+  
+bindutils-9.16.38-1.ph3.x86_64.rpm | size : 4.8M , sha256 : 78a77ffe2acf63d0a239a12aa90effca34e59c052a9553bb484fac1536bcf7b0 , build time : Sun, 26 Feb 2023 02:38:32 UTC
+  
 linux-esx-4.19.272-1.ph3.x86_64.rpm | size : 11M , sha256 : 6cfa7d58564004e68352756d3d0679ee990695ea1b68baac1d1b09be6d9885d0 , build time : Sun, 26 Feb 2023 04:01:02 UTC
   
 linux-esx-devel-4.19.272-1.ph3.x86_64.rpm | size : 13M , sha256 : ab29fe050da1aa02f6b5aaba207b8e81dbcfede38034a08b182aa3eb9c4d1a71 , build time : Sun, 26 Feb 2023 03:06:28 UTC
@@ -181,22 +187,6 @@ linux-esx-devel-4.19.272-1.ph3.x86_64.rpm | size : 13M , sha256 : ab29fe050da1aa
 linux-esx-docs-4.19.272-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 41d7576f99f4d19eb93cd3c766e2cfbfb37154c9419ff20e637d3907af75fef6 , build time : Sun, 26 Feb 2023 03:06:28 UTC
   
 linux-esx-hmacgen-4.19.272-1.ph3.x86_64.rpm | size : 48K , sha256 : dd96db8cc73b46149a454f56735a3654c45b93c57b53ef0d45036bb89ff78710 , build time : Sun, 26 Feb 2023 03:06:28 UTC
-  
-containerd-1.6.8-2.ph3.x86_64.rpm | size : 28M , sha256 : 46f9987f1c85b6c5036519bbb851b90df16dbc0772960970779b6fb5139e2e03 , build time : Sun, 26 Feb 2023 02:46:50 UTC
-  
-containerd-doc-1.6.8-2.ph3.x86_64.rpm | size : 20K , sha256 : ab140f7ec9e52d08ffbffbe446c92efce51242089a21c8667c670d13786b0856 , build time : Sun, 26 Feb 2023 02:46:50 UTC
-  
-containerd-extras-1.6.8-2.ph3.x86_64.rpm | size : 14M , sha256 : 43c33c856b6b635a78b46c7d5ef8a67d4b87e7b41a71f11dd6376be7faa8bc5e , build time : Sun, 26 Feb 2023 02:46:50 UTC
-  
-gnutls-3.6.16-4.ph3.x86_64.rpm | size : 1.5M , sha256 : e2feb8025f85efd32161ec37916a4a514c6fec72b84686776fa05b29d2e46ae5 , build time : Sun, 26 Feb 2023 02:43:37 UTC
-  
-gnutls-debuginfo-3.6.16-4.ph3.x86_64.rpm | size : 5.8M , sha256 : 1b46dd955ea67501e6f8c6a5224a42e18ce25ea02c88337fc44402bc0e3c6d08 , build time : Sun, 26 Feb 2023 02:43:37 UTC
-  
-gnutls-devel-3.6.16-4.ph3.x86_64.rpm | size : 1.2M , sha256 : d4757440673433bb6758017d3078005ae08a87aac91ac82915645b9662242421 , build time : Sun, 26 Feb 2023 02:43:37 UTC
-  
-telegraf-1.25.2-1.ph3.x86_64.rpm | size : 43M , sha256 : 8089ce56d8c4a7470013244cf703eb7e3c771ceb3acde04e71504041460cb456 , build time : Sun, 26 Feb 2023 03:00:49 UTC
-  
-bindutils-9.16.38-1.ph3.x86_64.rpm | size : 4.8M , sha256 : 78a77ffe2acf63d0a239a12aa90effca34e59c052a9553bb484fac1536bcf7b0 , build time : Sun, 26 Feb 2023 02:38:32 UTC
   
 linux-rt-4.19.272-1.ph3.x86_64.rpm | size : 21M , sha256 : 25efbb9e29caf1a9103f34fb42679995f61665184bdb73c0bb2615d02a62dee6 , build time : Sun, 26 Feb 2023 04:00:25 UTC
   
@@ -238,4 +228,14 @@ python3-tools-3.7.5-25.ph3.x86_64.rpm | size : 16K , sha256 : 0ed1f8395df9c133fe
   
 python3-xml-3.7.5-25.ph3.x86_64.rpm | size : 100K , sha256 : c7412084c6720b793af2aaace8497fdb625415131d90cc0e6528eac1fd9642b4 , build time : Sun, 26 Feb 2023 02:32:11 UTC
   
-kafka-3.4.0-1.ph3.x86_64.rpm | size : 106M , sha256 : 282f273cdc8dff601c864ae4683079bb8993d7e1a0a95a540e5ae502401ba419 , build time : Sun, 26 Feb 2023 02:46:42 UTC
+telegraf-1.25.2-1.ph3.x86_64.rpm | size : 43M , sha256 : 8089ce56d8c4a7470013244cf703eb7e3c771ceb3acde04e71504041460cb456 , build time : Sun, 26 Feb 2023 03:00:49 UTC
+  
+gnutls-3.6.16-4.ph3.x86_64.rpm | size : 1.5M , sha256 : e2feb8025f85efd32161ec37916a4a514c6fec72b84686776fa05b29d2e46ae5 , build time : Sun, 26 Feb 2023 02:43:37 UTC
+  
+gnutls-debuginfo-3.6.16-4.ph3.x86_64.rpm | size : 5.8M , sha256 : 1b46dd955ea67501e6f8c6a5224a42e18ce25ea02c88337fc44402bc0e3c6d08 , build time : Sun, 26 Feb 2023 02:43:37 UTC
+  
+gnutls-devel-3.6.16-4.ph3.x86_64.rpm | size : 1.2M , sha256 : d4757440673433bb6758017d3078005ae08a87aac91ac82915645b9662242421 , build time : Sun, 26 Feb 2023 02:43:37 UTC
+  
+harfbuzz-7.0.1-1.ph3.x86_64.rpm | size : 1.3M , sha256 : cc78216392b5af0f9fee5dc3f6800cd589096ce380434a1ed43cee66958fece4 , build time : Sun, 26 Feb 2023 02:36:40 UTC
+  
+harfbuzz-devel-7.0.1-1.ph3.x86_64.rpm | size : 400K , sha256 : f26f3d0b39bb118bd763c5e201db6ba6f84e718e8a2c47ae979362ede5d5000e , build time : Sun, 26 Feb 2023 02:36:40 UTC

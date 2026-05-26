@@ -18,26 +18,26 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['python3', 'systemd', 'httpd'] packages of Photon OS have been released.
+Updates of ['systemd', 'httpd', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)']
+httpd - ['[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)', '[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)']
 
 ### Important
   
-python3 - ['[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)', '[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)']
+httpd - ['[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2024-47252](https://nvd.nist.gov/vuln/detail/CVE-2024-47252)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)']
   
-httpd - ['[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)', '[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2024-47252](https://nvd.nist.gov/vuln/detail/CVE-2024-47252)']
+python3 - ['[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)']
 
 ### Moderate
   
-python3 - ['[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)']
-  
-systemd - ['[CVE-2026-40225](https://nvd.nist.gov/vuln/detail/CVE-2026-40225)', '[CVE-2026-40226](https://nvd.nist.gov/vuln/detail/CVE-2026-40226)']
+systemd - ['[CVE-2026-40226](https://nvd.nist.gov/vuln/detail/CVE-2026-40226)', '[CVE-2026-40225](https://nvd.nist.gov/vuln/detail/CVE-2026-40225)']
   
 httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)']
+  
+python3 - ['[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)']
 
 ### Low
   
@@ -49,22 +49,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-python3-3.10.20-1.ph4.x86_64.rpm | size : 1.4M , sha256 : b534e5f970e3e3b631f0b82db0b461d99f6aa0679810be354c71e057f83d433d , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-curses-3.10.20-1.ph4.x86_64.rpm | size : 64K , sha256 : ee204c4330fb7f5beb23fd43bd5a424e864631955de4d47376a81d2e42c529ce , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-devel-3.10.20-1.ph4.x86_64.rpm | size : 192K , sha256 : dabfaa4fd85d5da20ff89bcea2b09f9e6e1cbd960b23229be505dcd9b6b924e4 , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-libs-3.10.20-1.ph4.x86_64.rpm | size : 8.1M , sha256 : ab122d4526ea40772fb983f32c9226a8ded03ce331f6577d60100dab461708f7 , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-macros-3.10.20-1.ph4.noarch.rpm | size : 20K , sha256 : 73f9e0211be59ae0b2d53814929a6cf3cc73cb8371ad9219789d9b715e02431b , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-test-3.10.20-1.ph4.x86_64.rpm | size : 3.2M , sha256 : 8beeabf763871322cd4004829884008c77b382c4065a7f1e3ba3411a27011d32 , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-tools-3.10.20-1.ph4.x86_64.rpm | size : 152K , sha256 : b90ce12d8fdf0e6caf517ede508890fe731b5468c76ade35aee0cd26118af2e2 , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-python3-xml-3.10.20-1.ph4.x86_64.rpm | size : 100K , sha256 : 18b776a72cf237e1420506b2822c4bee13b2409e9024e84f307c01fdc1bf2a6d , build time : Wed, 13 May 2026 09:50:56 UTC
   
 systemd-247.13-20.ph4.x86_64.rpm | size : 3.6M , sha256 : 527aaddd25855bf3ce3f14cd1ba6ab7a6516593dac84beb72471a178965a0c4e , build time : Wed, 13 May 2026 09:58:20 UTC
   
@@ -93,3 +77,19 @@ httpd-devel-2.4.67-1.ph4.x86_64.rpm | size : 180K , sha256 : cba548fac2f5e93a6da
 httpd-docs-2.4.67-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 2d68de0a14b0111e5cc11f89c9989e85d70c03770f2e0c076200e6efd8aff144 , build time : Wed, 13 May 2026 10:05:49 UTC
   
 httpd-tools-2.4.67-1.ph4.x86_64.rpm | size : 24K , sha256 : d6947ed3629968bbbe7aecb95edbaef6ff40997c6b3cc6ed9039a330a9708774 , build time : Wed, 13 May 2026 10:05:49 UTC
+  
+python3-3.10.20-1.ph4.x86_64.rpm | size : 1.4M , sha256 : b534e5f970e3e3b631f0b82db0b461d99f6aa0679810be354c71e057f83d433d , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-curses-3.10.20-1.ph4.x86_64.rpm | size : 64K , sha256 : ee204c4330fb7f5beb23fd43bd5a424e864631955de4d47376a81d2e42c529ce , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-devel-3.10.20-1.ph4.x86_64.rpm | size : 192K , sha256 : dabfaa4fd85d5da20ff89bcea2b09f9e6e1cbd960b23229be505dcd9b6b924e4 , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-libs-3.10.20-1.ph4.x86_64.rpm | size : 8.1M , sha256 : ab122d4526ea40772fb983f32c9226a8ded03ce331f6577d60100dab461708f7 , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-macros-3.10.20-1.ph4.noarch.rpm | size : 20K , sha256 : 73f9e0211be59ae0b2d53814929a6cf3cc73cb8371ad9219789d9b715e02431b , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-test-3.10.20-1.ph4.x86_64.rpm | size : 3.2M , sha256 : 8beeabf763871322cd4004829884008c77b382c4065a7f1e3ba3411a27011d32 , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-tools-3.10.20-1.ph4.x86_64.rpm | size : 152K , sha256 : b90ce12d8fdf0e6caf517ede508890fe731b5468c76ade35aee0cd26118af2e2 , build time : Wed, 13 May 2026 09:50:56 UTC
+  
+python3-xml-3.10.20-1.ph4.x86_64.rpm | size : 100K , sha256 : 18b776a72cf237e1420506b2822c4bee13b2409e9024e84f307c01fdc1bf2a6d , build time : Wed, 13 May 2026 09:50:56 UTC
