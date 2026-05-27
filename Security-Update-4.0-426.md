@@ -27,11 +27,11 @@ git-lfs - ['[CVE-2020-27955](https://nvd.nist.gov/vuln/detail/CVE-2020-27955)']
 
 ### Important
   
-binutils-aarch64-linux-gnu - ['[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)', '[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)']
+binutils-aarch64-linux-gnu - ['[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)', '[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)']
 
 ### Moderate
   
-binutils-aarch64-linux-gnu - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)']
+binutils-aarch64-linux-gnu - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)', '[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)']
   
 curl - ['[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)']
   
