@@ -27,11 +27,11 @@ netkit-telnet - ['[CVE-2020-10188](https://nvd.nist.gov/vuln/detail/CVE-2020-101
 
 ### Important
   
-libsoup - ['[CVE-2025-12105](https://nvd.nist.gov/vuln/detail/CVE-2025-12105)', '[CVE-2025-11021](https://nvd.nist.gov/vuln/detail/CVE-2025-11021)']
+libsoup - ['[CVE-2025-11021](https://nvd.nist.gov/vuln/detail/CVE-2025-11021)', '[CVE-2025-12105](https://nvd.nist.gov/vuln/detail/CVE-2025-12105)']
 
 ### Moderate
   
-libsoup - ['[CVE-2025-4969](https://nvd.nist.gov/vuln/detail/CVE-2025-4969)', '[CVE-2025-4476](https://nvd.nist.gov/vuln/detail/CVE-2025-4476)']
+libsoup - ['[CVE-2025-4476](https://nvd.nist.gov/vuln/detail/CVE-2025-4476)', '[CVE-2025-4969](https://nvd.nist.gov/vuln/detail/CVE-2025-4969)']
   
 glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
 
