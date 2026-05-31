@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-1024
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2026-05-23
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['gnutls'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 gnutls - ['[BDSA-2026-8696](https://nvd.nist.gov/vuln/detail/BDSA-2026-8696)']
 

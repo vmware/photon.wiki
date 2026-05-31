@@ -18,26 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
+linux-rt - ['[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
   
-linux - ['[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
-  
-linux-aws - ['[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
+linux - ['[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
   
 linux-secure - ['[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)']
   
-linux-esx - ['[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
+linux-aws - ['[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
+  
+linux-esx - ['[CVE-2024-43858](https://nvd.nist.gov/vuln/detail/CVE-2024-43858)', '[CVE-2024-42285](https://nvd.nist.gov/vuln/detail/CVE-2024-42285)', '[CVE-2024-27397](https://nvd.nist.gov/vuln/detail/CVE-2024-27397)', '[CVE-2024-42301](https://nvd.nist.gov/vuln/detail/CVE-2024-42301)', '[CVE-2024-42271](https://nvd.nist.gov/vuln/detail/CVE-2024-42271)', '[CVE-2024-42284](https://nvd.nist.gov/vuln/detail/CVE-2024-42284)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 linux-rt-4.19.320-1.ph3.x86_64.rpm | size : 21M , sha256 : 19b0b690c6ca64b0fd0918f5df75f64cc5710a05ba13ae01d23bf2568cf3d601 , build time : Tue, 27 Aug 2024 21:29:39 UTC
@@ -168,6 +168,16 @@ linux-secure-lkcm-4.19.320-1.ph3.x86_64.rpm | size : 44K , sha256 : e1653381a23a
   
 linux-tools-4.19.320-1.ph3.x86_64.rpm | size : 9.8M , sha256 : a7dc0d32bffbc793141a9b5622ad3c0977166a027652cd966653ff9799851d61 , build time : Tue, 27 Aug 2024 21:01:50 UTC
   
+linux-secure-4.19.320-1.ph3.x86_64.rpm | size : 24M , sha256 : 3db47d52dbfc44e78a7c4b562fdd0e15160b918e975dde208f034d0afeb8f19b , build time : Tue, 27 Aug 2024 21:29:39 UTC
+  
+linux-secure-devel-4.19.320-1.ph3.x86_64.rpm | size : 13M , sha256 : b5a645d035e016b5cf0f6d05cc959bfcf0ff6a95c935ec9b4684815f2a0155d4 , build time : Tue, 27 Aug 2024 20:59:15 UTC
+  
+linux-secure-docs-4.19.320-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 0516025b4edce94f7f2a31fe2adb8bf34b6286ece3af4106df4671acbd8a7b23 , build time : Tue, 27 Aug 2024 20:59:15 UTC
+  
+linux-secure-hmacgen-4.19.320-1.ph3.x86_64.rpm | size : 40K , sha256 : 5a8b02530e07547710537b3c73de45d808f013965c6baf8b8cb5d2e46bd38856 , build time : Tue, 27 Aug 2024 20:59:15 UTC
+  
+linux-secure-lkcm-4.19.320-1.ph3.x86_64.rpm | size : 44K , sha256 : e1653381a23a9643dd7cc7f44d189b3bed7c5c431b76fabd0c3187106b6f9bd0 , build time : Tue, 27 Aug 2024 20:59:15 UTC
+  
 linux-aws-4.19.320-1.ph3.x86_64.rpm | size : 17M , sha256 : c438d24e935c636638e1b46d223c555da588ff9fdb08526fc2f45b21bef425dd , build time : Tue, 27 Aug 2024 20:58:37 UTC
   
 linux-aws-devel-4.19.320-1.ph3.x86_64.rpm | size : 13M , sha256 : 0c38b9ffc240ec53fbea91b5f59529cc9586830fefd6266acdf85aaea601c4db , build time : Tue, 27 Aug 2024 20:58:37 UTC
@@ -181,16 +191,6 @@ linux-aws-hmacgen-4.19.320-1.ph3.x86_64.rpm | size : 36K , sha256 : ed7e951c8e4a
 linux-aws-oprofile-4.19.320-1.ph3.x86_64.rpm | size : 48K , sha256 : ba75878665b340dbd12377437b1ef3df9f3cd2b575a318cf3228963a6d05661d , build time : Tue, 27 Aug 2024 20:58:37 UTC
   
 linux-aws-sound-4.19.320-1.ph3.x86_64.rpm | size : 264K , sha256 : 1cfe7db0ee3aaeeca3b8883dee32e50dd899d8c13988957d0bcc72a7afc6c9dc , build time : Tue, 27 Aug 2024 20:58:37 UTC
-  
-linux-secure-4.19.320-1.ph3.x86_64.rpm | size : 24M , sha256 : 3db47d52dbfc44e78a7c4b562fdd0e15160b918e975dde208f034d0afeb8f19b , build time : Tue, 27 Aug 2024 21:29:39 UTC
-  
-linux-secure-devel-4.19.320-1.ph3.x86_64.rpm | size : 13M , sha256 : b5a645d035e016b5cf0f6d05cc959bfcf0ff6a95c935ec9b4684815f2a0155d4 , build time : Tue, 27 Aug 2024 20:59:15 UTC
-  
-linux-secure-docs-4.19.320-1.ph3.x86_64.rpm | size : 8.3M , sha256 : 0516025b4edce94f7f2a31fe2adb8bf34b6286ece3af4106df4671acbd8a7b23 , build time : Tue, 27 Aug 2024 20:59:15 UTC
-  
-linux-secure-hmacgen-4.19.320-1.ph3.x86_64.rpm | size : 40K , sha256 : 5a8b02530e07547710537b3c73de45d808f013965c6baf8b8cb5d2e46bd38856 , build time : Tue, 27 Aug 2024 20:59:15 UTC
-  
-linux-secure-lkcm-4.19.320-1.ph3.x86_64.rpm | size : 44K , sha256 : e1653381a23a9643dd7cc7f44d189b3bed7c5c431b76fabd0c3187106b6f9bd0 , build time : Tue, 27 Aug 2024 20:59:15 UTC
   
 linux-esx-4.19.320-1.ph3.x86_64.rpm | size : 12M , sha256 : 7e2f1c4de2144bce413208fbefd9e18808f288d92eac15fd56ca70da70bc1d02 , build time : Tue, 27 Aug 2024 21:31:26 UTC
   
