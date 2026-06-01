@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['postgresql', 'file', 'gnutls', 'PyYAML', 'gnupg'] packages of Photon OS have been released.
+Updates of ['postgresql', 'file', 'gnutls', 'gnupg', 'PyYAML'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -67,10 +67,10 @@ gnutls-debuginfo-3.6.13-1.ph3.x86_64.rpm | size : 6.0M , sha256 : 4c46fb10624632
   
 gnutls-devel-3.6.13-1.ph3.x86_64.rpm | size : 1.2M , sha256 : 7e576a98c2b8862e2a4debb728ba04ddbb59ec72007812e529faf77893adf3bc , build time : Tue, 14 Apr 2020 09:17:20 UTC
   
-PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 , build time : Tue, 14 Apr 2020 09:04:35 UTC
-  
-PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC
-  
 gnupg-2.2.18-1.ph3.x86_64.rpm | size : 4.1M , sha256 : 13facbc1dbfb6f3092e9aa0b16ac696704143317f3b6ca40b51d044ec70ed474 , build time : Tue, 14 Apr 2020 09:09:26 UTC
   
 gnupg-debuginfo-2.2.18-1.ph3.x86_64.rpm | size : 8.2M , sha256 : 93de2efc230dde2c7ecf18cf09fb3d6048695500acdedb2e6964e6828aedbed9 , build time : Tue, 14 Apr 2020 09:09:26 UTC
+  
+PyYAML-3.13-5.ph3.x86_64.rpm | size : 208K , sha256 : 7f0e7d9bdb1636b7d1336ac47193e7056337a3ec350d305332d36f6ad6e7d828 , build time : Tue, 14 Apr 2020 09:04:35 UTC
+  
+PyYAML-debuginfo-3.13-5.ph3.x86_64.rpm | size : 540K , sha256 : 2c5ee1b4172432bfdb2548a45bacda3ead1f50f58a279ff3d1a5fa7b06c9a9d0 , build time : Tue, 14 Apr 2020 09:04:35 UTC
