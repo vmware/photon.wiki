@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libtiff', 'coredns', 'glibc'] packages of Photon OS have been released.
+Updates of ['libtiff', 'glibc', 'coredns'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 libtiff - ['[CVE-2025-61144](https://nvd.nist.gov/vuln/detail/CVE-2025-61144)']
   
-coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
+glibc - ['[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)', '[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)']
   
-glibc - ['[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)', '[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)']
+coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
 
 ### Moderate
   
@@ -44,8 +44,6 @@ libtiff-4.5.1-11.ph4.x86_64.rpm | size : 380K , sha256 : d806dd21d2659f8011b107b
   
 libtiff-devel-4.5.1-11.ph4.x86_64.rpm | size : 856K , sha256 : 77bd956c213f7be168bac98e16206beffce7e6f77d6aee61f26ef867f745df77 , build time : Mon, 23 Mar 2026 09:53:11 UTC
   
-coredns-1.11.1-11.ph4.x86_64.rpm | size : 12M , sha256 : 0291b2094a52c32920faef8fb0e4535be96d8b742910da28c5a13787330bb9bb , build time : Mon, 23 Mar 2026 09:53:14 UTC
-  
 glibc-2.32-22.ph4.x86_64.rpm | size : 3.2M , sha256 : 204034e9e588003c7df09e7a3ebbc8265ee38118b2dfed2852468fac9d84b20a , build time : Mon, 23 Mar 2026 09:50:23 UTC
   
 glibc-devel-2.32-22.ph4.x86_64.rpm | size : 1.9M , sha256 : c86b4b52288c5e7bdf77b7ed588ca077f7b1eca4865729fa157d3b189427ebe6 , build time : Mon, 23 Mar 2026 09:50:23 UTC
@@ -59,3 +57,5 @@ glibc-lang-2.32-22.ph4.x86_64.rpm | size : 724K , sha256 : b9fda76541936b27e3b05
 glibc-nscd-2.32-22.ph4.x86_64.rpm | size : 80K , sha256 : 3f6cc6ab2d0d7f3f4b0c048029135c9d7a0729517430dedaa59c243e6568322b , build time : Mon, 23 Mar 2026 09:50:23 UTC
   
 glibc-tools-2.32-22.ph4.x86_64.rpm | size : 344K , sha256 : c4d352cdada437dd86cad5a796c831820112d3e0d4ee821b3e7e35d468cb3ed3 , build time : Mon, 23 Mar 2026 09:50:23 UTC
+  
+coredns-1.11.1-11.ph4.x86_64.rpm | size : 12M , sha256 : 0291b2094a52c32920faef8fb0e4535be96d8b742910da28c5a13787330bb9bb , build time : Mon, 23 Mar 2026 09:53:14 UTC

@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['python2', 'unbound', 'openjdk8', 'sudo', 'subversion', 'httpd'] packages of Photon OS have been released.
+Updates of ['python2', 'unbound', 'openjdk8', 'subversion', 'httpd', 'sudo'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,17 +29,17 @@ httpd - ['[CVE-2019-10082](https://nvd.nist.gov/vuln/detail/CVE-2019-10082)']
   
 unbound - ['[CVE-2019-16866](https://nvd.nist.gov/vuln/detail/CVE-2019-16866)']
   
-sudo - ['[CVE-2019-14287](https://nvd.nist.gov/vuln/detail/CVE-2019-14287)']
-  
-subversion - ['[CVE-2019-0203](https://nvd.nist.gov/vuln/detail/CVE-2019-0203)', '[CVE-2018-11803](https://nvd.nist.gov/vuln/detail/CVE-2018-11803)']
+subversion - ['[CVE-2018-11803](https://nvd.nist.gov/vuln/detail/CVE-2018-11803)', '[CVE-2019-0203](https://nvd.nist.gov/vuln/detail/CVE-2019-0203)']
   
 httpd - ['[CVE-2019-10081](https://nvd.nist.gov/vuln/detail/CVE-2019-10081)']
+  
+sudo - ['[CVE-2019-14287](https://nvd.nist.gov/vuln/detail/CVE-2019-14287)']
 
 ### Moderate
   
 python2 - ['[CVE-2019-16935](https://nvd.nist.gov/vuln/detail/CVE-2019-16935)']
   
-openjdk8 - ['[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)']
+openjdk8 - ['[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)']
   
 subversion - ['[CVE-2018-11782](https://nvd.nist.gov/vuln/detail/CVE-2018-11782)']
   
@@ -47,7 +47,7 @@ httpd - ['[CVE-2019-10098](https://nvd.nist.gov/vuln/detail/CVE-2019-10098)', '[
 
 ### Low
   
-openjdk8 - ['[CVE-2019-2786](https://nvd.nist.gov/vuln/detail/CVE-2019-2786)', '[CVE-2019-2766](https://nvd.nist.gov/vuln/detail/CVE-2019-2766)', '[CVE-2019-2818](https://nvd.nist.gov/vuln/detail/CVE-2019-2818)', '[CVE-2019-2842](https://nvd.nist.gov/vuln/detail/CVE-2019-2842)']
+openjdk8 - ['[CVE-2019-2842](https://nvd.nist.gov/vuln/detail/CVE-2019-2842)', '[CVE-2019-2818](https://nvd.nist.gov/vuln/detail/CVE-2019-2818)', '[CVE-2019-2766](https://nvd.nist.gov/vuln/detail/CVE-2019-2766)', '[CVE-2019-2786](https://nvd.nist.gov/vuln/detail/CVE-2019-2786)']
 
 ## Solution
   
@@ -85,10 +85,6 @@ openjdk8-sample-1.8.0.222-1.ph3.x86_64.rpm | size : 464K , sha256 : e02b266594c6
   
 openjdk8-src-1.8.0.222-1.ph3.x86_64.rpm | size : 47M , sha256 : 38cce5a145f9813617417ae07329ebb9574318cff28255146b6c345018babbac , build time : Thu, 17 Oct 2019 18:45:56 UTC
   
-sudo-1.8.23-2.ph3.x86_64.rpm | size : 1.3M , sha256 : 027aa4e856612a1642a85309d78847cec9848fb3d908ebcc19ddbb051b2bd683 , build time : Thu, 17 Oct 2019 18:36:37 UTC
-  
-sudo-debuginfo-1.8.23-2.ph3.x86_64.rpm | size : 956K , sha256 : 1b9ac5d3f6a484418c53fd1fedeb5e76833f6e20ead0ffb87e9486797bb205e7 , build time : Thu, 17 Oct 2019 18:36:37 UTC
-  
 subversion-1.10.2-5.ph3.x86_64.rpm | size : 2.9M , sha256 : 1fd0e2b617f3e3f1a87d801e29382ee7b09e000e8ff4dc588a3a10dd03da8e46 , build time : Thu, 17 Oct 2019 18:35:44 UTC
   
 subversion-debuginfo-1.10.2-5.ph3.x86_64.rpm | size : 13M , sha256 : 55dc7c0584e676aaa4278abe13e832a0b2fa4663de327070bc475d3018aff1e4 , build time : Thu, 17 Oct 2019 18:35:44 UTC
@@ -106,3 +102,7 @@ httpd-devel-2.4.41-1.ph3.x86_64.rpm | size : 196K , sha256 : 88170c23dcfddac5a8a
 httpd-docs-2.4.41-1.ph3.x86_64.rpm | size : 5.4M , sha256 : 4e98350e320ae77f15736d02f65d2e0294d31380f1e61d7335b9dee5c0db0fb6 , build time : Thu, 17 Oct 2019 18:32:35 UTC
   
 httpd-tools-2.4.41-1.ph3.x86_64.rpm | size : 20K , sha256 : 6abd482ccc1c7d326e1093f78ffb9402599846bf3eac99bb3b4204dbd7075b73 , build time : Thu, 17 Oct 2019 18:32:35 UTC
+  
+sudo-1.8.23-2.ph3.x86_64.rpm | size : 1.3M , sha256 : 027aa4e856612a1642a85309d78847cec9848fb3d908ebcc19ddbb051b2bd683 , build time : Thu, 17 Oct 2019 18:36:37 UTC
+  
+sudo-debuginfo-1.8.23-2.ph3.x86_64.rpm | size : 956K , sha256 : 1b9ac5d3f6a484418c53fd1fedeb5e76833f6e20ead0ffb87e9486797bb205e7 , build time : Thu, 17 Oct 2019 18:36:37 UTC

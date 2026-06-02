@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libtasn1', 'linux', 'python3-tornado', 'gnupg', 'net-snmp'] packages of Photon OS have been released.
+Updates of ['libtasn1', 'linux', 'net-snmp', 'gnupg', 'python3-tornado'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,9 +31,9 @@ libtasn1 - ['[CVE-2025-13151](https://nvd.nist.gov/vuln/detail/CVE-2025-13151)']
   
 linux - ['[CVE-2025-68188](https://nvd.nist.gov/vuln/detail/CVE-2025-68188)']
   
-python3-tornado - ['[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)', '[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)']
-  
 gnupg - ['[CVE-2025-68973](https://nvd.nist.gov/vuln/detail/CVE-2025-68973)']
+  
+python3-tornado - ['[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)', '[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)']
 
 ## Solution
   
@@ -76,12 +76,12 @@ linux-secure-docs-5.10.247-9.ph4.x86_64.rpm | size : 7.9M , sha256 : 5db453fd17f
   
 linux-tools-5.10.247-9.ph4.x86_64.rpm | size : 1.7M , sha256 : 2ca2794913851b0d2a52f75e1b0c1fbc787f70a9ad1d9e77433e2e98c2d18bbe , build time : Tue, 13 Jan 2026 14:51:33 UTC
   
-python3-tornado-6.0.4-6.ph4.x86_64.rpm | size : 636K , sha256 : 2f5fe8d7c1b4d6e139ba4e3b5d0965ba47bb019d97cd402c04bff75e3614698d , build time : Tue, 13 Jan 2026 14:51:12 UTC
-  
-gnupg-2.2.23-5.ph4.x86_64.rpm | size : 2.4M , sha256 : 11428f2dcc1c7503e387c9d62374a6e77352a5886dd32380ecaf7b957a389230 , build time : Tue, 13 Jan 2026 14:51:30 UTC
-  
 net-snmp-5.8-13.ph4.x86_64.rpm | size : 2.1M , sha256 : 8f6503c803c1836a9a4524ebe6276bba6068d40cede6ccdfdfe69011974c81d3 , build time : Tue, 13 Jan 2026 14:51:30 UTC
   
 net-snmp-devel-5.8-13.ph4.x86_64.rpm | size : 664K , sha256 : 3fa3ab449462f7642b0f57dcfc29bbac306f645bd56b9174098e5489928242ff , build time : Tue, 13 Jan 2026 14:51:30 UTC
   
 net-snmp-perl-5.8-13.ph4.x86_64.rpm | size : 132K , sha256 : 18b3ed4cc2af4f3066083187f1541f7529918e4a4933b60dd1f130600bfa1438 , build time : Tue, 13 Jan 2026 14:51:30 UTC
+  
+gnupg-2.2.23-5.ph4.x86_64.rpm | size : 2.4M , sha256 : 11428f2dcc1c7503e387c9d62374a6e77352a5886dd32380ecaf7b957a389230 , build time : Tue, 13 Jan 2026 14:51:30 UTC
+  
+python3-tornado-6.0.4-6.ph4.x86_64.rpm | size : 636K , sha256 : 2f5fe8d7c1b4d6e139ba4e3b5d0965ba47bb019d97cd402c04bff75e3614698d , build time : Tue, 13 Jan 2026 14:51:12 UTC
