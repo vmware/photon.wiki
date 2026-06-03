@@ -29,7 +29,7 @@ chromium - ['[CVE-2026-5281](https://nvd.nist.gov/vuln/detail/CVE-2026-5281)']
 
 ### Moderate
   
-python3 - ['[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-11468](https://nvd.nist.gov/vuln/detail/CVE-2025-11468)', '[CVE-2025-15282](https://nvd.nist.gov/vuln/detail/CVE-2025-15282)', '[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)']
+python3 - ['[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-15282](https://nvd.nist.gov/vuln/detail/CVE-2025-15282)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-11468](https://nvd.nist.gov/vuln/detail/CVE-2025-11468)']
 
 ## Solution
   

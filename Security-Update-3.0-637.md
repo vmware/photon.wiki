@@ -18,20 +18,20 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['iperf', 'gdb', 'nxtgn-openssl', 'haproxy'] packages of Photon OS have been released.
+Updates of ['gdb', 'iperf', 'nxtgn-openssl', 'haproxy'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-iperf - ['[CVE-2023-38403](https://nvd.nist.gov/vuln/detail/CVE-2023-38403)']
-  
 gdb - ['[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)']
+  
+iperf - ['[CVE-2023-38403](https://nvd.nist.gov/vuln/detail/CVE-2023-38403)']
   
 haproxy - ['[CVE-2023-40225](https://nvd.nist.gov/vuln/detail/CVE-2023-40225)']
 
 ### Moderate
   
-gdb - ['[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)']
+gdb - ['[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
   
 nxtgn-openssl - ['[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)']
 
@@ -41,11 +41,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+gdb-10.1-4.ph3.x86_64.rpm | size : 4.7M , sha256 : 098c43c6813a23be36140a9e5156b0b4607d55c4619881c8527a28f0d6943c2e , build time : Tue, 22 Aug 2023 17:11:36 UTC
+  
 iperf-3.14-1.ph3.x86_64.rpm | size : 200K , sha256 : bd98e4a520fbca69ca521b61458ac9d64db8abab2c78f6232134a77aa9614ea9 , build time : Tue, 22 Aug 2023 17:09:06 UTC
   
 iperf-doc-3.14-1.ph3.x86_64.rpm | size : 16K , sha256 : 1012032dd72edef859f868a059c7b6fda52949de9586fa05748021d8cfbc9bd6 , build time : Tue, 22 Aug 2023 17:09:06 UTC
-  
-gdb-10.1-4.ph3.x86_64.rpm | size : 4.7M , sha256 : 098c43c6813a23be36140a9e5156b0b4607d55c4619881c8527a28f0d6943c2e , build time : Tue, 22 Aug 2023 17:11:36 UTC
   
 nxtgn-openssl-1.1.1o-8.ph3.x86_64.rpm | size : 1.9M , sha256 : 29bbb374ee8d1a9d53e70e33bb5909cd88fba0506b0dbded5e6beeca31c349a3 , build time : Tue, 22 Aug 2023 17:15:20 UTC
   
