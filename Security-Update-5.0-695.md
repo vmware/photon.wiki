@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'wireshark'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'wireshark', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -55,6 +55,10 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601158009.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601158009.ph5.x86_64.rpm | size : 456K , sha256 : b40bfef732f4e892c734c103e06207c66f956e287a048fb60c1bf6e253ddcc14 , build time : Sun, 30 Nov 2025 08:12:59 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601158009.ph5.x86_64.rpm | size : 12K , sha256 : 25db937879f9a38e74747c9b261b91903990911ff28506524384079e448004c0 , build time : Sun, 30 Nov 2025 08:12:59 UTC
+  
+wireshark-4.2.12-3.ph5.x86_64.rpm | size : 29M , sha256 : 05124d27ad8e2893c71d3b4b722e47e85e713d555feac30f8c8ed924182c3f26 , build time : Sun, 30 Nov 2025 07:39:57 UTC
+  
+wireshark-devel-4.2.12-3.ph5.x86_64.rpm | size : 116K , sha256 : 366d7bad8dabd5897cd299a3e38f1adf4375145dbcb809946b7f347ac233b2f7 , build time : Sun, 30 Nov 2025 07:39:57 UTC
   
 linux-6.1.158-9.ph5.x86_64.rpm | size : 46M , sha256 : 2d6600bce0b8269d3d5455650ad336f89bb6a738d9097d82929bce7e67d4cdca , build time : Sun, 30 Nov 2025 07:40:35 UTC
   
@@ -155,7 +159,3 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601158009.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.158-9.ph5.x86_64.rpm | size : 80K , sha256 : 71bc69992f21745ba93a2e954ec9e7062aeb2e314f0a33da006015e3fe40a211 , build time : Sun, 30 Nov 2025 07:40:35 UTC
   
 linux-tools-6.1.158-9.ph5.x86_64.rpm | size : 2.1M , sha256 : 91be74df578897cb6876b91d346aec2242cf0206a5899bffd68868b2a86f1998 , build time : Sun, 30 Nov 2025 07:40:35 UTC
-  
-wireshark-4.2.12-3.ph5.x86_64.rpm | size : 29M , sha256 : 05124d27ad8e2893c71d3b4b722e47e85e713d555feac30f8c8ed924182c3f26 , build time : Sun, 30 Nov 2025 07:39:57 UTC
-  
-wireshark-devel-4.2.12-3.ph5.x86_64.rpm | size : 116K , sha256 : 366d7bad8dabd5897cd299a3e38f1adf4375145dbcb809946b7f347ac233b2f7 , build time : Sun, 30 Nov 2025 07:39:57 UTC

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'rsync', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -30,6 +30,8 @@ linux - ['[CVE-2026-43083](https://nvd.nist.gov/vuln/detail/CVE-2026-43083)']
 ### Important
   
 linux-esx - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)']
+  
+rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
   
 linux - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)']
 
@@ -75,6 +77,8 @@ linux-esx-drivers-intel-iavf-docs-4.13.16-1.0612087005.ph5.x86_64.rpm | size : 2
 linux-esx-drivers-intel-ice-2.3.10-1.0612087005.ph5.x86_64.rpm | size : 476K , sha256 : d3bd64a234eea381869e4c696410c78c740e737339b0b6cdbe7c1eeb1eca448f , build time : Tue, 02 Jun 2026 11:00:22 UTC
   
 linux-esx-drivers-intel-ice-docs-2.3.10-1.0612087005.ph5.x86_64.rpm | size : 52K , sha256 : 37128558e99f50a490413a9c0cfb5d9d285dc8275c88beb68b588562ee4ff3d8 , build time : Tue, 02 Jun 2026 11:00:22 UTC
+  
+rsync-3.4.1-3.ph5.x86_64.rpm | size : 340K , sha256 : 72230b912a1ab009c6c4f8c73ee967e930feb7a6e120fb26b2ff0ca2e5d655a9 , build time : Tue, 02 Jun 2026 07:52:18 UTC
   
 linux-6.1.174-2.ph5.x86_64.rpm | size : 46M , sha256 : 15dde40d444f95d0aa9a1adfc197db16db2d689234b594c56552988669a0c7ed , build time : Tue, 02 Jun 2026 07:52:19 UTC
   

@@ -23,17 +23,17 @@ Updates of ['linux-esx', 'protobuf', 'linux'] packages of Photon OS have been re
 
 ### Critical
   
-linux-esx - ['[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)', '[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)']
+linux-esx - ['[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)', '[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)']
   
-linux - ['[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)', '[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)']
+linux - ['[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)', '[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)']
 
 ### Important
   
-linux-esx - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)']
+linux-esx - ['[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)']
   
 protobuf - ['[CVE-2026-6409](https://nvd.nist.gov/vuln/detail/CVE-2026-6409)']
   
-linux - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)']
+linux - ['[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)']
 
 ## Solution
   

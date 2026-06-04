@@ -18,24 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['salt3', 'nxtgn-openssl', 'go', 'openssl', 'openldap'] packages of Photon OS have been released.
+Updates of ['openldap', 'salt3', 'nxtgn-openssl', 'openssl', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-salt3 - ['[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
+salt3 - ['[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
 
 ### Important
   
-salt3 - ['[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)']
+openldap - ['[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)', '[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)']
+  
+salt3 - ['[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)']
   
 nxtgn-openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   
-go - ['[CVE-2021-3115](https://nvd.nist.gov/vuln/detail/CVE-2021-3115)']
-  
 openssl - ['[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)']
   
-openldap - ['[CVE-2020-36228](https://nvd.nist.gov/vuln/detail/CVE-2020-36228)', '[CVE-2020-36224](https://nvd.nist.gov/vuln/detail/CVE-2020-36224)', '[CVE-2020-36230](https://nvd.nist.gov/vuln/detail/CVE-2020-36230)', '[CVE-2020-36223](https://nvd.nist.gov/vuln/detail/CVE-2020-36223)', '[CVE-2020-36221](https://nvd.nist.gov/vuln/detail/CVE-2020-36221)', '[CVE-2020-36222](https://nvd.nist.gov/vuln/detail/CVE-2020-36222)', '[CVE-2020-36225](https://nvd.nist.gov/vuln/detail/CVE-2020-36225)', '[CVE-2020-36229](https://nvd.nist.gov/vuln/detail/CVE-2020-36229)', '[CVE-2020-36227](https://nvd.nist.gov/vuln/detail/CVE-2020-36227)', '[CVE-2020-36226](https://nvd.nist.gov/vuln/detail/CVE-2020-36226)']
+go - ['[CVE-2021-3115](https://nvd.nist.gov/vuln/detail/CVE-2021-3115)']
 
 ### Moderate
   
@@ -54,6 +54,8 @@ openssl - ['[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+openldap-2.4.57-1.ph3.x86_64.rpm | size : 888K , sha256 : 7230957a2eaae1c56adf81fc5f343ebf62503ab980057e003c20d7e246c4dd6d , build time : Fri, 26 Feb 2021 12:04:22 UTC
   
 salt3-2019.2.8-3.ph3.noarch.rpm | size : 14M , sha256 : 39d51931f65657428c2374725033190c3e3a3a5909d6b23dade4a5c811041c9b , build time : Fri, 26 Feb 2021 12:04:50 UTC
   
@@ -81,10 +83,6 @@ nxtgn-openssl-devel-1.1.1j-1.ph3.x86_64.rpm | size : 2.1M , sha256 : 196def3ce7f
   
 nxtgn-openssl-perl-1.1.1j-1.ph3.x86_64.rpm | size : 16K , sha256 : c163f406a553a93c1f84d7596b83821896de70ce3fa4c5778d80fbcb69791e41 , build time : Fri, 26 Feb 2021 12:08:57 UTC
   
-go-1.13.15-3.ph3.x86_64.rpm | size : 119M , sha256 : 613a4f9d995dd3e824ab5d51773c65dbaaa5279811d0af489f0f3a47ecca9cc9 , build time : Fri, 26 Feb 2021 12:08:29 UTC
-  
-go-md2man-2.0.0-4.ph3.x86_64.rpm | size : 880K , sha256 : 8cacd4d5b02cfe10fb1a92544d02e1a651edf439ba374d5bb9c1124a6f809314 , build time : Fri, 26 Feb 2021 12:10:45 UTC
-  
 openssl-1.0.2y-1.ph3.x86_64.rpm | size : 2.1M , sha256 : d869874a92afc8d929db322b5ac151dec56d69a5052f27b1860af11f3f4ce32c , build time : Fri, 26 Feb 2021 12:01:43 UTC
   
 openssl-c_rehash-1.0.2y-1.ph3.x86_64.rpm | size : 16K , sha256 : 12b7e385fd02f27f6cd910e829253ff34e0c23c79de24a8d99662d37adfe8553 , build time : Fri, 26 Feb 2021 12:01:43 UTC
@@ -93,4 +91,6 @@ openssl-devel-1.0.2y-1.ph3.x86_64.rpm | size : 3.2M , sha256 : 7370ca939073fc9e1
   
 openssl-perl-1.0.2y-1.ph3.x86_64.rpm | size : 16K , sha256 : e4eea8edb3dd806b03ec15d86316949fa1f7baf1094589b85fdc9ec60b64651d , build time : Fri, 26 Feb 2021 12:01:43 UTC
   
-openldap-2.4.57-1.ph3.x86_64.rpm | size : 888K , sha256 : 7230957a2eaae1c56adf81fc5f343ebf62503ab980057e003c20d7e246c4dd6d , build time : Fri, 26 Feb 2021 12:04:22 UTC
+go-1.13.15-3.ph3.x86_64.rpm | size : 119M , sha256 : 613a4f9d995dd3e824ab5d51773c65dbaaa5279811d0af489f0f3a47ecca9cc9 , build time : Fri, 26 Feb 2021 12:08:29 UTC
+  
+go-md2man-2.0.0-4.ph3.x86_64.rpm | size : 880K , sha256 : 8cacd4d5b02cfe10fb1a92544d02e1a651edf439ba374d5bb9c1124a6f809314 , build time : Fri, 26 Feb 2021 12:10:45 UTC

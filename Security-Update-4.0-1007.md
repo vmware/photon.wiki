@@ -35,7 +35,7 @@ curl - ['[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)', '[CVE
   
 libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
   
-curl - ['[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)', '[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)', '[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)']
+curl - ['[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)', '[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)', '[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)']
 
 ## Solution
   
