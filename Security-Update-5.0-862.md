@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['unbound', 'wireshark', 'python3-pip', 'expat', 'python3'] packages of Photon OS have been released.
+Updates of ['expat', 'python3', 'wireshark', 'unbound', 'python3-pip'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,15 +27,15 @@ unbound - ['[CVE-2026-33278](https://nvd.nist.gov/vuln/detail/CVE-2026-33278)', 
 
 ### Important
   
-wireshark - ['[CVE-2026-6868](https://nvd.nist.gov/vuln/detail/CVE-2026-6868)', '[CVE-2026-5654](https://nvd.nist.gov/vuln/detail/CVE-2026-5654)', '[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)', '[CVE-2026-5657](https://nvd.nist.gov/vuln/detail/CVE-2026-5657)', '[CVE-2026-7375](https://nvd.nist.gov/vuln/detail/CVE-2026-7375)']
-  
 expat - ['[CVE-2026-45186](https://nvd.nist.gov/vuln/detail/CVE-2026-45186)']
   
 python3 - ['[CVE-2026-3087](https://nvd.nist.gov/vuln/detail/CVE-2026-3087)']
+  
+wireshark - ['[CVE-2026-5654](https://nvd.nist.gov/vuln/detail/CVE-2026-5654)', '[CVE-2026-5657](https://nvd.nist.gov/vuln/detail/CVE-2026-5657)', '[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)', '[CVE-2026-7375](https://nvd.nist.gov/vuln/detail/CVE-2026-7375)', '[CVE-2026-6868](https://nvd.nist.gov/vuln/detail/CVE-2026-6868)']
 
 ### Moderate
   
-python3 - ['[CVE-2026-6357](https://nvd.nist.gov/vuln/detail/CVE-2026-6357)', '[CVE-2026-6019](https://nvd.nist.gov/vuln/detail/CVE-2026-6019)']
+python3 - ['[CVE-2026-6019](https://nvd.nist.gov/vuln/detail/CVE-2026-6019)', '[CVE-2026-6357](https://nvd.nist.gov/vuln/detail/CVE-2026-6357)']
 
 ### Low
   
@@ -46,20 +46,6 @@ python3-pip - ['[CVE-2026-3219](https://nvd.nist.gov/vuln/detail/CVE-2026-3219)'
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-unbound-1.25.1-1.ph5.x86_64.rpm | size : 932K , sha256 : 1c798335858f53666844f3bfdd9ef5cd056ad422869ad505ee814f15f8cdf38f , build time : Wed, 03 Jun 2026 08:32:39 UTC
-  
-unbound-devel-1.25.1-1.ph5.x86_64.rpm | size : 20K , sha256 : 8c090fb56b626897e75d272b45f6d1a2d90fc481032147d11b0946741f3489e6 , build time : Wed, 03 Jun 2026 08:32:39 UTC
-  
-unbound-docs-1.25.1-1.ph5.x86_64.rpm | size : 92K , sha256 : c09fce2e021a92269e57e58103c0281b319f00f7f7c28adf6b7609b19b0677b2 , build time : Wed, 03 Jun 2026 08:32:39 UTC
-  
-wireshark-4.6.6-1.ph5.x86_64.rpm | size : 30M , sha256 : 8c37d36eb46c89b2f7dbd36ceeea4e96db7164d91cea0a5010f4b81cf55c8cb2 , build time : Wed, 03 Jun 2026 08:32:23 UTC
-  
-wireshark-devel-4.6.6-1.ph5.x86_64.rpm | size : 120K , sha256 : 57d3004093b6bebf765fe58ad9ee477eb67dc90ce4e7a2a3f5d52f8c201b6965 , build time : Wed, 03 Jun 2026 08:32:23 UTC
-  
-python3-pip-26.1.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : eef7db5bbd4f9c0c6b19d5c4921ac44126f983a21e06ea2af2e057e424e1b547 , build time : Wed, 03 Jun 2026 10:44:04 UTC
-  
-python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068b7d05f611c233ffd8b0f4546d3473a588150cc55810a5cc4ea0 , build time : Wed, 03 Jun 2026 10:44:04 UTC
   
 expat-2.8.1-1.ph5.x86_64.rpm | size : 28K , sha256 : df89d7196d359dcb82eb341e98a756348db7d3937a7f0219923ba739d7bf9602 , build time : Wed, 03 Jun 2026 08:30:46 UTC
   
@@ -86,3 +72,17 @@ python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068
 python3-test-3.14.5-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 83ff25783ddfa53d08fa559bf6cf789bb3794e78f41c5c7e43f8c34ced5032d9 , build time : Wed, 03 Jun 2026 10:03:48 UTC
   
 python3-xml-3.14.5-1.ph5.x86_64.rpm | size : 108K , sha256 : ca65599bad01a0c8b9d2f2f5fdf3cc9ebe6262003db68a90ef6f94cd11ff9aa5 , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
+wireshark-4.6.6-1.ph5.x86_64.rpm | size : 30M , sha256 : 8c37d36eb46c89b2f7dbd36ceeea4e96db7164d91cea0a5010f4b81cf55c8cb2 , build time : Wed, 03 Jun 2026 08:32:23 UTC
+  
+wireshark-devel-4.6.6-1.ph5.x86_64.rpm | size : 120K , sha256 : 57d3004093b6bebf765fe58ad9ee477eb67dc90ce4e7a2a3f5d52f8c201b6965 , build time : Wed, 03 Jun 2026 08:32:23 UTC
+  
+unbound-1.25.1-1.ph5.x86_64.rpm | size : 932K , sha256 : 1c798335858f53666844f3bfdd9ef5cd056ad422869ad505ee814f15f8cdf38f , build time : Wed, 03 Jun 2026 08:32:39 UTC
+  
+unbound-devel-1.25.1-1.ph5.x86_64.rpm | size : 20K , sha256 : 8c090fb56b626897e75d272b45f6d1a2d90fc481032147d11b0946741f3489e6 , build time : Wed, 03 Jun 2026 08:32:39 UTC
+  
+unbound-docs-1.25.1-1.ph5.x86_64.rpm | size : 92K , sha256 : c09fce2e021a92269e57e58103c0281b319f00f7f7c28adf6b7609b19b0677b2 , build time : Wed, 03 Jun 2026 08:32:39 UTC
+  
+python3-pip-26.1.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : eef7db5bbd4f9c0c6b19d5c4921ac44126f983a21e06ea2af2e057e424e1b547 , build time : Wed, 03 Jun 2026 10:44:04 UTC
+  
+python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068b7d05f611c233ffd8b0f4546d3473a588150cc55810a5cc4ea0 , build time : Wed, 03 Jun 2026 10:44:04 UTC

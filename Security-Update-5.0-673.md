@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'libxml2', 'polkit', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'polkit', 'linux', 'libxml2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -59,10 +59,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601157005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601157005.ph5.x86_64.rpm | size : 456K , sha256 : bd5a5396c7f8847ee792c353d2d7f67a2471c19b9db497b040acb66002028977 , build time : Mon, 10 Nov 2025 08:13:31 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601157005.ph5.x86_64.rpm | size : 12K , sha256 : 5fe47e87ce6c15663de830decf7d8a4aea49fd7ff01e48d7abb425fb2bf8e2a6 , build time : Mon, 10 Nov 2025 08:13:31 UTC
-  
-libxml2-2.12.10-8.ph5.x86_64.rpm | size : 612K , sha256 : 420b6a4c6cd4b4ffab7f80a7330bb5925e6d2e20e8a80483f739f51aa4b4b30e , build time : Mon, 10 Nov 2025 07:44:06 UTC
-  
-libxml2-devel-2.12.10-8.ph5.x86_64.rpm | size : 372K , sha256 : da9d754fe237cc021a710550214a1e0cdc640f8b60624217434e46d9beebc998 , build time : Mon, 10 Nov 2025 07:44:06 UTC
   
 polkit-121-8.ph5.x86_64.rpm | size : 156K , sha256 : 8b8b6b64b1f467efeecadbd9df49585028d53151c2e5bbc6a933e351844c354a , build time : Mon, 10 Nov 2025 07:44:09 UTC
   
@@ -167,3 +163,7 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601157005.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.157-5.ph5.x86_64.rpm | size : 80K , sha256 : d18064076b9a689b0ed391400639a80b7d1c169f25d3b0a92f9daaaf371cf637 , build time : Mon, 10 Nov 2025 07:51:28 UTC
   
 linux-tools-6.1.157-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 5c2ed7ac5cd8fb7f2a04b4656982b3a0d05450bbd37ae720985e7377d0f7332d , build time : Mon, 10 Nov 2025 07:44:31 UTC
+  
+libxml2-2.12.10-8.ph5.x86_64.rpm | size : 612K , sha256 : 420b6a4c6cd4b4ffab7f80a7330bb5925e6d2e20e8a80483f739f51aa4b4b30e , build time : Mon, 10 Nov 2025 07:44:06 UTC
+  
+libxml2-devel-2.12.10-8.ph5.x86_64.rpm | size : 372K , sha256 : da9d754fe237cc021a710550214a1e0cdc640f8b60624217434e46d9beebc998 , build time : Mon, 10 Nov 2025 07:44:06 UTC
