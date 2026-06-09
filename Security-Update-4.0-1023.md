@@ -23,7 +23,7 @@ Updates of ['dnsmasq', 'wireshark'] packages of Photon OS have been released.
 
 ### Important
   
-dnsmasq - ['[CVE-2026-2291](https://nvd.nist.gov/vuln/detail/CVE-2026-2291)', '[CVE-2026-4892](https://nvd.nist.gov/vuln/detail/CVE-2026-4892)', '[CVE-2026-4890](https://nvd.nist.gov/vuln/detail/CVE-2026-4890)', '[CVE-2026-5172](https://nvd.nist.gov/vuln/detail/CVE-2026-5172)']
+dnsmasq - ['[CVE-2026-4890](https://nvd.nist.gov/vuln/detail/CVE-2026-4890)', '[CVE-2026-5172](https://nvd.nist.gov/vuln/detail/CVE-2026-5172)', '[CVE-2026-4892](https://nvd.nist.gov/vuln/detail/CVE-2026-4892)', '[CVE-2026-2291](https://nvd.nist.gov/vuln/detail/CVE-2026-2291)']
   
 wireshark - ['[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)']
 
