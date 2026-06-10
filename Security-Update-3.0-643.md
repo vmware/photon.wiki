@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['grub2', 'binutils', 'elfutils'] packages of Photon OS have been released.
+Updates of ['binutils', 'grub2', 'elfutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-grub2 - ['[CVE-2022-28736](https://nvd.nist.gov/vuln/detail/CVE-2022-28736)']
-  
 binutils - ['[CVE-2021-46174](https://nvd.nist.gov/vuln/detail/CVE-2021-46174)']
+  
+grub2 - ['[CVE-2022-28736](https://nvd.nist.gov/vuln/detail/CVE-2022-28736)']
 
 ### Moderate
   
@@ -37,6 +37,12 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+binutils-2.32-9.ph3.x86_64.rpm | size : 7.8M , sha256 : 8261aa4eb94cadc619d95bf76fb12f52f3a5d86d937d8c7603d4792dd0b3efa8 , build time : Fri, 01 Sep 2023 17:51:36 UTC
+  
+binutils-devel-2.32-9.ph3.x86_64.rpm | size : 936K , sha256 : 013e6731b36e6957cf8b7d7270434637e63f721bb0f8896bc82f4a2919d9349b , build time : Fri, 01 Sep 2023 17:51:36 UTC
+  
+binutils-libs-2.32-9.ph3.x86_64.rpm | size : 632K , sha256 : f942244d726e10f7d50ceb8e726a8fbeb7c01f0eb2c143633a241a01ea9e4111 , build time : Fri, 01 Sep 2023 17:51:36 UTC
+  
 grub2-2.06-8.ph3.x86_64.rpm | size : 5.9M , sha256 : e19ac8571c74082ba18380f631a6960a4d3073b91a7d0f1a75340d7f06e1e0ec , build time : Fri, 01 Sep 2023 17:55:57 UTC
   
 grub2-efi-2.06-8.ph3.x86_64.rpm | size : 1.4M , sha256 : 9898e40389d96bd5def60f0b3f5e1696e3d227693107ac67e4d42b3bd05b9180 , build time : Fri, 01 Sep 2023 17:55:57 UTC
@@ -44,12 +50,6 @@ grub2-efi-2.06-8.ph3.x86_64.rpm | size : 1.4M , sha256 : 9898e40389d96bd5def60f0
 grub2-lang-2.06-8.ph3.x86_64.rpm | size : 1.7M , sha256 : b4f2d8a148d12c338f58092da3cf4945942521b460d8aa5512f7e277c92ed2d2 , build time : Fri, 01 Sep 2023 17:55:57 UTC
   
 grub2-pc-2.06-8.ph3.x86_64.rpm | size : 1.3M , sha256 : 5180b3fc3cbdebba0e9bf625ba39cd0796d0adcb3e514c830a4d4cb86b0227dc , build time : Fri, 01 Sep 2023 17:55:57 UTC
-  
-binutils-2.32-9.ph3.x86_64.rpm | size : 7.8M , sha256 : 8261aa4eb94cadc619d95bf76fb12f52f3a5d86d937d8c7603d4792dd0b3efa8 , build time : Fri, 01 Sep 2023 17:51:36 UTC
-  
-binutils-devel-2.32-9.ph3.x86_64.rpm | size : 936K , sha256 : 013e6731b36e6957cf8b7d7270434637e63f721bb0f8896bc82f4a2919d9349b , build time : Fri, 01 Sep 2023 17:51:36 UTC
-  
-binutils-libs-2.32-9.ph3.x86_64.rpm | size : 632K , sha256 : f942244d726e10f7d50ceb8e726a8fbeb7c01f0eb2c143633a241a01ea9e4111 , build time : Fri, 01 Sep 2023 17:51:36 UTC
   
 elfutils-0.176-2.ph3.x86_64.rpm | size : 724K , sha256 : 4f86cc1870c22fb132b8afbcf0a3bb8878bbf47810f181658fde2cf23b1cf804 , build time : Fri, 01 Sep 2023 17:52:55 UTC
   

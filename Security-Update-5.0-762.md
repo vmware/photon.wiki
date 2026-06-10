@@ -18,20 +18,20 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['rubygem-faraday', 'postgresql15', 'postgresql14'] packages of Photon OS have been released.
+Updates of ['postgresql15', 'rubygem-faraday', 'postgresql14'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-postgresql15 - ['[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)']
+postgresql15 - ['[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)']
   
-postgresql14 - ['[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)']
+postgresql14 - ['[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)']
 
 ### Moderate
   
-rubygem-faraday - ['[CVE-2026-25765](https://nvd.nist.gov/vuln/detail/CVE-2026-25765)']
-  
 postgresql15 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)']
+  
+rubygem-faraday - ['[CVE-2026-25765](https://nvd.nist.gov/vuln/detail/CVE-2026-25765)']
   
 postgresql14 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)']
 
@@ -40,8 +40,6 @@ postgresql14 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-182
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-rubygem-faraday-2.14.1-1.ph5.x86_64.rpm | size : 152K , sha256 : 0f47687524e8a917f2d485824fa6d2e5da7b68e80b84c44a145121ffce71f980 , build time : Fri, 13 Feb 2026 17:52:05 UTC
   
 postgresql15-15.16-1.ph5.x86_64.rpm | size : 12K , sha256 : 03116ac7815c301df4e4ac9c0da31c2ee496f717d1c0a21e0bba7877c25d1511 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
@@ -66,6 +64,8 @@ postgresql15-plpython3-15.16-1.ph5.x86_64.rpm | size : 68K , sha256 : 7019a0ac85
 postgresql15-pltcl-15.16-1.ph5.x86_64.rpm | size : 36K , sha256 : 35464ffde684f59e4f65a32ef9deb7000969d5bfec10c1efb18576ef6624e5cd , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
 postgresql15-server-15.16-1.ph5.x86_64.rpm | size : 4.5M , sha256 : be2a2b2cab1849cbbbb3fe070808614871f61c54de88cba613bf9e6679c4a682 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+rubygem-faraday-2.14.1-1.ph5.x86_64.rpm | size : 152K , sha256 : 0f47687524e8a917f2d485824fa6d2e5da7b68e80b84c44a145121ffce71f980 , build time : Fri, 13 Feb 2026 17:52:05 UTC
   
 postgresql14-14.21-1.ph5.x86_64.rpm | size : 16K , sha256 : 1e835606bec75c49ef4d37b00046f46089c04caa922c424ecef0912e2bc92d97 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   

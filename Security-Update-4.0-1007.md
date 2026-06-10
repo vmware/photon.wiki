@@ -33,7 +33,7 @@ libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
 
 ### Moderate
   
-curl - ['[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)', '[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)']
+curl - ['[CVE-2026-5545](https://nvd.nist.gov/vuln/detail/CVE-2026-5545)', '[CVE-2026-4873](https://nvd.nist.gov/vuln/detail/CVE-2026-4873)', '[CVE-2026-6253](https://nvd.nist.gov/vuln/detail/CVE-2026-6253)', '[CVE-2026-6429](https://nvd.nist.gov/vuln/detail/CVE-2026-6429)']
   
 libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
 
