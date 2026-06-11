@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['rubygem-rdiscount', 'nodejs', 'libtiff', 'rubygem-activesupport', 'python3-PyJWT', 'python3-pyasn1'] packages of Photon OS have been released.
+Updates of ['rubygem-rdiscount', 'nodejs', 'libtiff', 'python3-pyasn1', 'python3-PyJWT', 'rubygem-activesupport'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ nodejs - ['[CVE-2026-21710](https://nvd.nist.gov/vuln/detail/CVE-2026-21710)']
   
 libtiff - ['[CVE-2026-4775](https://nvd.nist.gov/vuln/detail/CVE-2026-4775)']
   
-rubygem-activesupport - ['[CVE-2026-33176](https://nvd.nist.gov/vuln/detail/CVE-2026-33176)']
+python3-pyasn1 - ['[CVE-2026-30922](https://nvd.nist.gov/vuln/detail/CVE-2026-30922)']
   
 python3-PyJWT - ['[CVE-2026-32597](https://nvd.nist.gov/vuln/detail/CVE-2026-32597)']
   
-python3-pyasn1 - ['[CVE-2026-30922](https://nvd.nist.gov/vuln/detail/CVE-2026-30922)']
+rubygem-activesupport - ['[CVE-2026-33176](https://nvd.nist.gov/vuln/detail/CVE-2026-33176)']
 
 ### Moderate
   
@@ -45,7 +45,7 @@ rubygem-activesupport - ['[CVE-2026-33169](https://nvd.nist.gov/vuln/detail/CVE-
 
 ### Low
   
-nodejs - ['[CVE-2026-21716](https://nvd.nist.gov/vuln/detail/CVE-2026-21716)', '[CVE-2024-36137](https://nvd.nist.gov/vuln/detail/CVE-2024-36137)', '[CVE-2026-21715](https://nvd.nist.gov/vuln/detail/CVE-2026-21715)']
+nodejs - ['[CVE-2024-36137](https://nvd.nist.gov/vuln/detail/CVE-2024-36137)', '[CVE-2026-21715](https://nvd.nist.gov/vuln/detail/CVE-2026-21715)', '[CVE-2026-21716](https://nvd.nist.gov/vuln/detail/CVE-2026-21716)']
 
 ## Solution
   
@@ -63,8 +63,8 @@ libtiff-4.5.1-12.ph4.x86_64.rpm | size : 380K , sha256 : e64d8d24dbe815498743b62
   
 libtiff-devel-4.5.1-12.ph4.x86_64.rpm | size : 856K , sha256 : d8aa456a88f2b08945bf3198e4584d825a037f85e9b03c5f831101d2cf13607c , build time : Fri, 10 Apr 2026 09:51:38 UTC
   
-rubygem-activesupport-7.1.3.4-2.ph4.x86_64.rpm | size : 940K , sha256 : ddcae2627ccb174c74a70218a9f9fced59d62ccfa7041ba82c3fad0dcdbdc925 , build time : Fri, 10 Apr 2026 09:51:42 UTC
+python3-pyasn1-0.4.8-3.ph4.noarch.rpm | size : 128K , sha256 : 1814c5b528ef860eefa83c13daa0fddbfdd58f02f964c2beb777089c9a5e40c6 , build time : Fri, 10 Apr 2026 09:51:39 UTC
   
 python3-PyJWT-2.8.0-2.ph4.noarch.rpm | size : 52K , sha256 : ced4403f0291e7ec3436dd95e6be2c36536066d14fb9a803ad5f8a6b72e9ed4e , build time : Fri, 10 Apr 2026 09:51:39 UTC
   
-python3-pyasn1-0.4.8-3.ph4.noarch.rpm | size : 128K , sha256 : 1814c5b528ef860eefa83c13daa0fddbfdd58f02f964c2beb777089c9a5e40c6 , build time : Fri, 10 Apr 2026 09:51:39 UTC
+rubygem-activesupport-7.1.3.4-2.ph4.x86_64.rpm | size : 940K , sha256 : ddcae2627ccb174c74a70218a9f9fced59d62ccfa7041ba82c3fad0dcdbdc925 , build time : Fri, 10 Apr 2026 09:51:42 UTC

@@ -18,10 +18,12 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux', 'glibc', 'linux-esx', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux', 'glibc', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
+  
+linux-esx - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 linux-rt - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
@@ -29,16 +31,20 @@ linux - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
   
 glibc - ['[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)']
   
-linux-esx - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
-  
 linux-secure - ['[CVE-2023-42754](https://nvd.nist.gov/vuln/detail/CVE-2023-42754)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux', 'glibc', 'linux-esx', 'linux-secure'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux', 'glibc', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-6.1.53-7.ph5.x86_64.rpm | size : 17M , sha256 : 7d2a40ab767d773da85378a74b10b495d203b990e1243a68940f7df594d1fcb0 , build time : Wed, 04 Oct 2023 19:12:35 UTC
+  
+linux-esx-devel-6.1.53-7.ph5.x86_64.rpm | size : 12M , sha256 : 8b18c201f70472911a897387771cbf9b0b40f1b5eec13ffdfbc54a1b80a2d543 , build time : Wed, 04 Oct 2023 17:33:41 UTC
+  
+linux-esx-docs-6.1.53-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 4af837eda439ff60a6037d29a11a7be1a7523f88674c59dbda7bd4ef2ea8b275 , build time : Wed, 04 Oct 2023 17:33:41 UTC
   
 linux-rt-6.1.53-6.ph5.x86_64.rpm | size : 34M , sha256 : 62534c87771595ee1ba30fff81596cfaaf56c785f75d5fb2304e6fffb971d4ac , build time : Wed, 04 Oct 2023 19:12:42 UTC
   
@@ -93,12 +99,6 @@ glibc-libs-2.36-7.ph5.x86_64.rpm | size : 1.7M , sha256 : 63aabbdba16ffc65f796d5
 glibc-nscd-2.36-7.ph5.x86_64.rpm | size : 80K , sha256 : 18f72c3195f6ed3d557e197844be1e8ea5b7911b80f89b2a17cbc9fe797f2716 , build time : Wed, 04 Oct 2023 17:29:39 UTC
   
 glibc-tools-2.36-7.ph5.x86_64.rpm | size : 348K , sha256 : 55c8f0bd543ad9aa5ddd30ed682b47202d5b6c582eb4d0bd8a5d904c3b9eb814 , build time : Wed, 04 Oct 2023 17:29:39 UTC
-  
-linux-esx-6.1.53-7.ph5.x86_64.rpm | size : 17M , sha256 : 7d2a40ab767d773da85378a74b10b495d203b990e1243a68940f7df594d1fcb0 , build time : Wed, 04 Oct 2023 19:12:35 UTC
-  
-linux-esx-devel-6.1.53-7.ph5.x86_64.rpm | size : 12M , sha256 : 8b18c201f70472911a897387771cbf9b0b40f1b5eec13ffdfbc54a1b80a2d543 , build time : Wed, 04 Oct 2023 17:33:41 UTC
-  
-linux-esx-docs-6.1.53-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 4af837eda439ff60a6037d29a11a7be1a7523f88674c59dbda7bd4ef2ea8b275 , build time : Wed, 04 Oct 2023 17:33:41 UTC
   
 linux-secure-6.1.53-6.ph5.x86_64.rpm | size : 30M , sha256 : 1ffac8fe7c11ce3de72352b72c02666d8971d774a86a575c7672614743f174e8 , build time : Wed, 04 Oct 2023 19:13:00 UTC
   
