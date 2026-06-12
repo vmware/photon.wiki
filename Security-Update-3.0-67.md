@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2020-3.0-0067
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Moderate']
   
 Issue date      : 2020-03-09
   
@@ -25,7 +25,7 @@ Updates of ['libxml2', 'PyYAML'] packages of Photon OS have been released.
   
 PyYAML - ['[CVE-2019-20477](https://nvd.nist.gov/vuln/detail/CVE-2019-20477)']
 
-### Important
+### Moderate
   
 libxml2 - ['[CVE-2019-20388](https://nvd.nist.gov/vuln/detail/CVE-2019-20388)']
 

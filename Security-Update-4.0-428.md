@@ -35,7 +35,7 @@ telegraf - ['[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)']
   
 gnuplot - ['[CVE-2021-44917](https://nvd.nist.gov/vuln/detail/CVE-2021-44917)']
   
-telegraf - ['[CVE-2019-3826](https://nvd.nist.gov/vuln/detail/CVE-2019-3826)', '[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)']
+telegraf - ['[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)', '[CVE-2019-3826](https://nvd.nist.gov/vuln/detail/CVE-2019-3826)']
 
 ## Solution
   

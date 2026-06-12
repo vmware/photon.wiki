@@ -29,13 +29,13 @@ librdkafka - ['[CVE-2021-3520](https://nvd.nist.gov/vuln/detail/CVE-2021-3520)']
 
 ### Important
   
-go - ['[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)', '[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)', '[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)']
+go - ['[CVE-2021-29923](https://nvd.nist.gov/vuln/detail/CVE-2021-29923)', '[CVE-2021-41772](https://nvd.nist.gov/vuln/detail/CVE-2021-41772)', '[CVE-2021-41771](https://nvd.nist.gov/vuln/detail/CVE-2021-41771)']
 
 ### Moderate
   
 lua - ['[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)']
   
-go - ['[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)', '[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)']
+go - ['[CVE-2021-36221](https://nvd.nist.gov/vuln/detail/CVE-2021-36221)', '[CVE-2021-34558](https://nvd.nist.gov/vuln/detail/CVE-2021-34558)']
   
 kafka - ['[CVE-2021-38153](https://nvd.nist.gov/vuln/detail/CVE-2021-38153)']
 

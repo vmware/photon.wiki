@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'python3', 'expat', 'unbound', 'linux', 'wireshark', 'python3-pip'] packages of Photon OS have been released.
+Updates of ['expat', 'linux-esx', 'python3-pip', 'unbound', 'linux', 'wireshark', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,23 +29,23 @@ linux - ['[CVE-2026-46119](https://nvd.nist.gov/vuln/detail/CVE-2026-46119)']
 
 ### Important
   
-linux-esx - ['[CVE-2026-31686](https://nvd.nist.gov/vuln/detail/CVE-2026-31686)', '[CVE-2026-31598](https://nvd.nist.gov/vuln/detail/CVE-2026-31598)', '[CVE-2026-31488](https://nvd.nist.gov/vuln/detail/CVE-2026-31488)', '[CVE-2026-31676](https://nvd.nist.gov/vuln/detail/CVE-2026-31676)', '[BDSA-2026-8898](https://nvd.nist.gov/vuln/detail/BDSA-2026-8898)', '[BDSA-2026-8882](https://nvd.nist.gov/vuln/detail/BDSA-2026-8882)', '[CVE-2026-31612](https://nvd.nist.gov/vuln/detail/CVE-2026-31612)', '[CVE-2026-43352](https://nvd.nist.gov/vuln/detail/CVE-2026-43352)', '[BDSA-2026-8900](https://nvd.nist.gov/vuln/detail/BDSA-2026-8900)', '[CVE-2026-31407](https://nvd.nist.gov/vuln/detail/CVE-2026-31407)', '[CVE-2026-31588](https://nvd.nist.gov/vuln/detail/CVE-2026-31588)', '[CVE-2026-43350](https://nvd.nist.gov/vuln/detail/CVE-2026-43350)', '[CVE-2026-31449](https://nvd.nist.gov/vuln/detail/CVE-2026-31449)', '[CVE-2026-31673](https://nvd.nist.gov/vuln/detail/CVE-2026-31673)', '[CVE-2026-31602](https://nvd.nist.gov/vuln/detail/CVE-2026-31602)', '[CVE-2026-31586](https://nvd.nist.gov/vuln/detail/CVE-2026-31586)', '[CVE-2026-31611](https://nvd.nist.gov/vuln/detail/CVE-2026-31611)']
-  
-python3 - ['[CVE-2026-3087](https://nvd.nist.gov/vuln/detail/CVE-2026-3087)']
-  
 expat - ['[CVE-2026-45186](https://nvd.nist.gov/vuln/detail/CVE-2026-45186)']
   
-linux - ['[CVE-2026-31686](https://nvd.nist.gov/vuln/detail/CVE-2026-31686)', '[CVE-2026-31598](https://nvd.nist.gov/vuln/detail/CVE-2026-31598)', '[CVE-2026-31488](https://nvd.nist.gov/vuln/detail/CVE-2026-31488)', '[CVE-2026-31676](https://nvd.nist.gov/vuln/detail/CVE-2026-31676)', '[BDSA-2026-8898](https://nvd.nist.gov/vuln/detail/BDSA-2026-8898)', '[BDSA-2026-8882](https://nvd.nist.gov/vuln/detail/BDSA-2026-8882)', '[CVE-2026-31612](https://nvd.nist.gov/vuln/detail/CVE-2026-31612)', '[CVE-2026-43352](https://nvd.nist.gov/vuln/detail/CVE-2026-43352)', '[BDSA-2026-8900](https://nvd.nist.gov/vuln/detail/BDSA-2026-8900)', '[CVE-2026-31407](https://nvd.nist.gov/vuln/detail/CVE-2026-31407)', '[CVE-2026-31588](https://nvd.nist.gov/vuln/detail/CVE-2026-31588)', '[CVE-2026-43350](https://nvd.nist.gov/vuln/detail/CVE-2026-43350)', '[CVE-2026-31449](https://nvd.nist.gov/vuln/detail/CVE-2026-31449)', '[CVE-2026-31673](https://nvd.nist.gov/vuln/detail/CVE-2026-31673)', '[CVE-2026-31602](https://nvd.nist.gov/vuln/detail/CVE-2026-31602)', '[CVE-2026-31586](https://nvd.nist.gov/vuln/detail/CVE-2026-31586)', '[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-31611](https://nvd.nist.gov/vuln/detail/CVE-2026-31611)']
+linux-esx - ['[BDSA-2026-8898](https://nvd.nist.gov/vuln/detail/BDSA-2026-8898)', '[CVE-2026-31676](https://nvd.nist.gov/vuln/detail/CVE-2026-31676)', '[BDSA-2026-8882](https://nvd.nist.gov/vuln/detail/BDSA-2026-8882)', '[CVE-2026-31488](https://nvd.nist.gov/vuln/detail/CVE-2026-31488)', '[CVE-2026-31611](https://nvd.nist.gov/vuln/detail/CVE-2026-31611)', '[CVE-2026-43352](https://nvd.nist.gov/vuln/detail/CVE-2026-43352)', '[CVE-2026-31586](https://nvd.nist.gov/vuln/detail/CVE-2026-31586)', '[CVE-2026-31612](https://nvd.nist.gov/vuln/detail/CVE-2026-31612)', '[BDSA-2026-8900](https://nvd.nist.gov/vuln/detail/BDSA-2026-8900)', '[CVE-2026-31588](https://nvd.nist.gov/vuln/detail/CVE-2026-31588)', '[CVE-2026-31673](https://nvd.nist.gov/vuln/detail/CVE-2026-31673)', '[CVE-2026-43350](https://nvd.nist.gov/vuln/detail/CVE-2026-43350)', '[CVE-2026-31449](https://nvd.nist.gov/vuln/detail/CVE-2026-31449)', '[CVE-2026-31407](https://nvd.nist.gov/vuln/detail/CVE-2026-31407)', '[CVE-2026-31602](https://nvd.nist.gov/vuln/detail/CVE-2026-31602)', '[CVE-2026-31598](https://nvd.nist.gov/vuln/detail/CVE-2026-31598)', '[CVE-2026-31686](https://nvd.nist.gov/vuln/detail/CVE-2026-31686)']
   
-wireshark - ['[CVE-2026-5654](https://nvd.nist.gov/vuln/detail/CVE-2026-5654)', '[CVE-2026-7375](https://nvd.nist.gov/vuln/detail/CVE-2026-7375)', '[CVE-2026-6868](https://nvd.nist.gov/vuln/detail/CVE-2026-6868)', '[CVE-2026-5657](https://nvd.nist.gov/vuln/detail/CVE-2026-5657)', '[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)']
+linux - ['[BDSA-2026-8898](https://nvd.nist.gov/vuln/detail/BDSA-2026-8898)', '[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-31676](https://nvd.nist.gov/vuln/detail/CVE-2026-31676)', '[BDSA-2026-8882](https://nvd.nist.gov/vuln/detail/BDSA-2026-8882)', '[CVE-2026-31488](https://nvd.nist.gov/vuln/detail/CVE-2026-31488)', '[CVE-2026-31611](https://nvd.nist.gov/vuln/detail/CVE-2026-31611)', '[CVE-2026-43352](https://nvd.nist.gov/vuln/detail/CVE-2026-43352)', '[CVE-2026-31586](https://nvd.nist.gov/vuln/detail/CVE-2026-31586)', '[CVE-2026-31612](https://nvd.nist.gov/vuln/detail/CVE-2026-31612)', '[BDSA-2026-8900](https://nvd.nist.gov/vuln/detail/BDSA-2026-8900)', '[CVE-2026-31588](https://nvd.nist.gov/vuln/detail/CVE-2026-31588)', '[CVE-2026-31673](https://nvd.nist.gov/vuln/detail/CVE-2026-31673)', '[CVE-2026-43350](https://nvd.nist.gov/vuln/detail/CVE-2026-43350)', '[CVE-2026-31449](https://nvd.nist.gov/vuln/detail/CVE-2026-31449)', '[CVE-2026-31407](https://nvd.nist.gov/vuln/detail/CVE-2026-31407)', '[CVE-2026-31602](https://nvd.nist.gov/vuln/detail/CVE-2026-31602)', '[CVE-2026-31598](https://nvd.nist.gov/vuln/detail/CVE-2026-31598)', '[CVE-2026-31686](https://nvd.nist.gov/vuln/detail/CVE-2026-31686)']
+  
+wireshark - ['[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)', '[CVE-2026-6868](https://nvd.nist.gov/vuln/detail/CVE-2026-6868)', '[CVE-2026-7375](https://nvd.nist.gov/vuln/detail/CVE-2026-7375)', '[CVE-2026-5654](https://nvd.nist.gov/vuln/detail/CVE-2026-5654)', '[CVE-2026-5657](https://nvd.nist.gov/vuln/detail/CVE-2026-5657)']
+  
+python3 - ['[CVE-2026-3087](https://nvd.nist.gov/vuln/detail/CVE-2026-3087)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2024-56657](https://nvd.nist.gov/vuln/detail/CVE-2024-56657)', '[CVE-2026-31681](https://nvd.nist.gov/vuln/detail/CVE-2026-31681)', '[CVE-2023-54322](https://nvd.nist.gov/vuln/detail/CVE-2023-54322)', '[CVE-2026-23399](https://nvd.nist.gov/vuln/detail/CVE-2026-23399)', '[CVE-2025-38710](https://nvd.nist.gov/vuln/detail/CVE-2025-38710)', '[CVE-2026-23468](https://nvd.nist.gov/vuln/detail/CVE-2026-23468)', '[CVE-2025-40347](https://nvd.nist.gov/vuln/detail/CVE-2025-40347)', '[CVE-2026-31684](https://nvd.nist.gov/vuln/detail/CVE-2026-31684)', '[CVE-2025-68315](https://nvd.nist.gov/vuln/detail/CVE-2025-68315)', '[CVE-2023-53292](https://nvd.nist.gov/vuln/detail/CVE-2023-53292)', '[CVE-2025-37864](https://nvd.nist.gov/vuln/detail/CVE-2025-37864)', '[CVE-2025-22105](https://nvd.nist.gov/vuln/detail/CVE-2025-22105)', '[CVE-2024-53221](https://nvd.nist.gov/vuln/detail/CVE-2024-53221)', '[CVE-2026-23473](https://nvd.nist.gov/vuln/detail/CVE-2026-23473)', '[CVE-2025-68823](https://nvd.nist.gov/vuln/detail/CVE-2025-68823)', '[CVE-2024-36922](https://nvd.nist.gov/vuln/detail/CVE-2024-36922)', '[CVE-2023-53989](https://nvd.nist.gov/vuln/detail/CVE-2023-53989)', '[CVE-2026-31642](https://nvd.nist.gov/vuln/detail/CVE-2026-31642)', '[CVE-2025-68201](https://nvd.nist.gov/vuln/detail/CVE-2025-68201)']
+linux-esx - ['[CVE-2026-31684](https://nvd.nist.gov/vuln/detail/CVE-2026-31684)', '[CVE-2025-68201](https://nvd.nist.gov/vuln/detail/CVE-2025-68201)', '[CVE-2024-36922](https://nvd.nist.gov/vuln/detail/CVE-2024-36922)', '[CVE-2026-31681](https://nvd.nist.gov/vuln/detail/CVE-2026-31681)', '[CVE-2023-53292](https://nvd.nist.gov/vuln/detail/CVE-2023-53292)', '[CVE-2024-53221](https://nvd.nist.gov/vuln/detail/CVE-2024-53221)', '[CVE-2025-37864](https://nvd.nist.gov/vuln/detail/CVE-2025-37864)', '[CVE-2026-31642](https://nvd.nist.gov/vuln/detail/CVE-2026-31642)', '[CVE-2025-40347](https://nvd.nist.gov/vuln/detail/CVE-2025-40347)', '[CVE-2026-23473](https://nvd.nist.gov/vuln/detail/CVE-2026-23473)', '[CVE-2025-68315](https://nvd.nist.gov/vuln/detail/CVE-2025-68315)', '[CVE-2025-38710](https://nvd.nist.gov/vuln/detail/CVE-2025-38710)', '[CVE-2025-22105](https://nvd.nist.gov/vuln/detail/CVE-2025-22105)', '[CVE-2026-23399](https://nvd.nist.gov/vuln/detail/CVE-2026-23399)', '[CVE-2025-68823](https://nvd.nist.gov/vuln/detail/CVE-2025-68823)', '[CVE-2023-53989](https://nvd.nist.gov/vuln/detail/CVE-2023-53989)', '[CVE-2024-56657](https://nvd.nist.gov/vuln/detail/CVE-2024-56657)', '[CVE-2023-54322](https://nvd.nist.gov/vuln/detail/CVE-2023-54322)', '[CVE-2026-23468](https://nvd.nist.gov/vuln/detail/CVE-2026-23468)']
+  
+linux - ['[CVE-2026-31684](https://nvd.nist.gov/vuln/detail/CVE-2026-31684)', '[CVE-2025-68201](https://nvd.nist.gov/vuln/detail/CVE-2025-68201)', '[CVE-2024-36922](https://nvd.nist.gov/vuln/detail/CVE-2024-36922)', '[CVE-2026-31681](https://nvd.nist.gov/vuln/detail/CVE-2026-31681)', '[CVE-2023-53292](https://nvd.nist.gov/vuln/detail/CVE-2023-53292)', '[CVE-2024-53221](https://nvd.nist.gov/vuln/detail/CVE-2024-53221)', '[CVE-2025-37864](https://nvd.nist.gov/vuln/detail/CVE-2025-37864)', '[CVE-2026-31642](https://nvd.nist.gov/vuln/detail/CVE-2026-31642)', '[CVE-2025-40347](https://nvd.nist.gov/vuln/detail/CVE-2025-40347)', '[CVE-2026-23473](https://nvd.nist.gov/vuln/detail/CVE-2026-23473)', '[CVE-2025-68315](https://nvd.nist.gov/vuln/detail/CVE-2025-68315)', '[CVE-2025-38710](https://nvd.nist.gov/vuln/detail/CVE-2025-38710)', '[CVE-2025-22105](https://nvd.nist.gov/vuln/detail/CVE-2025-22105)', '[CVE-2026-23399](https://nvd.nist.gov/vuln/detail/CVE-2026-23399)', '[CVE-2025-68823](https://nvd.nist.gov/vuln/detail/CVE-2025-68823)', '[CVE-2023-53989](https://nvd.nist.gov/vuln/detail/CVE-2023-53989)', '[CVE-2024-56657](https://nvd.nist.gov/vuln/detail/CVE-2024-56657)', '[CVE-2023-54322](https://nvd.nist.gov/vuln/detail/CVE-2023-54322)', '[CVE-2026-23468](https://nvd.nist.gov/vuln/detail/CVE-2026-23468)']
   
 python3 - ['[CVE-2026-6019](https://nvd.nist.gov/vuln/detail/CVE-2026-6019)', '[CVE-2026-6357](https://nvd.nist.gov/vuln/detail/CVE-2026-6357)']
-  
-linux - ['[CVE-2024-56657](https://nvd.nist.gov/vuln/detail/CVE-2024-56657)', '[CVE-2026-31681](https://nvd.nist.gov/vuln/detail/CVE-2026-31681)', '[CVE-2023-54322](https://nvd.nist.gov/vuln/detail/CVE-2023-54322)', '[CVE-2026-23399](https://nvd.nist.gov/vuln/detail/CVE-2026-23399)', '[CVE-2025-38710](https://nvd.nist.gov/vuln/detail/CVE-2025-38710)', '[CVE-2026-23468](https://nvd.nist.gov/vuln/detail/CVE-2026-23468)', '[CVE-2023-53989](https://nvd.nist.gov/vuln/detail/CVE-2023-53989)', '[CVE-2025-40347](https://nvd.nist.gov/vuln/detail/CVE-2025-40347)', '[CVE-2026-31684](https://nvd.nist.gov/vuln/detail/CVE-2026-31684)', '[CVE-2025-68315](https://nvd.nist.gov/vuln/detail/CVE-2025-68315)', '[CVE-2023-53292](https://nvd.nist.gov/vuln/detail/CVE-2023-53292)', '[CVE-2025-37864](https://nvd.nist.gov/vuln/detail/CVE-2025-37864)', '[CVE-2025-22105](https://nvd.nist.gov/vuln/detail/CVE-2025-22105)', '[CVE-2024-53221](https://nvd.nist.gov/vuln/detail/CVE-2024-53221)', '[CVE-2026-23473](https://nvd.nist.gov/vuln/detail/CVE-2026-23473)', '[CVE-2025-68823](https://nvd.nist.gov/vuln/detail/CVE-2025-68823)', '[CVE-2024-36922](https://nvd.nist.gov/vuln/detail/CVE-2024-36922)', '[CVE-2026-31642](https://nvd.nist.gov/vuln/detail/CVE-2026-31642)', '[CVE-2025-68201](https://nvd.nist.gov/vuln/detail/CVE-2025-68201)']
 
 ### Low
   
@@ -57,6 +57,14 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+expat-2.8.1-1.ph5.x86_64.rpm | size : 28K , sha256 : df89d7196d359dcb82eb341e98a756348db7d3937a7f0219923ba739d7bf9602 , build time : Wed, 03 Jun 2026 08:30:46 UTC
+  
+expat-devel-2.8.1-1.ph5.x86_64.rpm | size : 32K , sha256 : 1af8cb2d19b5058a1fdbd3ad3f927857d3e1d48368d6d8eb7a48685e77c6de85 , build time : Wed, 03 Jun 2026 08:30:46 UTC
+  
+expat-docs-2.8.1-1.ph5.x86_64.rpm | size : 40K , sha256 : e6a9e93400546ed68a0a4b13a37d63209f2c9658fdf6a1feda228917f0ae95fe , build time : Wed, 03 Jun 2026 08:30:46 UTC
+  
+expat-libs-2.8.1-1.ph5.x86_64.rpm | size : 80K , sha256 : da2c6a5182ac32d93e7bcfbaa445a0dc3e282e52f423d1aa4d64469b50fc7d48 , build time : Wed, 03 Jun 2026 08:30:46 UTC
   
 linux-esx-6.1.175-1.ph5.x86_64.rpm | size : 17M , sha256 : 8a098f01ccf39e7a361dfd4ca333cb7d87366eb9cf25accd282d27f6ef2a3fbd , build time : Wed, 03 Jun 2026 08:32:53 UTC
   
@@ -76,31 +84,9 @@ linux-esx-drivers-intel-ice-1.13.7-9.0601175001.ph5.x86_64.rpm | size : 456K , s
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175001.ph5.x86_64.rpm | size : 12K , sha256 : 5df66a9bcb20c1b41359e52c717036843724b79b7eb77ce8ad03aac5257a6c7f , build time : Wed, 03 Jun 2026 09:09:08 UTC
   
-python3-3.14.5-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 398d63f236feff0464ab83cc550dc8ab97e9d089ab59fa3381c9b87a3bb598ff , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
-python3-curses-3.14.5-1.ph5.x86_64.rpm | size : 72K , sha256 : 84516090058e0aa9af74c6e0bb4417ec98bab6006be564d522d83eb67dc33e5a , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
-python3-devel-3.14.5-1.ph5.x86_64.rpm | size : 376K , sha256 : a6aab62f63fcad91ffd7dc657f2f421b03b7a21202f40386daffb13c4e7dab97 , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
-python3-libs-3.14.5-1.ph5.x86_64.rpm | size : 38M , sha256 : df249eef3c24cfbddc1028e6b7d4ed4e32dbf0d6ba3eddfc14b5aeb7364f6c42 , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
-python3-macros-3.14.5-1.ph5.noarch.rpm | size : 24K , sha256 : 920164c504c60dea0dafa00e825ee66a3954fcd9e0593a363fd66df5e662ab3d , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
 python3-pip-26.1.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : eef7db5bbd4f9c0c6b19d5c4921ac44126f983a21e06ea2af2e057e424e1b547 , build time : Wed, 03 Jun 2026 10:44:04 UTC
   
 python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068b7d05f611c233ffd8b0f4546d3473a588150cc55810a5cc4ea0 , build time : Wed, 03 Jun 2026 10:44:04 UTC
-  
-python3-test-3.14.5-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 83ff25783ddfa53d08fa559bf6cf789bb3794e78f41c5c7e43f8c34ced5032d9 , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
-python3-xml-3.14.5-1.ph5.x86_64.rpm | size : 108K , sha256 : ca65599bad01a0c8b9d2f2f5fdf3cc9ebe6262003db68a90ef6f94cd11ff9aa5 , build time : Wed, 03 Jun 2026 10:03:48 UTC
-  
-expat-2.8.1-1.ph5.x86_64.rpm | size : 28K , sha256 : df89d7196d359dcb82eb341e98a756348db7d3937a7f0219923ba739d7bf9602 , build time : Wed, 03 Jun 2026 08:30:46 UTC
-  
-expat-devel-2.8.1-1.ph5.x86_64.rpm | size : 32K , sha256 : 1af8cb2d19b5058a1fdbd3ad3f927857d3e1d48368d6d8eb7a48685e77c6de85 , build time : Wed, 03 Jun 2026 08:30:46 UTC
-  
-expat-docs-2.8.1-1.ph5.x86_64.rpm | size : 40K , sha256 : e6a9e93400546ed68a0a4b13a37d63209f2c9658fdf6a1feda228917f0ae95fe , build time : Wed, 03 Jun 2026 08:30:46 UTC
-  
-expat-libs-2.8.1-1.ph5.x86_64.rpm | size : 80K , sha256 : da2c6a5182ac32d93e7bcfbaa445a0dc3e282e52f423d1aa4d64469b50fc7d48 , build time : Wed, 03 Jun 2026 08:30:46 UTC
   
 unbound-1.25.1-1.ph5.x86_64.rpm | size : 932K , sha256 : 1c798335858f53666844f3bfdd9ef5cd056ad422869ad505ee814f15f8cdf38f , build time : Wed, 03 Jun 2026 08:32:39 UTC
   
@@ -156,6 +142,20 @@ wireshark-4.6.6-1.ph5.x86_64.rpm | size : 30M , sha256 : 8c37d36eb46c89b2f7dbd36
   
 wireshark-devel-4.6.6-1.ph5.x86_64.rpm | size : 120K , sha256 : 57d3004093b6bebf765fe58ad9ee477eb67dc90ce4e7a2a3f5d52f8c201b6965 , build time : Wed, 03 Jun 2026 08:32:23 UTC
   
+python3-3.14.5-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 398d63f236feff0464ab83cc550dc8ab97e9d089ab59fa3381c9b87a3bb598ff , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
+python3-curses-3.14.5-1.ph5.x86_64.rpm | size : 72K , sha256 : 84516090058e0aa9af74c6e0bb4417ec98bab6006be564d522d83eb67dc33e5a , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
+python3-devel-3.14.5-1.ph5.x86_64.rpm | size : 376K , sha256 : a6aab62f63fcad91ffd7dc657f2f421b03b7a21202f40386daffb13c4e7dab97 , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
+python3-libs-3.14.5-1.ph5.x86_64.rpm | size : 38M , sha256 : df249eef3c24cfbddc1028e6b7d4ed4e32dbf0d6ba3eddfc14b5aeb7364f6c42 , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
+python3-macros-3.14.5-1.ph5.noarch.rpm | size : 24K , sha256 : 920164c504c60dea0dafa00e825ee66a3954fcd9e0593a363fd66df5e662ab3d , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
 python3-pip-26.1.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : eef7db5bbd4f9c0c6b19d5c4921ac44126f983a21e06ea2af2e057e424e1b547 , build time : Wed, 03 Jun 2026 10:44:04 UTC
   
 python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068b7d05f611c233ffd8b0f4546d3473a588150cc55810a5cc4ea0 , build time : Wed, 03 Jun 2026 10:44:04 UTC
+  
+python3-test-3.14.5-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 83ff25783ddfa53d08fa559bf6cf789bb3794e78f41c5c7e43f8c34ced5032d9 , build time : Wed, 03 Jun 2026 10:03:48 UTC
+  
+python3-xml-3.14.5-1.ph5.x86_64.rpm | size : 108K , sha256 : ca65599bad01a0c8b9d2f2f5fdf3cc9ebe6262003db68a90ef6f94cd11ff9aa5 , build time : Wed, 03 Jun 2026 10:03:48 UTC

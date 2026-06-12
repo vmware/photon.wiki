@@ -27,11 +27,11 @@ fuse-overlayfs-snapshotter - ['[CVE-2021-43816](https://nvd.nist.gov/vuln/detail
 
 ### Important
   
-podman - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)', '[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2022-2990](https://nvd.nist.gov/vuln/detail/CVE-2022-2990)', '[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)']
+podman - ['[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)', '[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2022-2990](https://nvd.nist.gov/vuln/detail/CVE-2022-2990)', '[CVE-2019-19921](https://nvd.nist.gov/vuln/detail/CVE-2019-19921)', '[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)']
   
 bindutils - ['[CVE-2023-2829](https://nvd.nist.gov/vuln/detail/CVE-2023-2829)']
   
-fuse-overlayfs-snapshotter - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)', '[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)']
+fuse-overlayfs-snapshotter - ['[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)', '[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
 
 ### Moderate
   

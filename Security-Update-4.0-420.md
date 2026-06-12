@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['coredns', 'linux-rt', 'linux-aws', 'cmake', 'openssl', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['coredns', 'linux-rt', 'linux-aws', 'openssl', 'cmake', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,23 +27,23 @@ cmake - ['[CVE-2015-8659](https://nvd.nist.gov/vuln/detail/CVE-2015-8659)']
 
 ### Important
   
-coredns - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)']
+coredns - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
   
-cmake - ['[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2016-5421](https://nvd.nist.gov/vuln/detail/CVE-2016-5421)', '[CVE-2016-0755](https://nvd.nist.gov/vuln/detail/CVE-2016-0755)', '[CVE-2016-5420](https://nvd.nist.gov/vuln/detail/CVE-2016-5420)', '[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)', '[CVE-2019-9511](https://nvd.nist.gov/vuln/detail/CVE-2019-9511)', '[CVE-2019-5443](https://nvd.nist.gov/vuln/detail/CVE-2019-5443)', '[CVE-2016-5419](https://nvd.nist.gov/vuln/detail/CVE-2016-5419)']
+cmake - ['[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)', '[CVE-2016-5420](https://nvd.nist.gov/vuln/detail/CVE-2016-5420)', '[CVE-2016-5419](https://nvd.nist.gov/vuln/detail/CVE-2016-5419)', '[CVE-2019-9511](https://nvd.nist.gov/vuln/detail/CVE-2019-9511)', '[CVE-2019-5443](https://nvd.nist.gov/vuln/detail/CVE-2019-5443)', '[CVE-2016-5421](https://nvd.nist.gov/vuln/detail/CVE-2016-5421)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2016-0755](https://nvd.nist.gov/vuln/detail/CVE-2016-0755)']
 
 ### Moderate
   
-coredns - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)']
+coredns - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)']
   
-linux-rt - ['[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)']
+linux-rt - ['[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)']
   
-linux-aws - ['[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)']
-  
-cmake - ['[CVE-2016-8616](https://nvd.nist.gov/vuln/detail/CVE-2016-8616)', '[CVE-2014-3620](https://nvd.nist.gov/vuln/detail/CVE-2014-3620)', '[CVE-2014-3613](https://nvd.nist.gov/vuln/detail/CVE-2014-3613)', '[CVE-2013-1944](https://nvd.nist.gov/vuln/detail/CVE-2013-1944)', '[CVE-2015-3153](https://nvd.nist.gov/vuln/detail/CVE-2015-3153)']
+linux-aws - ['[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)']
   
 openssl - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)']
   
-linux-secure - ['[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)']
+cmake - ['[CVE-2016-8616](https://nvd.nist.gov/vuln/detail/CVE-2016-8616)', '[CVE-2014-3613](https://nvd.nist.gov/vuln/detail/CVE-2014-3613)', '[CVE-2014-3620](https://nvd.nist.gov/vuln/detail/CVE-2014-3620)', '[CVE-2015-3153](https://nvd.nist.gov/vuln/detail/CVE-2015-3153)', '[CVE-2013-1944](https://nvd.nist.gov/vuln/detail/CVE-2013-1944)']
+  
+linux-secure - ['[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)', '[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)']
 
 ### Low
   
@@ -76,8 +76,6 @@ linux-aws-oprofile-5.10.183-1.ph4.x86_64.rpm | size : 48K , sha256 : b186731dd55
   
 linux-aws-sound-5.10.183-1.ph4.x86_64.rpm | size : 272K , sha256 : b550a096cbc83fb8311746b0e5d1060dc2f6adf2a78868179de0f56c946b3e38 , build time : Wed, 05 Jul 2023 03:04:16 UTC
   
-cmake-3.18.3-7.ph4.x86_64.rpm | size : 9.6M , sha256 : 5e394ec7aeb3585c9febea3366f2a6f48ccbc3f515d601340bb58f4982308898 , build time : Wed, 05 Jul 2023 03:03:30 UTC
-  
 openssl-3.0.9-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 5e09db3c4014f0a0933d0cc26a2df592272857e9d459ba6b5ec7b9be3136876e , build time : Wed, 05 Jul 2023 02:59:01 UTC
   
 openssl-c_rehash-3.0.9-1.ph4.x86_64.rpm | size : 16K , sha256 : 00a2f767c6086b0e9a9a6025479a1918e81cdf8d767fb6d5b8ca1cb9171d0ce5 , build time : Wed, 05 Jul 2023 02:59:01 UTC
@@ -87,6 +85,8 @@ openssl-devel-3.0.9-1.ph4.x86_64.rpm | size : 4.9M , sha256 : 66d7b2ccb055334c52
 openssl-docs-3.0.9-1.ph4.x86_64.rpm | size : 2.0M , sha256 : 463226092e8138186eb63c9bc055d1318a36cfb1d549e2dbcb95f79c16040a41 , build time : Wed, 05 Jul 2023 02:59:01 UTC
   
 openssl-perl-3.0.9-1.ph4.x86_64.rpm | size : 20K , sha256 : 7c9ad511d8de2b84f65e512cd588ebc678bd42db3cdb2d03693ec93462d651bf , build time : Wed, 05 Jul 2023 02:59:01 UTC
+  
+cmake-3.18.3-7.ph4.x86_64.rpm | size : 9.6M , sha256 : 5e394ec7aeb3585c9febea3366f2a6f48ccbc3f515d601340bb58f4982308898 , build time : Wed, 05 Jul 2023 03:03:30 UTC
   
 linux-secure-5.10.183-1.ph4.x86_64.rpm | size : 26M , sha256 : dfdd792124c190d1a0e7e459584a5be3afd4d02c99dbb6a66e3a73367645d664 , build time : Wed, 05 Jul 2023 04:34:56 UTC
   

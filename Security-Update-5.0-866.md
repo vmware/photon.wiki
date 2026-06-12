@@ -23,7 +23,7 @@ Updates of ['dnsmasq'] packages of Photon OS have been released.
 
 ### Important
   
-dnsmasq - ['[CVE-2026-2291](https://nvd.nist.gov/vuln/detail/CVE-2026-2291)', '[BDSA-2026-10072](https://nvd.nist.gov/vuln/detail/BDSA-2026-10072)']
+dnsmasq - ['[BDSA-2026-10072](https://nvd.nist.gov/vuln/detail/BDSA-2026-10072)', '[CVE-2026-2291](https://nvd.nist.gov/vuln/detail/CVE-2026-2291)']
 
 ## Solution
   
