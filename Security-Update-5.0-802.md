@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['etcd', 'glibc', 'python3', 'libpng', 'python3-Pygments', 'sqlite', 'python3-requests', 'nghttp2', 'rubygem-activesupport', 'python3-pyOpenSSL', 'strongswan'] packages of Photon OS have been released.
+Updates of ['libpng', 'glibc', 'python3-Pygments', 'strongswan', 'python3-pyOpenSSL', 'etcd', 'nghttp2', 'python3', 'rubygem-activesupport', 'sqlite', 'python3-requests'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,39 +27,39 @@ python3-pyOpenSSL - ['[CVE-2026-27459](https://nvd.nist.gov/vuln/detail/CVE-2026
 
 ### Important
   
-etcd - ['[BDSA-2026-5111](https://nvd.nist.gov/vuln/detail/BDSA-2026-5111)', '[CVE-2026-33413](https://nvd.nist.gov/vuln/detail/CVE-2026-33413)']
+libpng - ['[CVE-2026-33416](https://nvd.nist.gov/vuln/detail/CVE-2026-33416)', '[CVE-2026-33636](https://nvd.nist.gov/vuln/detail/CVE-2026-33636)']
   
 glibc - ['[CVE-2026-4437](https://nvd.nist.gov/vuln/detail/CVE-2026-4437)']
   
-python3 - ['[CVE-2026-3479](https://nvd.nist.gov/vuln/detail/CVE-2026-3479)']
+strongswan - ['[CVE-2026-25075](https://nvd.nist.gov/vuln/detail/CVE-2026-25075)']
   
-libpng - ['[CVE-2026-33636](https://nvd.nist.gov/vuln/detail/CVE-2026-33636)', '[CVE-2026-33416](https://nvd.nist.gov/vuln/detail/CVE-2026-33416)']
-  
-sqlite - ['[CVE-2025-70873](https://nvd.nist.gov/vuln/detail/CVE-2025-70873)']
+etcd - ['[BDSA-2026-5111](https://nvd.nist.gov/vuln/detail/BDSA-2026-5111)', '[CVE-2026-33413](https://nvd.nist.gov/vuln/detail/CVE-2026-33413)']
   
 nghttp2 - ['[CVE-2026-27135](https://nvd.nist.gov/vuln/detail/CVE-2026-27135)']
   
+python3 - ['[CVE-2026-3479](https://nvd.nist.gov/vuln/detail/CVE-2026-3479)']
+  
 rubygem-activesupport - ['[CVE-2026-33176](https://nvd.nist.gov/vuln/detail/CVE-2026-33176)']
   
-strongswan - ['[CVE-2026-25075](https://nvd.nist.gov/vuln/detail/CVE-2026-25075)']
+sqlite - ['[CVE-2025-70873](https://nvd.nist.gov/vuln/detail/CVE-2025-70873)']
 
 ### Moderate
   
-etcd - ['[CVE-2026-33343](https://nvd.nist.gov/vuln/detail/CVE-2026-33343)', '[BDSA-2026-5109](https://nvd.nist.gov/vuln/detail/BDSA-2026-5109)']
+libpng - ['[CVE-2026-3713](https://nvd.nist.gov/vuln/detail/CVE-2026-3713)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)']
   
 glibc - ['[CVE-2026-4438](https://nvd.nist.gov/vuln/detail/CVE-2026-4438)']
   
-libpng - ['[CVE-2026-3713](https://nvd.nist.gov/vuln/detail/CVE-2026-3713)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)']
-  
-python3-requests - ['[CVE-2026-25645](https://nvd.nist.gov/vuln/detail/CVE-2026-25645)']
+etcd - ['[CVE-2026-33343](https://nvd.nist.gov/vuln/detail/CVE-2026-33343)', '[BDSA-2026-5109](https://nvd.nist.gov/vuln/detail/BDSA-2026-5109)']
   
 rubygem-activesupport - ['[CVE-2026-33169](https://nvd.nist.gov/vuln/detail/CVE-2026-33169)', '[CVE-2026-33170](https://nvd.nist.gov/vuln/detail/CVE-2026-33170)']
+  
+python3-requests - ['[CVE-2026-25645](https://nvd.nist.gov/vuln/detail/CVE-2026-25645)']
 
 ### Low
   
-python3 - ['[CVE-2026-4519](https://nvd.nist.gov/vuln/detail/CVE-2026-4519)']
-  
 python3-Pygments - ['[CVE-2026-4539](https://nvd.nist.gov/vuln/detail/CVE-2026-4539)']
+  
+python3 - ['[CVE-2026-4519](https://nvd.nist.gov/vuln/detail/CVE-2026-4519)']
 
 ## Solution
   
@@ -68,7 +68,9 @@ Update the affected packages (tdnf update package)
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-etcd-3.6.9-1.ph5.x86_64.rpm | size : 13M , sha256 : 7b49a2bb206172b2a829693a7dfb27da0c52228418e059bae9a0c8407668c70a , build time : Sat, 04 Apr 2026 01:25:45 UTC
+libpng-1.6.56-1.ph5.x86_64.rpm | size : 140K , sha256 : 9fedaea5c058ef15c1d14e814ccb00dcb103bdb4d901f527c91cb7ebd415e321 , build time : Sat, 04 Apr 2026 01:01:48 UTC
+  
+libpng-devel-1.6.56-1.ph5.x86_64.rpm | size : 240K , sha256 : 08ece89bbf05396d800de1f3b9ad4f40451b8cd2574f1ff72ae14cecb9f89805 , build time : Sat, 04 Apr 2026 01:01:48 UTC
   
 glibc-2.36-23.ph5.x86_64.rpm | size : 1.9M , sha256 : bb6ffdcdbab7515ca8c22bfa2ce4f982ecde74722b491eeaf604f2a2a105451e , build time : Sat, 04 Apr 2026 00:50:05 UTC
   
@@ -85,6 +87,18 @@ glibc-libs-2.36-23.ph5.x86_64.rpm | size : 1.6M , sha256 : f5546d221d1c7beda6a92
 glibc-nscd-2.36-23.ph5.x86_64.rpm | size : 84K , sha256 : 82e67ed4a38b8d71e4d991682f4370eae30a7ce9d6bbc7d7a4dc7468b0ff7dc2 , build time : Sat, 04 Apr 2026 00:50:05 UTC
   
 glibc-tools-2.36-23.ph5.x86_64.rpm | size : 344K , sha256 : 3b1f89f311734de609ee31def3921aa7dda277e31a36bd4ea1b3252355c78017 , build time : Sat, 04 Apr 2026 00:50:05 UTC
+  
+python3-Pygments-2.13.0-5.2.ph5.noarch.rpm | size : 1.9M , sha256 : 9daf001b71b754f97d22cdc37b947185a494939e07c5bab2796bb27b62c97e34 , build time : Sat, 04 Apr 2026 01:21:33 UTC
+  
+strongswan-5.9.8-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 6d82ea0bcb3b5d23e626e8bc9ec4f77dd889566fb04fcefa5aacfc6c169dac7c , build time : Sat, 04 Apr 2026 01:25:49 UTC
+  
+python3-pyOpenSSL-23.3.0-2.2.ph5.noarch.rpm | size : 120K , sha256 : ad2da1306445d3d28b6d9c05b30ab388ec2cda644e7bdc738b488d2f1fdc7016 , build time : Sat, 04 Apr 2026 01:21:36 UTC
+  
+etcd-3.6.9-1.ph5.x86_64.rpm | size : 13M , sha256 : 7b49a2bb206172b2a829693a7dfb27da0c52228418e059bae9a0c8407668c70a , build time : Sat, 04 Apr 2026 01:25:45 UTC
+  
+nghttp2-1.57.0-5.ph5.x86_64.rpm | size : 136K , sha256 : 8c5e2532b0233c7175be143d9e2949a22956bebe30117e830e8af92d65feb675 , build time : Sat, 04 Apr 2026 01:25:47 UTC
+  
+nghttp2-devel-1.57.0-5.ph5.x86_64.rpm | size : 44K , sha256 : 1b17cac1ecac9f646aa37cfc4648bdf9f64775602a77490ed4b0f70414f93c52 , build time : Sat, 04 Apr 2026 01:25:47 UTC
   
 python3-3.11.13-6.3.ph5.x86_64.rpm | size : 1.6M , sha256 : 483362acc2d4a54add2094576ec9d6c86671d510c0cd8090cc609cfd72ff1385 , build time : Sat, 04 Apr 2026 01:02:10 UTC
   
@@ -112,11 +126,7 @@ python3-tools-3.11.13-6.3.ph5.x86_64.rpm | size : 152K , sha256 : 98af80859bf6a6
   
 python3-xml-3.11.13-6.3.ph5.x86_64.rpm | size : 100K , sha256 : 7cd850d6b526facf44e94dcd573ca21cff25bb5c4104649a1842a1f828723727 , build time : Sat, 04 Apr 2026 01:02:10 UTC
   
-libpng-1.6.56-1.ph5.x86_64.rpm | size : 140K , sha256 : 9fedaea5c058ef15c1d14e814ccb00dcb103bdb4d901f527c91cb7ebd415e321 , build time : Sat, 04 Apr 2026 01:01:48 UTC
-  
-libpng-devel-1.6.56-1.ph5.x86_64.rpm | size : 240K , sha256 : 08ece89bbf05396d800de1f3b9ad4f40451b8cd2574f1ff72ae14cecb9f89805 , build time : Sat, 04 Apr 2026 01:01:48 UTC
-  
-python3-Pygments-2.13.0-5.2.ph5.noarch.rpm | size : 1.9M , sha256 : 9daf001b71b754f97d22cdc37b947185a494939e07c5bab2796bb27b62c97e34 , build time : Sat, 04 Apr 2026 01:21:33 UTC
+rubygem-activesupport-7.0.8.7-2.ph5.x86_64.rpm | size : 444K , sha256 : 1dd523870c77ae91717652f5819901d49f84a182607036b73a55dc4412580d9c , build time : Sat, 04 Apr 2026 01:03:32 UTC
   
 sqlite-3.43.2-6.ph5.x86_64.rpm | size : 740K , sha256 : d8f777fb356796eb020a3def733fc7df0eb1135b9dd4c5fd9f38c263f74e3a05 , build time : Sat, 04 Apr 2026 00:54:48 UTC
   
@@ -125,13 +135,3 @@ sqlite-devel-3.43.2-6.ph5.x86_64.rpm | size : 148K , sha256 : 0d4c54eb312410e392
 sqlite-libs-3.43.2-6.ph5.x86_64.rpm | size : 568K , sha256 : c10f581f1fa20ce6a5b5e636ca2d5bc01e9ca672247891775d2728275954857c , build time : Sat, 04 Apr 2026 00:54:48 UTC
   
 python3-requests-2.28.1-8.2.ph5.noarch.rpm | size : 132K , sha256 : 6a36e34ab9b100131cda8aa7cdcb04bee5a5736a02f23c371de6e5cf628e92eb , build time : Sat, 04 Apr 2026 01:21:56 UTC
-  
-nghttp2-1.57.0-5.ph5.x86_64.rpm | size : 136K , sha256 : 8c5e2532b0233c7175be143d9e2949a22956bebe30117e830e8af92d65feb675 , build time : Sat, 04 Apr 2026 01:25:47 UTC
-  
-nghttp2-devel-1.57.0-5.ph5.x86_64.rpm | size : 44K , sha256 : 1b17cac1ecac9f646aa37cfc4648bdf9f64775602a77490ed4b0f70414f93c52 , build time : Sat, 04 Apr 2026 01:25:47 UTC
-  
-rubygem-activesupport-7.0.8.7-2.ph5.x86_64.rpm | size : 444K , sha256 : 1dd523870c77ae91717652f5819901d49f84a182607036b73a55dc4412580d9c , build time : Sat, 04 Apr 2026 01:03:32 UTC
-  
-python3-pyOpenSSL-23.3.0-2.2.ph5.noarch.rpm | size : 120K , sha256 : ad2da1306445d3d28b6d9c05b30ab388ec2cda644e7bdc738b488d2f1fdc7016 , build time : Sat, 04 Apr 2026 01:21:36 UTC
-  
-strongswan-5.9.8-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 6d82ea0bcb3b5d23e626e8bc9ec4f77dd889566fb04fcefa5aacfc6c169dac7c , build time : Sat, 04 Apr 2026 01:25:49 UTC
