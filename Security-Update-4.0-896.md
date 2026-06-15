@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openjdk21', 'openjdk11', 'linux'] packages of Photon OS have been released.
+Updates of ['openjdk11', 'openjdk21', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-openjdk21 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
-  
 openjdk11 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
   
-linux - ['[CVE-2024-57876](https://nvd.nist.gov/vuln/detail/CVE-2024-57876)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-53168](https://nvd.nist.gov/vuln/detail/CVE-2024-53168)']
+openjdk21 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
+  
+linux - ['[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-57876](https://nvd.nist.gov/vuln/detail/CVE-2024-57876)', '[CVE-2024-53168](https://nvd.nist.gov/vuln/detail/CVE-2024-53168)']
 
 ### Moderate
   
-openjdk21 - ['[CVE-2025-53057](https://nvd.nist.gov/vuln/detail/CVE-2025-53057)']
-  
 openjdk11 - ['[CVE-2025-53057](https://nvd.nist.gov/vuln/detail/CVE-2025-53057)']
+  
+openjdk21 - ['[CVE-2025-53057](https://nvd.nist.gov/vuln/detail/CVE-2025-53057)']
 
 ### Low
   
@@ -46,14 +46,6 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-openjdk21-21.0.9-1.ph4.x86_64.rpm | size : 4.9M , sha256 : aca76db2754dc207f35b169e02456894583063733be4484f20f742c803d0ff98 , build time : Thu, 30 Oct 2025 20:13:14 UTC
-  
-openjdk21-doc-21.0.9-1.ph4.x86_64.rpm | size : 3.3M , sha256 : 663e1864331c7c07aefefa7621ad8753a78e9f5870eb7bf2d5da6f8d8f372f08 , build time : Thu, 30 Oct 2025 20:13:14 UTC
-  
-openjdk21-jre-21.0.9-1.ph4.x86_64.rpm | size : 168M , sha256 : b27ae2ccfc187ed6d208b619a418c657347801bbba55bc4d9f0f053b1b168072 , build time : Thu, 30 Oct 2025 20:13:14 UTC
-  
-openjdk21-src-21.0.9-1.ph4.x86_64.rpm | size : 47M , sha256 : f76503b6c84dd89d65ec70a6c6d20bda887787fc9801a0eb9d500a371a0e46b7 , build time : Thu, 30 Oct 2025 20:13:14 UTC
-  
 openjdk11-11.0.29-1.ph4.x86_64.rpm | size : 3.2M , sha256 : e6a5530eb1c9d77d8491ffb795e66efc61e889b0559ce0da9119def40924d833 , build time : Thu, 30 Oct 2025 20:13:15 UTC
   
 openjdk11-doc-11.0.29-1.ph4.x86_64.rpm | size : 4.3M , sha256 : 109473a6e83a4958d7d71b4c9afd98008aceace383404d3fc43f792fcbd6d099 , build time : Thu, 30 Oct 2025 20:13:15 UTC
@@ -61,6 +53,14 @@ openjdk11-doc-11.0.29-1.ph4.x86_64.rpm | size : 4.3M , sha256 : 109473a6e83a4958
 openjdk11-jre-11.0.29-1.ph4.x86_64.rpm | size : 159M , sha256 : ee4c12950f96445c622b22f03470db827627637b90935fceff790d76713412ed , build time : Thu, 30 Oct 2025 20:13:15 UTC
   
 openjdk11-src-11.0.29-1.ph4.x86_64.rpm | size : 50M , sha256 : 71d4311842f845ec01e59d54b041a327f5ae4ba68ccebe428bd255d478937a29 , build time : Thu, 30 Oct 2025 20:13:15 UTC
+  
+openjdk21-21.0.9-1.ph4.x86_64.rpm | size : 4.9M , sha256 : aca76db2754dc207f35b169e02456894583063733be4484f20f742c803d0ff98 , build time : Thu, 30 Oct 2025 20:13:14 UTC
+  
+openjdk21-doc-21.0.9-1.ph4.x86_64.rpm | size : 3.3M , sha256 : 663e1864331c7c07aefefa7621ad8753a78e9f5870eb7bf2d5da6f8d8f372f08 , build time : Thu, 30 Oct 2025 20:13:14 UTC
+  
+openjdk21-jre-21.0.9-1.ph4.x86_64.rpm | size : 168M , sha256 : b27ae2ccfc187ed6d208b619a418c657347801bbba55bc4d9f0f053b1b168072 , build time : Thu, 30 Oct 2025 20:13:14 UTC
+  
+openjdk21-src-21.0.9-1.ph4.x86_64.rpm | size : 47M , sha256 : f76503b6c84dd89d65ec70a6c6d20bda887787fc9801a0eb9d500a371a0e46b7 , build time : Thu, 30 Oct 2025 20:13:14 UTC
   
 linux-5.10.245-3.ph4.x86_64.rpm | size : 32M , sha256 : bdd525d169123e92d5e97927677957e0817093de337489735536784bfd23bae1 , build time : Thu, 30 Oct 2025 21:25:34 UTC
   

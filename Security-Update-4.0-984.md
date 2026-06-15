@@ -25,13 +25,13 @@ Updates of ['coredns', 'glibc', 'libtiff'] packages of Photon OS have been relea
   
 coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
   
-glibc - ['[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)', '[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)']
+glibc - ['[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)', '[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)']
   
 libtiff - ['[CVE-2025-61144](https://nvd.nist.gov/vuln/detail/CVE-2025-61144)']
 
 ### Moderate
   
-glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)', '[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)']
+glibc - ['[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)', '[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
 
 ## Solution
   
