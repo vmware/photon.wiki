@@ -18,24 +18,24 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['gnutls', 'go', 'curl', 'rpm', 'python3'] packages of Photon OS have been released.
+Updates of ['go', 'curl', 'rpm', 'python3', 'gnutls'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+go - ['[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)']
+  
+python3 - ['[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)', '[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)']
+  
 gnutls - ['[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)']
-  
-go - ['[CVE-2022-30580](https://nvd.nist.gov/vuln/detail/CVE-2022-30580)', '[CVE-2022-30632](https://nvd.nist.gov/vuln/detail/CVE-2022-30632)', '[CVE-2022-30630](https://nvd.nist.gov/vuln/detail/CVE-2022-30630)', '[CVE-2022-30635](https://nvd.nist.gov/vuln/detail/CVE-2022-30635)', '[CVE-2022-32189](https://nvd.nist.gov/vuln/detail/CVE-2022-32189)', '[CVE-2022-28131](https://nvd.nist.gov/vuln/detail/CVE-2022-28131)', '[CVE-2022-30633](https://nvd.nist.gov/vuln/detail/CVE-2022-30633)', '[CVE-2022-30631](https://nvd.nist.gov/vuln/detail/CVE-2022-30631)']
-  
-python3 - ['[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)', '[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)']
 
 ### Moderate
   
-gnutls - ['[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)']
-  
-go - ['[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)']
+go - ['[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)', '[CVE-2022-1705](https://nvd.nist.gov/vuln/detail/CVE-2022-1705)', '[CVE-2022-1962](https://nvd.nist.gov/vuln/detail/CVE-2022-1962)', '[CVE-2022-32148](https://nvd.nist.gov/vuln/detail/CVE-2022-32148)']
   
 rpm - ['[CVE-2021-3521](https://nvd.nist.gov/vuln/detail/CVE-2021-3521)']
+  
+gnutls - ['[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)']
 
 ### Low
   
@@ -48,10 +48,6 @@ curl - ['[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-gnutls-3.6.16-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 7d65e44d0ec3b46cf433aeed6d18dd1f057d561f495553f8bfa02a074d60a3ee , build time : Sun, 04 Sep 2022 18:57:55 UTC
-  
-gnutls-devel-3.6.16-3.ph3.x86_64.rpm | size : 1.2M , sha256 : 243387ce37fe221d8058c0e8513c6ede00986e40992f634c75abae7fe7d613e9 , build time : Sun, 04 Sep 2022 18:57:55 UTC
   
 go-1.18.5-1.ph3.x86_64.rpm | size : 142M , sha256 : 4a863fc33ea59383147fc404a81937b97ba2f363ec2a4901d556b5eee4ff2c5c , build time : Sun, 04 Sep 2022 19:02:22 UTC
   
@@ -96,3 +92,7 @@ python3-test-3.7.5-21.ph3.x86_64.rpm | size : 3.7M , sha256 : d0f17f0b3dcee3827f
 python3-tools-3.7.5-21.ph3.x86_64.rpm | size : 16K , sha256 : a50801e1cfb6939434844fa73b8541641b163f9fdcd8972171886ec2c6630fb7 , build time : Sun, 04 Sep 2022 18:53:09 UTC
   
 python3-xml-3.7.5-21.ph3.x86_64.rpm | size : 100K , sha256 : dcfa042d785d5ce0f3d29b0ff46a6acb410127bde1b8a8af07dc82c3170682c9 , build time : Sun, 04 Sep 2022 18:53:09 UTC
+  
+gnutls-3.6.16-3.ph3.x86_64.rpm | size : 1.5M , sha256 : 7d65e44d0ec3b46cf433aeed6d18dd1f057d561f495553f8bfa02a074d60a3ee , build time : Sun, 04 Sep 2022 18:57:55 UTC
+  
+gnutls-devel-3.6.16-3.ph3.x86_64.rpm | size : 1.2M , sha256 : 243387ce37fe221d8058c0e8513c6ede00986e40992f634c75abae7fe7d613e9 , build time : Sun, 04 Sep 2022 18:57:55 UTC

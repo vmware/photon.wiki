@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python3-jinja2', 'python-virtualenv', 'python3-webob', 'python-webob', 'python3', 'python3-werkzeug', 'python3-tornado', 'python-requests', 'python-gevent', 'python-jinja2', 'python-tornado', 'python-werkzeug'] packages of Photon OS have been released.
+Updates of ['python-gevent', 'python3-jinja2', 'python-jinja2', 'python3-webob', 'python-werkzeug', 'python-virtualenv', 'python-requests', 'python-webob', 'python3', 'python-tornado', 'python3-tornado', 'python3-werkzeug'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,29 +27,29 @@ python-gevent - ['[CVE-2023-41419](https://nvd.nist.gov/vuln/detail/CVE-2023-414
 
 ### Important
   
+python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
+  
 python-virtualenv - ['[CVE-2024-53899](https://nvd.nist.gov/vuln/detail/CVE-2024-53899)']
   
 python3 - ['[CVE-2024-9287](https://nvd.nist.gov/vuln/detail/CVE-2024-9287)']
   
-python3-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
+python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
   
 python3-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
   
-python-tornado - ['[CVE-2024-52804](https://nvd.nist.gov/vuln/detail/CVE-2024-52804)']
-  
-python-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
+python3-werkzeug - ['[CVE-2024-34069](https://nvd.nist.gov/vuln/detail/CVE-2024-34069)']
 
 ### Moderate
   
 python3-jinja2 - ['[CVE-2024-22195](https://nvd.nist.gov/vuln/detail/CVE-2024-22195)', '[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
   
-python3-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
+python-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
   
-python-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
+python3-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
   
 python-requests - ['[CVE-2024-35195](https://nvd.nist.gov/vuln/detail/CVE-2024-35195)']
   
-python-jinja2 - ['[CVE-2024-34064](https://nvd.nist.gov/vuln/detail/CVE-2024-34064)']
+python-webob - ['[CVE-2024-42353](https://nvd.nist.gov/vuln/detail/CVE-2024-42353)']
 
 ## Solution
   
@@ -91,6 +91,6 @@ python3-werkzeug-2.2.2-3.ph5.noarch.rpm | size : 460K , sha256 : a9b7c9cbab5f2e5
   
 python3-xml-3.11.9-7.ph5.x86_64.rpm | size : 100K , sha256 : 535887eb8b2afbcef4f8be15738b7ac35772f6f4fdc7fa3b7d01a0cec605880a , build time : Tue, 31 Dec 2024 17:38:09 UTC
   
-python3-werkzeug-2.2.2-3.ph5.noarch.rpm | size : 460K , sha256 : a9b7c9cbab5f2e5ab6774aeb2866277ede27390f977ffa7ca95ac0d35d4fe464 , build time : Tue, 31 Dec 2024 17:49:41 UTC
-  
 python3-tornado-6.2-4.ph5.x86_64.rpm | size : 844K , sha256 : 00428e97d133d5d8d2fbfb2ca534e266a61359561a6e6403fa89e18114ddbb15 , build time : Tue, 31 Dec 2024 17:49:41 UTC
+  
+python3-werkzeug-2.2.2-3.ph5.noarch.rpm | size : 460K , sha256 : a9b7c9cbab5f2e5ab6774aeb2866277ede27390f977ffa7ca95ac0d35d4fe464 , build time : Tue, 31 Dec 2024 17:49:41 UTC
