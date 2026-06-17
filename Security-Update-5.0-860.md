@@ -23,7 +23,7 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 
 ### Important
   
-bindutils - ['[CVE-2026-3104](https://nvd.nist.gov/vuln/detail/CVE-2026-3104)', '[CVE-2026-1519](https://nvd.nist.gov/vuln/detail/CVE-2026-1519)']
+bindutils - ['[CVE-2026-1519](https://nvd.nist.gov/vuln/detail/CVE-2026-1519)', '[CVE-2026-3104](https://nvd.nist.gov/vuln/detail/CVE-2026-3104)']
 
 ## Solution
   
