@@ -23,7 +23,7 @@ Updates of ['linux', 'uriparser'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2024-41087](https://nvd.nist.gov/vuln/detail/CVE-2024-41087)', '[CVE-2024-40902](https://nvd.nist.gov/vuln/detail/CVE-2024-40902)']
+linux - ['[CVE-2024-40902](https://nvd.nist.gov/vuln/detail/CVE-2024-40902)', '[CVE-2024-41087](https://nvd.nist.gov/vuln/detail/CVE-2024-41087)']
   
 uriparser - ['[CVE-2024-34402](https://nvd.nist.gov/vuln/detail/CVE-2024-34402)']
 
