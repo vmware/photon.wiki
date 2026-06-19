@@ -35,11 +35,11 @@ linux-secure - ['[CVE-2022-4696](https://nvd.nist.gov/vuln/detail/CVE-2022-4696)
   
 linux-rt - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
   
-linux-aws - ['[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-aws - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)']
   
 linux-esx - ['[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2022-42721](https://nvd.nist.gov/vuln/detail/CVE-2022-42721)']
   
-linux-secure - ['[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)', '[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)']
+linux-secure - ['[CVE-2020-25656](https://nvd.nist.gov/vuln/detail/CVE-2020-25656)', '[CVE-2019-3016](https://nvd.nist.gov/vuln/detail/CVE-2019-3016)', '[CVE-2020-27152](https://nvd.nist.gov/vuln/detail/CVE-2020-27152)']
 
 ## Solution
   

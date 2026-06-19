@@ -23,13 +23,13 @@ Updates of ['python3', 'chromium'] packages of Photon OS have been released.
 
 ### Important
   
-python3 - ['[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)']
+python3 - ['[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)']
   
 chromium - ['[CVE-2026-5281](https://nvd.nist.gov/vuln/detail/CVE-2026-5281)']
 
 ### Moderate
   
-python3 - ['[CVE-2025-11468](https://nvd.nist.gov/vuln/detail/CVE-2025-11468)', '[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-15282](https://nvd.nist.gov/vuln/detail/CVE-2025-15282)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)']
+python3 - ['[CVE-2025-11468](https://nvd.nist.gov/vuln/detail/CVE-2025-11468)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-15282](https://nvd.nist.gov/vuln/detail/CVE-2025-15282)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)']
 
 ## Solution
   

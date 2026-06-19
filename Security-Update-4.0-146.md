@@ -23,15 +23,15 @@ Updates of ['pkg-config', 'linux-rt', 'linux-aws', 'linux-esx', 'linux-secure'] 
 
 ### Important
   
-pkg-config - ['[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)', '[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)']
+pkg-config - ['[CVE-2020-35457](https://nvd.nist.gov/vuln/detail/CVE-2020-35457)', '[CVE-2021-27218](https://nvd.nist.gov/vuln/detail/CVE-2021-27218)']
   
-linux-rt - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-rt - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
   
-linux-aws - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-aws - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
   
-linux-esx - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-esx - ['[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)']
   
-linux-secure - ['[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)', '[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)']
+linux-secure - ['[CVE-2022-0185](https://nvd.nist.gov/vuln/detail/CVE-2022-0185)', '[CVE-2021-39685](https://nvd.nist.gov/vuln/detail/CVE-2021-39685)', '[CVE-2021-44733](https://nvd.nist.gov/vuln/detail/CVE-2021-44733)']
 
 ### Moderate
   

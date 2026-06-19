@@ -25,7 +25,7 @@ Updates of ['nginx', 'dotnet-runtime'] packages of Photon OS have been released.
   
 nginx - ['[CVE-2026-9256](https://nvd.nist.gov/vuln/detail/CVE-2026-9256)', '[CVE-2026-42945](https://nvd.nist.gov/vuln/detail/CVE-2026-42945)']
   
-dotnet-runtime - ['[CVE-2026-42899](https://nvd.nist.gov/vuln/detail/CVE-2026-42899)', '[CVE-2026-32177](https://nvd.nist.gov/vuln/detail/CVE-2026-32177)', '[CVE-2026-35433](https://nvd.nist.gov/vuln/detail/CVE-2026-35433)']
+dotnet-runtime - ['[CVE-2026-35433](https://nvd.nist.gov/vuln/detail/CVE-2026-35433)', '[CVE-2026-32177](https://nvd.nist.gov/vuln/detail/CVE-2026-32177)', '[CVE-2026-42899](https://nvd.nist.gov/vuln/detail/CVE-2026-42899)']
 
 ## Solution
   

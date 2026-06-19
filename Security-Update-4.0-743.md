@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openjdk17', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'openjdk17'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -31,7 +31,7 @@ openjdk17 - ['[CVE-2024-21235](https://nvd.nist.gov/vuln/detail/CVE-2024-21235)'
 
 ### Low
   
-openjdk17 - ['[CVE-2024-21210](https://nvd.nist.gov/vuln/detail/CVE-2024-21210)', '[CVE-2024-21217](https://nvd.nist.gov/vuln/detail/CVE-2024-21217)', '[CVE-2024-21208](https://nvd.nist.gov/vuln/detail/CVE-2024-21208)']
+openjdk17 - ['[CVE-2024-21217](https://nvd.nist.gov/vuln/detail/CVE-2024-21217)', '[CVE-2024-21210](https://nvd.nist.gov/vuln/detail/CVE-2024-21210)', '[CVE-2024-21208](https://nvd.nist.gov/vuln/detail/CVE-2024-21208)']
 
 ## Solution
   
@@ -39,14 +39,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openjdk17-17.0.14-1.ph4.x86_64.rpm | size : 4.6M , sha256 : 71f30e04f7952aba96825a9565bb8cdf72620832cd21fea751cd19850d470b5b , build time : Fri, 24 Jan 2025 09:51:18 UTC
-  
-openjdk17-doc-17.0.14-1.ph4.x86_64.rpm | size : 4.2M , sha256 : 848b3b3078f88c7334e70b1ffad05eb16ed2a5359d69b617a6dbd1c79757bd12 , build time : Fri, 24 Jan 2025 09:51:18 UTC
-  
-openjdk17-jre-17.0.14-1.ph4.x86_64.rpm | size : 156M , sha256 : 1c9b7b72b48b791e252dd9ff4ee3fea4f6cb1b3d931c3d764965e490c88d451a , build time : Fri, 24 Jan 2025 09:51:18 UTC
-  
-openjdk17-src-17.0.14-1.ph4.x86_64.rpm | size : 45M , sha256 : cb6e7dd4454f079bdc77b6fecf7cec414a00ac38e1e2bfa18281313e97ff7c8f , build time : Fri, 24 Jan 2025 09:51:18 UTC
   
 linux-5.10.233-2.ph4.x86_64.rpm | size : 32M , sha256 : 23912cd0b0c085157d5ab81b691f28b2364a91c69fea28cceb9286a6c79268b9 , build time : Fri, 24 Jan 2025 11:30:04 UTC
   
@@ -89,3 +81,11 @@ linux-secure-devel-5.10.233-2.ph4.x86_64.rpm | size : 12M , sha256 : 29d84c692d3
 linux-secure-docs-5.10.233-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 5a5d4d2501f399563c962b208a8ff0b59f05d24d1bd3849edc85b7b985eadc97 , build time : Fri, 24 Jan 2025 09:50:41 UTC
   
 linux-tools-5.10.233-2.ph4.x86_64.rpm | size : 1.7M , sha256 : 1030bf92cabbf2e50980a75dc97a4857637222da260df6da8f82b4d9cd9fc04a , build time : Fri, 24 Jan 2025 09:50:50 UTC
+  
+openjdk17-17.0.14-1.ph4.x86_64.rpm | size : 4.6M , sha256 : 71f30e04f7952aba96825a9565bb8cdf72620832cd21fea751cd19850d470b5b , build time : Fri, 24 Jan 2025 09:51:18 UTC
+  
+openjdk17-doc-17.0.14-1.ph4.x86_64.rpm | size : 4.2M , sha256 : 848b3b3078f88c7334e70b1ffad05eb16ed2a5359d69b617a6dbd1c79757bd12 , build time : Fri, 24 Jan 2025 09:51:18 UTC
+  
+openjdk17-jre-17.0.14-1.ph4.x86_64.rpm | size : 156M , sha256 : 1c9b7b72b48b791e252dd9ff4ee3fea4f6cb1b3d931c3d764965e490c88d451a , build time : Fri, 24 Jan 2025 09:51:18 UTC
+  
+openjdk17-src-17.0.14-1.ph4.x86_64.rpm | size : 45M , sha256 : cb6e7dd4454f079bdc77b6fecf7cec414a00ac38e1e2bfa18281313e97ff7c8f , build time : Fri, 24 Jan 2025 09:51:18 UTC
