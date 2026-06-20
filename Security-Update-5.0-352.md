@@ -25,7 +25,7 @@ Updates of ['unbound', 'vim'] packages of Photon OS have been released.
   
 unbound - ['[CVE-2024-43168](https://nvd.nist.gov/vuln/detail/CVE-2024-43168)']
   
-vim - ['[CVE-2024-41957](https://nvd.nist.gov/vuln/detail/CVE-2024-41957)', '[CVE-2024-41965](https://nvd.nist.gov/vuln/detail/CVE-2024-41965)', '[CVE-2024-43374](https://nvd.nist.gov/vuln/detail/CVE-2024-43374)']
+vim - ['[CVE-2024-41965](https://nvd.nist.gov/vuln/detail/CVE-2024-41965)', '[CVE-2024-43374](https://nvd.nist.gov/vuln/detail/CVE-2024-43374)', '[CVE-2024-41957](https://nvd.nist.gov/vuln/detail/CVE-2024-41957)']
 
 ### Low
   

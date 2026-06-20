@@ -18,36 +18,36 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-aws', 'python3-cryptography', 'nodejs', 'bluez', 'linux-secure'] packages of Photon OS have been released.
+Updates of ['bluez', 'linux', 'linux-rt', 'linux-aws', 'python3-cryptography', 'nodejs', 'linux-secure'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)', '[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
   
-linux-rt - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+linux - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
   
-linux-aws - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+linux-rt - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+  
+linux-aws - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
   
 python3-cryptography - ['[CVE-2023-50782](https://nvd.nist.gov/vuln/detail/CVE-2023-50782)', '[CVE-2024-26130](https://nvd.nist.gov/vuln/detail/CVE-2024-26130)']
   
-nodejs - ['[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)']
+nodejs - ['[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)']
   
-bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)', '[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
-  
-linux-secure - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+linux-secure - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
 
 ### Moderate
   
-linux - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
   
-linux-rt - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-rt - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
   
-linux-aws - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-aws - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
   
 nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)']
   
-linux-secure - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-secure - ['[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)']
 
 ## Solution
   
@@ -55,6 +55,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+bluez-5.65-6.ph4.x86_64.rpm | size : 1.5M , sha256 : 7831169150df9df34bb3f0857b87751dd216b2db0250e86479d676ed46dab1c4 , build time : Thu, 28 Mar 2024 10:23:13 UTC
+  
+bluez-devel-5.65-6.ph4.x86_64.rpm | size : 36K , sha256 : 45b570d8bcada6412445f430d66169ce6853deec094fedf46962ce5093b8d860 , build time : Thu, 28 Mar 2024 10:23:13 UTC
   
 linux-5.10.212-3.ph4.x86_64.rpm | size : 32M , sha256 : 42a839a2a57b31771f57a280e587f36f39525c872b258ac34d7875dad627f0b6 , build time : Thu, 28 Mar 2024 16:07:54 UTC
   
@@ -127,10 +131,6 @@ python3-cryptography-41.0.7-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 4942f5fb10
 nodejs-18.19.1-1.ph4.x86_64.rpm | size : 26M , sha256 : 1d52ed722b8cdc6d555ae5693b4c8c63b32fa0c6fb0ebdc65c968494fb07e110 , build time : Thu, 28 Mar 2024 10:11:12 UTC
   
 nodejs-devel-18.19.1-1.ph4.x86_64.rpm | size : 876K , sha256 : 1fbe5ee6110cacc7c1c05b1fc68ffb0e95ce91e1c09b41145063f27dc3872a17 , build time : Thu, 28 Mar 2024 10:11:12 UTC
-  
-bluez-5.65-6.ph4.x86_64.rpm | size : 1.5M , sha256 : 7831169150df9df34bb3f0857b87751dd216b2db0250e86479d676ed46dab1c4 , build time : Thu, 28 Mar 2024 10:23:13 UTC
-  
-bluez-devel-5.65-6.ph4.x86_64.rpm | size : 36K , sha256 : 45b570d8bcada6412445f430d66169ce6853deec094fedf46962ce5093b8d860 , build time : Thu, 28 Mar 2024 10:23:13 UTC
   
 linux-secure-5.10.212-3.ph4.x86_64.rpm | size : 26M , sha256 : 03cf84fecdfd451b072b4c213a76ddf922f55e4a509f4a37ddfcd9bbba49d7ff , build time : Thu, 28 Mar 2024 16:07:42 UTC
   
