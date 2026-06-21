@@ -29,7 +29,7 @@ grub2 - ['[CVE-2020-14372](https://nvd.nist.gov/vuln/detail/CVE-2020-14372)', '[
 
 ### Moderate
   
-grub2 - ['[CVE-2020-27749](https://nvd.nist.gov/vuln/detail/CVE-2020-27749)', '[CVE-2021-3418](https://nvd.nist.gov/vuln/detail/CVE-2021-3418)', '[CVE-2021-20225](https://nvd.nist.gov/vuln/detail/CVE-2021-20225)']
+grub2 - ['[CVE-2021-20225](https://nvd.nist.gov/vuln/detail/CVE-2021-20225)', '[CVE-2021-3418](https://nvd.nist.gov/vuln/detail/CVE-2021-3418)', '[CVE-2020-27749](https://nvd.nist.gov/vuln/detail/CVE-2020-27749)']
 
 ## Solution
   

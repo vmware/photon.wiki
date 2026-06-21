@@ -27,7 +27,7 @@ nodejs - ['[CVE-2026-21710](https://nvd.nist.gov/vuln/detail/CVE-2026-21710)', '
 
 ### Moderate
   
-nodejs - ['[BDSA-2026-5573](https://nvd.nist.gov/vuln/detail/BDSA-2026-5573)', '[CVE-2026-21717](https://nvd.nist.gov/vuln/detail/CVE-2026-21717)', '[CVE-2026-21713](https://nvd.nist.gov/vuln/detail/CVE-2026-21713)', '[CVE-2026-21714](https://nvd.nist.gov/vuln/detail/CVE-2026-21714)']
+nodejs - ['[CVE-2026-21717](https://nvd.nist.gov/vuln/detail/CVE-2026-21717)', '[CVE-2026-21713](https://nvd.nist.gov/vuln/detail/CVE-2026-21713)', '[BDSA-2026-5573](https://nvd.nist.gov/vuln/detail/BDSA-2026-5573)', '[CVE-2026-21714](https://nvd.nist.gov/vuln/detail/CVE-2026-21714)']
 
 ### Low
   

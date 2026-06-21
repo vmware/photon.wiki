@@ -25,7 +25,7 @@ Updates of ['libxml2', 'sqlite', 'libarchive'] packages of Photon OS have been r
   
 libxml2 - ['[CVE-2019-19956](https://nvd.nist.gov/vuln/detail/CVE-2019-19956)', '[CVE-2020-7595](https://nvd.nist.gov/vuln/detail/CVE-2020-7595)']
   
-sqlite - ['[CVE-2019-19926](https://nvd.nist.gov/vuln/detail/CVE-2019-19926)', '[CVE-2019-19244](https://nvd.nist.gov/vuln/detail/CVE-2019-19244)', '[CVE-2019-19959](https://nvd.nist.gov/vuln/detail/CVE-2019-19959)', '[CVE-2019-19923](https://nvd.nist.gov/vuln/detail/CVE-2019-19923)']
+sqlite - ['[CVE-2019-19244](https://nvd.nist.gov/vuln/detail/CVE-2019-19244)', '[CVE-2019-19926](https://nvd.nist.gov/vuln/detail/CVE-2019-19926)', '[CVE-2019-19959](https://nvd.nist.gov/vuln/detail/CVE-2019-19959)', '[CVE-2019-19923](https://nvd.nist.gov/vuln/detail/CVE-2019-19923)']
 
 ### Moderate
   
