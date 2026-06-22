@@ -27,7 +27,7 @@ coredns - ['[CVE-2026-35579](https://nvd.nist.gov/vuln/detail/CVE-2026-35579)']
 
 ### Important
   
-coredns - ['[CVE-2026-32934](https://nvd.nist.gov/vuln/detail/CVE-2026-32934)', '[CVE-2026-33489](https://nvd.nist.gov/vuln/detail/CVE-2026-33489)', '[CVE-2026-33190](https://nvd.nist.gov/vuln/detail/CVE-2026-33190)', '[CVE-2026-32936](https://nvd.nist.gov/vuln/detail/CVE-2026-32936)', '[CVE-2025-68151](https://nvd.nist.gov/vuln/detail/CVE-2025-68151)']
+coredns - ['[CVE-2026-32936](https://nvd.nist.gov/vuln/detail/CVE-2026-32936)', '[CVE-2026-33190](https://nvd.nist.gov/vuln/detail/CVE-2026-33190)', '[CVE-2025-68151](https://nvd.nist.gov/vuln/detail/CVE-2025-68151)', '[CVE-2026-33489](https://nvd.nist.gov/vuln/detail/CVE-2026-33489)', '[CVE-2026-32934](https://nvd.nist.gov/vuln/detail/CVE-2026-32934)']
 
 ### Moderate
   

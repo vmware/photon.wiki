@@ -23,17 +23,17 @@ Updates of ['runc', 'openjdk11', 'Linux-PAM', 'redis', 'openjdk21'] packages of 
 
 ### Critical
   
-redis - ['[CVE-2025-27151](https://nvd.nist.gov/vuln/detail/CVE-2025-27151)', '[CVE-2025-49844](https://nvd.nist.gov/vuln/detail/CVE-2025-49844)']
+redis - ['[CVE-2025-49844](https://nvd.nist.gov/vuln/detail/CVE-2025-49844)', '[CVE-2025-27151](https://nvd.nist.gov/vuln/detail/CVE-2025-27151)']
 
 ### Important
   
-runc - ['[CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565)', '[CVE-2025-52881](https://nvd.nist.gov/vuln/detail/CVE-2025-52881)', '[CVE-2025-31133](https://nvd.nist.gov/vuln/detail/CVE-2025-31133)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)']
+runc - ['[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2025-31133](https://nvd.nist.gov/vuln/detail/CVE-2025-31133)', '[CVE-2025-52881](https://nvd.nist.gov/vuln/detail/CVE-2025-52881)', '[CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565)']
   
 openjdk11 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
   
 Linux-PAM - ['[CVE-2024-10963](https://nvd.nist.gov/vuln/detail/CVE-2024-10963)']
   
-redis - ['[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)']
+redis - ['[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)', '[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)', '[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)']
   
 openjdk21 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
 

@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['glibc', 'libtiff', 'coredns'] packages of Photon OS have been released.
+Updates of ['coredns', 'glibc', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-glibc - ['[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)', '[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)', '[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)']
+coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
+  
+glibc - ['[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)', '[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)']
   
 libtiff - ['[CVE-2025-61144](https://nvd.nist.gov/vuln/detail/CVE-2025-61144)']
-  
-coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
 
 ### Moderate
   
-glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)', '[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)']
+glibc - ['[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)', '[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
 
 ## Solution
   
@@ -39,6 +39,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+coredns-1.11.1-11.ph4.x86_64.rpm | size : 12M , sha256 : 0291b2094a52c32920faef8fb0e4535be96d8b742910da28c5a13787330bb9bb , build time : Mon, 23 Mar 2026 09:53:14 UTC
   
 glibc-2.32-22.ph4.x86_64.rpm | size : 3.2M , sha256 : 204034e9e588003c7df09e7a3ebbc8265ee38118b2dfed2852468fac9d84b20a , build time : Mon, 23 Mar 2026 09:50:23 UTC
   
@@ -57,5 +59,3 @@ glibc-tools-2.32-22.ph4.x86_64.rpm | size : 344K , sha256 : c4d352cdada437dd86ca
 libtiff-4.5.1-11.ph4.x86_64.rpm | size : 380K , sha256 : d806dd21d2659f8011b107b53798c85571171f0f8ac2c79153afb4b71a090311 , build time : Mon, 23 Mar 2026 09:53:11 UTC
   
 libtiff-devel-4.5.1-11.ph4.x86_64.rpm | size : 856K , sha256 : 77bd956c213f7be168bac98e16206beffce7e6f77d6aee61f26ef867f745df77 , build time : Mon, 23 Mar 2026 09:53:11 UTC
-  
-coredns-1.11.1-11.ph4.x86_64.rpm | size : 12M , sha256 : 0291b2094a52c32920faef8fb0e4535be96d8b742910da28c5a13787330bb9bb , build time : Mon, 23 Mar 2026 09:53:14 UTC

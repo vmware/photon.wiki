@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['apr', 'libtar', 'emacs', 'containerd', 'libksba', 'strongswan'] packages of Photon OS have been released.
+Updates of ['emacs', 'apr', 'libtar', 'containerd', 'libksba', 'strongswan'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
+emacs - ['[CVE-2022-48337](https://nvd.nist.gov/vuln/detail/CVE-2022-48337)']
+  
 apr - ['[CVE-2022-24963](https://nvd.nist.gov/vuln/detail/CVE-2022-24963)']
   
 libtar - ['[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)']
-  
-emacs - ['[CVE-2022-48337](https://nvd.nist.gov/vuln/detail/CVE-2022-48337)']
   
 libksba - ['[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)']
   
@@ -35,9 +35,9 @@ strongswan - ['[CVE-2023-26463](https://nvd.nist.gov/vuln/detail/CVE-2023-26463)
 
 ### Important
   
-libtar - ['[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)']
+emacs - ['[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', '[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)']
   
-emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)', '[CVE-2022-48338](https://nvd.nist.gov/vuln/detail/CVE-2022-48338)', '[CVE-2022-48339](https://nvd.nist.gov/vuln/detail/CVE-2022-48339)']
+libtar - ['[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)']
   
 containerd - ['[CVE-2023-25173](https://nvd.nist.gov/vuln/detail/CVE-2023-25173)']
 
@@ -50,6 +50,8 @@ containerd - ['[CVE-2023-25153](https://nvd.nist.gov/vuln/detail/CVE-2023-25153)
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+emacs-28.2-2.ph5.x86_64.rpm | size : 37M , sha256 : 1269fd7d97b8f3fed8a587390ba898c4d41846fe180cf6cd93fc1bc99d06a1bb , build time : Tue, 23 May 2023 19:33:12 UTC
   
 apr-1.7.4-1.ph5.x86_64.rpm | size : 200K , sha256 : e78b887a04675310625eb9dd13d6acd965f5b89054109a984768b8fe9942f754 , build time : Tue, 23 May 2023 19:33:01 UTC
   
@@ -68,8 +70,6 @@ apr-util-sqlite-1.6.1-11.ph5.x86_64.rpm | size : 20K , sha256 : 2e3b78996fd7644c
 libtar-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 548d211ab40c8a94895458cc992c00e7769dcdb814fb1a358014749c9cf0239e , build time : Tue, 23 May 2023 19:33:01 UTC
   
 libtar-devel-1.2.20-7.ph5.x86_64.rpm | size : 32K , sha256 : 438a4a4f6c1fe256841e09d7658aa079ec29add313daee17c985048468515571 , build time : Tue, 23 May 2023 19:33:01 UTC
-  
-emacs-28.2-2.ph5.x86_64.rpm | size : 37M , sha256 : 1269fd7d97b8f3fed8a587390ba898c4d41846fe180cf6cd93fc1bc99d06a1bb , build time : Tue, 23 May 2023 19:33:12 UTC
   
 containerd-1.6.21-1.ph5.x86_64.rpm | size : 24M , sha256 : 2d328c2fed75f3bea3c57c5baf6dde151123450a53335bafb396c8bfea3c9c4c , build time : Tue, 23 May 2023 19:33:17 UTC
   
