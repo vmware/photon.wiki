@@ -27,7 +27,7 @@ erlang - ['[CVE-2026-42790](https://nvd.nist.gov/vuln/detail/CVE-2026-42790)']
 
 ### Moderate
   
-erlang - ['[CVE-2026-42789](https://nvd.nist.gov/vuln/detail/CVE-2026-42789)', '[CVE-2026-48858](https://nvd.nist.gov/vuln/detail/CVE-2026-48858)']
+erlang - ['[CVE-2026-48858](https://nvd.nist.gov/vuln/detail/CVE-2026-48858)', '[CVE-2026-42789](https://nvd.nist.gov/vuln/detail/CVE-2026-42789)']
   
 libpng - ['[CVE-2026-34757](https://nvd.nist.gov/vuln/detail/CVE-2026-34757)']
 

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['kafka', 'ansible-community-general'] packages of Photon OS have been released.
+Updates of ['ansible-community-general', 'kafka'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,6 +35,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-kafka-4.1.2-2.ph5.x86_64.rpm | size : 123M , sha256 : f86d44b0046036a4e12b560c2955066fb25559a32738ed634b00e4a08c91adb4 , build time : Fri, 22 May 2026 00:03:19 UTC
-  
 ansible-community-general-12.2.0-2.ph5.noarch.rpm | size : 1.5M , sha256 : bc0a62258e3b7c6df24be187dbdc4c76f002c01aa0476b2a60294353d7ea1980 , build time : Fri, 22 May 2026 04:01:13 UTC
+  
+kafka-4.1.2-2.ph5.x86_64.rpm | size : 123M , sha256 : f86d44b0046036a4e12b560c2955066fb25559a32738ed634b00e4a08c91adb4 , build time : Fri, 22 May 2026 00:03:19 UTC

@@ -27,7 +27,7 @@ libksba - ['[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)']
 
 ### Important
   
-patch - ['[CVE-2018-1000156](https://nvd.nist.gov/vuln/detail/CVE-2018-1000156)', '[CVE-2018-6952](https://nvd.nist.gov/vuln/detail/CVE-2018-6952)', '[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)', '[CVE-2019-13638](https://nvd.nist.gov/vuln/detail/CVE-2019-13638)', '[CVE-2018-6951](https://nvd.nist.gov/vuln/detail/CVE-2018-6951)']
+patch - ['[CVE-2018-20969](https://nvd.nist.gov/vuln/detail/CVE-2018-20969)', '[CVE-2018-6952](https://nvd.nist.gov/vuln/detail/CVE-2018-6952)', '[CVE-2018-1000156](https://nvd.nist.gov/vuln/detail/CVE-2018-1000156)', '[CVE-2018-6951](https://nvd.nist.gov/vuln/detail/CVE-2018-6951)', '[CVE-2019-13638](https://nvd.nist.gov/vuln/detail/CVE-2019-13638)']
 
 ### Moderate
   
@@ -35,7 +35,7 @@ libtar - ['[CVE-2013-4420](https://nvd.nist.gov/vuln/detail/CVE-2013-4420)']
   
 util-linux - ['[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)']
   
-unzip - ['[CVE-2014-9636](https://nvd.nist.gov/vuln/detail/CVE-2014-9636)', '[CVE-2015-7696](https://nvd.nist.gov/vuln/detail/CVE-2015-7696)', '[CVE-2016-9844](https://nvd.nist.gov/vuln/detail/CVE-2016-9844)', '[CVE-2014-9913](https://nvd.nist.gov/vuln/detail/CVE-2014-9913)', '[CVE-2015-7697](https://nvd.nist.gov/vuln/detail/CVE-2015-7697)']
+unzip - ['[CVE-2016-9844](https://nvd.nist.gov/vuln/detail/CVE-2016-9844)', '[CVE-2014-9913](https://nvd.nist.gov/vuln/detail/CVE-2014-9913)', '[CVE-2014-9636](https://nvd.nist.gov/vuln/detail/CVE-2014-9636)', '[CVE-2015-7696](https://nvd.nist.gov/vuln/detail/CVE-2015-7696)', '[CVE-2015-7697](https://nvd.nist.gov/vuln/detail/CVE-2015-7697)']
 
 ## Solution
   
