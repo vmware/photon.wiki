@@ -18,29 +18,47 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'protobuf', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'protobuf'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)', '[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)']
+linux-esx - ['[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)']
   
-linux-esx - ['[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)', '[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)']
+linux - ['[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-8876](https://nvd.nist.gov/vuln/detail/BDSA-2026-8876)', '[BDSA-2026-9120](https://nvd.nist.gov/vuln/detail/BDSA-2026-9120)', '[BDSA-2026-8779](https://nvd.nist.gov/vuln/detail/BDSA-2026-8779)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[BDSA-2026-9373](https://nvd.nist.gov/vuln/detail/BDSA-2026-9373)', '[BDSA-2026-8884](https://nvd.nist.gov/vuln/detail/BDSA-2026-8884)', '[BDSA-2026-8751](https://nvd.nist.gov/vuln/detail/BDSA-2026-8751)']
 
 ### Important
   
-linux - ['[CVE-2025-68305](https://nvd.nist.gov/vuln/detail/CVE-2025-68305)', '[CVE-2025-68293](https://nvd.nist.gov/vuln/detail/CVE-2025-68293)', '[BDSA-2026-9550](https://nvd.nist.gov/vuln/detail/BDSA-2026-9550)', '[BDSA-2026-9386](https://nvd.nist.gov/vuln/detail/BDSA-2026-9386)', '[CVE-2026-31470](https://nvd.nist.gov/vuln/detail/CVE-2026-31470)', '[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)', '[CVE-2025-68306](https://nvd.nist.gov/vuln/detail/CVE-2025-68306)']
+linux-esx - ['[CVE-2026-31470](https://nvd.nist.gov/vuln/detail/CVE-2026-31470)', '[CVE-2025-68306](https://nvd.nist.gov/vuln/detail/CVE-2025-68306)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)', '[CVE-2025-68305](https://nvd.nist.gov/vuln/detail/CVE-2025-68305)', '[BDSA-2026-9386](https://nvd.nist.gov/vuln/detail/BDSA-2026-9386)', '[CVE-2025-68293](https://nvd.nist.gov/vuln/detail/CVE-2025-68293)', '[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[BDSA-2026-9550](https://nvd.nist.gov/vuln/detail/BDSA-2026-9550)']
+  
+linux - ['[CVE-2026-31470](https://nvd.nist.gov/vuln/detail/CVE-2026-31470)', '[CVE-2025-68306](https://nvd.nist.gov/vuln/detail/CVE-2025-68306)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)', '[CVE-2025-68305](https://nvd.nist.gov/vuln/detail/CVE-2025-68305)', '[BDSA-2026-9386](https://nvd.nist.gov/vuln/detail/BDSA-2026-9386)', '[CVE-2025-68293](https://nvd.nist.gov/vuln/detail/CVE-2025-68293)', '[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[BDSA-2026-9550](https://nvd.nist.gov/vuln/detail/BDSA-2026-9550)']
   
 protobuf - ['[CVE-2026-6409](https://nvd.nist.gov/vuln/detail/CVE-2026-6409)']
-  
-linux-esx - ['[CVE-2025-68305](https://nvd.nist.gov/vuln/detail/CVE-2025-68305)', '[CVE-2025-68293](https://nvd.nist.gov/vuln/detail/CVE-2025-68293)', '[BDSA-2026-9550](https://nvd.nist.gov/vuln/detail/BDSA-2026-9550)', '[BDSA-2026-9386](https://nvd.nist.gov/vuln/detail/BDSA-2026-9386)', '[CVE-2026-31470](https://nvd.nist.gov/vuln/detail/CVE-2026-31470)', '[CVE-2026-31707](https://nvd.nist.gov/vuln/detail/CVE-2026-31707)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)', '[CVE-2025-68306](https://nvd.nist.gov/vuln/detail/CVE-2025-68306)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-6.12.87-1.ph5.x86_64.rpm | size : 19M , sha256 : d9650249336fb8408777f20641a3489e1c59c2eeec8210a88bddd0eb13510ace , build time : Thu, 14 May 2026 08:14:56 UTC
+  
+linux-esx-devel-6.12.87-1.ph5.x86_64.rpm | size : 13M , sha256 : 50605383d78b52b0d828cb969f0f3d62dac94d3d144af54a4a53eea30e86fc90 , build time : Thu, 14 May 2026 08:14:56 UTC
+  
+linux-esx-docs-6.12.87-1.ph5.x86_64.rpm | size : 11M , sha256 : f3c9e6ea952e0e6661f85a92ed80045f00ef8850a5f54de569ef0e1a8e6be54f , build time : Thu, 14 May 2026 08:14:56 UTC
+  
+linux-esx-drivers-intel-i40e-2.28.10-1.0612087001.ph5.x86_64.rpm | size : 228K , sha256 : c5520a5b4fe37c039bbbd9f95d025fea1bf293f45beaa30aa822c288c2fa76e3 , build time : Thu, 14 May 2026 08:41:49 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.28.10-1.0612087001.ph5.x86_64.rpm | size : 40K , sha256 : 8285024a6365991b6fee389fac2c6c074043e86000abcc75fcabaa51ae35e869 , build time : Thu, 14 May 2026 08:41:49 UTC
+  
+linux-esx-drivers-intel-iavf-4.13.16-1.0612087001.ph5.x86_64.rpm | size : 104K , sha256 : 7ccfd6826d68f5605614130001bacdcd0fb802b03a36c0b21517def22eda615c , build time : Thu, 14 May 2026 08:41:56 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.13.16-1.0612087001.ph5.x86_64.rpm | size : 20K , sha256 : 8f66eb74ac82011b0dc9b4f019e2e6b4d5cf02ed92ed8b51913ad8052c7d6ef4 , build time : Thu, 14 May 2026 08:41:56 UTC
+  
+linux-esx-drivers-intel-ice-2.3.10-1.0612087001.ph5.x86_64.rpm | size : 476K , sha256 : ad8b9bc6aab36800ba642d4c548ed8bf35f8527cc89e1dbd26666bcbb9a8103b , build time : Thu, 14 May 2026 08:42:01 UTC
+  
+linux-esx-drivers-intel-ice-docs-2.3.10-1.0612087001.ph5.x86_64.rpm | size : 52K , sha256 : 6c85d06e84cf88e5c186bd48e9091d20529c56063b4fad2e8bc4b8e3e4ceab2c , build time : Thu, 14 May 2026 08:42:01 UTC
   
 linux-6.12.87-1.ph5.x86_64.rpm | size : 52M , sha256 : 4bdd4e516486cf9fd43029d79a95d8acb857eb392fb998fada19a8321541aeed , build time : Thu, 14 May 2026 08:15:06 UTC
   
@@ -95,21 +113,3 @@ protobuf-java-3.23.3-5.3.ph5.x86_64.rpm | size : 2.2M , sha256 : 0bd2ef149fbfa6f
 protobuf-python3-3.23.3-5.3.ph5.x86_64.rpm | size : 300K , sha256 : 8698ca215ef84f2046f13b40e33f3b4ef5c7fcbbe08d2917078f853228c8aa9e , build time : Thu, 14 May 2026 07:49:57 UTC
   
 protobuf-static-3.23.3-5.3.ph5.x86_64.rpm | size : 12K , sha256 : 5ad78065c11ec71071f23d737e1da2d47b18a8b897e26f90b8e7c9646846522a , build time : Thu, 14 May 2026 07:49:57 UTC
-  
-linux-esx-6.12.87-1.ph5.x86_64.rpm | size : 19M , sha256 : d9650249336fb8408777f20641a3489e1c59c2eeec8210a88bddd0eb13510ace , build time : Thu, 14 May 2026 08:14:56 UTC
-  
-linux-esx-devel-6.12.87-1.ph5.x86_64.rpm | size : 13M , sha256 : 50605383d78b52b0d828cb969f0f3d62dac94d3d144af54a4a53eea30e86fc90 , build time : Thu, 14 May 2026 08:14:56 UTC
-  
-linux-esx-docs-6.12.87-1.ph5.x86_64.rpm | size : 11M , sha256 : f3c9e6ea952e0e6661f85a92ed80045f00ef8850a5f54de569ef0e1a8e6be54f , build time : Thu, 14 May 2026 08:14:56 UTC
-  
-linux-esx-drivers-intel-i40e-2.28.10-1.0612087001.ph5.x86_64.rpm | size : 228K , sha256 : c5520a5b4fe37c039bbbd9f95d025fea1bf293f45beaa30aa822c288c2fa76e3 , build time : Thu, 14 May 2026 08:41:49 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.28.10-1.0612087001.ph5.x86_64.rpm | size : 40K , sha256 : 8285024a6365991b6fee389fac2c6c074043e86000abcc75fcabaa51ae35e869 , build time : Thu, 14 May 2026 08:41:49 UTC
-  
-linux-esx-drivers-intel-iavf-4.13.16-1.0612087001.ph5.x86_64.rpm | size : 104K , sha256 : 7ccfd6826d68f5605614130001bacdcd0fb802b03a36c0b21517def22eda615c , build time : Thu, 14 May 2026 08:41:56 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.13.16-1.0612087001.ph5.x86_64.rpm | size : 20K , sha256 : 8f66eb74ac82011b0dc9b4f019e2e6b4d5cf02ed92ed8b51913ad8052c7d6ef4 , build time : Thu, 14 May 2026 08:41:56 UTC
-  
-linux-esx-drivers-intel-ice-2.3.10-1.0612087001.ph5.x86_64.rpm | size : 476K , sha256 : ad8b9bc6aab36800ba642d4c548ed8bf35f8527cc89e1dbd26666bcbb9a8103b , build time : Thu, 14 May 2026 08:42:01 UTC
-  
-linux-esx-drivers-intel-ice-docs-2.3.10-1.0612087001.ph5.x86_64.rpm | size : 52K , sha256 : 6c85d06e84cf88e5c186bd48e9091d20529c56063b4fad2e8bc4b8e3e4ceab2c , build time : Thu, 14 May 2026 08:42:01 UTC
