@@ -27,25 +27,25 @@ openssl - ['[CVE-2026-34182](https://nvd.nist.gov/vuln/detail/CVE-2026-34182)']
 
 ### Important
   
-openssl - ['[CVE-2026-42764](https://nvd.nist.gov/vuln/detail/CVE-2026-42764)', '[CVE-2026-9076](https://nvd.nist.gov/vuln/detail/CVE-2026-9076)', '[CVE-2026-7383](https://nvd.nist.gov/vuln/detail/CVE-2026-7383)', '[CVE-2026-34183](https://nvd.nist.gov/vuln/detail/CVE-2026-34183)', '[CVE-2026-42765](https://nvd.nist.gov/vuln/detail/CVE-2026-42765)', '[CVE-2026-45445](https://nvd.nist.gov/vuln/detail/CVE-2026-45445)', '[CVE-2026-45447](https://nvd.nist.gov/vuln/detail/CVE-2026-45447)', '[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)', '[CVE-2026-34181](https://nvd.nist.gov/vuln/detail/CVE-2026-34181)']
+openssl - ['[CVE-2026-42764](https://nvd.nist.gov/vuln/detail/CVE-2026-42764)', '[CVE-2026-9076](https://nvd.nist.gov/vuln/detail/CVE-2026-9076)', '[CVE-2026-45447](https://nvd.nist.gov/vuln/detail/CVE-2026-45447)', '[CVE-2026-34183](https://nvd.nist.gov/vuln/detail/CVE-2026-34183)', '[CVE-2026-7383](https://nvd.nist.gov/vuln/detail/CVE-2026-7383)', '[CVE-2026-42765](https://nvd.nist.gov/vuln/detail/CVE-2026-42765)', '[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)', '[CVE-2026-34181](https://nvd.nist.gov/vuln/detail/CVE-2026-34181)', '[CVE-2026-45445](https://nvd.nist.gov/vuln/detail/CVE-2026-45445)']
   
 linux-esx - ['[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-23239](https://nvd.nist.gov/vuln/detail/CVE-2026-23239)']
   
-libxml2 - ['[CVE-2019-20388](https://nvd.nist.gov/vuln/detail/CVE-2019-20388)', '[CVE-2021-3516](https://nvd.nist.gov/vuln/detail/CVE-2021-3516)', '[CVE-2019-19956](https://nvd.nist.gov/vuln/detail/CVE-2019-19956)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)', '[CVE-2020-7595](https://nvd.nist.gov/vuln/detail/CVE-2020-7595)', '[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)', '[CVE-2026-6732](https://nvd.nist.gov/vuln/detail/CVE-2026-6732)', '[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)']
+libxml2 - ['[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)', '[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2026-6732](https://nvd.nist.gov/vuln/detail/CVE-2026-6732)', '[CVE-2021-3516](https://nvd.nist.gov/vuln/detail/CVE-2021-3516)', '[CVE-2020-7595](https://nvd.nist.gov/vuln/detail/CVE-2020-7595)', '[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)', '[CVE-2019-19956](https://nvd.nist.gov/vuln/detail/CVE-2019-19956)', '[CVE-2019-20388](https://nvd.nist.gov/vuln/detail/CVE-2019-20388)']
   
 linux - ['[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-23239](https://nvd.nist.gov/vuln/detail/CVE-2026-23239)']
 
 ### Moderate
   
-openssl - ['[CVE-2026-42766](https://nvd.nist.gov/vuln/detail/CVE-2026-42766)', '[CVE-2026-42769](https://nvd.nist.gov/vuln/detail/CVE-2026-42769)', '[CVE-2026-45446](https://nvd.nist.gov/vuln/detail/CVE-2026-45446)', '[CVE-2026-42767](https://nvd.nist.gov/vuln/detail/CVE-2026-42767)']
+openssl - ['[CVE-2026-45446](https://nvd.nist.gov/vuln/detail/CVE-2026-45446)', '[CVE-2026-42767](https://nvd.nist.gov/vuln/detail/CVE-2026-42767)', '[CVE-2026-42766](https://nvd.nist.gov/vuln/detail/CVE-2026-42766)', '[CVE-2026-42769](https://nvd.nist.gov/vuln/detail/CVE-2026-42769)']
   
 zlib - ['[CVE-2026-27171](https://nvd.nist.gov/vuln/detail/CVE-2026-27171)']
   
-libxml2 - ['[CVE-2021-3537](https://nvd.nist.gov/vuln/detail/CVE-2021-3537)', '[CVE-2022-29824](https://nvd.nist.gov/vuln/detail/CVE-2022-29824)', '[CVE-2021-3541](https://nvd.nist.gov/vuln/detail/CVE-2021-3541)', '[CVE-2025-9714](https://nvd.nist.gov/vuln/detail/CVE-2025-9714)', '[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)', '[CVE-2020-24977](https://nvd.nist.gov/vuln/detail/CVE-2020-24977)']
+libxml2 - ['[CVE-2025-9714](https://nvd.nist.gov/vuln/detail/CVE-2025-9714)', '[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)', '[CVE-2021-3541](https://nvd.nist.gov/vuln/detail/CVE-2021-3541)', '[CVE-2021-3537](https://nvd.nist.gov/vuln/detail/CVE-2021-3537)', '[CVE-2020-24977](https://nvd.nist.gov/vuln/detail/CVE-2020-24977)', '[CVE-2022-29824](https://nvd.nist.gov/vuln/detail/CVE-2022-29824)']
 
 ### Low
   
-openssl - ['[CVE-2026-42768](https://nvd.nist.gov/vuln/detail/CVE-2026-42768)', '[CVE-2026-42770](https://nvd.nist.gov/vuln/detail/CVE-2026-42770)']
+openssl - ['[CVE-2026-42770](https://nvd.nist.gov/vuln/detail/CVE-2026-42770)', '[CVE-2026-42768](https://nvd.nist.gov/vuln/detail/CVE-2026-42768)']
 
 ## Solution
   

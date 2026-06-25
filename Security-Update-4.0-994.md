@@ -25,7 +25,7 @@ Updates of ['libpng', 'nginx'] packages of Photon OS have been released.
   
 libpng - ['[CVE-2026-33416](https://nvd.nist.gov/vuln/detail/CVE-2026-33416)', '[CVE-2026-33636](https://nvd.nist.gov/vuln/detail/CVE-2026-33636)']
   
-nginx - ['[CVE-2026-27651](https://nvd.nist.gov/vuln/detail/CVE-2026-27651)', '[CVE-2026-27654](https://nvd.nist.gov/vuln/detail/CVE-2026-27654)', '[CVE-2026-32647](https://nvd.nist.gov/vuln/detail/CVE-2026-32647)']
+nginx - ['[CVE-2026-27654](https://nvd.nist.gov/vuln/detail/CVE-2026-27654)', '[CVE-2026-32647](https://nvd.nist.gov/vuln/detail/CVE-2026-32647)', '[CVE-2026-27651](https://nvd.nist.gov/vuln/detail/CVE-2026-27651)']
 
 ### Moderate
   
