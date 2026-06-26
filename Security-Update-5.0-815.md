@@ -29,7 +29,7 @@ libtiff - ['[CVE-2026-4775](https://nvd.nist.gov/vuln/detail/CVE-2026-4775)']
 
 ### Moderate
   
-mysql - ['[CVE-2026-21941](https://nvd.nist.gov/vuln/detail/CVE-2026-21941)', '[CVE-2026-21936](https://nvd.nist.gov/vuln/detail/CVE-2026-21936)', '[CVE-2026-21948](https://nvd.nist.gov/vuln/detail/CVE-2026-21948)', '[CVE-2026-21937](https://nvd.nist.gov/vuln/detail/CVE-2026-21937)', '[CVE-2026-21964](https://nvd.nist.gov/vuln/detail/CVE-2026-21964)', '[CVE-2026-21968](https://nvd.nist.gov/vuln/detail/CVE-2026-21968)']
+mysql - ['[CVE-2026-21936](https://nvd.nist.gov/vuln/detail/CVE-2026-21936)', '[CVE-2026-21948](https://nvd.nist.gov/vuln/detail/CVE-2026-21948)', '[CVE-2026-21968](https://nvd.nist.gov/vuln/detail/CVE-2026-21968)', '[CVE-2026-21964](https://nvd.nist.gov/vuln/detail/CVE-2026-21964)', '[CVE-2026-21937](https://nvd.nist.gov/vuln/detail/CVE-2026-21937)', '[CVE-2026-21941](https://nvd.nist.gov/vuln/detail/CVE-2026-21941)']
   
 libtiff - ['[CVE-2025-61143](https://nvd.nist.gov/vuln/detail/CVE-2025-61143)', '[CVE-2025-61145](https://nvd.nist.gov/vuln/detail/CVE-2025-61145)']
 

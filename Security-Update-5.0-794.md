@@ -33,9 +33,9 @@ coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)']
+linux-esx - ['[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)']
   
-linux - ['[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)']
+linux - ['[CVE-2026-23241](https://nvd.nist.gov/vuln/detail/CVE-2026-23241)', '[CVE-2025-71267](https://nvd.nist.gov/vuln/detail/CVE-2025-71267)', '[CVE-2025-71239](https://nvd.nist.gov/vuln/detail/CVE-2025-71239)', '[CVE-2025-71266](https://nvd.nist.gov/vuln/detail/CVE-2025-71266)', '[CVE-2025-71265](https://nvd.nist.gov/vuln/detail/CVE-2025-71265)']
   
 coredns - ['[CVE-2026-26017](https://nvd.nist.gov/vuln/detail/CVE-2026-26017)']
 

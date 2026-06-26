@@ -27,7 +27,7 @@ httpd - ['[CVE-2026-44631](https://nvd.nist.gov/vuln/detail/CVE-2026-44631)']
 
 ### Important
   
-httpd - ['[CVE-2026-44185](https://nvd.nist.gov/vuln/detail/CVE-2026-44185)', '[CVE-2026-44186](https://nvd.nist.gov/vuln/detail/CVE-2026-44186)', '[CVE-2026-48913](https://nvd.nist.gov/vuln/detail/CVE-2026-48913)', '[CVE-2026-49975](https://nvd.nist.gov/vuln/detail/CVE-2026-49975)']
+httpd - ['[CVE-2026-44186](https://nvd.nist.gov/vuln/detail/CVE-2026-44186)', '[CVE-2026-44185](https://nvd.nist.gov/vuln/detail/CVE-2026-44185)', '[CVE-2026-48913](https://nvd.nist.gov/vuln/detail/CVE-2026-48913)', '[CVE-2026-49975](https://nvd.nist.gov/vuln/detail/CVE-2026-49975)']
   
 ansible - ['[CVE-2026-11332](https://nvd.nist.gov/vuln/detail/CVE-2026-11332)']
 
