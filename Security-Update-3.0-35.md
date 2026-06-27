@@ -37,7 +37,7 @@ subversion - ['[CVE-2018-11803](https://nvd.nist.gov/vuln/detail/CVE-2018-11803)
 
 ### Moderate
   
-openjdk8 - ['[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)']
+openjdk8 - ['[CVE-2019-2821](https://nvd.nist.gov/vuln/detail/CVE-2019-2821)', '[CVE-2019-2996](https://nvd.nist.gov/vuln/detail/CVE-2019-2996)', '[CVE-2019-2816](https://nvd.nist.gov/vuln/detail/CVE-2019-2816)', '[CVE-2019-2762](https://nvd.nist.gov/vuln/detail/CVE-2019-2762)', '[CVE-2019-2769](https://nvd.nist.gov/vuln/detail/CVE-2019-2769)', '[CVE-2019-2745](https://nvd.nist.gov/vuln/detail/CVE-2019-2745)']
   
 python2 - ['[CVE-2019-16935](https://nvd.nist.gov/vuln/detail/CVE-2019-16935)']
   
@@ -47,7 +47,7 @@ subversion - ['[CVE-2018-11782](https://nvd.nist.gov/vuln/detail/CVE-2018-11782)
 
 ### Low
   
-openjdk8 - ['[CVE-2019-2842](https://nvd.nist.gov/vuln/detail/CVE-2019-2842)', '[CVE-2019-2818](https://nvd.nist.gov/vuln/detail/CVE-2019-2818)', '[CVE-2019-2766](https://nvd.nist.gov/vuln/detail/CVE-2019-2766)', '[CVE-2019-2786](https://nvd.nist.gov/vuln/detail/CVE-2019-2786)']
+openjdk8 - ['[CVE-2019-2818](https://nvd.nist.gov/vuln/detail/CVE-2019-2818)', '[CVE-2019-2842](https://nvd.nist.gov/vuln/detail/CVE-2019-2842)', '[CVE-2019-2786](https://nvd.nist.gov/vuln/detail/CVE-2019-2786)', '[CVE-2019-2766](https://nvd.nist.gov/vuln/detail/CVE-2019-2766)']
 
 ## Solution
   

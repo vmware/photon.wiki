@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux', 'libvirt'] packages of Photon OS have been released.
+Updates of ['libvirt', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux - ['[CVE-2023-52429](https://nvd.nist.gov/vuln/detail/CVE-2023-52429)', '[CVE-2024-23851](https://nvd.nist.gov/vuln/detail/CVE-2024-23851)']
+libvirt - ['[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)', '[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)']
   
-libvirt - ['[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)', '[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)']
+linux - ['[CVE-2024-23851](https://nvd.nist.gov/vuln/detail/CVE-2024-23851)', '[CVE-2023-52429](https://nvd.nist.gov/vuln/detail/CVE-2023-52429)']
 
 ## Solution
   
@@ -33,6 +33,12 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libvirt-4.7.0-14.ph3.x86_64.rpm | size : 5.0M , sha256 : ecf556ea0bf0518e14a357018b11e045d27a573d60746fa5a9564cccafb096b7 , build time : Wed, 17 Apr 2024 07:22:35 UTC
+  
+libvirt-devel-4.7.0-14.ph3.x86_64.rpm | size : 216K , sha256 : 98a67122456384e6484d713fe7739c4602f844c06c49a91d1c76db77ef91eaae , build time : Wed, 17 Apr 2024 07:22:35 UTC
+  
+libvirt-docs-4.7.0-14.ph3.x86_64.rpm | size : 6.8M , sha256 : cf3a0e0e58ef6ecbde67d0e355c211b04b6304a1b35e05d500261265b629ad7e , build time : Wed, 17 Apr 2024 07:22:35 UTC
   
 linux-4.19.311-2.ph3.x86_64.rpm | size : 23M , sha256 : fb06c259b74aeeb7ccd3a6b828a7647ad0fa3ea3c56f5f0bf2456d971bbb978d , build time : Wed, 17 Apr 2024 10:01:34 UTC
   
@@ -123,9 +129,3 @@ linux-secure-hmacgen-4.19.311-2.ph3.x86_64.rpm | size : 40K , sha256 : 4cbbd47f2
 linux-secure-lkcm-4.19.311-2.ph3.x86_64.rpm | size : 44K , sha256 : d98fd574247484d5ce97799ebac31fc6d0db5d3595c62b398a1d9c487b087f46 , build time : Wed, 17 Apr 2024 07:37:12 UTC
   
 linux-tools-4.19.311-2.ph3.x86_64.rpm | size : 9.8M , sha256 : ee7b0932514d7a3ead70ef5de5bf64675f06fcc2c9bd55c652e0cd21b0e4545a , build time : Wed, 17 Apr 2024 07:39:46 UTC
-  
-libvirt-4.7.0-14.ph3.x86_64.rpm | size : 5.0M , sha256 : ecf556ea0bf0518e14a357018b11e045d27a573d60746fa5a9564cccafb096b7 , build time : Wed, 17 Apr 2024 07:22:35 UTC
-  
-libvirt-devel-4.7.0-14.ph3.x86_64.rpm | size : 216K , sha256 : 98a67122456384e6484d713fe7739c4602f844c06c49a91d1c76db77ef91eaae , build time : Wed, 17 Apr 2024 07:22:35 UTC
-  
-libvirt-docs-4.7.0-14.ph3.x86_64.rpm | size : 6.8M , sha256 : cf3a0e0e58ef6ecbde67d0e355c211b04b6304a1b35e05d500261265b629ad7e , build time : Wed, 17 Apr 2024 07:22:35 UTC
