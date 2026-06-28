@@ -23,11 +23,11 @@ Updates of ['openssh', 'frr'] packages of Photon OS have been released.
 
 ### Important
   
-frr - ['[CVE-2025-61099](https://nvd.nist.gov/vuln/detail/CVE-2025-61099)', '[CVE-2025-61104](https://nvd.nist.gov/vuln/detail/CVE-2025-61104)', '[CVE-2025-61105](https://nvd.nist.gov/vuln/detail/CVE-2025-61105)', '[CVE-2025-61103](https://nvd.nist.gov/vuln/detail/CVE-2025-61103)', '[CVE-2025-61102](https://nvd.nist.gov/vuln/detail/CVE-2025-61102)', '[CVE-2025-61106](https://nvd.nist.gov/vuln/detail/CVE-2025-61106)', '[CVE-2025-61100](https://nvd.nist.gov/vuln/detail/CVE-2025-61100)', '[CVE-2025-61101](https://nvd.nist.gov/vuln/detail/CVE-2025-61101)', '[CVE-2025-61107](https://nvd.nist.gov/vuln/detail/CVE-2025-61107)']
+frr - ['[CVE-2025-61099](https://nvd.nist.gov/vuln/detail/CVE-2025-61099)', '[CVE-2025-61100](https://nvd.nist.gov/vuln/detail/CVE-2025-61100)', '[CVE-2025-61104](https://nvd.nist.gov/vuln/detail/CVE-2025-61104)', '[CVE-2025-61107](https://nvd.nist.gov/vuln/detail/CVE-2025-61107)', '[CVE-2025-61105](https://nvd.nist.gov/vuln/detail/CVE-2025-61105)', '[CVE-2025-61103](https://nvd.nist.gov/vuln/detail/CVE-2025-61103)', '[CVE-2025-61102](https://nvd.nist.gov/vuln/detail/CVE-2025-61102)', '[CVE-2025-61106](https://nvd.nist.gov/vuln/detail/CVE-2025-61106)', '[CVE-2025-61101](https://nvd.nist.gov/vuln/detail/CVE-2025-61101)']
 
 ### Low
   
-openssh - ['[CVE-2025-61984](https://nvd.nist.gov/vuln/detail/CVE-2025-61984)', '[CVE-2025-61985](https://nvd.nist.gov/vuln/detail/CVE-2025-61985)']
+openssh - ['[CVE-2025-61985](https://nvd.nist.gov/vuln/detail/CVE-2025-61985)', '[CVE-2025-61984](https://nvd.nist.gov/vuln/detail/CVE-2025-61984)']
 
 ## Solution
   

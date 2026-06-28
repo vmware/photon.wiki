@@ -31,9 +31,9 @@ linux - ['[BDSA-2026-9376](https://nvd.nist.gov/vuln/detail/BDSA-2026-9376)']
   
 rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
   
-linux-esx - ['[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)']
+linux-esx - ['[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)']
   
-linux - ['[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)']
+linux - ['[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)']
 
 ## Solution
   

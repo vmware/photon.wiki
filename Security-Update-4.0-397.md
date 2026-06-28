@@ -29,7 +29,7 @@ unzip - ['[CVE-2018-1000035](https://nvd.nist.gov/vuln/detail/CVE-2018-1000035)'
   
 libvirt - ['[CVE-2023-2700](https://nvd.nist.gov/vuln/detail/CVE-2023-2700)']
   
-unzip - ['[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)', '[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)']
+unzip - ['[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)', '[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)']
 
 ## Solution
   

@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0624
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Important']
   
 Issue date      : 2025-09-19
   
@@ -21,13 +21,9 @@ Affected Release: 5.0
 Updates of ['sqlite'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-sqlite - ['[CVE-2025-6965](https://nvd.nist.gov/vuln/detail/CVE-2025-6965)']
-
 ### Important
   
-sqlite - ['[CVE-2025-7709](https://nvd.nist.gov/vuln/detail/CVE-2025-7709)']
+sqlite - ['[CVE-2025-6965](https://nvd.nist.gov/vuln/detail/CVE-2025-6965)', '[CVE-2025-7709](https://nvd.nist.gov/vuln/detail/CVE-2025-7709)']
 
 ## Solution
   

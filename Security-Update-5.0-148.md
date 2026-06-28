@@ -18,18 +18,18 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-rt', 'linux-esx', 'linux-secure', 'linux', 'openssl'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-rt', 'linux-secure', 'linux', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-rt - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
-  
 linux-esx - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
+  
+linux-rt - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
   
 linux-secure - ['[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)']
   
-linux - ['[CVE-2023-52872](https://nvd.nist.gov/vuln/detail/CVE-2023-52872)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-52877](https://nvd.nist.gov/vuln/detail/CVE-2023-52877)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-52528](https://nvd.nist.gov/vuln/detail/CVE-2023-52528)']
+linux - ['[CVE-2023-52877](https://nvd.nist.gov/vuln/detail/CVE-2023-52877)', '[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)', '[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)', '[CVE-2023-52528](https://nvd.nist.gov/vuln/detail/CVE-2023-52528)', '[CVE-2023-52872](https://nvd.nist.gov/vuln/detail/CVE-2023-52872)']
   
 openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
 
@@ -37,20 +37,20 @@ openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-esx', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-rt', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-rt-6.1.62-1.ph5.x86_64.rpm | size : 34M , sha256 : f151fe4243cf5633127dc987352245008443971e26e9d9cadece2f6376e0e672 , build time : Sun, 19 Nov 2023 04:26:32 UTC
-  
-linux-rt-devel-6.1.62-1.ph5.x86_64.rpm | size : 12M , sha256 : 6f2df14ba5063cff483afbafb20ffbc84b58420d3db71268c66a4b31cdcb6dd3 , build time : Sun, 19 Nov 2023 02:46:10 UTC
-  
-linux-rt-docs-6.1.62-1.ph5.x86_64.rpm | size : 9.2M , sha256 : bd52580fc968cab7dc1e4983e8ae25ef0663f065f1dbaa6507030da60994698a , build time : Sun, 19 Nov 2023 02:46:10 UTC
   
 linux-esx-6.1.62-1.ph5.x86_64.rpm | size : 17M , sha256 : 9a64d066990164757dae04cf2b7a92613161ffbf2fc6e1f3a34d81dd95d3ac16 , build time : Sun, 19 Nov 2023 04:26:49 UTC
   
 linux-esx-devel-6.1.62-1.ph5.x86_64.rpm | size : 12M , sha256 : 9f406863284a9c85959b4c431d458705b515f10041bde84bfda224dfff6c0cf5 , build time : Sun, 19 Nov 2023 02:45:56 UTC
   
 linux-esx-docs-6.1.62-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 2a9ddeb3f3c33657983fb5f03d6b23746302ab3d5904212e684ff44ad057f690 , build time : Sun, 19 Nov 2023 02:45:56 UTC
+  
+linux-rt-6.1.62-1.ph5.x86_64.rpm | size : 34M , sha256 : f151fe4243cf5633127dc987352245008443971e26e9d9cadece2f6376e0e672 , build time : Sun, 19 Nov 2023 04:26:32 UTC
+  
+linux-rt-devel-6.1.62-1.ph5.x86_64.rpm | size : 12M , sha256 : 6f2df14ba5063cff483afbafb20ffbc84b58420d3db71268c66a4b31cdcb6dd3 , build time : Sun, 19 Nov 2023 02:46:10 UTC
+  
+linux-rt-docs-6.1.62-1.ph5.x86_64.rpm | size : 9.2M , sha256 : bd52580fc968cab7dc1e4983e8ae25ef0663f065f1dbaa6507030da60994698a , build time : Sun, 19 Nov 2023 02:46:10 UTC
   
 linux-secure-6.1.62-1.ph5.x86_64.rpm | size : 30M , sha256 : b7a904b61a9706ff5f0e4dfbf813660c8c4c858d261fc05a6c3c895653c7ac6d , build time : Sun, 19 Nov 2023 04:25:21 UTC
   
