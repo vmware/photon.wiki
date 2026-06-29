@@ -23,7 +23,7 @@ Updates of ['elfutils', 'binutils', 'ruby'] packages of Photon OS have been rele
 
 ### Important
   
-elfutils - ['[CVE-2025-1365](https://nvd.nist.gov/vuln/detail/CVE-2025-1365)', '[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)']
+elfutils - ['[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)', '[CVE-2025-1365](https://nvd.nist.gov/vuln/detail/CVE-2025-1365)', '[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)']
   
 binutils - ['[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)']
   
@@ -33,7 +33,7 @@ ruby - ['[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)', '[C
   
 elfutils - ['[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)', '[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)']
   
-binutils - ['[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
+binutils - ['[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)']
   
 ruby - ['[CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)']
 

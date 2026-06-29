@@ -23,15 +23,15 @@ Updates of ['ImageMagick'] packages of Photon OS have been released.
 
 ### Critical
   
-ImageMagick - ['[CVE-2025-57807](https://nvd.nist.gov/vuln/detail/CVE-2025-57807)', '[CVE-2025-53014](https://nvd.nist.gov/vuln/detail/CVE-2025-53014)', '[CVE-2025-53101](https://nvd.nist.gov/vuln/detail/CVE-2025-53101)']
+ImageMagick - ['[CVE-2025-53101](https://nvd.nist.gov/vuln/detail/CVE-2025-53101)', '[CVE-2025-57807](https://nvd.nist.gov/vuln/detail/CVE-2025-57807)', '[CVE-2025-53014](https://nvd.nist.gov/vuln/detail/CVE-2025-53014)']
 
 ### Important
   
-ImageMagick - ['[CVE-2025-55298](https://nvd.nist.gov/vuln/detail/CVE-2025-55298)', '[CVE-2025-53015](https://nvd.nist.gov/vuln/detail/CVE-2025-53015)', '[CVE-2025-53019](https://nvd.nist.gov/vuln/detail/CVE-2025-53019)', '[CVE-2025-55154](https://nvd.nist.gov/vuln/detail/CVE-2025-55154)', '[CVE-2025-57803](https://nvd.nist.gov/vuln/detail/CVE-2025-57803)', '[CVE-2025-55212](https://nvd.nist.gov/vuln/detail/CVE-2025-55212)', '[CVE-2025-62171](https://nvd.nist.gov/vuln/detail/CVE-2025-62171)', '[CVE-2025-43965](https://nvd.nist.gov/vuln/detail/CVE-2025-43965)']
+ImageMagick - ['[CVE-2025-53019](https://nvd.nist.gov/vuln/detail/CVE-2025-53019)', '[CVE-2025-55212](https://nvd.nist.gov/vuln/detail/CVE-2025-55212)', '[CVE-2025-55298](https://nvd.nist.gov/vuln/detail/CVE-2025-55298)', '[CVE-2025-57803](https://nvd.nist.gov/vuln/detail/CVE-2025-57803)', '[CVE-2025-53015](https://nvd.nist.gov/vuln/detail/CVE-2025-53015)', '[CVE-2025-43965](https://nvd.nist.gov/vuln/detail/CVE-2025-43965)', '[CVE-2025-62171](https://nvd.nist.gov/vuln/detail/CVE-2025-62171)', '[CVE-2025-55154](https://nvd.nist.gov/vuln/detail/CVE-2025-55154)']
 
 ### Moderate
   
-ImageMagick - ['[CVE-2025-55160](https://nvd.nist.gov/vuln/detail/CVE-2025-55160)', '[CVE-2025-55005](https://nvd.nist.gov/vuln/detail/CVE-2025-55005)', '[CVE-2025-55004](https://nvd.nist.gov/vuln/detail/CVE-2025-55004)', '[CVE-2025-46393](https://nvd.nist.gov/vuln/detail/CVE-2025-46393)', '[CVE-2025-62594](https://nvd.nist.gov/vuln/detail/CVE-2025-62594)']
+ImageMagick - ['[CVE-2025-55004](https://nvd.nist.gov/vuln/detail/CVE-2025-55004)', '[CVE-2025-55005](https://nvd.nist.gov/vuln/detail/CVE-2025-55005)', '[CVE-2025-55160](https://nvd.nist.gov/vuln/detail/CVE-2025-55160)', '[CVE-2025-46393](https://nvd.nist.gov/vuln/detail/CVE-2025-46393)', '[CVE-2025-62594](https://nvd.nist.gov/vuln/detail/CVE-2025-62594)']
 
 ## Solution
   
