@@ -25,7 +25,7 @@ Updates of ['apache-tomcat10', 'apache-tomcat9'] packages of Photon OS have been
   
 apache-tomcat10 - ['[CVE-2025-53506](https://nvd.nist.gov/vuln/detail/CVE-2025-53506)']
   
-apache-tomcat9 - ['[CVE-2025-53506](https://nvd.nist.gov/vuln/detail/CVE-2025-53506)', '[CVE-2025-52434](https://nvd.nist.gov/vuln/detail/CVE-2025-52434)', '[CVE-2025-52520](https://nvd.nist.gov/vuln/detail/CVE-2025-52520)']
+apache-tomcat9 - ['[CVE-2025-53506](https://nvd.nist.gov/vuln/detail/CVE-2025-53506)', '[CVE-2025-52520](https://nvd.nist.gov/vuln/detail/CVE-2025-52520)', '[CVE-2025-52434](https://nvd.nist.gov/vuln/detail/CVE-2025-52434)']
 
 ## Solution
   

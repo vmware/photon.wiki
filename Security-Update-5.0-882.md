@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['python3-mako', 'python3', 'python3-mistune', 'ruby', 'python3-lxml', 'python3-ujson', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['python3-ujson', 'python3', 'linux-esx', 'python3-mistune', 'python3-mako', 'ruby', 'python3-lxml', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,21 +29,21 @@ linux - ['[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)']
 
 ### Important
   
-python3-mako - ['[BDSA-2026-7424](https://nvd.nist.gov/vuln/detail/BDSA-2026-7424)', '[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
+python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
   
 python3 - ['[CVE-2026-7210](https://nvd.nist.gov/vuln/detail/CVE-2026-7210)']
   
+linux-esx - ['[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)']
+  
 python3-mistune - ['[BDSA-2026-9502](https://nvd.nist.gov/vuln/detail/BDSA-2026-9502)']
+  
+python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)', '[BDSA-2026-7424](https://nvd.nist.gov/vuln/detail/BDSA-2026-7424)']
   
 ruby - ['[CVE-2026-46727](https://nvd.nist.gov/vuln/detail/CVE-2026-46727)']
   
 python3-lxml - ['[CVE-2026-41066](https://nvd.nist.gov/vuln/detail/CVE-2026-41066)']
   
-python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
-  
-linux-esx - ['[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)', '[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)']
-  
-linux - ['[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)', '[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)']
+linux - ['[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)']
 
 ## Solution
   
@@ -52,7 +52,7 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
+python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC
   
 python3-3.14.5-2.ph5.x86_64.rpm | size : 1.9M , sha256 : 10e5592449175cd608c211f038273c82088678030fb83127e1d4b33b16772c6e , build time : Tue, 16 Jun 2026 14:14:53 UTC
   
@@ -76,16 +76,6 @@ python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740
   
 python3-xml-3.14.5-2.ph5.x86_64.rpm | size : 108K , sha256 : 253088d96a396659eb9455a48e22726dece888803f7cf62b2d1d8bac30356990 , build time : Tue, 16 Jun 2026 14:14:53 UTC
   
-python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
-  
-ruby-4.0.5-1.ph5.x86_64.rpm | size : 15M , sha256 : 83587ef7e75922c46c8be740b1f94d02144720013f0cbec65324951fef7cbdc1 , build time : Tue, 16 Jun 2026 14:14:51 UTC
-  
-ruby-devel-4.0.5-1.ph5.x86_64.rpm | size : 16K , sha256 : c57f33c89ba51f5a8940c06f059497028758d5fdf968a0d53144fdb671da584e , build time : Tue, 16 Jun 2026 14:14:51 UTC
-  
-python3-lxml-6.1.1-1.ph5.x86_64.rpm | size : 1.5M , sha256 : f2f40218f9521387b635841ecde480c8f293882380f0a495269643c2d400a651 , build time : Tue, 16 Jun 2026 14:25:08 UTC
-  
-python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC
-  
 linux-esx-6.1.175-7.ph5.x86_64.rpm | size : 17M , sha256 : 5364379daab3b7d72a9afd38a44e92036199072f6302634af1125ae51f22a3fb , build time : Tue, 16 Jun 2026 12:50:31 UTC
   
 linux-esx-devel-6.1.175-7.ph5.x86_64.rpm | size : 12M , sha256 : 91180d1de48e5c497f6acce56cab41f1b366363ef193906ed2fe6bf8beacf195 , build time : Tue, 16 Jun 2026 12:50:31 UTC
@@ -103,6 +93,16 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 456K , sha256 : 963182cbb5f5996e989957ec585720392e2785556187feebf8a278c8a1ad5947 , build time : Tue, 16 Jun 2026 13:21:56 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 008903b51abff80f5cf24a6b569bd2704d714a67547a288d771d274d298c007e , build time : Tue, 16 Jun 2026 13:21:56 UTC
+  
+python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
+  
+python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
+  
+ruby-4.0.5-1.ph5.x86_64.rpm | size : 15M , sha256 : 83587ef7e75922c46c8be740b1f94d02144720013f0cbec65324951fef7cbdc1 , build time : Tue, 16 Jun 2026 14:14:51 UTC
+  
+ruby-devel-4.0.5-1.ph5.x86_64.rpm | size : 16K , sha256 : c57f33c89ba51f5a8940c06f059497028758d5fdf968a0d53144fdb671da584e , build time : Tue, 16 Jun 2026 14:14:51 UTC
+  
+python3-lxml-6.1.1-1.ph5.x86_64.rpm | size : 1.5M , sha256 : f2f40218f9521387b635841ecde480c8f293882380f0a495269643c2d400a651 , build time : Tue, 16 Jun 2026 14:25:08 UTC
   
 linux-6.1.175-7.ph5.x86_64.rpm | size : 46M , sha256 : b05ed7dbe68116d59ac6a4285624f3660a68449f2538a51148f37d1dd087804b , build time : Tue, 16 Jun 2026 12:50:30 UTC
   

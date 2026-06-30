@@ -25,7 +25,7 @@ Updates of ['docker', 'dotnet-runtime'] packages of Photon OS have been released
   
 docker - ['[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)', '[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)']
   
-dotnet-runtime - ['[CVE-2026-26171](https://nvd.nist.gov/vuln/detail/CVE-2026-26171)', '[CVE-2026-32178](https://nvd.nist.gov/vuln/detail/CVE-2026-32178)', '[CVE-2026-33116](https://nvd.nist.gov/vuln/detail/CVE-2026-33116)']
+dotnet-runtime - ['[CVE-2026-32178](https://nvd.nist.gov/vuln/detail/CVE-2026-32178)', '[CVE-2026-33116](https://nvd.nist.gov/vuln/detail/CVE-2026-33116)', '[CVE-2026-26171](https://nvd.nist.gov/vuln/detail/CVE-2026-26171)']
 
 ## Solution
   

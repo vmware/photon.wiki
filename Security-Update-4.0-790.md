@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['openssh', 'sqlite', 'linux'] packages of Photon OS have been released.
+Updates of ['sqlite', 'openssh', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 sqlite - ['[CVE-2025-52099](https://nvd.nist.gov/vuln/detail/CVE-2025-52099)']
   
-linux - ['[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)', '[CVE-2024-56664](https://nvd.nist.gov/vuln/detail/CVE-2024-56664)', '[CVE-2025-37785](https://nvd.nist.gov/vuln/detail/CVE-2025-37785)', '[CVE-2023-53446](https://nvd.nist.gov/vuln/detail/CVE-2023-53446)', '[CVE-2025-22056](https://nvd.nist.gov/vuln/detail/CVE-2025-22056)', '[CVE-2025-22020](https://nvd.nist.gov/vuln/detail/CVE-2025-22020)', '[CVE-2025-22004](https://nvd.nist.gov/vuln/detail/CVE-2025-22004)', '[CVE-2025-21993](https://nvd.nist.gov/vuln/detail/CVE-2025-21993)', '[CVE-2025-22035](https://nvd.nist.gov/vuln/detail/CVE-2025-22035)', '[CVE-2025-22079](https://nvd.nist.gov/vuln/detail/CVE-2025-22079)', '[CVE-2025-21968](https://nvd.nist.gov/vuln/detail/CVE-2025-21968)', '[CVE-2023-53034](https://nvd.nist.gov/vuln/detail/CVE-2023-53034)', '[CVE-2025-21991](https://nvd.nist.gov/vuln/detail/CVE-2025-21991)', '[CVE-2024-58093](https://nvd.nist.gov/vuln/detail/CVE-2024-58093)']
+linux - ['[CVE-2023-53034](https://nvd.nist.gov/vuln/detail/CVE-2023-53034)', '[CVE-2025-22004](https://nvd.nist.gov/vuln/detail/CVE-2025-22004)', '[CVE-2025-22020](https://nvd.nist.gov/vuln/detail/CVE-2025-22020)', '[CVE-2025-21999](https://nvd.nist.gov/vuln/detail/CVE-2025-21999)', '[CVE-2024-58093](https://nvd.nist.gov/vuln/detail/CVE-2024-58093)', '[CVE-2025-37785](https://nvd.nist.gov/vuln/detail/CVE-2025-37785)', '[CVE-2025-22056](https://nvd.nist.gov/vuln/detail/CVE-2025-22056)', '[CVE-2025-22079](https://nvd.nist.gov/vuln/detail/CVE-2025-22079)', '[CVE-2025-21968](https://nvd.nist.gov/vuln/detail/CVE-2025-21968)', '[CVE-2025-22035](https://nvd.nist.gov/vuln/detail/CVE-2025-22035)', '[CVE-2024-56664](https://nvd.nist.gov/vuln/detail/CVE-2024-56664)', '[CVE-2025-21991](https://nvd.nist.gov/vuln/detail/CVE-2025-21991)', '[CVE-2025-21993](https://nvd.nist.gov/vuln/detail/CVE-2025-21993)', '[CVE-2023-53446](https://nvd.nist.gov/vuln/detail/CVE-2023-53446)']
 
 ### Moderate
   
 sqlite - ['[CVE-2025-29088](https://nvd.nist.gov/vuln/detail/CVE-2025-29088)']
   
-linux - ['[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-21941](https://nvd.nist.gov/vuln/detail/CVE-2025-21941)', '[CVE-2022-49046](https://nvd.nist.gov/vuln/detail/CVE-2022-49046)', '[CVE-2025-22055](https://nvd.nist.gov/vuln/detail/CVE-2025-22055)', '[CVE-2025-22007](https://nvd.nist.gov/vuln/detail/CVE-2025-22007)', '[CVE-2024-46753](https://nvd.nist.gov/vuln/detail/CVE-2024-46753)', '[CVE-2025-21975](https://nvd.nist.gov/vuln/detail/CVE-2025-21975)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2025-22014](https://nvd.nist.gov/vuln/detail/CVE-2025-22014)', '[CVE-2021-42327](https://nvd.nist.gov/vuln/detail/CVE-2021-42327)', '[CVE-2025-22071](https://nvd.nist.gov/vuln/detail/CVE-2025-22071)', '[CVE-2025-22045](https://nvd.nist.gov/vuln/detail/CVE-2025-22045)', '[CVE-2025-21959](https://nvd.nist.gov/vuln/detail/CVE-2025-21959)', '[CVE-2025-22025](https://nvd.nist.gov/vuln/detail/CVE-2025-22025)', '[CVE-2024-58011](https://nvd.nist.gov/vuln/detail/CVE-2024-58011)', '[CVE-2025-22008](https://nvd.nist.gov/vuln/detail/CVE-2025-22008)', '[CVE-2025-21779](https://nvd.nist.gov/vuln/detail/CVE-2025-21779)', '[CVE-2025-21957](https://nvd.nist.gov/vuln/detail/CVE-2025-21957)', '[CVE-2025-22018](https://nvd.nist.gov/vuln/detail/CVE-2025-22018)', '[CVE-2025-39728](https://nvd.nist.gov/vuln/detail/CVE-2025-39728)', '[CVE-2025-21956](https://nvd.nist.gov/vuln/detail/CVE-2025-21956)', '[CVE-2025-22073](https://nvd.nist.gov/vuln/detail/CVE-2025-22073)', '[CVE-2025-21971](https://nvd.nist.gov/vuln/detail/CVE-2025-21971)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2024-53144](https://nvd.nist.gov/vuln/detail/CVE-2024-53144)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)', '[CVE-2022-49546](https://nvd.nist.gov/vuln/detail/CVE-2022-49546)', '[CVE-2025-22010](https://nvd.nist.gov/vuln/detail/CVE-2025-22010)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2025-38637](https://nvd.nist.gov/vuln/detail/CVE-2025-38637)', '[CVE-2025-22044](https://nvd.nist.gov/vuln/detail/CVE-2025-22044)', '[CVE-2022-49728](https://nvd.nist.gov/vuln/detail/CVE-2022-49728)', '[CVE-2025-21981](https://nvd.nist.gov/vuln/detail/CVE-2025-21981)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-37937](https://nvd.nist.gov/vuln/detail/CVE-2025-37937)', '[CVE-2025-23136](https://nvd.nist.gov/vuln/detail/CVE-2025-23136)']
+linux - ['[CVE-2021-42327](https://nvd.nist.gov/vuln/detail/CVE-2021-42327)', '[CVE-2025-21996](https://nvd.nist.gov/vuln/detail/CVE-2025-21996)', '[CVE-2025-22008](https://nvd.nist.gov/vuln/detail/CVE-2025-22008)', '[CVE-2025-22073](https://nvd.nist.gov/vuln/detail/CVE-2025-22073)', '[CVE-2024-46753](https://nvd.nist.gov/vuln/detail/CVE-2024-46753)', '[CVE-2025-22007](https://nvd.nist.gov/vuln/detail/CVE-2025-22007)', '[CVE-2025-21941](https://nvd.nist.gov/vuln/detail/CVE-2025-21941)', '[CVE-2025-21956](https://nvd.nist.gov/vuln/detail/CVE-2025-21956)', '[CVE-2025-38637](https://nvd.nist.gov/vuln/detail/CVE-2025-38637)', '[CVE-2022-49046](https://nvd.nist.gov/vuln/detail/CVE-2022-49046)', '[CVE-2025-21992](https://nvd.nist.gov/vuln/detail/CVE-2025-21992)', '[CVE-2022-49728](https://nvd.nist.gov/vuln/detail/CVE-2022-49728)', '[CVE-2025-22010](https://nvd.nist.gov/vuln/detail/CVE-2025-22010)', '[CVE-2025-22014](https://nvd.nist.gov/vuln/detail/CVE-2025-22014)', '[CVE-2025-21779](https://nvd.nist.gov/vuln/detail/CVE-2025-21779)', '[CVE-2025-22045](https://nvd.nist.gov/vuln/detail/CVE-2025-22045)', '[CVE-2025-22075](https://nvd.nist.gov/vuln/detail/CVE-2025-22075)', '[CVE-2025-22055](https://nvd.nist.gov/vuln/detail/CVE-2025-22055)', '[CVE-2025-22018](https://nvd.nist.gov/vuln/detail/CVE-2025-22018)', '[CVE-2025-22044](https://nvd.nist.gov/vuln/detail/CVE-2025-22044)', '[CVE-2024-58011](https://nvd.nist.gov/vuln/detail/CVE-2024-58011)', '[CVE-2025-21959](https://nvd.nist.gov/vuln/detail/CVE-2025-21959)', '[CVE-2024-53144](https://nvd.nist.gov/vuln/detail/CVE-2024-53144)', '[CVE-2025-22063](https://nvd.nist.gov/vuln/detail/CVE-2025-22063)', '[CVE-2025-22086](https://nvd.nist.gov/vuln/detail/CVE-2025-22086)', '[CVE-2025-21957](https://nvd.nist.gov/vuln/detail/CVE-2025-21957)', '[CVE-2025-22005](https://nvd.nist.gov/vuln/detail/CVE-2025-22005)', '[CVE-2025-22021](https://nvd.nist.gov/vuln/detail/CVE-2025-22021)', '[CVE-2025-22071](https://nvd.nist.gov/vuln/detail/CVE-2025-22071)', '[CVE-2025-37937](https://nvd.nist.gov/vuln/detail/CVE-2025-37937)', '[CVE-2024-38611](https://nvd.nist.gov/vuln/detail/CVE-2024-38611)', '[CVE-2025-39728](https://nvd.nist.gov/vuln/detail/CVE-2025-39728)', '[CVE-2025-22025](https://nvd.nist.gov/vuln/detail/CVE-2025-22025)', '[CVE-2025-23136](https://nvd.nist.gov/vuln/detail/CVE-2025-23136)', '[CVE-2025-21975](https://nvd.nist.gov/vuln/detail/CVE-2025-21975)', '[CVE-2025-21981](https://nvd.nist.gov/vuln/detail/CVE-2025-21981)', '[CVE-2022-49546](https://nvd.nist.gov/vuln/detail/CVE-2022-49546)', '[CVE-2025-21971](https://nvd.nist.gov/vuln/detail/CVE-2025-21971)']
 
 ### Low
   
@@ -44,6 +44,12 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+sqlite-3.38.5-5.ph4.x86_64.rpm | size : 788K , sha256 : 95880ad9035bebee0596b4b3f197082b4c5a74b6f1ce7e6dc7e802ea5a8bcfe1 , build time : Thu, 01 May 2025 19:25:07 UTC
+  
+sqlite-devel-3.38.5-5.ph4.x86_64.rpm | size : 144K , sha256 : 9a0a6dc43421d97a05f5dfe77328cca495066c2cd797f31eab2774af2b1b5f35 , build time : Thu, 01 May 2025 19:25:07 UTC
+  
+sqlite-libs-3.38.5-5.ph4.x86_64.rpm | size : 644K , sha256 : 42514eb273ae6b5225d3ac839d75d618d27df11465f762e29cfce7b6c735a76a , build time : Thu, 01 May 2025 19:25:07 UTC
+  
 openssh-8.9p1-10.ph4.x86_64.rpm | size : 16K , sha256 : 162b388321d01bfdc6686b63b7ab2f9f6e5ae25735402af396695e6b79c985d3 , build time : Thu, 01 May 2025 19:26:47 UTC
   
 openssh-clients-8.9p1-10.ph4.x86_64.rpm | size : 892K , sha256 : 2c3fcbe26b3aa856c6d744c8b3489ecc899cadc71b514c613e8e544ff4342bbf , build time : Thu, 01 May 2025 19:26:47 UTC
@@ -51,12 +57,6 @@ openssh-clients-8.9p1-10.ph4.x86_64.rpm | size : 892K , sha256 : 2c3fcbe26b3aa85
 openssh-server-8.9p1-10.ph4.x86_64.rpm | size : 476K , sha256 : 2d6a96345d3ab05a0af291afe068b941a905e22584634bbe76314ac17272aa7c , build time : Thu, 01 May 2025 19:26:47 UTC
   
 openssh-socket-8.9p1-10.ph4.x86_64.rpm | size : 16K , sha256 : 489ef8d3c01d95dc591fe829bdb1d30edb9abc312458b50335e99ceab16892e7 , build time : Thu, 01 May 2025 19:26:47 UTC
-  
-sqlite-3.38.5-5.ph4.x86_64.rpm | size : 788K , sha256 : 95880ad9035bebee0596b4b3f197082b4c5a74b6f1ce7e6dc7e802ea5a8bcfe1 , build time : Thu, 01 May 2025 19:25:07 UTC
-  
-sqlite-devel-3.38.5-5.ph4.x86_64.rpm | size : 144K , sha256 : 9a0a6dc43421d97a05f5dfe77328cca495066c2cd797f31eab2774af2b1b5f35 , build time : Thu, 01 May 2025 19:25:07 UTC
-  
-sqlite-libs-3.38.5-5.ph4.x86_64.rpm | size : 644K , sha256 : 42514eb273ae6b5225d3ac839d75d618d27df11465f762e29cfce7b6c735a76a , build time : Thu, 01 May 2025 19:25:07 UTC
   
 linux-5.10.236-1.ph4.x86_64.rpm | size : 32M , sha256 : 925169f4c945ae0b4e57a4faf9ada1899e41ba658288ff02de2d0aacaeb56ec8 , build time : Thu, 01 May 2025 21:00:19 UTC
   

@@ -23,7 +23,7 @@ Updates of ['python3-mako', 'rubygem-nokogiri'] packages of Photon OS have been 
 
 ### Important
   
-python3-mako - ['[BDSA-2026-9496](https://nvd.nist.gov/vuln/detail/BDSA-2026-9496)', '[BDSA-2026-7424](https://nvd.nist.gov/vuln/detail/BDSA-2026-7424)', '[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
+python3-mako - ['[BDSA-2026-9496](https://nvd.nist.gov/vuln/detail/BDSA-2026-9496)', '[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)', '[BDSA-2026-7424](https://nvd.nist.gov/vuln/detail/BDSA-2026-7424)']
   
 rubygem-nokogiri - ['[BDSA-2026-9422](https://nvd.nist.gov/vuln/detail/BDSA-2026-9422)']
 
