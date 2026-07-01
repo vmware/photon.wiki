@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0909
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2026-06-29
   
@@ -24,6 +24,14 @@ Updates of ['rubygem-concurrent-ruby'] packages of Photon OS have been released.
 ### Critical
   
 rubygem-concurrent-ruby - ['[CVE-2026-54906](https://nvd.nist.gov/vuln/detail/CVE-2026-54906)']
+
+### Important
+  
+rubygem-concurrent-ruby - ['[CVE-2026-54904](https://nvd.nist.gov/vuln/detail/CVE-2026-54904)']
+
+### Moderate
+  
+rubygem-concurrent-ruby - ['[CVE-2026-54905](https://nvd.nist.gov/vuln/detail/CVE-2026-54905)']
 
 ## Solution
   

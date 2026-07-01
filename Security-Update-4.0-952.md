@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0952
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2026-01-28
   
@@ -21,13 +21,17 @@ Affected Release: 4.0
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+openssl - ['[CVE-2025-15467](https://nvd.nist.gov/vuln/detail/CVE-2025-15467)']
+
 ### Important
   
-openssl - ['[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)', '[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)', '[CVE-2025-15467](https://nvd.nist.gov/vuln/detail/CVE-2025-15467)']
+openssl - ['[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)', '[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)']
 
 ### Moderate
   
-openssl - ['[CVE-2025-9232](https://nvd.nist.gov/vuln/detail/CVE-2025-9232)', '[CVE-2025-68160](https://nvd.nist.gov/vuln/detail/CVE-2025-68160)', '[CVE-2026-22795](https://nvd.nist.gov/vuln/detail/CVE-2026-22795)', '[CVE-2025-69418](https://nvd.nist.gov/vuln/detail/CVE-2025-69418)', '[CVE-2026-22796](https://nvd.nist.gov/vuln/detail/CVE-2026-22796)']
+openssl - ['[CVE-2025-69418](https://nvd.nist.gov/vuln/detail/CVE-2025-69418)', '[CVE-2026-22796](https://nvd.nist.gov/vuln/detail/CVE-2026-22796)', '[CVE-2025-68160](https://nvd.nist.gov/vuln/detail/CVE-2025-68160)', '[CVE-2025-9232](https://nvd.nist.gov/vuln/detail/CVE-2025-9232)', '[CVE-2026-22795](https://nvd.nist.gov/vuln/detail/CVE-2026-22795)']
 
 ## Solution
   

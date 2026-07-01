@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0900
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2026-06-26
   
@@ -23,9 +23,11 @@ Updates of ['libssh2', 'perl'] packages of Photon OS have been released.
 
 ### Critical
   
-libssh2 - ['[CVE-2026-55200](https://nvd.nist.gov/vuln/detail/CVE-2026-55200)']
-  
 perl - ['[CVE-2026-8376](https://nvd.nist.gov/vuln/detail/CVE-2026-8376)']
+
+### Important
+  
+libssh2 - ['[CVE-2026-55200](https://nvd.nist.gov/vuln/detail/CVE-2026-55200)']
 
 ## Solution
   

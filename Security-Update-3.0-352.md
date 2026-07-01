@@ -23,9 +23,9 @@ Updates of ['etcd-3.3.27', 'wireshark'] packages of Photon OS have been released
 
 ### Important
   
-etcd-3.3.27 - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)']
+etcd-3.3.27 - ['[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)']
   
-wireshark - ['[CVE-2021-4185](https://nvd.nist.gov/vuln/detail/CVE-2021-4185)', '[CVE-2021-4184](https://nvd.nist.gov/vuln/detail/CVE-2021-4184)', '[CVE-2021-4181](https://nvd.nist.gov/vuln/detail/CVE-2021-4181)', '[CVE-2021-4190](https://nvd.nist.gov/vuln/detail/CVE-2021-4190)', '[CVE-2021-4182](https://nvd.nist.gov/vuln/detail/CVE-2021-4182)']
+wireshark - ['[CVE-2021-4190](https://nvd.nist.gov/vuln/detail/CVE-2021-4190)', '[CVE-2021-4182](https://nvd.nist.gov/vuln/detail/CVE-2021-4182)', '[CVE-2021-4184](https://nvd.nist.gov/vuln/detail/CVE-2021-4184)', '[CVE-2021-4185](https://nvd.nist.gov/vuln/detail/CVE-2021-4185)', '[CVE-2021-4181](https://nvd.nist.gov/vuln/detail/CVE-2021-4181)']
 
 ### Moderate
   

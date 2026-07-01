@@ -29,13 +29,13 @@ linux-esx - ['[CVE-2026-43067](https://nvd.nist.gov/vuln/detail/CVE-2026-43067)'
   
 linux-esx - ['[CVE-2026-45956](https://nvd.nist.gov/vuln/detail/CVE-2026-45956)']
   
-cups - ['[CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980)', '[CVE-2026-34990](https://nvd.nist.gov/vuln/detail/CVE-2026-34990)']
+cups - ['[CVE-2026-34990](https://nvd.nist.gov/vuln/detail/CVE-2026-34990)', '[CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2026-45981](https://nvd.nist.gov/vuln/detail/CVE-2026-45981)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)', '[CVE-2025-68291](https://nvd.nist.gov/vuln/detail/CVE-2025-68291)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)', '[CVE-2026-31628](https://nvd.nist.gov/vuln/detail/CVE-2026-31628)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2026-23230](https://nvd.nist.gov/vuln/detail/CVE-2026-23230)']
+linux-esx - ['[CVE-2026-31628](https://nvd.nist.gov/vuln/detail/CVE-2026-31628)', '[CVE-2026-23230](https://nvd.nist.gov/vuln/detail/CVE-2026-23230)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2026-45981](https://nvd.nist.gov/vuln/detail/CVE-2026-45981)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)', '[CVE-2025-68291](https://nvd.nist.gov/vuln/detail/CVE-2025-68291)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)']
   
-cups - ['[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)', '[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)', '[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)', '[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)']
+cups - ['[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)', '[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)', '[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)', '[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)']
 
 ## Solution
   
