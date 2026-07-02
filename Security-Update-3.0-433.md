@@ -18,41 +18,33 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['squid', 'linux-rt', 'python3', 'linux-esx', 'linux-secure', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['python3', 'linux-esx', 'linux-secure', 'squid', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-rt - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-esx - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
-linux-esx - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-secure - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
-linux-secure - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-rt - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
-linux-aws - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-aws - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
   
-linux - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)']
 
 ### Moderate
   
-squid - ['[CVE-2021-46784](https://nvd.nist.gov/vuln/detail/CVE-2021-46784)']
-  
 python3 - ['[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)']
+  
+squid - ['[CVE-2021-46784](https://nvd.nist.gov/vuln/detail/CVE-2021-46784)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-rt', 'linux-esx', 'linux-secure', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-secure', 'linux-rt', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-squid-4.17-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 72d13eedc01bfdcfc2134234ebb5e49d65d3e20a8f69868fec92ad6f045bbc85 , build time : Thu, 11 Aug 2022 03:07:35 UTC
-  
-linux-rt-4.19.247-13.ph3.x86_64.rpm | size : 22M , sha256 : 6462ddba9276747b92ea7f14705be396b3cff9f43b67fb8f27dbd69154fc140c , build time : Thu, 11 Aug 2022 04:01:53 UTC
-  
-linux-rt-devel-4.19.247-13.ph3.x86_64.rpm | size : 13M , sha256 : b170e17ed25611d6feab57716fbfdd5f7d70929f74e3dc4aadf02ffeeb98cea5 , build time : Thu, 11 Aug 2022 03:18:02 UTC
-  
-linux-rt-docs-4.19.247-13.ph3.x86_64.rpm | size : 8.2M , sha256 : 80555d8b2c0408d730b125d95fecbd3271b5844f378bbce071ccde2f83e45a57 , build time : Thu, 11 Aug 2022 03:18:02 UTC
   
 python3-3.7.5-19.ph3.x86_64.rpm | size : 1.2M , sha256 : 57d4812f48a1bc006a4915d83c19dc4dbf0bf00c139934676900bd5dc7aa43ab , build time : Thu, 11 Aug 2022 02:37:17 UTC
   
@@ -89,6 +81,14 @@ linux-secure-docs-4.19.247-12.ph3.x86_64.rpm | size : 8.2M , sha256 : 7fbd86522d
 linux-secure-hmacgen-4.19.247-12.ph3.x86_64.rpm | size : 36K , sha256 : 2797891218d018cc0f02cebe7193b08e8b123d4d3d11a57e45ece96f2610e8d3 , build time : Thu, 11 Aug 2022 03:16:28 UTC
   
 linux-secure-lkcm-4.19.247-12.ph3.x86_64.rpm | size : 36K , sha256 : 0815ed03ec326a57ec76ae4f371999083896f7674ba6d2dba8518d7f3001aee6 , build time : Thu, 11 Aug 2022 03:16:28 UTC
+  
+squid-4.17-1.ph3.x86_64.rpm | size : 4.3M , sha256 : 72d13eedc01bfdcfc2134234ebb5e49d65d3e20a8f69868fec92ad6f045bbc85 , build time : Thu, 11 Aug 2022 03:07:35 UTC
+  
+linux-rt-4.19.247-13.ph3.x86_64.rpm | size : 22M , sha256 : 6462ddba9276747b92ea7f14705be396b3cff9f43b67fb8f27dbd69154fc140c , build time : Thu, 11 Aug 2022 04:01:53 UTC
+  
+linux-rt-devel-4.19.247-13.ph3.x86_64.rpm | size : 13M , sha256 : b170e17ed25611d6feab57716fbfdd5f7d70929f74e3dc4aadf02ffeeb98cea5 , build time : Thu, 11 Aug 2022 03:18:02 UTC
+  
+linux-rt-docs-4.19.247-13.ph3.x86_64.rpm | size : 8.2M , sha256 : 80555d8b2c0408d730b125d95fecbd3271b5844f378bbce071ccde2f83e45a57 , build time : Thu, 11 Aug 2022 03:18:02 UTC
   
 linux-aws-4.19.247-13.ph3.x86_64.rpm | size : 17M , sha256 : ec0650675f275b322a19651c3d9c2af6a0313f10ce198faba35e3f7849961bb0 , build time : Thu, 11 Aug 2022 03:18:34 UTC
   

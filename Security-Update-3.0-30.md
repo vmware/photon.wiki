@@ -25,13 +25,13 @@ Updates of ['python3', 'linux-esx', 'linux-secure', 'linux-aws', 'linux'] packag
   
 python3 - ['[CVE-2019-16056](https://nvd.nist.gov/vuln/detail/CVE-2019-16056)']
   
-linux-esx - ['[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
+linux-esx - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
   
-linux-secure - ['[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
+linux-secure - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
   
-linux-aws - ['[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
+linux-aws - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
   
-linux - ['[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
+linux - ['[CVE-2019-16413](https://nvd.nist.gov/vuln/detail/CVE-2019-16413)', '[CVE-2019-16995](https://nvd.nist.gov/vuln/detail/CVE-2019-16995)', '[CVE-2019-16714](https://nvd.nist.gov/vuln/detail/CVE-2019-16714)']
 
 ### Moderate
   

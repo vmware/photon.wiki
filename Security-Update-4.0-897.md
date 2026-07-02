@@ -23,7 +23,7 @@ Updates of ['strongswan', 'libtiff'] packages of Photon OS have been released.
 
 ### Important
   
-strongswan - ['[CVE-2025-62291](https://nvd.nist.gov/vuln/detail/CVE-2025-62291)', '[BDSA-2025-14741](https://nvd.nist.gov/vuln/detail/BDSA-2025-14741)']
+strongswan - ['[BDSA-2025-14741](https://nvd.nist.gov/vuln/detail/BDSA-2025-14741)', '[CVE-2025-62291](https://nvd.nist.gov/vuln/detail/CVE-2025-62291)']
   
 libtiff - ['[CVE-2025-9900](https://nvd.nist.gov/vuln/detail/CVE-2025-9900)']
 

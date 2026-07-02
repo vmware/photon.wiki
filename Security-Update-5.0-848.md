@@ -23,15 +23,15 @@ Updates of ['httpd'] packages of Photon OS have been released.
 
 ### Critical
   
-httpd - ['[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)']
+httpd - ['[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)']
 
 ### Important
   
-httpd - ['[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)']
+httpd - ['[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)']
 
 ### Moderate
   
-httpd - ['[CVE-2026-33523](https://nvd.nist.gov/vuln/detail/CVE-2026-33523)', '[CVE-2026-33857](https://nvd.nist.gov/vuln/detail/CVE-2026-33857)', '[CVE-2026-34032](https://nvd.nist.gov/vuln/detail/CVE-2026-34032)', '[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)', '[CVE-2026-33007](https://nvd.nist.gov/vuln/detail/CVE-2026-33007)', '[CVE-2026-33006](https://nvd.nist.gov/vuln/detail/CVE-2026-33006)']
+httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)', '[CVE-2026-33007](https://nvd.nist.gov/vuln/detail/CVE-2026-33007)', '[CVE-2026-33523](https://nvd.nist.gov/vuln/detail/CVE-2026-33523)', '[CVE-2026-33857](https://nvd.nist.gov/vuln/detail/CVE-2026-33857)', '[CVE-2026-33006](https://nvd.nist.gov/vuln/detail/CVE-2026-33006)', '[CVE-2026-34032](https://nvd.nist.gov/vuln/detail/CVE-2026-34032)']
 
 ## Solution
   

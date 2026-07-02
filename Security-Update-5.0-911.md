@@ -23,7 +23,7 @@ Updates of ['rubygem-nokogiri', 'python3-mistune', 'rubygem-faraday', 'python3-u
 
 ### Important
   
-rubygem-nokogiri - ['[CVE-2026-57434](https://nvd.nist.gov/vuln/detail/CVE-2026-57434)', '[CVE-2026-57235](https://nvd.nist.gov/vuln/detail/CVE-2026-57235)', '[BDSA-2026-15945](https://nvd.nist.gov/vuln/detail/BDSA-2026-15945)', '[CVE-2026-57236](https://nvd.nist.gov/vuln/detail/CVE-2026-57236)', '[CVE-2026-57435](https://nvd.nist.gov/vuln/detail/CVE-2026-57435)']
+rubygem-nokogiri - ['[CVE-2026-57434](https://nvd.nist.gov/vuln/detail/CVE-2026-57434)', '[BDSA-2026-15945](https://nvd.nist.gov/vuln/detail/BDSA-2026-15945)', '[CVE-2026-57435](https://nvd.nist.gov/vuln/detail/CVE-2026-57435)', '[CVE-2026-57236](https://nvd.nist.gov/vuln/detail/CVE-2026-57236)', '[CVE-2026-57235](https://nvd.nist.gov/vuln/detail/CVE-2026-57235)']
   
 python3-mistune - ['[CVE-2026-49851](https://nvd.nist.gov/vuln/detail/CVE-2026-49851)']
   
@@ -33,7 +33,7 @@ python3-urllib3 - ['[CVE-2026-9375](https://nvd.nist.gov/vuln/detail/CVE-2026-93
 
 ### Moderate
   
-rubygem-nokogiri - ['[CVE-2026-57436](https://nvd.nist.gov/vuln/detail/CVE-2026-57436)', '[CVE-2026-57437](https://nvd.nist.gov/vuln/detail/CVE-2026-57437)', '[CVE-2026-57438](https://nvd.nist.gov/vuln/detail/CVE-2026-57438)']
+rubygem-nokogiri - ['[CVE-2026-57437](https://nvd.nist.gov/vuln/detail/CVE-2026-57437)', '[CVE-2026-57436](https://nvd.nist.gov/vuln/detail/CVE-2026-57436)', '[CVE-2026-57438](https://nvd.nist.gov/vuln/detail/CVE-2026-57438)']
   
 python3-mistune - ['[CVE-2026-44899](https://nvd.nist.gov/vuln/detail/CVE-2026-44899)']
 
