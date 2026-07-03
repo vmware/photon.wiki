@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'systemd'] packages of Photon OS have been released.
+Updates of ['systemd', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,8 +37,28 @@ systemd - ['[CVE-2026-29111](https://nvd.nist.gov/vuln/detail/CVE-2026-29111)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'systemd'] after updating, a reboot is required for taking effect.
+Note: For packages ['systemd', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+systemd-247.13-19.ph4.x86_64.rpm | size : 3.6M , sha256 : 023f60b334a90fcf11dbf9acafc099eda99fbe48de516d56c97976f0359ab666 , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-container-247.13-19.ph4.x86_64.rpm | size : 216K , sha256 : dc6dbc306590858eefe462c25cf6da4d367c1997632a09a20c6545b8d8130a34 , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-devel-247.13-19.ph4.x86_64.rpm | size : 48K , sha256 : b436a58a630b3c969681ee03afec0270b0544a58745745790ac27c73a8b22535 , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-journal-remote-247.13-19.ph4.x86_64.rpm | size : 72K , sha256 : 5bcead3d7769fff2e946f817fc3f715002e3910be3fd8bf0b99f28a51d325d3d , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-lang-247.13-19.ph4.x86_64.rpm | size : 100K , sha256 : b1207d78a9fecd091041dcd1fcfe8a3101f235677744bed20fd33af86991cf1f , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-libs-247.13-19.ph4.x86_64.rpm | size : 548K , sha256 : 6edf0584c17cae645b6e386766208dbf9c42e146baf58b81dc84117e8ebdd91e , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-pam-247.13-19.ph4.x86_64.rpm | size : 208K , sha256 : 7781f487d79da51c04ecab06e4f56ee5644812265e4ad9a5b03895960f86b534 , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-rpm-macros-247.13-19.ph4.noarch.rpm | size : 24K , sha256 : 5772694f6da6355b62c548312a44953f36d5680d80504fde6a73b4173b95be8b , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-tests-247.13-19.ph4.x86_64.rpm | size : 4.0M , sha256 : b18ca53f81d86078a1041a942f31a30e1c2c2da919f07c0753e84baa569d556e , build time : Thu, 16 Apr 2026 22:17:46 UTC
+  
+systemd-udev-247.13-19.ph4.x86_64.rpm | size : 1.3M , sha256 : d651c67ea60e109a90cf5e85916f9342e0410378f8a7c1d38c1236eb158ee76e , build time : Thu, 16 Apr 2026 22:17:46 UTC
   
 linux-5.10.252-5.ph4.x86_64.rpm | size : 32M , sha256 : 689a53c37469ec0ef3c8a7aeaef2db626a75ef6707f7907cf146fd1fceb21e8b , build time : Thu, 16 Apr 2026 23:12:43 UTC
   
@@ -69,23 +89,3 @@ linux-secure-devel-5.10.252-5.ph4.x86_64.rpm | size : 12M , sha256 : e95a6cf333c
 linux-secure-docs-5.10.252-5.ph4.x86_64.rpm | size : 7.9M , sha256 : 39dad20919b15315d0c005a39848be6a31837c6c111d83e15a409c1c1187d481 , build time : Thu, 16 Apr 2026 22:17:33 UTC
   
 linux-tools-5.10.252-5.ph4.x86_64.rpm | size : 1.7M , sha256 : 9ec359ce0a3b8ada4a623349ebff189cd5515f607bfa3a2bce4a9eedbfe24915 , build time : Thu, 16 Apr 2026 22:25:24 UTC
-  
-systemd-247.13-19.ph4.x86_64.rpm | size : 3.6M , sha256 : 023f60b334a90fcf11dbf9acafc099eda99fbe48de516d56c97976f0359ab666 , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-container-247.13-19.ph4.x86_64.rpm | size : 216K , sha256 : dc6dbc306590858eefe462c25cf6da4d367c1997632a09a20c6545b8d8130a34 , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-devel-247.13-19.ph4.x86_64.rpm | size : 48K , sha256 : b436a58a630b3c969681ee03afec0270b0544a58745745790ac27c73a8b22535 , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-journal-remote-247.13-19.ph4.x86_64.rpm | size : 72K , sha256 : 5bcead3d7769fff2e946f817fc3f715002e3910be3fd8bf0b99f28a51d325d3d , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-lang-247.13-19.ph4.x86_64.rpm | size : 100K , sha256 : b1207d78a9fecd091041dcd1fcfe8a3101f235677744bed20fd33af86991cf1f , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-libs-247.13-19.ph4.x86_64.rpm | size : 548K , sha256 : 6edf0584c17cae645b6e386766208dbf9c42e146baf58b81dc84117e8ebdd91e , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-pam-247.13-19.ph4.x86_64.rpm | size : 208K , sha256 : 7781f487d79da51c04ecab06e4f56ee5644812265e4ad9a5b03895960f86b534 , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-rpm-macros-247.13-19.ph4.noarch.rpm | size : 24K , sha256 : 5772694f6da6355b62c548312a44953f36d5680d80504fde6a73b4173b95be8b , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-tests-247.13-19.ph4.x86_64.rpm | size : 4.0M , sha256 : b18ca53f81d86078a1041a942f31a30e1c2c2da919f07c0753e84baa569d556e , build time : Thu, 16 Apr 2026 22:17:46 UTC
-  
-systemd-udev-247.13-19.ph4.x86_64.rpm | size : 1.3M , sha256 : d651c67ea60e109a90cf5e85916f9342e0410378f8a7c1d38c1236eb158ee76e , build time : Thu, 16 Apr 2026 22:17:46 UTC

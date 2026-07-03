@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['libxml2', 'emacs', 'linux-secure', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['libxml2', 'linux-secure', 'linux-rt', 'linux-aws', 'emacs', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 libxml2 - ['[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)', '[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)']
   
-emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)']
-  
 linux-secure - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
   
 linux-rt - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
   
 linux-aws - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
+  
+emacs - ['[CVE-2022-45939](https://nvd.nist.gov/vuln/detail/CVE-2022-45939)']
   
 linux - ['[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)']
 
@@ -45,8 +45,6 @@ Note: For packages ['linux-secure', 'linux-rt', 'linux-aws', 'linux'] after upda
 libxml2-2.9.12-7.ph4.x86_64.rpm | size : 640K , sha256 : 7e12a18382e6fa6e968d462c59a61f41d971b1d1f3986039d7eea1e2838fca30 , build time : Mon, 05 Dec 2022 17:21:30 UTC
   
 libxml2-devel-2.9.12-7.ph4.x86_64.rpm | size : 624K , sha256 : a846b0bede320a70bc39f0c060303b02fd6faf67c858267f30b3f83761e6f684 , build time : Mon, 05 Dec 2022 17:21:30 UTC
-  
-emacs-27.1-3.ph4.x86_64.rpm | size : 34M , sha256 : c0bcb37fafb2d0ebc4f2c235859a8af0de42eb3cd441da1d867d940df26cb225 , build time : Mon, 05 Dec 2022 17:21:49 UTC
   
 linux-secure-5.10.152-8.ph4.x86_64.rpm | size : 26M , sha256 : 25f676b7fb8b1a6dde0fb6a7a9d4dc3b856de981d88eb219a7f30af6c75a69f8 , build time : Mon, 05 Dec 2022 19:15:13 UTC
   
@@ -71,6 +69,8 @@ linux-aws-drivers-gpu-5.10.152-7.ph4.x86_64.rpm | size : 2.3M , sha256 : 2dde9ab
 linux-aws-oprofile-5.10.152-7.ph4.x86_64.rpm | size : 44K , sha256 : 3087a08bf52aecb6d5841e0ce14145463430d744a56aa4d441dc344db624be40 , build time : Mon, 05 Dec 2022 17:21:57 UTC
   
 linux-aws-sound-5.10.152-7.ph4.x86_64.rpm | size : 268K , sha256 : 8eb900ada13dd7d71f2255c6856908c02a4875b810a80edc93f8cf525fa8cc26 , build time : Mon, 05 Dec 2022 17:21:57 UTC
+  
+emacs-27.1-3.ph4.x86_64.rpm | size : 34M , sha256 : c0bcb37fafb2d0ebc4f2c235859a8af0de42eb3cd441da1d867d940df26cb225 , build time : Mon, 05 Dec 2022 17:21:49 UTC
   
 linux-5.10.152-8.ph4.x86_64.rpm | size : 31M , sha256 : d3e722fc1fb1bd0ab14af1fcbcdece848a3463e04f6906707174f064dcc88212 , build time : Mon, 05 Dec 2022 19:17:02 UTC
   

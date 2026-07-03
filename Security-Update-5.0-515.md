@@ -23,7 +23,7 @@ Updates of ['openssh', 'python3-jinja2'] packages of Photon OS have been release
 
 ### Important
   
-python3-jinja2 - ['[CVE-2024-56326](https://nvd.nist.gov/vuln/detail/CVE-2024-56326)', '[CVE-2025-27516](https://nvd.nist.gov/vuln/detail/CVE-2025-27516)', '[CVE-2024-56201](https://nvd.nist.gov/vuln/detail/CVE-2024-56201)']
+python3-jinja2 - ['[CVE-2025-27516](https://nvd.nist.gov/vuln/detail/CVE-2025-27516)', '[CVE-2024-56326](https://nvd.nist.gov/vuln/detail/CVE-2024-56326)', '[CVE-2024-56201](https://nvd.nist.gov/vuln/detail/CVE-2024-56201)']
 
 ### Low
   

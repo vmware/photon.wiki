@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux-secure', 'util-linux', 'bluez', 'linux-rt', 'linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'util-linux', 'bluez', 'linux-rt', 'linux-aws', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,21 +27,19 @@ bluez - ['[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)', '[
 
 ### Moderate
   
-linux-esx - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
-  
 linux-secure - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
-bluez - ['[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)', '[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)']
+bluez - ['[CVE-2023-51589](https://nvd.nist.gov/vuln/detail/CVE-2023-51589)', '[CVE-2023-51592](https://nvd.nist.gov/vuln/detail/CVE-2023-51592)', '[CVE-2023-51580](https://nvd.nist.gov/vuln/detail/CVE-2023-51580)']
   
 linux-rt - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
 linux-aws - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
   
 linux - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
+  
+linux-esx - ['[CVE-2024-26642](https://nvd.nist.gov/vuln/detail/CVE-2024-26642)']
 
 ### Low
-  
-linux-esx - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
   
 linux-secure - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
   
@@ -52,12 +50,14 @@ linux-rt - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
 linux-aws - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
   
 linux - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
+  
+linux-esx - ['[CVE-2023-52620](https://nvd.nist.gov/vuln/detail/CVE-2023-52620)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux-secure', 'linux-rt', 'linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-secure', 'linux-rt', 'linux-aws', 'linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 util-linux-2.32.1-6.ph3.x86_64.rpm | size : 2.4M , sha256 : d03325aac17e52909f74fc21ed0bb3cdfe9b2c7f0df7891b10f37f227bcc9f80 , build time : Sat, 06 Apr 2024 14:22:16 UTC
