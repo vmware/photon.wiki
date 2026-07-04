@@ -33,7 +33,7 @@ ansible - ['[CVE-2026-11332](https://nvd.nist.gov/vuln/detail/CVE-2026-11332)']
 
 ### Moderate
   
-httpd - ['[CVE-2026-44119](https://nvd.nist.gov/vuln/detail/CVE-2026-44119)', '[CVE-2026-43951](https://nvd.nist.gov/vuln/detail/CVE-2026-43951)']
+httpd - ['[CVE-2026-43951](https://nvd.nist.gov/vuln/detail/CVE-2026-43951)', '[CVE-2026-44119](https://nvd.nist.gov/vuln/detail/CVE-2026-44119)']
 
 ## Solution
   

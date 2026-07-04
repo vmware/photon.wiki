@@ -27,7 +27,7 @@ libssh - ['[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)
 
 ### Moderate
   
-libssh - ['[CVE-2025-8114](https://nvd.nist.gov/vuln/detail/CVE-2025-8114)', '[BDSA-2026-1841](https://nvd.nist.gov/vuln/detail/BDSA-2026-1841)']
+libssh - ['[BDSA-2026-1841](https://nvd.nist.gov/vuln/detail/BDSA-2026-1841)', '[CVE-2025-8114](https://nvd.nist.gov/vuln/detail/CVE-2025-8114)']
 
 ### Low
   

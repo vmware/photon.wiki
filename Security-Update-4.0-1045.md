@@ -23,7 +23,7 @@ Updates of ['gst-plugins-bad'] packages of Photon OS have been released.
 
 ### Important
   
-gst-plugins-bad - ['[CVE-2026-53702](https://nvd.nist.gov/vuln/detail/CVE-2026-53702)', '[CVE-2026-52722](https://nvd.nist.gov/vuln/detail/CVE-2026-52722)', '[CVE-2026-52720](https://nvd.nist.gov/vuln/detail/CVE-2026-52720)', '[CVE-2026-53701](https://nvd.nist.gov/vuln/detail/CVE-2026-53701)', '[CVE-2026-52719](https://nvd.nist.gov/vuln/detail/CVE-2026-52719)']
+gst-plugins-bad - ['[CVE-2026-52720](https://nvd.nist.gov/vuln/detail/CVE-2026-52720)', '[CVE-2026-53701](https://nvd.nist.gov/vuln/detail/CVE-2026-53701)', '[CVE-2026-53702](https://nvd.nist.gov/vuln/detail/CVE-2026-53702)', '[CVE-2026-52722](https://nvd.nist.gov/vuln/detail/CVE-2026-52722)', '[CVE-2026-52719](https://nvd.nist.gov/vuln/detail/CVE-2026-52719)']
 
 ### Moderate
   
