@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['systemd', 'squid'] packages of Photon OS have been released.
+Updates of ['squid', 'systemd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ squid - ['[CVE-2026-32748](https://nvd.nist.gov/vuln/detail/CVE-2026-32748)', '[
 
 ### Moderate
   
-systemd - ['[CVE-2026-29111](https://nvd.nist.gov/vuln/detail/CVE-2026-29111)']
-  
 squid - ['[CVE-2026-33515](https://nvd.nist.gov/vuln/detail/CVE-2026-33515)']
+  
+systemd - ['[CVE-2026-29111](https://nvd.nist.gov/vuln/detail/CVE-2026-29111)']
 
 ## Solution
   
@@ -37,6 +37,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+squid-6.12-5.2.ph5.x86_64.rpm | size : 3.1M , sha256 : de53a25c20289f052371bb19689746cb29f6f2ff7fc3652d46f2cb66fcd22671 , build time : Mon, 13 Apr 2026 07:50:18 UTC
   
 systemd-253.19-17.2.ph5.x86_64.rpm | size : 4.1M , sha256 : c18a1194c504bd348eba92cf3880f2a4053082e83e3a3eb843e2a5155b814ebb , build time : Mon, 13 Apr 2026 07:47:02 UTC
   
@@ -57,5 +59,3 @@ systemd-rpm-macros-253.19-17.2.ph5.noarch.rpm | size : 28K , sha256 : c760ea6997
 systemd-tests-253.19-17.2.ph5.x86_64.rpm | size : 2.4M , sha256 : 080462a1d01f15e127e78dc797516094152ea4f324e80b2d9e15d3cf503999fb , build time : Mon, 13 Apr 2026 07:47:02 UTC
   
 systemd-udev-253.19-17.2.ph5.x86_64.rpm | size : 1.4M , sha256 : c7dda2a6d02eac89bc9a7e1232ffc379471172f73c491c789a57178c93d6c8a6 , build time : Mon, 13 Apr 2026 07:47:02 UTC
-  
-squid-6.12-5.2.ph5.x86_64.rpm | size : 3.1M , sha256 : de53a25c20289f052371bb19689746cb29f6f2ff7fc3652d46f2cb66fcd22671 , build time : Mon, 13 Apr 2026 07:50:18 UTC
