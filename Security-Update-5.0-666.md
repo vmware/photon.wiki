@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['libsoup', 'netkit-telnet', 'glibc'] packages of Photon OS have been released.
+Updates of ['netkit-telnet', 'libsoup', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,9 +37,9 @@ glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
 
 ### Low
   
-libsoup - ['[CVE-2025-4945](https://nvd.nist.gov/vuln/detail/CVE-2025-4945)']
-  
 netkit-telnet - ['[CVE-2004-0911](https://nvd.nist.gov/vuln/detail/CVE-2004-0911)']
+  
+libsoup - ['[CVE-2025-4945](https://nvd.nist.gov/vuln/detail/CVE-2025-4945)']
 
 ## Solution
   
@@ -48,15 +48,15 @@ Update the affected packages (tdnf update package)
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+netkit-telnet-0.17-8.ph5.x86_64.rpm | size : 64K , sha256 : 93bac9baf09c0cb8ae57fac294c6c04fe913476ce83269d33b19b78bfc08fba4 , build time : Mon, 03 Nov 2025 19:49:32 UTC
+  
+netkit-telnet-server-0.17-8.ph5.x86_64.rpm | size : 36K , sha256 : bf0013661f2771479de8de67ce904797d7e1c61b57701265f781e5a0cd2801c6 , build time : Mon, 03 Nov 2025 19:49:32 UTC
+  
 libsoup-3.6.5-3.ph5.x86_64.rpm | size : 236K , sha256 : 50510d16d398b01f40d972ffa3cb128afdfe7da3088e336f35aaecab759d98f7 , build time : Mon, 03 Nov 2025 19:49:37 UTC
   
 libsoup-devel-3.6.5-3.ph5.x86_64.rpm | size : 36K , sha256 : 3a7031b4221ae8ff9b1f9c90658ee083f1589d28901c4be16895539411075f40 , build time : Mon, 03 Nov 2025 19:49:37 UTC
   
 libsoup-lang-3.6.5-3.ph5.x86_64.rpm | size : 92K , sha256 : 4bfe43fb90ac3bf034fc308f94540b67c1efb61a4ebbe3383ea8382b78c208dd , build time : Mon, 03 Nov 2025 19:49:37 UTC
-  
-netkit-telnet-0.17-8.ph5.x86_64.rpm | size : 64K , sha256 : 93bac9baf09c0cb8ae57fac294c6c04fe913476ce83269d33b19b78bfc08fba4 , build time : Mon, 03 Nov 2025 19:49:32 UTC
-  
-netkit-telnet-server-0.17-8.ph5.x86_64.rpm | size : 36K , sha256 : bf0013661f2771479de8de67ce904797d7e1c61b57701265f781e5a0cd2801c6 , build time : Mon, 03 Nov 2025 19:49:32 UTC
   
 glibc-2.36-20.ph5.x86_64.rpm | size : 1.9M , sha256 : 8fbaf87b2cf4b58b4d8a39d5f08a104278569dbd6916e5b7b33ddd4133f02188 , build time : Mon, 03 Nov 2025 19:44:39 UTC
   

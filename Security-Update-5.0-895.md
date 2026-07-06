@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'nodejs', 'linux-esx', 'mariadb'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'nodejs', 'mariadb'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,15 +31,15 @@ mariadb - ['[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)']
   
 linux - ['[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)']
   
-nodejs - ['[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)']
-  
 linux-esx - ['[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)']
   
-mariadb - ['[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)', '[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)']
+nodejs - ['[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)']
+  
+mariadb - ['[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)']
 
 ### Moderate
   
-nodejs - ['[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)']
+nodejs - ['[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)']
   
 mariadb - ['[CVE-2026-44169](https://nvd.nist.gov/vuln/detail/CVE-2026-44169)']
 
@@ -94,10 +94,6 @@ linux-esx-drivers-intel-ice-1.13.7-9.0601175012.ph5.x86_64.rpm | size : 456K , s
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175012.ph5.x86_64.rpm | size : 12K , sha256 : 532b5da58e9e672ae890ce3df156c5f8c42446559e618f2ac14a360e51129d8d , build time : Wed, 24 Jun 2026 18:19:43 UTC
   
-nodejs-24.17.0-1.ph5.x86_64.rpm | size : 22M , sha256 : d91e4f77b85dcb162a11876c8f1884b301621a9fc46578003af5a3c7c17eea6b , build time : Wed, 24 Jun 2026 19:03:18 UTC
-  
-nodejs-devel-24.17.0-1.ph5.x86_64.rpm | size : 268K , sha256 : 8b2122dda960077e59dfee10706c120b7caa1e11857244cc7cf88a3813d5a4d3 , build time : Wed, 24 Jun 2026 19:03:18 UTC
-  
 linux-esx-6.1.175-12.ph5.x86_64.rpm | size : 17M , sha256 : 03a21799f06c41ec3f5be856e3cfedd6f8db4d3a0a6363dac2e52ee3771eb8fb , build time : Wed, 24 Jun 2026 17:49:24 UTC
   
 linux-esx-devel-6.1.175-12.ph5.x86_64.rpm | size : 12M , sha256 : 8902bb9d713ae60853ea3666c8961e705085be4ac7e6ba7ce94fb4394b4a9c45 , build time : Wed, 24 Jun 2026 17:49:24 UTC
@@ -115,6 +111,10 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175012.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601175012.ph5.x86_64.rpm | size : 456K , sha256 : a2fe7c38f510b04af31ae4949d9383dac55c628b27aa31a496a65251ef945f18 , build time : Wed, 24 Jun 2026 18:19:43 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175012.ph5.x86_64.rpm | size : 12K , sha256 : 532b5da58e9e672ae890ce3df156c5f8c42446559e618f2ac14a360e51129d8d , build time : Wed, 24 Jun 2026 18:19:43 UTC
+  
+nodejs-24.17.0-1.ph5.x86_64.rpm | size : 22M , sha256 : d91e4f77b85dcb162a11876c8f1884b301621a9fc46578003af5a3c7c17eea6b , build time : Wed, 24 Jun 2026 19:03:18 UTC
+  
+nodejs-devel-24.17.0-1.ph5.x86_64.rpm | size : 268K , sha256 : 8b2122dda960077e59dfee10706c120b7caa1e11857244cc7cf88a3813d5a4d3 , build time : Wed, 24 Jun 2026 19:03:18 UTC
   
 mariadb-11.8.8-1.ph5.x86_64.rpm | size : 36M , sha256 : ad505f6dc2e04d5c6af31d1ef1ad60df7780ae30e6b8a38be4adf72165aa4c40 , build time : Wed, 24 Jun 2026 20:24:08 UTC
   

@@ -29,9 +29,9 @@ linux-esx - ['[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)'
 
 ### Important
   
-linux - ['[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[BDSA-2026-9384](https://nvd.nist.gov/vuln/detail/BDSA-2026-9384)', '[CVE-2026-43101](https://nvd.nist.gov/vuln/detail/CVE-2026-43101)']
+linux - ['[CVE-2026-43101](https://nvd.nist.gov/vuln/detail/CVE-2026-43101)', '[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[BDSA-2026-9384](https://nvd.nist.gov/vuln/detail/BDSA-2026-9384)']
   
-linux-esx - ['[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[BDSA-2026-9384](https://nvd.nist.gov/vuln/detail/BDSA-2026-9384)', '[CVE-2026-43101](https://nvd.nist.gov/vuln/detail/CVE-2026-43101)']
+linux-esx - ['[CVE-2026-43101](https://nvd.nist.gov/vuln/detail/CVE-2026-43101)', '[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[BDSA-2026-9384](https://nvd.nist.gov/vuln/detail/BDSA-2026-9384)']
 
 ## Solution
   
