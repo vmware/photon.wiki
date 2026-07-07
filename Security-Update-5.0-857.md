@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['nginx', 'linux', 'linux-esx', 'rubygem-nokogiri', 'strongswan', 'libssh2', 'glibc'] packages of Photon OS have been released.
+Updates of ['rubygem-nokogiri', 'nginx', 'linux', 'strongswan', 'libssh2', 'linux-esx', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,15 +27,15 @@ glibc - ['[CVE-2026-5450](https://nvd.nist.gov/vuln/detail/CVE-2026-5450)']
 
 ### Important
   
-linux - ['[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)']
-  
-linux-esx - ['[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)']
-  
 rubygem-nokogiri - ['[BDSA-2026-9422](https://nvd.nist.gov/vuln/detail/BDSA-2026-9422)']
   
-strongswan - ['[BDSA-2026-8105](https://nvd.nist.gov/vuln/detail/BDSA-2026-8105)', '[BDSA-2026-8102](https://nvd.nist.gov/vuln/detail/BDSA-2026-8102)', '[BDSA-2026-8106](https://nvd.nist.gov/vuln/detail/BDSA-2026-8106)', '[BDSA-2026-8099](https://nvd.nist.gov/vuln/detail/BDSA-2026-8099)', '[BDSA-2026-8107](https://nvd.nist.gov/vuln/detail/BDSA-2026-8107)', '[BDSA-2026-8109](https://nvd.nist.gov/vuln/detail/BDSA-2026-8109)', '[BDSA-2026-8108](https://nvd.nist.gov/vuln/detail/BDSA-2026-8108)']
+linux - ['[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)', '[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)']
   
-libssh2 - ['[BDSA-2026-9020](https://nvd.nist.gov/vuln/detail/BDSA-2026-9020)', '[CVE-2026-7598](https://nvd.nist.gov/vuln/detail/CVE-2026-7598)']
+strongswan - ['[BDSA-2026-8099](https://nvd.nist.gov/vuln/detail/BDSA-2026-8099)', '[BDSA-2026-8108](https://nvd.nist.gov/vuln/detail/BDSA-2026-8108)', '[BDSA-2026-8105](https://nvd.nist.gov/vuln/detail/BDSA-2026-8105)', '[BDSA-2026-8106](https://nvd.nist.gov/vuln/detail/BDSA-2026-8106)', '[BDSA-2026-8107](https://nvd.nist.gov/vuln/detail/BDSA-2026-8107)', '[BDSA-2026-8102](https://nvd.nist.gov/vuln/detail/BDSA-2026-8102)', '[BDSA-2026-8109](https://nvd.nist.gov/vuln/detail/BDSA-2026-8109)']
+  
+libssh2 - ['[CVE-2026-7598](https://nvd.nist.gov/vuln/detail/CVE-2026-7598)', '[BDSA-2026-9020](https://nvd.nist.gov/vuln/detail/BDSA-2026-9020)']
+  
+linux-esx - ['[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)', '[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)']
   
 glibc - ['[CVE-2026-5928](https://nvd.nist.gov/vuln/detail/CVE-2026-5928)']
 
@@ -53,6 +53,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx', 'glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+rubygem-nokogiri-1.19.3-1.ph5.x86_64.rpm | size : 5.7M , sha256 : 87c5550e34192e23ce3f938cf78e4dcca4bdb3c5b0966aa79bc53f9458538f15 , build time : Wed, 27 May 2026 10:26:42 UTC
   
 nginx-1.30.2-1.ph5.x86_64.rpm | size : 472K , sha256 : 747823ca45992f5723668db3429baa7b8a260d67e219aa84fd45b2e933af3e6e , build time : Wed, 27 May 2026 10:30:26 UTC
   
@@ -112,6 +114,12 @@ linux-python3-perf-6.1.174-1.ph5.x86_64.rpm | size : 164K , sha256 : a60a21d31d8
   
 linux-tools-6.1.174-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 64bec96d1d2a356cd6f86ee20b4f0ed7501e70cffb9944c3a6db91a4311e61f5 , build time : Wed, 27 May 2026 10:30:20 UTC
   
+strongswan-6.0.6-1.ph5.x86_64.rpm | size : 980K , sha256 : 4ef3a0cf10311538e460981790559739c9e1675f93e00b2e5e21c8e10d42b101 , build time : Wed, 27 May 2026 10:30:29 UTC
+  
+libssh2-1.11.1-3.ph5.x86_64.rpm | size : 132K , sha256 : 352eb0299261afe6d759cb6aee34c073ee512c52cfbe9994806e340b86ab3e5b , build time : Wed, 27 May 2026 10:26:42 UTC
+  
+libssh2-devel-1.11.1-3.ph5.x86_64.rpm | size : 164K , sha256 : e2c0dc1a2fecbf557df3add8b289890debf8568464542a63b3f3cdaaa30a0fcd , build time : Wed, 27 May 2026 10:26:42 UTC
+  
 linux-esx-6.1.174-1.ph5.x86_64.rpm | size : 17M , sha256 : 761fb1127b366fa2ed6557e6f4dffa6ef1c64647e572cac8b4f6f96cd9817f05 , build time : Wed, 27 May 2026 08:26:40 UTC
   
 linux-esx-devel-6.1.174-1.ph5.x86_64.rpm | size : 12M , sha256 : 2c2b7b084b662baf4ec49944abdaedb5353a2d41ce778007240ff1f933d76da4 , build time : Wed, 27 May 2026 08:26:40 UTC
@@ -129,14 +137,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601174001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601174001.ph5.x86_64.rpm | size : 456K , sha256 : 9dcdacfb915f260e39f749224824e9af2ad7cee3df62ab9720bfdd222e46291a , build time : Wed, 27 May 2026 09:17:10 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : 9a439e5554c9ec3779f0725f22730294fcc55860d8adf4a68ce86ad7cbeb567c , build time : Wed, 27 May 2026 09:17:10 UTC
-  
-rubygem-nokogiri-1.19.3-1.ph5.x86_64.rpm | size : 5.7M , sha256 : 87c5550e34192e23ce3f938cf78e4dcca4bdb3c5b0966aa79bc53f9458538f15 , build time : Wed, 27 May 2026 10:26:42 UTC
-  
-strongswan-6.0.6-1.ph5.x86_64.rpm | size : 980K , sha256 : 4ef3a0cf10311538e460981790559739c9e1675f93e00b2e5e21c8e10d42b101 , build time : Wed, 27 May 2026 10:30:29 UTC
-  
-libssh2-1.11.1-3.ph5.x86_64.rpm | size : 132K , sha256 : 352eb0299261afe6d759cb6aee34c073ee512c52cfbe9994806e340b86ab3e5b , build time : Wed, 27 May 2026 10:26:42 UTC
-  
-libssh2-devel-1.11.1-3.ph5.x86_64.rpm | size : 164K , sha256 : e2c0dc1a2fecbf557df3add8b289890debf8568464542a63b3f3cdaaa30a0fcd , build time : Wed, 27 May 2026 10:26:42 UTC
   
 glibc-2.43-3.ph5.x86_64.rpm | size : 1.9M , sha256 : a9e3271317796e668dce5df0236280c42df7ccff5e287d3f94b3f6993a777fa8 , build time : Wed, 27 May 2026 10:04:38 UTC
   

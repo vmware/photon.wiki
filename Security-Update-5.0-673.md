@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'libxml2', 'linux-esx', 'polkit'] packages of Photon OS have been released.
+Updates of ['polkit', 'linux', 'libxml2', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -41,6 +41,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+polkit-121-8.ph5.x86_64.rpm | size : 156K , sha256 : 8b8b6b64b1f467efeecadbd9df49585028d53151c2e5bbc6a933e351844c354a , build time : Mon, 10 Nov 2025 07:44:09 UTC
+  
+polkit-devel-121-8.ph5.x86_64.rpm | size : 44K , sha256 : 7dc83af0698259a42259fa3fb236a0af3a1211a3f2478f8cac37e8e3a425d2d1 , build time : Mon, 10 Nov 2025 07:44:09 UTC
   
 linux-6.1.157-5.ph5.x86_64.rpm | size : 46M , sha256 : 21d822a21fd22580a6b263fc211bf99ced10fe544da7909c80eaae508bec7f36 , build time : Mon, 10 Nov 2025 07:44:31 UTC
   
@@ -163,7 +167,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601157005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601157005.ph5.x86_64.rpm | size : 456K , sha256 : bd5a5396c7f8847ee792c353d2d7f67a2471c19b9db497b040acb66002028977 , build time : Mon, 10 Nov 2025 08:13:31 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601157005.ph5.x86_64.rpm | size : 12K , sha256 : 5fe47e87ce6c15663de830decf7d8a4aea49fd7ff01e48d7abb425fb2bf8e2a6 , build time : Mon, 10 Nov 2025 08:13:31 UTC
-  
-polkit-121-8.ph5.x86_64.rpm | size : 156K , sha256 : 8b8b6b64b1f467efeecadbd9df49585028d53151c2e5bbc6a933e351844c354a , build time : Mon, 10 Nov 2025 07:44:09 UTC
-  
-polkit-devel-121-8.ph5.x86_64.rpm | size : 44K , sha256 : 7dc83af0698259a42259fa3fb236a0af3a1211a3f2478f8cac37e8e3a425d2d1 , build time : Mon, 10 Nov 2025 07:44:09 UTC

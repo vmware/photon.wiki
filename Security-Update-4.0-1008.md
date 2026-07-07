@@ -23,17 +23,17 @@ Updates of ['linux', 'python3-pip', 'cups'] packages of Photon OS have been rele
 
 ### Important
   
-linux - ['[CVE-2026-31431](https://nvd.nist.gov/vuln/detail/CVE-2026-31431)', '[CVE-2026-43078](https://nvd.nist.gov/vuln/detail/CVE-2026-43078)', '[CVE-2026-43033](https://nvd.nist.gov/vuln/detail/CVE-2026-43033)', '[CVE-2026-31787](https://nvd.nist.gov/vuln/detail/CVE-2026-31787)', '[CVE-2026-31786](https://nvd.nist.gov/vuln/detail/CVE-2026-31786)']
+linux - ['[CVE-2026-31787](https://nvd.nist.gov/vuln/detail/CVE-2026-31787)', '[CVE-2026-31786](https://nvd.nist.gov/vuln/detail/CVE-2026-31786)', '[CVE-2026-43078](https://nvd.nist.gov/vuln/detail/CVE-2026-43078)', '[CVE-2026-43033](https://nvd.nist.gov/vuln/detail/CVE-2026-43033)', '[CVE-2026-31431](https://nvd.nist.gov/vuln/detail/CVE-2026-31431)']
   
 python3-pip - ['[CVE-2026-21441](https://nvd.nist.gov/vuln/detail/CVE-2026-21441)', '[CVE-2025-66418](https://nvd.nist.gov/vuln/detail/CVE-2025-66418)', '[CVE-2025-66471](https://nvd.nist.gov/vuln/detail/CVE-2025-66471)']
   
-cups - ['[CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980)', '[CVE-2026-34990](https://nvd.nist.gov/vuln/detail/CVE-2026-34990)']
+cups - ['[CVE-2026-34990](https://nvd.nist.gov/vuln/detail/CVE-2026-34990)', '[CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980)']
 
 ### Moderate
   
-linux - ['[CVE-2026-46028](https://nvd.nist.gov/vuln/detail/CVE-2026-46028)', '[CVE-2026-43077](https://nvd.nist.gov/vuln/detail/CVE-2026-43077)']
+linux - ['[CVE-2026-43077](https://nvd.nist.gov/vuln/detail/CVE-2026-43077)', '[CVE-2026-46028](https://nvd.nist.gov/vuln/detail/CVE-2026-46028)']
   
-cups - ['[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)', '[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)', '[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)', '[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)']
+cups - ['[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)', '[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)', '[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)', '[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)']
 
 ## Solution
   
