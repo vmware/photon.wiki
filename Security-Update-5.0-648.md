@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['krb5', 'linux', 'gdb', 'openssl', 'samba-client', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['krb5', 'linux', 'openssl', 'gdb', 'samba-client', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -37,9 +37,9 @@ linux-esx - ['[CVE-2024-35949](https://nvd.nist.gov/vuln/detail/CVE-2024-35949)'
 
 ### Moderate
   
-gdb - ['[CVE-2023-39128](https://nvd.nist.gov/vuln/detail/CVE-2023-39128)']
-  
 openssl - ['[CVE-2025-9232](https://nvd.nist.gov/vuln/detail/CVE-2025-9232)']
+  
+gdb - ['[CVE-2023-39128](https://nvd.nist.gov/vuln/detail/CVE-2023-39128)']
 
 ## Solution
   
@@ -156,10 +156,6 @@ linux-rt-stalld-ebpf-plugin-6.1.155-5.ph5.x86_64.rpm | size : 104K , sha256 : ff
   
 linux-tools-6.1.155-5.ph5.x86_64.rpm | size : 2.1M , sha256 : d4639f72734449701a2bdfef81498e260551d2aa1de6acf1d033012bb733ee3c , build time : Tue, 21 Oct 2025 12:55:43 UTC
   
-gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
-  
-gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC
-  
 openssl-3.0.18-1.ph5.x86_64.rpm | size : 352K , sha256 : 5061b262e7376546fefb0f8fe48a0be1a2857168fbeaab731a3081b44ba73341 , build time : Tue, 21 Oct 2025 12:40:33 UTC
   
 openssl-c_rehash-3.0.18-1.ph5.x86_64.rpm | size : 20K , sha256 : cb6ff7967907a34998a0986bde888082c58760af2ae211b1fd209f79b05ff74e , build time : Tue, 21 Oct 2025 12:40:33 UTC
@@ -171,6 +167,10 @@ openssl-docs-3.0.18-1.ph5.x86_64.rpm | size : 1.9M , sha256 : ad70770563a0aee42e
 openssl-libs-3.0.18-1.ph5.x86_64.rpm | size : 2.0M , sha256 : 6872a857c994e97f2779a41b42bc54d33a109e50acb081824b816e1793030eff , build time : Tue, 21 Oct 2025 12:40:33 UTC
   
 openssl-perl-3.0.18-1.ph5.x86_64.rpm | size : 24K , sha256 : 12785e3cae73ae44a8715475f54be98717522c57c6fe089fe44c60102ba0dc5a , build time : Tue, 21 Oct 2025 12:40:33 UTC
+  
+gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
+  
+gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC
   
 samba-client-4.19.3-4.ph5.x86_64.rpm | size : 1.2M , sha256 : 000b84d584467d8f973c2326a77818252156cebdda9cfe0eabaf6c0c36d56381 , build time : Tue, 21 Oct 2025 12:45:24 UTC
   

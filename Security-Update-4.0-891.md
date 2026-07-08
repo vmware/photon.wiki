@@ -29,7 +29,7 @@ redis - ['[CVE-2025-27151](https://nvd.nist.gov/vuln/detail/CVE-2025-27151)', '[
   
 krb5 - ['[CVE-2025-24528](https://nvd.nist.gov/vuln/detail/CVE-2025-24528)', '[BDSA-2025-0719](https://nvd.nist.gov/vuln/detail/BDSA-2025-0719)']
   
-redis - ['[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)', '[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)', '[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)']
+redis - ['[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)', '[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)', '[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)']
 
 ### Moderate
   

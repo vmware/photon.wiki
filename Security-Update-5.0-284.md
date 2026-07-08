@@ -27,7 +27,7 @@ krb5 - ['[CVE-2024-26461](https://nvd.nist.gov/vuln/detail/CVE-2024-26461)']
 
 ### Moderate
   
-krb5 - ['[CVE-2024-26462](https://nvd.nist.gov/vuln/detail/CVE-2024-26462)', '[CVE-2024-26458](https://nvd.nist.gov/vuln/detail/CVE-2024-26458)']
+krb5 - ['[CVE-2024-26458](https://nvd.nist.gov/vuln/detail/CVE-2024-26458)', '[CVE-2024-26462](https://nvd.nist.gov/vuln/detail/CVE-2024-26462)']
 
 ## Solution
   

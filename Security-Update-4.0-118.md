@@ -23,7 +23,7 @@ Updates of ['httpd'] packages of Photon OS have been released.
 
 ### Critical
   
-httpd - ['[CVE-2021-41773](https://nvd.nist.gov/vuln/detail/CVE-2021-41773)', '[CVE-2021-42013](https://nvd.nist.gov/vuln/detail/CVE-2021-42013)']
+httpd - ['[CVE-2021-42013](https://nvd.nist.gov/vuln/detail/CVE-2021-42013)', '[CVE-2021-41773](https://nvd.nist.gov/vuln/detail/CVE-2021-41773)']
 
 ### Important
   

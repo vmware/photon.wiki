@@ -29,7 +29,7 @@ python3 - ['[CVE-2026-11940](https://nvd.nist.gov/vuln/detail/CVE-2026-11940)']
   
 linux - ['[CVE-2026-46116](https://nvd.nist.gov/vuln/detail/CVE-2026-46116)']
   
-python3 - ['[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)', '[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)']
+python3 - ['[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)', '[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)']
 
 ## Solution
   

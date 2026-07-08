@@ -27,7 +27,7 @@ gst-plugins-bad - ['[CVE-2026-52722](https://nvd.nist.gov/vuln/detail/CVE-2026-5
 
 ### Moderate
   
-gst-plugins-bad - ['[CVE-2026-53701](https://nvd.nist.gov/vuln/detail/CVE-2026-53701)', '[CVE-2026-52718](https://nvd.nist.gov/vuln/detail/CVE-2026-52718)', '[CVE-2026-52721](https://nvd.nist.gov/vuln/detail/CVE-2026-52721)', '[CVE-2026-53702](https://nvd.nist.gov/vuln/detail/CVE-2026-53702)']
+gst-plugins-bad - ['[CVE-2026-52718](https://nvd.nist.gov/vuln/detail/CVE-2026-52718)', '[CVE-2026-53701](https://nvd.nist.gov/vuln/detail/CVE-2026-53701)', '[CVE-2026-52721](https://nvd.nist.gov/vuln/detail/CVE-2026-52721)', '[CVE-2026-53702](https://nvd.nist.gov/vuln/detail/CVE-2026-53702)']
 
 ## Solution
   
