@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0777
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2026-02-26
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['rubygem-nokogiri'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 rubygem-nokogiri - ['[BDSA-2026-2412](https://nvd.nist.gov/vuln/detail/BDSA-2026-2412)']
 

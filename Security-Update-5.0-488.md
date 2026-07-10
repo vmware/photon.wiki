@@ -25,9 +25,9 @@ Updates of ['binutils', 'elfutils', 'ruby'] packages of Photon OS have been rele
   
 binutils - ['[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)']
   
-elfutils - ['[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1365](https://nvd.nist.gov/vuln/detail/CVE-2025-1365)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)']
+elfutils - ['[CVE-2025-1365](https://nvd.nist.gov/vuln/detail/CVE-2025-1365)', '[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)']
   
-ruby - ['[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)', '[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)']
+ruby - ['[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)', '[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)']
 
 ### Moderate
   

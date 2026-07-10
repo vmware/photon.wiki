@@ -27,7 +27,7 @@ libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
 
 ### Important
   
-curl - ['[CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276)', '[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)']
+curl - ['[CVE-2026-5773](https://nvd.nist.gov/vuln/detail/CVE-2026-5773)', '[CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276)']
   
 libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
 

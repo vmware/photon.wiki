@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0969
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-02-26
   
@@ -21,17 +21,15 @@ Affected Release: 4.0
 Updates of ['linux', 'rubygem-nokogiri'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
+  
+linux - ['[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)']
   
 rubygem-nokogiri - ['[BDSA-2026-2412](https://nvd.nist.gov/vuln/detail/BDSA-2026-2412)']
 
-### Important
-  
-linux - ['[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)', '[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)', '[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)']
-
 ### Moderate
   
-linux - ['[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)', '[CVE-2022-50516](https://nvd.nist.gov/vuln/detail/CVE-2022-50516)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)']
+linux - ['[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2022-50516](https://nvd.nist.gov/vuln/detail/CVE-2022-50516)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)']
 
 ## Solution
   

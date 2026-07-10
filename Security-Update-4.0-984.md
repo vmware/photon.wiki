@@ -31,7 +31,7 @@ coredns - ['[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
 
 ### Moderate
   
-glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)', '[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)']
+glibc - ['[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)', '[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
 
 ## Solution
   
