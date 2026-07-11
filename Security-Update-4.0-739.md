@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0739
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate']
   
 Issue date      : 2025-01-21
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['grpc'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 grpc - ['[CVE-2024-11407](https://nvd.nist.gov/vuln/detail/CVE-2024-11407)']
 

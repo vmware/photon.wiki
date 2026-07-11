@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0901
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Low']
   
 Issue date      : 2025-11-06
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['binutils'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Low
   
 binutils - ['[CVE-2025-11840](https://nvd.nist.gov/vuln/detail/CVE-2025-11840)', '[CVE-2025-11839](https://nvd.nist.gov/vuln/detail/CVE-2025-11839)']
 

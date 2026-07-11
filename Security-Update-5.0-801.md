@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0801
   
 Type            : Security
   
-Severity        : ['Critical']
+Severity        : ['Important']
   
 Issue date      : 2026-03-28
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['nss', 'mozjs'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
+### Important
   
 nss - ['[CVE-2026-2781](https://nvd.nist.gov/vuln/detail/CVE-2026-2781)']
   

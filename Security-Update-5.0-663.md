@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0663
   
 Type            : Security
   
-Severity        : ['Moderate', 'Low']
+Severity        : ['Important', 'Moderate', 'Low']
   
 Issue date      : 2025-10-30
   
@@ -21,13 +21,17 @@ Affected Release: 5.0
 Updates of ['binutils'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+binutils - ['[CVE-2025-1176](https://nvd.nist.gov/vuln/detail/CVE-2025-1176)']
+
 ### Moderate
   
-binutils - ['[CVE-2025-11412](https://nvd.nist.gov/vuln/detail/CVE-2025-11412)', '[CVE-2025-11494](https://nvd.nist.gov/vuln/detail/CVE-2025-11494)', '[CVE-2025-1176](https://nvd.nist.gov/vuln/detail/CVE-2025-1176)', '[CVE-2025-3198](https://nvd.nist.gov/vuln/detail/CVE-2025-3198)', '[CVE-2025-1147](https://nvd.nist.gov/vuln/detail/CVE-2025-1147)', '[CVE-2024-57360](https://nvd.nist.gov/vuln/detail/CVE-2024-57360)', '[CVE-2025-11414](https://nvd.nist.gov/vuln/detail/CVE-2025-11414)']
+binutils - ['[CVE-2025-11414](https://nvd.nist.gov/vuln/detail/CVE-2025-11414)', '[CVE-2025-11412](https://nvd.nist.gov/vuln/detail/CVE-2025-11412)', '[CVE-2025-11494](https://nvd.nist.gov/vuln/detail/CVE-2025-11494)']
 
 ### Low
   
-binutils - ['[CVE-2025-8225](https://nvd.nist.gov/vuln/detail/CVE-2025-8225)']
+binutils - ['[CVE-2025-8225](https://nvd.nist.gov/vuln/detail/CVE-2025-8225)', '[CVE-2025-3198](https://nvd.nist.gov/vuln/detail/CVE-2025-3198)', '[CVE-2024-57360](https://nvd.nist.gov/vuln/detail/CVE-2024-57360)', '[CVE-2025-1147](https://nvd.nist.gov/vuln/detail/CVE-2025-1147)']
 
 ## Solution
   

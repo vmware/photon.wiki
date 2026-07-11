@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'rubygem-nokogiri'] packages of Photon OS have been released.
+Updates of ['rubygem-nokogiri', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)']
-  
 rubygem-nokogiri - ['[BDSA-2026-2412](https://nvd.nist.gov/vuln/detail/BDSA-2026-2412)']
+  
+linux - ['[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)']
 
 ### Moderate
   
-linux - ['[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2022-50516](https://nvd.nist.gov/vuln/detail/CVE-2022-50516)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)']
+linux - ['[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)', '[CVE-2022-50516](https://nvd.nist.gov/vuln/detail/CVE-2022-50516)']
 
 ## Solution
   
@@ -37,6 +37,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+rubygem-nokogiri-1.13.6-2.ph4.x86_64.rpm | size : 6.7M , sha256 : 1e740f1b90474d406ce0d7eed99ca116b56d48db4dd10707e2271343a4184c7f , build time : Thu, 26 Feb 2026 09:50:25 UTC
   
 linux-5.10.251-1.ph4.x86_64.rpm | size : 32M , sha256 : bd3a27d6613e8fd03331dd709f00aed3c0254a487853a438bf5f593bfa49e3ae , build time : Thu, 26 Feb 2026 10:43:58 UTC
   
@@ -67,5 +69,3 @@ linux-secure-devel-5.10.251-1.ph4.x86_64.rpm | size : 12M , sha256 : 947eb9ee7ee
 linux-secure-docs-5.10.251-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 631ba0ca89afbf0981bdffe9bbc4222e68abf287cbcf9d101c35e5f17bc94297 , build time : Thu, 26 Feb 2026 09:50:28 UTC
   
 linux-tools-5.10.251-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 615cbdebc4742b382539bc07f981a84ea6f1694be5acee05f6cdfbd8ae0c104e , build time : Thu, 26 Feb 2026 09:50:29 UTC
-  
-rubygem-nokogiri-1.13.6-2.ph4.x86_64.rpm | size : 6.7M , sha256 : 1e740f1b90474d406ce0d7eed99ca116b56d48db4dd10707e2271343a4184c7f , build time : Thu, 26 Feb 2026 09:50:25 UTC

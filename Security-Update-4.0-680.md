@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0680
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-09-03
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 libtiff - ['[CVE-2023-6277](https://nvd.nist.gov/vuln/detail/CVE-2023-6277)']
 

@@ -24,12 +24,12 @@ Updates of ['nodejs', 'openssl'] packages of Photon OS have been released.
 ### Important
   
 nodejs - ['[CVE-2024-27983](https://nvd.nist.gov/vuln/detail/CVE-2024-27983)']
+  
+openssl - ['[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)']
 
 ### Moderate
   
 nodejs - ['[CVE-2024-27982](https://nvd.nist.gov/vuln/detail/CVE-2024-27982)']
-  
-openssl - ['[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)']
 
 ## Solution
   

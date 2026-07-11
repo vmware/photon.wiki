@@ -18,20 +18,20 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['emacs', 'libtasn1', 'openssl'] packages of Photon OS have been released.
+Updates of ['libtasn1', 'emacs', 'openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+libtasn1 - ['[CVE-2024-12133](https://nvd.nist.gov/vuln/detail/CVE-2024-12133)']
+  
 emacs - ['[CVE-2024-30205](https://nvd.nist.gov/vuln/detail/CVE-2024-30205)']
+  
+openssl - ['[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)']
 
 ### Moderate
   
 emacs - ['[CVE-2024-30203](https://nvd.nist.gov/vuln/detail/CVE-2024-30203)']
-  
-libtasn1 - ['[CVE-2024-12133](https://nvd.nist.gov/vuln/detail/CVE-2024-12133)']
-  
-openssl - ['[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)']
 
 ### Low
   
@@ -43,11 +43,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-emacs-29.4-1.ph4.x86_64.rpm | size : 40M , sha256 : d0177e9a623d2adadd2d9b0310fc7b3b8405da6196cf1ea1560cec465e16782d , build time : Thu, 20 Feb 2025 09:52:39 UTC
-  
 libtasn1-4.14-3.ph4.x86_64.rpm | size : 60K , sha256 : d248dee0b06c620bd2dacbf23242ff800c34ded5747f1b46d5b8bee44dc64990 , build time : Thu, 20 Feb 2025 09:52:17 UTC
   
 libtasn1-devel-4.14-3.ph4.x86_64.rpm | size : 96K , sha256 : 6cede08957c5d568fabab71ea0fd9a62d4a9139c1f9d4019d91ca8ec2f62006a , build time : Thu, 20 Feb 2025 09:52:17 UTC
+  
+emacs-29.4-1.ph4.x86_64.rpm | size : 40M , sha256 : d0177e9a623d2adadd2d9b0310fc7b3b8405da6196cf1ea1560cec465e16782d , build time : Thu, 20 Feb 2025 09:52:39 UTC
   
 openssl-3.0.16-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 3add467717a34df7d034d91c7df0027e9baddf4621ff5660e5b32cabb103bc39 , build time : Thu, 20 Feb 2025 09:49:35 UTC
   

@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0810
   
 Type            : Security
   
-Severity        : ['Critical', 'Important']
+Severity        : ['Important']
   
 Issue date      : 2026-04-09
   
@@ -21,13 +21,9 @@ Affected Release: 5.0
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-openssl - ['[CVE-2026-31789](https://nvd.nist.gov/vuln/detail/CVE-2026-31789)']
-
 ### Important
   
-openssl - ['[CVE-2026-28390](https://nvd.nist.gov/vuln/detail/CVE-2026-28390)', '[CVE-2026-28387](https://nvd.nist.gov/vuln/detail/CVE-2026-28387)', '[CVE-2026-28388](https://nvd.nist.gov/vuln/detail/CVE-2026-28388)', '[CVE-2026-28389](https://nvd.nist.gov/vuln/detail/CVE-2026-28389)', '[CVE-2026-31790](https://nvd.nist.gov/vuln/detail/CVE-2026-31790)']
+openssl - ['[CVE-2026-28388](https://nvd.nist.gov/vuln/detail/CVE-2026-28388)', '[CVE-2026-28390](https://nvd.nist.gov/vuln/detail/CVE-2026-28390)', '[CVE-2026-28387](https://nvd.nist.gov/vuln/detail/CVE-2026-28387)', '[CVE-2026-31790](https://nvd.nist.gov/vuln/detail/CVE-2026-31790)', '[CVE-2026-28389](https://nvd.nist.gov/vuln/detail/CVE-2026-28389)', '[CVE-2026-31789](https://nvd.nist.gov/vuln/detail/CVE-2026-31789)']
 
 ## Solution
   

@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0739
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-03-20
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['nss'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 nss - ['[CVE-2023-5388](https://nvd.nist.gov/vuln/detail/CVE-2023-5388)']
 

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0508
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-04-22
   
@@ -23,11 +23,7 @@ Updates of ['sqlite'] packages of Photon OS have been released.
 
 ### Important
   
-sqlite - ['[CVE-2025-52099](https://nvd.nist.gov/vuln/detail/CVE-2025-52099)']
-
-### Moderate
-  
-sqlite - ['[CVE-2025-29088](https://nvd.nist.gov/vuln/detail/CVE-2025-29088)']
+sqlite - ['[CVE-2025-29088](https://nvd.nist.gov/vuln/detail/CVE-2025-29088)', '[CVE-2025-52099](https://nvd.nist.gov/vuln/detail/CVE-2025-52099)']
 
 ## Solution
   

@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'linux', 'rsync'] packages of Photon OS have been released.
+Updates of ['rsync', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,11 +29,11 @@ linux - ['[BDSA-2026-9376](https://nvd.nist.gov/vuln/detail/BDSA-2026-9376)']
 
 ### Important
   
-linux-esx - ['[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)']
-  
-linux - ['[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)']
-  
 rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
+  
+linux-esx - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)']
+  
+linux - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)']
 
 ## Solution
   
@@ -41,6 +41,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+rsync-3.4.1-3.ph5.x86_64.rpm | size : 340K , sha256 : 72230b912a1ab009c6c4f8c73ee967e930feb7a6e120fb26b2ff0ca2e5d655a9 , build time : Tue, 02 Jun 2026 07:52:18 UTC
   
 linux-esx-6.12.87-5.ph5.x86_64.rpm | size : 19M , sha256 : 0a7e0b7f246dc4a599d0f78defd95c81d27256379a32b0338434e7ecd50c3914 , build time : Tue, 02 Jun 2026 10:29:24 UTC
   
@@ -165,5 +167,3 @@ linux-esx-drivers-intel-ice-docs-1.13.7-9.0601174002.ph5.x86_64.rpm | size : 12K
 linux-python3-perf-6.1.174-2.ph5.x86_64.rpm | size : 164K , sha256 : a244f2ba50fa9d3f72f8a7d04ac6c7ce8e8f54af89fcca542363de43b9aae02f , build time : Tue, 02 Jun 2026 09:56:22 UTC
   
 linux-tools-6.1.174-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 217b2ebc55d907471e9d18cf4c1e82f09483a230a4dbc68b907d53b33d0c97aa , build time : Tue, 02 Jun 2026 09:56:22 UTC
-  
-rsync-3.4.1-3.ph5.x86_64.rpm | size : 340K , sha256 : 72230b912a1ab009c6c4f8c73ee967e930feb7a6e120fb26b2ff0ca2e5d655a9 , build time : Tue, 02 Jun 2026 07:52:18 UTC

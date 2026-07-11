@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0456
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-01-21
   
@@ -23,9 +23,11 @@ Updates of ['grpc', 'protobuf'] packages of Photon OS have been released.
 
 ### Important
   
-grpc - ['[CVE-2024-11407](https://nvd.nist.gov/vuln/detail/CVE-2024-11407)']
-  
 protobuf - ['[CVE-2024-7254](https://nvd.nist.gov/vuln/detail/CVE-2024-7254)']
+
+### Moderate
+  
+grpc - ['[CVE-2024-11407](https://nvd.nist.gov/vuln/detail/CVE-2024-11407)']
 
 ## Solution
   
