@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0823
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2025-06-30
   
@@ -21,15 +21,15 @@ Affected Release: 4.0
 Updates of ['apache-tomcat9', 'coredns', 'krb5'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
-  
-apache-tomcat9 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)', '[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)']
-  
-coredns - ['[CVE-2025-47950](https://nvd.nist.gov/vuln/detail/CVE-2025-47950)']
-
-### Moderate
+### Critical
   
 krb5 - ['[CVE-2024-3596](https://nvd.nist.gov/vuln/detail/CVE-2024-3596)']
+
+### Important
+  
+apache-tomcat9 - ['[CVE-2025-48988](https://nvd.nist.gov/vuln/detail/CVE-2025-48988)', '[CVE-2025-46701](https://nvd.nist.gov/vuln/detail/CVE-2025-46701)', '[CVE-2025-49125](https://nvd.nist.gov/vuln/detail/CVE-2025-49125)', '[CVE-2025-49124](https://nvd.nist.gov/vuln/detail/CVE-2025-49124)']
+  
+coredns - ['[CVE-2025-47950](https://nvd.nist.gov/vuln/detail/CVE-2025-47950)']
 
 ## Solution
   

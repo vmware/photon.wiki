@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0950
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-01-20
   
@@ -25,7 +25,11 @@ Updates of ['libpng', 'grub2'] packages of Photon OS have been released.
   
 libpng - ['[CVE-2025-66293](https://nvd.nist.gov/vuln/detail/CVE-2025-66293)']
   
-grub2 - ['[CVE-2025-61663](https://nvd.nist.gov/vuln/detail/CVE-2025-61663)', '[CVE-2025-61664](https://nvd.nist.gov/vuln/detail/CVE-2025-61664)', '[CVE-2025-61662](https://nvd.nist.gov/vuln/detail/CVE-2025-61662)']
+grub2 - ['[CVE-2025-61662](https://nvd.nist.gov/vuln/detail/CVE-2025-61662)']
+
+### Moderate
+  
+grub2 - ['[CVE-2025-61663](https://nvd.nist.gov/vuln/detail/CVE-2025-61663)', '[CVE-2025-61664](https://nvd.nist.gov/vuln/detail/CVE-2025-61664)']
 
 ## Solution
   

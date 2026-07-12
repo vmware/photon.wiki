@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2022-3.0-0456
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2022-09-21
   
@@ -21,13 +21,13 @@ Affected Release: 3.0
 Updates of ['expat', 'systemd'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+systemd - ['[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)']
+
 ### Important
   
 expat - ['[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)']
-
-### Moderate
-  
-systemd - ['[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)']
 
 ## Solution
   

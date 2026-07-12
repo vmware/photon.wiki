@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0893
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-10-23
   
@@ -23,7 +23,11 @@ Updates of ['binutils'] packages of Photon OS have been released.
 
 ### Important
   
-binutils - ['[CVE-2025-1182](https://nvd.nist.gov/vuln/detail/CVE-2025-1182)', '[CVE-2025-7546](https://nvd.nist.gov/vuln/detail/CVE-2025-7546)', '[CVE-2025-5244](https://nvd.nist.gov/vuln/detail/CVE-2025-5244)', '[CVE-2025-5245](https://nvd.nist.gov/vuln/detail/CVE-2025-5245)', '[CVE-2025-7545](https://nvd.nist.gov/vuln/detail/CVE-2025-7545)']
+binutils - ['[CVE-2025-7546](https://nvd.nist.gov/vuln/detail/CVE-2025-7546)', '[CVE-2025-7545](https://nvd.nist.gov/vuln/detail/CVE-2025-7545)', '[CVE-2025-5245](https://nvd.nist.gov/vuln/detail/CVE-2025-5245)', '[CVE-2025-5244](https://nvd.nist.gov/vuln/detail/CVE-2025-5244)']
+
+### Moderate
+  
+binutils - ['[CVE-2025-1182](https://nvd.nist.gov/vuln/detail/CVE-2025-1182)']
 
 ## Solution
   

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['cmake', 'openssl', 'coredns', 'linux-secure', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'openssl', 'linux-secure', 'coredns', 'cmake', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,23 +27,23 @@ cmake - ['[CVE-2015-8659](https://nvd.nist.gov/vuln/detail/CVE-2015-8659)']
 
 ### Important
   
-cmake - ['[CVE-2016-5420](https://nvd.nist.gov/vuln/detail/CVE-2016-5420)', '[CVE-2019-9511](https://nvd.nist.gov/vuln/detail/CVE-2019-9511)', '[CVE-2016-5419](https://nvd.nist.gov/vuln/detail/CVE-2016-5419)', '[CVE-2016-0755](https://nvd.nist.gov/vuln/detail/CVE-2016-0755)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2019-5443](https://nvd.nist.gov/vuln/detail/CVE-2019-5443)', '[CVE-2016-5421](https://nvd.nist.gov/vuln/detail/CVE-2016-5421)', '[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)']
+coredns - ['[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)']
   
-coredns - ['[CVE-2020-15114](https://nvd.nist.gov/vuln/detail/CVE-2020-15114)', '[CVE-2020-15113](https://nvd.nist.gov/vuln/detail/CVE-2020-15113)', '[CVE-2020-15115](https://nvd.nist.gov/vuln/detail/CVE-2020-15115)', '[CVE-2018-1098](https://nvd.nist.gov/vuln/detail/CVE-2018-1098)']
+cmake - ['[CVE-2016-5419](https://nvd.nist.gov/vuln/detail/CVE-2016-5419)', '[CVE-2019-9511](https://nvd.nist.gov/vuln/detail/CVE-2019-9511)', '[CVE-2016-5420](https://nvd.nist.gov/vuln/detail/CVE-2016-5420)', '[CVE-2019-5443](https://nvd.nist.gov/vuln/detail/CVE-2019-5443)', '[CVE-2016-5421](https://nvd.nist.gov/vuln/detail/CVE-2016-5421)', '[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)', '[CVE-2016-0755](https://nvd.nist.gov/vuln/detail/CVE-2016-0755)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)']
 
 ### Moderate
   
-cmake - ['[CVE-2014-3620](https://nvd.nist.gov/vuln/detail/CVE-2014-3620)', '[CVE-2015-3153](https://nvd.nist.gov/vuln/detail/CVE-2015-3153)', '[CVE-2014-3613](https://nvd.nist.gov/vuln/detail/CVE-2014-3613)', '[CVE-2013-1944](https://nvd.nist.gov/vuln/detail/CVE-2013-1944)', '[CVE-2016-8616](https://nvd.nist.gov/vuln/detail/CVE-2016-8616)']
+linux-rt - ['[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)', '[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)']
   
 openssl - ['[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)']
   
-coredns - ['[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)']
+linux-secure - ['[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)', '[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)']
   
-linux-secure - ['[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)']
+coredns - ['[CVE-2018-1099](https://nvd.nist.gov/vuln/detail/CVE-2018-1099)', '[CVE-2020-15106](https://nvd.nist.gov/vuln/detail/CVE-2020-15106)', '[CVE-2023-0296](https://nvd.nist.gov/vuln/detail/CVE-2023-0296)', '[CVE-2020-15112](https://nvd.nist.gov/vuln/detail/CVE-2020-15112)', '[CVE-2020-15136](https://nvd.nist.gov/vuln/detail/CVE-2020-15136)']
   
-linux-rt - ['[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)']
+cmake - ['[CVE-2014-3613](https://nvd.nist.gov/vuln/detail/CVE-2014-3613)', '[CVE-2015-3153](https://nvd.nist.gov/vuln/detail/CVE-2015-3153)', '[CVE-2013-1944](https://nvd.nist.gov/vuln/detail/CVE-2013-1944)', '[CVE-2014-3620](https://nvd.nist.gov/vuln/detail/CVE-2014-3620)', '[CVE-2016-8616](https://nvd.nist.gov/vuln/detail/CVE-2016-8616)']
   
-linux-aws - ['[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)']
+linux-aws - ['[CVE-2022-40476](https://nvd.nist.gov/vuln/detail/CVE-2022-40476)', '[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)', '[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)']
 
 ### Low
   
@@ -53,10 +53,14 @@ cmake - ['[CVE-2016-1544](https://nvd.nist.gov/vuln/detail/CVE-2016-1544)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-cmake-3.18.3-7.ph4.x86_64.rpm | size : 9.6M , sha256 : 5e394ec7aeb3585c9febea3366f2a6f48ccbc3f515d601340bb58f4982308898 , build time : Wed, 05 Jul 2023 03:03:30 UTC
+linux-rt-5.10.183-1.ph4.x86_64.rpm | size : 31M , sha256 : c2f87c7da92f52b291d248cb46717a9f3f6b87c8247f6c3254a6ee0d41ff4c87 , build time : Wed, 05 Jul 2023 04:34:51 UTC
+  
+linux-rt-devel-5.10.183-1.ph4.x86_64.rpm | size : 12M , sha256 : c8e3affe9cb509f46e50634973ea94a170f3e1ccc27e5b8968ccb7f73cc097c6 , build time : Wed, 05 Jul 2023 03:04:32 UTC
+  
+linux-rt-docs-5.10.183-1.ph4.x86_64.rpm | size : 7.8M , sha256 : a60f22509cc54f7d1c84b18704cccc68c09ff5c82598b0845d3b41cfba0bef44 , build time : Wed, 05 Jul 2023 03:04:32 UTC
   
 openssl-3.0.9-1.ph4.x86_64.rpm | size : 2.3M , sha256 : 5e09db3c4014f0a0933d0cc26a2df592272857e9d459ba6b5ec7b9be3136876e , build time : Wed, 05 Jul 2023 02:59:01 UTC
   
@@ -68,19 +72,15 @@ openssl-docs-3.0.9-1.ph4.x86_64.rpm | size : 2.0M , sha256 : 463226092e8138186eb
   
 openssl-perl-3.0.9-1.ph4.x86_64.rpm | size : 20K , sha256 : 7c9ad511d8de2b84f65e512cd588ebc678bd42db3cdb2d03693ec93462d651bf , build time : Wed, 05 Jul 2023 02:59:01 UTC
   
-coredns-1.10.1-1.ph4.x86_64.rpm | size : 12M , sha256 : a8682bc2f68831a6b67cbda604115054bd0ce3eb6e2f36aee630ea0104712a5e , build time : Wed, 05 Jul 2023 03:03:35 UTC
-  
 linux-secure-5.10.183-1.ph4.x86_64.rpm | size : 26M , sha256 : dfdd792124c190d1a0e7e459584a5be3afd4d02c99dbb6a66e3a73367645d664 , build time : Wed, 05 Jul 2023 04:34:56 UTC
   
 linux-secure-devel-5.10.183-1.ph4.x86_64.rpm | size : 12M , sha256 : 282796c0a7db82484645e038b6300707fd3c604946bc483e1653af46d5bc64e6 , build time : Wed, 05 Jul 2023 03:03:33 UTC
   
 linux-secure-docs-5.10.183-1.ph4.x86_64.rpm | size : 7.8M , sha256 : aa9b61c1c10a5a9e4c324a4414d33d4cb1a8dd38b29def528104995160891d19 , build time : Wed, 05 Jul 2023 03:03:33 UTC
   
-linux-rt-5.10.183-1.ph4.x86_64.rpm | size : 31M , sha256 : c2f87c7da92f52b291d248cb46717a9f3f6b87c8247f6c3254a6ee0d41ff4c87 , build time : Wed, 05 Jul 2023 04:34:51 UTC
+coredns-1.10.1-1.ph4.x86_64.rpm | size : 12M , sha256 : a8682bc2f68831a6b67cbda604115054bd0ce3eb6e2f36aee630ea0104712a5e , build time : Wed, 05 Jul 2023 03:03:35 UTC
   
-linux-rt-devel-5.10.183-1.ph4.x86_64.rpm | size : 12M , sha256 : c8e3affe9cb509f46e50634973ea94a170f3e1ccc27e5b8968ccb7f73cc097c6 , build time : Wed, 05 Jul 2023 03:04:32 UTC
-  
-linux-rt-docs-5.10.183-1.ph4.x86_64.rpm | size : 7.8M , sha256 : a60f22509cc54f7d1c84b18704cccc68c09ff5c82598b0845d3b41cfba0bef44 , build time : Wed, 05 Jul 2023 03:04:32 UTC
+cmake-3.18.3-7.ph4.x86_64.rpm | size : 9.6M , sha256 : 5e394ec7aeb3585c9febea3366f2a6f48ccbc3f515d601340bb58f4982308898 , build time : Wed, 05 Jul 2023 03:03:30 UTC
   
 linux-aws-5.10.183-1.ph4.x86_64.rpm | size : 25M , sha256 : 54cf801124ae970ff22a16471cba60005196a8e6b5c6b1e00c552918a108622a , build time : Wed, 05 Jul 2023 03:04:16 UTC
   

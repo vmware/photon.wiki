@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0665
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2024-08-07
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['nss'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 nss - ['[CVE-2024-0743](https://nvd.nist.gov/vuln/detail/CVE-2024-0743)']
 

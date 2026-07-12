@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0647
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical']
   
 Issue date      : 2024-07-07
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Critical
   
 openssl - ['[CVE-2024-5535](https://nvd.nist.gov/vuln/detail/CVE-2024-5535)']
 
