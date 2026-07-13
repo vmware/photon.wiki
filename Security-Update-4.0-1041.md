@@ -18,28 +18,28 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'mariadb', 'nodejs'] packages of Photon OS have been released.
+Updates of ['nodejs', 'linux', 'mariadb'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-mariadb - ['[CVE-2026-44170](https://nvd.nist.gov/vuln/detail/CVE-2026-44170)', '[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)']
-  
 nodejs - ['[BDSA-2026-15681](https://nvd.nist.gov/vuln/detail/BDSA-2026-15681)']
+  
+mariadb - ['[CVE-2026-44170](https://nvd.nist.gov/vuln/detail/CVE-2026-44170)', '[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)']
 
 ### Important
   
-linux - ['[CVE-2026-23449](https://nvd.nist.gov/vuln/detail/CVE-2026-23449)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-23392](https://nvd.nist.gov/vuln/detail/CVE-2026-23392)']
+nodejs - ['[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)']
   
-mariadb - ['[CVE-2026-44168](https://nvd.nist.gov/vuln/detail/CVE-2026-44168)', '[CVE-2026-44171](https://nvd.nist.gov/vuln/detail/CVE-2026-44171)', '[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)']
+linux - ['[CVE-2026-23392](https://nvd.nist.gov/vuln/detail/CVE-2026-23392)', '[CVE-2026-23449](https://nvd.nist.gov/vuln/detail/CVE-2026-23449)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)']
   
-nodejs - ['[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)']
+mariadb - ['[CVE-2026-44168](https://nvd.nist.gov/vuln/detail/CVE-2026-44168)', '[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)', '[CVE-2026-44171](https://nvd.nist.gov/vuln/detail/CVE-2026-44171)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)']
 
 ### Moderate
   
-mariadb - ['[CVE-2026-44173](https://nvd.nist.gov/vuln/detail/CVE-2026-44173)']
+nodejs - ['[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)']
   
-nodejs - ['[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)']
+mariadb - ['[CVE-2026-44173](https://nvd.nist.gov/vuln/detail/CVE-2026-44173)']
 
 ### Low
   
@@ -51,6 +51,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+nodejs-22.23.0-1.ph4.x86_64.rpm | size : 21M , sha256 : 48e8d9fc8ab3094687ca0d6f393f0898a784ddb3acbb7c0335ea43dc2d978174 , build time : Wed, 24 Jun 2026 14:51:48 UTC
+  
+nodejs-devel-22.23.0-1.ph4.x86_64.rpm | size : 252K , sha256 : 9b6e4538785e5e4c2920d1dcbb4e8eeb96fb3c82a46f536919a3c0d476f3d1f2 , build time : Wed, 24 Jun 2026 14:51:48 UTC
   
 linux-5.10.258-6.ph4.x86_64.rpm | size : 32M , sha256 : a016e218c8f8171417275a971d13e203f10aeeb163dfa597e97838cf6b89750e , build time : Wed, 24 Jun 2026 16:28:52 UTC
   
@@ -91,7 +95,3 @@ mariadb-errmsg-10.11.18-1.ph4.x86_64.rpm | size : 256K , sha256 : 9e00bd95dce35c
 mariadb-server-10.11.18-1.ph4.x86_64.rpm | size : 20M , sha256 : d03a8e5a58fc0859c54abb32494c9333dec5c34d143811744779fd6daa5d05eb , build time : Wed, 24 Jun 2026 14:51:53 UTC
   
 mariadb-server-galera-10.11.18-1.ph4.x86_64.rpm | size : 16K , sha256 : 5c54bdfc80b545f5afb6b8d5a1bc8326d47c4c8d630b89a7fed0fd07d9947659 , build time : Wed, 24 Jun 2026 14:51:53 UTC
-  
-nodejs-22.23.0-1.ph4.x86_64.rpm | size : 21M , sha256 : 48e8d9fc8ab3094687ca0d6f393f0898a784ddb3acbb7c0335ea43dc2d978174 , build time : Wed, 24 Jun 2026 14:51:48 UTC
-  
-nodejs-devel-22.23.0-1.ph4.x86_64.rpm | size : 252K , sha256 : 9b6e4538785e5e4c2920d1dcbb4e8eeb96fb3c82a46f536919a3c0d476f3d1f2 , build time : Wed, 24 Jun 2026 14:51:48 UTC

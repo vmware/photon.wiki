@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'vim', 'go'] packages of Photon OS have been released.
+Updates of ['linux', 'go', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -72,8 +72,8 @@ linux-secure-docs-5.10.250-3.ph4.x86_64.rpm | size : 7.9M , sha256 : 89dc859ffcd
   
 linux-tools-5.10.250-3.ph4.x86_64.rpm | size : 1.7M , sha256 : 7be5d5cc942d61d3ea120dc3b4089a60867aa43f0e2282fab07461c3687102b4 , build time : Wed, 25 Feb 2026 20:39:26 UTC
   
+go-1.22.12-2.ph4.x86_64.rpm | size : 46M , sha256 : f69ad1a64fec9faa4c939e82441d57949543331af46449de48d378a785cd829d , build time : Wed, 25 Feb 2026 20:39:21 UTC
+  
 vim-9.1.1898-2.ph4.x86_64.rpm | size : 1.8M , sha256 : 2d84f7431a7a71352361aefff54303939f33ea37bedfa05a25d7e5cec9b2d0e6 , build time : Wed, 25 Feb 2026 20:39:20 UTC
   
 vim-extra-9.1.1898-2.ph4.x86_64.rpm | size : 8.0M , sha256 : 71abe956a8009b14e02cefaae95cfd4df3d8fbc8bbd67ec66d9a36e2e0e7beb7 , build time : Wed, 25 Feb 2026 20:39:20 UTC
-  
-go-1.22.12-2.ph4.x86_64.rpm | size : 46M , sha256 : f69ad1a64fec9faa4c939e82441d57949543331af46449de48d378a785cd829d , build time : Wed, 25 Feb 2026 20:39:21 UTC

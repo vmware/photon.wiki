@@ -23,13 +23,13 @@ Updates of ['redis', 'krb5'] packages of Photon OS have been released.
 
 ### Critical
   
-redis - ['[CVE-2025-49844](https://nvd.nist.gov/vuln/detail/CVE-2025-49844)', '[CVE-2025-27151](https://nvd.nist.gov/vuln/detail/CVE-2025-27151)']
+redis - ['[CVE-2025-27151](https://nvd.nist.gov/vuln/detail/CVE-2025-27151)', '[CVE-2025-49844](https://nvd.nist.gov/vuln/detail/CVE-2025-49844)']
 
 ### Important
   
-redis - ['[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)', '[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)', '[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)']
+redis - ['[CVE-2025-32023](https://nvd.nist.gov/vuln/detail/CVE-2025-32023)', '[CVE-2025-46819](https://nvd.nist.gov/vuln/detail/CVE-2025-46819)', '[CVE-2025-46817](https://nvd.nist.gov/vuln/detail/CVE-2025-46817)', '[CVE-2025-21605](https://nvd.nist.gov/vuln/detail/CVE-2025-21605)', '[CVE-2025-48367](https://nvd.nist.gov/vuln/detail/CVE-2025-48367)', '[CVE-2025-46818](https://nvd.nist.gov/vuln/detail/CVE-2025-46818)']
   
-krb5 - ['[BDSA-2025-0719](https://nvd.nist.gov/vuln/detail/BDSA-2025-0719)', '[CVE-2025-24528](https://nvd.nist.gov/vuln/detail/CVE-2025-24528)']
+krb5 - ['[CVE-2025-24528](https://nvd.nist.gov/vuln/detail/CVE-2025-24528)', '[BDSA-2025-0719](https://nvd.nist.gov/vuln/detail/BDSA-2025-0719)']
 
 ### Moderate
   
