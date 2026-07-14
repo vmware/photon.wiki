@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'rsync', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'rsync'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -31,9 +31,9 @@ linux-esx - ['[BDSA-2026-9376](https://nvd.nist.gov/vuln/detail/BDSA-2026-9376)'
   
 linux - ['[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)']
   
-rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
-  
 linux-esx - ['[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)']
+  
+rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
 
 ## Solution
   
@@ -130,8 +130,6 @@ linux-python3-perf-6.1.174-2.ph5.x86_64.rpm | size : 164K , sha256 : a244f2ba50f
   
 linux-tools-6.1.174-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 217b2ebc55d907471e9d18cf4c1e82f09483a230a4dbc68b907d53b33d0c97aa , build time : Tue, 02 Jun 2026 09:56:22 UTC
   
-rsync-3.4.1-3.ph5.x86_64.rpm | size : 340K , sha256 : 72230b912a1ab009c6c4f8c73ee967e930feb7a6e120fb26b2ff0ca2e5d655a9 , build time : Tue, 02 Jun 2026 07:52:18 UTC
-  
 linux-esx-6.12.87-5.ph5.x86_64.rpm | size : 19M , sha256 : 0a7e0b7f246dc4a599d0f78defd95c81d27256379a32b0338434e7ecd50c3914 , build time : Tue, 02 Jun 2026 10:29:24 UTC
   
 linux-esx-devel-6.12.87-5.ph5.x86_64.rpm | size : 13M , sha256 : 34f72186d1ee7cfe20834bf467ff914cd02262f25ebe0e17acb955e89cb3a108 , build time : Tue, 02 Jun 2026 10:29:24 UTC
@@ -167,3 +165,5 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601174002.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601174002.ph5.x86_64.rpm | size : 456K , sha256 : cd45a484a8969cd8039dfcdced28d8b6e85995998f3291170a4e34a031897427 , build time : Tue, 02 Jun 2026 08:24:19 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601174002.ph5.x86_64.rpm | size : 12K , sha256 : 08d624890c3d0e46cf411f316ea41c5d8d82b8f4945d451f36043c5064ca2725 , build time : Tue, 02 Jun 2026 08:24:19 UTC
+  
+rsync-3.4.1-3.ph5.x86_64.rpm | size : 340K , sha256 : 72230b912a1ab009c6c4f8c73ee967e930feb7a6e120fb26b2ff0ca2e5d655a9 , build time : Tue, 02 Jun 2026 07:52:18 UTC

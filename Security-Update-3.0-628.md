@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['openssh', 'linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx', 'openssh'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -41,12 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-openssh-7.8p1-16.ph3.x86_64.rpm | size : 12K , sha256 : f2da1a8eb9506ceea02ea0c797e8df8df1481f28e7429e1c2bf3926d4269d053 , build time : Fri, 04 Aug 2023 18:58:18 UTC
-  
-openssh-clients-7.8p1-16.ph3.x86_64.rpm | size : 1.5M , sha256 : 3bbc1574b50c70accb1f06a3c30731e2591fe54db6e8ec604f53a0b6d7382478 , build time : Fri, 04 Aug 2023 18:58:18 UTC
-  
-openssh-server-7.8p1-16.ph3.x86_64.rpm | size : 452K , sha256 : 2fdd7336316fe5f863ddc968d0b15c5d5e07755cf0b0dfdb521877932ccc1bc8 , build time : Fri, 04 Aug 2023 18:58:18 UTC
   
 linux-rt-4.19.288-3.ph3.x86_64.rpm | size : 22M , sha256 : 3e9644917dd0a44b5bd38fc6c198288e06fb190b4c12652f0f4fbeff65695a53 , build time : Fri, 04 Aug 2023 20:08:05 UTC
   
@@ -107,3 +101,9 @@ linux-esx-devel-4.19.288-3.ph3.x86_64.rpm | size : 13M , sha256 : 3c5f09424f70bf
 linux-esx-docs-4.19.288-3.ph3.x86_64.rpm | size : 8.3M , sha256 : 347a5b1bbf9645bdf3346e5c93e40e602bffff376beb019da7cb6cebf2abee05 , build time : Fri, 04 Aug 2023 19:24:51 UTC
   
 linux-esx-hmacgen-4.19.288-3.ph3.x86_64.rpm | size : 48K , sha256 : f12428f7abdf831f8f20a516207c2da7b4b7d03647019c8cb021dcc3f094492f , build time : Fri, 04 Aug 2023 19:24:51 UTC
+  
+openssh-7.8p1-16.ph3.x86_64.rpm | size : 12K , sha256 : f2da1a8eb9506ceea02ea0c797e8df8df1481f28e7429e1c2bf3926d4269d053 , build time : Fri, 04 Aug 2023 18:58:18 UTC
+  
+openssh-clients-7.8p1-16.ph3.x86_64.rpm | size : 1.5M , sha256 : 3bbc1574b50c70accb1f06a3c30731e2591fe54db6e8ec604f53a0b6d7382478 , build time : Fri, 04 Aug 2023 18:58:18 UTC
+  
+openssh-server-7.8p1-16.ph3.x86_64.rpm | size : 452K , sha256 : 2fdd7336316fe5f863ddc968d0b15c5d5e07755cf0b0dfdb521877932ccc1bc8 , build time : Fri, 04 Aug 2023 18:58:18 UTC

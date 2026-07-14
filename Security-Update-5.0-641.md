@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0641
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2025-10-09
   
@@ -21,9 +21,13 @@ Affected Release: 5.0
 Updates of ['libxslt'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+libxslt - ['[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
+
 ### Important
   
-libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)', '[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
+libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)']
 
 ## Solution
   

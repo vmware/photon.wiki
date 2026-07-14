@@ -27,7 +27,7 @@ openjdk21 - ['[CVE-2025-50106](https://nvd.nist.gov/vuln/detail/CVE-2025-50106)'
 
 ### Moderate
   
-openjdk21 - ['[CVE-2025-30698](https://nvd.nist.gov/vuln/detail/CVE-2025-30698)', '[CVE-2025-30691](https://nvd.nist.gov/vuln/detail/CVE-2025-30691)', '[CVE-2025-30754](https://nvd.nist.gov/vuln/detail/CVE-2025-30754)', '[CVE-2025-21502](https://nvd.nist.gov/vuln/detail/CVE-2025-21502)']
+openjdk21 - ['[CVE-2025-30698](https://nvd.nist.gov/vuln/detail/CVE-2025-30698)', '[CVE-2025-30754](https://nvd.nist.gov/vuln/detail/CVE-2025-30754)', '[CVE-2025-21502](https://nvd.nist.gov/vuln/detail/CVE-2025-21502)', '[CVE-2025-30691](https://nvd.nist.gov/vuln/detail/CVE-2025-30691)']
 
 ## Solution
   

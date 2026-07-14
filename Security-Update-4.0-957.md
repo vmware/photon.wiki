@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-0957
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important']
   
 Issue date      : 2026-02-04
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['dnsmasq'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Important
   
 dnsmasq - ['[BDSA-2025-77732](https://nvd.nist.gov/vuln/detail/BDSA-2025-77732)']
 

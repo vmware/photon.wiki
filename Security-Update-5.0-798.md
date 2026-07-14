@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0798
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important']
   
 Issue date      : 2026-03-27
   
@@ -21,21 +21,17 @@ Affected Release: 5.0
 Updates of ['linux', 'linux-esx', 'apache-tomcat10', 'apache-tomcat9'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 linux - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
   
 linux-esx - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
+
+### Important
   
 apache-tomcat10 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-24734)']
   
 apache-tomcat9 - ['[CVE-2026-24734](https://nvd.nist.gov/vuln/detail/CVE-2026-24734)']
-
-### Moderate
-  
-linux - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)']
-  
-linux-esx - ['[CVE-2026-23277](https://nvd.nist.gov/vuln/detail/CVE-2026-23277)']
 
 ## Solution
   

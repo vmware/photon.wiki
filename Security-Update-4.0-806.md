@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0806
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-05-27
   
@@ -24,8 +24,6 @@ Updates of ['freetype2', 'gnuplot'] packages of Photon OS have been released.
 ### Important
   
 freetype2 - ['[CVE-2025-27363](https://nvd.nist.gov/vuln/detail/CVE-2025-27363)']
-
-### Moderate
   
 gnuplot - ['[CVE-2025-31177](https://nvd.nist.gov/vuln/detail/CVE-2025-31177)']
 

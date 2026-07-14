@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-3.0-0612
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-07-13
   
@@ -21,9 +21,13 @@ Affected Release: 3.0
 Updates of ['libgd'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+libgd - ['[CVE-2021-40812](https://nvd.nist.gov/vuln/detail/CVE-2021-40812)']
+
 ### Moderate
   
-libgd - ['[CVE-2018-5711](https://nvd.nist.gov/vuln/detail/CVE-2018-5711)', '[CVE-2021-40812](https://nvd.nist.gov/vuln/detail/CVE-2021-40812)']
+libgd - ['[CVE-2018-5711](https://nvd.nist.gov/vuln/detail/CVE-2018-5711)']
 
 ## Solution
   

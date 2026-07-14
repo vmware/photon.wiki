@@ -23,7 +23,7 @@ Updates of ['bluez'] packages of Photon OS have been released.
 
 ### Important
   
-bluez - ['[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)', '[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)']
+bluez - ['[CVE-2023-44431](https://nvd.nist.gov/vuln/detail/CVE-2023-44431)', '[CVE-2023-51596](https://nvd.nist.gov/vuln/detail/CVE-2023-51596)']
 
 ### Moderate
   

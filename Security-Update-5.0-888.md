@@ -27,9 +27,9 @@ linux - ['[CVE-2026-43083](https://nvd.nist.gov/vuln/detail/CVE-2026-43083)']
 
 ### Important
   
-linux - ['[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)']
+linux - ['[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)']
   
-linux-esx - ['[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)']
+linux-esx - ['[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)']
 
 ## Solution
   

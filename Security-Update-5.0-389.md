@@ -18,24 +18,24 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'unbound', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-rt', 'linux-esx', 'unbound'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)']
+linux - ['[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)']
   
 linux-rt - ['[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)']
   
-linux-esx - ['[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)']
+linux-esx - ['[CVE-2024-50193](https://nvd.nist.gov/vuln/detail/CVE-2024-50193)', '[CVE-2024-47670](https://nvd.nist.gov/vuln/detail/CVE-2024-47670)', '[CVE-2024-46786](https://nvd.nist.gov/vuln/detail/CVE-2024-46786)', '[CVE-2024-46811](https://nvd.nist.gov/vuln/detail/CVE-2024-46811)']
 
 ### Moderate
   
-linux - ['[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)']
+linux - ['[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)']
+  
+linux-esx - ['[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)']
   
 unbound - ['[CVE-2024-8508](https://nvd.nist.gov/vuln/detail/CVE-2024-8508)']
-  
-linux-esx - ['[CVE-2024-46809](https://nvd.nist.gov/vuln/detail/CVE-2024-46809)', '[CVE-2024-46841](https://nvd.nist.gov/vuln/detail/CVE-2024-46841)', '[CVE-2024-41016](https://nvd.nist.gov/vuln/detail/CVE-2024-41016)', '[CVE-2024-46834](https://nvd.nist.gov/vuln/detail/CVE-2024-46834)', '[CVE-2024-44931](https://nvd.nist.gov/vuln/detail/CVE-2024-44931)', '[CVE-2024-47673](https://nvd.nist.gov/vuln/detail/CVE-2024-47673)', '[CVE-2024-27017](https://nvd.nist.gov/vuln/detail/CVE-2024-27017)', '[CVE-2024-47671](https://nvd.nist.gov/vuln/detail/CVE-2024-47671)', '[CVE-2024-47672](https://nvd.nist.gov/vuln/detail/CVE-2024-47672)']
 
 ## Solution
   
@@ -200,12 +200,6 @@ linux-rt-drivers-intel-ice-docs-1.9.11-4.0601112001.ph5.x86_64.rpm | size : 12K 
   
 linux-rt-stalld-ebpf-plugin-6.1.112-1.ph5.x86_64.rpm | size : 96K , sha256 : 3a77d624e23d783fc8d7adebd470319331e00e08c847491a349368195f8ab710 , build time : Fri, 25 Oct 2024 12:40:14 UTC
   
-unbound-1.21.0-2.ph5.x86_64.rpm | size : 876K , sha256 : 28a13c9e3218bbba31b6a6e1e56d8e00ec479549c4024410571ecf2cc6ffa77f , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
-unbound-devel-1.21.0-2.ph5.x86_64.rpm | size : 20K , sha256 : 5a2c3426ae0e3a87b322829156390fc5423b0475968adad6d377080884e95ae4 , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
-unbound-docs-1.21.0-2.ph5.x86_64.rpm | size : 80K , sha256 : bdb895665eb04ab3a741fd5cfac85433e9cbaafccb36729278ce24f65a795770 , build time : Fri, 25 Oct 2024 12:39:42 UTC
-  
 linux-esx-6.1.112-1.ph5.x86_64.rpm | size : 16M , sha256 : 80cd94253646589932d3e2d6944ee8b0c44056ccf116d2b194abd0be023211c5 , build time : Fri, 25 Oct 2024 13:56:15 UTC
   
 linux-esx-devel-6.1.112-1.ph5.x86_64.rpm | size : 12M , sha256 : abbcf606ebe85971f19a4bb5b8458bf49be0b02ba7b02bb8f28ab2bcfae6465a , build time : Fri, 25 Oct 2024 12:39:37 UTC
@@ -223,3 +217,9 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-4.0601112001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-4.0601112001.ph5.x86_64.rpm | size : 456K , sha256 : 29d753486ccb2511218ede49bb7c68bc1ee2e533e14c816f66c4146758c6a656 , build time : Fri, 25 Oct 2024 13:10:47 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-4.0601112001.ph5.x86_64.rpm | size : 12K , sha256 : bfbc1e331eed9c50711402a5a0440c5f390c36449bcdd5cddd3fdcd1a1212f25 , build time : Fri, 25 Oct 2024 13:10:47 UTC
+  
+unbound-1.21.0-2.ph5.x86_64.rpm | size : 876K , sha256 : 28a13c9e3218bbba31b6a6e1e56d8e00ec479549c4024410571ecf2cc6ffa77f , build time : Fri, 25 Oct 2024 12:39:42 UTC
+  
+unbound-devel-1.21.0-2.ph5.x86_64.rpm | size : 20K , sha256 : 5a2c3426ae0e3a87b322829156390fc5423b0475968adad6d377080884e95ae4 , build time : Fri, 25 Oct 2024 12:39:42 UTC
+  
+unbound-docs-1.21.0-2.ph5.x86_64.rpm | size : 80K , sha256 : bdb895665eb04ab3a741fd5cfac85433e9cbaafccb36729278ce24f65a795770 , build time : Fri, 25 Oct 2024 12:39:42 UTC
