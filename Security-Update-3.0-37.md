@@ -18,14 +18,14 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['file', 'e2fsprogs', 'libxslt', 'go'] packages of Photon OS have been released.
+Updates of ['e2fsprogs', 'libxslt', 'file', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-file - ['[CVE-2019-18218](https://nvd.nist.gov/vuln/detail/CVE-2019-18218)']
-  
 libxslt - ['[CVE-2019-18197](https://nvd.nist.gov/vuln/detail/CVE-2019-18197)']
+  
+file - ['[CVE-2019-18218](https://nvd.nist.gov/vuln/detail/CVE-2019-18218)']
   
 go - ['[CVE-2019-16276](https://nvd.nist.gov/vuln/detail/CVE-2019-16276)', '[CVE-2019-17596](https://nvd.nist.gov/vuln/detail/CVE-2019-17596)']
 
@@ -38,14 +38,6 @@ e2fsprogs - ['[CVE-2019-5094](https://nvd.nist.gov/vuln/detail/CVE-2019-5094)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-file-5.34-2.ph3.x86_64.rpm | size : 36K , sha256 : b697e4e74082a96f0dc735bc489df0475705aecff2dde1f29b1d76fd6931a7d4 , build time : Thu, 31 Oct 2019 05:40:28 UTC
-  
-file-debuginfo-5.34-2.ph3.x86_64.rpm | size : 292K , sha256 : 1a71fe45354ab35f34bff0b69f016be54ada7885bd28ccb21148180a4dd17014 , build time : Thu, 31 Oct 2019 05:40:28 UTC
-  
-file-devel-5.34-2.ph3.x86_64.rpm | size : 16K , sha256 : f3af31f71fc0b3809afdd24ca05c85b4b55cc3305a8e0eafb5706100b169caa3 , build time : Thu, 31 Oct 2019 05:40:28 UTC
-  
-file-libs-5.34-2.ph3.x86_64.rpm | size : 336K , sha256 : 88b031478ec2044dc8fbfe04c59c190a6de9296c739af5e80ff0d13394e683e7 , build time : Thu, 31 Oct 2019 05:40:28 UTC
   
 e2fsprogs-1.44.3-3.ph3.x86_64.rpm | size : 736K , sha256 : 6734081d5aede8787a7795b349fa305a6ba641a1212f6cb1575fcc2f52d1240e , build time : Thu, 31 Oct 2019 05:48:41 UTC
   
@@ -62,5 +54,13 @@ libxslt-1.1.32-5.ph3.x86_64.rpm | size : 172K , sha256 : b04c84f94ceb32702ae2747
 libxslt-debuginfo-1.1.32-5.ph3.x86_64.rpm | size : 696K , sha256 : 5c4faf5422d19e0649849100b1bd8a4502d180c5449e8d4b0f43db1613e4d2a5 , build time : Thu, 31 Oct 2019 05:52:22 UTC
   
 libxslt-devel-1.1.32-5.ph3.x86_64.rpm | size : 348K , sha256 : 46a182cdb4dab68758ad81a136fb7d7df81f746620701255201f2a45dc8654d9 , build time : Thu, 31 Oct 2019 05:52:22 UTC
+  
+file-5.34-2.ph3.x86_64.rpm | size : 36K , sha256 : b697e4e74082a96f0dc735bc489df0475705aecff2dde1f29b1d76fd6931a7d4 , build time : Thu, 31 Oct 2019 05:40:28 UTC
+  
+file-debuginfo-5.34-2.ph3.x86_64.rpm | size : 292K , sha256 : 1a71fe45354ab35f34bff0b69f016be54ada7885bd28ccb21148180a4dd17014 , build time : Thu, 31 Oct 2019 05:40:28 UTC
+  
+file-devel-5.34-2.ph3.x86_64.rpm | size : 16K , sha256 : f3af31f71fc0b3809afdd24ca05c85b4b55cc3305a8e0eafb5706100b169caa3 , build time : Thu, 31 Oct 2019 05:40:28 UTC
+  
+file-libs-5.34-2.ph3.x86_64.rpm | size : 336K , sha256 : 88b031478ec2044dc8fbfe04c59c190a6de9296c739af5e80ff0d13394e683e7 , build time : Thu, 31 Oct 2019 05:40:28 UTC
   
 go-1.13.3-1.ph3.x86_64.rpm | size : 119M , sha256 : 008a00b84974f75dfd3b864f64a855943041c8742b22f2644c2e74339144d6f2 , build time : Thu, 31 Oct 2019 05:53:19 UTC

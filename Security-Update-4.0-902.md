@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0902
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-11-07
   
@@ -23,9 +23,11 @@ Updates of ['glib', 'mc'] packages of Photon OS have been released.
 
 ### Important
   
-glib - ['[CVE-2025-4373](https://nvd.nist.gov/vuln/detail/CVE-2025-4373)']
-  
 mc - ['[CVE-2021-36370](https://nvd.nist.gov/vuln/detail/CVE-2021-36370)']
+
+### Moderate
+  
+glib - ['[CVE-2025-4373](https://nvd.nist.gov/vuln/detail/CVE-2025-4373)']
 
 ## Solution
   

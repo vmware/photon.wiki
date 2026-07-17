@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-4.0-0535
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2023-12-24
   
@@ -23,7 +23,11 @@ Updates of ['glibc'] packages of Photon OS have been released.
 
 ### Important
   
-glibc - ['[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)', '[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)']
+glibc - ['[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)']
+
+### Moderate
+  
+glibc - ['[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)']
 
 ## Solution
   

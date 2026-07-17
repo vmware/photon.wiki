@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-3.0-0781
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2024-08-14
   
@@ -21,7 +21,7 @@ Affected Release: 3.0
 Updates of ['keepalived'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 keepalived - ['[CVE-2024-41184](https://nvd.nist.gov/vuln/detail/CVE-2024-41184)']
 

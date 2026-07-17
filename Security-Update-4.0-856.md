@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0856
   
 Type            : Security
   
-Severity        : ['Important', 'Low']
+Severity        : ['Critical', 'Important', 'Low']
   
 Issue date      : 2025-08-20
   
@@ -21,11 +21,13 @@ Affected Release: 4.0
 Updates of ['docker', 'libssh'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 docker - ['[CVE-2024-41110](https://nvd.nist.gov/vuln/detail/CVE-2024-41110)']
+
+### Important
   
-libssh - ['[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)']
+libssh - ['[CVE-2025-5987](https://nvd.nist.gov/vuln/detail/CVE-2025-5987)', '[CVE-2025-5318](https://nvd.nist.gov/vuln/detail/CVE-2025-5318)', '[CVE-2025-5372](https://nvd.nist.gov/vuln/detail/CVE-2025-5372)']
 
 ### Low
   

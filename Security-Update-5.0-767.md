@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Low Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0767
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Low']
   
 Issue date      : 2026-02-19
   
@@ -21,7 +21,7 @@ Affected Release: 5.0
 Updates of ['glib'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Low
   
 glib - ['[CVE-2026-1485](https://nvd.nist.gov/vuln/detail/CVE-2026-1485)']
 
