@@ -35,7 +35,7 @@ ruby - ['[CVE-2025-58767](https://nvd.nist.gov/vuln/detail/CVE-2025-58767)']
   
 vim - ['[CVE-2025-9389](https://nvd.nist.gov/vuln/detail/CVE-2025-9389)']
   
-libarchive - ['[CVE-2025-60753](https://nvd.nist.gov/vuln/detail/CVE-2025-60753)', '[CVE-2025-5917](https://nvd.nist.gov/vuln/detail/CVE-2025-5917)', '[CVE-2025-5916](https://nvd.nist.gov/vuln/detail/CVE-2025-5916)', '[CVE-2025-5915](https://nvd.nist.gov/vuln/detail/CVE-2025-5915)', '[CVE-2025-5918](https://nvd.nist.gov/vuln/detail/CVE-2025-5918)']
+libarchive - ['[CVE-2025-5916](https://nvd.nist.gov/vuln/detail/CVE-2025-5916)', '[CVE-2025-5917](https://nvd.nist.gov/vuln/detail/CVE-2025-5917)', '[CVE-2025-5918](https://nvd.nist.gov/vuln/detail/CVE-2025-5918)', '[CVE-2025-60753](https://nvd.nist.gov/vuln/detail/CVE-2025-60753)', '[CVE-2025-5915](https://nvd.nist.gov/vuln/detail/CVE-2025-5915)']
 
 ## Solution
   

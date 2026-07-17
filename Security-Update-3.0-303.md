@@ -25,7 +25,7 @@ Updates of ['kubernetes', 'libsepol', 'libtiff', 'consul', 'haproxy'] packages o
   
 kubernetes - ['[CVE-2021-25741](https://nvd.nist.gov/vuln/detail/CVE-2021-25741)']
   
-consul - ['[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)', '[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)']
+consul - ['[CVE-2021-3121](https://nvd.nist.gov/vuln/detail/CVE-2021-3121)', '[CVE-2021-37219](https://nvd.nist.gov/vuln/detail/CVE-2021-37219)']
   
 haproxy - ['[CVE-2021-40346](https://nvd.nist.gov/vuln/detail/CVE-2021-40346)']
 
@@ -37,7 +37,7 @@ consul - ['[CVE-2021-38698](https://nvd.nist.gov/vuln/detail/CVE-2021-38698)']
 
 ### Low
   
-libsepol - ['[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)']
+libsepol - ['[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)', '[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)', '[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)']
 
 ## Solution
   

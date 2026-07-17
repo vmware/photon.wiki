@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'squid', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'squid'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
 linux-esx - ['[CVE-2025-40110](https://nvd.nist.gov/vuln/detail/CVE-2025-40110)']
   
-squid - ['[CVE-2025-62168](https://nvd.nist.gov/vuln/detail/CVE-2025-62168)']
-  
 linux - ['[CVE-2025-40110](https://nvd.nist.gov/vuln/detail/CVE-2025-40110)']
+  
+squid - ['[CVE-2025-62168](https://nvd.nist.gov/vuln/detail/CVE-2025-62168)']
 
 ### Moderate
   
@@ -57,8 +57,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601158005.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-8.0601158005.ph5.x86_64.rpm | size : 456K , sha256 : 27e7be2f68366f4ef05e28026133fe4bb984158193eaa323762b59d7d24e8fbf , build time : Tue, 25 Nov 2025 06:42:18 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-8.0601158005.ph5.x86_64.rpm | size : 12K , sha256 : 2243447640448af869ded48c918d6a4e14ac251548d9184a34b69d355019c86a , build time : Tue, 25 Nov 2025 06:42:18 UTC
-  
-squid-6.12-5.ph5.x86_64.rpm | size : 3.1M , sha256 : 1d3df8bc2c3d6cc66c1770f0795886ef501d1f8310bccbca02adbfd5ec9acdd4 , build time : Tue, 25 Nov 2025 06:08:45 UTC
   
 linux-6.1.158-5.ph5.x86_64.rpm | size : 46M , sha256 : c8b0e133d07715eb94fe2fecc0f906fa1eea43af52f7e0551ecacb9214b8a785 , build time : Tue, 25 Nov 2025 06:09:16 UTC
   
@@ -159,3 +157,5 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601158005.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.158-5.ph5.x86_64.rpm | size : 80K , sha256 : dec08525c3281f49c7c9f862505938e4ccfca4d4e3e32c9ecca2ca5608f6b436 , build time : Tue, 25 Nov 2025 06:09:17 UTC
   
 linux-tools-6.1.158-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 0508b56be232c3ffa5fdd7fdf556a113e16328ac065bcb25ff3436ef47d1342b , build time : Tue, 25 Nov 2025 06:09:16 UTC
+  
+squid-6.12-5.ph5.x86_64.rpm | size : 3.1M , sha256 : 1d3df8bc2c3d6cc66c1770f0795886ef501d1f8310bccbca02adbfd5ec9acdd4 , build time : Tue, 25 Nov 2025 06:08:45 UTC

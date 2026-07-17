@@ -18,38 +18,38 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['httpd', 'systemd', 'python3', 'linux'] packages of Photon OS have been released.
+Updates of ['httpd', 'linux', 'systemd', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-httpd - ['[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)', '[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)']
+httpd - ['[CVE-2026-28780](https://nvd.nist.gov/vuln/detail/CVE-2026-28780)', '[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)', '[CVE-2025-23048](https://nvd.nist.gov/vuln/detail/CVE-2025-23048)']
 
 ### Important
   
-httpd - ['[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2024-47252](https://nvd.nist.gov/vuln/detail/CVE-2024-47252)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)', '[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)']
-  
-python3 - ['[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)']
+httpd - ['[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2024-47252](https://nvd.nist.gov/vuln/detail/CVE-2024-47252)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2024-43204](https://nvd.nist.gov/vuln/detail/CVE-2024-43204)', '[CVE-2025-55753](https://nvd.nist.gov/vuln/detail/CVE-2025-55753)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2025-59775](https://nvd.nist.gov/vuln/detail/CVE-2025-59775)', '[CVE-2025-49812](https://nvd.nist.gov/vuln/detail/CVE-2025-49812)', '[CVE-2024-43394](https://nvd.nist.gov/vuln/detail/CVE-2024-43394)', '[CVE-2025-49630](https://nvd.nist.gov/vuln/detail/CVE-2025-49630)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2025-53020](https://nvd.nist.gov/vuln/detail/CVE-2025-53020)']
   
 linux - ['[CVE-2026-43284](https://nvd.nist.gov/vuln/detail/CVE-2026-43284)']
+  
+python3 - ['[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-0672](https://nvd.nist.gov/vuln/detail/CVE-2026-0672)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)']
 
 ### Moderate
   
 httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)']
   
-systemd - ['[CVE-2026-40225](https://nvd.nist.gov/vuln/detail/CVE-2026-40225)', '[CVE-2026-40226](https://nvd.nist.gov/vuln/detail/CVE-2026-40226)']
+systemd - ['[CVE-2026-40226](https://nvd.nist.gov/vuln/detail/CVE-2026-40226)', '[CVE-2026-40225](https://nvd.nist.gov/vuln/detail/CVE-2026-40225)']
   
-python3 - ['[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)']
+python3 - ['[CVE-2025-6075](https://nvd.nist.gov/vuln/detail/CVE-2025-6075)', '[CVE-2025-8291](https://nvd.nist.gov/vuln/detail/CVE-2025-8291)', '[CVE-2025-13837](https://nvd.nist.gov/vuln/detail/CVE-2025-13837)', '[CVE-2025-6069](https://nvd.nist.gov/vuln/detail/CVE-2025-6069)', '[CVE-2025-12084](https://nvd.nist.gov/vuln/detail/CVE-2025-12084)']
 
 ### Low
   
-python3 - ['[CVE-2025-1795](https://nvd.nist.gov/vuln/detail/CVE-2025-1795)', '[CVE-2024-11168](https://nvd.nist.gov/vuln/detail/CVE-2024-11168)']
+python3 - ['[CVE-2024-11168](https://nvd.nist.gov/vuln/detail/CVE-2024-11168)', '[CVE-2025-1795](https://nvd.nist.gov/vuln/detail/CVE-2025-1795)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['systemd', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
 httpd-2.4.67-1.ph4.x86_64.rpm | size : 1.7M , sha256 : e174e337381b3bb58b731a60496c0cf09668840ba2c628a1dd0d4fddc34432a6 , build time : Wed, 13 May 2026 10:05:49 UTC
@@ -59,6 +59,36 @@ httpd-devel-2.4.67-1.ph4.x86_64.rpm | size : 180K , sha256 : cba548fac2f5e93a6da
 httpd-docs-2.4.67-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 2d68de0a14b0111e5cc11f89c9989e85d70c03770f2e0c076200e6efd8aff144 , build time : Wed, 13 May 2026 10:05:49 UTC
   
 httpd-tools-2.4.67-1.ph4.x86_64.rpm | size : 24K , sha256 : d6947ed3629968bbbe7aecb95edbaef6ff40997c6b3cc6ed9039a330a9708774 , build time : Wed, 13 May 2026 10:05:49 UTC
+  
+linux-5.10.255-1.ph4.x86_64.rpm | size : 32M , sha256 : e2f4ea638b8b7730c6a13dfb43d9c0ddbbab800de8329ba9748c81f6c363b41c , build time : Wed, 13 May 2026 11:00:29 UTC
+  
+linux-devel-5.10.255-1.ph4.x86_64.rpm | size : 12M , sha256 : d6f46c5db31fc8ad52ed08396df9071764a931c38a923300e4d85a3dce59b684 , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-docs-5.10.255-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 101f463519c99639e1d614995255c751f7db58049b80fb5077aa7d47284996db , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-drivers-gpu-5.10.255-1.ph4.x86_64.rpm | size : 3.8M , sha256 : fea5773fd7fee89708b2dca9ec70363d250525d7b4aebbbe810e1be9a95e9874 , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-drivers-intel-sgx-5.10.255-1.ph4.x86_64.rpm | size : 76K , sha256 : f94a64b63220015277f817dfa89c6b075df7ff25b00dd22837ad43628729794c , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-drivers-sound-5.10.255-1.ph4.x86_64.rpm | size : 684K , sha256 : cef9a25143aabf80bd473390765c93152801209cdb1457c81c7cec223bea59de , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-esx-5.10.255-1.ph4.x86_64.rpm | size : 14M , sha256 : f8caeb4cfe6db6c70d98f7062c67669d148b913b9c0faa2b714adcdb9b44a583 , build time : Wed, 13 May 2026 11:00:22 UTC
+  
+linux-esx-devel-5.10.255-1.ph4.x86_64.rpm | size : 11M , sha256 : a9ffa922ae65611efef0ea18af9700a3f9e5c07f928776b23e4bb90c63e8c31a , build time : Wed, 13 May 2026 09:58:21 UTC
+  
+linux-esx-docs-5.10.255-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 7248e66859830fb7e4d7b0966d439f4a05cb8eda234701c0198cdda2339cd42e , build time : Wed, 13 May 2026 09:58:21 UTC
+  
+linux-oprofile-5.10.255-1.ph4.x86_64.rpm | size : 84K , sha256 : 36a8f5c483593d7cad13e020698154b92625603dd54aad34ee2accdeb600c72c , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-python3-perf-5.10.255-1.ph4.x86_64.rpm | size : 192K , sha256 : 84ad64cca2fbccaad53a900bab22f9971389b9f051d662376e447a959648a727 , build time : Wed, 13 May 2026 10:05:59 UTC
+  
+linux-secure-5.10.255-1.ph4.x86_64.rpm | size : 26M , sha256 : 652dcfb8915784708ac840abcb7ec64a4c9b69462890d20dec22b3fd14ccbd30 , build time : Wed, 13 May 2026 11:01:01 UTC
+  
+linux-secure-devel-5.10.255-1.ph4.x86_64.rpm | size : 12M , sha256 : 68c69ac9a0dbcea11bbba20a2323461f644f01ad4f0090b3d68646a48907a96b , build time : Wed, 13 May 2026 09:58:21 UTC
+  
+linux-secure-docs-5.10.255-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 3dcbde287c98600938e2bed371fc04b4891a3479e70f7653b14b8c4345f2f5a5 , build time : Wed, 13 May 2026 09:58:21 UTC
+  
+linux-tools-5.10.255-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 57ad97a58d6afb1bf20741fdd3951656859ed0675ae83cb01252800118508d0b , build time : Wed, 13 May 2026 10:05:59 UTC
   
 systemd-247.13-20.ph4.x86_64.rpm | size : 3.6M , sha256 : 527aaddd25855bf3ce3f14cd1ba6ab7a6516593dac84beb72471a178965a0c4e , build time : Wed, 13 May 2026 09:58:20 UTC
   
@@ -95,33 +125,3 @@ python3-test-3.10.20-1.ph4.x86_64.rpm | size : 3.2M , sha256 : 8beeabf763871322c
 python3-tools-3.10.20-1.ph4.x86_64.rpm | size : 152K , sha256 : b90ce12d8fdf0e6caf517ede508890fe731b5468c76ade35aee0cd26118af2e2 , build time : Wed, 13 May 2026 09:50:56 UTC
   
 python3-xml-3.10.20-1.ph4.x86_64.rpm | size : 100K , sha256 : 18b776a72cf237e1420506b2822c4bee13b2409e9024e84f307c01fdc1bf2a6d , build time : Wed, 13 May 2026 09:50:56 UTC
-  
-linux-5.10.255-1.ph4.x86_64.rpm | size : 32M , sha256 : e2f4ea638b8b7730c6a13dfb43d9c0ddbbab800de8329ba9748c81f6c363b41c , build time : Wed, 13 May 2026 11:00:29 UTC
-  
-linux-devel-5.10.255-1.ph4.x86_64.rpm | size : 12M , sha256 : d6f46c5db31fc8ad52ed08396df9071764a931c38a923300e4d85a3dce59b684 , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-docs-5.10.255-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 101f463519c99639e1d614995255c751f7db58049b80fb5077aa7d47284996db , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-drivers-gpu-5.10.255-1.ph4.x86_64.rpm | size : 3.8M , sha256 : fea5773fd7fee89708b2dca9ec70363d250525d7b4aebbbe810e1be9a95e9874 , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-drivers-intel-sgx-5.10.255-1.ph4.x86_64.rpm | size : 76K , sha256 : f94a64b63220015277f817dfa89c6b075df7ff25b00dd22837ad43628729794c , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-drivers-sound-5.10.255-1.ph4.x86_64.rpm | size : 684K , sha256 : cef9a25143aabf80bd473390765c93152801209cdb1457c81c7cec223bea59de , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-esx-5.10.255-1.ph4.x86_64.rpm | size : 14M , sha256 : f8caeb4cfe6db6c70d98f7062c67669d148b913b9c0faa2b714adcdb9b44a583 , build time : Wed, 13 May 2026 11:00:22 UTC
-  
-linux-esx-devel-5.10.255-1.ph4.x86_64.rpm | size : 11M , sha256 : a9ffa922ae65611efef0ea18af9700a3f9e5c07f928776b23e4bb90c63e8c31a , build time : Wed, 13 May 2026 09:58:21 UTC
-  
-linux-esx-docs-5.10.255-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 7248e66859830fb7e4d7b0966d439f4a05cb8eda234701c0198cdda2339cd42e , build time : Wed, 13 May 2026 09:58:21 UTC
-  
-linux-oprofile-5.10.255-1.ph4.x86_64.rpm | size : 84K , sha256 : 36a8f5c483593d7cad13e020698154b92625603dd54aad34ee2accdeb600c72c , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-python3-perf-5.10.255-1.ph4.x86_64.rpm | size : 192K , sha256 : 84ad64cca2fbccaad53a900bab22f9971389b9f051d662376e447a959648a727 , build time : Wed, 13 May 2026 10:05:59 UTC
-  
-linux-secure-5.10.255-1.ph4.x86_64.rpm | size : 26M , sha256 : 652dcfb8915784708ac840abcb7ec64a4c9b69462890d20dec22b3fd14ccbd30 , build time : Wed, 13 May 2026 11:01:01 UTC
-  
-linux-secure-devel-5.10.255-1.ph4.x86_64.rpm | size : 12M , sha256 : 68c69ac9a0dbcea11bbba20a2323461f644f01ad4f0090b3d68646a48907a96b , build time : Wed, 13 May 2026 09:58:21 UTC
-  
-linux-secure-docs-5.10.255-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 3dcbde287c98600938e2bed371fc04b4891a3479e70f7653b14b8c4345f2f5a5 , build time : Wed, 13 May 2026 09:58:21 UTC
-  
-linux-tools-5.10.255-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 57ad97a58d6afb1bf20741fdd3951656859ed0675ae83cb01252800118508d0b , build time : Wed, 13 May 2026 10:05:59 UTC
