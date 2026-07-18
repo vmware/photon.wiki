@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'linux-aws', 'systemd', 'curl'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-secure', 'linux-aws', 'systemd', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-secure - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
-  
 linux-rt - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
+  
+linux-secure - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
 linux-aws - ['[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)', '[CVE-2022-20568](https://nvd.nist.gov/vuln/detail/CVE-2022-20568)', '[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)']
   
@@ -33,9 +33,9 @@ curl - ['[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)']
 
 ### Moderate
   
-linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
-  
 linux-rt - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
+  
+linux-secure - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
 linux-aws - ['[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)']
   
@@ -47,20 +47,20 @@ curl - ['[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-secure', 'linux-rt', 'linux-aws', 'systemd'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-secure', 'linux-aws', 'systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-secure-5.10.159-1.ph4.x86_64.rpm | size : 26M , sha256 : e26cfe38c57c59579e60d5ae45e02776877189db2faee59bc6e9d415b01a671f , build time : Wed, 21 Dec 2022 15:59:13 UTC
-  
-linux-secure-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 71f5231216f358b66069dbd900ea88e3af67f2b076f2ea5e82447384ca7e80ed , build time : Wed, 21 Dec 2022 13:54:23 UTC
-  
-linux-secure-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d38b75dae514ada4f9339a77d098b015638eef28fd8d36788d4d2c1ef2b81543 , build time : Wed, 21 Dec 2022 13:54:23 UTC
   
 linux-rt-5.10.159-1.ph4.x86_64.rpm | size : 30M , sha256 : c7f84b9bb940d2d687cf469620c89af30d0fc5eb6c115925e47ed55d0af61e8f , build time : Wed, 21 Dec 2022 15:53:31 UTC
   
 linux-rt-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : f33b46396dc137a12cf55739af183b4409947cb50bc09fb809719add9714c8cf , build time : Wed, 21 Dec 2022 14:13:43 UTC
   
 linux-rt-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 0ea89fc5637a0d359fea412da0cdefebe2492d9ef3857851e50d482c91273239 , build time : Wed, 21 Dec 2022 14:13:43 UTC
+  
+linux-secure-5.10.159-1.ph4.x86_64.rpm | size : 26M , sha256 : e26cfe38c57c59579e60d5ae45e02776877189db2faee59bc6e9d415b01a671f , build time : Wed, 21 Dec 2022 15:59:13 UTC
+  
+linux-secure-devel-5.10.159-1.ph4.x86_64.rpm | size : 12M , sha256 : 71f5231216f358b66069dbd900ea88e3af67f2b076f2ea5e82447384ca7e80ed , build time : Wed, 21 Dec 2022 13:54:23 UTC
+  
+linux-secure-docs-5.10.159-1.ph4.x86_64.rpm | size : 7.8M , sha256 : d38b75dae514ada4f9339a77d098b015638eef28fd8d36788d4d2c1ef2b81543 , build time : Wed, 21 Dec 2022 13:54:23 UTC
   
 linux-aws-5.10.159-1.ph4.x86_64.rpm | size : 24M , sha256 : b3e4d98b37c43d81f5d806b52068405377a3e104624968eb313af798dc356622 , build time : Wed, 21 Dec 2022 14:12:34 UTC
   

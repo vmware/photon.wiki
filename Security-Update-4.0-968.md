@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'go', 'vim'] packages of Photon OS have been released.
+Updates of ['vim', 'linux', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,9 +27,9 @@ go - ['[CVE-2025-22871](https://nvd.nist.gov/vuln/detail/CVE-2025-22871)', '[CVE
 
 ### Important
   
-linux - ['[CVE-2023-53577](https://nvd.nist.gov/vuln/detail/CVE-2023-53577)', '[CVE-2022-50552](https://nvd.nist.gov/vuln/detail/CVE-2022-50552)', '[CVE-2023-53596](https://nvd.nist.gov/vuln/detail/CVE-2023-53596)', '[CVE-2023-53867](https://nvd.nist.gov/vuln/detail/CVE-2023-53867)']
-  
 vim - ['[CVE-2026-26269](https://nvd.nist.gov/vuln/detail/CVE-2026-26269)']
+  
+linux - ['[CVE-2022-50552](https://nvd.nist.gov/vuln/detail/CVE-2022-50552)', '[CVE-2023-53577](https://nvd.nist.gov/vuln/detail/CVE-2023-53577)', '[CVE-2023-53596](https://nvd.nist.gov/vuln/detail/CVE-2023-53596)', '[CVE-2023-53867](https://nvd.nist.gov/vuln/detail/CVE-2023-53867)']
 
 ### Moderate
   
@@ -41,6 +41,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+vim-9.1.1898-2.ph4.x86_64.rpm | size : 1.8M , sha256 : 2d84f7431a7a71352361aefff54303939f33ea37bedfa05a25d7e5cec9b2d0e6 , build time : Wed, 25 Feb 2026 20:39:20 UTC
+  
+vim-extra-9.1.1898-2.ph4.x86_64.rpm | size : 8.0M , sha256 : 71abe956a8009b14e02cefaae95cfd4df3d8fbc8bbd67ec66d9a36e2e0e7beb7 , build time : Wed, 25 Feb 2026 20:39:20 UTC
   
 linux-5.10.250-3.ph4.x86_64.rpm | size : 32M , sha256 : 2fdad22c8bd49b615587d27b9b8768288746b3ecf96d5bdc1a4f6b31e5805065 , build time : Wed, 25 Feb 2026 21:34:40 UTC
   
@@ -73,7 +77,3 @@ linux-secure-docs-5.10.250-3.ph4.x86_64.rpm | size : 7.9M , sha256 : 89dc859ffcd
 linux-tools-5.10.250-3.ph4.x86_64.rpm | size : 1.7M , sha256 : 7be5d5cc942d61d3ea120dc3b4089a60867aa43f0e2282fab07461c3687102b4 , build time : Wed, 25 Feb 2026 20:39:26 UTC
   
 go-1.22.12-2.ph4.x86_64.rpm | size : 46M , sha256 : f69ad1a64fec9faa4c939e82441d57949543331af46449de48d378a785cd829d , build time : Wed, 25 Feb 2026 20:39:21 UTC
-  
-vim-9.1.1898-2.ph4.x86_64.rpm | size : 1.8M , sha256 : 2d84f7431a7a71352361aefff54303939f33ea37bedfa05a25d7e5cec9b2d0e6 , build time : Wed, 25 Feb 2026 20:39:20 UTC
-  
-vim-extra-9.1.1898-2.ph4.x86_64.rpm | size : 8.0M , sha256 : 71abe956a8009b14e02cefaae95cfd4df3d8fbc8bbd67ec66d9a36e2e0e7beb7 , build time : Wed, 25 Feb 2026 20:39:20 UTC
