@@ -18,32 +18,32 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['nginx', 'linux-esx', 'libssh2', 'grub2', 'strongswan', 'linux', 'glibc', 'rubygem-nokogiri'] packages of Photon OS have been released.
+Updates of ['strongswan', 'nginx', 'libssh2', 'grub2', 'rubygem-nokogiri', 'linux', 'linux-esx', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
+  
+libssh2 - ['[CVE-2026-7598](https://nvd.nist.gov/vuln/detail/CVE-2026-7598)', '[BDSA-2026-9020](https://nvd.nist.gov/vuln/detail/BDSA-2026-9020)']
   
 glibc - ['[CVE-2026-5450](https://nvd.nist.gov/vuln/detail/CVE-2026-5450)']
 
 ### Important
   
-linux-esx - ['[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)']
-  
-libssh2 - ['[BDSA-2026-9020](https://nvd.nist.gov/vuln/detail/BDSA-2026-9020)', '[CVE-2026-7598](https://nvd.nist.gov/vuln/detail/CVE-2026-7598)']
-  
-grub2 - ['[CVE-2025-54770](https://nvd.nist.gov/vuln/detail/CVE-2025-54770)']
-  
 strongswan - ['[BDSA-2026-8099](https://nvd.nist.gov/vuln/detail/BDSA-2026-8099)', '[BDSA-2026-8108](https://nvd.nist.gov/vuln/detail/BDSA-2026-8108)']
   
-linux - ['[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)']
+linux - ['[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)', '[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)']
+  
+linux-esx - ['[CVE-2026-46174](https://nvd.nist.gov/vuln/detail/CVE-2026-46174)', '[CVE-2026-46300](https://nvd.nist.gov/vuln/detail/CVE-2026-46300)', '[CVE-2026-43503](https://nvd.nist.gov/vuln/detail/CVE-2026-43503)']
   
 glibc - ['[CVE-2026-5928](https://nvd.nist.gov/vuln/detail/CVE-2026-5928)']
 
 ### Moderate
   
-nginx - ['[CVE-2026-40460](https://nvd.nist.gov/vuln/detail/CVE-2026-40460)', '[CVE-2026-28755](https://nvd.nist.gov/vuln/detail/CVE-2026-28755)']
+strongswan - ['[BDSA-2026-8107](https://nvd.nist.gov/vuln/detail/BDSA-2026-8107)', '[BDSA-2026-8105](https://nvd.nist.gov/vuln/detail/BDSA-2026-8105)', '[BDSA-2026-8109](https://nvd.nist.gov/vuln/detail/BDSA-2026-8109)', '[BDSA-2026-8106](https://nvd.nist.gov/vuln/detail/BDSA-2026-8106)', '[BDSA-2026-8102](https://nvd.nist.gov/vuln/detail/BDSA-2026-8102)']
   
-strongswan - ['[BDSA-2026-8106](https://nvd.nist.gov/vuln/detail/BDSA-2026-8106)', '[BDSA-2026-8102](https://nvd.nist.gov/vuln/detail/BDSA-2026-8102)', '[BDSA-2026-8107](https://nvd.nist.gov/vuln/detail/BDSA-2026-8107)', '[BDSA-2026-8109](https://nvd.nist.gov/vuln/detail/BDSA-2026-8109)', '[BDSA-2026-8105](https://nvd.nist.gov/vuln/detail/BDSA-2026-8105)']
+nginx - ['[CVE-2026-28755](https://nvd.nist.gov/vuln/detail/CVE-2026-28755)', '[CVE-2026-40460](https://nvd.nist.gov/vuln/detail/CVE-2026-40460)']
+  
+grub2 - ['[CVE-2025-54770](https://nvd.nist.gov/vuln/detail/CVE-2025-54770)']
   
 rubygem-nokogiri - ['[BDSA-2026-9422](https://nvd.nist.gov/vuln/detail/BDSA-2026-9422)']
 
@@ -55,8 +55,10 @@ nginx - ['[CVE-2026-28753](https://nvd.nist.gov/vuln/detail/CVE-2026-28753)']
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux', 'glibc'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx', 'glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+strongswan-6.0.6-1.ph5.x86_64.rpm | size : 980K , sha256 : 4ef3a0cf10311538e460981790559739c9e1675f93e00b2e5e21c8e10d42b101 , build time : Wed, 27 May 2026 10:30:29 UTC
   
 nginx-1.30.2-1.ph5.x86_64.rpm | size : 472K , sha256 : 747823ca45992f5723668db3429baa7b8a260d67e219aa84fd45b2e933af3e6e , build time : Wed, 27 May 2026 10:30:26 UTC
   
@@ -71,24 +73,6 @@ nginx-mod-njs-1.30.2-1.ph5.x86_64.rpm | size : 500K , sha256 : dca1fcd18d617a9e0
 nginx-mod-stream-1.30.2-1.ph5.x86_64.rpm | size : 88K , sha256 : ff8593d333c4daf6d99da0f4f902c47f000fc71192b8a707399d4d305aaacefe , build time : Wed, 27 May 2026 10:30:26 UTC
   
 nginx-mod-stream-ssl-preread-1.30.2-1.ph5.x86_64.rpm | size : 20K , sha256 : c996ee690233cd0adc3ec8e33005ce55bb9fc3439ddc056f3628f3ebb768b249 , build time : Wed, 27 May 2026 10:30:26 UTC
-  
-linux-esx-6.1.174-1.ph5.x86_64.rpm | size : 17M , sha256 : 761fb1127b366fa2ed6557e6f4dffa6ef1c64647e572cac8b4f6f96cd9817f05 , build time : Wed, 27 May 2026 08:26:40 UTC
-  
-linux-esx-devel-6.1.174-1.ph5.x86_64.rpm | size : 12M , sha256 : 2c2b7b084b662baf4ec49944abdaedb5353a2d41ce778007240ff1f933d76da4 , build time : Wed, 27 May 2026 08:26:40 UTC
-  
-linux-esx-docs-6.1.174-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d42d9a89a1612447b7fc4516752e4456fcc4920593e091ddd4fa3db58974203c , build time : Wed, 27 May 2026 08:26:40 UTC
-  
-linux-esx-drivers-intel-i40e-2.22.18-10.0601174001.ph5.x86_64.rpm | size : 228K , sha256 : 51608d03d2e4e5ab744669d38b1fa59d73544200d2f91947b0e07f6bd72bade7 , build time : Wed, 27 May 2026 09:17:17 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.22.18-10.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : a725568a56c3c182db7d9ef28cc4f8a9a5833c5b3858bb4bb5b575667e18ca00 , build time : Wed, 27 May 2026 09:17:17 UTC
-  
-linux-esx-drivers-intel-iavf-4.9.5-9.0601174001.ph5.x86_64.rpm | size : 96K , sha256 : df53ef56c85990f9441b1c719055895edbd2bd28f0f626230be9d9a1892ee263 , build time : Wed, 27 May 2026 09:17:22 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : 89478c40066f3e103a8367b86da278d3085bfdcc0d8ec377b657ffd4b82dd06e , build time : Wed, 27 May 2026 09:17:22 UTC
-  
-linux-esx-drivers-intel-ice-1.13.7-9.0601174001.ph5.x86_64.rpm | size : 456K , sha256 : 9dcdacfb915f260e39f749224824e9af2ad7cee3df62ab9720bfdd222e46291a , build time : Wed, 27 May 2026 09:17:10 UTC
-  
-linux-esx-drivers-intel-ice-docs-1.13.7-9.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : 9a439e5554c9ec3779f0725f22730294fcc55860d8adf4a68ce86ad7cbeb567c , build time : Wed, 27 May 2026 09:17:10 UTC
   
 libssh2-1.11.1-3.ph5.x86_64.rpm | size : 132K , sha256 : 352eb0299261afe6d759cb6aee34c073ee512c52cfbe9994806e340b86ab3e5b , build time : Wed, 27 May 2026 10:26:42 UTC
   
@@ -106,7 +90,7 @@ grub2-lang-2.12-6.ph5.x86_64.rpm | size : 856K , sha256 : bd01fc602ebac94b973ba6
   
 grub2-pc-2.12-6.ph5.x86_64.rpm | size : 976K , sha256 : 84694a5e9c6df50e17a860709a5973a6befe0913b6cff11b30cae37e83c4624f , build time : Wed, 27 May 2026 08:31:32 UTC
   
-strongswan-6.0.6-1.ph5.x86_64.rpm | size : 980K , sha256 : 4ef3a0cf10311538e460981790559739c9e1675f93e00b2e5e21c8e10d42b101 , build time : Wed, 27 May 2026 10:30:29 UTC
+rubygem-nokogiri-1.19.3-1.ph5.x86_64.rpm | size : 5.7M , sha256 : 87c5550e34192e23ce3f938cf78e4dcca4bdb3c5b0966aa79bc53f9458538f15 , build time : Wed, 27 May 2026 10:26:42 UTC
   
 linux-6.1.174-1.ph5.x86_64.rpm | size : 46M , sha256 : d65adc5decd406f89d0ace1707bc9c97b5ab8f0a703345899a31a681ff98d09a , build time : Wed, 27 May 2026 08:32:06 UTC
   
@@ -152,6 +136,24 @@ linux-python3-perf-6.1.174-1.ph5.x86_64.rpm | size : 164K , sha256 : a60a21d31d8
   
 linux-tools-6.1.174-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 64bec96d1d2a356cd6f86ee20b4f0ed7501e70cffb9944c3a6db91a4311e61f5 , build time : Wed, 27 May 2026 10:30:20 UTC
   
+linux-esx-6.1.174-1.ph5.x86_64.rpm | size : 17M , sha256 : 761fb1127b366fa2ed6557e6f4dffa6ef1c64647e572cac8b4f6f96cd9817f05 , build time : Wed, 27 May 2026 08:26:40 UTC
+  
+linux-esx-devel-6.1.174-1.ph5.x86_64.rpm | size : 12M , sha256 : 2c2b7b084b662baf4ec49944abdaedb5353a2d41ce778007240ff1f933d76da4 , build time : Wed, 27 May 2026 08:26:40 UTC
+  
+linux-esx-docs-6.1.174-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d42d9a89a1612447b7fc4516752e4456fcc4920593e091ddd4fa3db58974203c , build time : Wed, 27 May 2026 08:26:40 UTC
+  
+linux-esx-drivers-intel-i40e-2.22.18-10.0601174001.ph5.x86_64.rpm | size : 228K , sha256 : 51608d03d2e4e5ab744669d38b1fa59d73544200d2f91947b0e07f6bd72bade7 , build time : Wed, 27 May 2026 09:17:17 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.22.18-10.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : a725568a56c3c182db7d9ef28cc4f8a9a5833c5b3858bb4bb5b575667e18ca00 , build time : Wed, 27 May 2026 09:17:17 UTC
+  
+linux-esx-drivers-intel-iavf-4.9.5-9.0601174001.ph5.x86_64.rpm | size : 96K , sha256 : df53ef56c85990f9441b1c719055895edbd2bd28f0f626230be9d9a1892ee263 , build time : Wed, 27 May 2026 09:17:22 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : 89478c40066f3e103a8367b86da278d3085bfdcc0d8ec377b657ffd4b82dd06e , build time : Wed, 27 May 2026 09:17:22 UTC
+  
+linux-esx-drivers-intel-ice-1.13.7-9.0601174001.ph5.x86_64.rpm | size : 456K , sha256 : 9dcdacfb915f260e39f749224824e9af2ad7cee3df62ab9720bfdd222e46291a , build time : Wed, 27 May 2026 09:17:10 UTC
+  
+linux-esx-drivers-intel-ice-docs-1.13.7-9.0601174001.ph5.x86_64.rpm | size : 12K , sha256 : 9a439e5554c9ec3779f0725f22730294fcc55860d8adf4a68ce86ad7cbeb567c , build time : Wed, 27 May 2026 09:17:10 UTC
+  
 glibc-2.36-23.1.2.ph5.x86_64.rpm | size : 1.9M , sha256 : 0360ec137e4ca077006dd127b29fc98a892d0e55709215e835edde77f1c45f29 , build time : Wed, 27 May 2026 07:54:37 UTC
   
 glibc-2.43-3.ph5.x86_64.rpm | size : 1.9M , sha256 : a9e3271317796e668dce5df0236280c42df7ccff5e287d3f94b3f6993a777fa8 , build time : Wed, 27 May 2026 10:04:38 UTC
@@ -183,5 +185,3 @@ glibc-nscd-2.43-3.ph5.x86_64.rpm | size : 72K , sha256 : b752e776cda946f94e88bc1
 glibc-tools-2.36-23.1.2.ph5.x86_64.rpm | size : 344K , sha256 : 46dda0948304427fc5c3f529fbacf6b98a0a77b1fa8de4d5bd18001bdaae1454 , build time : Wed, 27 May 2026 07:54:37 UTC
   
 glibc-tools-2.43-3.ph5.x86_64.rpm | size : 332K , sha256 : eaa574ad5fe95597868ca5585b449065536f751001a0ecb234a5c0d856a101d9 , build time : Wed, 27 May 2026 10:04:38 UTC
-  
-rubygem-nokogiri-1.19.3-1.ph5.x86_64.rpm | size : 5.7M , sha256 : 87c5550e34192e23ce3f938cf78e4dcca4bdb3c5b0966aa79bc53f9458538f15 , build time : Wed, 27 May 2026 10:26:42 UTC

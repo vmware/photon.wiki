@@ -25,7 +25,7 @@ Updates of ['unbound', 'linux'] packages of Photon OS have been released.
   
 unbound - ['[CVE-2026-33278](https://nvd.nist.gov/vuln/detail/CVE-2026-33278)', '[CVE-2026-42960](https://nvd.nist.gov/vuln/detail/CVE-2026-42960)']
   
-linux - ['[BDSA-2026-9327](https://nvd.nist.gov/vuln/detail/BDSA-2026-9327)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)']
+linux - ['[BDSA-2026-9327](https://nvd.nist.gov/vuln/detail/BDSA-2026-9327)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)']
 
 ### Important
   
@@ -33,7 +33,7 @@ unbound - ['[CVE-2026-42944](https://nvd.nist.gov/vuln/detail/CVE-2026-42944)', 
 
 ### Moderate
   
-unbound - ['[CVE-2026-42923](https://nvd.nist.gov/vuln/detail/CVE-2026-42923)', '[CVE-2026-32792](https://nvd.nist.gov/vuln/detail/CVE-2026-32792)', '[CVE-2026-44608](https://nvd.nist.gov/vuln/detail/CVE-2026-44608)', '[CVE-2026-44390](https://nvd.nist.gov/vuln/detail/CVE-2026-44390)', '[CVE-2026-42534](https://nvd.nist.gov/vuln/detail/CVE-2026-42534)']
+unbound - ['[CVE-2026-32792](https://nvd.nist.gov/vuln/detail/CVE-2026-32792)', '[CVE-2026-42534](https://nvd.nist.gov/vuln/detail/CVE-2026-42534)', '[CVE-2026-44390](https://nvd.nist.gov/vuln/detail/CVE-2026-44390)', '[CVE-2026-44608](https://nvd.nist.gov/vuln/detail/CVE-2026-44608)', '[CVE-2026-42923](https://nvd.nist.gov/vuln/detail/CVE-2026-42923)']
 
 ## Solution
   
