@@ -27,19 +27,19 @@ coredns - ['[CVE-2026-35579](https://nvd.nist.gov/vuln/detail/CVE-2026-35579)']
 
 ### Important
   
-redis - ['[CVE-2026-23631](https://nvd.nist.gov/vuln/detail/CVE-2026-23631)', '[CVE-2026-25243](https://nvd.nist.gov/vuln/detail/CVE-2026-25243)', '[CVE-2026-23479](https://nvd.nist.gov/vuln/detail/CVE-2026-23479)']
+redis - ['[CVE-2026-23631](https://nvd.nist.gov/vuln/detail/CVE-2026-23631)', '[CVE-2026-23479](https://nvd.nist.gov/vuln/detail/CVE-2026-23479)', '[CVE-2026-25243](https://nvd.nist.gov/vuln/detail/CVE-2026-25243)']
   
-rsync - ['[CVE-2026-29518](https://nvd.nist.gov/vuln/detail/CVE-2026-29518)', '[CVE-2026-43618](https://nvd.nist.gov/vuln/detail/CVE-2026-43618)']
+rsync - ['[CVE-2026-43618](https://nvd.nist.gov/vuln/detail/CVE-2026-43618)', '[CVE-2026-29518](https://nvd.nist.gov/vuln/detail/CVE-2026-29518)']
   
-erlang - ['[CVE-2026-49759](https://nvd.nist.gov/vuln/detail/CVE-2026-49759)', '[CVE-2026-42790](https://nvd.nist.gov/vuln/detail/CVE-2026-42790)']
+erlang - ['[CVE-2026-42790](https://nvd.nist.gov/vuln/detail/CVE-2026-42790)', '[CVE-2026-49759](https://nvd.nist.gov/vuln/detail/CVE-2026-49759)']
   
-coredns - ['[CVE-2026-32934](https://nvd.nist.gov/vuln/detail/CVE-2026-32934)', '[CVE-2026-33489](https://nvd.nist.gov/vuln/detail/CVE-2026-33489)', '[CVE-2026-33190](https://nvd.nist.gov/vuln/detail/CVE-2026-33190)', '[CVE-2025-68151](https://nvd.nist.gov/vuln/detail/CVE-2025-68151)', '[CVE-2026-32936](https://nvd.nist.gov/vuln/detail/CVE-2026-32936)']
+coredns - ['[CVE-2026-33190](https://nvd.nist.gov/vuln/detail/CVE-2026-33190)', '[CVE-2026-32934](https://nvd.nist.gov/vuln/detail/CVE-2026-32934)', '[CVE-2026-33489](https://nvd.nist.gov/vuln/detail/CVE-2026-33489)', '[CVE-2026-32936](https://nvd.nist.gov/vuln/detail/CVE-2026-32936)', '[CVE-2025-68151](https://nvd.nist.gov/vuln/detail/CVE-2025-68151)']
 
 ### Moderate
   
 python3-pip - ['[CVE-2024-37891](https://nvd.nist.gov/vuln/detail/CVE-2024-37891)']
   
-erlang - ['[CVE-2026-42789](https://nvd.nist.gov/vuln/detail/CVE-2026-42789)', '[CVE-2026-48860](https://nvd.nist.gov/vuln/detail/CVE-2026-48860)', '[CVE-2026-48856](https://nvd.nist.gov/vuln/detail/CVE-2026-48856)', '[CVE-2026-49760](https://nvd.nist.gov/vuln/detail/CVE-2026-49760)', '[CVE-2026-48855](https://nvd.nist.gov/vuln/detail/CVE-2026-48855)', '[CVE-2026-32147](https://nvd.nist.gov/vuln/detail/CVE-2026-32147)', '[CVE-2026-48858](https://nvd.nist.gov/vuln/detail/CVE-2026-48858)']
+erlang - ['[CVE-2026-42789](https://nvd.nist.gov/vuln/detail/CVE-2026-42789)', '[CVE-2026-48856](https://nvd.nist.gov/vuln/detail/CVE-2026-48856)', '[CVE-2026-32147](https://nvd.nist.gov/vuln/detail/CVE-2026-32147)', '[CVE-2026-49760](https://nvd.nist.gov/vuln/detail/CVE-2026-49760)', '[CVE-2026-48858](https://nvd.nist.gov/vuln/detail/CVE-2026-48858)', '[CVE-2026-48855](https://nvd.nist.gov/vuln/detail/CVE-2026-48855)', '[CVE-2026-48860](https://nvd.nist.gov/vuln/detail/CVE-2026-48860)']
   
 coredns - ['[CVE-2026-26017](https://nvd.nist.gov/vuln/detail/CVE-2026-26017)']
 

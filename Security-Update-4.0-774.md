@@ -27,7 +27,7 @@ curl - ['[CVE-2024-8096](https://nvd.nist.gov/vuln/detail/CVE-2024-8096)']
 
 ### Low
   
-curl - ['[CVE-2025-0167](https://nvd.nist.gov/vuln/detail/CVE-2025-0167)', '[CVE-2024-11053](https://nvd.nist.gov/vuln/detail/CVE-2024-11053)']
+curl - ['[CVE-2024-11053](https://nvd.nist.gov/vuln/detail/CVE-2024-11053)', '[CVE-2025-0167](https://nvd.nist.gov/vuln/detail/CVE-2025-0167)']
 
 ## Solution
   
