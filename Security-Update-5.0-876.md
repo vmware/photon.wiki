@@ -27,7 +27,7 @@ bindutils - ['[CVE-2026-3593](https://nvd.nist.gov/vuln/detail/CVE-2026-3593)']
 
 ### Important
   
-bindutils - ['[CVE-2026-3039](https://nvd.nist.gov/vuln/detail/CVE-2026-3039)', '[CVE-2026-5946](https://nvd.nist.gov/vuln/detail/CVE-2026-5946)']
+bindutils - ['[CVE-2026-5946](https://nvd.nist.gov/vuln/detail/CVE-2026-5946)', '[CVE-2026-3039](https://nvd.nist.gov/vuln/detail/CVE-2026-3039)']
 
 ## Solution
   
