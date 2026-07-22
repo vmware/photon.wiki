@@ -18,32 +18,32 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux', 'ruby', 'python3-ujson', 'python3-mako', 'python3-lxml', 'linux-esx', 'python3', 'python3-mistune'] packages of Photon OS have been released.
+Updates of ['ruby', 'linux-esx', 'python3', 'linux', 'python3-mistune', 'python3-mako', 'python3-lxml', 'python3-ujson'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)']
-  
 linux-esx - ['[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)']
+  
+linux - ['[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)']
 
 ### Important
   
-linux - ['[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)', '[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)']
-  
 ruby - ['[CVE-2026-46727](https://nvd.nist.gov/vuln/detail/CVE-2026-46727)']
   
-python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
+linux-esx - ['[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)', '[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)']
+  
+python3 - ['[CVE-2026-7210](https://nvd.nist.gov/vuln/detail/CVE-2026-7210)']
+  
+linux - ['[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)']
+  
+python3-mistune - ['[BDSA-2026-9502](https://nvd.nist.gov/vuln/detail/BDSA-2026-9502)', '[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
   
 python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
   
 python3-lxml - ['[CVE-2026-41066](https://nvd.nist.gov/vuln/detail/CVE-2026-41066)']
   
-linux-esx - ['[BDSA-2026-8894](https://nvd.nist.gov/vuln/detail/BDSA-2026-8894)', '[CVE-2026-43239](https://nvd.nist.gov/vuln/detail/CVE-2026-43239)', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)', '[CVE-2026-43215](https://nvd.nist.gov/vuln/detail/CVE-2026-43215)']
-  
-python3 - ['[CVE-2026-7210](https://nvd.nist.gov/vuln/detail/CVE-2026-7210)']
-  
-python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)', '[BDSA-2026-9502](https://nvd.nist.gov/vuln/detail/BDSA-2026-9502)']
+python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
 
 ### Moderate
   
@@ -53,58 +53,12 @@ python3-mako - ['[BDSA-2026-7424](https://nvd.nist.gov/vuln/detail/BDSA-2026-742
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-6.1.175-7.ph5.x86_64.rpm | size : 46M , sha256 : b05ed7dbe68116d59ac6a4285624f3660a68449f2538a51148f37d1dd087804b , build time : Tue, 16 Jun 2026 12:50:30 UTC
-  
-linux-devel-6.1.175-7.ph5.x86_64.rpm | size : 13M , sha256 : ee266d78d9f7233f2cbc782e0fffec7ada84b6317f6ea2dc4d7d523b310274d6 , build time : Tue, 16 Jun 2026 12:50:30 UTC
-  
-linux-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 7cd1fa516853c2d0f4f0a411d986fb9ad73f13ee3e7cc540ebb9bef68808f428 , build time : Tue, 16 Jun 2026 12:50:30 UTC
-  
-linux-drivers-gpu-6.1.175-7.ph5.x86_64.rpm | size : 5.2M , sha256 : 892d947faa27f9d1ec7872b6ef6e873da60d6e37d379114934258d8f154eb75d , build time : Tue, 16 Jun 2026 12:50:30 UTC
-  
-linux-drivers-intel-i40e-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 268K , sha256 : 109e744eca138a8fa5246b95d98c41f8611e253f4a0203584f353077aae5bbe5 , build time : Tue, 16 Jun 2026 13:52:40 UTC
-  
-linux-drivers-intel-i40e-docs-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 07fc6db571e88fa9714c6038c046457a1fdac12d6e02d43f74679f33f3ae5103 , build time : Tue, 16 Jun 2026 13:52:40 UTC
-  
-linux-drivers-intel-iavf-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 108K , sha256 : 144eccb4549c6f383ea2508a7b0eae208a2a9a768b26e514911eb5576d08ed88 , build time : Tue, 16 Jun 2026 13:52:47 UTC
-  
-linux-drivers-intel-iavf-docs-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 0327c8181e0e235090cc36cc701c7c09568ccf7c01bcd5eb1731694ae660dc07 , build time : Tue, 16 Jun 2026 13:52:47 UTC
-  
-linux-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 524K , sha256 : 7188899dda02c861c1e15222adf70ca201ff88542bf19a042c84b450618921d2 , build time : Tue, 16 Jun 2026 13:52:30 UTC
-  
-linux-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 42a4038c8b156263a05fcc27e881d4e4a597248ba848fb9403ccd0daeddf8476 , build time : Tue, 16 Jun 2026 13:52:30 UTC
-  
-linux-drivers-sound-6.1.175-7.ph5.x86_64.rpm | size : 1016K , sha256 : 38fee3a198d5536382a6ff354e7734ad8f0f0879df0d3df410111b1969d04caf , build time : Tue, 16 Jun 2026 12:50:30 UTC
-  
-linux-esx-6.1.175-7.ph5.x86_64.rpm | size : 17M , sha256 : 5364379daab3b7d72a9afd38a44e92036199072f6302634af1125ae51f22a3fb , build time : Tue, 16 Jun 2026 12:50:31 UTC
-  
-linux-esx-devel-6.1.175-7.ph5.x86_64.rpm | size : 12M , sha256 : 91180d1de48e5c497f6acce56cab41f1b366363ef193906ed2fe6bf8beacf195 , build time : Tue, 16 Jun 2026 12:50:31 UTC
-  
-linux-esx-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 0e194ab696097525d27f2decfbb9d7c4ee82c3eb6ebd6811329ac88cce1ece72 , build time : Tue, 16 Jun 2026 12:50:31 UTC
-  
-linux-esx-drivers-intel-i40e-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 232K , sha256 : 95e00bc5a515fe37f6225943519320e2689c14b1cd392969ba683b2f31389346 , build time : Tue, 16 Jun 2026 13:21:51 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : c82ec577ad1d17983bbe1b4fcfa9db012c96454d334cd2ac3d2f2ff0952bc287 , build time : Tue, 16 Jun 2026 13:21:51 UTC
-  
-linux-esx-drivers-intel-iavf-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 96K , sha256 : fb9c6be3d6eadfd12bb474f82dec9b76d6819b745458b997245bbde746ea88a3 , build time : Tue, 16 Jun 2026 13:22:02 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : d328d47743ffabe901e8db8f7be22e87320dbe4805672adaddbe036570df4c88 , build time : Tue, 16 Jun 2026 13:22:02 UTC
-  
-linux-esx-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 456K , sha256 : 963182cbb5f5996e989957ec585720392e2785556187feebf8a278c8a1ad5947 , build time : Tue, 16 Jun 2026 13:21:56 UTC
-  
-linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 008903b51abff80f5cf24a6b569bd2704d714a67547a288d771d274d298c007e , build time : Tue, 16 Jun 2026 13:21:56 UTC
   
 ruby-4.0.5-1.ph5.x86_64.rpm | size : 15M , sha256 : 83587ef7e75922c46c8be740b1f94d02144720013f0cbec65324951fef7cbdc1 , build time : Tue, 16 Jun 2026 14:14:51 UTC
   
 ruby-devel-4.0.5-1.ph5.x86_64.rpm | size : 16K , sha256 : c57f33c89ba51f5a8940c06f059497028758d5fdf968a0d53144fdb671da584e , build time : Tue, 16 Jun 2026 14:14:51 UTC
-  
-python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC
-  
-python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
-  
-python3-lxml-6.1.1-1.ph5.x86_64.rpm | size : 1.5M , sha256 : f2f40218f9521387b635841ecde480c8f293882380f0a495269643c2d400a651 , build time : Tue, 16 Jun 2026 14:25:08 UTC
   
 linux-esx-6.1.175-7.ph5.x86_64.rpm | size : 17M , sha256 : 5364379daab3b7d72a9afd38a44e92036199072f6302634af1125ae51f22a3fb , build time : Tue, 16 Jun 2026 12:50:31 UTC
   
@@ -146,4 +100,50 @@ python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740
   
 python3-xml-3.14.5-2.ph5.x86_64.rpm | size : 108K , sha256 : 253088d96a396659eb9455a48e22726dece888803f7cf62b2d1d8bac30356990 , build time : Tue, 16 Jun 2026 14:14:53 UTC
   
+linux-6.1.175-7.ph5.x86_64.rpm | size : 46M , sha256 : b05ed7dbe68116d59ac6a4285624f3660a68449f2538a51148f37d1dd087804b , build time : Tue, 16 Jun 2026 12:50:30 UTC
+  
+linux-devel-6.1.175-7.ph5.x86_64.rpm | size : 13M , sha256 : ee266d78d9f7233f2cbc782e0fffec7ada84b6317f6ea2dc4d7d523b310274d6 , build time : Tue, 16 Jun 2026 12:50:30 UTC
+  
+linux-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 7cd1fa516853c2d0f4f0a411d986fb9ad73f13ee3e7cc540ebb9bef68808f428 , build time : Tue, 16 Jun 2026 12:50:30 UTC
+  
+linux-drivers-gpu-6.1.175-7.ph5.x86_64.rpm | size : 5.2M , sha256 : 892d947faa27f9d1ec7872b6ef6e873da60d6e37d379114934258d8f154eb75d , build time : Tue, 16 Jun 2026 12:50:30 UTC
+  
+linux-drivers-intel-i40e-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 268K , sha256 : 109e744eca138a8fa5246b95d98c41f8611e253f4a0203584f353077aae5bbe5 , build time : Tue, 16 Jun 2026 13:52:40 UTC
+  
+linux-drivers-intel-i40e-docs-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 07fc6db571e88fa9714c6038c046457a1fdac12d6e02d43f74679f33f3ae5103 , build time : Tue, 16 Jun 2026 13:52:40 UTC
+  
+linux-drivers-intel-iavf-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 108K , sha256 : 144eccb4549c6f383ea2508a7b0eae208a2a9a768b26e514911eb5576d08ed88 , build time : Tue, 16 Jun 2026 13:52:47 UTC
+  
+linux-drivers-intel-iavf-docs-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 0327c8181e0e235090cc36cc701c7c09568ccf7c01bcd5eb1731694ae660dc07 , build time : Tue, 16 Jun 2026 13:52:47 UTC
+  
+linux-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 524K , sha256 : 7188899dda02c861c1e15222adf70ca201ff88542bf19a042c84b450618921d2 , build time : Tue, 16 Jun 2026 13:52:30 UTC
+  
+linux-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 42a4038c8b156263a05fcc27e881d4e4a597248ba848fb9403ccd0daeddf8476 , build time : Tue, 16 Jun 2026 13:52:30 UTC
+  
+linux-drivers-sound-6.1.175-7.ph5.x86_64.rpm | size : 1016K , sha256 : 38fee3a198d5536382a6ff354e7734ad8f0f0879df0d3df410111b1969d04caf , build time : Tue, 16 Jun 2026 12:50:30 UTC
+  
+linux-esx-6.1.175-7.ph5.x86_64.rpm | size : 17M , sha256 : 5364379daab3b7d72a9afd38a44e92036199072f6302634af1125ae51f22a3fb , build time : Tue, 16 Jun 2026 12:50:31 UTC
+  
+linux-esx-devel-6.1.175-7.ph5.x86_64.rpm | size : 12M , sha256 : 91180d1de48e5c497f6acce56cab41f1b366363ef193906ed2fe6bf8beacf195 , build time : Tue, 16 Jun 2026 12:50:31 UTC
+  
+linux-esx-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 0e194ab696097525d27f2decfbb9d7c4ee82c3eb6ebd6811329ac88cce1ece72 , build time : Tue, 16 Jun 2026 12:50:31 UTC
+  
+linux-esx-drivers-intel-i40e-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 232K , sha256 : 95e00bc5a515fe37f6225943519320e2689c14b1cd392969ba683b2f31389346 , build time : Tue, 16 Jun 2026 13:21:51 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.22.18-10.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : c82ec577ad1d17983bbe1b4fcfa9db012c96454d334cd2ac3d2f2ff0952bc287 , build time : Tue, 16 Jun 2026 13:21:51 UTC
+  
+linux-esx-drivers-intel-iavf-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 96K , sha256 : fb9c6be3d6eadfd12bb474f82dec9b76d6819b745458b997245bbde746ea88a3 , build time : Tue, 16 Jun 2026 13:22:02 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : d328d47743ffabe901e8db8f7be22e87320dbe4805672adaddbe036570df4c88 , build time : Tue, 16 Jun 2026 13:22:02 UTC
+  
+linux-esx-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 456K , sha256 : 963182cbb5f5996e989957ec585720392e2785556187feebf8a278c8a1ad5947 , build time : Tue, 16 Jun 2026 13:21:56 UTC
+  
+linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 008903b51abff80f5cf24a6b569bd2704d714a67547a288d771d274d298c007e , build time : Tue, 16 Jun 2026 13:21:56 UTC
+  
 python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
+  
+python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
+  
+python3-lxml-6.1.1-1.ph5.x86_64.rpm | size : 1.5M , sha256 : f2f40218f9521387b635841ecde480c8f293882380f0a495269643c2d400a651 , build time : Tue, 16 Jun 2026 14:25:08 UTC
+  
+python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC

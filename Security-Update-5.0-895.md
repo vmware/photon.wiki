@@ -18,42 +18,42 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['nodejs', 'linux', 'mariadb', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'mariadb', 'nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-nodejs - ['[BDSA-2026-15681](https://nvd.nist.gov/vuln/detail/BDSA-2026-15681)']
-  
 linux - ['[CVE-2026-53247](https://nvd.nist.gov/vuln/detail/CVE-2026-53247)']
+  
+linux-esx - ['[CVE-2026-53247](https://nvd.nist.gov/vuln/detail/CVE-2026-53247)']
   
 mariadb - ['[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)']
   
-linux-esx - ['[CVE-2026-53247](https://nvd.nist.gov/vuln/detail/CVE-2026-53247)']
+nodejs - ['[BDSA-2026-15681](https://nvd.nist.gov/vuln/detail/BDSA-2026-15681)']
 
 ### Important
   
-nodejs - ['[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)']
+linux - ['[CVE-2026-53193](https://nvd.nist.gov/vuln/detail/CVE-2026-53193)', '[CVE-2026-53235](https://nvd.nist.gov/vuln/detail/CVE-2026-53235)', '[CVE-2026-53205](https://nvd.nist.gov/vuln/detail/CVE-2026-53205)', '[CVE-2026-43303](https://nvd.nist.gov/vuln/detail/CVE-2026-43303)', '[CVE-2026-53234](https://nvd.nist.gov/vuln/detail/CVE-2026-53234)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-53203](https://nvd.nist.gov/vuln/detail/CVE-2026-53203)', '[CVE-2026-46203](https://nvd.nist.gov/vuln/detail/CVE-2026-46203)', '[CVE-2026-53180](https://nvd.nist.gov/vuln/detail/CVE-2026-53180)', '[CVE-2026-53233](https://nvd.nist.gov/vuln/detail/CVE-2026-53233)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-43116](https://nvd.nist.gov/vuln/detail/CVE-2026-43116)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)', '[CVE-2026-53191](https://nvd.nist.gov/vuln/detail/CVE-2026-53191)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-53202](https://nvd.nist.gov/vuln/detail/CVE-2026-53202)']
   
-linux - ['[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-43303](https://nvd.nist.gov/vuln/detail/CVE-2026-43303)', '[CVE-2026-53203](https://nvd.nist.gov/vuln/detail/CVE-2026-53203)', '[CVE-2026-53233](https://nvd.nist.gov/vuln/detail/CVE-2026-53233)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)', '[CVE-2026-43116](https://nvd.nist.gov/vuln/detail/CVE-2026-43116)', '[CVE-2026-53234](https://nvd.nist.gov/vuln/detail/CVE-2026-53234)', '[CVE-2026-53191](https://nvd.nist.gov/vuln/detail/CVE-2026-53191)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-53193](https://nvd.nist.gov/vuln/detail/CVE-2026-53193)', '[CVE-2026-53202](https://nvd.nist.gov/vuln/detail/CVE-2026-53202)', '[CVE-2026-46203](https://nvd.nist.gov/vuln/detail/CVE-2026-46203)', '[CVE-2026-53180](https://nvd.nist.gov/vuln/detail/CVE-2026-53180)', '[CVE-2026-53235](https://nvd.nist.gov/vuln/detail/CVE-2026-53235)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-53205](https://nvd.nist.gov/vuln/detail/CVE-2026-53205)']
+linux-esx - ['[CVE-2026-53193](https://nvd.nist.gov/vuln/detail/CVE-2026-53193)', '[CVE-2026-53235](https://nvd.nist.gov/vuln/detail/CVE-2026-53235)', '[CVE-2026-53205](https://nvd.nist.gov/vuln/detail/CVE-2026-53205)', '[CVE-2026-53234](https://nvd.nist.gov/vuln/detail/CVE-2026-53234)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-53203](https://nvd.nist.gov/vuln/detail/CVE-2026-53203)', '[CVE-2026-46203](https://nvd.nist.gov/vuln/detail/CVE-2026-46203)', '[CVE-2026-53233](https://nvd.nist.gov/vuln/detail/CVE-2026-53233)', '[CVE-2026-53180](https://nvd.nist.gov/vuln/detail/CVE-2026-53180)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)', '[CVE-2026-53191](https://nvd.nist.gov/vuln/detail/CVE-2026-53191)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-53202](https://nvd.nist.gov/vuln/detail/CVE-2026-53202)']
   
 mariadb - ['[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)']
   
-linux-esx - ['[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-53203](https://nvd.nist.gov/vuln/detail/CVE-2026-53203)', '[CVE-2026-53233](https://nvd.nist.gov/vuln/detail/CVE-2026-53233)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)', '[CVE-2026-53234](https://nvd.nist.gov/vuln/detail/CVE-2026-53234)', '[CVE-2026-53191](https://nvd.nist.gov/vuln/detail/CVE-2026-53191)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-53193](https://nvd.nist.gov/vuln/detail/CVE-2026-53193)', '[CVE-2026-53202](https://nvd.nist.gov/vuln/detail/CVE-2026-53202)', '[CVE-2026-46203](https://nvd.nist.gov/vuln/detail/CVE-2026-46203)', '[CVE-2026-53180](https://nvd.nist.gov/vuln/detail/CVE-2026-53180)', '[CVE-2026-53235](https://nvd.nist.gov/vuln/detail/CVE-2026-53235)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-53205](https://nvd.nist.gov/vuln/detail/CVE-2026-53205)']
+nodejs - ['[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)']
 
 ### Moderate
   
-nodejs - ['[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)']
+linux - ['[CVE-2026-53214](https://nvd.nist.gov/vuln/detail/CVE-2026-53214)', '[CVE-2026-53251](https://nvd.nist.gov/vuln/detail/CVE-2026-53251)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)', '[CVE-2026-43219](https://nvd.nist.gov/vuln/detail/CVE-2026-43219)', '[CVE-2026-53261](https://nvd.nist.gov/vuln/detail/CVE-2026-53261)', '[CVE-2026-53140](https://nvd.nist.gov/vuln/detail/CVE-2026-53140)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-53159](https://nvd.nist.gov/vuln/detail/CVE-2026-53159)', '[CVE-2026-53241](https://nvd.nist.gov/vuln/detail/CVE-2026-53241)', '[CVE-2026-53190](https://nvd.nist.gov/vuln/detail/CVE-2026-53190)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-53144](https://nvd.nist.gov/vuln/detail/CVE-2026-53144)', '[CVE-2026-53152](https://nvd.nist.gov/vuln/detail/CVE-2026-53152)', '[CVE-2026-53210](https://nvd.nist.gov/vuln/detail/CVE-2026-53210)', '[CVE-2026-53154](https://nvd.nist.gov/vuln/detail/CVE-2026-53154)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-53271](https://nvd.nist.gov/vuln/detail/CVE-2026-53271)']
   
-linux - ['[CVE-2026-53140](https://nvd.nist.gov/vuln/detail/CVE-2026-53140)', '[CVE-2026-53241](https://nvd.nist.gov/vuln/detail/CVE-2026-53241)', '[CVE-2026-43219](https://nvd.nist.gov/vuln/detail/CVE-2026-43219)', '[CVE-2026-53152](https://nvd.nist.gov/vuln/detail/CVE-2026-53152)', '[CVE-2026-53154](https://nvd.nist.gov/vuln/detail/CVE-2026-53154)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-53144](https://nvd.nist.gov/vuln/detail/CVE-2026-53144)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-53190](https://nvd.nist.gov/vuln/detail/CVE-2026-53190)', '[CVE-2026-53214](https://nvd.nist.gov/vuln/detail/CVE-2026-53214)', '[CVE-2026-53251](https://nvd.nist.gov/vuln/detail/CVE-2026-53251)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-53159](https://nvd.nist.gov/vuln/detail/CVE-2026-53159)', '[CVE-2026-53261](https://nvd.nist.gov/vuln/detail/CVE-2026-53261)', '[CVE-2026-53210](https://nvd.nist.gov/vuln/detail/CVE-2026-53210)', '[CVE-2026-53271](https://nvd.nist.gov/vuln/detail/CVE-2026-53271)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)']
+linux-esx - ['[CVE-2026-53214](https://nvd.nist.gov/vuln/detail/CVE-2026-53214)', '[CVE-2026-53251](https://nvd.nist.gov/vuln/detail/CVE-2026-53251)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)', '[CVE-2026-43219](https://nvd.nist.gov/vuln/detail/CVE-2026-43219)', '[CVE-2026-53261](https://nvd.nist.gov/vuln/detail/CVE-2026-53261)', '[CVE-2026-53140](https://nvd.nist.gov/vuln/detail/CVE-2026-53140)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-53159](https://nvd.nist.gov/vuln/detail/CVE-2026-53159)', '[CVE-2026-53241](https://nvd.nist.gov/vuln/detail/CVE-2026-53241)', '[CVE-2026-53190](https://nvd.nist.gov/vuln/detail/CVE-2026-53190)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-53144](https://nvd.nist.gov/vuln/detail/CVE-2026-53144)', '[CVE-2026-53152](https://nvd.nist.gov/vuln/detail/CVE-2026-53152)', '[CVE-2026-53210](https://nvd.nist.gov/vuln/detail/CVE-2026-53210)', '[CVE-2026-53154](https://nvd.nist.gov/vuln/detail/CVE-2026-53154)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-53271](https://nvd.nist.gov/vuln/detail/CVE-2026-53271)']
   
 mariadb - ['[CVE-2026-44169](https://nvd.nist.gov/vuln/detail/CVE-2026-44169)']
   
-linux-esx - ['[CVE-2026-53140](https://nvd.nist.gov/vuln/detail/CVE-2026-53140)', '[CVE-2026-53241](https://nvd.nist.gov/vuln/detail/CVE-2026-53241)', '[CVE-2026-43219](https://nvd.nist.gov/vuln/detail/CVE-2026-43219)', '[CVE-2026-53152](https://nvd.nist.gov/vuln/detail/CVE-2026-53152)', '[CVE-2026-53154](https://nvd.nist.gov/vuln/detail/CVE-2026-53154)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-53144](https://nvd.nist.gov/vuln/detail/CVE-2026-53144)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-53190](https://nvd.nist.gov/vuln/detail/CVE-2026-53190)', '[CVE-2026-53214](https://nvd.nist.gov/vuln/detail/CVE-2026-53214)', '[CVE-2026-53251](https://nvd.nist.gov/vuln/detail/CVE-2026-53251)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-53159](https://nvd.nist.gov/vuln/detail/CVE-2026-53159)', '[CVE-2026-53261](https://nvd.nist.gov/vuln/detail/CVE-2026-53261)', '[CVE-2026-53210](https://nvd.nist.gov/vuln/detail/CVE-2026-53210)', '[CVE-2026-53271](https://nvd.nist.gov/vuln/detail/CVE-2026-53271)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)']
+nodejs - ['[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)']
 
 ### Low
   
-nodejs - ['[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)', '[CVE-2026-48931](https://nvd.nist.gov/vuln/detail/CVE-2026-48931)']
+nodejs - ['[CVE-2026-48931](https://nvd.nist.gov/vuln/detail/CVE-2026-48931)', '[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)']
 
 ## Solution
   
@@ -61,10 +61,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-nodejs-24.17.0-1.ph5.x86_64.rpm | size : 22M , sha256 : d91e4f77b85dcb162a11876c8f1884b301621a9fc46578003af5a3c7c17eea6b , build time : Wed, 24 Jun 2026 19:03:18 UTC
-  
-nodejs-devel-24.17.0-1.ph5.x86_64.rpm | size : 268K , sha256 : 8b2122dda960077e59dfee10706c120b7caa1e11857244cc7cf88a3813d5a4d3 , build time : Wed, 24 Jun 2026 19:03:18 UTC
   
 linux-6.1.175-11.ph5.x86_64.rpm | size : 46M , sha256 : 6570524c84f9cdd0ec50d924ff3b164467a887b96d27ed33e6555ec3866e5a7d , build time : Wed, 24 Jun 2026 17:49:24 UTC
   
@@ -150,16 +146,6 @@ linux-python3-perf-6.12.94-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 35ba5593a84
   
 linux-tools-6.12.94-1.ph5.x86_64.rpm | size : 2.4M , sha256 : a607d581f8d8e9238f2f2a0cffe2066e13b21e92a877a0c08626dd3bc6464385 , build time : Wed, 24 Jun 2026 20:57:23 UTC
   
-mariadb-11.8.8-1.ph5.x86_64.rpm | size : 36M , sha256 : ad505f6dc2e04d5c6af31d1ef1ad60df7780ae30e6b8a38be4adf72165aa4c40 , build time : Wed, 24 Jun 2026 20:24:08 UTC
-  
-mariadb-devel-11.8.8-1.ph5.x86_64.rpm | size : 1.3M , sha256 : b688c70cc0764c8915e8e744a257c51e76eeb4ba1d58204e9206ed74bf68daec , build time : Wed, 24 Jun 2026 20:24:08 UTC
-  
-mariadb-errmsg-11.8.8-1.ph5.x86_64.rpm | size : 220K , sha256 : 61eb9d66bae1e9c0a15e6a606606f404d7c7f74a5898b89d2938f4eb37b69bda , build time : Wed, 24 Jun 2026 20:24:08 UTC
-  
-mariadb-server-11.8.8-1.ph5.x86_64.rpm | size : 21M , sha256 : 174050af81e54014a1517db570c4dee66dc160ea7010a94e1f8ffd8d2c90b232 , build time : Wed, 24 Jun 2026 20:24:08 UTC
-  
-mariadb-server-galera-11.8.8-1.ph5.x86_64.rpm | size : 20K , sha256 : 97fc80fb07d05dfe46499ebaad5f9f978ea0ec89bbb7095765672fa143a2614f , build time : Wed, 24 Jun 2026 20:24:08 UTC
-  
 linux-esx-6.1.175-12.ph5.x86_64.rpm | size : 17M , sha256 : 03a21799f06c41ec3f5be856e3cfedd6f8db4d3a0a6363dac2e52ee3771eb8fb , build time : Wed, 24 Jun 2026 17:49:24 UTC
   
 linux-esx-6.12.94-1.ph5.x86_64.rpm | size : 19M , sha256 : 8bbf77e2011487507ffce6b3f9a722427a6d452a95c91ae9246bca0b32335249 , build time : Wed, 24 Jun 2026 20:57:25 UTC
@@ -195,3 +181,17 @@ linux-esx-drivers-intel-ice-2.3.10-1.0612094001.ph5.x86_64.rpm | size : 476K , s
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175012.ph5.x86_64.rpm | size : 12K , sha256 : 532b5da58e9e672ae890ce3df156c5f8c42446559e618f2ac14a360e51129d8d , build time : Wed, 24 Jun 2026 18:19:43 UTC
   
 linux-esx-drivers-intel-ice-docs-2.3.10-1.0612094001.ph5.x86_64.rpm | size : 52K , sha256 : ff81fa0898ae9cd97a26cf94ce667f2ac387e4797c1253db5c8ded79db5fac71 , build time : Wed, 24 Jun 2026 21:26:26 UTC
+  
+mariadb-11.8.8-1.ph5.x86_64.rpm | size : 36M , sha256 : ad505f6dc2e04d5c6af31d1ef1ad60df7780ae30e6b8a38be4adf72165aa4c40 , build time : Wed, 24 Jun 2026 20:24:08 UTC
+  
+mariadb-devel-11.8.8-1.ph5.x86_64.rpm | size : 1.3M , sha256 : b688c70cc0764c8915e8e744a257c51e76eeb4ba1d58204e9206ed74bf68daec , build time : Wed, 24 Jun 2026 20:24:08 UTC
+  
+mariadb-errmsg-11.8.8-1.ph5.x86_64.rpm | size : 220K , sha256 : 61eb9d66bae1e9c0a15e6a606606f404d7c7f74a5898b89d2938f4eb37b69bda , build time : Wed, 24 Jun 2026 20:24:08 UTC
+  
+mariadb-server-11.8.8-1.ph5.x86_64.rpm | size : 21M , sha256 : 174050af81e54014a1517db570c4dee66dc160ea7010a94e1f8ffd8d2c90b232 , build time : Wed, 24 Jun 2026 20:24:08 UTC
+  
+mariadb-server-galera-11.8.8-1.ph5.x86_64.rpm | size : 20K , sha256 : 97fc80fb07d05dfe46499ebaad5f9f978ea0ec89bbb7095765672fa143a2614f , build time : Wed, 24 Jun 2026 20:24:08 UTC
+  
+nodejs-24.17.0-1.ph5.x86_64.rpm | size : 22M , sha256 : d91e4f77b85dcb162a11876c8f1884b301621a9fc46578003af5a3c7c17eea6b , build time : Wed, 24 Jun 2026 19:03:18 UTC
+  
+nodejs-devel-24.17.0-1.ph5.x86_64.rpm | size : 268K , sha256 : 8b2122dda960077e59dfee10706c120b7caa1e11857244cc7cf88a3813d5a4d3 , build time : Wed, 24 Jun 2026 19:03:18 UTC

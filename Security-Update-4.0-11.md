@@ -18,27 +18,51 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'linux-aws', 'linux-secure', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux-secure', 'linux-aws', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
-  
-linux-rt - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
-  
-linux-aws - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
+linux-esx - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
   
 linux-secure - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
   
-linux-esx - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
+linux-aws - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
+  
+linux - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
+  
+linux-rt - ['[CVE-2021-29154](https://nvd.nist.gov/vuln/detail/CVE-2021-29154)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-aws', 'linux-secure', 'linux-esx'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-esx', 'linux-secure', 'linux-aws', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-esx-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : c33354c7bea243634b59af237bbf80021341465be8b2737b165031cac92dac36 , build time : Mon, 19 Apr 2021 17:56:01 UTC
+  
+linux-esx-devel-5.10.25-2.ph4.x86_64.rpm | size : 11M , sha256 : 8bd587e280f295e724534fc80953641b5ef42a37436ead15a3516399c81fec4f , build time : Mon, 19 Apr 2021 16:17:52 UTC
+  
+linux-esx-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 0b19fe45555e90ee4277cd5108054bdf4424fc0a10d0085d8b5aae9640f20c25 , build time : Mon, 19 Apr 2021 16:17:52 UTC
+  
+linux-secure-5.10.25-2.ph4.x86_64.rpm | size : 26M , sha256 : 14628d5f6d8ffa8b7d504b022e9d1ac3abccbe1636b5bdf35fbfe42a63bc3116 , build time : Mon, 19 Apr 2021 17:55:59 UTC
+  
+linux-secure-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 54c5595213f613f1ac40b0ca65e83f452dec19336b86d10b20a05022f6b054bd , build time : Mon, 19 Apr 2021 16:17:52 UTC
+  
+linux-secure-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 24a9805d8cf93fa82ac46261b2affd44faa6b1040524c603283a61c7fd3b65df , build time : Mon, 19 Apr 2021 16:17:52 UTC
+  
+linux-aws-5.10.25-2.ph4.x86_64.rpm | size : 23M , sha256 : cf34cd8d1d4cb6bc521c1e6683ecfb5d39e58cb02e4b8d4dcf0cc32510eeafca , build time : Mon, 19 Apr 2021 16:17:55 UTC
+  
+linux-aws-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 65d384273559c2622602c78742e5e2c359edce29de83cf8a9f8af7969d09ba02 , build time : Mon, 19 Apr 2021 16:17:55 UTC
+  
+linux-aws-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ef63279357aa017747a8098c6e752cb4f0229f29913515c8d62f61ceb8478f9e , build time : Mon, 19 Apr 2021 16:17:55 UTC
+  
+linux-aws-drivers-gpu-5.10.25-2.ph4.x86_64.rpm | size : 2.2M , sha256 : 48d5b1308d162fb24d45ca86693f8147577d789880cbb99f61d376e0149683f1 , build time : Mon, 19 Apr 2021 16:17:55 UTC
+  
+linux-aws-oprofile-5.10.25-2.ph4.x86_64.rpm | size : 40K , sha256 : 9400cc8b23de2f724a765bea17b5908235a987fdf00bf743e7a49cc9a3a32c3d , build time : Mon, 19 Apr 2021 16:17:55 UTC
+  
+linux-aws-sound-5.10.25-2.ph4.x86_64.rpm | size : 252K , sha256 : 0c8e89b25e16ff6bea94c1d138692e666f6f26446b6a70a0ef2617b6b0002346 , build time : Mon, 19 Apr 2021 16:17:55 UTC
   
 linux-5.10.25-2.ph4.x86_64.rpm | size : 29M , sha256 : 22f3c70195acf21e7c79056756da242587ea282180ebac7bb1f006479cdc74bb , build time : Mon, 19 Apr 2021 17:59:22 UTC
   
@@ -93,27 +117,3 @@ linux-rt-5.10.25-2.ph4.x86_64.rpm | size : 28M , sha256 : a1589ebdf5ecf82140a38e
 linux-rt-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 035500d7f770952f73df7863ecec8419243e7dd64292b4509c44f9168932f59a , build time : Mon, 19 Apr 2021 16:18:06 UTC
   
 linux-rt-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 317ae65d521533d34fabcee5025f69385f92b480bdc2e16bb6d4051abe8145aa , build time : Mon, 19 Apr 2021 16:18:06 UTC
-  
-linux-aws-5.10.25-2.ph4.x86_64.rpm | size : 23M , sha256 : cf34cd8d1d4cb6bc521c1e6683ecfb5d39e58cb02e4b8d4dcf0cc32510eeafca , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-aws-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 65d384273559c2622602c78742e5e2c359edce29de83cf8a9f8af7969d09ba02 , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-aws-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : ef63279357aa017747a8098c6e752cb4f0229f29913515c8d62f61ceb8478f9e , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-aws-drivers-gpu-5.10.25-2.ph4.x86_64.rpm | size : 2.2M , sha256 : 48d5b1308d162fb24d45ca86693f8147577d789880cbb99f61d376e0149683f1 , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-aws-oprofile-5.10.25-2.ph4.x86_64.rpm | size : 40K , sha256 : 9400cc8b23de2f724a765bea17b5908235a987fdf00bf743e7a49cc9a3a32c3d , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-aws-sound-5.10.25-2.ph4.x86_64.rpm | size : 252K , sha256 : 0c8e89b25e16ff6bea94c1d138692e666f6f26446b6a70a0ef2617b6b0002346 , build time : Mon, 19 Apr 2021 16:17:55 UTC
-  
-linux-secure-5.10.25-2.ph4.x86_64.rpm | size : 26M , sha256 : 14628d5f6d8ffa8b7d504b022e9d1ac3abccbe1636b5bdf35fbfe42a63bc3116 , build time : Mon, 19 Apr 2021 17:55:59 UTC
-  
-linux-secure-devel-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : 54c5595213f613f1ac40b0ca65e83f452dec19336b86d10b20a05022f6b054bd , build time : Mon, 19 Apr 2021 16:17:52 UTC
-  
-linux-secure-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 24a9805d8cf93fa82ac46261b2affd44faa6b1040524c603283a61c7fd3b65df , build time : Mon, 19 Apr 2021 16:17:52 UTC
-  
-linux-esx-5.10.25-2.ph4.x86_64.rpm | size : 12M , sha256 : c33354c7bea243634b59af237bbf80021341465be8b2737b165031cac92dac36 , build time : Mon, 19 Apr 2021 17:56:01 UTC
-  
-linux-esx-devel-5.10.25-2.ph4.x86_64.rpm | size : 11M , sha256 : 8bd587e280f295e724534fc80953641b5ef42a37436ead15a3516399c81fec4f , build time : Mon, 19 Apr 2021 16:17:52 UTC
-  
-linux-esx-docs-5.10.25-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 0b19fe45555e90ee4277cd5108054bdf4424fc0a10d0085d8b5aae9640f20c25 , build time : Mon, 19 Apr 2021 16:17:52 UTC

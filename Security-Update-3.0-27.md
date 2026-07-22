@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['vim', 'ansible', 'u-boot'] packages of Photon OS have been released.
+Updates of ['vim', 'u-boot', 'ansible'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
