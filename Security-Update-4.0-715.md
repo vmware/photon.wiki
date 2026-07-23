@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0715
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2024-11-26
   
@@ -21,11 +21,15 @@ Affected Release: 4.0
 Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+linux - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
+
 ### Moderate
   
 linux-aws - ['[CVE-2024-46848](https://nvd.nist.gov/vuln/detail/CVE-2024-46848)']
   
-linux - ['[CVE-2024-46848](https://nvd.nist.gov/vuln/detail/CVE-2024-46848)', '[CVE-2024-46802](https://nvd.nist.gov/vuln/detail/CVE-2024-46802)', '[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
+linux - ['[CVE-2024-46802](https://nvd.nist.gov/vuln/detail/CVE-2024-46802)', '[CVE-2024-46848](https://nvd.nist.gov/vuln/detail/CVE-2024-46848)']
 
 ## Solution
   

@@ -23,11 +23,11 @@ Updates of ['postgresql14', 'postgresql13', 'postgresql15'] packages of Photon O
 
 ### Moderate
   
-postgresql14 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
+postgresql14 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)', '[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)']
   
-postgresql13 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
+postgresql13 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)', '[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)']
   
-postgresql15 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
+postgresql15 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)', '[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)']
 
 ### Low
   

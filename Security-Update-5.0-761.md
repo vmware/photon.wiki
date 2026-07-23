@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0761
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2026-02-12
   
@@ -23,15 +23,9 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux-esx - ['[CVE-2023-54271](https://nvd.nist.gov/vuln/detail/CVE-2023-54271)']
+linux-esx - ['[CVE-2023-54271](https://nvd.nist.gov/vuln/detail/CVE-2023-54271)', '[CVE-2026-22999](https://nvd.nist.gov/vuln/detail/CVE-2026-22999)']
   
-linux - ['[CVE-2023-54271](https://nvd.nist.gov/vuln/detail/CVE-2023-54271)']
-
-### Moderate
-  
-linux-esx - ['[CVE-2026-22999](https://nvd.nist.gov/vuln/detail/CVE-2026-22999)']
-  
-linux - ['[CVE-2026-22999](https://nvd.nist.gov/vuln/detail/CVE-2026-22999)']
+linux - ['[CVE-2023-54271](https://nvd.nist.gov/vuln/detail/CVE-2023-54271)', '[CVE-2026-22999](https://nvd.nist.gov/vuln/detail/CVE-2026-22999)']
 
 ## Solution
   
