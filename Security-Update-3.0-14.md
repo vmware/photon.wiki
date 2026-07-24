@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['kibana', 'openjdk8', 'sqlite', 'openssh', 'elasticsearch', 'libpng', 'mercurial'] packages of Photon OS have been released.
+Updates of ['kibana', 'openssh', 'openjdk8', 'sqlite', 'elasticsearch', 'libpng', 'mercurial'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,7 +29,7 @@ mercurial - ['[CVE-2018-17983](https://nvd.nist.gov/vuln/detail/CVE-2018-17983)'
 
 ### Important
   
-openjdk8 - ['[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)', '[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)', '[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)']
+openjdk8 - ['[CVE-2019-2602](https://nvd.nist.gov/vuln/detail/CVE-2019-2602)', '[CVE-2019-2697](https://nvd.nist.gov/vuln/detail/CVE-2019-2697)', '[CVE-2019-2698](https://nvd.nist.gov/vuln/detail/CVE-2019-2698)']
   
 sqlite - ['[CVE-2019-9937](https://nvd.nist.gov/vuln/detail/CVE-2019-9937)']
   
@@ -39,9 +39,9 @@ elasticsearch - ['[CVE-2019-7611](https://nvd.nist.gov/vuln/detail/CVE-2019-7611
   
 kibana - ['[CVE-2019-7608](https://nvd.nist.gov/vuln/detail/CVE-2019-7608)']
   
-openjdk8 - ['[CVE-2019-2684](https://nvd.nist.gov/vuln/detail/CVE-2019-2684)']
+openssh - ['[CVE-2019-6111](https://nvd.nist.gov/vuln/detail/CVE-2019-6111)', '[CVE-2019-6109](https://nvd.nist.gov/vuln/detail/CVE-2019-6109)']
   
-openssh - ['[CVE-2019-6109](https://nvd.nist.gov/vuln/detail/CVE-2019-6109)', '[CVE-2019-6111](https://nvd.nist.gov/vuln/detail/CVE-2019-6111)']
+openjdk8 - ['[CVE-2019-2684](https://nvd.nist.gov/vuln/detail/CVE-2019-2684)']
   
 libpng - ['[CVE-2019-7317](https://nvd.nist.gov/vuln/detail/CVE-2019-7317)']
 
@@ -52,6 +52,14 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
   
 kibana-6.7.0-1.ph3.x86_64.rpm | size : 50M , sha256 : dfa26ef58022bbcb19f645896004fbe04b7e845e867f7bb82f9cdea36fe12f5f , build time : Sat, 11 May 2019 00:34:24 UTC
+  
+openssh-7.8p1-3.ph3.x86_64.rpm | size : 12K , sha256 : aa2a1e8e44c997bc1c47b8175438d1948841c8aafd909452fb83d4c8081fae93 , build time : Fri, 10 May 2019 23:22:59 UTC
+  
+openssh-clients-7.8p1-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 9abc6b0fa4d15a6caa0202c843e0824c61ab37761aec64d3433667127ac0c9a3 , build time : Fri, 10 May 2019 23:22:59 UTC
+  
+openssh-debuginfo-7.8p1-3.ph3.x86_64.rpm | size : 4.4M , sha256 : 8d22c98304e7291f6a11895ca06cd9b1b5576168f850742e98af93b7c3e57d79 , build time : Fri, 10 May 2019 23:22:59 UTC
+  
+openssh-server-7.8p1-3.ph3.x86_64.rpm | size : 432K , sha256 : 03c3d40f718afb9dbc4ac6005e0ab62eac9c6a4029997ea124f2950f4ed1f6e9 , build time : Fri, 10 May 2019 23:22:59 UTC
   
 openjdk8-1.8.0.212-1.ph3.x86_64.rpm | size : 12M , sha256 : edee54d78e00f71719477697df556b25bfa99aa3348fed7e34480b8e6843363f , build time : Fri, 10 May 2019 23:31:59 UTC
   
@@ -70,14 +78,6 @@ sqlite-debuginfo-3.27.2-2.ph3.x86_64.rpm | size : 5.1M , sha256 : 2c98f8f28dc711
 sqlite-devel-3.27.2-2.ph3.x86_64.rpm | size : 156K , sha256 : 6d471d6d77a5c66e654fdb059d1be32d8c40e5520b97773a279dd4c040b53e70 , build time : Fri, 10 May 2019 23:16:43 UTC
   
 sqlite-libs-3.27.2-2.ph3.x86_64.rpm | size : 604K , sha256 : d2e6fab6b314e0a78187cc37b98aadb7b993f8581585918c3f0930c1fabbdc43 , build time : Fri, 10 May 2019 23:16:43 UTC
-  
-openssh-7.8p1-3.ph3.x86_64.rpm | size : 12K , sha256 : aa2a1e8e44c997bc1c47b8175438d1948841c8aafd909452fb83d4c8081fae93 , build time : Fri, 10 May 2019 23:22:59 UTC
-  
-openssh-clients-7.8p1-3.ph3.x86_64.rpm | size : 1.4M , sha256 : 9abc6b0fa4d15a6caa0202c843e0824c61ab37761aec64d3433667127ac0c9a3 , build time : Fri, 10 May 2019 23:22:59 UTC
-  
-openssh-debuginfo-7.8p1-3.ph3.x86_64.rpm | size : 4.4M , sha256 : 8d22c98304e7291f6a11895ca06cd9b1b5576168f850742e98af93b7c3e57d79 , build time : Fri, 10 May 2019 23:22:59 UTC
-  
-openssh-server-7.8p1-3.ph3.x86_64.rpm | size : 432K , sha256 : 03c3d40f718afb9dbc4ac6005e0ab62eac9c6a4029997ea124f2950f4ed1f6e9 , build time : Fri, 10 May 2019 23:22:59 UTC
   
 elasticsearch-6.7.0-1.ph3.x86_64.rpm | size : 65M , sha256 : 5f3d17d0a70906eebce526ee65235db533b5ecab1dfa9fa2e91a78a25b8eccad , build time : Fri, 10 May 2019 23:50:25 UTC
   

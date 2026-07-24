@@ -27,7 +27,7 @@ git - ['[CVE-2024-32002](https://nvd.nist.gov/vuln/detail/CVE-2024-32002)']
 
 ### Important
   
-git - ['[CVE-2024-32004](https://nvd.nist.gov/vuln/detail/CVE-2024-32004)', '[CVE-2024-32465](https://nvd.nist.gov/vuln/detail/CVE-2024-32465)', '[CVE-2024-32021](https://nvd.nist.gov/vuln/detail/CVE-2024-32021)']
+git - ['[CVE-2024-32021](https://nvd.nist.gov/vuln/detail/CVE-2024-32021)', '[CVE-2024-32465](https://nvd.nist.gov/vuln/detail/CVE-2024-32465)', '[CVE-2024-32004](https://nvd.nist.gov/vuln/detail/CVE-2024-32004)']
 
 ### Low
   
