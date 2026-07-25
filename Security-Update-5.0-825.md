@@ -27,13 +27,13 @@ libarchive - ['[CVE-2026-5121](https://nvd.nist.gov/vuln/detail/CVE-2026-5121)']
 
 ### Important
   
-libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)', '[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)']
+libarchive - ['[CVE-2026-4424](https://nvd.nist.gov/vuln/detail/CVE-2026-4424)', '[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)']
   
 protobuf - ['[CVE-2026-0994](https://nvd.nist.gov/vuln/detail/CVE-2026-0994)']
 
 ### Moderate
   
-libarchive - ['[CVE-2026-5745](https://nvd.nist.gov/vuln/detail/CVE-2026-5745)', '[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
+libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-5745](https://nvd.nist.gov/vuln/detail/CVE-2026-5745)']
 
 ## Solution
   

@@ -29,7 +29,7 @@ grub2 - ['[CVE-2020-10713](https://nvd.nist.gov/vuln/detail/CVE-2020-10713)']
   
 linux - ['[CVE-2020-15780](https://nvd.nist.gov/vuln/detail/CVE-2020-15780)']
   
-grub2 - ['[CVE-2020-15706](https://nvd.nist.gov/vuln/detail/CVE-2020-15706)', '[CVE-2020-14311](https://nvd.nist.gov/vuln/detail/CVE-2020-14311)', '[CVE-2020-14309](https://nvd.nist.gov/vuln/detail/CVE-2020-14309)', '[CVE-2020-14308](https://nvd.nist.gov/vuln/detail/CVE-2020-14308)', '[CVE-2020-15707](https://nvd.nist.gov/vuln/detail/CVE-2020-15707)', '[CVE-2020-14310](https://nvd.nist.gov/vuln/detail/CVE-2020-14310)', '[CVE-2020-15705](https://nvd.nist.gov/vuln/detail/CVE-2020-15705)']
+grub2 - ['[CVE-2020-14310](https://nvd.nist.gov/vuln/detail/CVE-2020-14310)', '[CVE-2020-15707](https://nvd.nist.gov/vuln/detail/CVE-2020-15707)', '[CVE-2020-14309](https://nvd.nist.gov/vuln/detail/CVE-2020-14309)', '[CVE-2020-14308](https://nvd.nist.gov/vuln/detail/CVE-2020-14308)', '[CVE-2020-15706](https://nvd.nist.gov/vuln/detail/CVE-2020-15706)', '[CVE-2020-14311](https://nvd.nist.gov/vuln/detail/CVE-2020-14311)', '[CVE-2020-15705](https://nvd.nist.gov/vuln/detail/CVE-2020-15705)']
 
 ## Solution
   

@@ -27,7 +27,7 @@ redis - ['[CVE-2021-32761](https://nvd.nist.gov/vuln/detail/CVE-2021-32761)']
   
 nettle - ['[CVE-2021-3580](https://nvd.nist.gov/vuln/detail/CVE-2021-3580)']
   
-dnsmasq - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-49441](https://nvd.nist.gov/vuln/detail/CVE-2023-49441)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
+dnsmasq - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2023-49441](https://nvd.nist.gov/vuln/detail/CVE-2023-49441)']
 
 ## Solution
   

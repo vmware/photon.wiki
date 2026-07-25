@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-0928
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-07-23
   
@@ -21,11 +21,17 @@ Affected Release: 5.0
 Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+linux - ['[CVE-2026-46093](https://nvd.nist.gov/vuln/detail/CVE-2026-46093)']
+  
+linux-esx - ['[CVE-2026-46093](https://nvd.nist.gov/vuln/detail/CVE-2026-46093)']
+
 ### Moderate
   
-linux - ['[CVE-2026-53027](https://nvd.nist.gov/vuln/detail/CVE-2026-53027)', '[CVE-2026-53226](https://nvd.nist.gov/vuln/detail/CVE-2026-53226)']
+linux - ['[CVE-2026-53226](https://nvd.nist.gov/vuln/detail/CVE-2026-53226)', '[CVE-2026-53027](https://nvd.nist.gov/vuln/detail/CVE-2026-53027)']
   
-linux-esx - ['[CVE-2026-53027](https://nvd.nist.gov/vuln/detail/CVE-2026-53027)', '[CVE-2026-53226](https://nvd.nist.gov/vuln/detail/CVE-2026-53226)']
+linux-esx - ['[CVE-2026-53226](https://nvd.nist.gov/vuln/detail/CVE-2026-53226)', '[CVE-2026-53027](https://nvd.nist.gov/vuln/detail/CVE-2026-53027)']
 
 ## Solution
   
