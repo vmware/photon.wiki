@@ -29,7 +29,7 @@ libtar - ['[CVE-2021-33643](https://nvd.nist.gov/vuln/detail/CVE-2021-33643)']
   
 open-iscsi - ['[CVE-2020-17437](https://nvd.nist.gov/vuln/detail/CVE-2020-17437)', '[CVE-2020-13987](https://nvd.nist.gov/vuln/detail/CVE-2020-13987)']
   
-libtar - ['[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)', '[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)']
+libtar - ['[CVE-2021-33646](https://nvd.nist.gov/vuln/detail/CVE-2021-33646)', '[CVE-2021-33644](https://nvd.nist.gov/vuln/detail/CVE-2021-33644)', '[CVE-2021-33645](https://nvd.nist.gov/vuln/detail/CVE-2021-33645)']
 
 ### Moderate
   

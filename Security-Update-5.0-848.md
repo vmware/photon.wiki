@@ -29,13 +29,13 @@ gpsd - ['[CVE-2025-67268](https://nvd.nist.gov/vuln/detail/CVE-2025-67268)']
 
 ### Important
   
-httpd - ['[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)']
+httpd - ['[BDSA-2026-9417](https://nvd.nist.gov/vuln/detail/BDSA-2026-9417)', '[CVE-2026-29169](https://nvd.nist.gov/vuln/detail/CVE-2026-29169)', '[BDSA-2026-9411](https://nvd.nist.gov/vuln/detail/BDSA-2026-9411)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9071](https://nvd.nist.gov/vuln/detail/BDSA-2026-9071)', '[CVE-2026-34059](https://nvd.nist.gov/vuln/detail/CVE-2026-34059)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2026-29168](https://nvd.nist.gov/vuln/detail/CVE-2026-29168)', '[CVE-2026-24072](https://nvd.nist.gov/vuln/detail/CVE-2026-24072)']
   
 gpsd - ['[CVE-2025-67269](https://nvd.nist.gov/vuln/detail/CVE-2025-67269)']
 
 ### Moderate
   
-httpd - ['[CVE-2026-33857](https://nvd.nist.gov/vuln/detail/CVE-2026-33857)', '[CVE-2026-33007](https://nvd.nist.gov/vuln/detail/CVE-2026-33007)', '[CVE-2026-33523](https://nvd.nist.gov/vuln/detail/CVE-2026-33523)', '[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)', '[CVE-2026-33006](https://nvd.nist.gov/vuln/detail/CVE-2026-33006)', '[CVE-2026-34032](https://nvd.nist.gov/vuln/detail/CVE-2026-34032)']
+httpd - ['[BDSA-2026-9420](https://nvd.nist.gov/vuln/detail/BDSA-2026-9420)', '[CVE-2026-33007](https://nvd.nist.gov/vuln/detail/CVE-2026-33007)', '[CVE-2026-34032](https://nvd.nist.gov/vuln/detail/CVE-2026-34032)', '[CVE-2026-33857](https://nvd.nist.gov/vuln/detail/CVE-2026-33857)', '[CVE-2026-33523](https://nvd.nist.gov/vuln/detail/CVE-2026-33523)', '[CVE-2026-33006](https://nvd.nist.gov/vuln/detail/CVE-2026-33006)']
 
 ## Solution
   

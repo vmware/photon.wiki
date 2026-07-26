@@ -18,7 +18,7 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['netkit-telnet', 'libsoup', 'glibc'] packages of Photon OS have been released.
+Updates of ['libsoup', 'glibc', 'netkit-telnet'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,7 +27,7 @@ netkit-telnet - ['[CVE-2020-10188](https://nvd.nist.gov/vuln/detail/CVE-2020-101
 
 ### Important
   
-libsoup - ['[CVE-2025-12105](https://nvd.nist.gov/vuln/detail/CVE-2025-12105)', '[CVE-2025-11021](https://nvd.nist.gov/vuln/detail/CVE-2025-11021)']
+libsoup - ['[CVE-2025-11021](https://nvd.nist.gov/vuln/detail/CVE-2025-11021)', '[CVE-2025-12105](https://nvd.nist.gov/vuln/detail/CVE-2025-12105)']
 
 ### Moderate
   
@@ -37,9 +37,9 @@ glibc - ['[CVE-2025-0395](https://nvd.nist.gov/vuln/detail/CVE-2025-0395)']
 
 ### Low
   
-netkit-telnet - ['[CVE-2004-0911](https://nvd.nist.gov/vuln/detail/CVE-2004-0911)']
-  
 libsoup - ['[CVE-2025-4945](https://nvd.nist.gov/vuln/detail/CVE-2025-4945)']
+  
+netkit-telnet - ['[CVE-2004-0911](https://nvd.nist.gov/vuln/detail/CVE-2004-0911)']
 
 ## Solution
   
@@ -47,10 +47,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-netkit-telnet-0.17-8.ph5.x86_64.rpm | size : 64K , sha256 : 93bac9baf09c0cb8ae57fac294c6c04fe913476ce83269d33b19b78bfc08fba4 , build time : Mon, 03 Nov 2025 19:49:32 UTC
-  
-netkit-telnet-server-0.17-8.ph5.x86_64.rpm | size : 36K , sha256 : bf0013661f2771479de8de67ce904797d7e1c61b57701265f781e5a0cd2801c6 , build time : Mon, 03 Nov 2025 19:49:32 UTC
   
 libsoup-3.6.5-3.ph5.x86_64.rpm | size : 236K , sha256 : 50510d16d398b01f40d972ffa3cb128afdfe7da3088e336f35aaecab759d98f7 , build time : Mon, 03 Nov 2025 19:49:37 UTC
   
@@ -73,3 +69,7 @@ glibc-libs-2.36-20.ph5.x86_64.rpm | size : 1.6M , sha256 : 75929c8203148348f680c
 glibc-nscd-2.36-20.ph5.x86_64.rpm | size : 84K , sha256 : 9542fccee6aa83475d0f1e8c5d45148ac16cf899d0711145d9521792916df20c , build time : Mon, 03 Nov 2025 19:44:39 UTC
   
 glibc-tools-2.36-20.ph5.x86_64.rpm | size : 348K , sha256 : fc86448fc4365d02faec1ef455bf2ead28a29752d0a439662a28d638c57e98f9 , build time : Mon, 03 Nov 2025 19:44:39 UTC
+  
+netkit-telnet-0.17-8.ph5.x86_64.rpm | size : 64K , sha256 : 93bac9baf09c0cb8ae57fac294c6c04fe913476ce83269d33b19b78bfc08fba4 , build time : Mon, 03 Nov 2025 19:49:32 UTC
+  
+netkit-telnet-server-0.17-8.ph5.x86_64.rpm | size : 36K , sha256 : bf0013661f2771479de8de67ce904797d7e1c61b57701265f781e5a0cd2801c6 , build time : Mon, 03 Nov 2025 19:49:32 UTC

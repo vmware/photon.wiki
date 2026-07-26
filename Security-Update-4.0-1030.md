@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-4.0-1030
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2026-06-11
   
@@ -23,11 +23,7 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2026-23204](https://nvd.nist.gov/vuln/detail/CVE-2026-23204)']
-
-### Moderate
-  
-linux - ['[CVE-2026-23099](https://nvd.nist.gov/vuln/detail/CVE-2026-23099)']
+linux - ['[CVE-2026-23099](https://nvd.nist.gov/vuln/detail/CVE-2026-23099)', '[CVE-2026-23204](https://nvd.nist.gov/vuln/detail/CVE-2026-23204)']
 
 ## Solution
   

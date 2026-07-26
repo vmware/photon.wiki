@@ -27,7 +27,7 @@ gnutls - ['[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)', '
 
 ### Important
   
-gnutls - ['[BDSA-2026-8634](https://nvd.nist.gov/vuln/detail/BDSA-2026-8634)', '[CVE-2026-42011](https://nvd.nist.gov/vuln/detail/CVE-2026-42011)', '[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)', '[BDSA-2026-8636](https://nvd.nist.gov/vuln/detail/BDSA-2026-8636)', '[BDSA-2026-8691](https://nvd.nist.gov/vuln/detail/BDSA-2026-8691)', '[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)', '[BDSA-2026-8694](https://nvd.nist.gov/vuln/detail/BDSA-2026-8694)', '[BDSA-2026-8649](https://nvd.nist.gov/vuln/detail/BDSA-2026-8649)']
+gnutls - ['[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)', '[CVE-2026-42011](https://nvd.nist.gov/vuln/detail/CVE-2026-42011)', '[BDSA-2026-8694](https://nvd.nist.gov/vuln/detail/BDSA-2026-8694)', '[BDSA-2026-8691](https://nvd.nist.gov/vuln/detail/BDSA-2026-8691)', '[BDSA-2026-8649](https://nvd.nist.gov/vuln/detail/BDSA-2026-8649)', '[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)', '[BDSA-2026-8634](https://nvd.nist.gov/vuln/detail/BDSA-2026-8634)', '[BDSA-2026-8636](https://nvd.nist.gov/vuln/detail/BDSA-2026-8636)']
 
 ### Moderate
   

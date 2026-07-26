@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-0405
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Moderate']
   
 Issue date      : 2024-11-19
   
@@ -21,15 +21,13 @@ Affected Release: 5.0
 Updates of ['linux', 'rubygem-protocol-http1', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
 linux - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
   
-linux-esx - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
-
-### Moderate
-  
 rubygem-protocol-http1 - ['[CVE-2023-38697](https://nvd.nist.gov/vuln/detail/CVE-2023-38697)']
+  
+linux-esx - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
 
 ## Solution
   
