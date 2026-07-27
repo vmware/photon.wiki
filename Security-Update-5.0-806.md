@@ -23,9 +23,9 @@ Updates of ['linux', 'linux-esx', 'ImageMagick'] packages of Photon OS have been
 
 ### Important
   
-linux - ['[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)', '[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)', '[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)']
+linux - ['[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)', '[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)', '[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)']
   
-linux-esx - ['[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)', '[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)', '[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)']
+linux-esx - ['[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)', '[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)', '[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)']
   
 ImageMagick - ['[CVE-2026-32636](https://nvd.nist.gov/vuln/detail/CVE-2026-32636)']
 

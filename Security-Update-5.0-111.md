@@ -23,21 +23,21 @@ Updates of ['linux', 'linux-rt', 'linux-esx', 'linux-secure'] packages of Photon
 
 ### Important
   
-linux - ['[CVE-2023-52501](https://nvd.nist.gov/vuln/detail/CVE-2023-52501)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+linux - ['[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-52501](https://nvd.nist.gov/vuln/detail/CVE-2023-52501)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)']
   
-linux-rt - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+linux-rt - ['[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)']
   
-linux-esx - ['[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)']
+linux-esx - ['[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)']
   
-linux-secure - ['[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)']
+linux-secure - ['[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)', '[CVE-2023-45871](https://nvd.nist.gov/vuln/detail/CVE-2023-45871)', '[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)', '[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)']
 
 ### Moderate
   
-linux - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-52581](https://nvd.nist.gov/vuln/detail/CVE-2023-52581)', '[CVE-2023-39189](https://nvd.nist.gov/vuln/detail/CVE-2023-39189)', '[CVE-2025-38246](https://nvd.nist.gov/vuln/detail/CVE-2025-38246)', '[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)']
+linux - ['[CVE-2023-52581](https://nvd.nist.gov/vuln/detail/CVE-2023-52581)', '[CVE-2023-39189](https://nvd.nist.gov/vuln/detail/CVE-2023-39189)', '[CVE-2025-38246](https://nvd.nist.gov/vuln/detail/CVE-2025-38246)', '[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)', '[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
-linux-rt - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)']
+linux-rt - ['[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)', '[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
-linux-esx - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)', '[CVE-2023-52581](https://nvd.nist.gov/vuln/detail/CVE-2023-52581)', '[CVE-2023-39189](https://nvd.nist.gov/vuln/detail/CVE-2023-39189)', '[CVE-2025-38246](https://nvd.nist.gov/vuln/detail/CVE-2025-38246)', '[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)']
+linux-esx - ['[CVE-2023-52581](https://nvd.nist.gov/vuln/detail/CVE-2023-52581)', '[CVE-2023-39189](https://nvd.nist.gov/vuln/detail/CVE-2023-39189)', '[CVE-2025-38246](https://nvd.nist.gov/vuln/detail/CVE-2025-38246)', '[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)', '[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
   
 linux-secure - ['[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)']
 
