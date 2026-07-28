@@ -23,7 +23,7 @@ Updates of ['dnsmasq'] packages of Photon OS have been released.
 
 ### Important
   
-dnsmasq - ['[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)', '[CVE-2026-5172](https://nvd.nist.gov/vuln/detail/CVE-2026-5172)', '[CVE-2026-4890](https://nvd.nist.gov/vuln/detail/CVE-2026-4890)', '[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[CVE-2026-4891](https://nvd.nist.gov/vuln/detail/CVE-2026-4891)', '[CVE-2026-2291](https://nvd.nist.gov/vuln/detail/CVE-2026-2291)', '[CVE-2026-4892](https://nvd.nist.gov/vuln/detail/CVE-2026-4892)', '[BDSA-2026-10072](https://nvd.nist.gov/vuln/detail/BDSA-2026-10072)']
+dnsmasq - ['[CVE-2023-50868](https://nvd.nist.gov/vuln/detail/CVE-2023-50868)', '[BDSA-2026-10072](https://nvd.nist.gov/vuln/detail/BDSA-2026-10072)', '[CVE-2026-4891](https://nvd.nist.gov/vuln/detail/CVE-2026-4891)', '[CVE-2026-2291](https://nvd.nist.gov/vuln/detail/CVE-2026-2291)', '[CVE-2026-5172](https://nvd.nist.gov/vuln/detail/CVE-2026-5172)', '[CVE-2026-4890](https://nvd.nist.gov/vuln/detail/CVE-2026-4890)', '[CVE-2026-4892](https://nvd.nist.gov/vuln/detail/CVE-2026-4892)', '[CVE-2023-50387](https://nvd.nist.gov/vuln/detail/CVE-2023-50387)']
 
 ### Moderate
   

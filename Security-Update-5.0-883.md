@@ -23,11 +23,11 @@ Updates of ['erlang', 'libpng'] packages of Photon OS have been released.
 
 ### Important
   
-erlang - ['[CVE-2026-42790](https://nvd.nist.gov/vuln/detail/CVE-2026-42790)', '[CVE-2026-49759](https://nvd.nist.gov/vuln/detail/CVE-2026-49759)']
+erlang - ['[CVE-2026-49759](https://nvd.nist.gov/vuln/detail/CVE-2026-49759)', '[CVE-2026-42790](https://nvd.nist.gov/vuln/detail/CVE-2026-42790)']
 
 ### Moderate
   
-erlang - ['[CVE-2026-48860](https://nvd.nist.gov/vuln/detail/CVE-2026-48860)', '[CVE-2026-49760](https://nvd.nist.gov/vuln/detail/CVE-2026-49760)', '[CVE-2026-48858](https://nvd.nist.gov/vuln/detail/CVE-2026-48858)', '[CVE-2026-48856](https://nvd.nist.gov/vuln/detail/CVE-2026-48856)', '[CVE-2026-42789](https://nvd.nist.gov/vuln/detail/CVE-2026-42789)', '[CVE-2026-48855](https://nvd.nist.gov/vuln/detail/CVE-2026-48855)']
+erlang - ['[CVE-2026-42789](https://nvd.nist.gov/vuln/detail/CVE-2026-42789)', '[CVE-2026-48858](https://nvd.nist.gov/vuln/detail/CVE-2026-48858)', '[CVE-2026-48856](https://nvd.nist.gov/vuln/detail/CVE-2026-48856)', '[CVE-2026-48860](https://nvd.nist.gov/vuln/detail/CVE-2026-48860)', '[CVE-2026-49760](https://nvd.nist.gov/vuln/detail/CVE-2026-49760)', '[CVE-2026-48855](https://nvd.nist.gov/vuln/detail/CVE-2026-48855)']
   
 libpng - ['[CVE-2026-34757](https://nvd.nist.gov/vuln/detail/CVE-2026-34757)']
 
