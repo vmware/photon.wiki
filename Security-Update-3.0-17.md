@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['consul', 'curl', 'zookeeper', 'wpa_supplicant', 'openssh', 'libtiff'] packages of Photon OS have been released.
+Updates of ['zookeeper', 'curl', 'wpa_supplicant', 'consul', 'openssh', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ curl - ['[CVE-2019-5436](https://nvd.nist.gov/vuln/detail/CVE-2019-5436)']
 
 ### Moderate
   
-consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
-  
 zookeeper - ['[CVE-2019-0201](https://nvd.nist.gov/vuln/detail/CVE-2019-0201)']
+  
+consul - ['[CVE-2018-19653](https://nvd.nist.gov/vuln/detail/CVE-2018-19653)']
   
 openssh - ['[CVE-2019-6110](https://nvd.nist.gov/vuln/detail/CVE-2019-6110)']
   
@@ -45,7 +45,7 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
+zookeeper-3.4.14-1.ph3.x86_64.rpm | size : 3.1M , sha256 : 2b656c86e7c5116d06e989fe2ca7780ed3032bab28807285ec2a579d4305b084 , build time : Wed, 05 Jun 2019 03:45:26 UTC
   
 curl-7.61.1-4.ph3.x86_64.rpm | size : 180K , sha256 : cf6855c00fbbcb976f931a9011f8d2575c55162f15f3c729d4e48fcf9828e7d8 , build time : Wed, 05 Jun 2019 03:46:43 UTC
   
@@ -55,11 +55,11 @@ curl-devel-7.61.1-4.ph3.x86_64.rpm | size : 688K , sha256 : 30d526500e9fbe703080
   
 curl-libs-7.61.1-4.ph3.x86_64.rpm | size : 252K , sha256 : 5ba704a45fb6360fdecee67e31b0156acc320d3d319a01e73ba72b84223c85ab , build time : Wed, 05 Jun 2019 03:46:43 UTC
   
-zookeeper-3.4.14-1.ph3.x86_64.rpm | size : 3.1M , sha256 : 2b656c86e7c5116d06e989fe2ca7780ed3032bab28807285ec2a579d4305b084 , build time : Wed, 05 Jun 2019 03:45:26 UTC
-  
 wpa_supplicant-2.7-3.ph3.x86_64.rpm | size : 456K , sha256 : 881eb9d3990d4b68bc466edb7ef1429f366924a4d20b4b624f6fdb21bbd226ed , build time : Wed, 05 Jun 2019 03:44:37 UTC
   
 wpa_supplicant-debuginfo-2.7-3.ph3.x86_64.rpm | size : 2.3M , sha256 : 9c89c282f18e33a6fb91ddeca4116d9c9e3dc20b830a4b48f326bc245219a1fa , build time : Wed, 05 Jun 2019 03:44:37 UTC
+  
+consul-1.2.3-2.ph3.x86_64.rpm | size : 19M , sha256 : 0ac4ca7cc7ab503857488c23775cbf822c6376d88d9082c65e68f34d61ce2d85 , build time : Wed, 05 Jun 2019 03:44:56 UTC
   
 openssh-7.8p1-4.ph3.x86_64.rpm | size : 12K , sha256 : c1ac2dbef4604d856fae084fbaa2d623d1dfbcffc1318b4fd41e7568da984358 , build time : Wed, 05 Jun 2019 03:48:02 UTC
   
