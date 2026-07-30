@@ -33,7 +33,7 @@ gnuplot - ['[CVE-2020-25559](https://nvd.nist.gov/vuln/detail/CVE-2020-25559)']
 
 ### Moderate
   
-telegraf - ['[CVE-2019-3826](https://nvd.nist.gov/vuln/detail/CVE-2019-3826)', '[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)']
+telegraf - ['[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)', '[CVE-2019-3826](https://nvd.nist.gov/vuln/detail/CVE-2019-3826)']
   
 gnuplot - ['[CVE-2021-44917](https://nvd.nist.gov/vuln/detail/CVE-2021-44917)']
 

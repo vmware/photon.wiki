@@ -27,7 +27,7 @@ grpc - ['[CVE-2026-33186](https://nvd.nist.gov/vuln/detail/CVE-2026-33186)']
 
 ### Important
   
-telegraf - ['[CVE-2026-33216](https://nvd.nist.gov/vuln/detail/CVE-2026-33216)', '[CVE-2026-27889](https://nvd.nist.gov/vuln/detail/CVE-2026-27889)', '[CVE-2026-33218](https://nvd.nist.gov/vuln/detail/CVE-2026-33218)', '[CVE-2026-29785](https://nvd.nist.gov/vuln/detail/CVE-2026-29785)']
+telegraf - ['[CVE-2026-27889](https://nvd.nist.gov/vuln/detail/CVE-2026-27889)', '[CVE-2026-33216](https://nvd.nist.gov/vuln/detail/CVE-2026-33216)', '[CVE-2026-29785](https://nvd.nist.gov/vuln/detail/CVE-2026-29785)', '[CVE-2026-33218](https://nvd.nist.gov/vuln/detail/CVE-2026-33218)']
 
 ## Solution
   
