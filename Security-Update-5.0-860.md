@@ -25,7 +25,7 @@ Updates of ['e2fsprogs', 'fuse3', 'bindutils'] packages of Photon OS have been r
   
 e2fsprogs - ['[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)']
   
-bindutils - ['[CVE-2026-1519](https://nvd.nist.gov/vuln/detail/CVE-2026-1519)', '[CVE-2026-3104](https://nvd.nist.gov/vuln/detail/CVE-2026-3104)']
+bindutils - ['[CVE-2026-3104](https://nvd.nist.gov/vuln/detail/CVE-2026-3104)', '[CVE-2026-1519](https://nvd.nist.gov/vuln/detail/CVE-2026-1519)']
 
 ### Moderate
   

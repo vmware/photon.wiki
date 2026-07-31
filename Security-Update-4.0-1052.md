@@ -33,7 +33,7 @@ python3-lxml - ['[CVE-2026-41066](https://nvd.nist.gov/vuln/detail/CVE-2026-4106
   
 rubygem-concurrent-ruby - ['[CVE-2026-54905](https://nvd.nist.gov/vuln/detail/CVE-2026-54905)']
   
-rubygem-oj - ['[CVE-2026-54901](https://nvd.nist.gov/vuln/detail/CVE-2026-54901)', '[CVE-2026-54903](https://nvd.nist.gov/vuln/detail/CVE-2026-54903)', '[CVE-2026-54902](https://nvd.nist.gov/vuln/detail/CVE-2026-54902)', '[CVE-2026-54899](https://nvd.nist.gov/vuln/detail/CVE-2026-54899)', '[CVE-2026-54500](https://nvd.nist.gov/vuln/detail/CVE-2026-54500)', '[CVE-2026-54900](https://nvd.nist.gov/vuln/detail/CVE-2026-54900)', '[CVE-2026-54502](https://nvd.nist.gov/vuln/detail/CVE-2026-54502)']
+rubygem-oj - ['[CVE-2026-54903](https://nvd.nist.gov/vuln/detail/CVE-2026-54903)', '[CVE-2026-54502](https://nvd.nist.gov/vuln/detail/CVE-2026-54502)', '[CVE-2026-54900](https://nvd.nist.gov/vuln/detail/CVE-2026-54900)', '[CVE-2026-54901](https://nvd.nist.gov/vuln/detail/CVE-2026-54901)', '[CVE-2026-54899](https://nvd.nist.gov/vuln/detail/CVE-2026-54899)', '[CVE-2026-54902](https://nvd.nist.gov/vuln/detail/CVE-2026-54902)', '[CVE-2026-54500](https://nvd.nist.gov/vuln/detail/CVE-2026-54500)']
   
 python3-pyOpenSSL - ['[BDSA-2026-8479](https://nvd.nist.gov/vuln/detail/BDSA-2026-8479)']
   
@@ -41,7 +41,7 @@ rubygem-nokogiri - ['[CVE-2026-57436](https://nvd.nist.gov/vuln/detail/CVE-2026-
 
 ### Low
   
-rubygem-oj - ['[CVE-2026-54896](https://nvd.nist.gov/vuln/detail/CVE-2026-54896)', '[CVE-2026-54897](https://nvd.nist.gov/vuln/detail/CVE-2026-54897)', '[CVE-2026-54898](https://nvd.nist.gov/vuln/detail/CVE-2026-54898)']
+rubygem-oj - ['[CVE-2026-54898](https://nvd.nist.gov/vuln/detail/CVE-2026-54898)', '[CVE-2026-54897](https://nvd.nist.gov/vuln/detail/CVE-2026-54897)', '[CVE-2026-54896](https://nvd.nist.gov/vuln/detail/CVE-2026-54896)']
 
 ## Solution
   
