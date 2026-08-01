@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-esx', 'linux-secure', 'linux', 'go', 'tcpdump'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux-esx', 'linux-secure', 'tcpdump', 'linux', 'go'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -88,6 +88,10 @@ linux-secure-docs-4.19.69-1.ph3.x86_64.rpm | size : 8.2M , sha256 : d228f1c03711
   
 linux-secure-lkcm-4.19.69-1.ph3.x86_64.rpm | size : 24K , sha256 : b131d74a170fc0c8a262c6fdc1a6184e75ce65146636c3811b83f3df6bad0a23 , build time : Thu, 05 Sep 2019 23:59:37 UTC
   
+tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
+  
+tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC
+  
 linux-4.19.69-1.ph3.x86_64.rpm | size : 21M , sha256 : bf53f0b7f80fd88ca2240a91036c5de56e1e0aec5a2d3e773578187a9d1442dd , build time : Fri, 06 Sep 2019 02:33:01 UTC
   
 linux-api-headers-4.19.69-1.ph3.noarch.rpm | size : 1.4M , sha256 : 6068e56d06333f852f07f80e8f07859f786eea75bcec391abaa72eb8f41d89fb , build time : Thu, 05 Sep 2019 23:39:05 UTC
@@ -149,7 +153,3 @@ go-1.9.7-6.ph3.x86_64.rpm | size : 67M , sha256 : 62136559dc934ea2d42dd843d00dca
 go-debuginfo-1.10.7-3.ph3.x86_64.rpm | size : 16M , sha256 : 1149414a14c48e4ecf013af2cf623033199076136b515a55bf9be5566667624a , build time : Thu, 05 Sep 2019 23:49:57 UTC
   
 go-debuginfo-1.9.7-6.ph3.x86_64.rpm | size : 11M , sha256 : 3b64c0dec791e0eebe8f404eba4fc36a5d622c3a47a8dba44562140c39906107 , build time : Thu, 05 Sep 2019 23:48:34 UTC
-  
-tcpdump-4.9.2-3.ph3.x86_64.rpm | size : 872K , sha256 : 28439158505fd503db9ea03b8ff57d14abcebc4aec3253901fa95e6b44fa7cc6 , build time : Thu, 05 Sep 2019 23:50:04 UTC
-  
-tcpdump-debuginfo-4.9.2-3.ph3.x86_64.rpm | size : 2.4M , sha256 : c7913d69de94a5fe898924284c6f87780958324ef57af6fe77009178eb1d0423 , build time : Thu, 05 Sep 2019 23:50:04 UTC

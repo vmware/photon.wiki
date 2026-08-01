@@ -23,7 +23,7 @@ Updates of ['memcached'] packages of Photon OS have been released.
 
 ### Important
   
-memcached - ['[CVE-2026-47784](https://nvd.nist.gov/vuln/detail/CVE-2026-47784)', '[CVE-2026-47783](https://nvd.nist.gov/vuln/detail/CVE-2026-47783)']
+memcached - ['[CVE-2026-47783](https://nvd.nist.gov/vuln/detail/CVE-2026-47783)', '[CVE-2026-47784](https://nvd.nist.gov/vuln/detail/CVE-2026-47784)']
 
 ## Solution
   
