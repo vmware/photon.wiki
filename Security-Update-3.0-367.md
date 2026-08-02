@@ -18,30 +18,26 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['vim', 'containerd', 'python3', 'mariadb'] packages of Photon OS have been released.
+Updates of ['containerd', 'python3', 'vim', 'mariadb'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-vim - ['[CVE-2022-0368](https://nvd.nist.gov/vuln/detail/CVE-2022-0368)']
-  
 containerd - ['[CVE-2022-23648](https://nvd.nist.gov/vuln/detail/CVE-2022-23648)']
   
 python3 - ['[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)']
+  
+vim - ['[CVE-2022-0368](https://nvd.nist.gov/vuln/detail/CVE-2022-0368)']
 
 ### Moderate
   
-mariadb - ['[CVE-2021-46663](https://nvd.nist.gov/vuln/detail/CVE-2021-46663)', '[CVE-2021-46661](https://nvd.nist.gov/vuln/detail/CVE-2021-46661)', '[CVE-2021-46664](https://nvd.nist.gov/vuln/detail/CVE-2021-46664)', '[CVE-2021-46668](https://nvd.nist.gov/vuln/detail/CVE-2021-46668)', '[CVE-2021-46665](https://nvd.nist.gov/vuln/detail/CVE-2021-46665)']
+mariadb - ['[CVE-2021-46665](https://nvd.nist.gov/vuln/detail/CVE-2021-46665)', '[CVE-2021-46663](https://nvd.nist.gov/vuln/detail/CVE-2021-46663)', '[CVE-2021-46664](https://nvd.nist.gov/vuln/detail/CVE-2021-46664)', '[CVE-2021-46661](https://nvd.nist.gov/vuln/detail/CVE-2021-46661)', '[CVE-2021-46668](https://nvd.nist.gov/vuln/detail/CVE-2021-46668)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-vim-8.2.3408-20.ph3.x86_64.rpm | size : 1.7M , sha256 : 537d9584d27d029510fc02761f7dc5ed7f4da6a6abb6e3b7a5547f117a3f22e1 , build time : Sun, 06 Mar 2022 13:39:10 UTC
-  
-vim-extra-8.2.3408-20.ph3.x86_64.rpm | size : 11M , sha256 : cb4a83ac714723d44bcfa8a73219f8f285f75babdf15d2085e8af51a3ef6bef5 , build time : Sun, 06 Mar 2022 13:39:10 UTC
   
 containerd-1.4.12-1.ph3.x86_64.rpm | size : 23M , sha256 : a0c15d8c6bfb934762a6d3296ab532a3ce616207b9c9e6420bec72e001b20bf3 , build time : Sun, 06 Mar 2022 13:43:13 UTC
   
@@ -64,6 +60,10 @@ python3-test-3.7.5-17.ph3.x86_64.rpm | size : 3.7M , sha256 : 1a5cca66a39f8b5867
 python3-tools-3.7.5-17.ph3.x86_64.rpm | size : 16K , sha256 : 54241316a75b0e06a8290da302e9484570feafd1b46cf81296994b5be3661da9 , build time : Sun, 06 Mar 2022 13:41:29 UTC
   
 python3-xml-3.7.5-17.ph3.x86_64.rpm | size : 100K , sha256 : 60c96b0972b44d13342294831afaf0ff7d82b8f340bd02be26fe91eef85f4cda , build time : Sun, 06 Mar 2022 13:41:29 UTC
+  
+vim-8.2.3408-20.ph3.x86_64.rpm | size : 1.7M , sha256 : 537d9584d27d029510fc02761f7dc5ed7f4da6a6abb6e3b7a5547f117a3f22e1 , build time : Sun, 06 Mar 2022 13:39:10 UTC
+  
+vim-extra-8.2.3408-20.ph3.x86_64.rpm | size : 11M , sha256 : cb4a83ac714723d44bcfa8a73219f8f285f75babdf15d2085e8af51a3ef6bef5 , build time : Sun, 06 Mar 2022 13:39:10 UTC
   
 mariadb-10.3.34-1.ph3.x86_64.rpm | size : 51M , sha256 : 94a8694d6fd2004a05a15934bd86cb8f2d189744e711749ac9b0f8128a6f72e3 , build time : Sun, 06 Mar 2022 14:23:59 UTC
   

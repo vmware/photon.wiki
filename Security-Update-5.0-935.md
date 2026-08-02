@@ -23,7 +23,7 @@ Updates of ['libsolv'] packages of Photon OS have been released.
 
 ### Moderate
   
-libsolv - ['[CVE-2026-9149](https://nvd.nist.gov/vuln/detail/CVE-2026-9149)', '[CVE-2026-9150](https://nvd.nist.gov/vuln/detail/CVE-2026-9150)']
+libsolv - ['[CVE-2026-9150](https://nvd.nist.gov/vuln/detail/CVE-2026-9150)', '[CVE-2026-9149](https://nvd.nist.gov/vuln/detail/CVE-2026-9149)']
 
 ## Solution
   

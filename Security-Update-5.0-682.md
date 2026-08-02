@@ -18,16 +18,16 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'containerd', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'containerd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+linux - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)']
+  
 linux-esx - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)']
   
 containerd - ['[CVE-2024-25621](https://nvd.nist.gov/vuln/detail/CVE-2024-25621)']
-  
-linux - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)']
 
 ### Moderate
   
@@ -37,32 +37,8 @@ containerd - ['[CVE-2025-64329](https://nvd.nist.gov/vuln/detail/CVE-2025-64329)
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-linux-esx-6.1.158-3.ph5.x86_64.rpm | size : 17M , sha256 : 9d9e92fb0f31c5b845e5aa686b56e44c7ffed559ca0132b35d49826483d00db6 , build time : Tue, 18 Nov 2025 07:41:33 UTC
-  
-linux-esx-devel-6.1.158-3.ph5.x86_64.rpm | size : 12M , sha256 : 17576fd060a1046c66f6050f27dbcffb6a16ccaa737f422120048a1789a2ec82 , build time : Tue, 18 Nov 2025 07:41:33 UTC
-  
-linux-esx-docs-6.1.158-3.ph5.x86_64.rpm | size : 9.3M , sha256 : f7cb3e00e1704d577c7abee8158212cc59e2d9f1eab33c4e2f46a386c21314c8 , build time : Tue, 18 Nov 2025 07:41:33 UTC
-  
-linux-esx-drivers-intel-i40e-2.22.18-9.0601158003.ph5.x86_64.rpm | size : 232K , sha256 : fc84719b4fc4e9d1b92ee352b4451512d647b3d8a708fd2bc0b8d8e81ca579ca , build time : Tue, 18 Nov 2025 08:12:29 UTC
-  
-linux-esx-drivers-intel-i40e-docs-2.22.18-9.0601158003.ph5.x86_64.rpm | size : 12K , sha256 : 48d346faa65a3fdb41cf730862411e85209a27f042c545d5d4e94fed1d42afcf , build time : Tue, 18 Nov 2025 08:12:29 UTC
-  
-linux-esx-drivers-intel-iavf-4.9.5-8.0601158003.ph5.x86_64.rpm | size : 96K , sha256 : da00cc0a9df5558498a8deed3649a493d04595dc559c106b769cc91bdf0acff3 , build time : Tue, 18 Nov 2025 08:12:29 UTC
-  
-linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601158003.ph5.x86_64.rpm | size : 12K , sha256 : 8545b6f81f0abc0d4bd425b778b29eb3d357c29fdd706d6e70ddd364041f3d9b , build time : Tue, 18 Nov 2025 08:12:29 UTC
-  
-linux-esx-drivers-intel-ice-1.13.7-8.0601158003.ph5.x86_64.rpm | size : 456K , sha256 : 8cb6c93233f1196c599d21734808dcb0030694d451bb3bafa31c695abef254e7 , build time : Tue, 18 Nov 2025 08:13:21 UTC
-  
-linux-esx-drivers-intel-ice-docs-1.13.7-8.0601158003.ph5.x86_64.rpm | size : 12K , sha256 : b8b9270c048bc83ea4f1ad89e19229cbad635349a7d79559b8f35d445c97d60c , build time : Tue, 18 Nov 2025 08:13:21 UTC
-  
-containerd-2.1.5-1.ph5.x86_64.rpm | size : 18M , sha256 : 9f616d5f449eb27e5b3252204d3e708ba9078357187ebf566fb942529ed50273 , build time : Tue, 18 Nov 2025 07:41:11 UTC
-  
-containerd-doc-2.1.5-1.ph5.x86_64.rpm | size : 24K , sha256 : 04b4288f8c957f2955e59e19e9499b9ac82b0bb7ac206c0023872a495e77a286 , build time : Tue, 18 Nov 2025 07:41:11 UTC
-  
-containerd-extras-2.1.5-1.ph5.x86_64.rpm | size : 8.5M , sha256 : 5d2a4a90602b122ae8c8fd57c851c803795cf33e48e4ae3fe38ea29ff3ec767a , build time : Tue, 18 Nov 2025 07:41:11 UTC
   
 linux-6.1.158-3.ph5.x86_64.rpm | size : 46M , sha256 : f628963dfdb36510d38f7a26a57814a8c2458e0a9e8edbc7bedec673de8251bd , build time : Tue, 18 Nov 2025 07:41:34 UTC
   
@@ -163,3 +139,27 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601158003.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.158-3.ph5.x86_64.rpm | size : 80K , sha256 : 70345bb6694272b61e3f55b38051c004582fcf061f2a6eb6be6c899538621feb , build time : Tue, 18 Nov 2025 07:41:36 UTC
   
 linux-tools-6.1.158-3.ph5.x86_64.rpm | size : 2.1M , sha256 : 1e0dd1f813175503481a4035d87b8288b714d23d5c2c93dce110c87f0c0f7d08 , build time : Tue, 18 Nov 2025 07:41:34 UTC
+  
+linux-esx-6.1.158-3.ph5.x86_64.rpm | size : 17M , sha256 : 9d9e92fb0f31c5b845e5aa686b56e44c7ffed559ca0132b35d49826483d00db6 , build time : Tue, 18 Nov 2025 07:41:33 UTC
+  
+linux-esx-devel-6.1.158-3.ph5.x86_64.rpm | size : 12M , sha256 : 17576fd060a1046c66f6050f27dbcffb6a16ccaa737f422120048a1789a2ec82 , build time : Tue, 18 Nov 2025 07:41:33 UTC
+  
+linux-esx-docs-6.1.158-3.ph5.x86_64.rpm | size : 9.3M , sha256 : f7cb3e00e1704d577c7abee8158212cc59e2d9f1eab33c4e2f46a386c21314c8 , build time : Tue, 18 Nov 2025 07:41:33 UTC
+  
+linux-esx-drivers-intel-i40e-2.22.18-9.0601158003.ph5.x86_64.rpm | size : 232K , sha256 : fc84719b4fc4e9d1b92ee352b4451512d647b3d8a708fd2bc0b8d8e81ca579ca , build time : Tue, 18 Nov 2025 08:12:29 UTC
+  
+linux-esx-drivers-intel-i40e-docs-2.22.18-9.0601158003.ph5.x86_64.rpm | size : 12K , sha256 : 48d346faa65a3fdb41cf730862411e85209a27f042c545d5d4e94fed1d42afcf , build time : Tue, 18 Nov 2025 08:12:29 UTC
+  
+linux-esx-drivers-intel-iavf-4.9.5-8.0601158003.ph5.x86_64.rpm | size : 96K , sha256 : da00cc0a9df5558498a8deed3649a493d04595dc559c106b769cc91bdf0acff3 , build time : Tue, 18 Nov 2025 08:12:29 UTC
+  
+linux-esx-drivers-intel-iavf-docs-4.9.5-8.0601158003.ph5.x86_64.rpm | size : 12K , sha256 : 8545b6f81f0abc0d4bd425b778b29eb3d357c29fdd706d6e70ddd364041f3d9b , build time : Tue, 18 Nov 2025 08:12:29 UTC
+  
+linux-esx-drivers-intel-ice-1.13.7-8.0601158003.ph5.x86_64.rpm | size : 456K , sha256 : 8cb6c93233f1196c599d21734808dcb0030694d451bb3bafa31c695abef254e7 , build time : Tue, 18 Nov 2025 08:13:21 UTC
+  
+linux-esx-drivers-intel-ice-docs-1.13.7-8.0601158003.ph5.x86_64.rpm | size : 12K , sha256 : b8b9270c048bc83ea4f1ad89e19229cbad635349a7d79559b8f35d445c97d60c , build time : Tue, 18 Nov 2025 08:13:21 UTC
+  
+containerd-2.1.5-1.ph5.x86_64.rpm | size : 18M , sha256 : 9f616d5f449eb27e5b3252204d3e708ba9078357187ebf566fb942529ed50273 , build time : Tue, 18 Nov 2025 07:41:11 UTC
+  
+containerd-doc-2.1.5-1.ph5.x86_64.rpm | size : 24K , sha256 : 04b4288f8c957f2955e59e19e9499b9ac82b0bb7ac206c0023872a495e77a286 , build time : Tue, 18 Nov 2025 07:41:11 UTC
+  
+containerd-extras-2.1.5-1.ph5.x86_64.rpm | size : 8.5M , sha256 : 5d2a4a90602b122ae8c8fd57c851c803795cf33e48e4ae3fe38ea29ff3ec767a , build time : Tue, 18 Nov 2025 07:41:11 UTC

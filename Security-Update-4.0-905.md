@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0905
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2025-11-13
   
@@ -21,9 +21,13 @@ Affected Release: 4.0
 Updates of ['linux'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+linux - ['[CVE-2025-40099](https://nvd.nist.gov/vuln/detail/CVE-2025-40099)']
+
 ### Important
   
-linux - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)', '[CVE-2022-49635](https://nvd.nist.gov/vuln/detail/CVE-2022-49635)', '[CVE-2025-40099](https://nvd.nist.gov/vuln/detail/CVE-2025-40099)']
+linux - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)', '[CVE-2022-49635](https://nvd.nist.gov/vuln/detail/CVE-2022-49635)']
 
 ### Moderate
   
