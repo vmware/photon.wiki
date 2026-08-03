@@ -27,11 +27,11 @@ rubygem-oj - ['[CVE-2026-54592](https://nvd.nist.gov/vuln/detail/CVE-2026-54592)
 
 ### Moderate
   
-rubygem-oj - ['[CVE-2026-54903](https://nvd.nist.gov/vuln/detail/CVE-2026-54903)', '[CVE-2026-54902](https://nvd.nist.gov/vuln/detail/CVE-2026-54902)', '[CVE-2026-54900](https://nvd.nist.gov/vuln/detail/CVE-2026-54900)', '[CVE-2026-54500](https://nvd.nist.gov/vuln/detail/CVE-2026-54500)', '[CVE-2026-54899](https://nvd.nist.gov/vuln/detail/CVE-2026-54899)', '[CVE-2026-54901](https://nvd.nist.gov/vuln/detail/CVE-2026-54901)', '[CVE-2026-54502](https://nvd.nist.gov/vuln/detail/CVE-2026-54502)']
+rubygem-oj - ['[CVE-2026-54899](https://nvd.nist.gov/vuln/detail/CVE-2026-54899)', '[CVE-2026-54502](https://nvd.nist.gov/vuln/detail/CVE-2026-54502)', '[CVE-2026-54900](https://nvd.nist.gov/vuln/detail/CVE-2026-54900)', '[CVE-2026-54902](https://nvd.nist.gov/vuln/detail/CVE-2026-54902)', '[CVE-2026-54903](https://nvd.nist.gov/vuln/detail/CVE-2026-54903)', '[CVE-2026-54901](https://nvd.nist.gov/vuln/detail/CVE-2026-54901)', '[CVE-2026-54500](https://nvd.nist.gov/vuln/detail/CVE-2026-54500)']
 
 ### Low
   
-rubygem-oj - ['[CVE-2026-54896](https://nvd.nist.gov/vuln/detail/CVE-2026-54896)', '[CVE-2026-54898](https://nvd.nist.gov/vuln/detail/CVE-2026-54898)', '[CVE-2026-54897](https://nvd.nist.gov/vuln/detail/CVE-2026-54897)']
+rubygem-oj - ['[CVE-2026-54898](https://nvd.nist.gov/vuln/detail/CVE-2026-54898)', '[CVE-2026-54897](https://nvd.nist.gov/vuln/detail/CVE-2026-54897)', '[CVE-2026-54896](https://nvd.nist.gov/vuln/detail/CVE-2026-54896)']
 
 ## Solution
   

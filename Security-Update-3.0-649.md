@@ -23,7 +23,7 @@ Updates of ['mozjs60', 'c-ares'] packages of Photon OS have been released.
 
 ### Important
   
-mozjs60 - ['[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)', '[CVE-2020-15656](https://nvd.nist.gov/vuln/detail/CVE-2020-15656)', '[CVE-2019-17026](https://nvd.nist.gov/vuln/detail/CVE-2019-17026)']
+mozjs60 - ['[CVE-2019-17026](https://nvd.nist.gov/vuln/detail/CVE-2019-17026)', '[CVE-2020-15656](https://nvd.nist.gov/vuln/detail/CVE-2020-15656)', '[CVE-2021-29984](https://nvd.nist.gov/vuln/detail/CVE-2021-29984)']
   
 c-ares - ['[CVE-2023-32067](https://nvd.nist.gov/vuln/detail/CVE-2023-32067)']
 

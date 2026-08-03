@@ -18,7 +18,7 @@ Affected Release: 3.0
 
 ## Details
   
-Updates of ['wpa_supplicant', 'falco', 'postgresql', 'go', 'bzip2', 'sysdig'] packages of Photon OS have been released.
+Updates of ['falco', 'wpa_supplicant', 'postgresql', 'go', 'bzip2', 'sysdig'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,13 +29,13 @@ bzip2 - ['[CVE-2019-12900](https://nvd.nist.gov/vuln/detail/CVE-2019-12900)']
   
 postgresql - ['[CVE-2019-10164](https://nvd.nist.gov/vuln/detail/CVE-2019-10164)']
   
-go - ['[CVE-2018-16873](https://nvd.nist.gov/vuln/detail/CVE-2018-16873)', '[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)']
+go - ['[CVE-2018-16874](https://nvd.nist.gov/vuln/detail/CVE-2018-16874)', '[CVE-2018-16873](https://nvd.nist.gov/vuln/detail/CVE-2018-16873)']
 
 ### Moderate
   
-wpa_supplicant - ['[CVE-2019-11555](https://nvd.nist.gov/vuln/detail/CVE-2019-11555)', '[CVE-2019-9494](https://nvd.nist.gov/vuln/detail/CVE-2019-9494)']
-  
 falco - ['[CVE-2019-8339](https://nvd.nist.gov/vuln/detail/CVE-2019-8339)']
+  
+wpa_supplicant - ['[CVE-2019-9494](https://nvd.nist.gov/vuln/detail/CVE-2019-9494)', '[CVE-2019-11555](https://nvd.nist.gov/vuln/detail/CVE-2019-11555)']
   
 go - ['[CVE-2019-9741](https://nvd.nist.gov/vuln/detail/CVE-2019-9741)']
   
@@ -47,13 +47,13 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
-  
-wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
-  
 falco-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 2.7M , sha256 : 604ec56bc4c01b12560c95b7df7aa6c8d51bf34f4b65a952402c26849afc2047 , build time : Wed, 03 Jul 2019 04:34:09 UTC
   
 falco-debuginfo-0.15.1-1.0419052002.ph3.x86_64.rpm | size : 20M , sha256 : 107f440fec5a93d9ed2a25cd095b31c179841707c231290215ec13a970bf9bc0 , build time : Wed, 03 Jul 2019 04:34:09 UTC
+  
+wpa_supplicant-2.7-4.ph3.x86_64.rpm | size : 456K , sha256 : a7442a42f5144eb942798ec6f04a329ef960115ec8ef4e30fe7f95cc9bcabf21 , build time : Wed, 03 Jul 2019 03:41:26 UTC
+  
+wpa_supplicant-debuginfo-2.7-4.ph3.x86_64.rpm | size : 2.3M , sha256 : c888f12f86534607f69cb2668e50118e48a960f3d97c47240084cefe4f07e5e9 , build time : Wed, 03 Jul 2019 03:41:26 UTC
   
 postgresql-10.9-1.ph3.x86_64.rpm | size : 5.2M , sha256 : 77fcd34040b885070ebaf414ab9b0f7a6c77e112336efb2e0b67e565f9344bff , build time : Wed, 03 Jul 2019 03:44:28 UTC
   
