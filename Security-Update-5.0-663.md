@@ -23,11 +23,11 @@ Updates of ['binutils'] packages of Photon OS have been released.
 
 ### Important
   
-binutils - ['[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2025-7546](https://nvd.nist.gov/vuln/detail/CVE-2025-7546)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2025-5245](https://nvd.nist.gov/vuln/detail/CVE-2025-5245)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)', '[CVE-2025-5244](https://nvd.nist.gov/vuln/detail/CVE-2025-5244)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2025-7545](https://nvd.nist.gov/vuln/detail/CVE-2025-7545)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)']
+binutils - ['[CVE-2025-5245](https://nvd.nist.gov/vuln/detail/CVE-2025-5245)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)', '[CVE-2025-7546](https://nvd.nist.gov/vuln/detail/CVE-2025-7546)', '[CVE-2025-5244](https://nvd.nist.gov/vuln/detail/CVE-2025-5244)', '[CVE-2025-7545](https://nvd.nist.gov/vuln/detail/CVE-2025-7545)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)']
 
 ### Moderate
   
-binutils - ['[CVE-2024-57360](https://nvd.nist.gov/vuln/detail/CVE-2024-57360)', '[CVE-2025-11494](https://nvd.nist.gov/vuln/detail/CVE-2025-11494)', '[CVE-2025-11412](https://nvd.nist.gov/vuln/detail/CVE-2025-11412)', '[CVE-2025-3198](https://nvd.nist.gov/vuln/detail/CVE-2025-3198)', '[CVE-2025-1176](https://nvd.nist.gov/vuln/detail/CVE-2025-1176)', '[CVE-2025-11414](https://nvd.nist.gov/vuln/detail/CVE-2025-11414)', '[CVE-2025-1147](https://nvd.nist.gov/vuln/detail/CVE-2025-1147)']
+binutils - ['[CVE-2025-11414](https://nvd.nist.gov/vuln/detail/CVE-2025-11414)', '[CVE-2025-1176](https://nvd.nist.gov/vuln/detail/CVE-2025-1176)', '[CVE-2025-11412](https://nvd.nist.gov/vuln/detail/CVE-2025-11412)', '[CVE-2025-3198](https://nvd.nist.gov/vuln/detail/CVE-2025-3198)', '[CVE-2025-1147](https://nvd.nist.gov/vuln/detail/CVE-2025-1147)', '[CVE-2024-57360](https://nvd.nist.gov/vuln/detail/CVE-2024-57360)', '[CVE-2025-11494](https://nvd.nist.gov/vuln/detail/CVE-2025-11494)']
 
 ### Low
   

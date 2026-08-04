@@ -18,20 +18,20 @@ Affected Release: 5.0
 
 ## Details
   
-Updates of ['linux-esx', 'ImageMagick', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)', '[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)', '[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)']
+linux-esx - ['[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)', '[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)', '[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)']
+  
+linux - ['[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)', '[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)', '[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)']
   
 ImageMagick - ['[CVE-2026-32636](https://nvd.nist.gov/vuln/detail/CVE-2026-32636)']
-  
-linux - ['[CVE-2026-23407](https://nvd.nist.gov/vuln/detail/CVE-2026-23407)', '[CVE-2026-23411](https://nvd.nist.gov/vuln/detail/CVE-2026-23411)', '[CVE-2026-23408](https://nvd.nist.gov/vuln/detail/CVE-2026-23408)', '[CVE-2026-23410](https://nvd.nist.gov/vuln/detail/CVE-2026-23410)']
 
 ### Moderate
   
-ImageMagick - ['[CVE-2026-33536](https://nvd.nist.gov/vuln/detail/CVE-2026-33536)', '[CVE-2026-33535](https://nvd.nist.gov/vuln/detail/CVE-2026-33535)', '[BDSA-2026-5621](https://nvd.nist.gov/vuln/detail/BDSA-2026-5621)']
+ImageMagick - ['[CVE-2026-33536](https://nvd.nist.gov/vuln/detail/CVE-2026-33536)', '[BDSA-2026-5621](https://nvd.nist.gov/vuln/detail/BDSA-2026-5621)', '[CVE-2026-33535](https://nvd.nist.gov/vuln/detail/CVE-2026-33535)']
 
 ## Solution
   
@@ -57,18 +57,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601166003.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601166003.ph5.x86_64.rpm | size : 456K , sha256 : 1fad4e0b14e2d7d66ba99c6e7f8548ab1d6578547edf9943068b0133fd9c8aef , build time : Tue, 07 Apr 2026 13:27:13 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601166003.ph5.x86_64.rpm | size : 12K , sha256 : 98dbd74f0c54794d3afacde21862878100aeb29dab7a7429c61d193c85ade477 , build time : Tue, 07 Apr 2026 13:27:13 UTC
-  
-ImageMagick-7.1.2.18-1.1.ph5.x86_64.rpm | size : 64K , sha256 : 8a187753f0bb531340924e9affac50cee0cd316b1f90d07ed8778dfb4711eccc , build time : Tue, 07 Apr 2026 12:51:15 UTC
-  
-ImageMagick-c++-7.1.2.18-1.1.ph5.x86_64.rpm | size : 180K , sha256 : f3ba7e7115ebc872895b413b291cb9190c0265816d4ea97e05152c72fccab340 , build time : Tue, 07 Apr 2026 12:51:15 UTC
-  
-ImageMagick-c++-devel-7.1.2.18-1.1.ph5.x86_64.rpm | size : 64K , sha256 : 7fbd16054b75d22908041d621370d6f07dd6d1fd4825fcd442c426e6fbdd697e , build time : Tue, 07 Apr 2026 12:51:15 UTC
-  
-ImageMagick-devel-7.1.2.18-1.1.ph5.x86_64.rpm | size : 92K , sha256 : cbfedd03d7a0a5d1cd4e0d372079b3646c8216764afe7b33e9e638cab048aef5 , build time : Tue, 07 Apr 2026 12:51:15 UTC
-  
-ImageMagick-doc-7.1.2.18-1.1.ph5.x86_64.rpm | size : 5.9M , sha256 : 341a23e72a2d1577e6d0c15f05148cd784042b97a022ac93eeecc52cca564715 , build time : Tue, 07 Apr 2026 12:51:15 UTC
-  
-ImageMagick-libs-7.1.2.18-1.1.ph5.x86_64.rpm | size : 1.8M , sha256 : 9978d3d250245f37145058b15d7e05ff69d24fb8b91bef30aca86c30deee2018 , build time : Tue, 07 Apr 2026 12:51:15 UTC
   
 linux-6.1.166-3.ph5.x86_64.rpm | size : 46M , sha256 : 01a7daf9db8a4b4f846db3507226d2f50d5eb91d6356ee7b69b8ec566a947a16 , build time : Tue, 07 Apr 2026 12:52:11 UTC
   
@@ -133,3 +121,15 @@ linux-rt-drivers-intel-ice-docs-1.14.9-7.0601166003.ph5.x86_64.rpm | size : 48K 
 linux-rt-stalld-ebpf-plugin-6.1.166-3.ph5.x86_64.rpm | size : 80K , sha256 : 853c4ca5010cdc4b66c7365f15106465f43fafe1ca03751b2907d8ac0986351f , build time : Tue, 07 Apr 2026 12:52:03 UTC
   
 linux-tools-6.1.166-3.ph5.x86_64.rpm | size : 2.1M , sha256 : b52ef9897ab123a8eec404058ba3b7637d90f05b205bd0c876fd741853772955 , build time : Tue, 07 Apr 2026 12:52:11 UTC
+  
+ImageMagick-7.1.2.18-1.1.ph5.x86_64.rpm | size : 64K , sha256 : 8a187753f0bb531340924e9affac50cee0cd316b1f90d07ed8778dfb4711eccc , build time : Tue, 07 Apr 2026 12:51:15 UTC
+  
+ImageMagick-c++-7.1.2.18-1.1.ph5.x86_64.rpm | size : 180K , sha256 : f3ba7e7115ebc872895b413b291cb9190c0265816d4ea97e05152c72fccab340 , build time : Tue, 07 Apr 2026 12:51:15 UTC
+  
+ImageMagick-c++-devel-7.1.2.18-1.1.ph5.x86_64.rpm | size : 64K , sha256 : 7fbd16054b75d22908041d621370d6f07dd6d1fd4825fcd442c426e6fbdd697e , build time : Tue, 07 Apr 2026 12:51:15 UTC
+  
+ImageMagick-devel-7.1.2.18-1.1.ph5.x86_64.rpm | size : 92K , sha256 : cbfedd03d7a0a5d1cd4e0d372079b3646c8216764afe7b33e9e638cab048aef5 , build time : Tue, 07 Apr 2026 12:51:15 UTC
+  
+ImageMagick-doc-7.1.2.18-1.1.ph5.x86_64.rpm | size : 5.9M , sha256 : 341a23e72a2d1577e6d0c15f05148cd784042b97a022ac93eeecc52cca564715 , build time : Tue, 07 Apr 2026 12:51:15 UTC
+  
+ImageMagick-libs-7.1.2.18-1.1.ph5.x86_64.rpm | size : 1.8M , sha256 : 9978d3d250245f37145058b15d7e05ff69d24fb8b91bef30aca86c30deee2018 , build time : Tue, 07 Apr 2026 12:51:15 UTC

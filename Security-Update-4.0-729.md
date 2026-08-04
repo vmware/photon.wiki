@@ -18,18 +18,18 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['apache-tomcat9', 'expat', 'bcc', 'bpftrace'] packages of Photon OS have been released.
+Updates of ['expat', 'bcc', 'bpftrace', 'apache-tomcat9'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-apache-tomcat9 - ['[CVE-2024-56337](https://nvd.nist.gov/vuln/detail/CVE-2024-56337)', '[CVE-2024-50379](https://nvd.nist.gov/vuln/detail/CVE-2024-50379)']
+apache-tomcat9 - ['[CVE-2024-50379](https://nvd.nist.gov/vuln/detail/CVE-2024-50379)', '[CVE-2024-56337](https://nvd.nist.gov/vuln/detail/CVE-2024-56337)']
 
 ### Moderate
   
-apache-tomcat9 - ['[CVE-2024-54677](https://nvd.nist.gov/vuln/detail/CVE-2024-54677)']
-  
 expat - ['[CVE-2024-50602](https://nvd.nist.gov/vuln/detail/CVE-2024-50602)']
+  
+apache-tomcat9 - ['[CVE-2024-54677](https://nvd.nist.gov/vuln/detail/CVE-2024-54677)']
 
 ### Low
   
@@ -42,10 +42,6 @@ bpftrace - ['[CVE-2024-2313](https://nvd.nist.gov/vuln/detail/CVE-2024-2313)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-apache-tomcat9-9.0.98-1.ph4.noarch.rpm | size : 9.1M , sha256 : 90ab52bbf9573dc7ffcc9d40160c57bf898436f0485e03edbf7b3b308521a506 , build time : Fri, 03 Jan 2025 19:50:06 UTC
-  
-apache-tomcat9-webapps-9.0.98-1.ph4.noarch.rpm | size : 100K , sha256 : 2d47b5f22807d1cde69626fa126796cedc4603679eac4645730abb0f98c2377a , build time : Fri, 03 Jan 2025 19:50:06 UTC
   
 expat-2.4.9-4.ph4.x86_64.rpm | size : 24K , sha256 : b4903035e01cee3da6fd180bf1146974648b33415c65e89b2a2b61806eb2f743 , build time : Fri, 03 Jan 2025 19:49:38 UTC
   
@@ -64,3 +60,7 @@ bcc-examples-0.25.0-2.ph4.x86_64.rpm | size : 300K , sha256 : 3accc41a0b41f20eb3
 bcc-tools-0.25.0-2.ph4.x86_64.rpm | size : 640K , sha256 : 9af6518df25a5cb52a62de1c210ff6d4d6fedc1d4da343fcb5d992446cb0eabd , build time : Fri, 03 Jan 2025 19:50:21 UTC
   
 bpftrace-0.16.0-3.ph4.x86_64.rpm | size : 952K , sha256 : 77a41cab1732916c9e62a8166ccd6a6abeff1f4bb89ca5eeb668ec178409d7e7 , build time : Fri, 03 Jan 2025 19:53:13 UTC
+  
+apache-tomcat9-9.0.98-1.ph4.noarch.rpm | size : 9.1M , sha256 : 90ab52bbf9573dc7ffcc9d40160c57bf898436f0485e03edbf7b3b308521a506 , build time : Fri, 03 Jan 2025 19:50:06 UTC
+  
+apache-tomcat9-webapps-9.0.98-1.ph4.noarch.rpm | size : 100K , sha256 : 2d47b5f22807d1cde69626fa126796cedc4603679eac4645730abb0f98c2377a , build time : Fri, 03 Jan 2025 19:50:06 UTC

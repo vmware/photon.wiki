@@ -27,7 +27,7 @@ rubygem-concurrent-ruby - ['[CVE-2026-54906](https://nvd.nist.gov/vuln/detail/CV
 
 ### Important
   
-libmicrohttpd - ['[CVE-2025-59777](https://nvd.nist.gov/vuln/detail/CVE-2025-59777)', '[CVE-2025-62689](https://nvd.nist.gov/vuln/detail/CVE-2025-62689)']
+libmicrohttpd - ['[CVE-2025-62689](https://nvd.nist.gov/vuln/detail/CVE-2025-62689)', '[CVE-2025-59777](https://nvd.nist.gov/vuln/detail/CVE-2025-59777)']
   
 rubygem-concurrent-ruby - ['[CVE-2026-54904](https://nvd.nist.gov/vuln/detail/CVE-2026-54904)']
 
