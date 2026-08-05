@@ -4,6 +4,7 @@ Release | Advisories | Status
 5.0-92| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-5-92)| Active
 5.0-91| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-5-91)| Active
 5.0-90| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-5-90)| Active
+5.0| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-5-90)| Active
 4.0| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-4)| Active
 3.0| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-3)| EOL 
 2.0| [Advisories](https://github.com/vmware/photon/wiki/Security-Updates-2)| EOL 
