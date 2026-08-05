@@ -18,14 +18,14 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['linux', 'containerd', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['containerd', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)']
-  
 containerd - ['[CVE-2024-25621](https://nvd.nist.gov/vuln/detail/CVE-2024-25621)']
+  
+linux - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)']
   
 linux-esx - ['[CVE-2025-39990](https://nvd.nist.gov/vuln/detail/CVE-2025-39990)']
 
@@ -39,6 +39,12 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+containerd-2.1.5-1.ph5.x86_64.rpm | size : 18M , sha256 : 9f616d5f449eb27e5b3252204d3e708ba9078357187ebf566fb942529ed50273 , build time : Tue, 18 Nov 2025 07:41:11 UTC
+  
+containerd-doc-2.1.5-1.ph5.x86_64.rpm | size : 24K , sha256 : 04b4288f8c957f2955e59e19e9499b9ac82b0bb7ac206c0023872a495e77a286 , build time : Tue, 18 Nov 2025 07:41:11 UTC
+  
+containerd-extras-2.1.5-1.ph5.x86_64.rpm | size : 8.5M , sha256 : 5d2a4a90602b122ae8c8fd57c851c803795cf33e48e4ae3fe38ea29ff3ec767a , build time : Tue, 18 Nov 2025 07:41:11 UTC
   
 linux-6.1.158-3.ph5.x86_64.rpm | size : 46M , sha256 : f628963dfdb36510d38f7a26a57814a8c2458e0a9e8edbc7bedec673de8251bd , build time : Tue, 18 Nov 2025 07:41:34 UTC
   
@@ -139,12 +145,6 @@ linux-rt-drivers-intel-ice-docs-1.9.11-8.0601158003.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.158-3.ph5.x86_64.rpm | size : 80K , sha256 : 70345bb6694272b61e3f55b38051c004582fcf061f2a6eb6be6c899538621feb , build time : Tue, 18 Nov 2025 07:41:36 UTC
   
 linux-tools-6.1.158-3.ph5.x86_64.rpm | size : 2.1M , sha256 : 1e0dd1f813175503481a4035d87b8288b714d23d5c2c93dce110c87f0c0f7d08 , build time : Tue, 18 Nov 2025 07:41:34 UTC
-  
-containerd-2.1.5-1.ph5.x86_64.rpm | size : 18M , sha256 : 9f616d5f449eb27e5b3252204d3e708ba9078357187ebf566fb942529ed50273 , build time : Tue, 18 Nov 2025 07:41:11 UTC
-  
-containerd-doc-2.1.5-1.ph5.x86_64.rpm | size : 24K , sha256 : 04b4288f8c957f2955e59e19e9499b9ac82b0bb7ac206c0023872a495e77a286 , build time : Tue, 18 Nov 2025 07:41:11 UTC
-  
-containerd-extras-2.1.5-1.ph5.x86_64.rpm | size : 8.5M , sha256 : 5d2a4a90602b122ae8c8fd57c851c803795cf33e48e4ae3fe38ea29ff3ec767a , build time : Tue, 18 Nov 2025 07:41:11 UTC
   
 linux-esx-6.1.158-3.ph5.x86_64.rpm | size : 17M , sha256 : 9d9e92fb0f31c5b845e5aa686b56e44c7ffed559ca0132b35d49826483d00db6 , build time : Tue, 18 Nov 2025 07:41:33 UTC
   

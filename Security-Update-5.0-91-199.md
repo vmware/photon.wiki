@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['ansible', 'runc'] packages of Photon OS have been released.
+Updates of ['runc', 'ansible'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important

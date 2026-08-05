@@ -18,14 +18,14 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['nginx', 'libsolv', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['nginx', 'linux', 'libsolv', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)']
+linux - ['[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)']
   
-linux-esx - ['[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)']
+linux-esx - ['[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)']
 
 ### Important
   
@@ -55,10 +55,6 @@ nginx-mod-njs-1.30.4-1.ph5.x86_64.rpm | size : 504K , sha256 : 1f14139d53386c063
 nginx-mod-stream-1.30.4-1.ph5.x86_64.rpm | size : 88K , sha256 : f8e8e7c5152738a671d8bdb958f9d5b17a73af3fe7d10e346557f9c53f3a9402 , build time : Fri, 31 Jul 2026 07:55:27 UTC
   
 nginx-mod-stream-ssl-preread-1.30.4-1.ph5.x86_64.rpm | size : 20K , sha256 : c0998dbea9b00d3af50856c91a1ec1436d09f5b67b5423ef4b70f97171041d94 , build time : Fri, 31 Jul 2026 07:55:27 UTC
-  
-libsolv-0.7.39-1.ph5.x86_64.rpm | size : 336K , sha256 : a252bb8640ba1c74e6b288e1d2e93f8a3277c50f08d90b2a9eadb813f5b4d4bd , build time : Fri, 31 Jul 2026 07:55:26 UTC
-  
-libsolv-devel-0.7.39-1.ph5.x86_64.rpm | size : 108K , sha256 : 5f4d051cf9fbabebcdee4410e676dd71aeb7e6cc56ebc0b195e68bec557ef78b , build time : Fri, 31 Jul 2026 07:55:26 UTC
   
 linux-6.12.96-4.ph5.x86_64.rpm | size : 52M , sha256 : d0260598f7e79d28fd8efa936181f5a84d365633a7f3b7dd283e935172a54092 , build time : Fri, 31 Jul 2026 07:55:56 UTC
   
@@ -103,6 +99,10 @@ linux-esx-drivers-intel-ice-docs-2.3.10-1.0612096004.ph5.x86_64.rpm | size : 52K
 linux-python3-perf-6.12.96-4.ph5.x86_64.rpm | size : 1.7M , sha256 : 84536ab94ee6675003f076eabc10de1edbae84774ebff5f65c8db512e2800724 , build time : Fri, 31 Jul 2026 07:55:56 UTC
   
 linux-tools-6.12.96-4.ph5.x86_64.rpm | size : 2.4M , sha256 : 7f64633e5b14f2c45f9633b6e3116c927820c74e068f29ed943167580c3cef08 , build time : Fri, 31 Jul 2026 07:55:56 UTC
+  
+libsolv-0.7.39-1.ph5.x86_64.rpm | size : 336K , sha256 : a252bb8640ba1c74e6b288e1d2e93f8a3277c50f08d90b2a9eadb813f5b4d4bd , build time : Fri, 31 Jul 2026 07:55:26 UTC
+  
+libsolv-devel-0.7.39-1.ph5.x86_64.rpm | size : 108K , sha256 : 5f4d051cf9fbabebcdee4410e676dd71aeb7e6cc56ebc0b195e68bec557ef78b , build time : Fri, 31 Jul 2026 07:55:26 UTC
   
 linux-esx-6.12.96-4.ph5.x86_64.rpm | size : 19M , sha256 : 55bbe670b9bd47873f0f29f2b246dd2875d658c8777a4c78cd3f1442721cd152 , build time : Fri, 31 Jul 2026 07:55:47 UTC
   

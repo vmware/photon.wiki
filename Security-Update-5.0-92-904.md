@@ -18,14 +18,14 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['linux-esx', 'memcached'] packages of Photon OS have been released.
+Updates of ['memcached', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux-esx - ['[CVE-2026-31700](https://nvd.nist.gov/vuln/detail/CVE-2026-31700)', '[CVE-2026-31712](https://nvd.nist.gov/vuln/detail/CVE-2026-31712)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)']
-  
 memcached - ['[CVE-2026-47783](https://nvd.nist.gov/vuln/detail/CVE-2026-47783)', '[CVE-2026-47784](https://nvd.nist.gov/vuln/detail/CVE-2026-47784)']
+  
+linux-esx - ['[CVE-2026-31700](https://nvd.nist.gov/vuln/detail/CVE-2026-31700)', '[CVE-2026-31712](https://nvd.nist.gov/vuln/detail/CVE-2026-31712)', '[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)']
 
 ## Solution
   
@@ -33,6 +33,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+memcached-1.6.22-4.ph5.x86_64.rpm | size : 180K , sha256 : 0e9ef8dbbf1fce17664c885f380c83b263e2f0e7cfa21195c42ef8e02266507e , build time : Sat, 27 Jun 2026 12:48:05 UTC
+  
+memcached-devel-1.6.22-4.ph5.x86_64.rpm | size : 52K , sha256 : 7dd52236a7152d2af48141661aa205af413116203e647d294a3f20e7d506c212 , build time : Sat, 27 Jun 2026 12:48:05 UTC
   
 linux-esx-6.1.176-1.ph5.x86_64.rpm | size : 17M , sha256 : 6cf89bee76f459c2ed279d99aee635a54d7513dfa92d53751a6becd60e63848d , build time : Sat, 27 Jun 2026 12:48:36 UTC
   
@@ -51,7 +55,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601176001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601176001.ph5.x86_64.rpm | size : 456K , sha256 : d1df8ba64cdd97f28278ea3789aa3a7839c4757df8b6ef2c08af8ce5423258ef , build time : Sat, 27 Jun 2026 13:22:39 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601176001.ph5.x86_64.rpm | size : 12K , sha256 : 359196a962270e02b68169266e11e0fc94ddf16b6f88206e590ad37b773c9209 , build time : Sat, 27 Jun 2026 13:22:39 UTC
-  
-memcached-1.6.22-4.ph5.x86_64.rpm | size : 180K , sha256 : 0e9ef8dbbf1fce17664c885f380c83b263e2f0e7cfa21195c42ef8e02266507e , build time : Sat, 27 Jun 2026 12:48:05 UTC
-  
-memcached-devel-1.6.22-4.ph5.x86_64.rpm | size : 52K , sha256 : 7dd52236a7152d2af48141661aa205af413116203e647d294a3f20e7d506c212 , build time : Sat, 27 Jun 2026 12:48:05 UTC

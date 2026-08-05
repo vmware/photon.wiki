@@ -18,18 +18,18 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['python3-mistune', 'linux', 'python3-ujson', 'python3-mako', 'python3'] packages of Photon OS have been released.
+Updates of ['python3-mako', 'python3-mistune', 'linux', 'python3-ujson', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+  
+python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
   
 python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
   
 linux - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)']
   
 python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
-  
-python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
   
 python3 - ['[CVE-2026-7210](https://nvd.nist.gov/vuln/detail/CVE-2026-7210)']
 
@@ -39,6 +39,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
   
 python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
   
@@ -83,8 +85,6 @@ linux-esx-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 456K , s
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 008903b51abff80f5cf24a6b569bd2704d714a67547a288d771d274d298c007e , build time : Tue, 16 Jun 2026 13:21:56 UTC
   
 python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC
-  
-python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
   
 python3-3.14.5-2.ph5.x86_64.rpm | size : 1.9M , sha256 : 10e5592449175cd608c211f038273c82088678030fb83127e1d4b33b16772c6e , build time : Tue, 16 Jun 2026 14:14:53 UTC
   
