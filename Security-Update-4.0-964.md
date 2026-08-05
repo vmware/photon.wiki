@@ -23,7 +23,7 @@ Updates of ['runc'] packages of Photon OS have been released.
 
 ### Important
   
-runc - ['[CVE-2025-31133](https://nvd.nist.gov/vuln/detail/CVE-2025-31133)', '[CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2025-52881](https://nvd.nist.gov/vuln/detail/CVE-2025-52881)']
+runc - ['[CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565)', '[CVE-2019-16884](https://nvd.nist.gov/vuln/detail/CVE-2019-16884)', '[CVE-2025-52881](https://nvd.nist.gov/vuln/detail/CVE-2025-52881)', '[CVE-2025-31133](https://nvd.nist.gov/vuln/detail/CVE-2025-31133)']
 
 ## Solution
   

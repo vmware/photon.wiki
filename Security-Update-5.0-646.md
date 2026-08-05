@@ -23,7 +23,7 @@ Updates of ['erlang', 'rabbitmq-server'] packages of Photon OS have been release
 
 ### Moderate
   
-erlang - ['[CVE-2025-48039](https://nvd.nist.gov/vuln/detail/CVE-2025-48039)', '[CVE-2025-48041](https://nvd.nist.gov/vuln/detail/CVE-2025-48041)', '[CVE-2025-48040](https://nvd.nist.gov/vuln/detail/CVE-2025-48040)', '[CVE-2016-1000107](https://nvd.nist.gov/vuln/detail/CVE-2016-1000107)', '[CVE-2025-48038](https://nvd.nist.gov/vuln/detail/CVE-2025-48038)']
+erlang - ['[CVE-2025-48041](https://nvd.nist.gov/vuln/detail/CVE-2025-48041)', '[CVE-2025-48040](https://nvd.nist.gov/vuln/detail/CVE-2025-48040)', '[CVE-2025-48038](https://nvd.nist.gov/vuln/detail/CVE-2025-48038)', '[CVE-2025-48039](https://nvd.nist.gov/vuln/detail/CVE-2025-48039)', '[CVE-2016-1000107](https://nvd.nist.gov/vuln/detail/CVE-2016-1000107)']
   
 rabbitmq-server - ['[CVE-2025-30219](https://nvd.nist.gov/vuln/detail/CVE-2025-30219)']
 

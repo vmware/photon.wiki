@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-0642
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Important']
   
 Issue date      : 2025-10-10
   
@@ -24,8 +24,6 @@ Updates of ['expat', 'linux'] packages of Photon OS have been released.
 ### Important
   
 expat - ['[CVE-2025-59375](https://nvd.nist.gov/vuln/detail/CVE-2025-59375)']
-
-### Moderate
   
 linux - ['[CVE-2024-27062](https://nvd.nist.gov/vuln/detail/CVE-2024-27062)']
 

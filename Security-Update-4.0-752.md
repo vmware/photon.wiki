@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0752
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical', 'Moderate']
   
 Issue date      : 2025-02-10
   
@@ -21,9 +21,13 @@ Affected Release: 4.0
 Updates of ['linux'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+linux - ['[CVE-2024-26828](https://nvd.nist.gov/vuln/detail/CVE-2024-26828)']
+
 ### Moderate
   
-linux - ['[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)', '[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[CVE-2024-26828](https://nvd.nist.gov/vuln/detail/CVE-2024-26828)']
+linux - ['[CVE-2024-26662](https://nvd.nist.gov/vuln/detail/CVE-2024-26662)', '[CVE-2024-26661](https://nvd.nist.gov/vuln/detail/CVE-2024-26661)', '[CVE-2024-26656](https://nvd.nist.gov/vuln/detail/CVE-2024-26656)']
 
 ## Solution
   
