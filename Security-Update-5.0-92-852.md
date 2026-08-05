@@ -1,0 +1,40 @@
+
+
+
+
+# Critical Photon OS Security Update
+
+## Summary
+  
+Advisory Id     : PHSA-2026-5.0-92-0852
+  
+Type            : Security
+  
+Severity        : ['Critical', 'Important']
+  
+Issue date      : 2026-05-17
+  
+Affected Release: 5.0-92
+
+## Details
+  
+Updates of ['gnutls'] packages of Photon OS have been released.
+## Affected Packages
+
+### Critical
+  
+gnutls - ['[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)']
+
+### Important
+  
+gnutls - ['[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)', '[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)']
+
+## Solution
+  
+Update the affected packages (tdnf update package)
+
+## Updated Packages Information
+  
+gnutls-3.8.13-1.ph5.x86_64.rpm | size : 1.5M , sha256 : 2197975fa6ebe4075269707c12d27dfe663a028d154c09e0dd2d1d07f5683357 , build time : Sat, 16 May 2026 20:44:13 UTC
+  
+gnutls-devel-3.8.13-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 191e2ca3aa1728a62a2155c2997085a0c735a078e0f7937b6a093f1192790cb8 , build time : Sat, 16 May 2026 20:44:13 UTC

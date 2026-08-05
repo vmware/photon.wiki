@@ -18,22 +18,22 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['unbound', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'unbound'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-unbound - ['[CVE-2026-33278](https://nvd.nist.gov/vuln/detail/CVE-2026-33278)', '[CVE-2026-42960](https://nvd.nist.gov/vuln/detail/CVE-2026-42960)']
+linux - ['[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[BDSA-2026-9327](https://nvd.nist.gov/vuln/detail/BDSA-2026-9327)']
   
-linux - ['[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[BDSA-2026-9327](https://nvd.nist.gov/vuln/detail/BDSA-2026-9327)', '[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)']
+unbound - ['[CVE-2026-33278](https://nvd.nist.gov/vuln/detail/CVE-2026-33278)', '[CVE-2026-42960](https://nvd.nist.gov/vuln/detail/CVE-2026-42960)']
 
 ### Important
   
-unbound - ['[CVE-2026-42944](https://nvd.nist.gov/vuln/detail/CVE-2026-42944)', '[CVE-2026-40622](https://nvd.nist.gov/vuln/detail/CVE-2026-40622)', '[CVE-2026-41292](https://nvd.nist.gov/vuln/detail/CVE-2026-41292)', '[CVE-2026-42959](https://nvd.nist.gov/vuln/detail/CVE-2026-42959)']
+unbound - ['[CVE-2026-40622](https://nvd.nist.gov/vuln/detail/CVE-2026-40622)', '[CVE-2026-42944](https://nvd.nist.gov/vuln/detail/CVE-2026-42944)', '[CVE-2026-42959](https://nvd.nist.gov/vuln/detail/CVE-2026-42959)', '[CVE-2026-41292](https://nvd.nist.gov/vuln/detail/CVE-2026-41292)']
 
 ### Moderate
   
-unbound - ['[CVE-2026-42534](https://nvd.nist.gov/vuln/detail/CVE-2026-42534)', '[CVE-2026-44608](https://nvd.nist.gov/vuln/detail/CVE-2026-44608)', '[CVE-2026-32792](https://nvd.nist.gov/vuln/detail/CVE-2026-32792)', '[CVE-2026-44390](https://nvd.nist.gov/vuln/detail/CVE-2026-44390)', '[CVE-2026-42923](https://nvd.nist.gov/vuln/detail/CVE-2026-42923)']
+unbound - ['[CVE-2026-42534](https://nvd.nist.gov/vuln/detail/CVE-2026-42534)', '[CVE-2026-44390](https://nvd.nist.gov/vuln/detail/CVE-2026-44390)', '[CVE-2026-32792](https://nvd.nist.gov/vuln/detail/CVE-2026-32792)', '[CVE-2026-44608](https://nvd.nist.gov/vuln/detail/CVE-2026-44608)', '[CVE-2026-42923](https://nvd.nist.gov/vuln/detail/CVE-2026-42923)']
 
 ## Solution
   
@@ -41,12 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-unbound-1.25.1-1.ph4.x86_64.rpm | size : 928K , sha256 : da1b45a2c6fa2db1a4a3e02954320ec9cd9082ba398608b799b4c5ecb874962d , build time : Wed, 03 Jun 2026 14:52:33 UTC
-  
-unbound-devel-1.25.1-1.ph4.x86_64.rpm | size : 20K , sha256 : 2c94be60dbcb2e220b45fbf71f4d8a91d7b4cf3f3019e65e10078710aca0b9bc , build time : Wed, 03 Jun 2026 14:52:33 UTC
-  
-unbound-docs-1.25.1-1.ph4.x86_64.rpm | size : 92K , sha256 : 740e559348d689b2982c0b359ea7882a666bc9ba6b00b822d8efab5f0b94ef3e , build time : Wed, 03 Jun 2026 14:52:33 UTC
   
 linux-5.10.255-4.ph4.x86_64.rpm | size : 32M , sha256 : fc9d3549a41d0e6660153b4b02cefa4b40ab850fd22f3aa5227ffb15a7ee230d , build time : Wed, 03 Jun 2026 15:55:07 UTC
   
@@ -77,3 +71,9 @@ linux-secure-devel-5.10.255-4.ph4.x86_64.rpm | size : 12M , sha256 : 0dfceb5946d
 linux-secure-docs-5.10.255-4.ph4.x86_64.rpm | size : 7.9M , sha256 : b4034fb24bf1085b6286cb3402729b0081eb1c4eec4c660c843e614e1f63f59e , build time : Wed, 03 Jun 2026 14:52:37 UTC
   
 linux-tools-5.10.255-4.ph4.x86_64.rpm | size : 1.7M , sha256 : 5bdc1ad200d57a2e9ecea6548db1d7e979e58f292291dd5c90e10d881e100807 , build time : Wed, 03 Jun 2026 14:52:38 UTC
+  
+unbound-1.25.1-1.ph4.x86_64.rpm | size : 928K , sha256 : da1b45a2c6fa2db1a4a3e02954320ec9cd9082ba398608b799b4c5ecb874962d , build time : Wed, 03 Jun 2026 14:52:33 UTC
+  
+unbound-devel-1.25.1-1.ph4.x86_64.rpm | size : 20K , sha256 : 2c94be60dbcb2e220b45fbf71f4d8a91d7b4cf3f3019e65e10078710aca0b9bc , build time : Wed, 03 Jun 2026 14:52:33 UTC
+  
+unbound-docs-1.25.1-1.ph4.x86_64.rpm | size : 92K , sha256 : 740e559348d689b2982c0b359ea7882a666bc9ba6b00b822d8efab5f0b94ef3e , build time : Wed, 03 Jun 2026 14:52:33 UTC
