@@ -18,36 +18,36 @@ Affected Release: 5.0-90
 
 ## Details
   
-Updates of ['libxml2', 'rubygem-addressable', 'glibc', 'go', 'libvirt', 'glib', 'python3-idna', 'containerd', 'gtk3', 'docker'] packages of Photon OS have been released.
+Updates of ['python3-idna', 'glibc', 'containerd', 'go', 'docker', 'libvirt', 'glib', 'rubygem-addressable', 'libxml2', 'gtk3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-libxml2 - ['[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)', '[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)']
-  
 go - ['[CVE-2026-27143](https://nvd.nist.gov/vuln/detail/CVE-2026-27143)']
   
-glib - ['[CVE-2025-14087](https://nvd.nist.gov/vuln/detail/CVE-2025-14087)', '[CVE-2024-52533](https://nvd.nist.gov/vuln/detail/CVE-2024-52533)']
+glib - ['[CVE-2024-52533](https://nvd.nist.gov/vuln/detail/CVE-2024-52533)', '[CVE-2025-14087](https://nvd.nist.gov/vuln/detail/CVE-2025-14087)']
+  
+libxml2 - ['[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)', '[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)']
 
 ### Important
   
-libxml2 - ['[CVE-2025-49795](https://nvd.nist.gov/vuln/detail/CVE-2025-49795)', '[CVE-2025-32414](https://nvd.nist.gov/vuln/detail/CVE-2025-32414)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)']
-  
-rubygem-addressable - ['[CVE-2026-35611](https://nvd.nist.gov/vuln/detail/CVE-2026-35611)']
-  
-glibc - ['[CVE-2024-33601](https://nvd.nist.gov/vuln/detail/CVE-2024-33601)', '[CVE-2023-6246](https://nvd.nist.gov/vuln/detail/CVE-2023-6246)', '[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)', '[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)', '[CVE-2024-33599](https://nvd.nist.gov/vuln/detail/CVE-2024-33599)', '[CVE-2026-4046](https://nvd.nist.gov/vuln/detail/CVE-2026-4046)', '[CVE-2023-6779](https://nvd.nist.gov/vuln/detail/CVE-2023-6779)', '[CVE-2025-4802](https://nvd.nist.gov/vuln/detail/CVE-2025-4802)', '[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)', '[CVE-2024-2961](https://nvd.nist.gov/vuln/detail/CVE-2024-2961)', '[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)', '[CVE-2024-33602](https://nvd.nist.gov/vuln/detail/CVE-2024-33602)', '[CVE-2026-4437](https://nvd.nist.gov/vuln/detail/CVE-2026-4437)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)', '[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)']
-  
-go - ['[CVE-2026-27144](https://nvd.nist.gov/vuln/detail/CVE-2026-27144)']
-  
-glib - ['[CVE-2025-13601](https://nvd.nist.gov/vuln/detail/CVE-2025-13601)']
-  
 python3-idna - ['[CVE-2024-3651](https://nvd.nist.gov/vuln/detail/CVE-2024-3651)']
+  
+glibc - ['[CVE-2023-6779](https://nvd.nist.gov/vuln/detail/CVE-2023-6779)', '[CVE-2026-0861](https://nvd.nist.gov/vuln/detail/CVE-2026-0861)', '[CVE-2023-6246](https://nvd.nist.gov/vuln/detail/CVE-2023-6246)', '[CVE-2024-2961](https://nvd.nist.gov/vuln/detail/CVE-2024-2961)', '[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)', '[CVE-2024-33601](https://nvd.nist.gov/vuln/detail/CVE-2024-33601)', '[CVE-2025-8058](https://nvd.nist.gov/vuln/detail/CVE-2025-8058)', '[CVE-2026-0915](https://nvd.nist.gov/vuln/detail/CVE-2026-0915)', '[CVE-2026-4046](https://nvd.nist.gov/vuln/detail/CVE-2026-4046)', '[CVE-2024-33602](https://nvd.nist.gov/vuln/detail/CVE-2024-33602)', '[CVE-2025-4802](https://nvd.nist.gov/vuln/detail/CVE-2025-4802)', '[CVE-2024-33599](https://nvd.nist.gov/vuln/detail/CVE-2024-33599)', '[CVE-2026-4437](https://nvd.nist.gov/vuln/detail/CVE-2026-4437)', '[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)', '[CVE-2025-15281](https://nvd.nist.gov/vuln/detail/CVE-2025-15281)']
   
 containerd - ['[CVE-2024-40635](https://nvd.nist.gov/vuln/detail/CVE-2024-40635)']
   
-gtk3 - ['[CVE-2024-6655](https://nvd.nist.gov/vuln/detail/CVE-2024-6655)']
+go - ['[CVE-2026-27144](https://nvd.nist.gov/vuln/detail/CVE-2026-27144)']
   
-docker - ['[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)', '[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)']
+docker - ['[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)', '[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)']
+  
+glib - ['[CVE-2025-13601](https://nvd.nist.gov/vuln/detail/CVE-2025-13601)']
+  
+rubygem-addressable - ['[CVE-2026-35611](https://nvd.nist.gov/vuln/detail/CVE-2026-35611)']
+  
+libxml2 - ['[CVE-2025-49795](https://nvd.nist.gov/vuln/detail/CVE-2025-49795)', '[CVE-2025-32415](https://nvd.nist.gov/vuln/detail/CVE-2025-32415)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2025-32414](https://nvd.nist.gov/vuln/detail/CVE-2025-32414)']
+  
+gtk3 - ['[CVE-2024-6655](https://nvd.nist.gov/vuln/detail/CVE-2024-6655)']
 
 ### Moderate
   
@@ -60,11 +60,7 @@ Update the affected packages (tdnf update package)
 Note: For packages ['glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
-libxml2-2.12.10-8.1.1.ph5.x86_64.rpm | size : 612K , sha256 : d08dd15de08ce4638196f2b6e37e9ceee24a93731fb28a81eadd3996c8d20dd7 , build time : Thu, 21 May 2026 06:18:04 UTC
-  
-libxml2-devel-2.12.10-8.1.1.ph5.x86_64.rpm | size : 372K , sha256 : aef742c2b5e2ed9f065c0a707718824e3c978515bd1e726a1eb2ad1331934148 , build time : Thu, 21 May 2026 06:18:04 UTC
-  
-rubygem-addressable-2.8.7-1.2.1.ph5.noarch.rpm | size : 200K , sha256 : e30aff983c0a4dd28207585b0b8358fd41182b0c175c67ef60dec371735efb03 , build time : Thu, 21 May 2026 08:22:27 UTC
+python3-idna-3.3-4.1.1.ph5.noarch.rpm | size : 116K , sha256 : 4e2fc1a9c8c95370482b9a745f07a6e8e6cd9dad71f76319b01b76014596f332 , build time : Thu, 21 May 2026 06:44:57 UTC
   
 glibc-2.36-23.1.1.ph5.x86_64.rpm | size : 1.9M , sha256 : 2216aaecc54540a2bf3613bef9ac0d21b89185e4d8691fc25b5ab9a97df449c7 , build time : Thu, 21 May 2026 05:19:13 UTC
   
@@ -82,31 +78,13 @@ glibc-nscd-2.36-23.1.1.ph5.x86_64.rpm | size : 84K , sha256 : cd042d58060365fc22
   
 glibc-tools-2.36-23.1.1.ph5.x86_64.rpm | size : 344K , sha256 : 3535c9cfa7977e87972c6fcb02837fcd41b565278eb0dabed8d5b52f7cee2e7c , build time : Thu, 21 May 2026 05:19:13 UTC
   
-go-1.24.13-2.2.1.ph5.x86_64.rpm | size : 46M , sha256 : ff165cdecffc0646696f7e713bbbebcbb8e2a304982311697ada078c561524b0 , build time : Thu, 21 May 2026 06:48:06 UTC
-  
-libvirt-9.3.0-12.1.1.ph5.x86_64.rpm | size : 2.8M , sha256 : 7e9cf21b793809ec852af990d6a0660aeab58ff640e9ed48842995dcaee602f8 , build time : Thu, 21 May 2026 08:14:23 UTC
-  
-libvirt-devel-9.3.0-12.1.1.ph5.x86_64.rpm | size : 76K , sha256 : f4e85a7da434ba28f1059cccc1815a4511c37592fe9c0a1b5127706574206cc2 , build time : Thu, 21 May 2026 08:14:23 UTC
-  
-libvirt-docs-9.3.0-12.1.1.ph5.x86_64.rpm | size : 3.3M , sha256 : 2af1763e330b96a46445277f6c6500fa5e22d83796c141e2afe0b944af2f6153 , build time : Thu, 21 May 2026 08:14:23 UTC
-  
-glib-2.75.2-15.1.1.ph5.x86_64.rpm | size : 1.3M , sha256 : dd0910c6b804b895e6dea3f96d868265729bded42be5d8d916d4d4d3b9807a2d , build time : Thu, 21 May 2026 06:30:17 UTC
-  
-glib-devel-2.75.2-15.1.1.ph5.x86_64.rpm | size : 3.2M , sha256 : 7368af3e05d1c9174b55ff0b9eef17ab694e0863d140c915d306b8890e978ab9 , build time : Thu, 21 May 2026 06:30:17 UTC
-  
-glib-schemas-2.75.2-15.1.1.ph5.x86_64.rpm | size : 44K , sha256 : b21da3d0d9fde866cdddc57b524fc60aebcb33cee90bb59001470db0b9dc6ee0 , build time : Thu, 21 May 2026 06:30:17 UTC
-  
-python3-idna-3.3-4.1.1.ph5.noarch.rpm | size : 116K , sha256 : 4e2fc1a9c8c95370482b9a745f07a6e8e6cd9dad71f76319b01b76014596f332 , build time : Thu, 21 May 2026 06:44:57 UTC
-  
 containerd-2.1.5-2.1.1.ph5.x86_64.rpm | size : 18M , sha256 : b976434d069248a1646e122fa748b21c2b67488d74e9eaba06661d9c94f0b543 , build time : Thu, 21 May 2026 08:49:09 UTC
   
 containerd-doc-2.1.5-2.1.1.ph5.x86_64.rpm | size : 24K , sha256 : 374dfe74f9139893833fb331c5921562d158e3712d2a09958c1730ea454c9cdf , build time : Thu, 21 May 2026 08:49:09 UTC
   
 containerd-extras-2.1.5-2.1.1.ph5.x86_64.rpm | size : 8.5M , sha256 : ee0c81bcad04a1eff0f6869978a6bc03acfd01f2094ab4071745c36f54034700 , build time : Thu, 21 May 2026 08:49:09 UTC
   
-gtk3-3.23.3-17.1.ph5.x86_64.rpm | size : 6.9M , sha256 : 185f305133fe4212d53f17cb8c9f114530042dff5bcc37cfe6ef09cce45cb181 , build time : Thu, 21 May 2026 09:26:33 UTC
-  
-gtk3-devel-3.23.3-17.1.ph5.x86_64.rpm | size : 1.2M , sha256 : 5d670b6a2e2e5505af59f80f0a30285371f153e6b69e47a619402854e2aeb9f0 , build time : Thu, 21 May 2026 09:26:33 UTC
+go-1.24.13-2.2.1.ph5.x86_64.rpm | size : 46M , sha256 : ff165cdecffc0646696f7e713bbbebcbb8e2a304982311697ada078c561524b0 , build time : Thu, 21 May 2026 06:48:06 UTC
   
 docker-28.2.2-7.4.1.ph5.x86_64.rpm | size : 12K , sha256 : 4494b23676774e12204c3a4d3b6ee3a789c792639e3068fe99ef3cf6c31217ff , build time : Thu, 21 May 2026 13:49:45 UTC
   
@@ -123,3 +101,25 @@ docker-py3-6.0.0-6.1.1.ph5.noarch.rpm | size : 260K , sha256 : 9cf4a8a5e98b52a18
 docker-pycreds3-0.4.0-3.1.1.ph5.noarch.rpm | size : 20K , sha256 : c49eb7a4295093e7845321b437d65338b279efe2de3d37d3b9ebdda9b98f5cff , build time : Thu, 21 May 2026 07:22:37 UTC
   
 docker-rootless-28.2.2-7.4.1.ph5.x86_64.rpm | size : 20K , sha256 : c1889b6b2a68cecba9d87d74d7e7e75329346da2250c9b3135bdcb74842be8b7 , build time : Thu, 21 May 2026 13:49:45 UTC
+  
+libvirt-9.3.0-12.1.1.ph5.x86_64.rpm | size : 2.8M , sha256 : 7e9cf21b793809ec852af990d6a0660aeab58ff640e9ed48842995dcaee602f8 , build time : Thu, 21 May 2026 08:14:23 UTC
+  
+libvirt-devel-9.3.0-12.1.1.ph5.x86_64.rpm | size : 76K , sha256 : f4e85a7da434ba28f1059cccc1815a4511c37592fe9c0a1b5127706574206cc2 , build time : Thu, 21 May 2026 08:14:23 UTC
+  
+libvirt-docs-9.3.0-12.1.1.ph5.x86_64.rpm | size : 3.3M , sha256 : 2af1763e330b96a46445277f6c6500fa5e22d83796c141e2afe0b944af2f6153 , build time : Thu, 21 May 2026 08:14:23 UTC
+  
+glib-2.75.2-15.1.1.ph5.x86_64.rpm | size : 1.3M , sha256 : dd0910c6b804b895e6dea3f96d868265729bded42be5d8d916d4d4d3b9807a2d , build time : Thu, 21 May 2026 06:30:17 UTC
+  
+glib-devel-2.75.2-15.1.1.ph5.x86_64.rpm | size : 3.2M , sha256 : 7368af3e05d1c9174b55ff0b9eef17ab694e0863d140c915d306b8890e978ab9 , build time : Thu, 21 May 2026 06:30:17 UTC
+  
+glib-schemas-2.75.2-15.1.1.ph5.x86_64.rpm | size : 44K , sha256 : b21da3d0d9fde866cdddc57b524fc60aebcb33cee90bb59001470db0b9dc6ee0 , build time : Thu, 21 May 2026 06:30:17 UTC
+  
+rubygem-addressable-2.8.7-1.2.1.ph5.noarch.rpm | size : 200K , sha256 : e30aff983c0a4dd28207585b0b8358fd41182b0c175c67ef60dec371735efb03 , build time : Thu, 21 May 2026 08:22:27 UTC
+  
+libxml2-2.12.10-8.1.1.ph5.x86_64.rpm | size : 612K , sha256 : d08dd15de08ce4638196f2b6e37e9ceee24a93731fb28a81eadd3996c8d20dd7 , build time : Thu, 21 May 2026 06:18:04 UTC
+  
+libxml2-devel-2.12.10-8.1.1.ph5.x86_64.rpm | size : 372K , sha256 : aef742c2b5e2ed9f065c0a707718824e3c978515bd1e726a1eb2ad1331934148 , build time : Thu, 21 May 2026 06:18:04 UTC
+  
+gtk3-3.23.3-17.1.ph5.x86_64.rpm | size : 6.9M , sha256 : 185f305133fe4212d53f17cb8c9f114530042dff5bcc37cfe6ef09cce45cb181 , build time : Thu, 21 May 2026 09:26:33 UTC
+  
+gtk3-devel-3.23.3-17.1.ph5.x86_64.rpm | size : 1.2M , sha256 : 5d670b6a2e2e5505af59f80f0a30285371f153e6b69e47a619402854e2aeb9f0 , build time : Thu, 21 May 2026 09:26:33 UTC

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['vim', 'linux-secure', 'linux-esx', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'linux-esx', 'vim', 'linux-rt', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,13 +27,13 @@ vim - ['[CVE-2021-3973](https://nvd.nist.gov/vuln/detail/CVE-2021-3973)', '[CVE-
 
 ### Moderate
   
-linux-secure - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2020-27820](https://nvd.nist.gov/vuln/detail/CVE-2020-27820)']
+linux-secure - ['[CVE-2020-27820](https://nvd.nist.gov/vuln/detail/CVE-2020-27820)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
 linux-esx - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux-rt - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2020-27820](https://nvd.nist.gov/vuln/detail/CVE-2020-27820)']
+linux-rt - ['[CVE-2020-27820](https://nvd.nist.gov/vuln/detail/CVE-2020-27820)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
   
-linux-aws - ['[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)', '[CVE-2020-27820](https://nvd.nist.gov/vuln/detail/CVE-2020-27820)']
+linux-aws - ['[CVE-2020-27820](https://nvd.nist.gov/vuln/detail/CVE-2020-27820)', '[CVE-2021-4002](https://nvd.nist.gov/vuln/detail/CVE-2021-4002)']
 
 ## Solution
   
@@ -41,10 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux-esx', 'linux-rt', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-vim-8.2.3428-4.ph4.x86_64.rpm | size : 1.5M , sha256 : ff498b739a91186c46fe547942884ad81cf988421f2b772c819bd502312c3919 , build time : Sat, 11 Dec 2021 03:41:44 UTC
-  
-vim-extra-8.2.3428-4.ph4.x86_64.rpm | size : 6.9M , sha256 : a74f9aa03b3d00058f9e7c611ec7b8b64f8658a3c6ee3c1c12ec22242b9c02bb , build time : Sat, 11 Dec 2021 03:41:44 UTC
   
 linux-secure-5.10.83-1.ph4.x86_64.rpm | size : 26M , sha256 : e35161120e28d97ee54efc516f11104459c42277c8626a61a606e152f95e4c97 , build time : Sat, 11 Dec 2021 07:13:39 UTC
   
@@ -57,6 +53,10 @@ linux-esx-5.10.83-1.ph4.x86_64.rpm | size : 12M , sha256 : 4521605bb06ab27e03da7
 linux-esx-devel-5.10.83-1.ph4.x86_64.rpm | size : 11M , sha256 : d38c88a8eea40fddd62d79499035a4b10ccca221b8559ca65a93cd7e3e648c13 , build time : Sat, 11 Dec 2021 04:09:39 UTC
   
 linux-esx-docs-5.10.83-1.ph4.x86_64.rpm | size : 7.8M , sha256 : f87663eeadee1ba02d1ccd58b201925c7adc655873203a880d21fd02781803b3 , build time : Sat, 11 Dec 2021 04:09:39 UTC
+  
+vim-8.2.3428-4.ph4.x86_64.rpm | size : 1.5M , sha256 : ff498b739a91186c46fe547942884ad81cf988421f2b772c819bd502312c3919 , build time : Sat, 11 Dec 2021 03:41:44 UTC
+  
+vim-extra-8.2.3428-4.ph4.x86_64.rpm | size : 6.9M , sha256 : a74f9aa03b3d00058f9e7c611ec7b8b64f8658a3c6ee3c1c12ec22242b9c02bb , build time : Sat, 11 Dec 2021 03:41:44 UTC
   
 linux-rt-5.10.83-2.ph4.x86_64.rpm | size : 28M , sha256 : 739e6a349c5523ab1f5453770f7d9954797473279d4a2d7f27f6a54bb497ee7d , build time : Sat, 11 Dec 2021 07:14:36 UTC
   

@@ -27,7 +27,7 @@ apache-tomcat9 - ['[CVE-2024-56337](https://nvd.nist.gov/vuln/detail/CVE-2024-56
 
 ### Important
   
-chromium - ['[CVE-2024-10487](https://nvd.nist.gov/vuln/detail/CVE-2024-10487)', '[CVE-2024-10488](https://nvd.nist.gov/vuln/detail/CVE-2024-10488)']
+chromium - ['[CVE-2024-10488](https://nvd.nist.gov/vuln/detail/CVE-2024-10488)', '[CVE-2024-10487](https://nvd.nist.gov/vuln/detail/CVE-2024-10487)']
 
 ### Moderate
   
