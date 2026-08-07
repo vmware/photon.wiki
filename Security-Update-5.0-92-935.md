@@ -18,14 +18,14 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'nginx', 'libsolv'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'libsolv', 'nginx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)']
+linux - ['[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)']
   
-linux-esx - ['[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)']
+linux-esx - ['[CVE-2026-43197](https://nvd.nist.gov/vuln/detail/CVE-2026-43197)', '[BDSA-2026-9255](https://nvd.nist.gov/vuln/detail/BDSA-2026-9255)', '[BDSA-2026-9256](https://nvd.nist.gov/vuln/detail/BDSA-2026-9256)', '[CVE-2026-43198](https://nvd.nist.gov/vuln/detail/CVE-2026-43198)']
 
 ### Important
   
@@ -104,6 +104,10 @@ linux-esx-drivers-intel-ice-2.3.10-1.0612096004.ph5.x86_64.rpm | size : 472K , s
   
 linux-esx-drivers-intel-ice-docs-2.3.10-1.0612096004.ph5.x86_64.rpm | size : 52K , sha256 : 6ce095e2366f043b6493f5a29ff179442b20e7ac4ed7e5815a29f28693f509b2 , build time : Fri, 31 Jul 2026 08:28:17 UTC
   
+libsolv-0.7.39-1.ph5.x86_64.rpm | size : 336K , sha256 : a252bb8640ba1c74e6b288e1d2e93f8a3277c50f08d90b2a9eadb813f5b4d4bd , build time : Fri, 31 Jul 2026 07:55:26 UTC
+  
+libsolv-devel-0.7.39-1.ph5.x86_64.rpm | size : 108K , sha256 : 5f4d051cf9fbabebcdee4410e676dd71aeb7e6cc56ebc0b195e68bec557ef78b , build time : Fri, 31 Jul 2026 07:55:26 UTC
+  
 nginx-1.30.4-1.ph5.x86_64.rpm | size : 472K , sha256 : 7b62909eb33cee015103dc12233b0f5572e123f45305ca360559ca42be936923 , build time : Fri, 31 Jul 2026 07:55:27 UTC
   
 nginx-all-modules-1.30.4-1.ph5.noarch.rpm | size : 16K , sha256 : 8c39aba954e212eb8f2cb55fe50e11c69a35b627ad59fec339a1dd62211ed619 , build time : Fri, 31 Jul 2026 07:55:27 UTC
@@ -117,7 +121,3 @@ nginx-mod-njs-1.30.4-1.ph5.x86_64.rpm | size : 504K , sha256 : 1f14139d53386c063
 nginx-mod-stream-1.30.4-1.ph5.x86_64.rpm | size : 88K , sha256 : f8e8e7c5152738a671d8bdb958f9d5b17a73af3fe7d10e346557f9c53f3a9402 , build time : Fri, 31 Jul 2026 07:55:27 UTC
   
 nginx-mod-stream-ssl-preread-1.30.4-1.ph5.x86_64.rpm | size : 20K , sha256 : c0998dbea9b00d3af50856c91a1ec1436d09f5b67b5423ef4b70f97171041d94 , build time : Fri, 31 Jul 2026 07:55:27 UTC
-  
-libsolv-0.7.39-1.ph5.x86_64.rpm | size : 336K , sha256 : a252bb8640ba1c74e6b288e1d2e93f8a3277c50f08d90b2a9eadb813f5b4d4bd , build time : Fri, 31 Jul 2026 07:55:26 UTC
-  
-libsolv-devel-0.7.39-1.ph5.x86_64.rpm | size : 108K , sha256 : 5f4d051cf9fbabebcdee4410e676dd71aeb7e6cc56ebc0b195e68bec557ef78b , build time : Fri, 31 Jul 2026 07:55:26 UTC

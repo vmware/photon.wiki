@@ -27,7 +27,7 @@ procmail - ['[CVE-2017-16844](https://nvd.nist.gov/vuln/detail/CVE-2017-16844)']
 
 ### Important
   
-open-iscsi - ['[CVE-2020-13987](https://nvd.nist.gov/vuln/detail/CVE-2020-13987)', '[CVE-2020-17437](https://nvd.nist.gov/vuln/detail/CVE-2020-17437)']
+open-iscsi - ['[CVE-2020-17437](https://nvd.nist.gov/vuln/detail/CVE-2020-17437)', '[CVE-2020-13987](https://nvd.nist.gov/vuln/detail/CVE-2020-13987)']
 
 ## Solution
   

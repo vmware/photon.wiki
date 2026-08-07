@@ -29,7 +29,7 @@ nmap - ['[CVE-2020-24369](https://nvd.nist.gov/vuln/detail/CVE-2020-24369)', '[C
 
 ### Moderate
   
-nmap - ['[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)', '[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)', '[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)']
+nmap - ['[CVE-2021-44647](https://nvd.nist.gov/vuln/detail/CVE-2021-44647)', '[CVE-2020-24371](https://nvd.nist.gov/vuln/detail/CVE-2020-24371)', '[CVE-2020-24370](https://nvd.nist.gov/vuln/detail/CVE-2020-24370)', '[CVE-2020-15945](https://nvd.nist.gov/vuln/detail/CVE-2020-15945)', '[CVE-2021-43519](https://nvd.nist.gov/vuln/detail/CVE-2021-43519)']
 
 ## Solution
   

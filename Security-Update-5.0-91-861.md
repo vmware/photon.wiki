@@ -23,9 +23,9 @@ Updates of ['linux', 'linux-esx', 'rsync'] packages of Photon OS have been relea
 
 ### Important
   
-linux - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)']
+linux - ['[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)']
   
-linux-esx - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)']
+linux-esx - ['[CVE-2026-23447](https://nvd.nist.gov/vuln/detail/CVE-2026-23447)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)']
   
 rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
 
