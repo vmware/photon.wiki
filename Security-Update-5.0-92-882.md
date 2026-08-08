@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['python3-ujson', 'python3', 'python3-mako', 'linux', 'python3-mistune'] packages of Photon OS have been released.
+Updates of ['python3-ujson', 'python3', 'python3-mistune', 'python3-mako', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-446
   
 python3 - ['[CVE-2026-7210](https://nvd.nist.gov/vuln/detail/CVE-2026-7210)']
   
+python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
+  
 python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
   
 linux - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)']
-  
-python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
 
 ## Solution
   
@@ -63,6 +63,8 @@ python3-test-3.14.5-2.ph5.x86_64.rpm | size : 4.5M , sha256 : 3ec890a8f7e5a69d76
 python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC
   
 python3-xml-3.14.5-2.ph5.x86_64.rpm | size : 108K , sha256 : 253088d96a396659eb9455a48e22726dece888803f7cf62b2d1d8bac30356990 , build time : Tue, 16 Jun 2026 14:14:53 UTC
+  
+python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
   
 python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
   
@@ -105,5 +107,3 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175007.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 456K , sha256 : 963182cbb5f5996e989957ec585720392e2785556187feebf8a278c8a1ad5947 , build time : Tue, 16 Jun 2026 13:21:56 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175007.ph5.x86_64.rpm | size : 12K , sha256 : 008903b51abff80f5cf24a6b569bd2704d714a67547a288d771d274d298c007e , build time : Tue, 16 Jun 2026 13:21:56 UTC
-  
-python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC

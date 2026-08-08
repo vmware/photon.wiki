@@ -27,7 +27,7 @@ httpd - ['[BDSA-2026-9130](https://nvd.nist.gov/vuln/detail/BDSA-2026-9130)']
 
 ### Important
   
-httpd - ['[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)', '[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)']
+httpd - ['[BDSA-2026-9418](https://nvd.nist.gov/vuln/detail/BDSA-2026-9418)', '[CVE-2026-23918](https://nvd.nist.gov/vuln/detail/CVE-2026-23918)']
 
 ## Solution
   

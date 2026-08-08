@@ -29,7 +29,7 @@ go - ['[CVE-2025-22871](https://nvd.nist.gov/vuln/detail/CVE-2025-22871)', '[CVE
 
 ### Important
   
-linux - ['[CVE-2023-53577](https://nvd.nist.gov/vuln/detail/CVE-2023-53577)', '[CVE-2022-50552](https://nvd.nist.gov/vuln/detail/CVE-2022-50552)', '[CVE-2023-53596](https://nvd.nist.gov/vuln/detail/CVE-2023-53596)']
+linux - ['[CVE-2022-50552](https://nvd.nist.gov/vuln/detail/CVE-2022-50552)', '[CVE-2023-53577](https://nvd.nist.gov/vuln/detail/CVE-2023-53577)', '[CVE-2023-53596](https://nvd.nist.gov/vuln/detail/CVE-2023-53596)']
   
 vim - ['[CVE-2026-26269](https://nvd.nist.gov/vuln/detail/CVE-2026-26269)']
 

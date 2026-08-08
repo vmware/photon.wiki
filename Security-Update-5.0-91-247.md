@@ -27,7 +27,7 @@ ruby - ['[CVE-2024-27280](https://nvd.nist.gov/vuln/detail/CVE-2024-27280)']
 
 ### Moderate
   
-ruby - ['[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)', '[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)']
+ruby - ['[CVE-2023-28755](https://nvd.nist.gov/vuln/detail/CVE-2023-28755)', '[CVE-2023-36617](https://nvd.nist.gov/vuln/detail/CVE-2023-36617)']
 
 ## Solution
   

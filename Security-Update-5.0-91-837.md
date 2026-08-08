@@ -27,7 +27,7 @@ cups - ['[CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980)', '[C
 
 ### Moderate
   
-cups - ['[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)', '[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)', '[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)', '[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)']
+cups - ['[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)', '[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)', '[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)', '[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)']
 
 ## Solution
   

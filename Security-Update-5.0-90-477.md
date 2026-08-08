@@ -23,7 +23,7 @@ Updates of ['grub2'] packages of Photon OS have been released.
 
 ### Important
   
-grub2 - ['[CVE-2024-56737](https://nvd.nist.gov/vuln/detail/CVE-2024-56737)', '[CVE-2025-1125](https://nvd.nist.gov/vuln/detail/CVE-2025-1125)', '[CVE-2025-0624](https://nvd.nist.gov/vuln/detail/CVE-2025-0624)', '[CVE-2025-0678](https://nvd.nist.gov/vuln/detail/CVE-2025-0678)', '[CVE-2024-45782](https://nvd.nist.gov/vuln/detail/CVE-2024-45782)', '[CVE-2025-0689](https://nvd.nist.gov/vuln/detail/CVE-2025-0689)']
+grub2 - ['[CVE-2025-0689](https://nvd.nist.gov/vuln/detail/CVE-2025-0689)', '[CVE-2025-0678](https://nvd.nist.gov/vuln/detail/CVE-2025-0678)', '[CVE-2024-45782](https://nvd.nist.gov/vuln/detail/CVE-2024-45782)', '[CVE-2024-56737](https://nvd.nist.gov/vuln/detail/CVE-2024-56737)', '[CVE-2025-0624](https://nvd.nist.gov/vuln/detail/CVE-2025-0624)', '[CVE-2025-1125](https://nvd.nist.gov/vuln/detail/CVE-2025-1125)']
 
 ## Solution
   

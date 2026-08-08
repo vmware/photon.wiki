@@ -23,7 +23,7 @@ Updates of ['dotnet-runtime'] packages of Photon OS have been released.
 
 ### Important
   
-dotnet-runtime - ['[CVE-2026-21218](https://nvd.nist.gov/vuln/detail/CVE-2026-21218)', '[CVE-2025-55247](https://nvd.nist.gov/vuln/detail/CVE-2025-55247)']
+dotnet-runtime - ['[CVE-2025-55247](https://nvd.nist.gov/vuln/detail/CVE-2025-55247)', '[CVE-2026-21218](https://nvd.nist.gov/vuln/detail/CVE-2026-21218)']
 
 ## Solution
   

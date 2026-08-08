@@ -18,18 +18,18 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['python3-urllib3', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'python3-urllib3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-python3-urllib3 - ['[CVE-2025-66471](https://nvd.nist.gov/vuln/detail/CVE-2025-66471)']
+linux-esx - ['[CVE-2025-71116](https://nvd.nist.gov/vuln/detail/CVE-2025-71116)', '[CVE-2025-68817](https://nvd.nist.gov/vuln/detail/CVE-2025-68817)', '[CVE-2025-68806](https://nvd.nist.gov/vuln/detail/CVE-2025-68806)', '[CVE-2025-68325](https://nvd.nist.gov/vuln/detail/CVE-2025-68325)', '[CVE-2025-68813](https://nvd.nist.gov/vuln/detail/CVE-2025-68813)', '[CVE-2025-68799](https://nvd.nist.gov/vuln/detail/CVE-2025-68799)', '[CVE-2025-68803](https://nvd.nist.gov/vuln/detail/CVE-2025-68803)', '[CVE-2025-68783](https://nvd.nist.gov/vuln/detail/CVE-2025-68783)', '[CVE-2025-68369](https://nvd.nist.gov/vuln/detail/CVE-2025-68369)']
   
-linux-esx - ['[CVE-2025-68799](https://nvd.nist.gov/vuln/detail/CVE-2025-68799)', '[CVE-2025-68325](https://nvd.nist.gov/vuln/detail/CVE-2025-68325)', '[CVE-2025-68803](https://nvd.nist.gov/vuln/detail/CVE-2025-68803)', '[CVE-2025-68369](https://nvd.nist.gov/vuln/detail/CVE-2025-68369)', '[CVE-2025-71116](https://nvd.nist.gov/vuln/detail/CVE-2025-71116)', '[CVE-2025-68783](https://nvd.nist.gov/vuln/detail/CVE-2025-68783)', '[CVE-2025-68817](https://nvd.nist.gov/vuln/detail/CVE-2025-68817)', '[CVE-2025-68806](https://nvd.nist.gov/vuln/detail/CVE-2025-68806)', '[CVE-2025-68813](https://nvd.nist.gov/vuln/detail/CVE-2025-68813)']
+python3-urllib3 - ['[CVE-2025-66471](https://nvd.nist.gov/vuln/detail/CVE-2025-66471)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2025-71127](https://nvd.nist.gov/vuln/detail/CVE-2025-71127)', '[CVE-2025-68776](https://nvd.nist.gov/vuln/detail/CVE-2025-68776)', '[CVE-2025-71149](https://nvd.nist.gov/vuln/detail/CVE-2025-71149)', '[CVE-2025-71147](https://nvd.nist.gov/vuln/detail/CVE-2025-71147)', '[CVE-2025-71120](https://nvd.nist.gov/vuln/detail/CVE-2025-71120)', '[CVE-2025-71150](https://nvd.nist.gov/vuln/detail/CVE-2025-71150)', '[CVE-2025-71154](https://nvd.nist.gov/vuln/detail/CVE-2025-71154)']
+linux-esx - ['[CVE-2025-71149](https://nvd.nist.gov/vuln/detail/CVE-2025-71149)', '[CVE-2025-71147](https://nvd.nist.gov/vuln/detail/CVE-2025-71147)', '[CVE-2025-71120](https://nvd.nist.gov/vuln/detail/CVE-2025-71120)', '[CVE-2025-68776](https://nvd.nist.gov/vuln/detail/CVE-2025-68776)', '[CVE-2025-71127](https://nvd.nist.gov/vuln/detail/CVE-2025-71127)', '[CVE-2025-71150](https://nvd.nist.gov/vuln/detail/CVE-2025-71150)', '[CVE-2025-71154](https://nvd.nist.gov/vuln/detail/CVE-2025-71154)']
 
 ## Solution
   
@@ -37,8 +37,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-python3-urllib3-1.26.19-5.ph5.noarch.rpm | size : 268K , sha256 : 345662217fb4a43b6c78bdf02ac655b9a7bc3fe2adbda8f3ad797d92e581e755 , build time : Fri, 16 Jan 2026 07:53:16 UTC
   
 linux-esx-6.1.160-1.ph5.x86_64.rpm | size : 17M , sha256 : dbca1d644c29dfe8cdcf8d151b818589b28c0f60b606c99dff3765f7f89e0b72 , build time : Fri, 16 Jan 2026 07:54:35 UTC
   
@@ -65,3 +63,5 @@ linux-esx-drivers-intel-i40e-debuginfo-2.22.18-9.0601160001.ph5.x86_64.rpm | siz
 linux-esx-drivers-intel-iavf-debuginfo-4.9.5-8.0601160001.ph5.x86_64.rpm | size : 1.5M , sha256 : 118048e660d1363c86f4621e6884eeb4287a1b3ce1179cd657e6a85ca0f6f1dd , build time : Fri, 16 Jan 2026 08:32:01 UTC
   
 linux-esx-drivers-intel-ice-debuginfo-1.13.7-8.0601160001.ph5.x86_64.rpm | size : 8.9M , sha256 : edce4443a2f9a3dd28f3b8725a0a8c27ea9f6075af76099037d86b7da299a775 , build time : Fri, 16 Jan 2026 08:33:32 UTC
+  
+python3-urllib3-1.26.19-5.ph5.noarch.rpm | size : 268K , sha256 : 345662217fb4a43b6c78bdf02ac655b9a7bc3fe2adbda8f3ad797d92e581e755 , build time : Fri, 16 Jan 2026 07:53:16 UTC

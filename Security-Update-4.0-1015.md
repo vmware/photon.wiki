@@ -23,9 +23,9 @@ Updates of ['gstreamer', 'gst-plugins-bad'] packages of Photon OS have been rele
 
 ### Important
   
-gstreamer - ['[CVE-2026-3082](https://nvd.nist.gov/vuln/detail/CVE-2026-3082)', '[CVE-2026-3086](https://nvd.nist.gov/vuln/detail/CVE-2026-3086)', '[CVE-2026-3081](https://nvd.nist.gov/vuln/detail/CVE-2026-3081)', '[CVE-2026-3084](https://nvd.nist.gov/vuln/detail/CVE-2026-3084)', '[CVE-2026-2923](https://nvd.nist.gov/vuln/detail/CVE-2026-2923)']
+gstreamer - ['[CVE-2026-3082](https://nvd.nist.gov/vuln/detail/CVE-2026-3082)', '[CVE-2026-2923](https://nvd.nist.gov/vuln/detail/CVE-2026-2923)', '[CVE-2026-3081](https://nvd.nist.gov/vuln/detail/CVE-2026-3081)', '[CVE-2026-3084](https://nvd.nist.gov/vuln/detail/CVE-2026-3084)', '[CVE-2026-3086](https://nvd.nist.gov/vuln/detail/CVE-2026-3086)']
   
-gst-plugins-bad - ['[CVE-2026-3082](https://nvd.nist.gov/vuln/detail/CVE-2026-3082)', '[CVE-2026-3086](https://nvd.nist.gov/vuln/detail/CVE-2026-3086)', '[CVE-2026-3081](https://nvd.nist.gov/vuln/detail/CVE-2026-3081)', '[CVE-2026-3084](https://nvd.nist.gov/vuln/detail/CVE-2026-3084)', '[CVE-2026-2923](https://nvd.nist.gov/vuln/detail/CVE-2026-2923)']
+gst-plugins-bad - ['[CVE-2026-3082](https://nvd.nist.gov/vuln/detail/CVE-2026-3082)', '[CVE-2026-2923](https://nvd.nist.gov/vuln/detail/CVE-2026-2923)', '[CVE-2026-3081](https://nvd.nist.gov/vuln/detail/CVE-2026-3081)', '[CVE-2026-3084](https://nvd.nist.gov/vuln/detail/CVE-2026-3084)', '[CVE-2026-3086](https://nvd.nist.gov/vuln/detail/CVE-2026-3086)']
 
 ## Solution
   

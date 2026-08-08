@@ -31,7 +31,7 @@ nodejs - ['[CVE-2026-21717](https://nvd.nist.gov/vuln/detail/CVE-2026-21717)', '
 
 ### Low
   
-nodejs - ['[CVE-2026-21716](https://nvd.nist.gov/vuln/detail/CVE-2026-21716)', '[CVE-2026-21715](https://nvd.nist.gov/vuln/detail/CVE-2026-21715)']
+nodejs - ['[CVE-2026-21715](https://nvd.nist.gov/vuln/detail/CVE-2026-21715)', '[CVE-2026-21716](https://nvd.nist.gov/vuln/detail/CVE-2026-21716)']
 
 ## Solution
   
