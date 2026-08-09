@@ -18,30 +18,28 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['rubygem-faraday', 'postgresql15', 'postgresql14'] packages of Photon OS have been released.
+Updates of ['postgresql15', 'postgresql14', 'rubygem-faraday'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-postgresql15 - ['[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)']
+postgresql15 - ['[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)']
   
-postgresql14 - ['[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)']
+postgresql14 - ['[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)']
 
 ### Moderate
-  
-rubygem-faraday - ['[CVE-2026-25765](https://nvd.nist.gov/vuln/detail/CVE-2026-25765)']
   
 postgresql15 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
   
 postgresql14 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
+  
+rubygem-faraday - ['[CVE-2026-25765](https://nvd.nist.gov/vuln/detail/CVE-2026-25765)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-rubygem-faraday-2.14.1-1.ph5.x86_64.rpm | size : 152K , sha256 : 0f47687524e8a917f2d485824fa6d2e5da7b68e80b84c44a145121ffce71f980 , build time : Fri, 13 Feb 2026 17:52:05 UTC
   
 postgresql15-15.16-1.ph5.x86_64.rpm | size : 12K , sha256 : 03116ac7815c301df4e4ac9c0da31c2ee496f717d1c0a21e0bba7877c25d1511 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
@@ -90,3 +88,5 @@ postgresql14-plpython3-14.21-1.ph5.x86_64.rpm | size : 76K , sha256 : 6dad705ba5
 postgresql14-pltcl-14.21-1.ph5.x86_64.rpm | size : 44K , sha256 : 12b4c0038f8dbf58f43310d48586a1666ecd9f5a6019ea4f6c10113489baf444 , build time : Fri, 13 Feb 2026 17:52:22 UTC
   
 postgresql14-server-14.21-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 45db4666b55912d8730e4f591e6c03536d006512789c41730f877e9d98dafa41 , build time : Fri, 13 Feb 2026 17:52:22 UTC
+  
+rubygem-faraday-2.14.1-1.ph5.x86_64.rpm | size : 152K , sha256 : 0f47687524e8a917f2d485824fa6d2e5da7b68e80b84c44a145121ffce71f980 , build time : Fri, 13 Feb 2026 17:52:05 UTC

@@ -23,7 +23,7 @@ Updates of ['coredns'] packages of Photon OS have been released.
 
 ### Important
   
-coredns - ['[CVE-2025-58063](https://nvd.nist.gov/vuln/detail/CVE-2025-58063)', '[CVE-2025-47950](https://nvd.nist.gov/vuln/detail/CVE-2025-47950)', '[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
+coredns - ['[CVE-2025-47950](https://nvd.nist.gov/vuln/detail/CVE-2025-47950)', '[CVE-2025-58063](https://nvd.nist.gov/vuln/detail/CVE-2025-58063)', '[CVE-2026-26018](https://nvd.nist.gov/vuln/detail/CVE-2026-26018)']
 
 ## Solution
   

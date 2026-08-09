@@ -23,7 +23,7 @@ Updates of ['go'] packages of Photon OS have been released.
 
 ### Important
   
-go - ['[BDSA-2026-9538](https://nvd.nist.gov/vuln/detail/BDSA-2026-9538)', '[BDSA-2026-9517](https://nvd.nist.gov/vuln/detail/BDSA-2026-9517)', '[BDSA-2026-9537](https://nvd.nist.gov/vuln/detail/BDSA-2026-9537)']
+go - ['[BDSA-2026-9537](https://nvd.nist.gov/vuln/detail/BDSA-2026-9537)', '[BDSA-2026-9538](https://nvd.nist.gov/vuln/detail/BDSA-2026-9538)', '[BDSA-2026-9517](https://nvd.nist.gov/vuln/detail/BDSA-2026-9517)']
 
 ### Moderate
   

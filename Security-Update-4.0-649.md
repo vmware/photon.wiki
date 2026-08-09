@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0649
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Critical']
   
 Issue date      : 2024-07-10
   
@@ -21,7 +21,7 @@ Affected Release: 4.0
 Updates of ['linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 linux - ['[CVE-2022-48666](https://nvd.nist.gov/vuln/detail/CVE-2022-48666)']
   
