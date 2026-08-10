@@ -27,7 +27,7 @@ openssl - ['[CVE-2026-31789](https://nvd.nist.gov/vuln/detail/CVE-2026-31789)']
 
 ### Important
   
-openssl - ['[CVE-2026-31790](https://nvd.nist.gov/vuln/detail/CVE-2026-31790)', '[CVE-2026-28388](https://nvd.nist.gov/vuln/detail/CVE-2026-28388)', '[CVE-2026-28389](https://nvd.nist.gov/vuln/detail/CVE-2026-28389)', '[CVE-2026-28390](https://nvd.nist.gov/vuln/detail/CVE-2026-28390)']
+openssl - ['[CVE-2026-28388](https://nvd.nist.gov/vuln/detail/CVE-2026-28388)', '[CVE-2026-28389](https://nvd.nist.gov/vuln/detail/CVE-2026-28389)', '[CVE-2026-31790](https://nvd.nist.gov/vuln/detail/CVE-2026-31790)', '[CVE-2026-28390](https://nvd.nist.gov/vuln/detail/CVE-2026-28390)']
 
 ## Solution
   

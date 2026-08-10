@@ -23,17 +23,17 @@ Updates of ['nodejs', 'rubygem-msgpack'] packages of Photon OS have been release
 
 ### Important
   
-nodejs - ['[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)', '[BDSA-2026-24486](https://nvd.nist.gov/vuln/detail/BDSA-2026-24486)', '[BDSA-2026-24567](https://nvd.nist.gov/vuln/detail/BDSA-2026-24567)']
+nodejs - ['[BDSA-2026-24486](https://nvd.nist.gov/vuln/detail/BDSA-2026-24486)', '[BDSA-2026-24567](https://nvd.nist.gov/vuln/detail/BDSA-2026-24567)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)']
 
 ### Moderate
   
-nodejs - ['[CVE-2026-56850](https://nvd.nist.gov/vuln/detail/CVE-2026-56850)', '[BDSA-2026-24606](https://nvd.nist.gov/vuln/detail/BDSA-2026-24606)', '[BDSA-2026-24572](https://nvd.nist.gov/vuln/detail/BDSA-2026-24572)']
+nodejs - ['[BDSA-2026-24572](https://nvd.nist.gov/vuln/detail/BDSA-2026-24572)', '[BDSA-2026-24606](https://nvd.nist.gov/vuln/detail/BDSA-2026-24606)', '[CVE-2026-56850](https://nvd.nist.gov/vuln/detail/CVE-2026-56850)']
   
 rubygem-msgpack - ['[CVE-2026-54522](https://nvd.nist.gov/vuln/detail/CVE-2026-54522)']
 
 ### Low
   
-nodejs - ['[CVE-2026-56847](https://nvd.nist.gov/vuln/detail/CVE-2026-56847)', '[CVE-2026-58039](https://nvd.nist.gov/vuln/detail/CVE-2026-58039)']
+nodejs - ['[CVE-2026-58039](https://nvd.nist.gov/vuln/detail/CVE-2026-58039)', '[CVE-2026-56847](https://nvd.nist.gov/vuln/detail/CVE-2026-56847)']
 
 ## Solution
   

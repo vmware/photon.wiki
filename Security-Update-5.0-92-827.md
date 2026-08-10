@@ -23,7 +23,7 @@ Updates of ['jq'] packages of Photon OS have been released.
 
 ### Important
   
-jq - ['[CVE-2026-40164](https://nvd.nist.gov/vuln/detail/CVE-2026-40164)', '[CVE-2026-32316](https://nvd.nist.gov/vuln/detail/CVE-2026-32316)']
+jq - ['[CVE-2026-32316](https://nvd.nist.gov/vuln/detail/CVE-2026-32316)', '[CVE-2026-40164](https://nvd.nist.gov/vuln/detail/CVE-2026-40164)']
 
 ## Solution
   
