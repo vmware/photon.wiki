@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux', 'linux-rt', 'libtiff'] packages of Photon OS h
 
 ### Moderate
   
-linux-esx - ['[CVE-2024-56703](https://nvd.nist.gov/vuln/detail/CVE-2024-56703)', '[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)', '[CVE-2024-56729](https://nvd.nist.gov/vuln/detail/CVE-2024-56729)', '[CVE-2024-56647](https://nvd.nist.gov/vuln/detail/CVE-2024-56647)']
+linux-esx - ['[CVE-2024-56647](https://nvd.nist.gov/vuln/detail/CVE-2024-56647)', '[CVE-2024-56703](https://nvd.nist.gov/vuln/detail/CVE-2024-56703)', '[CVE-2024-56729](https://nvd.nist.gov/vuln/detail/CVE-2024-56729)', '[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)']
   
-linux - ['[CVE-2024-56703](https://nvd.nist.gov/vuln/detail/CVE-2024-56703)', '[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)', '[CVE-2024-56729](https://nvd.nist.gov/vuln/detail/CVE-2024-56729)', '[CVE-2024-56647](https://nvd.nist.gov/vuln/detail/CVE-2024-56647)']
+linux - ['[CVE-2024-56647](https://nvd.nist.gov/vuln/detail/CVE-2024-56647)', '[CVE-2024-56703](https://nvd.nist.gov/vuln/detail/CVE-2024-56703)', '[CVE-2024-56729](https://nvd.nist.gov/vuln/detail/CVE-2024-56729)', '[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)']
   
 linux-rt - ['[CVE-2024-38557](https://nvd.nist.gov/vuln/detail/CVE-2024-38557)']
   

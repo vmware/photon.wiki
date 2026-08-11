@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'python3', 'vim'] packages of Photon OS have been released.
+Updates of ['linux', 'vim', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,13 +29,13 @@ python3 - ['[CVE-2026-11940](https://nvd.nist.gov/vuln/detail/CVE-2026-11940)']
   
 linux - ['[CVE-2026-46116](https://nvd.nist.gov/vuln/detail/CVE-2026-46116)']
   
-python3 - ['[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)', '[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)']
+vim - ['[CVE-2026-52858](https://nvd.nist.gov/vuln/detail/CVE-2026-52858)', '[CVE-2026-55895](https://nvd.nist.gov/vuln/detail/CVE-2026-55895)', '[CVE-2026-47162](https://nvd.nist.gov/vuln/detail/CVE-2026-47162)', '[CVE-2026-52859](https://nvd.nist.gov/vuln/detail/CVE-2026-52859)', '[CVE-2026-39881](https://nvd.nist.gov/vuln/detail/CVE-2026-39881)', '[CVE-2026-52860](https://nvd.nist.gov/vuln/detail/CVE-2026-52860)', '[CVE-2026-55693](https://nvd.nist.gov/vuln/detail/CVE-2026-55693)']
   
-vim - ['[CVE-2026-47162](https://nvd.nist.gov/vuln/detail/CVE-2026-47162)', '[CVE-2026-52860](https://nvd.nist.gov/vuln/detail/CVE-2026-52860)', '[CVE-2026-55693](https://nvd.nist.gov/vuln/detail/CVE-2026-55693)', '[CVE-2026-52859](https://nvd.nist.gov/vuln/detail/CVE-2026-52859)', '[CVE-2026-55895](https://nvd.nist.gov/vuln/detail/CVE-2026-55895)', '[CVE-2026-39881](https://nvd.nist.gov/vuln/detail/CVE-2026-39881)', '[CVE-2026-52858](https://nvd.nist.gov/vuln/detail/CVE-2026-52858)']
+python3 - ['[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)', '[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)']
 
 ### Moderate
   
-vim - ['[CVE-2026-44656](https://nvd.nist.gov/vuln/detail/CVE-2026-44656)', '[BDSA-2026-14567](https://nvd.nist.gov/vuln/detail/BDSA-2026-14567)', '[CVE-2026-57451](https://nvd.nist.gov/vuln/detail/CVE-2026-57451)', '[CVE-2026-41411](https://nvd.nist.gov/vuln/detail/CVE-2026-41411)', '[CVE-2026-42307](https://nvd.nist.gov/vuln/detail/CVE-2026-42307)', '[CVE-2026-47167](https://nvd.nist.gov/vuln/detail/CVE-2026-47167)', '[CVE-2026-55892](https://nvd.nist.gov/vuln/detail/CVE-2026-55892)', '[CVE-2026-45130](https://nvd.nist.gov/vuln/detail/CVE-2026-45130)']
+vim - ['[CVE-2026-45130](https://nvd.nist.gov/vuln/detail/CVE-2026-45130)', '[CVE-2026-42307](https://nvd.nist.gov/vuln/detail/CVE-2026-42307)', '[CVE-2026-47167](https://nvd.nist.gov/vuln/detail/CVE-2026-47167)', '[CVE-2026-57451](https://nvd.nist.gov/vuln/detail/CVE-2026-57451)', '[CVE-2026-44656](https://nvd.nist.gov/vuln/detail/CVE-2026-44656)', '[CVE-2026-41411](https://nvd.nist.gov/vuln/detail/CVE-2026-41411)', '[CVE-2026-55892](https://nvd.nist.gov/vuln/detail/CVE-2026-55892)', '[BDSA-2026-14567](https://nvd.nist.gov/vuln/detail/BDSA-2026-14567)']
 
 ## Solution
   
@@ -74,6 +74,10 @@ linux-secure-docs-5.10.258-8.ph4.x86_64.rpm | size : 7.9M , sha256 : 71736a86105
   
 linux-tools-5.10.258-8.ph4.x86_64.rpm | size : 1.7M , sha256 : 148df7c99a58b4533a60fe929a39af070b7f67cfd9b2d74c9ac3135945686c02 , build time : Thu, 02 Jul 2026 09:57:44 UTC
   
+vim-9.2.0670-1.ph4.x86_64.rpm | size : 1.8M , sha256 : 71f9e666a4aff06ff88d76183ec67e913ad0fd96d352e2f3817a63649ca4fdaa , build time : Thu, 02 Jul 2026 09:50:31 UTC
+  
+vim-extra-9.2.0670-1.ph4.x86_64.rpm | size : 8.2M , sha256 : 7ff205ad5d6b7404e5d80ee87114e3edc300343bf650765e9e55d5473a9ced18 , build time : Thu, 02 Jul 2026 09:50:31 UTC
+  
 python3-3.10.20-3.ph4.x86_64.rpm | size : 1.4M , sha256 : 174c725a51904d393d4df7598d31dbc992de04310961b256183272b8af76edef , build time : Thu, 02 Jul 2026 09:50:32 UTC
   
 python3-curses-3.10.20-3.ph4.x86_64.rpm | size : 64K , sha256 : f66c960db074b3ffc6ed573b516148d4df3901fa0a6898a076f9a4db09721e56 , build time : Thu, 02 Jul 2026 09:50:32 UTC
@@ -89,7 +93,3 @@ python3-test-3.10.20-3.ph4.x86_64.rpm | size : 3.2M , sha256 : ddd220892fd681623
 python3-tools-3.10.20-3.ph4.x86_64.rpm | size : 152K , sha256 : 949c4aee738d6b2270b92507be4bc951288d8d26de25f515a4968a351672dab9 , build time : Thu, 02 Jul 2026 09:50:32 UTC
   
 python3-xml-3.10.20-3.ph4.x86_64.rpm | size : 100K , sha256 : 79738bcff0e106288de9913abfe955ba242493736a06be0912d74f33c8998175 , build time : Thu, 02 Jul 2026 09:50:32 UTC
-  
-vim-9.2.0670-1.ph4.x86_64.rpm | size : 1.8M , sha256 : 71f9e666a4aff06ff88d76183ec67e913ad0fd96d352e2f3817a63649ca4fdaa , build time : Thu, 02 Jul 2026 09:50:31 UTC
-  
-vim-extra-9.2.0670-1.ph4.x86_64.rpm | size : 8.2M , sha256 : 7ff205ad5d6b7404e5d80ee87114e3edc300343bf650765e9e55d5473a9ced18 , build time : Thu, 02 Jul 2026 09:50:31 UTC

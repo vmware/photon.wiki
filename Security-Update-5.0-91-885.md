@@ -23,13 +23,13 @@ Updates of ['jq', 'rsync', 'util-linux'] packages of Photon OS have been release
 
 ### Important
   
-rsync - ['[CVE-2026-29518](https://nvd.nist.gov/vuln/detail/CVE-2026-29518)', '[CVE-2026-43618](https://nvd.nist.gov/vuln/detail/CVE-2026-43618)']
+rsync - ['[CVE-2026-43618](https://nvd.nist.gov/vuln/detail/CVE-2026-43618)', '[CVE-2026-29518](https://nvd.nist.gov/vuln/detail/CVE-2026-29518)']
 
 ### Moderate
   
-jq - ['[CVE-2026-43894](https://nvd.nist.gov/vuln/detail/CVE-2026-43894)', '[CVE-2026-41257](https://nvd.nist.gov/vuln/detail/CVE-2026-41257)', '[CVE-2026-44777](https://nvd.nist.gov/vuln/detail/CVE-2026-44777)', '[BDSA-2026-8472](https://nvd.nist.gov/vuln/detail/BDSA-2026-8472)', '[CVE-2026-43896](https://nvd.nist.gov/vuln/detail/CVE-2026-43896)', '[CVE-2026-43895](https://nvd.nist.gov/vuln/detail/CVE-2026-43895)', '[CVE-2026-41256](https://nvd.nist.gov/vuln/detail/CVE-2026-41256)', '[CVE-2026-40612](https://nvd.nist.gov/vuln/detail/CVE-2026-40612)']
+jq - ['[BDSA-2026-8472](https://nvd.nist.gov/vuln/detail/BDSA-2026-8472)', '[CVE-2026-41257](https://nvd.nist.gov/vuln/detail/CVE-2026-41257)', '[CVE-2026-43895](https://nvd.nist.gov/vuln/detail/CVE-2026-43895)', '[CVE-2026-43894](https://nvd.nist.gov/vuln/detail/CVE-2026-43894)', '[CVE-2026-44777](https://nvd.nist.gov/vuln/detail/CVE-2026-44777)', '[CVE-2026-41256](https://nvd.nist.gov/vuln/detail/CVE-2026-41256)', '[CVE-2026-40612](https://nvd.nist.gov/vuln/detail/CVE-2026-40612)', '[CVE-2026-43896](https://nvd.nist.gov/vuln/detail/CVE-2026-43896)']
   
-rsync - ['[CVE-2026-43619](https://nvd.nist.gov/vuln/detail/CVE-2026-43619)', '[CVE-2026-43620](https://nvd.nist.gov/vuln/detail/CVE-2026-43620)', '[CVE-2025-10158](https://nvd.nist.gov/vuln/detail/CVE-2025-10158)', '[CVE-2026-43617](https://nvd.nist.gov/vuln/detail/CVE-2026-43617)']
+rsync - ['[CVE-2026-43619](https://nvd.nist.gov/vuln/detail/CVE-2026-43619)', '[CVE-2026-43620](https://nvd.nist.gov/vuln/detail/CVE-2026-43620)', '[CVE-2026-43617](https://nvd.nist.gov/vuln/detail/CVE-2026-43617)', '[CVE-2025-10158](https://nvd.nist.gov/vuln/detail/CVE-2025-10158)']
   
 util-linux - ['[CVE-2026-3184](https://nvd.nist.gov/vuln/detail/CVE-2026-3184)']
 

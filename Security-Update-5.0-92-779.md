@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux-esx - ['[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)', '[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)']
+linux-esx - ['[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)', '[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)']
   
-linux - ['[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)', '[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)']
+linux - ['[CVE-2026-23235](https://nvd.nist.gov/vuln/detail/CVE-2026-23235)', '[CVE-2025-71238](https://nvd.nist.gov/vuln/detail/CVE-2025-71238)', '[CVE-2026-23234](https://nvd.nist.gov/vuln/detail/CVE-2026-23234)']
 
 ## Solution
   

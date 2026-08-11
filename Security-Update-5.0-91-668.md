@@ -23,7 +23,7 @@ Updates of ['iputils'] packages of Photon OS have been released.
 
 ### Moderate
   
-iputils - ['[CVE-2025-48964](https://nvd.nist.gov/vuln/detail/CVE-2025-48964)', '[CVE-2025-47268](https://nvd.nist.gov/vuln/detail/CVE-2025-47268)']
+iputils - ['[CVE-2025-47268](https://nvd.nist.gov/vuln/detail/CVE-2025-47268)', '[CVE-2025-48964](https://nvd.nist.gov/vuln/detail/CVE-2025-48964)']
 
 ## Solution
   
