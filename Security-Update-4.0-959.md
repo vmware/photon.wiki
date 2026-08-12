@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'ImageMagick', 'libtiff'] packages of Photon OS have been released.
+Updates of ['libtiff', 'linux', 'ImageMagick'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -45,6 +45,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+libtiff-4.5.1-10.ph4.x86_64.rpm | size : 380K , sha256 : 0269a39ff56d6b10583f169ffe0cfb37b7f436969fec068fa51960b14dfb466c , build time : Mon, 09 Feb 2026 14:48:51 UTC
+  
+libtiff-devel-4.5.1-10.ph4.x86_64.rpm | size : 856K , sha256 : 4fedaaa511b9e0faacca7d14912d4faccab9033dbbfd5211a994c937f6b90da5 , build time : Mon, 09 Feb 2026 14:48:51 UTC
   
 linux-5.10.248-1.ph4.x86_64.rpm | size : 32M , sha256 : b277b458ee3ac8f0a12ba60dbc5bc3bf83fb26b6badbbd7af5ad99d62c4ffcb4 , build time : Mon, 09 Feb 2026 15:43:59 UTC
   
@@ -87,7 +91,3 @@ ImageMagick-devel-7.1.2.13-1.ph4.x86_64.rpm | size : 92K , sha256 : 1b11f05a9b92
 ImageMagick-doc-7.1.2.13-1.ph4.x86_64.rpm | size : 5.9M , sha256 : db1b9d2fd11d263d96b40a06de239decd3bb7b01aee3548971de7d37ae4807c7 , build time : Mon, 09 Feb 2026 14:48:51 UTC
   
 ImageMagick-libs-7.1.2.13-1.ph4.x86_64.rpm | size : 1.8M , sha256 : b2778161f0020adeba72178fae6e510dacc54641c40378d8ff0b1ade1a8dc4a9 , build time : Mon, 09 Feb 2026 14:48:51 UTC
-  
-libtiff-4.5.1-10.ph4.x86_64.rpm | size : 380K , sha256 : 0269a39ff56d6b10583f169ffe0cfb37b7f436969fec068fa51960b14dfb466c , build time : Mon, 09 Feb 2026 14:48:51 UTC
-  
-libtiff-devel-4.5.1-10.ph4.x86_64.rpm | size : 856K , sha256 : 4fedaaa511b9e0faacca7d14912d4faccab9033dbbfd5211a994c937f6b90da5 , build time : Mon, 09 Feb 2026 14:48:51 UTC

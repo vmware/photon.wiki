@@ -23,7 +23,7 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 
 ### Important
   
-bindutils - ['[CVE-2025-40780](https://nvd.nist.gov/vuln/detail/CVE-2025-40780)', '[CVE-2025-8677](https://nvd.nist.gov/vuln/detail/CVE-2025-8677)', '[CVE-2025-40778](https://nvd.nist.gov/vuln/detail/CVE-2025-40778)']
+bindutils - ['[CVE-2025-8677](https://nvd.nist.gov/vuln/detail/CVE-2025-8677)', '[CVE-2025-40778](https://nvd.nist.gov/vuln/detail/CVE-2025-40778)', '[CVE-2025-40780](https://nvd.nist.gov/vuln/detail/CVE-2025-40780)']
 
 ## Solution
   

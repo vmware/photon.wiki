@@ -18,16 +18,16 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'haproxy'] packages of Photon OS have been released.
+Updates of ['haproxy', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-50067](https://nvd.nist.gov/vuln/detail/CVE-2024-50067)', '[CVE-2024-49991](https://nvd.nist.gov/vuln/detail/CVE-2024-49991)', '[CVE-2023-52621](https://nvd.nist.gov/vuln/detail/CVE-2023-52621)', '[CVE-2023-52531](https://nvd.nist.gov/vuln/detail/CVE-2023-52531)']
+linux - ['[CVE-2023-52621](https://nvd.nist.gov/vuln/detail/CVE-2023-52621)', '[CVE-2023-52531](https://nvd.nist.gov/vuln/detail/CVE-2023-52531)', '[CVE-2024-50067](https://nvd.nist.gov/vuln/detail/CVE-2024-50067)', '[CVE-2024-49991](https://nvd.nist.gov/vuln/detail/CVE-2024-49991)']
 
 ### Moderate
   
-haproxy - ['[CVE-2025-32464](https://nvd.nist.gov/vuln/detail/CVE-2025-32464)', '[CVE-2024-53008](https://nvd.nist.gov/vuln/detail/CVE-2024-53008)']
+haproxy - ['[CVE-2024-53008](https://nvd.nist.gov/vuln/detail/CVE-2024-53008)', '[CVE-2025-32464](https://nvd.nist.gov/vuln/detail/CVE-2025-32464)']
 
 ## Solution
   
@@ -35,6 +35,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+haproxy-2.6.15-2.ph4.x86_64.rpm | size : 1.1M , sha256 : e30745313b1e473709eb62e103eaa0de6310b639f45f4e311501d40d4004d771 , build time : Tue, 15 Apr 2025 09:51:52 UTC
+  
+haproxy-doc-2.6.15-2.ph4.x86_64.rpm | size : 384K , sha256 : 8ae9d3e64849c58edb6b1225e87423f265461bb2ef9d0942363cb177594e28ae , build time : Tue, 15 Apr 2025 09:51:52 UTC
   
 linux-5.10.235-5.ph4.x86_64.rpm | size : 32M , sha256 : 0809523cdfa6ecd8a516f2655544ba9028cedd15be7d3316d054f364eec74e03 , build time : Tue, 15 Apr 2025 11:48:14 UTC
   
@@ -77,7 +81,3 @@ linux-secure-devel-5.10.235-5.ph4.x86_64.rpm | size : 12M , sha256 : 0224c38631c
 linux-secure-docs-5.10.235-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 1906389bb1c618f341a5adc244a8ac31008bf7df7b3aa2e967ecfc36f231563d , build time : Tue, 15 Apr 2025 09:52:08 UTC
   
 linux-tools-5.10.235-5.ph4.x86_64.rpm | size : 1.7M , sha256 : 93eba812ff5eb47979ca08000b15d501144a3d41581d850b71c053ceef5a7f2f , build time : Tue, 15 Apr 2025 09:52:09 UTC
-  
-haproxy-2.6.15-2.ph4.x86_64.rpm | size : 1.1M , sha256 : e30745313b1e473709eb62e103eaa0de6310b639f45f4e311501d40d4004d771 , build time : Tue, 15 Apr 2025 09:51:52 UTC
-  
-haproxy-doc-2.6.15-2.ph4.x86_64.rpm | size : 384K , sha256 : 8ae9d3e64849c58edb6b1225e87423f265461bb2ef9d0942363cb177594e28ae , build time : Tue, 15 Apr 2025 09:51:52 UTC

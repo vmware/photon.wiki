@@ -23,7 +23,7 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2025-40247](https://nvd.nist.gov/vuln/detail/CVE-2025-40247)', '[CVE-2023-52586](https://nvd.nist.gov/vuln/detail/CVE-2023-52586)']
+linux - ['[CVE-2023-52586](https://nvd.nist.gov/vuln/detail/CVE-2023-52586)', '[CVE-2025-40247](https://nvd.nist.gov/vuln/detail/CVE-2025-40247)']
 
 ## Solution
   
