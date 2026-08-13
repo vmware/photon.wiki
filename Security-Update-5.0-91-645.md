@@ -29,9 +29,9 @@ linux-esx - ['[CVE-2024-57795](https://nvd.nist.gov/vuln/detail/CVE-2024-57795)'
 
 ### Moderate
   
-linux - ['[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)', '[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)']
+linux - ['[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)', '[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)']
   
-linux-esx - ['[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)', '[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)']
+linux-esx - ['[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)', '[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)']
 
 ## Solution
   

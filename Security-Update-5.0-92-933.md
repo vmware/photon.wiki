@@ -23,7 +23,7 @@ Updates of ['gawk'] packages of Photon OS have been released.
 
 ### Critical
   
-gawk - ['[CVE-2026-40469](https://nvd.nist.gov/vuln/detail/CVE-2026-40469)', '[CVE-2026-40468](https://nvd.nist.gov/vuln/detail/CVE-2026-40468)']
+gawk - ['[CVE-2026-40468](https://nvd.nist.gov/vuln/detail/CVE-2026-40468)', '[CVE-2026-40469](https://nvd.nist.gov/vuln/detail/CVE-2026-40469)']
 
 ## Solution
   

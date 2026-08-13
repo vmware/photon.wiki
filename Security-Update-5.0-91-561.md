@@ -27,7 +27,7 @@ gnutls - ['[CVE-2025-32988](https://nvd.nist.gov/vuln/detail/CVE-2025-32988)', '
 
 ### Moderate
   
-gnutls - ['[CVE-2025-32989](https://nvd.nist.gov/vuln/detail/CVE-2025-32989)', '[CVE-2025-6395](https://nvd.nist.gov/vuln/detail/CVE-2025-6395)']
+gnutls - ['[CVE-2025-6395](https://nvd.nist.gov/vuln/detail/CVE-2025-6395)', '[CVE-2025-32989](https://nvd.nist.gov/vuln/detail/CVE-2025-32989)']
 
 ## Solution
   

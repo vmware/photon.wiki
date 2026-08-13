@@ -29,9 +29,9 @@ linux-esx - ['[CVE-2025-40074](https://nvd.nist.gov/vuln/detail/CVE-2025-40074)'
 
 ### Important
   
-linux - ['[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)', '[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)', '[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)']
+linux - ['[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)', '[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)', '[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)']
   
-linux-esx - ['[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)', '[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)', '[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)']
+linux-esx - ['[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)', '[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)', '[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)']
 
 ### Moderate
   
