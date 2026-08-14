@@ -23,7 +23,7 @@ Updates of ['python3-pip'] packages of Photon OS have been released.
 
 ### Important
   
-python3-pip - ['[CVE-2025-66471](https://nvd.nist.gov/vuln/detail/CVE-2025-66471)', '[CVE-2025-66418](https://nvd.nist.gov/vuln/detail/CVE-2025-66418)', '[CVE-2026-21441](https://nvd.nist.gov/vuln/detail/CVE-2026-21441)']
+python3-pip - ['[CVE-2025-66418](https://nvd.nist.gov/vuln/detail/CVE-2025-66418)', '[CVE-2026-21441](https://nvd.nist.gov/vuln/detail/CVE-2026-21441)', '[CVE-2025-66471](https://nvd.nist.gov/vuln/detail/CVE-2025-66471)']
 
 ## Solution
   

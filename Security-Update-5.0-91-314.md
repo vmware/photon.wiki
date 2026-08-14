@@ -29,7 +29,7 @@ emacs - ['[CVE-2024-39331](https://nvd.nist.gov/vuln/detail/CVE-2024-39331)']
 
 ### Important
   
-httpd - ['[CVE-2024-38472](https://nvd.nist.gov/vuln/detail/CVE-2024-38472)', '[CVE-2024-39573](https://nvd.nist.gov/vuln/detail/CVE-2024-39573)']
+httpd - ['[CVE-2024-39573](https://nvd.nist.gov/vuln/detail/CVE-2024-39573)', '[CVE-2024-38472](https://nvd.nist.gov/vuln/detail/CVE-2024-38472)']
 
 ## Solution
   

@@ -18,14 +18,14 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['linux', 'linux-esx', 'harfbuzz'] packages of Photon OS have been released.
+Updates of ['linux', 'harfbuzz', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-linux - ['[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)']
+linux - ['[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)']
   
-linux-esx - ['[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)']
+linux-esx - ['[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)']
 
 ### Moderate
   
@@ -82,6 +82,10 @@ linux-python3-perf-6.12.96-2.ph5.x86_64.rpm | size : 1.7M , sha256 : 3bb8fa92868
   
 linux-tools-6.12.96-2.ph5.x86_64.rpm | size : 2.4M , sha256 : 93a959e67d88e7b764d629c1cf2605769e247cb59bf822a005832bb14d40f9a6 , build time : Mon, 27 Jul 2026 13:04:31 UTC
   
+harfbuzz-14.2.1-1.ph5.x86_64.rpm | size : 1.3M , sha256 : c2b1e6c327cfb7f52f8f70bd6edc1609bdb5600a94d0a0333f157f3b531eb5fb , build time : Mon, 27 Jul 2026 13:04:00 UTC
+  
+harfbuzz-devel-14.2.1-1.ph5.x86_64.rpm | size : 164K , sha256 : d6484d4f2fc622d276a36843a1113dd7ba503f24cb18c773d7e50c1b96dcf886 , build time : Mon, 27 Jul 2026 13:04:00 UTC
+  
 linux-esx-6.12.96-2.ph5.x86_64.rpm | size : 19M , sha256 : c9e04d4faea185817b2106e78ef56fb590303cdf424f1a2f9dbafabbe5c74327 , build time : Mon, 27 Jul 2026 13:04:21 UTC
   
 linux-esx-devel-6.12.96-2.ph5.x86_64.rpm | size : 13M , sha256 : bf69a803846d3ebac011dfd1819849652eceeec0475305de0c4d98035ef8c467 , build time : Mon, 27 Jul 2026 13:04:21 UTC
@@ -99,7 +103,3 @@ linux-esx-drivers-intel-iavf-docs-4.13.16-1.0612096002.ph5.x86_64.rpm | size : 2
 linux-esx-drivers-intel-ice-2.3.10-1.0612096002.ph5.x86_64.rpm | size : 476K , sha256 : 42d55f7feb0ca0ae24f3c4109f47bc1580ede0c3c510074d41f1b49c63051ebb , build time : Mon, 27 Jul 2026 13:35:28 UTC
   
 linux-esx-drivers-intel-ice-docs-2.3.10-1.0612096002.ph5.x86_64.rpm | size : 52K , sha256 : 66c83cb2fbf3f6a4156edf594dc703333b46a8800b35259473091e32b9a6d190 , build time : Mon, 27 Jul 2026 13:35:28 UTC
-  
-harfbuzz-14.2.1-1.ph5.x86_64.rpm | size : 1.3M , sha256 : c2b1e6c327cfb7f52f8f70bd6edc1609bdb5600a94d0a0333f157f3b531eb5fb , build time : Mon, 27 Jul 2026 13:04:00 UTC
-  
-harfbuzz-devel-14.2.1-1.ph5.x86_64.rpm | size : 164K , sha256 : d6484d4f2fc622d276a36843a1113dd7ba503f24cb18c773d7e50c1b96dcf886 , build time : Mon, 27 Jul 2026 13:04:00 UTC

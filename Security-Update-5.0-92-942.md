@@ -27,7 +27,7 @@ nodejs - ['[BDSA-2026-24567](https://nvd.nist.gov/vuln/detail/BDSA-2026-24567)',
 
 ### Moderate
   
-nodejs - ['[CVE-2026-58040](https://nvd.nist.gov/vuln/detail/CVE-2026-58040)', '[CVE-2026-56850](https://nvd.nist.gov/vuln/detail/CVE-2026-56850)', '[BDSA-2026-24606](https://nvd.nist.gov/vuln/detail/BDSA-2026-24606)', '[BDSA-2026-24572](https://nvd.nist.gov/vuln/detail/BDSA-2026-24572)', '[CVE-2026-58045](https://nvd.nist.gov/vuln/detail/CVE-2026-58045)']
+nodejs - ['[BDSA-2026-24606](https://nvd.nist.gov/vuln/detail/BDSA-2026-24606)', '[CVE-2026-58040](https://nvd.nist.gov/vuln/detail/CVE-2026-58040)', '[CVE-2026-56850](https://nvd.nist.gov/vuln/detail/CVE-2026-56850)', '[CVE-2026-58045](https://nvd.nist.gov/vuln/detail/CVE-2026-58045)', '[BDSA-2026-24572](https://nvd.nist.gov/vuln/detail/BDSA-2026-24572)']
   
 rubygem-msgpack - ['[CVE-2026-54522](https://nvd.nist.gov/vuln/detail/CVE-2026-54522)']
   
@@ -35,7 +35,7 @@ iniparser - ['[CVE-2023-33461](https://nvd.nist.gov/vuln/detail/CVE-2023-33461)'
 
 ### Low
   
-nodejs - ['[CVE-2026-58039](https://nvd.nist.gov/vuln/detail/CVE-2026-58039)', '[CVE-2026-56847](https://nvd.nist.gov/vuln/detail/CVE-2026-56847)', '[CVE-2026-58044](https://nvd.nist.gov/vuln/detail/CVE-2026-58044)']
+nodejs - ['[CVE-2026-58039](https://nvd.nist.gov/vuln/detail/CVE-2026-58039)', '[CVE-2026-58044](https://nvd.nist.gov/vuln/detail/CVE-2026-58044)', '[CVE-2026-56847](https://nvd.nist.gov/vuln/detail/CVE-2026-56847)']
 
 ## Solution
   
