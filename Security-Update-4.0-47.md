@@ -18,28 +18,28 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['salt3', 'linux-secure', 'linux', 'python3-Pygments', 'linux-aws', 'lz4', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['python3-Pygments', 'salt3', 'linux-secure', 'linux', 'linux-aws', 'lz4', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-salt3 - ['[CVE-2021-3197](https://nvd.nist.gov/vuln/detail/CVE-2021-3197)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
+salt3 - ['[CVE-2021-3148](https://nvd.nist.gov/vuln/detail/CVE-2021-3148)', '[CVE-2021-25281](https://nvd.nist.gov/vuln/detail/CVE-2021-25281)', '[CVE-2021-3197](https://nvd.nist.gov/vuln/detail/CVE-2021-3197)', '[CVE-2021-3144](https://nvd.nist.gov/vuln/detail/CVE-2021-3144)', '[CVE-2021-25282](https://nvd.nist.gov/vuln/detail/CVE-2021-25282)', '[CVE-2021-25283](https://nvd.nist.gov/vuln/detail/CVE-2021-25283)']
   
 lz4 - ['[CVE-2021-3520](https://nvd.nist.gov/vuln/detail/CVE-2021-3520)']
 
 ### Important
   
-salt3 - ['[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2021-25315](https://nvd.nist.gov/vuln/detail/CVE-2021-25315)', '[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2021-31607](https://nvd.nist.gov/vuln/detail/CVE-2021-31607)']
+python3-Pygments - ['[CVE-2021-20270](https://nvd.nist.gov/vuln/detail/CVE-2021-20270)', '[CVE-2021-27291](https://nvd.nist.gov/vuln/detail/CVE-2021-27291)']
   
-linux-secure - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)']
+salt3 - ['[CVE-2020-35662](https://nvd.nist.gov/vuln/detail/CVE-2020-35662)', '[CVE-2020-28243](https://nvd.nist.gov/vuln/detail/CVE-2020-28243)', '[CVE-2021-25315](https://nvd.nist.gov/vuln/detail/CVE-2021-25315)', '[CVE-2021-31607](https://nvd.nist.gov/vuln/detail/CVE-2021-31607)']
   
-linux - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-23134](https://nvd.nist.gov/vuln/detail/CVE-2021-23134)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-secure - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)']
   
-python3-Pygments - ['[CVE-2021-27291](https://nvd.nist.gov/vuln/detail/CVE-2021-27291)', '[CVE-2021-20270](https://nvd.nist.gov/vuln/detail/CVE-2021-20270)']
+linux - ['[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-23134](https://nvd.nist.gov/vuln/detail/CVE-2021-23134)']
   
-linux-aws - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)']
+linux-aws - ['[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)']
   
-linux-rt - ['[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)', '[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)']
+linux-rt - ['[CVE-2021-31440](https://nvd.nist.gov/vuln/detail/CVE-2021-31440)', '[CVE-2021-32399](https://nvd.nist.gov/vuln/detail/CVE-2021-32399)', '[CVE-2021-33034](https://nvd.nist.gov/vuln/detail/CVE-2021-33034)']
 
 ### Moderate
   
@@ -47,11 +47,11 @@ salt3 - ['[CVE-2021-25284](https://nvd.nist.gov/vuln/detail/CVE-2021-25284)', '[
   
 linux-secure - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
   
-linux - ['[CVE-2024-36479](https://nvd.nist.gov/vuln/detail/CVE-2024-36479)', '[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)', '[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)']
+linux - ['[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)', '[CVE-2024-36479](https://nvd.nist.gov/vuln/detail/CVE-2024-36479)', '[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
   
 linux-aws - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
   
-linux-rt - ['[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)', '[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)']
+linux-rt - ['[CVE-2020-26147](https://nvd.nist.gov/vuln/detail/CVE-2020-26147)', '[CVE-2021-3543](https://nvd.nist.gov/vuln/detail/CVE-2021-3543)']
 
 ## Solution
   
@@ -59,6 +59,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+python3-Pygments-2.9.0-1.ph4.noarch.rpm | size : 1.5M , sha256 : 79a7b385c2d77a4b83a7d1ebc02cbb0ebc43deba3c2920722bff06b4abff7789 , build time : Wed, 16 Jun 2021 02:53:32 UTC
   
 salt3-3003-1.ph4.noarch.rpm | size : 9.4M , sha256 : 4141ec5fcc6dc83caca346e0eff785b7f958c3df2db2a87f749206315ab6b26c , build time : Wed, 16 Jun 2021 02:58:40 UTC
   
@@ -133,8 +135,6 @@ linux-secure-devel-5.10.42-1.ph4.x86_64.rpm | size : 12M , sha256 : e53b2ccace4e
 linux-secure-docs-5.10.42-1.ph4.x86_64.rpm | size : 7.8M , sha256 : bb0dd10739dfebde0d5b8620395a6c9a3adc6fc5a6a297bde6cea20f1b0229ff , build time : Wed, 16 Jun 2021 02:53:36 UTC
   
 linux-tools-5.10.42-1.ph4.x86_64.rpm | size : 1.7M , sha256 : 329bdcc63c1beda6ddac7c105168ef7c5b50043a40b04d5e64a02bbc8857dbcf , build time : Wed, 16 Jun 2021 02:54:33 UTC
-  
-python3-Pygments-2.9.0-1.ph4.noarch.rpm | size : 1.5M , sha256 : 79a7b385c2d77a4b83a7d1ebc02cbb0ebc43deba3c2920722bff06b4abff7789 , build time : Wed, 16 Jun 2021 02:53:32 UTC
   
 linux-aws-5.10.42-1.ph4.x86_64.rpm | size : 23M , sha256 : 2a5f66573644470372eee1de5a6661b8dec707c5ab2b7b81b496c095a502bbab , build time : Wed, 16 Jun 2021 02:54:33 UTC
   

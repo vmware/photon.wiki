@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['c-ares', 'apache-tomcat', 'linux-secure', 'linux-aws', 'linux-rt'] packages of Photon OS have been released.
+Updates of ['apache-tomcat', 'linux-secure', 'linux-aws', 'c-ares', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,11 +27,11 @@ apache-tomcat - ['[CVE-2023-46589](https://nvd.nist.gov/vuln/detail/CVE-2023-465
 
 ### Moderate
   
-c-ares - ['[CVE-2024-25629](https://nvd.nist.gov/vuln/detail/CVE-2024-25629)']
-  
 linux-secure - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
   
 linux-aws - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
+  
+c-ares - ['[CVE-2024-25629](https://nvd.nist.gov/vuln/detail/CVE-2024-25629)']
   
 linux-rt - ['[CVE-2024-23849](https://nvd.nist.gov/vuln/detail/CVE-2024-23849)', '[CVE-2024-23850](https://nvd.nist.gov/vuln/detail/CVE-2024-23850)', '[CVE-2024-1151](https://nvd.nist.gov/vuln/detail/CVE-2024-1151)']
 
@@ -41,10 +41,6 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-secure', 'linux-aws', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-  
-c-ares-1.19.1-2.ph4.x86_64.rpm | size : 112K , sha256 : d3430039682fe797b319bc3a5d3acef5955bbfe5dd0e04debc4be0ff9fa27e38 , build time : Thu, 29 Feb 2024 11:12:31 UTC
-  
-c-ares-devel-1.19.1-2.ph4.x86_64.rpm | size : 156K , sha256 : 1817b44c7f988546a5a51cffd9f8f0c9e7da9d096e8f8537c8d5df391ec13e92 , build time : Thu, 29 Feb 2024 11:12:31 UTC
   
 apache-tomcat-8.5.96-1.ph4.noarch.rpm | size : 8.0M , sha256 : 83ca5dd875ba5315e44c8288790a02a6c96109c199dcdacc6cbc71e0d612a23d , build time : Thu, 29 Feb 2024 11:20:30 UTC
   
@@ -67,6 +63,10 @@ linux-aws-drivers-gpu-5.10.210-1.ph4.x86_64.rpm | size : 2.3M , sha256 : b43d69c
 linux-aws-oprofile-5.10.210-1.ph4.x86_64.rpm | size : 48K , sha256 : 33e8e0750b8c3780e29d22cf57f8bac576bc4039528df4d1deb72d774aa6f770 , build time : Thu, 29 Feb 2024 11:20:31 UTC
   
 linux-aws-sound-5.10.210-1.ph4.x86_64.rpm | size : 272K , sha256 : 5d09e40489f1437f0363ec012854273450016a83a5783c328e2b34eb27a065c8 , build time : Thu, 29 Feb 2024 11:20:31 UTC
+  
+c-ares-1.19.1-2.ph4.x86_64.rpm | size : 112K , sha256 : d3430039682fe797b319bc3a5d3acef5955bbfe5dd0e04debc4be0ff9fa27e38 , build time : Thu, 29 Feb 2024 11:12:31 UTC
+  
+c-ares-devel-1.19.1-2.ph4.x86_64.rpm | size : 156K , sha256 : 1817b44c7f988546a5a51cffd9f8f0c9e7da9d096e8f8537c8d5df391ec13e92 , build time : Thu, 29 Feb 2024 11:12:31 UTC
   
 linux-rt-5.10.210-1.ph4.x86_64.rpm | size : 31M , sha256 : df9e129da51315d83ee5a6d358455d23ed541a5d5fc1aca26e338c69e33c8e28 , build time : Thu, 29 Feb 2024 16:07:32 UTC
   
