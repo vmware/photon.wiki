@@ -27,15 +27,15 @@ python3 - ['[CVE-2026-11940](https://nvd.nist.gov/vuln/detail/CVE-2026-11940)']
 
 ### Important
   
-python3 - ['[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)', '[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)']
+python3 - ['[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)', '[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)']
   
-vim - ['[CVE-2026-39881](https://nvd.nist.gov/vuln/detail/CVE-2026-39881)', '[CVE-2026-55693](https://nvd.nist.gov/vuln/detail/CVE-2026-55693)', '[CVE-2026-47162](https://nvd.nist.gov/vuln/detail/CVE-2026-47162)', '[CVE-2026-52858](https://nvd.nist.gov/vuln/detail/CVE-2026-52858)', '[CVE-2026-55895](https://nvd.nist.gov/vuln/detail/CVE-2026-55895)', '[CVE-2026-52859](https://nvd.nist.gov/vuln/detail/CVE-2026-52859)', '[CVE-2026-52860](https://nvd.nist.gov/vuln/detail/CVE-2026-52860)']
+vim - ['[CVE-2026-47162](https://nvd.nist.gov/vuln/detail/CVE-2026-47162)', '[CVE-2026-52860](https://nvd.nist.gov/vuln/detail/CVE-2026-52860)', '[CVE-2026-52858](https://nvd.nist.gov/vuln/detail/CVE-2026-52858)', '[CVE-2026-55693](https://nvd.nist.gov/vuln/detail/CVE-2026-55693)', '[CVE-2026-55895](https://nvd.nist.gov/vuln/detail/CVE-2026-55895)', '[CVE-2026-39881](https://nvd.nist.gov/vuln/detail/CVE-2026-39881)', '[CVE-2026-52859](https://nvd.nist.gov/vuln/detail/CVE-2026-52859)']
   
 linux - ['[CVE-2026-46116](https://nvd.nist.gov/vuln/detail/CVE-2026-46116)']
 
 ### Moderate
   
-vim - ['[CVE-2026-45130](https://nvd.nist.gov/vuln/detail/CVE-2026-45130)', '[CVE-2026-57451](https://nvd.nist.gov/vuln/detail/CVE-2026-57451)', '[BDSA-2026-14567](https://nvd.nist.gov/vuln/detail/BDSA-2026-14567)', '[CVE-2026-42307](https://nvd.nist.gov/vuln/detail/CVE-2026-42307)', '[CVE-2026-47167](https://nvd.nist.gov/vuln/detail/CVE-2026-47167)', '[CVE-2026-55892](https://nvd.nist.gov/vuln/detail/CVE-2026-55892)', '[CVE-2026-41411](https://nvd.nist.gov/vuln/detail/CVE-2026-41411)', '[CVE-2026-44656](https://nvd.nist.gov/vuln/detail/CVE-2026-44656)']
+vim - ['[CVE-2026-57451](https://nvd.nist.gov/vuln/detail/CVE-2026-57451)', '[CVE-2026-41411](https://nvd.nist.gov/vuln/detail/CVE-2026-41411)', '[CVE-2026-47167](https://nvd.nist.gov/vuln/detail/CVE-2026-47167)', '[CVE-2026-55892](https://nvd.nist.gov/vuln/detail/CVE-2026-55892)', '[CVE-2026-44656](https://nvd.nist.gov/vuln/detail/CVE-2026-44656)', '[CVE-2026-45130](https://nvd.nist.gov/vuln/detail/CVE-2026-45130)', '[CVE-2026-42307](https://nvd.nist.gov/vuln/detail/CVE-2026-42307)', '[BDSA-2026-14567](https://nvd.nist.gov/vuln/detail/BDSA-2026-14567)']
 
 ## Solution
   

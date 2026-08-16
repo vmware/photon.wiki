@@ -27,7 +27,7 @@ libxml2 - ['[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)', 
 
 ### Important
   
-libxml2 - ['[CVE-2025-49795](https://nvd.nist.gov/vuln/detail/CVE-2025-49795)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)']
+libxml2 - ['[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2025-49795](https://nvd.nist.gov/vuln/detail/CVE-2025-49795)']
 
 ## Solution
   

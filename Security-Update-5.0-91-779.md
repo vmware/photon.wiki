@@ -18,16 +18,16 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['linux-esx', 'python3-filelock', 'linux'] packages of Photon OS have been released.
+Updates of ['python3-filelock', 'linux-esx', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
   
-linux-esx - ['[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)', '[CVE-2026-23267](https://nvd.nist.gov/vuln/detail/CVE-2026-23267)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)']
-  
 python3-filelock - ['[CVE-2026-22701](https://nvd.nist.gov/vuln/detail/CVE-2026-22701)']
   
-linux - ['[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)', '[CVE-2026-23267](https://nvd.nist.gov/vuln/detail/CVE-2026-23267)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)']
+linux-esx - ['[CVE-2026-23267](https://nvd.nist.gov/vuln/detail/CVE-2026-23267)', '[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)']
+  
+linux - ['[CVE-2026-23267](https://nvd.nist.gov/vuln/detail/CVE-2026-23267)', '[CVE-2025-37920](https://nvd.nist.gov/vuln/detail/CVE-2025-37920)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2025-71144](https://nvd.nist.gov/vuln/detail/CVE-2025-71144)', '[CVE-2023-53424](https://nvd.nist.gov/vuln/detail/CVE-2023-53424)', '[CVE-2024-26822](https://nvd.nist.gov/vuln/detail/CVE-2024-26822)', '[CVE-2024-57895](https://nvd.nist.gov/vuln/detail/CVE-2024-57895)', '[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-39763](https://nvd.nist.gov/vuln/detail/CVE-2025-39763)', '[CVE-2025-40251](https://nvd.nist.gov/vuln/detail/CVE-2025-40251)']
 
 ## Solution
   
@@ -35,6 +35,8 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+python3-filelock-3.8.0-3.ph5.noarch.rpm | size : 28K , sha256 : ed21774068fc0ad104a134ff21d06e0394966265272a0112d4f8dcdadeab6ffb , build time : Mon, 02 Mar 2026 17:54:31 UTC
   
 linux-esx-6.1.164-1.ph5.x86_64.rpm | size : 17M , sha256 : 389d118931f60a062bdab81f6fe684027ab82a22fb14f7a946db566dc887bcee , build time : Mon, 02 Mar 2026 17:55:07 UTC
   
@@ -53,8 +55,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601164001.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601164001.ph5.x86_64.rpm | size : 456K , sha256 : 87c6c49bea90b55764cbeeecee3db44f12f0bbe71a63336a10f4052ab357a57e , build time : Mon, 02 Mar 2026 18:27:51 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601164001.ph5.x86_64.rpm | size : 12K , sha256 : ded6f4915e4f1a5dd6cc87bf9bda4ac28df2731341df054f96823b0e4557fd1c , build time : Mon, 02 Mar 2026 18:27:51 UTC
-  
-python3-filelock-3.8.0-3.ph5.noarch.rpm | size : 28K , sha256 : ed21774068fc0ad104a134ff21d06e0394966265272a0112d4f8dcdadeab6ffb , build time : Mon, 02 Mar 2026 17:54:31 UTC
   
 linux-6.1.164-1.ph5.x86_64.rpm | size : 46M , sha256 : 5624648e1be29f489a7f0287277deb95e42e651f296a6f34959d1df8a6c25058 , build time : Mon, 02 Mar 2026 17:55:09 UTC
   
