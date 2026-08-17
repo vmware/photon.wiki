@@ -23,11 +23,11 @@ Updates of ['python3-tornado'] packages of Photon OS have been released.
 
 ### Important
   
-python3-tornado - ['[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)', '[CVE-2026-49853](https://nvd.nist.gov/vuln/detail/CVE-2026-49853)', '[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)', '[CVE-2026-49855](https://nvd.nist.gov/vuln/detail/CVE-2026-49855)', '[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)']
+python3-tornado - ['[CVE-2026-49853](https://nvd.nist.gov/vuln/detail/CVE-2026-49853)', '[CVE-2026-49855](https://nvd.nist.gov/vuln/detail/CVE-2026-49855)', '[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)', '[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)', '[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)']
 
 ### Moderate
   
-python3-tornado - ['[CVE-2025-67724](https://nvd.nist.gov/vuln/detail/CVE-2025-67724)', '[CVE-2023-28370](https://nvd.nist.gov/vuln/detail/CVE-2023-28370)', '[CVE-2026-35536](https://nvd.nist.gov/vuln/detail/CVE-2026-35536)', '[CVE-2026-49854](https://nvd.nist.gov/vuln/detail/CVE-2026-49854)']
+python3-tornado - ['[CVE-2026-35536](https://nvd.nist.gov/vuln/detail/CVE-2026-35536)', '[CVE-2026-49854](https://nvd.nist.gov/vuln/detail/CVE-2026-49854)', '[CVE-2025-67724](https://nvd.nist.gov/vuln/detail/CVE-2025-67724)', '[CVE-2023-28370](https://nvd.nist.gov/vuln/detail/CVE-2023-28370)']
 
 ## Solution
   

@@ -23,11 +23,11 @@ Updates of ['libxml2'] packages of Photon OS have been released.
 
 ### Critical
   
-libxml2 - ['[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)', '[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)']
+libxml2 - ['[CVE-2025-49796](https://nvd.nist.gov/vuln/detail/CVE-2025-49796)', '[CVE-2025-49794](https://nvd.nist.gov/vuln/detail/CVE-2025-49794)']
 
 ### Important
   
-libxml2 - ['[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)', '[CVE-2025-49795](https://nvd.nist.gov/vuln/detail/CVE-2025-49795)']
+libxml2 - ['[CVE-2025-49795](https://nvd.nist.gov/vuln/detail/CVE-2025-49795)', '[CVE-2025-6021](https://nvd.nist.gov/vuln/detail/CVE-2025-6021)']
 
 ## Solution
   

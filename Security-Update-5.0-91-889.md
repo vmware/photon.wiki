@@ -23,7 +23,7 @@ Updates of ['sqlite'] packages of Photon OS have been released.
 
 ### Important
   
-sqlite - ['[CVE-2026-11822](https://nvd.nist.gov/vuln/detail/CVE-2026-11822)', '[CVE-2026-11824](https://nvd.nist.gov/vuln/detail/CVE-2026-11824)']
+sqlite - ['[CVE-2026-11824](https://nvd.nist.gov/vuln/detail/CVE-2026-11824)', '[CVE-2026-11822](https://nvd.nist.gov/vuln/detail/CVE-2026-11822)']
 
 ## Solution
   

@@ -23,7 +23,7 @@ Updates of ['gnutls'] packages of Photon OS have been released.
 
 ### Moderate
   
-gnutls - ['[CVE-2024-28834](https://nvd.nist.gov/vuln/detail/CVE-2024-28834)', '[CVE-2024-28835](https://nvd.nist.gov/vuln/detail/CVE-2024-28835)']
+gnutls - ['[CVE-2024-28835](https://nvd.nist.gov/vuln/detail/CVE-2024-28835)', '[CVE-2024-28834](https://nvd.nist.gov/vuln/detail/CVE-2024-28834)']
 
 ## Solution
   

@@ -27,7 +27,7 @@ libX11 - ['[CVE-2023-43787](https://nvd.nist.gov/vuln/detail/CVE-2023-43787)']
 
 ### Moderate
   
-libX11 - ['[CVE-2023-43786](https://nvd.nist.gov/vuln/detail/CVE-2023-43786)', '[CVE-2023-43785](https://nvd.nist.gov/vuln/detail/CVE-2023-43785)']
+libX11 - ['[CVE-2023-43785](https://nvd.nist.gov/vuln/detail/CVE-2023-43785)', '[CVE-2023-43786](https://nvd.nist.gov/vuln/detail/CVE-2023-43786)']
 
 ## Solution
   

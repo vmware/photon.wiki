@@ -27,7 +27,7 @@ rubygem-fluentd - ['[CVE-2026-44024](https://nvd.nist.gov/vuln/detail/CVE-2026-4
 
 ### Important
   
-rubygem-fluentd - ['[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)', '[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)', '[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)']
+rubygem-fluentd - ['[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)', '[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)', '[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)']
 
 ## Solution
   
