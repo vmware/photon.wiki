@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-91-0926
   
 Type            : Security
   
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-07-20
   
@@ -21,17 +21,13 @@ Affected Release: 5.0-91
 Updates of ['linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Critical
-  
-linux-esx - ['[CVE-2026-46119](https://nvd.nist.gov/vuln/detail/CVE-2026-46119)']
-
 ### Important
   
-linux-esx - ['[CVE-2026-46024](https://nvd.nist.gov/vuln/detail/CVE-2026-46024)', '[CVE-2026-46123](https://nvd.nist.gov/vuln/detail/CVE-2026-46123)', '[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-46133](https://nvd.nist.gov/vuln/detail/CVE-2026-46133)']
+linux-esx - ['[CVE-2026-46133](https://nvd.nist.gov/vuln/detail/CVE-2026-46133)', '[CVE-2026-46123](https://nvd.nist.gov/vuln/detail/CVE-2026-46123)', '[CVE-2026-46119](https://nvd.nist.gov/vuln/detail/CVE-2026-46119)', '[CVE-2026-46024](https://nvd.nist.gov/vuln/detail/CVE-2026-46024)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2026-45850](https://nvd.nist.gov/vuln/detail/CVE-2026-45850)']
+linux-esx - ['[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-45850](https://nvd.nist.gov/vuln/detail/CVE-2026-45850)']
 
 ## Solution
   

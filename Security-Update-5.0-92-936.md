@@ -27,7 +27,7 @@ libtiff - ['[CVE-2026-12912](https://nvd.nist.gov/vuln/detail/CVE-2026-12912)']
 
 ### Moderate
   
-libtiff - ['[CVE-2023-6277](https://nvd.nist.gov/vuln/detail/CVE-2023-6277)', '[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)', '[CVE-2023-3164](https://nvd.nist.gov/vuln/detail/CVE-2023-3164)', '[CVE-2023-6228](https://nvd.nist.gov/vuln/detail/CVE-2023-6228)']
+libtiff - ['[CVE-2023-3164](https://nvd.nist.gov/vuln/detail/CVE-2023-3164)', '[CVE-2023-6277](https://nvd.nist.gov/vuln/detail/CVE-2023-6277)', '[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)', '[CVE-2023-6228](https://nvd.nist.gov/vuln/detail/CVE-2023-6228)']
 
 ## Solution
   

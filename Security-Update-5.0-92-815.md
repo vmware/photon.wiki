@@ -29,7 +29,7 @@ sudo - ['[CVE-2026-35535](https://nvd.nist.gov/vuln/detail/CVE-2026-35535)']
 
 ### Moderate
   
-libtiff - ['[CVE-2025-61145](https://nvd.nist.gov/vuln/detail/CVE-2025-61145)', '[CVE-2025-61143](https://nvd.nist.gov/vuln/detail/CVE-2025-61143)']
+libtiff - ['[CVE-2025-61143](https://nvd.nist.gov/vuln/detail/CVE-2025-61143)', '[CVE-2025-61145](https://nvd.nist.gov/vuln/detail/CVE-2025-61145)']
 
 ## Solution
   

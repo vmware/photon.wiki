@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Moderate Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0944
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Moderate', 'Low']
   
 Issue date      : 2026-08-06
   
@@ -21,9 +21,13 @@ Affected Release: 5.0-92
 Updates of ['linux'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Moderate
   
-linux - ['[CVE-2026-64076](https://nvd.nist.gov/vuln/detail/CVE-2026-64076)', '[CVE-2026-64077](https://nvd.nist.gov/vuln/detail/CVE-2026-64077)']
+linux - ['[CVE-2026-64077](https://nvd.nist.gov/vuln/detail/CVE-2026-64077)']
+
+### Low
+  
+linux - ['[CVE-2026-64076](https://nvd.nist.gov/vuln/detail/CVE-2026-64076)']
 
 ## Solution
   

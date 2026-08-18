@@ -31,11 +31,11 @@ postgresql14 - ['[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-1281
 
 ### Moderate
   
-postgresql15 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)', '[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)']
+postgresql15 - ['[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
   
-postgresql13 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)', '[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)']
+postgresql13 - ['[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
   
-postgresql14 - ['[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)', '[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)']
+postgresql14 - ['[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)', '[BDSA-2025-20684](https://nvd.nist.gov/vuln/detail/BDSA-2025-20684)']
 
 ## Solution
   

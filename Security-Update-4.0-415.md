@@ -18,40 +18,44 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['calico', 'syslinux', 'pmd-ng', 'shadow', 'nodejs'] packages of Photon OS have been released.
+Updates of ['nodejs', 'calico', 'syslinux', 'pmd-ng', 'shadow'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
   
-calico - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
+calico - ['[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)']
   
 syslinux - ['[CVE-2017-12652](https://nvd.nist.gov/vuln/detail/CVE-2017-12652)']
   
-pmd-ng - ['[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
+pmd-ng - ['[CVE-2023-24538](https://nvd.nist.gov/vuln/detail/CVE-2023-24538)', '[CVE-2023-24540](https://nvd.nist.gov/vuln/detail/CVE-2023-24540)', '[CVE-2023-29405](https://nvd.nist.gov/vuln/detail/CVE-2023-29405)', '[CVE-2023-29404](https://nvd.nist.gov/vuln/detail/CVE-2023-29404)', '[CVE-2023-29402](https://nvd.nist.gov/vuln/detail/CVE-2023-29402)']
 
 ### Important
   
+nodejs - ['[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)', '[CVE-2023-0401](https://nvd.nist.gov/vuln/detail/CVE-2023-0401)', '[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)', '[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)', '[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', '[CVE-2018-1000168](https://nvd.nist.gov/vuln/detail/CVE-2018-1000168)', '[CVE-2023-0217](https://nvd.nist.gov/vuln/detail/CVE-2023-0217)', '[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2023-0216](https://nvd.nist.gov/vuln/detail/CVE-2023-0216)']
+  
 calico - ['[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)']
   
-syslinux - ['[CVE-2015-0973](https://nvd.nist.gov/vuln/detail/CVE-2015-0973)', '[CVE-2014-9495](https://nvd.nist.gov/vuln/detail/CVE-2014-9495)', '[CVE-2016-3751](https://nvd.nist.gov/vuln/detail/CVE-2016-3751)', '[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)']
+syslinux - ['[CVE-2018-14550](https://nvd.nist.gov/vuln/detail/CVE-2018-14550)', '[CVE-2015-0973](https://nvd.nist.gov/vuln/detail/CVE-2015-0973)', '[CVE-2016-3751](https://nvd.nist.gov/vuln/detail/CVE-2016-3751)', '[CVE-2014-9495](https://nvd.nist.gov/vuln/detail/CVE-2014-9495)']
   
-pmd-ng - ['[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)', '[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)']
-  
-nodejs - ['[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)', '[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)', '[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)', '[CVE-2023-0217](https://nvd.nist.gov/vuln/detail/CVE-2023-0217)', '[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)', '[CVE-2018-1000168](https://nvd.nist.gov/vuln/detail/CVE-2018-1000168)', '[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)', '[CVE-2023-0401](https://nvd.nist.gov/vuln/detail/CVE-2023-0401)', '[CVE-2023-0216](https://nvd.nist.gov/vuln/detail/CVE-2023-0216)']
+pmd-ng - ['[CVE-2023-24537](https://nvd.nist.gov/vuln/detail/CVE-2023-24537)', '[CVE-2023-24536](https://nvd.nist.gov/vuln/detail/CVE-2023-24536)', '[CVE-2023-24539](https://nvd.nist.gov/vuln/detail/CVE-2023-24539)', '[CVE-2023-29403](https://nvd.nist.gov/vuln/detail/CVE-2023-29403)', '[CVE-2023-29400](https://nvd.nist.gov/vuln/detail/CVE-2023-29400)', '[CVE-2023-24534](https://nvd.nist.gov/vuln/detail/CVE-2023-24534)']
 
 ### Moderate
   
-syslinux - ['[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)', '[CVE-2018-13785](https://nvd.nist.gov/vuln/detail/CVE-2018-13785)', '[CVE-2019-6129](https://nvd.nist.gov/vuln/detail/CVE-2019-6129)']
+nodejs - ['[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)', '[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)', '[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)']
+  
+syslinux - ['[CVE-2018-14048](https://nvd.nist.gov/vuln/detail/CVE-2018-14048)', '[CVE-2018-13785](https://nvd.nist.gov/vuln/detail/CVE-2018-13785)', '[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)', '[CVE-2019-6129](https://nvd.nist.gov/vuln/detail/CVE-2019-6129)']
   
 shadow - ['[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)']
-  
-nodejs - ['[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)', '[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)', '[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+nodejs-18.16.0-1.ph4.x86_64.rpm | size : 25M , sha256 : 554d5261bdd2c56d16e47628a4f34d8b14e9f84668b8a8ca146d1f72c1b26714 , build time : Wed, 21 Jun 2023 16:26:18 UTC
+  
+nodejs-devel-18.16.0-1.ph4.x86_64.rpm | size : 864K , sha256 : c2729432f86cb8f01c6ce486ea693990aced6ec8c1bfffbecbfe96bcf646c8c3 , build time : Wed, 21 Jun 2023 16:26:18 UTC
   
 calico-3.20.2-14.ph4.x86_64.rpm | size : 14M , sha256 : d245ce4bf36a9100adbc03b9f75a3617a29730a4849db618eec939864467e2bf , build time : Wed, 21 Jun 2023 16:36:22 UTC
   
@@ -82,7 +86,3 @@ shadow-lang-4.13-1.ph4.x86_64.rpm | size : 316K , sha256 : 21f6609c258877a7acaee
 shadow-libs-4.13-1.ph4.x86_64.rpm | size : 72K , sha256 : 35eb1c21029e10f5b308130fb9c5a0b17e17ed0f692638eba597cca3efb3e7f1 , build time : Wed, 21 Jun 2023 16:26:14 UTC
   
 shadow-tools-4.13-1.ph4.x86_64.rpm | size : 60K , sha256 : befa928252f012dfc2ed2954ee6a72fbbc7b49ae54974e6533dc3a30f928c54b , build time : Wed, 21 Jun 2023 16:26:14 UTC
-  
-nodejs-18.16.0-1.ph4.x86_64.rpm | size : 25M , sha256 : 554d5261bdd2c56d16e47628a4f34d8b14e9f84668b8a8ca146d1f72c1b26714 , build time : Wed, 21 Jun 2023 16:26:18 UTC
-  
-nodejs-devel-18.16.0-1.ph4.x86_64.rpm | size : 864K , sha256 : c2729432f86cb8f01c6ce486ea693990aced6ec8c1bfffbecbfe96bcf646c8c3 , build time : Wed, 21 Jun 2023 16:26:18 UTC

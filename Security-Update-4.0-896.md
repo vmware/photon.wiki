@@ -25,7 +25,7 @@ Updates of ['openjdk11', 'linux', 'openjdk21'] packages of Photon OS have been r
   
 openjdk11 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
   
-linux - ['[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)', '[CVE-2024-57876](https://nvd.nist.gov/vuln/detail/CVE-2024-57876)', '[CVE-2024-53168](https://nvd.nist.gov/vuln/detail/CVE-2024-53168)']
+linux - ['[CVE-2024-57876](https://nvd.nist.gov/vuln/detail/CVE-2024-57876)', '[CVE-2024-53168](https://nvd.nist.gov/vuln/detail/CVE-2024-53168)', '[CVE-2024-56551](https://nvd.nist.gov/vuln/detail/CVE-2024-56551)']
   
 openjdk21 - ['[CVE-2025-53066](https://nvd.nist.gov/vuln/detail/CVE-2025-53066)']
 

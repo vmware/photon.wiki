@@ -23,7 +23,7 @@ Updates of ['erlang'] packages of Photon OS have been released.
 
 ### Critical
   
-erlang - ['[CVE-2026-23941](https://nvd.nist.gov/vuln/detail/CVE-2026-23941)', '[CVE-2026-28808](https://nvd.nist.gov/vuln/detail/CVE-2026-28808)']
+erlang - ['[CVE-2026-28808](https://nvd.nist.gov/vuln/detail/CVE-2026-28808)', '[CVE-2026-23941](https://nvd.nist.gov/vuln/detail/CVE-2026-23941)']
 
 ### Important
   
@@ -31,7 +31,7 @@ erlang - ['[CVE-2026-32144](https://nvd.nist.gov/vuln/detail/CVE-2026-32144)']
 
 ### Moderate
   
-erlang - ['[CVE-2026-23942](https://nvd.nist.gov/vuln/detail/CVE-2026-23942)', '[CVE-2026-23943](https://nvd.nist.gov/vuln/detail/CVE-2026-23943)', '[CVE-2026-21620](https://nvd.nist.gov/vuln/detail/CVE-2026-21620)']
+erlang - ['[CVE-2026-23942](https://nvd.nist.gov/vuln/detail/CVE-2026-23942)', '[CVE-2026-21620](https://nvd.nist.gov/vuln/detail/CVE-2026-21620)', '[CVE-2026-23943](https://nvd.nist.gov/vuln/detail/CVE-2026-23943)']
 
 ### Low
   

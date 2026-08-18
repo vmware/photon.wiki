@@ -27,7 +27,7 @@ iperf - ['[CVE-2025-54349](https://nvd.nist.gov/vuln/detail/CVE-2025-54349)']
 
 ### Important
   
-libtiff - ['[CVE-2025-8176](https://nvd.nist.gov/vuln/detail/CVE-2025-8176)', '[CVE-2025-8177](https://nvd.nist.gov/vuln/detail/CVE-2025-8177)']
+libtiff - ['[CVE-2025-8177](https://nvd.nist.gov/vuln/detail/CVE-2025-8177)', '[CVE-2025-8176](https://nvd.nist.gov/vuln/detail/CVE-2025-8176)']
 
 ## Solution
   
