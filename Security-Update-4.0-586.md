@@ -18,43 +18,55 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux', 'linux-rt', 'nodejs', 'python3-cryptography', 'bluez', 'linux-secure', 'linux-aws'] packages of Photon OS have been released.
+Updates of ['linux-aws', 'linux', 'linux-rt', 'linux-secure', 'python3-cryptography', 'bluez', 'nodejs'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-linux - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+linux-aws - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
-linux-rt - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+linux - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
-nodejs - ['[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)', '[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)']
+linux-rt - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
+  
+linux-secure - ['[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)', '[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)']
   
 python3-cryptography - ['[CVE-2023-50782](https://nvd.nist.gov/vuln/detail/CVE-2023-50782)', '[CVE-2024-26130](https://nvd.nist.gov/vuln/detail/CVE-2024-26130)']
   
-bluez - ['[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)', '[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)']
+bluez - ['[CVE-2023-50229](https://nvd.nist.gov/vuln/detail/CVE-2023-50229)', '[CVE-2023-50230](https://nvd.nist.gov/vuln/detail/CVE-2023-50230)']
   
-linux-secure - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
-  
-linux-aws - ['[CVE-2024-26589](https://nvd.nist.gov/vuln/detail/CVE-2024-26589)', '[CVE-2023-52482](https://nvd.nist.gov/vuln/detail/CVE-2023-52482)']
+nodejs - ['[CVE-2024-22019](https://nvd.nist.gov/vuln/detail/CVE-2024-22019)', '[CVE-2024-21892](https://nvd.nist.gov/vuln/detail/CVE-2024-21892)', '[CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)']
 
 ### Moderate
   
-linux - ['[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux-aws - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
-linux-rt - ['[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
+linux - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
+  
+linux-rt - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
+  
+linux-secure - ['[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)', '[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)']
   
 nodejs - ['[CVE-2024-22025](https://nvd.nist.gov/vuln/detail/CVE-2024-22025)']
-  
-linux-secure - ['[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
-  
-linux-aws - ['[CVE-2023-52458](https://nvd.nist.gov/vuln/detail/CVE-2023-52458)', '[CVE-2024-26583](https://nvd.nist.gov/vuln/detail/CVE-2024-26583)', '[CVE-2024-26585](https://nvd.nist.gov/vuln/detail/CVE-2024-26585)', '[CVE-2023-52447](https://nvd.nist.gov/vuln/detail/CVE-2023-52447)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
   
-Note: For packages ['linux', 'linux-rt', 'linux-secure', 'linux-aws'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-aws', 'linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+linux-aws-5.10.212-3.ph4.x86_64.rpm | size : 25M , sha256 : 955bb332b9a2f06c9c9171f89a08f9ce1c7f39de9999044fcbd1ff6cf3f560e1 , build time : Thu, 28 Mar 2024 10:11:14 UTC
+  
+linux-aws-devel-5.10.212-3.ph4.x86_64.rpm | size : 12M , sha256 : 276c4ae8fe335ec37d5a480713c6f2ae315fe12d83ace20a7e99ebca05ff12da , build time : Thu, 28 Mar 2024 10:11:14 UTC
+  
+linux-aws-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a111e7ba2816a16b8f3bc99e164675a5cb2e99e77166159e47e6097e99dbd78 , build time : Thu, 28 Mar 2024 10:11:14 UTC
+  
+linux-aws-drivers-gpu-5.10.212-3.ph4.x86_64.rpm | size : 2.3M , sha256 : 7eb0065dea202defb707967d5686b451c29deb1a4127e36819799ee59cd3d47e , build time : Thu, 28 Mar 2024 10:11:14 UTC
+  
+linux-aws-oprofile-5.10.212-3.ph4.x86_64.rpm | size : 52K , sha256 : 0f32af16bc21cfad44eee36d719f5316bc25341feb5059d0bc978ba10ab2714e , build time : Thu, 28 Mar 2024 10:11:14 UTC
+  
+linux-aws-sound-5.10.212-3.ph4.x86_64.rpm | size : 272K , sha256 : 38a6a16d2028ea20b843839f1c5a9242ff78c1641023ef33d7db2b1892c9a621 , build time : Thu, 28 Mar 2024 10:11:14 UTC
   
 linux-5.10.212-3.ph4.x86_64.rpm | size : 32M , sha256 : 42a839a2a57b31771f57a280e587f36f39525c872b258ac34d7875dad627f0b6 , build time : Thu, 28 Mar 2024 16:07:54 UTC
   
@@ -110,9 +122,11 @@ linux-rt-devel-5.10.212-3.ph4.x86_64.rpm | size : 12M , sha256 : fb2a1b080c45245
   
 linux-rt-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 49e8da0377a52feb79c3c02c5942ef3d8e10925f2c692fad17dd28aa40962bad , build time : Thu, 28 Mar 2024 10:11:21 UTC
   
-nodejs-18.19.1-1.ph4.x86_64.rpm | size : 26M , sha256 : 1d52ed722b8cdc6d555ae5693b4c8c63b32fa0c6fb0ebdc65c968494fb07e110 , build time : Thu, 28 Mar 2024 10:11:12 UTC
+linux-secure-5.10.212-3.ph4.x86_64.rpm | size : 26M , sha256 : 03cf84fecdfd451b072b4c213a76ddf922f55e4a509f4a37ddfcd9bbba49d7ff , build time : Thu, 28 Mar 2024 16:07:42 UTC
   
-nodejs-devel-18.19.1-1.ph4.x86_64.rpm | size : 876K , sha256 : 1fbe5ee6110cacc7c1c05b1fc68ffb0e95ce91e1c09b41145063f27dc3872a17 , build time : Thu, 28 Mar 2024 10:11:12 UTC
+linux-secure-devel-5.10.212-3.ph4.x86_64.rpm | size : 12M , sha256 : 160cec7bbe6ce469d154837a5ec29749a8b322f9d77af200d86f20ac55e047d4 , build time : Thu, 28 Mar 2024 10:11:14 UTC
+  
+linux-secure-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c2bab433a0b625f2192a630c4d14419e88154471a055b75142c2e303c7a5c012 , build time : Thu, 28 Mar 2024 10:11:14 UTC
   
 python3-cryptography-41.0.7-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 4942f5fb10b89442573cee695f3dd8885384e37b70d57b8bc8bc9306691fe55e , build time : Thu, 28 Mar 2024 10:30:30 UTC
   
@@ -120,20 +134,6 @@ bluez-5.65-6.ph4.x86_64.rpm | size : 1.5M , sha256 : 7831169150df9df34bb3f0857b8
   
 bluez-devel-5.65-6.ph4.x86_64.rpm | size : 36K , sha256 : 45b570d8bcada6412445f430d66169ce6853deec094fedf46962ce5093b8d860 , build time : Thu, 28 Mar 2024 10:23:13 UTC
   
-linux-secure-5.10.212-3.ph4.x86_64.rpm | size : 26M , sha256 : 03cf84fecdfd451b072b4c213a76ddf922f55e4a509f4a37ddfcd9bbba49d7ff , build time : Thu, 28 Mar 2024 16:07:42 UTC
+nodejs-18.19.1-1.ph4.x86_64.rpm | size : 26M , sha256 : 1d52ed722b8cdc6d555ae5693b4c8c63b32fa0c6fb0ebdc65c968494fb07e110 , build time : Thu, 28 Mar 2024 10:11:12 UTC
   
-linux-secure-devel-5.10.212-3.ph4.x86_64.rpm | size : 12M , sha256 : 160cec7bbe6ce469d154837a5ec29749a8b322f9d77af200d86f20ac55e047d4 , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-secure-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : c2bab433a0b625f2192a630c4d14419e88154471a055b75142c2e303c7a5c012 , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-aws-5.10.212-3.ph4.x86_64.rpm | size : 25M , sha256 : 955bb332b9a2f06c9c9171f89a08f9ce1c7f39de9999044fcbd1ff6cf3f560e1 , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-aws-devel-5.10.212-3.ph4.x86_64.rpm | size : 12M , sha256 : 276c4ae8fe335ec37d5a480713c6f2ae315fe12d83ace20a7e99ebca05ff12da , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-aws-docs-5.10.212-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 4a111e7ba2816a16b8f3bc99e164675a5cb2e99e77166159e47e6097e99dbd78 , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-aws-drivers-gpu-5.10.212-3.ph4.x86_64.rpm | size : 2.3M , sha256 : 7eb0065dea202defb707967d5686b451c29deb1a4127e36819799ee59cd3d47e , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-aws-oprofile-5.10.212-3.ph4.x86_64.rpm | size : 52K , sha256 : 0f32af16bc21cfad44eee36d719f5316bc25341feb5059d0bc978ba10ab2714e , build time : Thu, 28 Mar 2024 10:11:14 UTC
-  
-linux-aws-sound-5.10.212-3.ph4.x86_64.rpm | size : 272K , sha256 : 38a6a16d2028ea20b843839f1c5a9242ff78c1641023ef33d7db2b1892c9a621 , build time : Thu, 28 Mar 2024 10:11:14 UTC
+nodejs-devel-18.19.1-1.ph4.x86_64.rpm | size : 876K , sha256 : 1fbe5ee6110cacc7c1c05b1fc68ffb0e95ce91e1c09b41145063f27dc3872a17 , build time : Thu, 28 Mar 2024 10:11:12 UTC

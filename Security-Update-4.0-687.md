@@ -25,7 +25,7 @@ Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
   
 linux-aws - ['[CVE-2024-38577](https://nvd.nist.gov/vuln/detail/CVE-2024-38577)']
   
-linux - ['[CVE-2024-38577](https://nvd.nist.gov/vuln/detail/CVE-2024-38577)', '[CVE-2024-42228](https://nvd.nist.gov/vuln/detail/CVE-2024-42228)']
+linux - ['[CVE-2024-42228](https://nvd.nist.gov/vuln/detail/CVE-2024-42228)', '[CVE-2024-38577](https://nvd.nist.gov/vuln/detail/CVE-2024-38577)']
 
 ## Solution
   

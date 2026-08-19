@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0933
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Critical']
   
 Issue date      : 2026-07-29
   
@@ -21,9 +21,9 @@ Affected Release: 5.0-92
 Updates of ['gawk'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Moderate
+### Critical
   
-gawk - ['[CVE-2026-40469](https://nvd.nist.gov/vuln/detail/CVE-2026-40469)', '[CVE-2026-40468](https://nvd.nist.gov/vuln/detail/CVE-2026-40468)']
+gawk - ['[CVE-2026-40468](https://nvd.nist.gov/vuln/detail/CVE-2026-40468)', '[CVE-2026-40469](https://nvd.nist.gov/vuln/detail/CVE-2026-40469)']
 
 ## Solution
   
