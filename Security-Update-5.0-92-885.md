@@ -23,7 +23,7 @@ Updates of ['jq'] packages of Photon OS have been released.
 
 ### Moderate
   
-jq - ['[CVE-2026-41257](https://nvd.nist.gov/vuln/detail/CVE-2026-41257)', '[CVE-2026-40612](https://nvd.nist.gov/vuln/detail/CVE-2026-40612)', '[CVE-2026-43894](https://nvd.nist.gov/vuln/detail/CVE-2026-43894)', '[CVE-2026-41256](https://nvd.nist.gov/vuln/detail/CVE-2026-41256)', '[CVE-2026-43896](https://nvd.nist.gov/vuln/detail/CVE-2026-43896)', '[CVE-2026-43895](https://nvd.nist.gov/vuln/detail/CVE-2026-43895)', '[CVE-2026-44777](https://nvd.nist.gov/vuln/detail/CVE-2026-44777)']
+jq - ['[CVE-2026-43896](https://nvd.nist.gov/vuln/detail/CVE-2026-43896)', '[CVE-2026-41257](https://nvd.nist.gov/vuln/detail/CVE-2026-41257)', '[CVE-2026-44777](https://nvd.nist.gov/vuln/detail/CVE-2026-44777)', '[CVE-2026-43895](https://nvd.nist.gov/vuln/detail/CVE-2026-43895)', '[CVE-2026-43894](https://nvd.nist.gov/vuln/detail/CVE-2026-43894)', '[CVE-2026-40612](https://nvd.nist.gov/vuln/detail/CVE-2026-40612)', '[CVE-2026-41256](https://nvd.nist.gov/vuln/detail/CVE-2026-41256)']
 
 ## Solution
   

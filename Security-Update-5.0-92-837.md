@@ -27,11 +27,11 @@ linux-esx - ['[CVE-2026-43067](https://nvd.nist.gov/vuln/detail/CVE-2026-43067)'
 
 ### Important
   
-linux-esx - ['[CVE-2026-45956](https://nvd.nist.gov/vuln/detail/CVE-2026-45956)', '[CVE-2026-23001](https://nvd.nist.gov/vuln/detail/CVE-2026-23001)', '[CVE-2026-23073](https://nvd.nist.gov/vuln/detail/CVE-2026-23073)']
+linux-esx - ['[CVE-2026-23001](https://nvd.nist.gov/vuln/detail/CVE-2026-23001)', '[CVE-2026-45956](https://nvd.nist.gov/vuln/detail/CVE-2026-45956)', '[CVE-2026-23073](https://nvd.nist.gov/vuln/detail/CVE-2026-23073)']
 
 ### Moderate
   
-linux-esx - ['[CVE-2026-23011](https://nvd.nist.gov/vuln/detail/CVE-2026-23011)', '[CVE-2026-31628](https://nvd.nist.gov/vuln/detail/CVE-2026-31628)', '[CVE-2026-45981](https://nvd.nist.gov/vuln/detail/CVE-2026-45981)']
+linux-esx - ['[CVE-2026-31628](https://nvd.nist.gov/vuln/detail/CVE-2026-31628)', '[CVE-2026-45981](https://nvd.nist.gov/vuln/detail/CVE-2026-45981)', '[CVE-2026-23011](https://nvd.nist.gov/vuln/detail/CVE-2026-23011)']
 
 ## Solution
   

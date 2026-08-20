@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['rubygem-fluentd', 'coreutils', 'alsa-lib'] packages of Photon OS have been released.
+Updates of ['alsa-lib', 'rubygem-fluentd', 'coreutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,7 +27,7 @@ rubygem-fluentd - ['[CVE-2026-44024](https://nvd.nist.gov/vuln/detail/CVE-2026-4
 
 ### Important
   
-rubygem-fluentd - ['[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)', '[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)', '[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)']
+rubygem-fluentd - ['[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)', '[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)', '[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)']
   
 coreutils - ['[CVE-2026-56392](https://nvd.nist.gov/vuln/detail/CVE-2026-56392)']
 
@@ -40,6 +40,10 @@ alsa-lib - ['[CVE-2026-56109](https://nvd.nist.gov/vuln/detail/CVE-2026-56109)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+alsa-lib-1.2.8-7.ph5.x86_64.rpm | size : 512K , sha256 : 9cba1821565a07825ec0f262fde9064d7ba3c4ae31ad525372d893246f1e2db4 , build time : Mon, 17 Aug 2026 06:19:34 UTC
+  
+alsa-lib-devel-1.2.8-7.ph5.x86_64.rpm | size : 88K , sha256 : 07abe796f2143d08b8905d7a965bfb029491ef2f7473a147570fdbd9d61f5490 , build time : Mon, 17 Aug 2026 06:19:34 UTC
   
 rubygem-fluentd-1.19.3-2.ph5.noarch.rpm | size : 1.7M , sha256 : a958a18146a7ee8f43d1b5047359a8daa1347a2a4bcaac42317dfe14991f87a0 , build time : Mon, 17 Aug 2026 06:43:25 UTC
   
@@ -54,7 +58,3 @@ coreutils-selinux-9.1-15.ph5.x86_64.rpm | size : 1.3M , sha256 : 763064e92396359
 coreutils-selinux-lang-9.1-15.ph5.x86_64.rpm | size : 1.6M , sha256 : 11fc783399e8113a79cb6aa9a917dab3e43591cd8f23689297e93c809eeaa691 , build time : Mon, 17 Aug 2026 06:12:42 UTC
   
 coreutils-selinux-minimal-9.1-15.ph5.x86_64.rpm | size : 32K , sha256 : 5b1646a207e89aaa0dbb74df2d48d9a28e3778403a3d1103eacdb36ceb6a3da7 , build time : Mon, 17 Aug 2026 06:12:42 UTC
-  
-alsa-lib-1.2.8-7.ph5.x86_64.rpm | size : 512K , sha256 : 9cba1821565a07825ec0f262fde9064d7ba3c4ae31ad525372d893246f1e2db4 , build time : Mon, 17 Aug 2026 06:19:34 UTC
-  
-alsa-lib-devel-1.2.8-7.ph5.x86_64.rpm | size : 88K , sha256 : 07abe796f2143d08b8905d7a965bfb029491ef2f7473a147570fdbd9d61f5490 , build time : Mon, 17 Aug 2026 06:19:34 UTC

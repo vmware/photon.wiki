@@ -31,7 +31,7 @@ nodejs - ['[CVE-2024-22020](https://nvd.nist.gov/vuln/detail/CVE-2024-22020)']
 
 ### Low
   
-nodejs - ['[CVE-2024-37372](https://nvd.nist.gov/vuln/detail/CVE-2024-37372)', '[CVE-2024-22018](https://nvd.nist.gov/vuln/detail/CVE-2024-22018)', '[CVE-2024-36137](https://nvd.nist.gov/vuln/detail/CVE-2024-36137)']
+nodejs - ['[CVE-2024-22018](https://nvd.nist.gov/vuln/detail/CVE-2024-22018)', '[CVE-2024-37372](https://nvd.nist.gov/vuln/detail/CVE-2024-37372)', '[CVE-2024-36137](https://nvd.nist.gov/vuln/detail/CVE-2024-36137)']
 
 ## Solution
   

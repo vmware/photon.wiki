@@ -27,7 +27,7 @@ nodejs - ['[CVE-2023-39332](https://nvd.nist.gov/vuln/detail/CVE-2023-39332)']
 
 ### Important
   
-nodejs - ['[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)', '[CVE-2023-39331](https://nvd.nist.gov/vuln/detail/CVE-2023-39331)']
+nodejs - ['[CVE-2023-39331](https://nvd.nist.gov/vuln/detail/CVE-2023-39331)', '[CVE-2023-38552](https://nvd.nist.gov/vuln/detail/CVE-2023-38552)']
 
 ### Moderate
   

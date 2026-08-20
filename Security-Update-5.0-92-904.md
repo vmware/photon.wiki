@@ -25,7 +25,7 @@ Updates of ['linux-esx', 'memcached'] packages of Photon OS have been released.
   
 linux-esx - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)', '[CVE-2026-31700](https://nvd.nist.gov/vuln/detail/CVE-2026-31700)', '[CVE-2026-31712](https://nvd.nist.gov/vuln/detail/CVE-2026-31712)']
   
-memcached - ['[CVE-2026-47784](https://nvd.nist.gov/vuln/detail/CVE-2026-47784)', '[CVE-2026-47783](https://nvd.nist.gov/vuln/detail/CVE-2026-47783)']
+memcached - ['[CVE-2026-47783](https://nvd.nist.gov/vuln/detail/CVE-2026-47783)', '[CVE-2026-47784](https://nvd.nist.gov/vuln/detail/CVE-2026-47784)']
 
 ## Solution
   
