@@ -18,34 +18,30 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['ruby', 'binutils', 'elfutils'] packages of Photon OS have been released.
+Updates of ['binutils', 'elfutils', 'ruby'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-ruby - ['[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)', '[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)']
-  
 binutils - ['[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)']
   
-elfutils - ['[CVE-2025-1365](https://nvd.nist.gov/vuln/detail/CVE-2025-1365)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)', '[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)']
+elfutils - ['[CVE-2025-1372](https://nvd.nist.gov/vuln/detail/CVE-2025-1372)', '[CVE-2025-1352](https://nvd.nist.gov/vuln/detail/CVE-2025-1352)', '[CVE-2025-1365](https://nvd.nist.gov/vuln/detail/CVE-2025-1365)']
+  
+ruby - ['[CVE-2025-27219](https://nvd.nist.gov/vuln/detail/CVE-2025-27219)', '[CVE-2025-27220](https://nvd.nist.gov/vuln/detail/CVE-2025-27220)']
 
 ### Moderate
   
+binutils - ['[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)']
+  
+elfutils - ['[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)', '[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)']
+  
 ruby - ['[CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)']
-  
-binutils - ['[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)']
-  
-elfutils - ['[CVE-2025-1377](https://nvd.nist.gov/vuln/detail/CVE-2025-1377)', '[CVE-2025-1376](https://nvd.nist.gov/vuln/detail/CVE-2025-1376)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-  
-ruby-3.1.4-10.ph5.x86_64.rpm | size : 11M , sha256 : e7f32da4dbbf12c8bff1c1570e44105ec67d4241867d51495324957d29c51a81 , build time : Mon, 24 Mar 2025 02:48:08 UTC
-  
-ruby-devel-3.1.4-10.ph5.x86_64.rpm | size : 16K , sha256 : 3f979bc5d15842fc9243f2e46e491a763e18e01bda6793d2823031a8adda2529 , build time : Mon, 24 Mar 2025 02:48:08 UTC
   
 binutils-2.39-10.ph5.x86_64.rpm | size : 4.6M , sha256 : 13bf2cc7375cb8a59d0f814765bcb951f24ceeb285990ef733367511cd243cc8 , build time : Mon, 24 Mar 2025 02:39:30 UTC
   
@@ -66,3 +62,7 @@ elfutils-libelf-devel-0.189-6.ph5.x86_64.rpm | size : 44K , sha256 : c92d666c688
 elfutils-libelf-devel-static-0.189-6.ph5.x86_64.rpm | size : 84K , sha256 : 54873049abd4d10f82e9bf0e13e50d956475b12efb9bc649a4cc770dfd53cbd8 , build time : Mon, 24 Mar 2025 02:46:30 UTC
   
 elfutils-libelf-lang-0.189-6.ph5.x86_64.rpm | size : 160K , sha256 : 31f202c7799128a8edc0f6f550b07f9698f1c65686983e4dd674d0adbda216ed , build time : Mon, 24 Mar 2025 02:46:30 UTC
+  
+ruby-3.1.4-10.ph5.x86_64.rpm | size : 11M , sha256 : e7f32da4dbbf12c8bff1c1570e44105ec67d4241867d51495324957d29c51a81 , build time : Mon, 24 Mar 2025 02:48:08 UTC
+  
+ruby-devel-3.1.4-10.ph5.x86_64.rpm | size : 16K , sha256 : 3f979bc5d15842fc9243f2e46e491a763e18e01bda6793d2823031a8adda2529 , build time : Mon, 24 Mar 2025 02:48:08 UTC

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-secure', 'linux-rt', 'vim', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux-secure', 'vim', 'linux-rt', 'linux-aws', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -48,15 +48,15 @@ linux-secure-devel-5.10.83-1.ph4.x86_64.rpm | size : 12M , sha256 : d3d1469cbf01
   
 linux-secure-docs-5.10.83-1.ph4.x86_64.rpm | size : 7.8M , sha256 : 15921a56a02268369f79b6ad45e7fff9ec7430b882a8a6c7cc12534cc94a9145 , build time : Sat, 11 Dec 2021 04:09:28 UTC
   
+vim-8.2.3428-4.ph4.x86_64.rpm | size : 1.5M , sha256 : ff498b739a91186c46fe547942884ad81cf988421f2b772c819bd502312c3919 , build time : Sat, 11 Dec 2021 03:41:44 UTC
+  
+vim-extra-8.2.3428-4.ph4.x86_64.rpm | size : 6.9M , sha256 : a74f9aa03b3d00058f9e7c611ec7b8b64f8658a3c6ee3c1c12ec22242b9c02bb , build time : Sat, 11 Dec 2021 03:41:44 UTC
+  
 linux-rt-5.10.83-2.ph4.x86_64.rpm | size : 28M , sha256 : 739e6a349c5523ab1f5453770f7d9954797473279d4a2d7f27f6a54bb497ee7d , build time : Sat, 11 Dec 2021 07:14:36 UTC
   
 linux-rt-devel-5.10.83-2.ph4.x86_64.rpm | size : 12M , sha256 : 365f67eb5b2fce64b545c0421ac7268b597c3c5b2687c6310966d4ea6ac836f8 , build time : Sat, 11 Dec 2021 04:28:28 UTC
   
 linux-rt-docs-5.10.83-2.ph4.x86_64.rpm | size : 7.8M , sha256 : f1683b29aea76b647d592068a9993f623fcecf6432ca3756e1d37a94d5f012dc , build time : Sat, 11 Dec 2021 04:28:28 UTC
-  
-vim-8.2.3428-4.ph4.x86_64.rpm | size : 1.5M , sha256 : ff498b739a91186c46fe547942884ad81cf988421f2b772c819bd502312c3919 , build time : Sat, 11 Dec 2021 03:41:44 UTC
-  
-vim-extra-8.2.3428-4.ph4.x86_64.rpm | size : 6.9M , sha256 : a74f9aa03b3d00058f9e7c611ec7b8b64f8658a3c6ee3c1c12ec22242b9c02bb , build time : Sat, 11 Dec 2021 03:41:44 UTC
   
 linux-aws-5.10.83-2.ph4.x86_64.rpm | size : 23M , sha256 : e60652206f7ad789c0052ebe2d2dfda825964e56e99fd0061e6c8ea0bc510394 , build time : Sat, 11 Dec 2021 04:27:54 UTC
   

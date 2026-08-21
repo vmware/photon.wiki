@@ -31,7 +31,7 @@ linux-esx - ['[CVE-2025-40276](https://nvd.nist.gov/vuln/detail/CVE-2025-40276)'
   
 linux - ['[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)']
   
-linux-esx - ['[CVE-2025-68351](https://nvd.nist.gov/vuln/detail/CVE-2025-68351)', '[CVE-2026-23004](https://nvd.nist.gov/vuln/detail/CVE-2026-23004)', '[CVE-2025-68749](https://nvd.nist.gov/vuln/detail/CVE-2025-68749)', '[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)']
+linux-esx - ['[CVE-2025-68351](https://nvd.nist.gov/vuln/detail/CVE-2025-68351)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)', '[CVE-2025-68749](https://nvd.nist.gov/vuln/detail/CVE-2025-68749)', '[CVE-2026-23004](https://nvd.nist.gov/vuln/detail/CVE-2026-23004)', '[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)']
 
 ## Solution
   

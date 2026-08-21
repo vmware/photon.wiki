@@ -23,9 +23,9 @@ Updates of ['harfbuzz', 'linux', 'linux-esx'] packages of Photon OS have been re
 
 ### Critical
   
-linux - ['[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)']
+linux - ['[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)']
   
-linux-esx - ['[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)']
+linux-esx - ['[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-31589](https://nvd.nist.gov/vuln/detail/CVE-2026-31589)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)']
 
 ### Moderate
   

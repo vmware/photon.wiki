@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['openssl', 'libxslt', 'linux', 'libxml2', 'zlib', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['zlib', 'openssl', 'libxml2', 'libxslt', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,31 +27,31 @@ openssl - ['[CVE-2026-34182](https://nvd.nist.gov/vuln/detail/CVE-2026-34182)']
 
 ### Important
   
-openssl - ['[CVE-2026-34181](https://nvd.nist.gov/vuln/detail/CVE-2026-34181)', '[CVE-2026-42764](https://nvd.nist.gov/vuln/detail/CVE-2026-42764)', '[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)', '[CVE-2026-42765](https://nvd.nist.gov/vuln/detail/CVE-2026-42765)', '[CVE-2026-9076](https://nvd.nist.gov/vuln/detail/CVE-2026-9076)', '[CVE-2026-7383](https://nvd.nist.gov/vuln/detail/CVE-2026-7383)', '[CVE-2026-45447](https://nvd.nist.gov/vuln/detail/CVE-2026-45447)', '[CVE-2026-45445](https://nvd.nist.gov/vuln/detail/CVE-2026-45445)', '[CVE-2026-34183](https://nvd.nist.gov/vuln/detail/CVE-2026-34183)']
+openssl - ['[CVE-2026-42765](https://nvd.nist.gov/vuln/detail/CVE-2026-42765)', '[CVE-2026-42764](https://nvd.nist.gov/vuln/detail/CVE-2026-42764)', '[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)', '[CVE-2026-7383](https://nvd.nist.gov/vuln/detail/CVE-2026-7383)', '[CVE-2026-34181](https://nvd.nist.gov/vuln/detail/CVE-2026-34181)', '[CVE-2026-45445](https://nvd.nist.gov/vuln/detail/CVE-2026-45445)', '[CVE-2026-9076](https://nvd.nist.gov/vuln/detail/CVE-2026-9076)', '[CVE-2026-34183](https://nvd.nist.gov/vuln/detail/CVE-2026-34183)', '[CVE-2026-45447](https://nvd.nist.gov/vuln/detail/CVE-2026-45447)']
   
-linux - ['[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-23239](https://nvd.nist.gov/vuln/detail/CVE-2026-23239)']
+libxml2 - ['[CVE-2019-19956](https://nvd.nist.gov/vuln/detail/CVE-2019-19956)', '[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)', '[CVE-2019-20388](https://nvd.nist.gov/vuln/detail/CVE-2019-20388)', '[CVE-2020-7595](https://nvd.nist.gov/vuln/detail/CVE-2020-7595)', '[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)', '[CVE-2026-6732](https://nvd.nist.gov/vuln/detail/CVE-2026-6732)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)', '[CVE-2021-3516](https://nvd.nist.gov/vuln/detail/CVE-2021-3516)']
   
-libxml2 - ['[CVE-2019-20388](https://nvd.nist.gov/vuln/detail/CVE-2019-20388)', '[CVE-2020-7595](https://nvd.nist.gov/vuln/detail/CVE-2020-7595)', '[CVE-2021-3517](https://nvd.nist.gov/vuln/detail/CVE-2021-3517)', '[CVE-2019-19956](https://nvd.nist.gov/vuln/detail/CVE-2019-19956)', '[CVE-2022-49043](https://nvd.nist.gov/vuln/detail/CVE-2022-49043)', '[CVE-2021-3516](https://nvd.nist.gov/vuln/detail/CVE-2021-3516)', '[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)', '[CVE-2026-6732](https://nvd.nist.gov/vuln/detail/CVE-2026-6732)', '[CVE-2021-3518](https://nvd.nist.gov/vuln/detail/CVE-2021-3518)']
+linux - ['[CVE-2026-23239](https://nvd.nist.gov/vuln/detail/CVE-2026-23239)', '[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)']
   
 linux-esx - ['[CVE-2026-23239](https://nvd.nist.gov/vuln/detail/CVE-2026-23239)']
 
 ### Moderate
   
-openssl - ['[CVE-2026-42766](https://nvd.nist.gov/vuln/detail/CVE-2026-42766)', '[CVE-2026-45446](https://nvd.nist.gov/vuln/detail/CVE-2026-45446)', '[CVE-2026-42767](https://nvd.nist.gov/vuln/detail/CVE-2026-42767)', '[CVE-2026-42769](https://nvd.nist.gov/vuln/detail/CVE-2026-42769)']
+zlib - ['[CVE-2026-27171](https://nvd.nist.gov/vuln/detail/CVE-2026-27171)']
+  
+openssl - ['[CVE-2026-45446](https://nvd.nist.gov/vuln/detail/CVE-2026-45446)', '[CVE-2026-42767](https://nvd.nist.gov/vuln/detail/CVE-2026-42767)', '[CVE-2026-42766](https://nvd.nist.gov/vuln/detail/CVE-2026-42766)', '[CVE-2026-42769](https://nvd.nist.gov/vuln/detail/CVE-2026-42769)']
+  
+libxml2 - ['[CVE-2026-1757](https://nvd.nist.gov/vuln/detail/CVE-2026-1757)', '[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)', '[CVE-2020-24977](https://nvd.nist.gov/vuln/detail/CVE-2020-24977)', '[CVE-2025-9714](https://nvd.nist.gov/vuln/detail/CVE-2025-9714)', '[CVE-2022-29824](https://nvd.nist.gov/vuln/detail/CVE-2022-29824)', '[CVE-2021-3537](https://nvd.nist.gov/vuln/detail/CVE-2021-3537)', '[CVE-2026-0990](https://nvd.nist.gov/vuln/detail/CVE-2026-0990)', '[CVE-2021-3541](https://nvd.nist.gov/vuln/detail/CVE-2021-3541)']
   
 libxslt - ['[CVE-2025-10911](https://nvd.nist.gov/vuln/detail/CVE-2025-10911)', '[CVE-2023-40403](https://nvd.nist.gov/vuln/detail/CVE-2023-40403)']
-  
-libxml2 - ['[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)', '[CVE-2025-9714](https://nvd.nist.gov/vuln/detail/CVE-2025-9714)', '[CVE-2026-1757](https://nvd.nist.gov/vuln/detail/CVE-2026-1757)', '[CVE-2020-24977](https://nvd.nist.gov/vuln/detail/CVE-2020-24977)', '[CVE-2021-3541](https://nvd.nist.gov/vuln/detail/CVE-2021-3541)', '[CVE-2026-0990](https://nvd.nist.gov/vuln/detail/CVE-2026-0990)', '[CVE-2021-3537](https://nvd.nist.gov/vuln/detail/CVE-2021-3537)', '[CVE-2022-29824](https://nvd.nist.gov/vuln/detail/CVE-2022-29824)']
-  
-zlib - ['[CVE-2026-27171](https://nvd.nist.gov/vuln/detail/CVE-2026-27171)']
 
 ### Low
   
-openssl - ['[CVE-2026-42768](https://nvd.nist.gov/vuln/detail/CVE-2026-42768)', '[CVE-2026-42770](https://nvd.nist.gov/vuln/detail/CVE-2026-42770)']
+openssl - ['[CVE-2026-42770](https://nvd.nist.gov/vuln/detail/CVE-2026-42770)', '[CVE-2026-42768](https://nvd.nist.gov/vuln/detail/CVE-2026-42768)']
+  
+libxml2 - ['[CVE-2026-0992](https://nvd.nist.gov/vuln/detail/CVE-2026-0992)', '[CVE-2025-8732](https://nvd.nist.gov/vuln/detail/CVE-2025-8732)', '[CVE-2026-0989](https://nvd.nist.gov/vuln/detail/CVE-2026-0989)']
   
 libxslt - ['[CVE-2025-11731](https://nvd.nist.gov/vuln/detail/CVE-2025-11731)']
-  
-libxml2 - ['[CVE-2026-0989](https://nvd.nist.gov/vuln/detail/CVE-2026-0989)', '[CVE-2026-0992](https://nvd.nist.gov/vuln/detail/CVE-2026-0992)', '[CVE-2025-8732](https://nvd.nist.gov/vuln/detail/CVE-2025-8732)']
 
 ## Solution
   
@@ -59,6 +59,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+zlib-1.3.2-1.ph5.x86_64.rpm | size : 72K , sha256 : 6d1bf6ecbe426b4a4f2c06c752b062a71e5a8c317c41ada219fdda324414c073 , build time : Wed, 10 Jun 2026 20:47:08 UTC
+  
+zlib-devel-1.3.2-1.ph5.x86_64.rpm | size : 100K , sha256 : 16bb842c1301a2bf137d107297f4df183a094b158e8e00a9caae58e8ab05fcfe , build time : Wed, 10 Jun 2026 20:47:08 UTC
   
 openssl-3.5.7-1.ph5.x86_64.rpm | size : 388K , sha256 : 74aa3e4a74f1ef755f8324ca19cb42e0b2b2a4d05927b22fd1e4a8e3a9560b47 , build time : Wed, 10 Jun 2026 21:08:17 UTC
   
@@ -83,6 +87,10 @@ openssl-docs-3.0.21-1.1.ph5.x86_64.rpm | size : 1.9M , sha256 : 58a897c54dbe5148
 openssl-libs-3.0.21-1.1.ph5.x86_64.rpm | size : 2.0M , sha256 : c0c7a159d2c82edd6e9c3f87e7a2630c71f3baba22fb421e7e0e721076131020 , build time : Wed, 10 Jun 2026 18:47:00 UTC
   
 openssl-perl-3.0.21-1.1.ph5.x86_64.rpm | size : 24K , sha256 : c31506186fd0bdc2190c6ba48bf64c22200731540dcc7922549795c8accea54a , build time : Wed, 10 Jun 2026 18:47:00 UTC
+  
+libxml2-2.15.3-1.ph5.x86_64.rpm | size : 568K , sha256 : 9801c884f4019277bea2d1a6d6aea60f4c8042a537a0594e57fdf6ec3ff7b6a4 , build time : Wed, 10 Jun 2026 21:14:05 UTC
+  
+libxml2-devel-2.15.3-1.ph5.x86_64.rpm | size : 84K , sha256 : afca3d897044da1200f85c774274b50f759836b4f1e160d3199548edd543237f , build time : Wed, 10 Jun 2026 21:14:05 UTC
   
 libxslt-1.1.45-1.ph5.x86_64.rpm | size : 160K , sha256 : 4aca25ab616471596a89294af4cdb5f141b0edc41f45a33209ba43a284a4d10b , build time : Wed, 10 Jun 2026 21:15:57 UTC
   
@@ -131,14 +139,6 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175004.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601175004.ph5.x86_64.rpm | size : 456K , sha256 : a1b5bcd03374f067032d679547d602d2dfaf75be7d8f3ac9f112402f56a2fe88 , build time : Wed, 10 Jun 2026 19:41:03 UTC
   
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175004.ph5.x86_64.rpm | size : 12K , sha256 : 51a7dbc304b3bb0a373bddf419de9090b806c2076e8d730e317c55337935b599 , build time : Wed, 10 Jun 2026 19:41:03 UTC
-  
-libxml2-2.15.3-1.ph5.x86_64.rpm | size : 568K , sha256 : 9801c884f4019277bea2d1a6d6aea60f4c8042a537a0594e57fdf6ec3ff7b6a4 , build time : Wed, 10 Jun 2026 21:14:05 UTC
-  
-libxml2-devel-2.15.3-1.ph5.x86_64.rpm | size : 84K , sha256 : afca3d897044da1200f85c774274b50f759836b4f1e160d3199548edd543237f , build time : Wed, 10 Jun 2026 21:14:05 UTC
-  
-zlib-1.3.2-1.ph5.x86_64.rpm | size : 72K , sha256 : 6d1bf6ecbe426b4a4f2c06c752b062a71e5a8c317c41ada219fdda324414c073 , build time : Wed, 10 Jun 2026 20:47:08 UTC
-  
-zlib-devel-1.3.2-1.ph5.x86_64.rpm | size : 100K , sha256 : 16bb842c1301a2bf137d107297f4df183a094b158e8e00a9caae58e8ab05fcfe , build time : Wed, 10 Jun 2026 20:47:08 UTC
   
 linux-esx-6.1.175-4.ph5.x86_64.rpm | size : 17M , sha256 : 892d059273522a79c1691a5afcc765b19b6a27294f3cc4986337f92f3ca5f98d , build time : Wed, 10 Jun 2026 18:52:04 UTC
   

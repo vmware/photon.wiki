@@ -27,7 +27,7 @@ freetype2 - ['[CVE-2020-15999](https://nvd.nist.gov/vuln/detail/CVE-2020-15999)'
 
 ### Important
   
-vim - ['[CVE-2022-0413](https://nvd.nist.gov/vuln/detail/CVE-2022-0413)', '[CVE-2022-0392](https://nvd.nist.gov/vuln/detail/CVE-2022-0392)', '[CVE-2022-0443](https://nvd.nist.gov/vuln/detail/CVE-2022-0443)', '[CVE-2022-0407](https://nvd.nist.gov/vuln/detail/CVE-2022-0407)']
+vim - ['[CVE-2022-0413](https://nvd.nist.gov/vuln/detail/CVE-2022-0413)', '[CVE-2022-0443](https://nvd.nist.gov/vuln/detail/CVE-2022-0443)', '[CVE-2022-0407](https://nvd.nist.gov/vuln/detail/CVE-2022-0407)', '[CVE-2022-0392](https://nvd.nist.gov/vuln/detail/CVE-2022-0392)']
 
 ## Solution
   
