@@ -29,7 +29,7 @@ python3-ujson - ['[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-328
 
 ### Moderate
   
-jq - ['[CVE-2024-23337](https://nvd.nist.gov/vuln/detail/CVE-2024-23337)', '[CVE-2026-33948](https://nvd.nist.gov/vuln/detail/CVE-2026-33948)', '[CVE-2026-39956](https://nvd.nist.gov/vuln/detail/CVE-2026-39956)', '[CVE-2026-39979](https://nvd.nist.gov/vuln/detail/CVE-2026-39979)', '[CVE-2026-33947](https://nvd.nist.gov/vuln/detail/CVE-2026-33947)']
+jq - ['[CVE-2026-39956](https://nvd.nist.gov/vuln/detail/CVE-2026-39956)', '[CVE-2026-33948](https://nvd.nist.gov/vuln/detail/CVE-2026-33948)', '[CVE-2024-23337](https://nvd.nist.gov/vuln/detail/CVE-2024-23337)', '[CVE-2026-33947](https://nvd.nist.gov/vuln/detail/CVE-2026-33947)', '[CVE-2026-39979](https://nvd.nist.gov/vuln/detail/CVE-2026-39979)']
 
 ## Solution
   

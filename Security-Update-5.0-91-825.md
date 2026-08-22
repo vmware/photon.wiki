@@ -33,7 +33,7 @@ libarchive - ['[CVE-2026-4111](https://nvd.nist.gov/vuln/detail/CVE-2026-4111)',
 
 ### Moderate
   
-libarchive - ['[CVE-2026-5745](https://nvd.nist.gov/vuln/detail/CVE-2026-5745)', '[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)']
+libarchive - ['[CVE-2026-4426](https://nvd.nist.gov/vuln/detail/CVE-2026-4426)', '[CVE-2026-5745](https://nvd.nist.gov/vuln/detail/CVE-2026-5745)']
 
 ## Solution
   

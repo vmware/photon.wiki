@@ -27,7 +27,7 @@ nasm - ['[CVE-2026-6068](https://nvd.nist.gov/vuln/detail/CVE-2026-6068)']
 
 ### Important
   
-nasm - ['[CVE-2025-8842](https://nvd.nist.gov/vuln/detail/CVE-2025-8842)', '[CVE-2025-8845](https://nvd.nist.gov/vuln/detail/CVE-2025-8845)', '[CVE-2025-8846](https://nvd.nist.gov/vuln/detail/CVE-2025-8846)']
+nasm - ['[CVE-2025-8845](https://nvd.nist.gov/vuln/detail/CVE-2025-8845)', '[CVE-2025-8842](https://nvd.nist.gov/vuln/detail/CVE-2025-8842)', '[CVE-2025-8846](https://nvd.nist.gov/vuln/detail/CVE-2025-8846)']
 
 ### Moderate
   

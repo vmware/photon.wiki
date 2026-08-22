@@ -18,7 +18,7 @@ Affected Release: 5.0-90
 
 ## Details
   
-Updates of ['openssl', 'gmp', 'libxml2', 'libxslt'] packages of Photon OS have been released.
+Updates of ['libxslt', 'libxml2', 'openssl', 'gmp'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,27 +27,39 @@ openssl - ['[CVE-2026-34182](https://nvd.nist.gov/vuln/detail/CVE-2026-34182)']
 
 ### Important
   
-openssl - ['[CVE-2026-42765](https://nvd.nist.gov/vuln/detail/CVE-2026-42765)', '[CVE-2026-42764](https://nvd.nist.gov/vuln/detail/CVE-2026-42764)', '[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)', '[CVE-2026-7383](https://nvd.nist.gov/vuln/detail/CVE-2026-7383)', '[CVE-2026-34181](https://nvd.nist.gov/vuln/detail/CVE-2026-34181)', '[CVE-2026-45445](https://nvd.nist.gov/vuln/detail/CVE-2026-45445)', '[CVE-2026-9076](https://nvd.nist.gov/vuln/detail/CVE-2026-9076)', '[CVE-2026-34183](https://nvd.nist.gov/vuln/detail/CVE-2026-34183)', '[CVE-2026-45447](https://nvd.nist.gov/vuln/detail/CVE-2026-45447)']
+libxslt - ['[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)', '[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)']
+  
+openssl - ['[CVE-2026-45447](https://nvd.nist.gov/vuln/detail/CVE-2026-45447)', '[CVE-2026-9076](https://nvd.nist.gov/vuln/detail/CVE-2026-9076)', '[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)', '[CVE-2026-42765](https://nvd.nist.gov/vuln/detail/CVE-2026-42765)', '[CVE-2026-42764](https://nvd.nist.gov/vuln/detail/CVE-2026-42764)', '[CVE-2026-34183](https://nvd.nist.gov/vuln/detail/CVE-2026-34183)', '[CVE-2026-45445](https://nvd.nist.gov/vuln/detail/CVE-2026-45445)', '[CVE-2026-7383](https://nvd.nist.gov/vuln/detail/CVE-2026-7383)', '[CVE-2026-34181](https://nvd.nist.gov/vuln/detail/CVE-2026-34181)']
   
 gmp - ['[CVE-2021-43618](https://nvd.nist.gov/vuln/detail/CVE-2021-43618)']
-  
-libxslt - ['[CVE-2025-24855](https://nvd.nist.gov/vuln/detail/CVE-2025-24855)', '[CVE-2024-55549](https://nvd.nist.gov/vuln/detail/CVE-2024-55549)', '[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)']
 
 ### Moderate
   
-openssl - ['[CVE-2026-45446](https://nvd.nist.gov/vuln/detail/CVE-2026-45446)', '[CVE-2026-42767](https://nvd.nist.gov/vuln/detail/CVE-2026-42767)', '[CVE-2026-42766](https://nvd.nist.gov/vuln/detail/CVE-2026-42766)', '[CVE-2026-42769](https://nvd.nist.gov/vuln/detail/CVE-2026-42769)']
-  
 libxml2 - ['[CVE-2026-1757](https://nvd.nist.gov/vuln/detail/CVE-2026-1757)']
+  
+openssl - ['[CVE-2026-42766](https://nvd.nist.gov/vuln/detail/CVE-2026-42766)', '[CVE-2026-45446](https://nvd.nist.gov/vuln/detail/CVE-2026-45446)', '[CVE-2026-42769](https://nvd.nist.gov/vuln/detail/CVE-2026-42769)', '[CVE-2026-42767](https://nvd.nist.gov/vuln/detail/CVE-2026-42767)']
 
 ### Low
   
-openssl - ['[CVE-2026-42770](https://nvd.nist.gov/vuln/detail/CVE-2026-42770)', '[CVE-2026-42768](https://nvd.nist.gov/vuln/detail/CVE-2026-42768)']
+openssl - ['[CVE-2026-42768](https://nvd.nist.gov/vuln/detail/CVE-2026-42768)', '[CVE-2026-42770](https://nvd.nist.gov/vuln/detail/CVE-2026-42770)']
 
 ## Solution
   
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+  
+libxslt-1.1.45-1.ph5.x86_64.rpm | size : 160K , sha256 : 4aca25ab616471596a89294af4cdb5f141b0edc41f45a33209ba43a284a4d10b , build time : Wed, 10 Jun 2026 21:15:57 UTC
+  
+libxslt-devel-1.1.45-1.ph5.x86_64.rpm | size : 108K , sha256 : 9a9cac220cb8178d6e4c89b82c7b1a49aeed56382bb9110527c8610212f49505 , build time : Wed, 10 Jun 2026 21:15:57 UTC
+  
+libxslt-1.1.39-3.1.ph5.x86_64.rpm | size : 172K , sha256 : b090f4db9563e693d4a928347f03b2ab0c1b1622959c9bb75089bf202dadabdc , build time : Wed, 10 Jun 2026 18:51:28 UTC
+  
+libxslt-devel-1.1.39-3.1.ph5.x86_64.rpm | size : 112K , sha256 : f3b633f84f77394d1559347c58c3e610f022dcc2a06d36f8a149ce023c7496b1 , build time : Wed, 10 Jun 2026 18:51:28 UTC
+  
+libxml2-2.15.3-1.ph5.x86_64.rpm | size : 568K , sha256 : 9801c884f4019277bea2d1a6d6aea60f4c8042a537a0594e57fdf6ec3ff7b6a4 , build time : Wed, 10 Jun 2026 21:14:05 UTC
+  
+libxml2-devel-2.15.3-1.ph5.x86_64.rpm | size : 84K , sha256 : afca3d897044da1200f85c774274b50f759836b4f1e160d3199548edd543237f , build time : Wed, 10 Jun 2026 21:14:05 UTC
   
 openssl-3.5.7-1.ph5.x86_64.rpm | size : 388K , sha256 : 74aa3e4a74f1ef755f8324ca19cb42e0b2b2a4d05927b22fd1e4a8e3a9560b47 , build time : Wed, 10 Jun 2026 21:08:17 UTC
   
@@ -76,15 +88,3 @@ openssl-perl-3.0.21-1.1.ph5.x86_64.rpm | size : 24K , sha256 : c31506186fd0bdc21
 gmp-6.2.1-5.1.ph5.x86_64.rpm | size : 268K , sha256 : bc3df50086763dcd567484fde294083beb552ad6d24788afb5e22f319c83f48b , build time : Wed, 10 Jun 2026 18:22:04 UTC
   
 gmp-devel-6.2.1-5.1.ph5.x86_64.rpm | size : 56K , sha256 : f88bd19468fdf6b65c62d823bf7bcc47b1869733f9663ce7eef6c7bfb7060e56 , build time : Wed, 10 Jun 2026 18:22:04 UTC
-  
-libxml2-2.15.3-1.ph5.x86_64.rpm | size : 568K , sha256 : 9801c884f4019277bea2d1a6d6aea60f4c8042a537a0594e57fdf6ec3ff7b6a4 , build time : Wed, 10 Jun 2026 21:14:05 UTC
-  
-libxml2-devel-2.15.3-1.ph5.x86_64.rpm | size : 84K , sha256 : afca3d897044da1200f85c774274b50f759836b4f1e160d3199548edd543237f , build time : Wed, 10 Jun 2026 21:14:05 UTC
-  
-libxslt-1.1.45-1.ph5.x86_64.rpm | size : 160K , sha256 : 4aca25ab616471596a89294af4cdb5f141b0edc41f45a33209ba43a284a4d10b , build time : Wed, 10 Jun 2026 21:15:57 UTC
-  
-libxslt-devel-1.1.45-1.ph5.x86_64.rpm | size : 108K , sha256 : 9a9cac220cb8178d6e4c89b82c7b1a49aeed56382bb9110527c8610212f49505 , build time : Wed, 10 Jun 2026 21:15:57 UTC
-  
-libxslt-1.1.39-3.1.ph5.x86_64.rpm | size : 172K , sha256 : b090f4db9563e693d4a928347f03b2ab0c1b1622959c9bb75089bf202dadabdc , build time : Wed, 10 Jun 2026 18:51:28 UTC
-  
-libxslt-devel-1.1.39-3.1.ph5.x86_64.rpm | size : 112K , sha256 : f3b633f84f77394d1559347c58c3e610f022dcc2a06d36f8a149ce023c7496b1 , build time : Wed, 10 Jun 2026 18:51:28 UTC

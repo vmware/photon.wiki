@@ -29,7 +29,7 @@ httpd - ['[CVE-2025-58098](https://nvd.nist.gov/vuln/detail/CVE-2025-58098)', '[
 
 ### Moderate
   
-httpd - ['[CVE-2025-65082](https://nvd.nist.gov/vuln/detail/CVE-2025-65082)', '[CVE-2025-66200](https://nvd.nist.gov/vuln/detail/CVE-2025-66200)']
+httpd - ['[CVE-2025-66200](https://nvd.nist.gov/vuln/detail/CVE-2025-66200)', '[CVE-2025-65082](https://nvd.nist.gov/vuln/detail/CVE-2025-65082)']
 
 ## Solution
   
