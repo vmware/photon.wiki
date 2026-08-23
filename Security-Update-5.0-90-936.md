@@ -23,11 +23,11 @@ Updates of ['openssh'] packages of Photon OS have been released.
 
 ### Important
   
-openssh - ['[CVE-2026-59999](https://nvd.nist.gov/vuln/detail/CVE-2026-59999)', '[CVE-2026-60000](https://nvd.nist.gov/vuln/detail/CVE-2026-60000)']
+openssh - ['[CVE-2026-60000](https://nvd.nist.gov/vuln/detail/CVE-2026-60000)', '[CVE-2026-59999](https://nvd.nist.gov/vuln/detail/CVE-2026-59999)']
 
 ### Moderate
   
-openssh - ['[CVE-2026-59995](https://nvd.nist.gov/vuln/detail/CVE-2026-59995)', '[CVE-2026-59996](https://nvd.nist.gov/vuln/detail/CVE-2026-59996)', '[CVE-2026-59997](https://nvd.nist.gov/vuln/detail/CVE-2026-59997)', '[CVE-2026-55655](https://nvd.nist.gov/vuln/detail/CVE-2026-55655)', '[CVE-2026-60001](https://nvd.nist.gov/vuln/detail/CVE-2026-60001)']
+openssh - ['[CVE-2026-59996](https://nvd.nist.gov/vuln/detail/CVE-2026-59996)', '[CVE-2026-59997](https://nvd.nist.gov/vuln/detail/CVE-2026-59997)', '[CVE-2026-55655](https://nvd.nist.gov/vuln/detail/CVE-2026-55655)', '[CVE-2026-59995](https://nvd.nist.gov/vuln/detail/CVE-2026-59995)', '[CVE-2026-60001](https://nvd.nist.gov/vuln/detail/CVE-2026-60001)']
 
 ## Solution
   
