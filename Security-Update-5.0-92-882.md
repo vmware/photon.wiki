@@ -18,16 +18,16 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['python3-ujson', 'python3-mistune', 'python3-mako', 'linux', 'python3'] packages of Photon OS have been released.
+Updates of ['python3-mako', 'python3-ujson', 'python3-mistune', 'linux', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
+python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
+  
 python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
   
 python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
-  
-python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
   
 linux - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)']
   
@@ -40,11 +40,11 @@ Update the affected packages (tdnf update package)
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
   
+python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
+  
 python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC
   
 python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
-  
-python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
   
 linux-6.1.175-7.ph5.x86_64.rpm | size : 46M , sha256 : b05ed7dbe68116d59ac6a4285624f3660a68449f2538a51148f37d1dd087804b , build time : Tue, 16 Jun 2026 12:50:30 UTC
   

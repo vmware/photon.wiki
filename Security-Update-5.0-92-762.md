@@ -23,9 +23,9 @@ Updates of ['rubygem-faraday', 'postgresql15', 'postgresql14'] packages of Photo
 
 ### Important
   
-postgresql15 - ['[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)']
+postgresql15 - ['[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)']
   
-postgresql14 - ['[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)']
+postgresql14 - ['[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)']
 
 ### Moderate
   

@@ -29,7 +29,7 @@ rubygem-nokogiri - ['[BDSA-2026-2412](https://nvd.nist.gov/vuln/detail/BDSA-2026
 
 ### Moderate
   
-linux - ['[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)', '[CVE-2022-50516](https://nvd.nist.gov/vuln/detail/CVE-2022-50516)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)']
+linux - ['[CVE-2025-71232](https://nvd.nist.gov/vuln/detail/CVE-2025-71232)', '[CVE-2026-23266](https://nvd.nist.gov/vuln/detail/CVE-2026-23266)', '[CVE-2022-50516](https://nvd.nist.gov/vuln/detail/CVE-2022-50516)', '[CVE-2026-23236](https://nvd.nist.gov/vuln/detail/CVE-2026-23236)', '[CVE-2026-23229](https://nvd.nist.gov/vuln/detail/CVE-2026-23229)', '[CVE-2025-71235](https://nvd.nist.gov/vuln/detail/CVE-2025-71235)', '[CVE-2026-23238](https://nvd.nist.gov/vuln/detail/CVE-2026-23238)', '[CVE-2026-23237](https://nvd.nist.gov/vuln/detail/CVE-2026-23237)', '[CVE-2025-71236](https://nvd.nist.gov/vuln/detail/CVE-2025-71236)', '[CVE-2025-71237](https://nvd.nist.gov/vuln/detail/CVE-2025-71237)']
 
 ## Solution
   

@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
   
-Updates of ['alsa-lib', 'go', 'rubygem-fluentd', 'coreutils'] packages of Photon OS have been released.
+Updates of ['go', 'alsa-lib', 'rubygem-fluentd', 'coreutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -35,9 +35,9 @@ coreutils - ['[CVE-2026-56392](https://nvd.nist.gov/vuln/detail/CVE-2026-56392)'
 
 ### Moderate
   
-alsa-lib - ['[CVE-2026-56109](https://nvd.nist.gov/vuln/detail/CVE-2026-56109)']
-  
 go - ['[CVE-2026-42505](https://nvd.nist.gov/vuln/detail/CVE-2026-42505)', '[CVE-2026-42507](https://nvd.nist.gov/vuln/detail/CVE-2026-42507)']
+  
+alsa-lib - ['[CVE-2026-56109](https://nvd.nist.gov/vuln/detail/CVE-2026-56109)']
 
 ## Solution
   
@@ -45,11 +45,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
+go-1.26.5-2.ph5.x86_64.rpm | size : 40M , sha256 : fd02e256931ee3b787d7a71768e43b136fc40475491f2317817d1f974eb5e860 , build time : Mon, 17 Aug 2026 06:19:35 UTC
+  
 alsa-lib-1.2.8-7.ph5.x86_64.rpm | size : 512K , sha256 : 9cba1821565a07825ec0f262fde9064d7ba3c4ae31ad525372d893246f1e2db4 , build time : Mon, 17 Aug 2026 06:19:34 UTC
   
 alsa-lib-devel-1.2.8-7.ph5.x86_64.rpm | size : 88K , sha256 : 07abe796f2143d08b8905d7a965bfb029491ef2f7473a147570fdbd9d61f5490 , build time : Mon, 17 Aug 2026 06:19:34 UTC
-  
-go-1.26.5-2.ph5.x86_64.rpm | size : 40M , sha256 : fd02e256931ee3b787d7a71768e43b136fc40475491f2317817d1f974eb5e860 , build time : Mon, 17 Aug 2026 06:19:35 UTC
   
 rubygem-fluentd-1.19.3-2.ph5.noarch.rpm | size : 1.7M , sha256 : a958a18146a7ee8f43d1b5047359a8daa1347a2a4bcaac42317dfe14991f87a0 , build time : Mon, 17 Aug 2026 06:43:25 UTC
   

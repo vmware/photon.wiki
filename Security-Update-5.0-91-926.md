@@ -27,7 +27,7 @@ linux-esx - ['[CVE-2026-46119](https://nvd.nist.gov/vuln/detail/CVE-2026-46119)'
 
 ### Important
   
-linux-esx - ['[CVE-2026-46123](https://nvd.nist.gov/vuln/detail/CVE-2026-46123)', '[CVE-2026-46024](https://nvd.nist.gov/vuln/detail/CVE-2026-46024)', '[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-46133](https://nvd.nist.gov/vuln/detail/CVE-2026-46133)']
+linux-esx - ['[CVE-2026-46133](https://nvd.nist.gov/vuln/detail/CVE-2026-46133)', '[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-46024](https://nvd.nist.gov/vuln/detail/CVE-2026-46024)', '[CVE-2026-46123](https://nvd.nist.gov/vuln/detail/CVE-2026-46123)']
 
 ### Moderate
   
