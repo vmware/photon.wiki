@@ -23,15 +23,15 @@ Updates of ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] packa
 
 ### Important
   
-linux-aws - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-aws - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)']
   
-linux-secure - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-secure - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)']
   
-linux-esx - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-esx - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)']
   
-linux - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)']
   
-linux-rt - ['[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)', '[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)']
+linux-rt - ['[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)', '[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)', '[CVE-2022-2585](https://nvd.nist.gov/vuln/detail/CVE-2022-2585)']
 
 ## Solution
   

@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0878
   
 Type            : Security
   
-Severity        : ['Moderate']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-06-12
   
@@ -21,9 +21,13 @@ Affected Release: 5.0-92
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Important
+  
+openssl - ['[CVE-2025-68160](https://nvd.nist.gov/vuln/detail/CVE-2025-68160)', '[CVE-2025-69418](https://nvd.nist.gov/vuln/detail/CVE-2025-69418)', '[CVE-2026-22796](https://nvd.nist.gov/vuln/detail/CVE-2026-22796)', '[CVE-2026-22795](https://nvd.nist.gov/vuln/detail/CVE-2026-22795)']
+
 ### Moderate
   
-openssl - ['[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)', '[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)', '[CVE-2023-6129](https://nvd.nist.gov/vuln/detail/CVE-2023-6129)', '[CVE-2023-6237](https://nvd.nist.gov/vuln/detail/CVE-2023-6237)', '[CVE-2025-9231](https://nvd.nist.gov/vuln/detail/CVE-2025-9231)', '[CVE-2025-68160](https://nvd.nist.gov/vuln/detail/CVE-2025-68160)', '[CVE-2025-69418](https://nvd.nist.gov/vuln/detail/CVE-2025-69418)', '[CVE-2026-22796](https://nvd.nist.gov/vuln/detail/CVE-2026-22796)', '[CVE-2024-13176](https://nvd.nist.gov/vuln/detail/CVE-2024-13176)', '[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)', '[CVE-2026-22795](https://nvd.nist.gov/vuln/detail/CVE-2026-22795)', '[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
+openssl - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)', '[CVE-2023-6237](https://nvd.nist.gov/vuln/detail/CVE-2023-6237)', '[CVE-2025-9231](https://nvd.nist.gov/vuln/detail/CVE-2025-9231)', '[CVE-2024-9143](https://nvd.nist.gov/vuln/detail/CVE-2024-9143)', '[CVE-2024-13176](https://nvd.nist.gov/vuln/detail/CVE-2024-13176)', '[CVE-2023-6129](https://nvd.nist.gov/vuln/detail/CVE-2023-6129)', '[CVE-2024-2511](https://nvd.nist.gov/vuln/detail/CVE-2024-2511)', '[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)']
 
 ## Solution
   

@@ -27,9 +27,9 @@ rubygem-fluentd - ['[CVE-2026-44024](https://nvd.nist.gov/vuln/detail/CVE-2026-4
 
 ### Important
   
-go - ['[CVE-2026-42504](https://nvd.nist.gov/vuln/detail/CVE-2026-42504)', '[CVE-2026-39822](https://nvd.nist.gov/vuln/detail/CVE-2026-39822)', '[CVE-2026-27145](https://nvd.nist.gov/vuln/detail/CVE-2026-27145)']
+go - ['[CVE-2026-27145](https://nvd.nist.gov/vuln/detail/CVE-2026-27145)', '[CVE-2026-39822](https://nvd.nist.gov/vuln/detail/CVE-2026-39822)', '[CVE-2026-42504](https://nvd.nist.gov/vuln/detail/CVE-2026-42504)']
   
-rubygem-fluentd - ['[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)', '[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)', '[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)']
+rubygem-fluentd - ['[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)', '[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)', '[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)']
   
 coreutils - ['[CVE-2026-56392](https://nvd.nist.gov/vuln/detail/CVE-2026-56392)']
 

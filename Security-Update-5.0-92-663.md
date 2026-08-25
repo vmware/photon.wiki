@@ -23,7 +23,7 @@ Updates of ['binutils'] packages of Photon OS have been released.
 
 ### Important
   
-binutils - ['[CVE-2025-5244](https://nvd.nist.gov/vuln/detail/CVE-2025-5244)', '[CVE-2025-7545](https://nvd.nist.gov/vuln/detail/CVE-2025-7545)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2025-5245](https://nvd.nist.gov/vuln/detail/CVE-2025-5245)', '[CVE-2025-7546](https://nvd.nist.gov/vuln/detail/CVE-2025-7546)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)']
+binutils - ['[CVE-2025-7546](https://nvd.nist.gov/vuln/detail/CVE-2025-7546)', '[CVE-2022-44840](https://nvd.nist.gov/vuln/detail/CVE-2022-44840)', '[CVE-2025-5244](https://nvd.nist.gov/vuln/detail/CVE-2025-5244)', '[CVE-2022-47673](https://nvd.nist.gov/vuln/detail/CVE-2022-47673)', '[CVE-2022-45703](https://nvd.nist.gov/vuln/detail/CVE-2022-45703)', '[CVE-2025-0840](https://nvd.nist.gov/vuln/detail/CVE-2025-0840)', '[CVE-2025-5245](https://nvd.nist.gov/vuln/detail/CVE-2025-5245)', '[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)', '[CVE-2022-47696](https://nvd.nist.gov/vuln/detail/CVE-2022-47696)', '[CVE-2022-47695](https://nvd.nist.gov/vuln/detail/CVE-2022-47695)', '[CVE-2025-7545](https://nvd.nist.gov/vuln/detail/CVE-2025-7545)']
 
 ## Solution
   

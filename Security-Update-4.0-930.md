@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0930
   
 Type            : Security
   
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2025-12-19
   
@@ -23,7 +23,11 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Important
   
-linux - ['[CVE-2025-38584](https://nvd.nist.gov/vuln/detail/CVE-2025-38584)', '[CVE-2025-38129](https://nvd.nist.gov/vuln/detail/CVE-2025-38129)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)']
+linux - ['[CVE-2025-38129](https://nvd.nist.gov/vuln/detail/CVE-2025-38129)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38584](https://nvd.nist.gov/vuln/detail/CVE-2025-38584)']
+
+### Moderate
+  
+linux - ['[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)']
 
 ## Solution
   

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
   
-Updates of ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt', 'netkit-telnet'] packages of Photon OS have been released.
+Updates of ['netkit-telnet', 'linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -43,6 +43,10 @@ Update the affected packages (tdnf update package)
   
 Note: For packages ['linux-aws', 'linux-secure', 'linux-esx', 'linux', 'linux-rt'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+  
+netkit-telnet-0.17-4.ph4.x86_64.rpm | size : 60K , sha256 : eceb1036036cde1001bcdb5987e8e3087e1913fe7cc2dd197eef9a812c5f3058 , build time : Thu, 05 Oct 2023 04:04:33 UTC
+  
+netkit-telnet-server-0.17-4.ph4.x86_64.rpm | size : 36K , sha256 : 6be07e31d64dff52950f7f4be6dbc6d662197860379771e7a23b7c7e7033a546 , build time : Thu, 05 Oct 2023 04:04:33 UTC
   
 linux-aws-5.10.194-5.ph4.x86_64.rpm | size : 25M , sha256 : cd515cd0d7541b985d6cfa42b9861054b3b9501b8a50510bebca3df18c7236ba , build time : Thu, 05 Oct 2023 04:04:47 UTC
   
@@ -121,7 +125,3 @@ linux-rt-5.10.194-5.ph4.x86_64.rpm | size : 31M , sha256 : dcb3ab291febe27689be7
 linux-rt-devel-5.10.194-5.ph4.x86_64.rpm | size : 12M , sha256 : 2afb6d9ecdb2f63d92ad32826407fa344d0de26637d571a219201d80028b1b72 , build time : Thu, 05 Oct 2023 04:04:51 UTC
   
 linux-rt-docs-5.10.194-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 3f34d306267df26954b4263d1d0e444359eb30be953dd2c2a324716b06dcb41a , build time : Thu, 05 Oct 2023 04:04:51 UTC
-  
-netkit-telnet-0.17-4.ph4.x86_64.rpm | size : 60K , sha256 : eceb1036036cde1001bcdb5987e8e3087e1913fe7cc2dd197eef9a812c5f3058 , build time : Thu, 05 Oct 2023 04:04:33 UTC
-  
-netkit-telnet-server-0.17-4.ph4.x86_64.rpm | size : 36K , sha256 : 6be07e31d64dff52950f7f4be6dbc6d662197860379771e7a23b7c7e7033a546 , build time : Thu, 05 Oct 2023 04:04:33 UTC

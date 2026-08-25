@@ -27,7 +27,7 @@ go - ['[BDSA-2026-9415](https://nvd.nist.gov/vuln/detail/BDSA-2026-9415)']
 
 ### Moderate
   
-go - ['[BDSA-2026-17216](https://nvd.nist.gov/vuln/detail/BDSA-2026-17216)', '[BDSA-2026-9540](https://nvd.nist.gov/vuln/detail/BDSA-2026-9540)']
+go - ['[BDSA-2026-9540](https://nvd.nist.gov/vuln/detail/BDSA-2026-9540)', '[BDSA-2026-17216](https://nvd.nist.gov/vuln/detail/BDSA-2026-17216)']
   
 python3-mako - ['[BDSA-2026-7424](https://nvd.nist.gov/vuln/detail/BDSA-2026-7424)']
 
