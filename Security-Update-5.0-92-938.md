@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0938
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
   
 Issue date      : 2026-08-03
   
@@ -21,11 +21,17 @@ Affected Release: 5.0-92
 Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
+### Critical
+  
+linux - ['[CVE-2025-40074](https://nvd.nist.gov/vuln/detail/CVE-2025-40074)']
+  
+linux-esx - ['[CVE-2025-40074](https://nvd.nist.gov/vuln/detail/CVE-2025-40074)']
+
 ### Important
   
-linux - ['[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)', '[CVE-2025-40074](https://nvd.nist.gov/vuln/detail/CVE-2025-40074)', '[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)', '[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)']
+linux - ['[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)', '[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)', '[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)']
   
-linux-esx - ['[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)', '[CVE-2025-40074](https://nvd.nist.gov/vuln/detail/CVE-2025-40074)', '[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)', '[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)']
+linux-esx - ['[CVE-2026-23208](https://nvd.nist.gov/vuln/detail/CVE-2026-23208)', '[CVE-2026-43009](https://nvd.nist.gov/vuln/detail/CVE-2026-43009)', '[CVE-2025-68353](https://nvd.nist.gov/vuln/detail/CVE-2025-68353)']
 
 ### Moderate
   

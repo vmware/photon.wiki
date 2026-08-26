@@ -18,18 +18,18 @@ Affected Release: 5.0-92
 
 ## Details
   
-Updates of ['python3-mistune', 'libgcrypt', 'gnuplot', 'tpm2-tools', 'glib-networking'] packages of Photon OS have been released.
+Updates of ['libgcrypt', 'python3-mistune', 'gnuplot', 'tpm2-tools', 'glib-networking'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
   
-python3-mistune - ['[CVE-2026-59922](https://nvd.nist.gov/vuln/detail/CVE-2026-59922)', '[CVE-2026-59925](https://nvd.nist.gov/vuln/detail/CVE-2026-59925)', '[CVE-2026-59928](https://nvd.nist.gov/vuln/detail/CVE-2026-59928)']
+python3-mistune - ['[CVE-2026-59928](https://nvd.nist.gov/vuln/detail/CVE-2026-59928)', '[CVE-2026-59922](https://nvd.nist.gov/vuln/detail/CVE-2026-59922)', '[CVE-2026-59925](https://nvd.nist.gov/vuln/detail/CVE-2026-59925)']
 
 ### Moderate
   
-python3-mistune - ['[CVE-2026-59929](https://nvd.nist.gov/vuln/detail/CVE-2026-59929)', '[CVE-2026-59924](https://nvd.nist.gov/vuln/detail/CVE-2026-59924)', '[CVE-2026-59930](https://nvd.nist.gov/vuln/detail/CVE-2026-59930)', '[CVE-2026-59926](https://nvd.nist.gov/vuln/detail/CVE-2026-59926)', '[CVE-2026-44898](https://nvd.nist.gov/vuln/detail/CVE-2026-44898)', '[CVE-2026-59927](https://nvd.nist.gov/vuln/detail/CVE-2026-59927)', '[CVE-2026-44897](https://nvd.nist.gov/vuln/detail/CVE-2026-44897)', '[CVE-2026-44708](https://nvd.nist.gov/vuln/detail/CVE-2026-44708)', '[CVE-2026-44896](https://nvd.nist.gov/vuln/detail/CVE-2026-44896)', '[CVE-2026-59923](https://nvd.nist.gov/vuln/detail/CVE-2026-59923)']
-  
 libgcrypt - ['[CVE-2026-41989](https://nvd.nist.gov/vuln/detail/CVE-2026-41989)']
+  
+python3-mistune - ['[CVE-2026-44897](https://nvd.nist.gov/vuln/detail/CVE-2026-44897)', '[CVE-2026-59930](https://nvd.nist.gov/vuln/detail/CVE-2026-59930)', '[CVE-2026-44708](https://nvd.nist.gov/vuln/detail/CVE-2026-44708)', '[CVE-2026-59926](https://nvd.nist.gov/vuln/detail/CVE-2026-59926)', '[CVE-2026-44896](https://nvd.nist.gov/vuln/detail/CVE-2026-44896)', '[CVE-2026-44898](https://nvd.nist.gov/vuln/detail/CVE-2026-44898)', '[CVE-2026-59923](https://nvd.nist.gov/vuln/detail/CVE-2026-59923)', '[CVE-2026-59927](https://nvd.nist.gov/vuln/detail/CVE-2026-59927)', '[CVE-2026-59929](https://nvd.nist.gov/vuln/detail/CVE-2026-59929)', '[CVE-2026-59924](https://nvd.nist.gov/vuln/detail/CVE-2026-59924)']
   
 gnuplot - ['[CVE-2025-3359](https://nvd.nist.gov/vuln/detail/CVE-2025-3359)']
   
@@ -47,11 +47,11 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
   
-python3-mistune-3.3.4-1.ph5.noarch.rpm | size : 176K , sha256 : 592e5db84fc045e3243cca0de8396e5c67a442e5ae7309b127647d1fda4fc688 , build time : Thu, 06 Aug 2026 20:48:24 UTC
-  
 libgcrypt-1.10.4-1.ph5.x86_64.rpm | size : 512K , sha256 : e1a23d7e79ba92f847658100c22846294016ac6df0c0b887420cdb325fd60f96 , build time : Thu, 06 Aug 2026 20:48:24 UTC
   
 libgcrypt-devel-1.10.4-1.ph5.x86_64.rpm | size : 32K , sha256 : 817796c3853ba9a311eee0e3fb5855057308a313a4e157894e04bbb4eb31db43 , build time : Thu, 06 Aug 2026 20:48:24 UTC
+  
+python3-mistune-3.3.4-1.ph5.noarch.rpm | size : 176K , sha256 : 592e5db84fc045e3243cca0de8396e5c67a442e5ae7309b127647d1fda4fc688 , build time : Thu, 06 Aug 2026 20:48:24 UTC
   
 gnuplot-5.4.5-7.ph5.x86_64.rpm | size : 896K , sha256 : d4d693a48caf96722d165ef605bd4bc9c7f84d7bd185efc730337d3db9aee9be , build time : Thu, 06 Aug 2026 20:48:24 UTC
   

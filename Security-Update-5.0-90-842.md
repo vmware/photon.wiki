@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0842
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate', 'Low']
+Severity        : ['Important', 'Moderate']
   
 Issue date      : 2026-05-07
   
@@ -23,17 +23,15 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
   
-linux-esx - ['[CVE-2026-23004](https://nvd.nist.gov/vuln/detail/CVE-2026-23004)']
+linux - ['[CVE-2025-40276](https://nvd.nist.gov/vuln/detail/CVE-2025-40276)']
+  
+linux-esx - ['[CVE-2025-40276](https://nvd.nist.gov/vuln/detail/CVE-2025-40276)']
 
 ### Moderate
   
-linux - ['[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)', '[CVE-2025-40276](https://nvd.nist.gov/vuln/detail/CVE-2025-40276)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)']
+linux - ['[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)']
   
-linux-esx - ['[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)', '[CVE-2025-40276](https://nvd.nist.gov/vuln/detail/CVE-2025-40276)', '[CVE-2025-68351](https://nvd.nist.gov/vuln/detail/CVE-2025-68351)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)']
-
-### Low
-  
-linux-esx - ['[CVE-2025-68749](https://nvd.nist.gov/vuln/detail/CVE-2025-68749)']
+linux-esx - ['[CVE-2025-68351](https://nvd.nist.gov/vuln/detail/CVE-2025-68351)', '[CVE-2026-23093](https://nvd.nist.gov/vuln/detail/CVE-2026-23093)', '[CVE-2026-23004](https://nvd.nist.gov/vuln/detail/CVE-2026-23004)', '[CVE-2025-68749](https://nvd.nist.gov/vuln/detail/CVE-2025-68749)', '[CVE-2026-23066](https://nvd.nist.gov/vuln/detail/CVE-2026-23066)']
 
 ## Solution
   

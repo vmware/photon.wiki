@@ -31,21 +31,21 @@ nodejs - ['[BDSA-2026-15681](https://nvd.nist.gov/vuln/detail/BDSA-2026-15681)']
   
 mariadb - ['[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)']
   
-linux - ['[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-43303](https://nvd.nist.gov/vuln/detail/CVE-2026-43303)']
+linux - ['[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-43303](https://nvd.nist.gov/vuln/detail/CVE-2026-43303)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)']
   
-linux-esx - ['[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)']
+linux-esx - ['[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)']
   
-nodejs - ['[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)']
+nodejs - ['[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)', '[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)']
 
 ### Moderate
   
 mariadb - ['[CVE-2026-44169](https://nvd.nist.gov/vuln/detail/CVE-2026-44169)']
   
-linux - ['[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)']
+linux - ['[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)']
   
-linux-esx - ['[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)']
+linux-esx - ['[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)']
   
-nodejs - ['[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)']
+nodejs - ['[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)']
 
 ### Low
   

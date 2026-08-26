@@ -23,7 +23,7 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Critical
   
-linux - ['[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-43304](https://nvd.nist.gov/vuln/detail/CVE-2026-43304)']
+linux - ['[CVE-2026-43304](https://nvd.nist.gov/vuln/detail/CVE-2026-43304)', '[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)']
 
 ## Solution
   

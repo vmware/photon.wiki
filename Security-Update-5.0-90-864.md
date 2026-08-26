@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
   
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0864
   
 Type            : Security
   
-Severity        : ['Important', 'Moderate']
+Severity        : ['Critical', 'Moderate']
   
 Issue date      : 2026-06-04
   
@@ -21,7 +21,7 @@ Affected Release: 5.0-90
 Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
   
 linux-esx - ['[CVE-2025-68359](https://nvd.nist.gov/vuln/detail/CVE-2025-68359)']
 
