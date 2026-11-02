@@ -1,0 +1,52 @@
+
+
+
+
+# Moderate Photon OS Security Update
+
+## Summary
+
+Advisory Id     : PHSA-2026-5.0-92-0997
+
+Type            : Security
+
+Severity        : ['Moderate']
+
+Issue date      : 2026-09-11
+
+Affected Release: 5.0-92
+
+## Details
+
+Updates of ['python3-webob', 'python3'] packages of Photon OS have been released.
+## Affected Packages
+
+### Moderate
+
+python3-webob - ['[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)', '[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)']
+
+python3 - ['[CVE-2026-19672](https://nvd.nist.gov/vuln/detail/CVE-2026-19672)']
+
+## Solution
+
+Update the affected packages (tdnf update package)
+
+## Updated Packages Information
+
+python3-webob-1.8.11-1.ph5.noarch.rpm | size : 236K , sha256 : 72222863fdf017f7bf3c9f2e49d56d9544af06f0cf087abde86763da447b1735 , build time : Fri, 11 Sep 2026 12:58:52 UTC
+
+python3-3.14.7-2.ph5.x86_64.rpm | size : 1.9M , sha256 : ee8dbb16ce64e3297b47155bc54a142a5143492cc301b46584252804c288613b , build time : Fri, 11 Sep 2026 12:49:01 UTC
+
+python3-curses-3.14.7-2.ph5.x86_64.rpm | size : 72K , sha256 : 85c0db7ffeb4c931f232ef1b42b3cb49afe4c267f42442e55c291cd9398d7a0e , build time : Fri, 11 Sep 2026 12:49:01 UTC
+
+python3-devel-3.14.7-2.ph5.x86_64.rpm | size : 376K , sha256 : fc1c3a5f24d6cf832cf2939e36e4369a860ae9e3e8c90bd4330b3e0917de9e8d , build time : Fri, 11 Sep 2026 12:49:01 UTC
+
+python3-libs-3.14.7-2.ph5.x86_64.rpm | size : 38M , sha256 : 2a7da9203d536f41548a8e954885558b8be596d769c56096b4cc06517e064786 , build time : Fri, 11 Sep 2026 12:49:01 UTC
+
+python3-macros-3.14.7-2.ph5.noarch.rpm | size : 24K , sha256 : 5df109f961d3fdc005cdd5577eb8672926b89446b00b55ed7378a6e40015544e , build time : Fri, 11 Sep 2026 12:49:01 UTC
+
+python3-test-3.14.7-2.ph5.x86_64.rpm | size : 4.5M , sha256 : bfc9d85ed8a133373572be0006e65019051fe556389daa7bd9e6a4fc7dbc313b , build time : Fri, 11 Sep 2026 12:49:01 UTC
+
+python3-webob-1.8.11-1.ph5.noarch.rpm | size : 236K , sha256 : 72222863fdf017f7bf3c9f2e49d56d9544af06f0cf087abde86763da447b1735 , build time : Fri, 11 Sep 2026 12:58:52 UTC
+
+python3-xml-3.14.7-2.ph5.x86_64.rpm | size : 108K , sha256 : bf52e3742c545ab3a1e2889a4c3cbedc3f1ef06bfc0994adbac75a934b57a10a , build time : Fri, 11 Sep 2026 12:49:01 UTC
