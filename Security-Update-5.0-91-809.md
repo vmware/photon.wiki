@@ -23,7 +23,7 @@ Updates of ['docker'] packages of Photon OS have been released.
 
 ### Important
 
-docker - ['[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)', '[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)']
+docker - ['[CVE-2026-34040](https://nvd.nist.gov/vuln/detail/CVE-2026-34040)', '[CVE-2026-33997](https://nvd.nist.gov/vuln/detail/CVE-2026-33997)']
 
 ### Moderate
 

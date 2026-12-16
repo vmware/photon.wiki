@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Important
 
-linux-esx - ['[CVE-2026-23204](https://nvd.nist.gov/vuln/detail/CVE-2026-23204)', '[CVE-2025-39863](https://nvd.nist.gov/vuln/detail/CVE-2025-39863)', '[CVE-2025-38704](https://nvd.nist.gov/vuln/detail/CVE-2025-38704)', '[CVE-2025-38250](https://nvd.nist.gov/vuln/detail/CVE-2025-38250)']
+linux-esx - ['[CVE-2026-23204](https://nvd.nist.gov/vuln/detail/CVE-2026-23204)', '[CVE-2025-39863](https://nvd.nist.gov/vuln/detail/CVE-2025-39863)', '[CVE-2025-38704](https://nvd.nist.gov/vuln/detail/CVE-2025-38704)', '[CVE-2025-38250](https://nvd.nist.gov/vuln/detail/CVE-2025-38250)', '[CVE-2026-23227](https://nvd.nist.gov/vuln/detail/CVE-2026-23227)']
 
-linux - ['[CVE-2026-23204](https://nvd.nist.gov/vuln/detail/CVE-2026-23204)', '[CVE-2025-39863](https://nvd.nist.gov/vuln/detail/CVE-2025-39863)', '[CVE-2025-38704](https://nvd.nist.gov/vuln/detail/CVE-2025-38704)', '[CVE-2025-38250](https://nvd.nist.gov/vuln/detail/CVE-2025-38250)']
+linux - ['[CVE-2026-23204](https://nvd.nist.gov/vuln/detail/CVE-2026-23204)', '[CVE-2025-39863](https://nvd.nist.gov/vuln/detail/CVE-2025-39863)', '[CVE-2025-38704](https://nvd.nist.gov/vuln/detail/CVE-2025-38704)', '[CVE-2025-38250](https://nvd.nist.gov/vuln/detail/CVE-2025-38250)', '[CVE-2026-23227](https://nvd.nist.gov/vuln/detail/CVE-2026-23227)']
 
 ## Solution
 

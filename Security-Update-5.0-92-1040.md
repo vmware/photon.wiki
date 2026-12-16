@@ -23,15 +23,15 @@ Updates of ['python3-PyJWT'] packages of Photon OS have been released.
 
 ### Critical
 
-python3-PyJWT - ['[CVE-2026-102266](https://nvd.nist.gov/vuln/detail/CVE-2026-102266)', '[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-102267)', '[CVE-2026-102268](https://nvd.nist.gov/vuln/detail/CVE-2026-102268)']
+python3-PyJWT - ['[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-102267)', '[CVE-2026-102266](https://nvd.nist.gov/vuln/detail/CVE-2026-102266)', '[CVE-2026-102268](https://nvd.nist.gov/vuln/detail/CVE-2026-102268)']
 
 ### Important
 
-python3-PyJWT - ['[CVE-2026-102275](https://nvd.nist.gov/vuln/detail/CVE-2026-102275)', '[CVE-2026-102271](https://nvd.nist.gov/vuln/detail/CVE-2026-102271)', '[CVE-2026-101918](https://nvd.nist.gov/vuln/detail/CVE-2026-101918)', '[CVE-2026-101917](https://nvd.nist.gov/vuln/detail/CVE-2026-101917)']
+python3-PyJWT - ['[CVE-2026-102271](https://nvd.nist.gov/vuln/detail/CVE-2026-102271)', '[CVE-2026-101917](https://nvd.nist.gov/vuln/detail/CVE-2026-101917)', '[CVE-2026-101918](https://nvd.nist.gov/vuln/detail/CVE-2026-101918)', '[CVE-2026-102275](https://nvd.nist.gov/vuln/detail/CVE-2026-102275)']
 
 ### Moderate
 
-python3-PyJWT - ['[CVE-2026-102269](https://nvd.nist.gov/vuln/detail/CVE-2026-102269)', '[CVE-2026-102270](https://nvd.nist.gov/vuln/detail/CVE-2026-102270)']
+python3-PyJWT - ['[CVE-2026-102270](https://nvd.nist.gov/vuln/detail/CVE-2026-102270)', '[CVE-2026-102269](https://nvd.nist.gov/vuln/detail/CVE-2026-102269)']
 
 ## Solution
 

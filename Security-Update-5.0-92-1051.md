@@ -23,13 +23,13 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Critical
 
-linux-esx - ['[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)', '[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)']
+linux-esx - ['[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)']
 
-linux - ['[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)', '[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)']
+linux - ['[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)', '[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)']
 
 ### Important
 
-linux-esx - ['[BDSA-2026-36517](https://nvd.nist.gov/vuln/detail/BDSA-2026-36517)', '[BDSA-2026-36485](https://nvd.nist.gov/vuln/detail/BDSA-2026-36485)']
+linux-esx - ['[BDSA-2026-36333](https://nvd.nist.gov/vuln/detail/BDSA-2026-36333)', '[BDSA-2026-36517](https://nvd.nist.gov/vuln/detail/BDSA-2026-36517)', '[BDSA-2026-36485](https://nvd.nist.gov/vuln/detail/BDSA-2026-36485)']
 
 linux - ['[BDSA-2026-36517](https://nvd.nist.gov/vuln/detail/BDSA-2026-36517)', '[BDSA-2026-36485](https://nvd.nist.gov/vuln/detail/BDSA-2026-36485)']
 

@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
 
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-4.0-0895
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Critical', 'Important']
 
 Issue date      : 2025-10-27
 
@@ -21,9 +21,11 @@ Affected Release: 4.0
 Updates of ['openssl', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
 
 openssl - ['[CVE-2025-9230](https://nvd.nist.gov/vuln/detail/CVE-2025-9230)']
+
+### Important
 
 python3 - ['[CVE-2025-8194](https://nvd.nist.gov/vuln/detail/CVE-2025-8194)']
 

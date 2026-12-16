@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-4.0-0637
 
 Type            : Security
 
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Critical', 'Moderate']
 
 Issue date      : 2024-06-24
 
@@ -23,11 +23,9 @@ Updates of ['openssl', 'go'] packages of Photon OS have been released.
 
 ### Critical
 
-go - ['[CVE-2024-24790](https://nvd.nist.gov/vuln/detail/CVE-2024-24790)']
-
-### Important
-
 openssl - ['[CVE-2024-4741](https://nvd.nist.gov/vuln/detail/CVE-2024-4741)']
+
+go - ['[CVE-2024-24790](https://nvd.nist.gov/vuln/detail/CVE-2024-24790)']
 
 ### Moderate
 

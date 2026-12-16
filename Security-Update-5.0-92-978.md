@@ -23,7 +23,7 @@ Updates of ['krb5', 'rabbitmq-server'] packages of Photon OS have been released.
 
 ### Critical
 
-rabbitmq-server - ['[CVE-2026-57211](https://nvd.nist.gov/vuln/detail/CVE-2026-57211)', '[CVE-2026-57216](https://nvd.nist.gov/vuln/detail/CVE-2026-57216)']
+rabbitmq-server - ['[CVE-2026-57216](https://nvd.nist.gov/vuln/detail/CVE-2026-57216)', '[CVE-2026-57211](https://nvd.nist.gov/vuln/detail/CVE-2026-57211)']
 
 ### Important
 

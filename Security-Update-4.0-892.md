@@ -23,7 +23,7 @@ Updates of ['samba-client'] packages of Photon OS have been released.
 
 ### Critical
 
-samba-client - ['[BDSA-2025-13946](https://nvd.nist.gov/vuln/detail/BDSA-2025-13946)', '[CVE-2025-10230](https://nvd.nist.gov/vuln/detail/CVE-2025-10230)']
+samba-client - ['[CVE-2025-10230](https://nvd.nist.gov/vuln/detail/CVE-2025-10230)', '[BDSA-2025-13946](https://nvd.nist.gov/vuln/detail/BDSA-2025-13946)']
 
 ## Solution
 

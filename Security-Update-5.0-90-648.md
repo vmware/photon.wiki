@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-90-0648
 
 Type            : Security
 
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Moderate']
 
 Issue date      : 2025-10-21
 
@@ -18,7 +18,7 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['krb5', 'samba-client'] packages of Photon OS have been released.
+Updates of ['krb5', 'samba-client', 'gdb'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -28,6 +28,10 @@ samba-client - ['[CVE-2025-10230](https://nvd.nist.gov/vuln/detail/CVE-2025-1023
 ### Important
 
 krb5 - ['[CVE-2025-24528](https://nvd.nist.gov/vuln/detail/CVE-2025-24528)']
+
+### Moderate
+
+gdb - ['[CVE-2023-39128](https://nvd.nist.gov/vuln/detail/CVE-2023-39128)', '[CVE-2023-39129](https://nvd.nist.gov/vuln/detail/CVE-2023-39129)', '[CVE-2023-39130](https://nvd.nist.gov/vuln/detail/CVE-2023-39130)']
 
 ## Solution
 
@@ -48,3 +52,7 @@ samba-client-4.19.3-4.ph5.x86_64.rpm | size : 1.2M , sha256 : 000b84d584467d8f97
 samba-client-devel-4.19.3-4.ph5.x86_64.rpm | size : 216K , sha256 : 57c3031929b9e1a88642a3997c3e46aa142ef629f3a238fbeabc285bddd70f38 , build time : Tue, 21 Oct 2025 12:45:24 UTC
 
 samba-client-libs-4.19.3-4.ph5.x86_64.rpm | size : 6.1M , sha256 : 6dcb5d09a4d1521c4fccfcf5fb79045881bfa5365ee038726612de7045073b39 , build time : Tue, 21 Oct 2025 12:45:24 UTC
+
+gdb-13.2-6.ph5.x86_64.rpm | size : 4.9M , sha256 : 262e9a10d21355d9edf149508fb207278d15d860e00b5be7b9cb78393806a9a9 , build time : Tue, 21 Oct 2025 12:43:23 UTC
+
+gdb-minimal-13.2-6.ph5.x86_64.rpm | size : 3.5M , sha256 : 0620bf519f203de9e5b8acb5c138cdf0312deafe5b295e9325c4cb3f6308ab57 , build time : Tue, 21 Oct 2025 12:43:23 UTC

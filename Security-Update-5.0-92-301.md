@@ -2,7 +2,7 @@
 
 
 
-# Important Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
 
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2024-5.0-92-0301
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Critical']
 
 Issue date      : 2024-06-21
 
@@ -21,7 +21,7 @@ Affected Release: 5.0-92
 Updates of ['openssl'] packages of Photon OS have been released.
 ## Affected Packages
 
-### Important
+### Critical
 
 openssl - ['[CVE-2024-4741](https://nvd.nist.gov/vuln/detail/CVE-2024-4741)']
 

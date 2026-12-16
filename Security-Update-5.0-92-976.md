@@ -23,11 +23,11 @@ Updates of ['python3-PyJWT'] packages of Photon OS have been released.
 
 ### Important
 
-python3-PyJWT - ['[CVE-2026-32597](https://nvd.nist.gov/vuln/detail/CVE-2026-32597)', '[CVE-2025-45768](https://nvd.nist.gov/vuln/detail/CVE-2025-45768)', '[CVE-2026-48526](https://nvd.nist.gov/vuln/detail/CVE-2026-48526)']
+python3-PyJWT - ['[CVE-2025-45768](https://nvd.nist.gov/vuln/detail/CVE-2025-45768)', '[CVE-2026-32597](https://nvd.nist.gov/vuln/detail/CVE-2026-32597)', '[CVE-2026-48526](https://nvd.nist.gov/vuln/detail/CVE-2026-48526)']
 
 ### Moderate
 
-python3-PyJWT - ['[CVE-2026-48525](https://nvd.nist.gov/vuln/detail/CVE-2026-48525)', '[CVE-2026-48522](https://nvd.nist.gov/vuln/detail/CVE-2026-48522)']
+python3-PyJWT - ['[CVE-2026-48522](https://nvd.nist.gov/vuln/detail/CVE-2026-48522)', '[CVE-2026-48525](https://nvd.nist.gov/vuln/detail/CVE-2026-48525)']
 
 ### Low
 

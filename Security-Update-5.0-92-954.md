@@ -27,7 +27,7 @@ libpcap - ['[CVE-2023-7256](https://nvd.nist.gov/vuln/detail/CVE-2023-7256)', '[
 
 ### Low
 
-libpcap - ['[CVE-2025-11961](https://nvd.nist.gov/vuln/detail/CVE-2025-11961)', '[CVE-2025-11964](https://nvd.nist.gov/vuln/detail/CVE-2025-11964)']
+libpcap - ['[CVE-2025-11964](https://nvd.nist.gov/vuln/detail/CVE-2025-11964)', '[CVE-2025-11961](https://nvd.nist.gov/vuln/detail/CVE-2025-11961)']
 
 ## Solution
 

@@ -27,7 +27,7 @@ curl - ['[CVE-2026-19931](https://nvd.nist.gov/vuln/detail/CVE-2026-19931)', '[C
 
 ### Important
 
-curl - ['[CVE-2026-82209](https://nvd.nist.gov/vuln/detail/CVE-2026-82209)', '[CVE-2026-80230](https://nvd.nist.gov/vuln/detail/CVE-2026-80230)', '[CVE-2026-80231](https://nvd.nist.gov/vuln/detail/CVE-2026-80231)', '[CVE-2026-13608](https://nvd.nist.gov/vuln/detail/CVE-2026-13608)', '[CVE-2026-80255](https://nvd.nist.gov/vuln/detail/CVE-2026-80255)', '[CVE-2026-80229](https://nvd.nist.gov/vuln/detail/CVE-2026-80229)', '[CVE-2026-82208](https://nvd.nist.gov/vuln/detail/CVE-2026-82208)']
+curl - ['[CVE-2026-13608](https://nvd.nist.gov/vuln/detail/CVE-2026-13608)', '[CVE-2026-82209](https://nvd.nist.gov/vuln/detail/CVE-2026-82209)', '[CVE-2026-80229](https://nvd.nist.gov/vuln/detail/CVE-2026-80229)', '[CVE-2026-80231](https://nvd.nist.gov/vuln/detail/CVE-2026-80231)', '[CVE-2026-80230](https://nvd.nist.gov/vuln/detail/CVE-2026-80230)', '[CVE-2026-82208](https://nvd.nist.gov/vuln/detail/CVE-2026-82208)', '[CVE-2026-80255](https://nvd.nist.gov/vuln/detail/CVE-2026-80255)']
 
 ## Solution
 

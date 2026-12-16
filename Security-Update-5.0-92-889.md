@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0889
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-06-19
 
@@ -23,7 +23,11 @@ Updates of ['sqlite'] packages of Photon OS have been released.
 
 ### Important
 
-sqlite - ['[CVE-2026-11824](https://nvd.nist.gov/vuln/detail/CVE-2026-11824)', '[CVE-2026-11822](https://nvd.nist.gov/vuln/detail/CVE-2026-11822)']
+sqlite - ['[CVE-2026-11824](https://nvd.nist.gov/vuln/detail/CVE-2026-11824)']
+
+### Moderate
+
+sqlite - ['[CVE-2026-11822](https://nvd.nist.gov/vuln/detail/CVE-2026-11822)']
 
 ## Solution
 

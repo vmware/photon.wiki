@@ -29,9 +29,9 @@ linux - ['[CVE-2026-64160](https://nvd.nist.gov/vuln/detail/CVE-2026-64160)']
 
 ### Important
 
-linux-esx - ['[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)', '[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)']
+linux-esx - ['[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)', '[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)']
 
-linux - ['[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)', '[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)']
+linux - ['[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)', '[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)']
 
 ## Solution
 

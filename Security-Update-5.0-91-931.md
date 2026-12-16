@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Critical
 
-linux-esx - ['[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-72398](https://nvd.nist.gov/vuln/detail/CVE-2026-72398)']
+linux-esx - ['[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-72398](https://nvd.nist.gov/vuln/detail/CVE-2026-72398)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)']
 
-linux - ['[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2026-72398](https://nvd.nist.gov/vuln/detail/CVE-2026-72398)']
+linux - ['[CVE-2026-43465](https://nvd.nist.gov/vuln/detail/CVE-2026-43465)', '[CVE-2026-72398](https://nvd.nist.gov/vuln/detail/CVE-2026-72398)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)']
 
 ## Solution
 

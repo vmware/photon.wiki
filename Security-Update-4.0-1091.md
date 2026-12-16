@@ -23,7 +23,7 @@ Updates of ['ImageMagick'] packages of Photon OS have been released.
 
 ### Important
 
-ImageMagick - ['[CVE-2026-86420](https://nvd.nist.gov/vuln/detail/CVE-2026-86420)', '[CVE-2026-86421](https://nvd.nist.gov/vuln/detail/CVE-2026-86421)']
+ImageMagick - ['[CVE-2026-106573](https://nvd.nist.gov/vuln/detail/CVE-2026-106573)', '[CVE-2026-86421](https://nvd.nist.gov/vuln/detail/CVE-2026-86421)', '[CVE-2026-93589](https://nvd.nist.gov/vuln/detail/CVE-2026-93589)', '[CVE-2026-106576](https://nvd.nist.gov/vuln/detail/CVE-2026-106576)', '[CVE-2026-106579](https://nvd.nist.gov/vuln/detail/CVE-2026-106579)', '[CVE-2026-86420](https://nvd.nist.gov/vuln/detail/CVE-2026-86420)', '[CVE-2026-107209](https://nvd.nist.gov/vuln/detail/CVE-2026-107209)', '[CVE-2026-106578](https://nvd.nist.gov/vuln/detail/CVE-2026-106578)', '[CVE-2026-93590](https://nvd.nist.gov/vuln/detail/CVE-2026-93590)', '[CVE-2026-106580](https://nvd.nist.gov/vuln/detail/CVE-2026-106580)']
 
 ## Solution
 

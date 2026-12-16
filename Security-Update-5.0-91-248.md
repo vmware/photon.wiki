@@ -18,16 +18,16 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['linux-rt', 'linux-secure', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-rt', 'linux-esx', 'linux-secure', 'linux'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
 
 linux-rt - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
 
-linux-secure - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
-
 linux-esx - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
+
+linux-secure - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
 
 linux - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
 
@@ -35,7 +35,7 @@ linux - ['[CVE-2024-26643](https://nvd.nist.gov/vuln/detail/CVE-2024-26643)']
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-rt', 'linux-secure', 'linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux-rt', 'linux-esx', 'linux-secure', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
 
 linux-rt-6.1.83-2.ph5.x86_64.rpm | size : 33M , sha256 : 6d045dc2b213e3c7275c5123804b9d66fc59e450226c4211ea93d1d6455a6eeb , build time : Wed, 17 Apr 2024 07:37:44 UTC

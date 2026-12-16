@@ -18,10 +18,12 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['libtasn1'] packages of Photon OS have been released.
+Updates of ['python3-tornado', 'libtasn1'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+
+python3-tornado - ['[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)', '[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)']
 
 libtasn1 - ['[CVE-2025-13151](https://nvd.nist.gov/vuln/detail/CVE-2025-13151)']
 
@@ -30,6 +32,8 @@ libtasn1 - ['[CVE-2025-13151](https://nvd.nist.gov/vuln/detail/CVE-2025-13151)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+python3-tornado-6.2-7.ph5.x86_64.rpm | size : 844K , sha256 : 46cd1283280297f7eab364f3efc9c1986aa45ea48852aad4307085e7eb893442 , build time : Tue, 13 Jan 2026 12:50:57 UTC
 
 libtasn1-4.19.0-5.ph5.x86_64.rpm | size : 68K , sha256 : a4a9696fa79051a3d4740ff8a6a62036fced377102c874b4807ad212e9d4fd04 , build time : Tue, 13 Jan 2026 12:50:45 UTC
 

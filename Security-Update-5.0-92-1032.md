@@ -23,9 +23,9 @@ Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
 
 ### Critical
 
-linux-esx - ['[CVE-2026-90104](https://nvd.nist.gov/vuln/detail/CVE-2026-90104)', '[CVE-2026-74723](https://nvd.nist.gov/vuln/detail/CVE-2026-74723)', '[CVE-2026-89537](https://nvd.nist.gov/vuln/detail/CVE-2026-89537)', '[CVE-2026-74752](https://nvd.nist.gov/vuln/detail/CVE-2026-74752)']
+linux-esx - ['[CVE-2026-74723](https://nvd.nist.gov/vuln/detail/CVE-2026-74723)', '[CVE-2026-74752](https://nvd.nist.gov/vuln/detail/CVE-2026-74752)', '[CVE-2026-90104](https://nvd.nist.gov/vuln/detail/CVE-2026-90104)', '[CVE-2026-89537](https://nvd.nist.gov/vuln/detail/CVE-2026-89537)']
 
-linux - ['[CVE-2026-90104](https://nvd.nist.gov/vuln/detail/CVE-2026-90104)', '[CVE-2026-74723](https://nvd.nist.gov/vuln/detail/CVE-2026-74723)', '[CVE-2026-89537](https://nvd.nist.gov/vuln/detail/CVE-2026-89537)', '[CVE-2026-74752](https://nvd.nist.gov/vuln/detail/CVE-2026-74752)']
+linux - ['[CVE-2026-74723](https://nvd.nist.gov/vuln/detail/CVE-2026-74723)', '[CVE-2026-74752](https://nvd.nist.gov/vuln/detail/CVE-2026-74752)', '[CVE-2026-90104](https://nvd.nist.gov/vuln/detail/CVE-2026-90104)', '[CVE-2026-89537](https://nvd.nist.gov/vuln/detail/CVE-2026-89537)']
 
 ## Solution
 

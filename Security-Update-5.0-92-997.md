@@ -2,7 +2,7 @@
 
 
 
-# Moderate Photon OS Security Update
+# Critical Photon OS Security Update
 
 ## Summary
 
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0997
 
 Type            : Security
 
-Severity        : ['Moderate']
+Severity        : ['Critical', 'Important', 'Moderate']
 
 Issue date      : 2026-09-11
 
@@ -18,12 +18,20 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3-webob', 'python3'] packages of Photon OS have been released.
+Updates of ['python3-webob', 'ruby', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
+
+### Critical
+
+ruby - ['[CVE-2026-33210](https://nvd.nist.gov/vuln/detail/CVE-2026-33210)', '[CVE-2026-42257](https://nvd.nist.gov/vuln/detail/CVE-2026-42257)']
+
+### Important
+
+ruby - ['[CVE-2026-42246](https://nvd.nist.gov/vuln/detail/CVE-2026-42246)', '[CVE-2026-42245](https://nvd.nist.gov/vuln/detail/CVE-2026-42245)']
 
 ### Moderate
 
-python3-webob - ['[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)', '[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)']
+python3-webob - ['[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)', '[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)']
 
 python3 - ['[CVE-2026-19672](https://nvd.nist.gov/vuln/detail/CVE-2026-19672)']
 
@@ -34,6 +42,10 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
 
 python3-webob-1.8.11-1.ph5.noarch.rpm | size : 236K , sha256 : 72222863fdf017f7bf3c9f2e49d56d9544af06f0cf087abde86763da447b1735 , build time : Fri, 11 Sep 2026 12:58:52 UTC
+
+ruby-4.0.6-1.ph5.x86_64.rpm | size : 15M , sha256 : b7e908fe15cf3911d48c840e956a845003159d7352789fe75e0087dc1ce8ca85 , build time : Fri, 11 Sep 2026 12:48:51 UTC
+
+ruby-devel-4.0.6-1.ph5.x86_64.rpm | size : 284K , sha256 : 2f8b3e2c87a746e919e94ef0b1bdf5b20fe5d9e9eab20eae46695bded339e3a7 , build time : Fri, 11 Sep 2026 12:48:51 UTC
 
 python3-3.14.7-2.ph5.x86_64.rpm | size : 1.9M , sha256 : ee8dbb16ce64e3297b47155bc54a142a5143492cc301b46584252804c288613b , build time : Fri, 11 Sep 2026 12:49:01 UTC
 

@@ -18,16 +18,16 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['rubygem-protocol-http1', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux-esx', 'linux', 'rubygem-protocol-http1'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Moderate
 
-rubygem-protocol-http1 - ['[CVE-2023-38697](https://nvd.nist.gov/vuln/detail/CVE-2023-38697)']
-
 linux-esx - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
 
 linux - ['[CVE-2024-46816](https://nvd.nist.gov/vuln/detail/CVE-2024-46816)']
+
+rubygem-protocol-http1 - ['[CVE-2023-38697](https://nvd.nist.gov/vuln/detail/CVE-2023-38697)']
 
 ## Solution
 
@@ -35,8 +35,6 @@ Update the affected packages (tdnf update package)
 
 Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-rubygem-protocol-http1-0.15.1-1.ph5.noarch.rpm | size : 48K , sha256 : f62b84abe1fb6e99a285fba1e3d3b01739de88397fd6960533c906863f8ae821 , build time : Tue, 19 Nov 2024 12:39:16 UTC
 
 linux-esx-6.1.114-5.ph5.x86_64.rpm | size : 16M , sha256 : d602233466f0545f4c6ac7f4de5a02249a0b0e210a64a26ff5fe1dcba44b8bce , build time : Tue, 19 Nov 2024 13:58:50 UTC
 
@@ -155,3 +153,5 @@ linux-rt-drivers-intel-ice-docs-1.9.11-4.0601114004.ph5.x86_64.rpm | size : 12K 
 linux-rt-stalld-ebpf-plugin-6.1.114-4.ph5.x86_64.rpm | size : 96K , sha256 : 7191e5f338864dbf4ea9a1b05bcc56c3a3fc3f68629678bd090809f23d06b0f1 , build time : Tue, 19 Nov 2024 12:39:17 UTC
 
 linux-tools-6.1.114-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 061b17af0e9e4011bd31580b8d51be474cd401f26bc0b9a0daac4f2e401da0c7 , build time : Tue, 19 Nov 2024 12:38:43 UTC
+
+rubygem-protocol-http1-0.15.1-1.ph5.noarch.rpm | size : 48K , sha256 : f62b84abe1fb6e99a285fba1e3d3b01739de88397fd6960533c906863f8ae821 , build time : Tue, 19 Nov 2024 12:39:16 UTC

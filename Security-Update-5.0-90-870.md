@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0870
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-06-08
 
@@ -24,6 +24,10 @@ Updates of ['jq'] packages of Photon OS have been released.
 ### Important
 
 jq - ['[CVE-2026-32316](https://nvd.nist.gov/vuln/detail/CVE-2026-32316)', '[CVE-2026-40164](https://nvd.nist.gov/vuln/detail/CVE-2026-40164)']
+
+### Moderate
+
+jq - ['[CVE-2026-33947](https://nvd.nist.gov/vuln/detail/CVE-2026-33947)', '[CVE-2026-39979](https://nvd.nist.gov/vuln/detail/CVE-2026-39979)']
 
 ## Solution
 

@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['linux'] packages of Photon OS have been released.
+Updates of ['linux', 'glibc'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,13 +27,15 @@ linux - ['[CVE-2026-64160](https://nvd.nist.gov/vuln/detail/CVE-2026-64160)']
 
 ### Important
 
-linux - ['[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)', '[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)', '[CVE-2026-63853](https://nvd.nist.gov/vuln/detail/CVE-2026-63853)', '[CVE-2026-63879](https://nvd.nist.gov/vuln/detail/CVE-2026-63879)']
+linux - ['[CVE-2026-63879](https://nvd.nist.gov/vuln/detail/CVE-2026-63879)', '[CVE-2026-63853](https://nvd.nist.gov/vuln/detail/CVE-2026-63853)', '[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)', '[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)']
+
+glibc - ['[CVE-2026-4437](https://nvd.nist.gov/vuln/detail/CVE-2026-4437)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'glibc'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
 
 linux-6.12.107-8.ph5.x86_64.rpm | size : 52M , sha256 : 341cac72c92397e2cb27b5131cd0ba8d0e20791c7edaa48e294917fe8008d885 , build time : Tue, 08 Sep 2026 20:56:06 UTC
@@ -81,3 +83,19 @@ linux-esx-drivers-intel-ice-docs-2.3.10-2.0612107008.ph5.x86_64.rpm | size : 56K
 linux-python3-perf-6.12.107-8.ph5.x86_64.rpm | size : 1.7M , sha256 : bbc9097ca594256dc39bb3fa3e6ecadb20c4030f3ca679e965d67c65c50b2ea4 , build time : Tue, 08 Sep 2026 20:56:06 UTC
 
 linux-tools-6.12.107-8.ph5.x86_64.rpm | size : 2.4M , sha256 : 2657bce2f705e3dbcb73a0f0ec25ce19203eb64b70cafe238e6e820821e26198 , build time : Tue, 08 Sep 2026 20:56:06 UTC
+
+glibc-2.43-7.ph5.x86_64.rpm | size : 1.9M , sha256 : 0ae588f0f58d28dea66a7c560039c1f1b938e82e725165647489045fb7e663c7 , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-devel-2.43-7.ph5.x86_64.rpm | size : 2.2M , sha256 : 17a9a4c054a3c01b82a9a4e2618ea1b484fd982b6e55e1dc6447fa1be3d82915 , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-i18n-2.43-7.ph5.x86_64.rpm | size : 3.3M , sha256 : 0f53183bfaaa58fcb5532db2632dbfa1d756b4d986496894c3a713f0add18ec1 , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-iconv-2.43-7.ph5.x86_64.rpm | size : 1.6M , sha256 : 4c7c4beb20ece55513e05eeeb8db29525d9e845b01ae0ec6fa6e2b18708a96e5 , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-lang-2.43-7.ph5.x86_64.rpm | size : 788K , sha256 : d49a64a01c225f1de2dac484499d0f7e05e3f54ba4a303a9df62ead92e6fce74 , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-libs-2.43-7.ph5.x86_64.rpm | size : 1.8M , sha256 : 6c64fc4088831c558135eb6b9530c7037a3ff5f02664a5376c3ae1fe977a306c , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-nscd-2.43-7.ph5.x86_64.rpm | size : 72K , sha256 : cb35a97261d9a275c819aa697547a3b08695acefdf154c6697f6ecb8297111c8 , build time : Tue, 08 Sep 2026 20:51:04 UTC
+
+glibc-tools-2.43-7.ph5.x86_64.rpm | size : 332K , sha256 : bafd88fe9a604e3a7e694554deeceba8c09d0cf3438270bab0ff707cff9b8594 , build time : Tue, 08 Sep 2026 20:51:04 UTC

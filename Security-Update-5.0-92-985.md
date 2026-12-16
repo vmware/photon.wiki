@@ -23,7 +23,7 @@ Updates of ['libssh2'] packages of Photon OS have been released.
 
 ### Important
 
-libssh2 - ['[CVE-2026-58050](https://nvd.nist.gov/vuln/detail/CVE-2026-58050)', '[CVE-2026-66034](https://nvd.nist.gov/vuln/detail/CVE-2026-66034)', '[CVE-2026-66032](https://nvd.nist.gov/vuln/detail/CVE-2026-66032)', '[CVE-2026-66035](https://nvd.nist.gov/vuln/detail/CVE-2026-66035)', '[CVE-2026-66033](https://nvd.nist.gov/vuln/detail/CVE-2026-66033)']
+libssh2 - ['[CVE-2026-66035](https://nvd.nist.gov/vuln/detail/CVE-2026-66035)', '[CVE-2026-58050](https://nvd.nist.gov/vuln/detail/CVE-2026-58050)', '[CVE-2026-66033](https://nvd.nist.gov/vuln/detail/CVE-2026-66033)', '[CVE-2026-66034](https://nvd.nist.gov/vuln/detail/CVE-2026-66034)', '[CVE-2026-66032](https://nvd.nist.gov/vuln/detail/CVE-2026-66032)']
 
 ## Solution
 

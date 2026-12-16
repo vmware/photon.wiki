@@ -23,7 +23,7 @@ Updates of ['glibc'] packages of Photon OS have been released.
 
 ### Critical
 
-glibc - ['[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)', '[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)']
+glibc - ['[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)', '[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)']
 
 ## Solution
 

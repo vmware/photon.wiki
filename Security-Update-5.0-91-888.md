@@ -27,9 +27,9 @@ linux - ['[CVE-2026-43083](https://nvd.nist.gov/vuln/detail/CVE-2026-43083)']
 
 ### Important
 
-linux-esx - ['[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)']
+linux-esx - ['[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)']
 
-linux - ['[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)']
+linux - ['[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)']
 
 ## Solution
 
@@ -95,3 +95,23 @@ linux-esx-drivers-intel-iavf-docs-4.9.5-9.0601175009.ph5.x86_64.rpm | size : 12K
 linux-esx-drivers-intel-ice-1.13.7-9.0601175009.ph5.x86_64.rpm | size : 456K , sha256 : 18eaed54b974e86b8987cde352ae15e434d417ab3d9dbc4591d51cddaf458841 , build time : Thu, 18 Jun 2026 23:19:25 UTC
 
 linux-esx-drivers-intel-ice-docs-1.13.7-9.0601175009.ph5.x86_64.rpm | size : 12K , sha256 : 8940257799e78d04910626786c6688bbae2710d39973d92612a818904aafb99a , build time : Thu, 18 Jun 2026 23:19:25 UTC
+
+linux-rt-6.1.175-8.ph5.x86_64.rpm | size : 33M , sha256 : aade0582ba3db74dd4a1b304b7a581495f7f5d73e12e810ece579e4e413fb759 , build time : Thu, 18 Jun 2026 22:49:39 UTC
+
+linux-rt-devel-6.1.175-8.ph5.x86_64.rpm | size : 12M , sha256 : cb7dcb5eae299a1cfbde575cf94c8ae1d343c6c3c62ea4f4dd58a607ca877a3b , build time : Thu, 18 Jun 2026 22:49:39 UTC
+
+linux-rt-docs-6.1.175-8.ph5.x86_64.rpm | size : 9.3M , sha256 : 25583ec8875831723f6839dc0df089d4a2d9e7ad0d11c73e288d27ccdeae2df3 , build time : Thu, 18 Jun 2026 22:49:39 UTC
+
+linux-rt-drivers-intel-i40e-2.25.7-8.0601175008.ph5.x86_64.rpm | size : 264K , sha256 : 7072994f4088c7b5aa860331ba429a7cd9d6734e6c1f8f49579bfe159600ecdb , build time : Thu, 18 Jun 2026 23:32:44 UTC
+
+linux-rt-drivers-intel-i40e-docs-2.25.7-8.0601175008.ph5.x86_64.rpm | size : 12K , sha256 : 90f39397f9b278d3ed8ec86dcc44eb5c69c7e90ce6dc9a2e29dba1a0e72304fb , build time : Thu, 18 Jun 2026 23:32:44 UTC
+
+linux-rt-drivers-intel-iavf-4.11.1-7.0601175008.ph5.x86_64.rpm | size : 108K , sha256 : 82a1e6ade6244e36c346a5ee1309d5a7af4d2e4462041db21687db4bc4dc312d , build time : Thu, 18 Jun 2026 23:32:31 UTC
+
+linux-rt-drivers-intel-iavf-docs-4.11.1-7.0601175008.ph5.x86_64.rpm | size : 12K , sha256 : 1ba21ca146757de7b9ab4ae688a5bdbf2c1b5152475620f10fe5a335b887dc5b , build time : Thu, 18 Jun 2026 23:32:31 UTC
+
+linux-rt-drivers-intel-ice-1.14.9-7.0601175008.ph5.x86_64.rpm | size : 500K , sha256 : caf31fb410694ff868e66f8e9625ad4a645fa699213230214978507339df6df9 , build time : Thu, 18 Jun 2026 23:32:37 UTC
+
+linux-rt-drivers-intel-ice-docs-1.14.9-7.0601175008.ph5.x86_64.rpm | size : 48K , sha256 : 3c08479438a4ae4ccbeb9bb8b7d6dac28f07ef3c83bbd18c47acc23a781d29e0 , build time : Thu, 18 Jun 2026 23:32:37 UTC
+
+linux-rt-stalld-ebpf-plugin-6.1.175-8.ph5.x86_64.rpm | size : 84K , sha256 : dfe9159e56bd47a8093542a153d69e80b8689c85d46ee9d348020e2613f549b4 , build time : Thu, 18 Jun 2026 22:49:39 UTC
