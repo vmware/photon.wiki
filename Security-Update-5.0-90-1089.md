@@ -23,7 +23,7 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Important
 
-nodejs - ['[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)', '[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)']
+nodejs - ['[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)', '[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)', '[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)']
 
 ### Moderate
 
@@ -34,10 +34,6 @@ nodejs - ['[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)',
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-nodejs-26.13.1-1.ph5.x86_64.rpm | size : 23M , sha256 : caf2beeeb1360bd80bf2bdd48f63fdb60ceddb3e1c97e7b69d6c1fe7751e0ebb , build time : Thu, 19 Nov 2026 08:50:01 UTC
-
-nodejs-devel-26.13.1-1.ph5.x86_64.rpm | size : 276K , sha256 : 82519170d3c16d7356bc24305dbe2136d01d355672202c055ecbc547bd78638b , build time : Thu, 19 Nov 2026 08:50:01 UTC
 
 nodejs-22.23.5-0.0.1.ph5.x86_64.rpm | size : 21M , sha256 : 462b8b2d8497e2bb40a86106635f1f260b151196fb28e7d3b6398f9ad4b7c9d1 , build time : Thu, 19 Nov 2026 07:42:08 UTC
 

@@ -23,9 +23,9 @@ Updates of ['apache-tomcat10', 'apache-tomcat9'] packages of Photon OS have been
 
 ### Critical
 
-apache-tomcat10 - ['[CVE-2026-53434](https://nvd.nist.gov/vuln/detail/CVE-2026-53434)', '[CVE-2026-59083](https://nvd.nist.gov/vuln/detail/CVE-2026-59083)', '[CVE-2026-59084](https://nvd.nist.gov/vuln/detail/CVE-2026-59084)']
+apache-tomcat10 - ['[CVE-2026-59083](https://nvd.nist.gov/vuln/detail/CVE-2026-59083)', '[CVE-2026-59084](https://nvd.nist.gov/vuln/detail/CVE-2026-59084)', '[CVE-2026-53434](https://nvd.nist.gov/vuln/detail/CVE-2026-53434)']
 
-apache-tomcat9 - ['[CVE-2026-53434](https://nvd.nist.gov/vuln/detail/CVE-2026-53434)', '[CVE-2026-59083](https://nvd.nist.gov/vuln/detail/CVE-2026-59083)', '[CVE-2026-59084](https://nvd.nist.gov/vuln/detail/CVE-2026-59084)']
+apache-tomcat9 - ['[CVE-2026-59083](https://nvd.nist.gov/vuln/detail/CVE-2026-59083)', '[CVE-2026-59084](https://nvd.nist.gov/vuln/detail/CVE-2026-59084)', '[CVE-2026-53434](https://nvd.nist.gov/vuln/detail/CVE-2026-53434)']
 
 ## Solution
 

@@ -50,12 +50,6 @@ linux-oprofile-5.10.35-4.ph4.x86_64.rpm | size : 56K , sha256 : ca1edd528b501078
 
 linux-python3-perf-5.10.35-4.ph4.x86_64.rpm | size : 168K , sha256 : 3d065a77de053b8229884ebec558234e9e54d73339c8c5bb553e59c9722e4854 , build time : Tue, 08 Jun 2021 17:25:56 UTC
 
-linux-rt-5.10.35-3.ph4.x86_64.rpm | size : 28M , sha256 : f9cdf2796691d6d8860f7e64280f22ec8baa75768fedfa6cc0143d8b85ef3baa , build time : Tue, 08 Jun 2021 18:47:43 UTC
-
-linux-rt-devel-5.10.35-3.ph4.x86_64.rpm | size : 12M , sha256 : 2b8731c7fdbf1d172e0ea0450b8c6c08901ff998ca1477db315630482d96fba7 , build time : Tue, 08 Jun 2021 17:26:03 UTC
-
-linux-rt-docs-5.10.35-3.ph4.x86_64.rpm | size : 7.8M , sha256 : 0f424ace133be8e2132b79685d2fd7291bebe7820a1a71a41e7bb0ec5dfbe2f7 , build time : Tue, 08 Jun 2021 17:26:03 UTC
-
 linux-tools-5.10.35-4.ph4.x86_64.rpm | size : 1.7M , sha256 : 2a80eb360ad31ca5a13f1609bbb76c87de55b81ab682461765fe5f6b48904899 , build time : Tue, 08 Jun 2021 17:25:56 UTC
 
 linux-rt-5.10.35-3.ph4.x86_64.rpm | size : 28M , sha256 : f9cdf2796691d6d8860f7e64280f22ec8baa75768fedfa6cc0143d8b85ef3baa , build time : Tue, 08 Jun 2021 18:47:43 UTC

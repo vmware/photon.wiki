@@ -23,7 +23,7 @@ Updates of ['python3-requests', 'python3-urllib3'] packages of Photon OS have be
 
 ### Important
 
-python3-urllib3 - ['[CVE-2026-97689](https://nvd.nist.gov/vuln/detail/CVE-2026-97689)', '[BDSA-2026-35864](https://nvd.nist.gov/vuln/detail/BDSA-2026-35864)', '[BDSA-2026-35861](https://nvd.nist.gov/vuln/detail/BDSA-2026-35861)', '[CVE-2026-97687](https://nvd.nist.gov/vuln/detail/CVE-2026-97687)']
+python3-urllib3 - ['[CVE-2026-97689](https://nvd.nist.gov/vuln/detail/CVE-2026-97689)', '[BDSA-2026-35861](https://nvd.nist.gov/vuln/detail/BDSA-2026-35861)', '[BDSA-2026-35864](https://nvd.nist.gov/vuln/detail/BDSA-2026-35864)', '[CVE-2026-97687](https://nvd.nist.gov/vuln/detail/CVE-2026-97687)']
 
 ### Moderate
 

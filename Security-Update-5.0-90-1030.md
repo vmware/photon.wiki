@@ -23,11 +23,11 @@ Updates of ['bindutils', 'samba-client'] packages of Photon OS have been release
 
 ### Critical
 
-samba-client - ['[CVE-2026-4408](https://nvd.nist.gov/vuln/detail/CVE-2026-4408)', '[CVE-2026-4480](https://nvd.nist.gov/vuln/detail/CVE-2026-4480)']
+samba-client - ['[CVE-2026-4480](https://nvd.nist.gov/vuln/detail/CVE-2026-4480)', '[CVE-2026-4408](https://nvd.nist.gov/vuln/detail/CVE-2026-4408)']
 
 ### Important
 
-bindutils - ['[CVE-2026-19666](https://nvd.nist.gov/vuln/detail/CVE-2026-19666)', '[CVE-2026-76163](https://nvd.nist.gov/vuln/detail/CVE-2026-76163)', '[CVE-2026-19667](https://nvd.nist.gov/vuln/detail/CVE-2026-19667)', '[CVE-2026-80274](https://nvd.nist.gov/vuln/detail/CVE-2026-80274)', '[CVE-2026-11331](https://nvd.nist.gov/vuln/detail/CVE-2026-11331)', '[CVE-2026-13321](https://nvd.nist.gov/vuln/detail/CVE-2026-13321)', '[CVE-2026-11622](https://nvd.nist.gov/vuln/detail/CVE-2026-11622)', '[CVE-2026-12617](https://nvd.nist.gov/vuln/detail/CVE-2026-12617)', '[CVE-2026-11605](https://nvd.nist.gov/vuln/detail/CVE-2026-11605)', '[CVE-2026-81563](https://nvd.nist.gov/vuln/detail/CVE-2026-81563)', '[CVE-2026-13204](https://nvd.nist.gov/vuln/detail/CVE-2026-13204)', '[CVE-2026-11721](https://nvd.nist.gov/vuln/detail/CVE-2026-11721)', '[CVE-2026-81736](https://nvd.nist.gov/vuln/detail/CVE-2026-81736)']
+bindutils - ['[CVE-2026-11622](https://nvd.nist.gov/vuln/detail/CVE-2026-11622)', '[CVE-2026-80274](https://nvd.nist.gov/vuln/detail/CVE-2026-80274)', '[CVE-2026-11331](https://nvd.nist.gov/vuln/detail/CVE-2026-11331)', '[CVE-2026-81563](https://nvd.nist.gov/vuln/detail/CVE-2026-81563)', '[CVE-2026-76163](https://nvd.nist.gov/vuln/detail/CVE-2026-76163)', '[CVE-2026-81736](https://nvd.nist.gov/vuln/detail/CVE-2026-81736)', '[CVE-2026-13204](https://nvd.nist.gov/vuln/detail/CVE-2026-13204)', '[CVE-2026-12617](https://nvd.nist.gov/vuln/detail/CVE-2026-12617)', '[CVE-2026-13321](https://nvd.nist.gov/vuln/detail/CVE-2026-13321)', '[CVE-2026-19666](https://nvd.nist.gov/vuln/detail/CVE-2026-19666)', '[CVE-2026-11605](https://nvd.nist.gov/vuln/detail/CVE-2026-11605)', '[CVE-2026-11721](https://nvd.nist.gov/vuln/detail/CVE-2026-11721)', '[CVE-2026-19667](https://nvd.nist.gov/vuln/detail/CVE-2026-19667)']
 
 ## Solution
 

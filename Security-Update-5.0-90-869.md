@@ -32,5 +32,3 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
 
 coredns-1.11.1-16.1.ph5.x86_64.rpm | size : 13M , sha256 : 0110ee84fe602c442cffc7624db4c57e122020e1ad60fe1de982ded97242e088 , build time : Sun, 07 Jun 2026 22:47:37 UTC
-
-coredns-1.14.3-1.ph5.x86_64.rpm | size : 16M , sha256 : 783b6443948146c85df265f1b18ae7639d234d0fff8310be0e98b0d580f88b70 , build time : Sun, 07 Jun 2026 23:17:16 UTC

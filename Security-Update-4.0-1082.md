@@ -27,7 +27,7 @@ samba-client - ['[CVE-2026-58222](https://nvd.nist.gov/vuln/detail/CVE-2026-5822
 
 ### Moderate
 
-samba-client - ['[CVE-2026-58224](https://nvd.nist.gov/vuln/detail/CVE-2026-58224)', '[CVE-2026-58218](https://nvd.nist.gov/vuln/detail/CVE-2026-58218)']
+samba-client - ['[CVE-2026-58218](https://nvd.nist.gov/vuln/detail/CVE-2026-58218)', '[CVE-2026-58224](https://nvd.nist.gov/vuln/detail/CVE-2026-58224)']
 
 ## Solution
 

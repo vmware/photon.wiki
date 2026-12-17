@@ -23,7 +23,7 @@ Updates of ['samba-client', 'nano', 'libsolv'] packages of Photon OS have been r
 
 ### Critical
 
-samba-client - ['[CVE-2026-4408](https://nvd.nist.gov/vuln/detail/CVE-2026-4408)', '[CVE-2026-4480](https://nvd.nist.gov/vuln/detail/CVE-2026-4480)']
+samba-client - ['[CVE-2026-4480](https://nvd.nist.gov/vuln/detail/CVE-2026-4480)', '[CVE-2026-4408](https://nvd.nist.gov/vuln/detail/CVE-2026-4408)']
 
 ### Moderate
 

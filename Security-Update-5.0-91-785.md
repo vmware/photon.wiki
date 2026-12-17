@@ -18,20 +18,20 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['docker-buildx', 'vim', 'curl'] packages of Photon OS have been released.
+Updates of ['vim', 'docker-buildx', 'curl'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-vim - ['[CVE-2026-28417](https://nvd.nist.gov/vuln/detail/CVE-2026-28417)', '[CVE-2026-28421](https://nvd.nist.gov/vuln/detail/CVE-2026-28421)']
+vim - ['[CVE-2026-28421](https://nvd.nist.gov/vuln/detail/CVE-2026-28421)', '[CVE-2026-28417](https://nvd.nist.gov/vuln/detail/CVE-2026-28417)']
 
 curl - ['[CVE-2026-3805](https://nvd.nist.gov/vuln/detail/CVE-2026-3805)']
 
 ### Moderate
 
-docker-buildx - ['[CVE-2025-0495](https://nvd.nist.gov/vuln/detail/CVE-2025-0495)']
+vim - ['[CVE-2026-28419](https://nvd.nist.gov/vuln/detail/CVE-2026-28419)', '[CVE-2026-25749](https://nvd.nist.gov/vuln/detail/CVE-2026-25749)', '[CVE-2026-28418](https://nvd.nist.gov/vuln/detail/CVE-2026-28418)', '[CVE-2026-28420](https://nvd.nist.gov/vuln/detail/CVE-2026-28420)']
 
-vim - ['[CVE-2026-28420](https://nvd.nist.gov/vuln/detail/CVE-2026-28420)', '[CVE-2026-28419](https://nvd.nist.gov/vuln/detail/CVE-2026-28419)', '[CVE-2026-25749](https://nvd.nist.gov/vuln/detail/CVE-2026-25749)', '[CVE-2026-28418](https://nvd.nist.gov/vuln/detail/CVE-2026-28418)']
+docker-buildx - ['[CVE-2025-0495](https://nvd.nist.gov/vuln/detail/CVE-2025-0495)']
 
 curl - ['[CVE-2026-3784](https://nvd.nist.gov/vuln/detail/CVE-2026-3784)', '[CVE-2026-1965](https://nvd.nist.gov/vuln/detail/CVE-2026-1965)', '[CVE-2026-3783](https://nvd.nist.gov/vuln/detail/CVE-2026-3783)']
 

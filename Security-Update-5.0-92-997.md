@@ -23,7 +23,7 @@ Updates of ['python3', 'python3-webob', 'ruby'] packages of Photon OS have been 
 
 ### Critical
 
-ruby - ['[CVE-2026-42257](https://nvd.nist.gov/vuln/detail/CVE-2026-42257)', '[CVE-2026-33210](https://nvd.nist.gov/vuln/detail/CVE-2026-33210)']
+ruby - ['[CVE-2026-33210](https://nvd.nist.gov/vuln/detail/CVE-2026-33210)', '[CVE-2026-42257](https://nvd.nist.gov/vuln/detail/CVE-2026-42257)']
 
 ### Important
 
@@ -33,7 +33,7 @@ ruby - ['[CVE-2026-42246](https://nvd.nist.gov/vuln/detail/CVE-2026-42246)', '[C
 
 python3 - ['[CVE-2026-19672](https://nvd.nist.gov/vuln/detail/CVE-2026-19672)']
 
-python3-webob - ['[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)', '[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)']
+python3-webob - ['[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)', '[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)']
 
 ## Solution
 
@@ -52,8 +52,6 @@ python3-libs-3.14.7-2.ph5.x86_64.rpm | size : 38M , sha256 : 2a7da9203d536f41548
 python3-macros-3.14.7-2.ph5.noarch.rpm | size : 24K , sha256 : 5df109f961d3fdc005cdd5577eb8672926b89446b00b55ed7378a6e40015544e , build time : Fri, 11 Sep 2026 12:49:01 UTC
 
 python3-test-3.14.7-2.ph5.x86_64.rpm | size : 4.5M , sha256 : bfc9d85ed8a133373572be0006e65019051fe556389daa7bd9e6a4fc7dbc313b , build time : Fri, 11 Sep 2026 12:49:01 UTC
-
-python3-webob-1.8.11-1.ph5.noarch.rpm | size : 236K , sha256 : 72222863fdf017f7bf3c9f2e49d56d9544af06f0cf087abde86763da447b1735 , build time : Fri, 11 Sep 2026 12:58:52 UTC
 
 python3-xml-3.14.7-2.ph5.x86_64.rpm | size : 108K , sha256 : bf52e3742c545ab3a1e2889a4c3cbedc3f1ef06bfc0994adbac75a934b57a10a , build time : Fri, 11 Sep 2026 12:49:01 UTC
 

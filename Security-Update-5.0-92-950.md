@@ -23,15 +23,15 @@ Updates of ['vim'] packages of Photon OS have been released.
 
 ### Important
 
-vim - ['[CVE-2026-73072](https://nvd.nist.gov/vuln/detail/CVE-2026-73072)', '[CVE-2026-57456](https://nvd.nist.gov/vuln/detail/CVE-2026-57456)', '[CVE-2026-57453](https://nvd.nist.gov/vuln/detail/CVE-2026-57453)', '[CVE-2026-73077](https://nvd.nist.gov/vuln/detail/CVE-2026-73077)', '[CVE-2026-59858](https://nvd.nist.gov/vuln/detail/CVE-2026-59858)', '[CVE-2026-57455](https://nvd.nist.gov/vuln/detail/CVE-2026-57455)', '[CVE-2026-73078](https://nvd.nist.gov/vuln/detail/CVE-2026-73078)', '[CVE-2026-73076](https://nvd.nist.gov/vuln/detail/CVE-2026-73076)', '[CVE-2026-51400](https://nvd.nist.gov/vuln/detail/CVE-2026-51400)', '[CVE-2026-51401](https://nvd.nist.gov/vuln/detail/CVE-2026-51401)', '[CVE-2026-59856](https://nvd.nist.gov/vuln/detail/CVE-2026-59856)']
+vim - ['[CVE-2026-59856](https://nvd.nist.gov/vuln/detail/CVE-2026-59856)', '[CVE-2026-73078](https://nvd.nist.gov/vuln/detail/CVE-2026-73078)', '[CVE-2026-73076](https://nvd.nist.gov/vuln/detail/CVE-2026-73076)', '[CVE-2026-57455](https://nvd.nist.gov/vuln/detail/CVE-2026-57455)', '[CVE-2026-51401](https://nvd.nist.gov/vuln/detail/CVE-2026-51401)', '[CVE-2026-51400](https://nvd.nist.gov/vuln/detail/CVE-2026-51400)', '[CVE-2026-57456](https://nvd.nist.gov/vuln/detail/CVE-2026-57456)', '[CVE-2026-57453](https://nvd.nist.gov/vuln/detail/CVE-2026-57453)', '[CVE-2026-73072](https://nvd.nist.gov/vuln/detail/CVE-2026-73072)', '[CVE-2026-73077](https://nvd.nist.gov/vuln/detail/CVE-2026-73077)', '[CVE-2026-59858](https://nvd.nist.gov/vuln/detail/CVE-2026-59858)']
 
 ### Moderate
 
-vim - ['[CVE-2026-73070](https://nvd.nist.gov/vuln/detail/CVE-2026-73070)', '[CVE-2026-59857](https://nvd.nist.gov/vuln/detail/CVE-2026-59857)', '[CVE-2026-57454](https://nvd.nist.gov/vuln/detail/CVE-2026-57454)', '[CVE-2026-73074](https://nvd.nist.gov/vuln/detail/CVE-2026-73074)', '[CVE-2026-57452](https://nvd.nist.gov/vuln/detail/CVE-2026-57452)']
+vim - ['[CVE-2026-57454](https://nvd.nist.gov/vuln/detail/CVE-2026-57454)', '[CVE-2026-59857](https://nvd.nist.gov/vuln/detail/CVE-2026-59857)', '[CVE-2026-57452](https://nvd.nist.gov/vuln/detail/CVE-2026-57452)', '[CVE-2026-73070](https://nvd.nist.gov/vuln/detail/CVE-2026-73070)', '[CVE-2026-73074](https://nvd.nist.gov/vuln/detail/CVE-2026-73074)']
 
 ### Low
 
-vim - ['[CVE-2026-73075](https://nvd.nist.gov/vuln/detail/CVE-2026-73075)', '[CVE-2026-73071](https://nvd.nist.gov/vuln/detail/CVE-2026-73071)']
+vim - ['[CVE-2026-73071](https://nvd.nist.gov/vuln/detail/CVE-2026-73071)', '[CVE-2026-73075](https://nvd.nist.gov/vuln/detail/CVE-2026-73075)']
 
 ## Solution
 

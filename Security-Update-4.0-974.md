@@ -25,7 +25,7 @@ Updates of ['linux', 'libssh'] packages of Photon OS have been released.
 
 linux - ['[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)']
 
-libssh - ['[BDSA-2026-1843](https://nvd.nist.gov/vuln/detail/BDSA-2026-1843)', '[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)']
+libssh - ['[BDSA-2025-123931](https://nvd.nist.gov/vuln/detail/BDSA-2025-123931)', '[BDSA-2026-1843](https://nvd.nist.gov/vuln/detail/BDSA-2026-1843)']
 
 ### Moderate
 
@@ -50,21 +50,9 @@ linux-drivers-intel-sgx-5.10.251-4.ph4.x86_64.rpm | size : 76K , sha256 : a9a9fd
 
 linux-drivers-sound-5.10.251-4.ph4.x86_64.rpm | size : 680K , sha256 : 4e963e89f40afe392b1b4f8b6732312f34659a0d6d5175b7b811694337e0564d , build time : Sat, 07 Mar 2026 01:39:59 UTC
 
-linux-esx-5.10.251-3.ph4.x86_64.rpm | size : 14M , sha256 : 49ed51658d70c02f051ee3859f3b1a247f96f95ebb6aea80b27715e837c62108 , build time : Sat, 07 Mar 2026 02:33:37 UTC
-
-linux-esx-devel-5.10.251-3.ph4.x86_64.rpm | size : 11M , sha256 : d0123b8eaca2ffdfcf5847b2704c22b9269fafa7b1d26bb48bfae56dc9d4dd94 , build time : Sat, 07 Mar 2026 01:39:58 UTC
-
-linux-esx-docs-5.10.251-3.ph4.x86_64.rpm | size : 7.9M , sha256 : 37f9058c6a3fde44347c9f36f1ac4ca7515d019b182cfdbca43fceb38d13e3d8 , build time : Sat, 07 Mar 2026 01:39:58 UTC
-
 linux-oprofile-5.10.251-4.ph4.x86_64.rpm | size : 84K , sha256 : 321508173a711a62661284b8db2998b56ad90211ca71a8761c02aa203419a43b , build time : Sat, 07 Mar 2026 01:39:59 UTC
 
 linux-python3-perf-5.10.251-4.ph4.x86_64.rpm | size : 188K , sha256 : 1a487c5fb679cf0fd1b45f3cf99a38117a0c4e0f9fc1d8891500aa37acae2a83 , build time : Sat, 07 Mar 2026 01:39:59 UTC
-
-linux-secure-5.10.251-3.ph4.x86_64.rpm | size : 26M , sha256 : 2a5db252f758a025c0cef0129c5619c0ab550bdea7a6e7c07472b6b54fbc02f7 , build time : Sat, 07 Mar 2026 02:39:58 UTC
-
-linux-secure-devel-5.10.251-3.ph4.x86_64.rpm | size : 12M , sha256 : 20289c8f4824570abb763ea4647171af42022e54b4456fc75100c03add0b7f85 , build time : Sat, 07 Mar 2026 01:39:58 UTC
-
-linux-secure-docs-5.10.251-3.ph4.x86_64.rpm | size : 7.9M , sha256 : fb3748637765e600f5e2c831b8628a1e08985d401bb761ccf3c95c440ae43a10 , build time : Sat, 07 Mar 2026 01:39:58 UTC
 
 linux-tools-5.10.251-4.ph4.x86_64.rpm | size : 1.7M , sha256 : db603eb2a432cf3ea5f32afd2790a61cd69608e7a32071940ffbea60fd291aa2 , build time : Sat, 07 Mar 2026 01:39:59 UTC
 

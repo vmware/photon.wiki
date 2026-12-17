@@ -27,7 +27,7 @@ nginx - ['[CVE-2026-97205](https://nvd.nist.gov/vuln/detail/CVE-2026-97205)']
 
 ### Important
 
-nginx - ['[CVE-2026-123634](https://nvd.nist.gov/vuln/detail/CVE-2026-123634)', '[CVE-2026-15176](https://nvd.nist.gov/vuln/detail/CVE-2026-15176)', '[CVE-2026-118899](https://nvd.nist.gov/vuln/detail/CVE-2026-118899)', '[CVE-2026-121810](https://nvd.nist.gov/vuln/detail/CVE-2026-121810)', '[CVE-2026-42946](https://nvd.nist.gov/vuln/detail/CVE-2026-42946)', '[CVE-2026-123633](https://nvd.nist.gov/vuln/detail/CVE-2026-123633)', '[CVE-2026-42055](https://nvd.nist.gov/vuln/detail/CVE-2026-42055)', '[CVE-2026-113425](https://nvd.nist.gov/vuln/detail/CVE-2026-113425)']
+nginx - ['[CVE-2026-113425](https://nvd.nist.gov/vuln/detail/CVE-2026-113425)', '[CVE-2026-123634](https://nvd.nist.gov/vuln/detail/CVE-2026-123634)', '[CVE-2026-15176](https://nvd.nist.gov/vuln/detail/CVE-2026-15176)', '[CVE-2026-118899](https://nvd.nist.gov/vuln/detail/CVE-2026-118899)', '[CVE-2026-42055](https://nvd.nist.gov/vuln/detail/CVE-2026-42055)', '[CVE-2026-121810](https://nvd.nist.gov/vuln/detail/CVE-2026-121810)', '[CVE-2026-123633](https://nvd.nist.gov/vuln/detail/CVE-2026-123633)', '[CVE-2026-42946](https://nvd.nist.gov/vuln/detail/CVE-2026-42946)']
 
 ## Solution
 

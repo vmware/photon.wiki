@@ -40,18 +40,6 @@ linux-docs-6.1.83-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 9598606c048f71cd28b7
 
 linux-drivers-gpu-6.1.83-4.ph5.x86_64.rpm | size : 4.8M , sha256 : c1e25bfcf825c221c3f21d29f529dc7b3462ac6868699e3416d00a05d4eda1ad , build time : Thu, 25 Apr 2024 07:38:15 UTC
 
-linux-drivers-intel-i40e-2.22.18-3.0601083004.ph5.x86_64.rpm | size : 2.1M , sha256 : 56c638a454007daef2c917d9c836faf2a65eb4c1b75d6b6d2ebd70490af49997 , build time : Thu, 25 Apr 2024 08:30:01 UTC
-
-linux-drivers-intel-i40e-docs-2.22.18-3.0601083004.ph5.x86_64.rpm | size : 12K , sha256 : e73bba1fec36ef45a857da87d5f4cf2a6f9905c12222755b7583edd5575329e2 , build time : Thu, 25 Apr 2024 08:30:01 UTC
-
-linux-drivers-intel-iavf-4.9.5-3.0601083004.ph5.x86_64.rpm | size : 1.2M , sha256 : 6e3346c4469b032779d1c803ce7176493ddd9f9e8a7b5643e4b7d2d2c2018910 , build time : Thu, 25 Apr 2024 08:30:01 UTC
-
-linux-drivers-intel-iavf-docs-4.9.5-3.0601083004.ph5.x86_64.rpm | size : 12K , sha256 : 5a0bc619a2a8acd75ee0d2b746b9264a9bebf3c2fc067158bf6c5c73ec4012a8 , build time : Thu, 25 Apr 2024 08:30:01 UTC
-
-linux-drivers-intel-ice-1.13.7-3.0601083004.ph5.x86_64.rpm | size : 7.8M , sha256 : bd8249660c8dcd430d6185a9a3f3f2bae7c7454e9290500532ee62236e4c8c2f , build time : Thu, 25 Apr 2024 08:30:01 UTC
-
-linux-drivers-intel-ice-docs-1.13.7-3.0601083004.ph5.x86_64.rpm | size : 12K , sha256 : b3ad82988ecdf27050567d094bf9c2600fc6ed81fb032231eff2e7346dafb508 , build time : Thu, 25 Apr 2024 08:30:01 UTC
-
 linux-drivers-sound-6.1.83-4.ph5.x86_64.rpm | size : 728K , sha256 : ab3708a83efe6934a395de52e33f0cd93395a7bb3fb69c3340f631a86c0020cf , build time : Thu, 25 Apr 2024 07:38:15 UTC
 
 linux-python3-perf-6.1.83-4.ph5.x86_64.rpm | size : 204K , sha256 : 316b0f5376d92c58781f6953188e9a48c2640cc03272064c08a630e57539148c , build time : Thu, 25 Apr 2024 07:38:15 UTC

@@ -42,5 +42,3 @@ vim-9.0.2121-1.ph5.x86_64.rpm | size : 1.7M , sha256 : ae429727f42291b1194576b2e
 vim-extra-9.0.2121-1.ph5.x86_64.rpm | size : 7.5M , sha256 : bfd804b4d3b1d2decafc55a3bd4dee4a9470141a1e2dd19c8cb63a2a557415c9 , build time : Thu, 21 Dec 2023 02:41:39 UTC
 
 go-1.20.12-1.ph5.x86_64.rpm | size : 77M , sha256 : a2b998b9fafba1373d70991bc083b75506acc37f7394d07403abb6568f86c3be , build time : Thu, 21 Dec 2023 02:41:47 UTC
-
-go-md2man-2.0.2-8.ph5.x86_64.rpm | size : 736K , sha256 : b95bca833ae54e3823d37effdf46f62d6460a90f487bd202f4286441fdcfc83e , build time : Thu, 21 Dec 2023 02:45:38 UTC

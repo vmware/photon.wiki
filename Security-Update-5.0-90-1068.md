@@ -23,7 +23,7 @@ Updates of ['strongswan'] packages of Photon OS have been released.
 
 ### Important
 
-strongswan - ['[BDSA-2026-8108](https://nvd.nist.gov/vuln/detail/BDSA-2026-8108)', '[CVE-2026-78130](https://nvd.nist.gov/vuln/detail/CVE-2026-78130)', '[BDSA-2026-8099](https://nvd.nist.gov/vuln/detail/BDSA-2026-8099)', '[CVE-2026-78132](https://nvd.nist.gov/vuln/detail/CVE-2026-78132)', '[CVE-2026-78135](https://nvd.nist.gov/vuln/detail/CVE-2026-78135)', '[CVE-2026-78134](https://nvd.nist.gov/vuln/detail/CVE-2026-78134)']
+strongswan - ['[CVE-2026-78135](https://nvd.nist.gov/vuln/detail/CVE-2026-78135)', '[CVE-2026-78130](https://nvd.nist.gov/vuln/detail/CVE-2026-78130)', '[BDSA-2026-8099](https://nvd.nist.gov/vuln/detail/BDSA-2026-8099)', '[CVE-2026-78132](https://nvd.nist.gov/vuln/detail/CVE-2026-78132)', '[BDSA-2026-8108](https://nvd.nist.gov/vuln/detail/BDSA-2026-8108)', '[CVE-2026-78134](https://nvd.nist.gov/vuln/detail/CVE-2026-78134)']
 
 ## Solution
 

@@ -25,11 +25,11 @@ Updates of ['cassandra', 'erlang'] packages of Photon OS have been released.
 
 cassandra - ['[CVE-2025-23015](https://nvd.nist.gov/vuln/detail/CVE-2025-23015)']
 
-erlang - ['[CVE-2026-42792](https://nvd.nist.gov/vuln/detail/CVE-2026-42792)', '[CVE-2026-55953](https://nvd.nist.gov/vuln/detail/CVE-2026-55953)', '[CVE-2026-54890](https://nvd.nist.gov/vuln/detail/CVE-2026-54890)', '[CVE-2026-58227](https://nvd.nist.gov/vuln/detail/CVE-2026-58227)', '[CVE-2026-55952](https://nvd.nist.gov/vuln/detail/CVE-2026-55952)', '[CVE-2026-59250](https://nvd.nist.gov/vuln/detail/CVE-2026-59250)', '[CVE-2026-59251](https://nvd.nist.gov/vuln/detail/CVE-2026-59251)', '[CVE-2026-55737](https://nvd.nist.gov/vuln/detail/CVE-2026-55737)']
+erlang - ['[CVE-2026-59250](https://nvd.nist.gov/vuln/detail/CVE-2026-59250)', '[CVE-2026-54890](https://nvd.nist.gov/vuln/detail/CVE-2026-54890)', '[CVE-2026-55953](https://nvd.nist.gov/vuln/detail/CVE-2026-55953)', '[CVE-2026-42792](https://nvd.nist.gov/vuln/detail/CVE-2026-42792)', '[CVE-2026-58227](https://nvd.nist.gov/vuln/detail/CVE-2026-58227)', '[CVE-2026-59251](https://nvd.nist.gov/vuln/detail/CVE-2026-59251)', '[CVE-2026-55952](https://nvd.nist.gov/vuln/detail/CVE-2026-55952)', '[CVE-2026-55737](https://nvd.nist.gov/vuln/detail/CVE-2026-55737)']
 
 ### Moderate
 
-erlang - ['[CVE-2026-53422](https://nvd.nist.gov/vuln/detail/CVE-2026-53422)', '[CVE-2026-47078](https://nvd.nist.gov/vuln/detail/CVE-2026-47078)', '[CVE-2026-54886](https://nvd.nist.gov/vuln/detail/CVE-2026-54886)', '[CVE-2025-4748](https://nvd.nist.gov/vuln/detail/CVE-2025-4748)', '[CVE-2026-55950](https://nvd.nist.gov/vuln/detail/CVE-2026-55950)', '[CVE-2026-54887](https://nvd.nist.gov/vuln/detail/CVE-2026-54887)']
+erlang - ['[CVE-2025-4748](https://nvd.nist.gov/vuln/detail/CVE-2025-4748)', '[CVE-2026-54887](https://nvd.nist.gov/vuln/detail/CVE-2026-54887)', '[CVE-2026-54886](https://nvd.nist.gov/vuln/detail/CVE-2026-54886)', '[CVE-2026-55950](https://nvd.nist.gov/vuln/detail/CVE-2026-55950)', '[CVE-2026-53422](https://nvd.nist.gov/vuln/detail/CVE-2026-53422)', '[CVE-2026-47078](https://nvd.nist.gov/vuln/detail/CVE-2026-47078)']
 
 ### Low
 

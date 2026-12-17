@@ -27,7 +27,7 @@ rabbitmq-server - ['[CVE-2026-57211](https://nvd.nist.gov/vuln/detail/CVE-2026-5
 
 ### Important
 
-krb5 - ['[CVE-2026-40355](https://nvd.nist.gov/vuln/detail/CVE-2026-40355)', '[CVE-2026-40356](https://nvd.nist.gov/vuln/detail/CVE-2026-40356)']
+krb5 - ['[CVE-2026-40356](https://nvd.nist.gov/vuln/detail/CVE-2026-40356)', '[CVE-2026-40355](https://nvd.nist.gov/vuln/detail/CVE-2026-40355)']
 
 ## Solution
 

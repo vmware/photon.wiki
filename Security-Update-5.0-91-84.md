@@ -27,7 +27,7 @@ python3-gevent - ['[CVE-2023-32067](https://nvd.nist.gov/vuln/detail/CVE-2023-32
 
 ### Moderate
 
-python3-gevent - ['[CVE-2023-31130](https://nvd.nist.gov/vuln/detail/CVE-2023-31130)', '[CVE-2023-31147](https://nvd.nist.gov/vuln/detail/CVE-2023-31147)']
+python3-gevent - ['[CVE-2023-31147](https://nvd.nist.gov/vuln/detail/CVE-2023-31147)', '[CVE-2023-31130](https://nvd.nist.gov/vuln/detail/CVE-2023-31130)']
 
 ### Low
 

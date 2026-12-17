@@ -23,7 +23,7 @@ Updates of ['iperf'] packages of Photon OS have been released.
 
 ### Important
 
-iperf - ['[CVE-2026-71217](https://nvd.nist.gov/vuln/detail/CVE-2026-71217)', '[CVE-2026-102253](https://nvd.nist.gov/vuln/detail/CVE-2026-102253)']
+iperf - ['[CVE-2026-102253](https://nvd.nist.gov/vuln/detail/CVE-2026-102253)', '[CVE-2026-71217](https://nvd.nist.gov/vuln/detail/CVE-2026-71217)']
 
 ## Solution
 

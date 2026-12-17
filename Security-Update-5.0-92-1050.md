@@ -23,7 +23,7 @@ Updates of ['openssh'] packages of Photon OS have been released.
 
 ### Important
 
-openssh - ['[BDSA-2026-36583](https://nvd.nist.gov/vuln/detail/BDSA-2026-36583)', '[CVE-2026-106583](https://nvd.nist.gov/vuln/detail/CVE-2026-106583)', '[CVE-2026-106555](https://nvd.nist.gov/vuln/detail/CVE-2026-106555)', '[CVE-2026-106553](https://nvd.nist.gov/vuln/detail/CVE-2026-106553)']
+openssh - ['[CVE-2026-106553](https://nvd.nist.gov/vuln/detail/CVE-2026-106553)', '[BDSA-2026-36583](https://nvd.nist.gov/vuln/detail/BDSA-2026-36583)', '[CVE-2026-106555](https://nvd.nist.gov/vuln/detail/CVE-2026-106555)', '[CVE-2026-106583](https://nvd.nist.gov/vuln/detail/CVE-2026-106583)']
 
 ## Solution
 

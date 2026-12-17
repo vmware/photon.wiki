@@ -23,11 +23,11 @@ Updates of ['curl'] packages of Photon OS have been released.
 
 ### Critical
 
-curl - ['[BDSA-2026-16980](https://nvd.nist.gov/vuln/detail/BDSA-2026-16980)', '[BDSA-2026-16983](https://nvd.nist.gov/vuln/detail/BDSA-2026-16983)', '[CVE-2026-8924](https://nvd.nist.gov/vuln/detail/CVE-2026-8924)', '[BDSA-2026-16982](https://nvd.nist.gov/vuln/detail/BDSA-2026-16982)', '[BDSA-2026-17015](https://nvd.nist.gov/vuln/detail/BDSA-2026-17015)', '[BDSA-2026-16931](https://nvd.nist.gov/vuln/detail/BDSA-2026-16931)', '[CVE-2026-8927](https://nvd.nist.gov/vuln/detail/CVE-2026-8927)', '[CVE-2026-11564](https://nvd.nist.gov/vuln/detail/CVE-2026-11564)']
+curl - ['[BDSA-2026-16931](https://nvd.nist.gov/vuln/detail/BDSA-2026-16931)', '[CVE-2026-8924](https://nvd.nist.gov/vuln/detail/CVE-2026-8924)', '[BDSA-2026-16983](https://nvd.nist.gov/vuln/detail/BDSA-2026-16983)', '[BDSA-2026-17015](https://nvd.nist.gov/vuln/detail/BDSA-2026-17015)', '[BDSA-2026-16980](https://nvd.nist.gov/vuln/detail/BDSA-2026-16980)', '[CVE-2026-8927](https://nvd.nist.gov/vuln/detail/CVE-2026-8927)', '[BDSA-2026-16982](https://nvd.nist.gov/vuln/detail/BDSA-2026-16982)', '[CVE-2026-11564](https://nvd.nist.gov/vuln/detail/CVE-2026-11564)']
 
 ### Important
 
-curl - ['[CVE-2026-8932](https://nvd.nist.gov/vuln/detail/CVE-2026-8932)', '[CVE-2026-9545](https://nvd.nist.gov/vuln/detail/CVE-2026-9545)', '[CVE-2026-9080](https://nvd.nist.gov/vuln/detail/CVE-2026-9080)', '[CVE-2026-9547](https://nvd.nist.gov/vuln/detail/CVE-2026-9547)', '[CVE-2026-8286](https://nvd.nist.gov/vuln/detail/CVE-2026-8286)', '[CVE-2026-12064](https://nvd.nist.gov/vuln/detail/CVE-2026-12064)', '[CVE-2026-9546](https://nvd.nist.gov/vuln/detail/CVE-2026-9546)', '[BDSA-2026-16934](https://nvd.nist.gov/vuln/detail/BDSA-2026-16934)']
+curl - ['[CVE-2026-9080](https://nvd.nist.gov/vuln/detail/CVE-2026-9080)', '[CVE-2026-8286](https://nvd.nist.gov/vuln/detail/CVE-2026-8286)', '[CVE-2026-8932](https://nvd.nist.gov/vuln/detail/CVE-2026-8932)', '[CVE-2026-9546](https://nvd.nist.gov/vuln/detail/CVE-2026-9546)', '[BDSA-2026-16934](https://nvd.nist.gov/vuln/detail/BDSA-2026-16934)', '[CVE-2026-9547](https://nvd.nist.gov/vuln/detail/CVE-2026-9547)', '[CVE-2026-12064](https://nvd.nist.gov/vuln/detail/CVE-2026-12064)', '[CVE-2026-9545](https://nvd.nist.gov/vuln/detail/CVE-2026-9545)']
 
 ### Moderate
 

@@ -23,15 +23,15 @@ Updates of ['mariadb'] packages of Photon OS have been released.
 
 ### Critical
 
-mariadb - ['[CVE-2026-92262](https://nvd.nist.gov/vuln/detail/CVE-2026-92262)', '[CVE-2026-85746](https://nvd.nist.gov/vuln/detail/CVE-2026-85746)']
+mariadb - ['[CVE-2026-85746](https://nvd.nist.gov/vuln/detail/CVE-2026-85746)', '[CVE-2026-92262](https://nvd.nist.gov/vuln/detail/CVE-2026-92262)']
 
 ### Important
 
-mariadb - ['[BDSA-2026-36866](https://nvd.nist.gov/vuln/detail/BDSA-2026-36866)', '[BDSA-2026-36874](https://nvd.nist.gov/vuln/detail/BDSA-2026-36874)', '[CVE-2026-107814](https://nvd.nist.gov/vuln/detail/CVE-2026-107814)', '[CVE-2026-107823](https://nvd.nist.gov/vuln/detail/CVE-2026-107823)', '[CVE-2026-97380](https://nvd.nist.gov/vuln/detail/CVE-2026-97380)', '[CVE-2026-107815](https://nvd.nist.gov/vuln/detail/CVE-2026-107815)', '[CVE-2026-107821](https://nvd.nist.gov/vuln/detail/CVE-2026-107821)', '[CVE-2026-107818](https://nvd.nist.gov/vuln/detail/CVE-2026-107818)', '[BDSA-2026-36886](https://nvd.nist.gov/vuln/detail/BDSA-2026-36886)', '[BDSA-2026-36864](https://nvd.nist.gov/vuln/detail/BDSA-2026-36864)', '[CVE-2026-86047](https://nvd.nist.gov/vuln/detail/CVE-2026-86047)', '[BDSA-2026-36873](https://nvd.nist.gov/vuln/detail/BDSA-2026-36873)']
+mariadb - ['[BDSA-2026-36866](https://nvd.nist.gov/vuln/detail/BDSA-2026-36866)', '[CVE-2026-107815](https://nvd.nist.gov/vuln/detail/CVE-2026-107815)', '[CVE-2026-107821](https://nvd.nist.gov/vuln/detail/CVE-2026-107821)', '[CVE-2026-86047](https://nvd.nist.gov/vuln/detail/CVE-2026-86047)', '[BDSA-2026-36864](https://nvd.nist.gov/vuln/detail/BDSA-2026-36864)', '[CVE-2026-97380](https://nvd.nist.gov/vuln/detail/CVE-2026-97380)', '[CVE-2026-107818](https://nvd.nist.gov/vuln/detail/CVE-2026-107818)', '[CVE-2026-107814](https://nvd.nist.gov/vuln/detail/CVE-2026-107814)', '[CVE-2026-107823](https://nvd.nist.gov/vuln/detail/CVE-2026-107823)', '[BDSA-2026-36874](https://nvd.nist.gov/vuln/detail/BDSA-2026-36874)', '[BDSA-2026-36886](https://nvd.nist.gov/vuln/detail/BDSA-2026-36886)', '[BDSA-2026-36873](https://nvd.nist.gov/vuln/detail/BDSA-2026-36873)']
 
 ### Moderate
 
-mariadb - ['[CVE-2026-107816](https://nvd.nist.gov/vuln/detail/CVE-2026-107816)', '[CVE-2026-107822](https://nvd.nist.gov/vuln/detail/CVE-2026-107822)', '[CVE-2026-107817](https://nvd.nist.gov/vuln/detail/CVE-2026-107817)', '[CVE-2026-85985](https://nvd.nist.gov/vuln/detail/CVE-2026-85985)', '[CVE-2026-85745](https://nvd.nist.gov/vuln/detail/CVE-2026-85745)']
+mariadb - ['[CVE-2026-107822](https://nvd.nist.gov/vuln/detail/CVE-2026-107822)', '[CVE-2026-107816](https://nvd.nist.gov/vuln/detail/CVE-2026-107816)', '[CVE-2026-85985](https://nvd.nist.gov/vuln/detail/CVE-2026-85985)', '[CVE-2026-107817](https://nvd.nist.gov/vuln/detail/CVE-2026-107817)', '[CVE-2026-85745](https://nvd.nist.gov/vuln/detail/CVE-2026-85745)']
 
 ## Solution
 

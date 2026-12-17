@@ -23,7 +23,7 @@ Updates of ['python3-pyasn1'] packages of Photon OS have been released.
 
 ### Important
 
-python3-pyasn1 - ['[CVE-2026-59885](https://nvd.nist.gov/vuln/detail/CVE-2026-59885)', '[CVE-2026-59884](https://nvd.nist.gov/vuln/detail/CVE-2026-59884)']
+python3-pyasn1 - ['[CVE-2026-59884](https://nvd.nist.gov/vuln/detail/CVE-2026-59884)', '[CVE-2026-59885](https://nvd.nist.gov/vuln/detail/CVE-2026-59885)']
 
 ## Solution
 

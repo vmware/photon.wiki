@@ -41,6 +41,4 @@ httpd-devel-2.4.58-1.ph4.x86_64.rpm | size : 176K , sha256 : 071d9c28b8ba072bc38
 
 httpd-docs-2.4.58-1.ph4.x86_64.rpm | size : 3.8M , sha256 : 24060cfa7d44259fa3a15ba36276601b9aa51d83ef88d48243fb1d019ee70c54 , build time : Wed, 01 Nov 2023 15:04:31 UTC
 
-httpd-mod_jk-1.2.48-8.ph4.x86_64.rpm | size : 184K , sha256 : 1468a2e933855731280e87395e0582e9b07e3edf4acfc8214c86993612532da6 , build time : Wed, 01 Nov 2023 15:08:35 UTC
-
 httpd-tools-2.4.58-1.ph4.x86_64.rpm | size : 24K , sha256 : 4c5008acfbb7c44f3f97a1ee7ac99b1f64750794cc408ca31b0e9ea7804c8bc9 , build time : Wed, 01 Nov 2023 15:04:31 UTC

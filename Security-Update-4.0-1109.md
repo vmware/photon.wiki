@@ -23,7 +23,7 @@ Updates of ['mysql'] packages of Photon OS have been released.
 
 ### Important
 
-mysql - ['[CVE-2026-101781](https://nvd.nist.gov/vuln/detail/CVE-2026-101781)', '[CVE-2026-101770](https://nvd.nist.gov/vuln/detail/CVE-2026-101770)', '[CVE-2026-101797](https://nvd.nist.gov/vuln/detail/CVE-2026-101797)', '[CVE-2026-101796](https://nvd.nist.gov/vuln/detail/CVE-2026-101796)', '[CVE-2026-101775](https://nvd.nist.gov/vuln/detail/CVE-2026-101775)', '[CVE-2026-101785](https://nvd.nist.gov/vuln/detail/CVE-2026-101785)', '[CVE-2026-101679](https://nvd.nist.gov/vuln/detail/CVE-2026-101679)', '[CVE-2026-101772](https://nvd.nist.gov/vuln/detail/CVE-2026-101772)', '[CVE-2026-101771](https://nvd.nist.gov/vuln/detail/CVE-2026-101771)', '[CVE-2026-101773](https://nvd.nist.gov/vuln/detail/CVE-2026-101773)']
+mysql - ['[CVE-2026-101775](https://nvd.nist.gov/vuln/detail/CVE-2026-101775)', '[CVE-2026-101679](https://nvd.nist.gov/vuln/detail/CVE-2026-101679)', '[CVE-2026-101797](https://nvd.nist.gov/vuln/detail/CVE-2026-101797)', '[CVE-2026-101785](https://nvd.nist.gov/vuln/detail/CVE-2026-101785)', '[CVE-2026-101770](https://nvd.nist.gov/vuln/detail/CVE-2026-101770)', '[CVE-2026-101773](https://nvd.nist.gov/vuln/detail/CVE-2026-101773)', '[CVE-2026-101771](https://nvd.nist.gov/vuln/detail/CVE-2026-101771)', '[CVE-2026-101796](https://nvd.nist.gov/vuln/detail/CVE-2026-101796)', '[CVE-2026-101772](https://nvd.nist.gov/vuln/detail/CVE-2026-101772)', '[CVE-2026-101781](https://nvd.nist.gov/vuln/detail/CVE-2026-101781)']
 
 ## Solution
 

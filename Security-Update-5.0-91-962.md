@@ -41,10 +41,6 @@ python3-libs-3.14.7-1.ph5.x86_64.rpm | size : 38M , sha256 : e21ebfe32fb39d489e7
 
 python3-macros-3.14.7-1.ph5.noarch.rpm | size : 24K , sha256 : f4369da347f053f52515f4fb7b0b25542d529618ab0285e24cbc479ead6c57a1 , build time : Tue, 18 Aug 2026 01:24:01 UTC
 
-python3-pip-26.2.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : 758f649ebad0db9c591278ee7d4a0f69ca8e0c368388c314f1f9adde447df039 , build time : Tue, 18 Aug 2026 01:32:50 UTC
-
-python3-pip-wheel-26.2.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 2860eecec9d2ce7d32ca0302148d258d3ba733cb08850378eb938457bc3db030 , build time : Tue, 18 Aug 2026 01:32:50 UTC
-
 python3-test-3.14.7-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 8c7120358a8da81a0bcacf6c7bf94651bac1cb3d394c0e1a8b0473396bab845a , build time : Tue, 18 Aug 2026 01:24:01 UTC
 
 python3-xml-3.14.7-1.ph5.x86_64.rpm | size : 108K , sha256 : 86ac958484fea7b2aa8dd967a20f8fc9a6dd592a780616ad7b8e978f590ed039 , build time : Tue, 18 Aug 2026 01:24:01 UTC

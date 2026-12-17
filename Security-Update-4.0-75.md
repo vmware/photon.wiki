@@ -23,7 +23,7 @@ Updates of ['consul'] packages of Photon OS have been released.
 
 ### Important
 
-consul - ['[CVE-2021-32574](https://nvd.nist.gov/vuln/detail/CVE-2021-32574)', '[CVE-2021-36213](https://nvd.nist.gov/vuln/detail/CVE-2021-36213)']
+consul - ['[CVE-2021-36213](https://nvd.nist.gov/vuln/detail/CVE-2021-36213)', '[CVE-2021-32574](https://nvd.nist.gov/vuln/detail/CVE-2021-32574)']
 
 ## Solution
 

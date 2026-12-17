@@ -25,7 +25,7 @@ Updates of ['rsync', 'gstreamer'] packages of Photon OS have been released.
 
 rsync - ['[CVE-2026-119741](https://nvd.nist.gov/vuln/detail/CVE-2026-119741)']
 
-gstreamer - ['[CVE-2026-59691](https://nvd.nist.gov/vuln/detail/CVE-2026-59691)', '[CVE-2026-59692](https://nvd.nist.gov/vuln/detail/CVE-2026-59692)', '[CVE-2026-125704](https://nvd.nist.gov/vuln/detail/CVE-2026-125704)', '[CVE-2026-85150](https://nvd.nist.gov/vuln/detail/CVE-2026-85150)', '[CVE-2026-19387](https://nvd.nist.gov/vuln/detail/CVE-2026-19387)']
+gstreamer - ['[CVE-2026-59691](https://nvd.nist.gov/vuln/detail/CVE-2026-59691)', '[CVE-2026-85150](https://nvd.nist.gov/vuln/detail/CVE-2026-85150)', '[CVE-2026-19387](https://nvd.nist.gov/vuln/detail/CVE-2026-19387)', '[CVE-2026-125704](https://nvd.nist.gov/vuln/detail/CVE-2026-125704)', '[CVE-2026-59692](https://nvd.nist.gov/vuln/detail/CVE-2026-59692)']
 
 ## Solution
 

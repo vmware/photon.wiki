@@ -32,5 +32,3 @@ Update the affected packages (tdnf update package)
 ## Updated Packages Information
 
 erlang-26.2.5.11-1.ph4.x86_64.rpm | size : 40M , sha256 : f676bd98d12a38f0fed10eacfc3a1ba373a2ac007d88930b3f90cf34e430e18b , build time : Wed, 23 Apr 2025 14:49:23 UTC
-
-erlang-sd_notify-1.1-5.ph4.x86_64.rpm | size : 16K , sha256 : 6ca0f4db96fb57022a5d76989344782544976415e6078b57cbb7d4d449714616 , build time : Wed, 23 Apr 2025 14:56:21 UTC
