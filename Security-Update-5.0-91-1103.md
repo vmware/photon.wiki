@@ -18,22 +18,22 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['ansible', 'linux-esx', 'linux', 'python3-pydantic', 'mysql'] packages of Photon OS have been released.
+Updates of ['linux', 'python3-pydantic', 'ansible', 'mysql', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
+linux - ['[CVE-2026-90401](https://nvd.nist.gov/vuln/detail/CVE-2026-90401)', '[CVE-2026-90317](https://nvd.nist.gov/vuln/detail/CVE-2026-90317)', '[CVE-2026-72283](https://nvd.nist.gov/vuln/detail/CVE-2026-72283)']
+
 ansible - ['[CVE-2026-105929](https://nvd.nist.gov/vuln/detail/CVE-2026-105929)']
+
+mysql - ['[CVE-2026-114951](https://nvd.nist.gov/vuln/detail/CVE-2026-114951)', '[CVE-2026-127428](https://nvd.nist.gov/vuln/detail/CVE-2026-127428)', '[CVE-2026-114950](https://nvd.nist.gov/vuln/detail/CVE-2026-114950)']
 
 linux-esx - ['[CVE-2026-90401](https://nvd.nist.gov/vuln/detail/CVE-2026-90401)', '[CVE-2026-90317](https://nvd.nist.gov/vuln/detail/CVE-2026-90317)']
 
-linux - ['[CVE-2026-90401](https://nvd.nist.gov/vuln/detail/CVE-2026-90401)', '[CVE-2026-72283](https://nvd.nist.gov/vuln/detail/CVE-2026-72283)', '[CVE-2026-90317](https://nvd.nist.gov/vuln/detail/CVE-2026-90317)']
-
-mysql - ['[CVE-2026-114950](https://nvd.nist.gov/vuln/detail/CVE-2026-114950)', '[CVE-2026-114951](https://nvd.nist.gov/vuln/detail/CVE-2026-114951)', '[CVE-2026-127428](https://nvd.nist.gov/vuln/detail/CVE-2026-127428)']
-
 ### Moderate
 
-python3-pydantic - ['[CVE-2026-133421](https://nvd.nist.gov/vuln/detail/CVE-2026-133421)', '[CVE-2026-133422](https://nvd.nist.gov/vuln/detail/CVE-2026-133422)', '[CVE-2026-133276](https://nvd.nist.gov/vuln/detail/CVE-2026-133276)']
+python3-pydantic - ['[CVE-2026-133276](https://nvd.nist.gov/vuln/detail/CVE-2026-133276)', '[CVE-2026-133421](https://nvd.nist.gov/vuln/detail/CVE-2026-133421)', '[CVE-2026-133422](https://nvd.nist.gov/vuln/detail/CVE-2026-133422)']
 
 mysql - ['[CVE-2026-114953](https://nvd.nist.gov/vuln/detail/CVE-2026-114953)']
 
@@ -45,32 +45,8 @@ mysql - ['[CVE-2026-114948](https://nvd.nist.gov/vuln/detail/CVE-2026-114948)']
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-ansible-2.20.4-4.ph5.noarch.rpm | size : 1.8M , sha256 : e27c6fd2d17f7a7692dcbf277fc1d91df981680e681da0e1af17840fe4ebcccc , build time : Tue, 01 Dec 2026 21:31:39 UTC
-
-ansible-devel-2.20.4-4.ph5.noarch.rpm | size : 16K , sha256 : d62a7da5927baf6f83189346df7697ff00651afc3ab1a350f19fdc57344ec10d , build time : Tue, 01 Dec 2026 21:31:39 UTC
-
-linux-esx-6.12.119-2.ph5.x86_64.rpm | size : 19M , sha256 : 97874811d521a3caaea3047a2b3e5ad4e19c57bf42753437ccf7dd842a942143 , build time : Tue, 01 Dec 2026 21:32:24 UTC
-
-linux-esx-devel-6.12.119-2.ph5.x86_64.rpm | size : 13M , sha256 : 3ad4b1516b2da1b2fdaf77f04cd99c2cd5f1f7f8331bb90080543048f8bc0b77 , build time : Tue, 01 Dec 2026 21:32:24 UTC
-
-linux-esx-docs-6.12.119-2.ph5.x86_64.rpm | size : 11M , sha256 : 53f39f7d73b2548cb9c56c3d5cbf593198701f3416acb8c36d5ec0ba9348778f , build time : Tue, 01 Dec 2026 21:32:24 UTC
-
-linux-esx-drivers-bcm-bnxt_en-239.1.170.0-1.0612119002.ph5.x86_64.rpm | size : 528K , sha256 : 7fa75639ed7ed5cc1fb18f45853967662e1a19939824812bba0cdefbededf40a , build time : Tue, 01 Dec 2026 22:11:38 UTC
-
-linux-esx-drivers-intel-i40e-2.30.83-1.0612119002.ph5.x86_64.rpm | size : 228K , sha256 : f48b00de9a6b04230e3682ebb758f68f21fb8698d1093dbcf012f9c249ee8203 , build time : Tue, 01 Dec 2026 22:10:57 UTC
-
-linux-esx-drivers-intel-i40e-docs-2.30.83-1.0612119002.ph5.x86_64.rpm | size : 40K , sha256 : 671785bf9d673c7dea471f5e5783c9b74352d6c57772e068b86bbdd709172751 , build time : Tue, 01 Dec 2026 22:10:57 UTC
-
-linux-esx-drivers-intel-iavf-4.13.78-1.0612119002.ph5.x86_64.rpm | size : 104K , sha256 : 0805eff4bbdb5f7e5d29552634441c31752046fc50b0588640a18a1ba6936ee9 , build time : Tue, 01 Dec 2026 22:11:08 UTC
-
-linux-esx-drivers-intel-iavf-docs-4.13.78-1.0612119002.ph5.x86_64.rpm | size : 20K , sha256 : 502c1f7a55f2b3ac89c3750e795c3d5e73b1b54e4869fded520ff43d6a45161b , build time : Tue, 01 Dec 2026 22:11:08 UTC
-
-linux-esx-drivers-intel-ice-2.7.6-1.0612119002.ph5.x86_64.rpm | size : 488K , sha256 : f96c49d010e24bc147f1b94e948f1ca39160afb39e44eef3ae830b164ce2a991 , build time : Tue, 01 Dec 2026 22:11:18 UTC
-
-linux-esx-drivers-intel-ice-docs-2.7.6-1.0612119002.ph5.x86_64.rpm | size : 52K , sha256 : dcd994e772508aaa85c58c06b51e9b029cbf185b255e8a0142308fa77a6151e7 , build time : Tue, 01 Dec 2026 22:11:18 UTC
 
 linux-6.12.119-2.ph5.x86_64.rpm | size : 52M , sha256 : 26dc69c46d1daba522fc0ade71bf32eac817c99c7e3ab66bbc296b53a14175f3 , build time : Tue, 01 Dec 2026 21:32:23 UTC
 
@@ -120,6 +96,10 @@ linux-tools-6.12.119-2.ph5.x86_64.rpm | size : 2.4M , sha256 : 74047833eaee1ab6a
 
 python3-pydantic-1.10.27-1.ph5.noarch.rpm | size : 152K , sha256 : b8ccf43047422fae40ee6fdea9b6859102d59cc8d503ff784678fdd0f1cdec9f , build time : Tue, 01 Dec 2026 21:31:32 UTC
 
+ansible-2.20.4-4.ph5.noarch.rpm | size : 1.8M , sha256 : e27c6fd2d17f7a7692dcbf277fc1d91df981680e681da0e1af17840fe4ebcccc , build time : Tue, 01 Dec 2026 21:31:39 UTC
+
+ansible-devel-2.20.4-4.ph5.noarch.rpm | size : 16K , sha256 : d62a7da5927baf6f83189346df7697ff00651afc3ab1a350f19fdc57344ec10d , build time : Tue, 01 Dec 2026 21:31:39 UTC
+
 mysql-8.4.13.1-1.ph5.x86_64.rpm | size : 29M , sha256 : 87aa016ca00239048d88e7e0b9478722d559fea4f02f6b4ccef2145d8029b7c4 , build time : Tue, 01 Dec 2026 21:31:38 UTC
 
 mysql-devel-8.4.13.1-1.ph5.x86_64.rpm | size : 96K , sha256 : 304f499a91c9e988ad6731bee611aa5590fc9b9876e02ea6137d0d1b5f3d36a0 , build time : Tue, 01 Dec 2026 21:31:38 UTC
@@ -131,3 +111,23 @@ mysql-8.4.13.1-0.0.1.ph5.x86_64.rpm | size : 30M , sha256 : 57364d59123a6773ac3f
 mysql-devel-8.4.13.1-0.0.1.ph5.x86_64.rpm | size : 96K , sha256 : 084ded033240fd75d438d0ca4fe6fe18e6ff32b86c6115e25795b7c3edf786e7 , build time : Tue, 01 Dec 2026 20:54:17 UTC
 
 mysql-icu-data-files-8.4.13.1-0.0.1.ph5.x86_64.rpm | size : 12K , sha256 : 1a81411e46cac0a8354820d49e7245570c189dea8d0d0a9db7d13d38c826ef47 , build time : Tue, 01 Dec 2026 20:54:17 UTC
+
+linux-esx-6.12.119-2.ph5.x86_64.rpm | size : 19M , sha256 : 97874811d521a3caaea3047a2b3e5ad4e19c57bf42753437ccf7dd842a942143 , build time : Tue, 01 Dec 2026 21:32:24 UTC
+
+linux-esx-devel-6.12.119-2.ph5.x86_64.rpm | size : 13M , sha256 : 3ad4b1516b2da1b2fdaf77f04cd99c2cd5f1f7f8331bb90080543048f8bc0b77 , build time : Tue, 01 Dec 2026 21:32:24 UTC
+
+linux-esx-docs-6.12.119-2.ph5.x86_64.rpm | size : 11M , sha256 : 53f39f7d73b2548cb9c56c3d5cbf593198701f3416acb8c36d5ec0ba9348778f , build time : Tue, 01 Dec 2026 21:32:24 UTC
+
+linux-esx-drivers-bcm-bnxt_en-239.1.170.0-1.0612119002.ph5.x86_64.rpm | size : 528K , sha256 : 7fa75639ed7ed5cc1fb18f45853967662e1a19939824812bba0cdefbededf40a , build time : Tue, 01 Dec 2026 22:11:38 UTC
+
+linux-esx-drivers-intel-i40e-2.30.83-1.0612119002.ph5.x86_64.rpm | size : 228K , sha256 : f48b00de9a6b04230e3682ebb758f68f21fb8698d1093dbcf012f9c249ee8203 , build time : Tue, 01 Dec 2026 22:10:57 UTC
+
+linux-esx-drivers-intel-i40e-docs-2.30.83-1.0612119002.ph5.x86_64.rpm | size : 40K , sha256 : 671785bf9d673c7dea471f5e5783c9b74352d6c57772e068b86bbdd709172751 , build time : Tue, 01 Dec 2026 22:10:57 UTC
+
+linux-esx-drivers-intel-iavf-4.13.78-1.0612119002.ph5.x86_64.rpm | size : 104K , sha256 : 0805eff4bbdb5f7e5d29552634441c31752046fc50b0588640a18a1ba6936ee9 , build time : Tue, 01 Dec 2026 22:11:08 UTC
+
+linux-esx-drivers-intel-iavf-docs-4.13.78-1.0612119002.ph5.x86_64.rpm | size : 20K , sha256 : 502c1f7a55f2b3ac89c3750e795c3d5e73b1b54e4869fded520ff43d6a45161b , build time : Tue, 01 Dec 2026 22:11:08 UTC
+
+linux-esx-drivers-intel-ice-2.7.6-1.0612119002.ph5.x86_64.rpm | size : 488K , sha256 : f96c49d010e24bc147f1b94e948f1ca39160afb39e44eef3ae830b164ce2a991 , build time : Tue, 01 Dec 2026 22:11:18 UTC
+
+linux-esx-drivers-intel-ice-docs-2.7.6-1.0612119002.ph5.x86_64.rpm | size : 52K , sha256 : dcd994e772508aaa85c58c06b51e9b029cbf185b255e8a0142308fa77a6151e7 , build time : Tue, 01 Dec 2026 22:11:18 UTC

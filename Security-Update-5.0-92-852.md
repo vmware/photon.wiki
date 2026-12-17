@@ -27,7 +27,7 @@ gnutls - ['[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)']
 
 ### Important
 
-gnutls - ['[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)', '[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)']
+gnutls - ['[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)', '[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)']
 
 ## Solution
 

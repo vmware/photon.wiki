@@ -25,11 +25,11 @@ Updates of ['rpm', 'wireshark'] packages of Photon OS have been released.
 
 rpm - ['[CVE-2026-78367](https://nvd.nist.gov/vuln/detail/CVE-2026-78367)']
 
-wireshark - ['[CVE-2026-15169](https://nvd.nist.gov/vuln/detail/CVE-2026-15169)', '[CVE-2026-15163](https://nvd.nist.gov/vuln/detail/CVE-2026-15163)', '[CVE-2024-24478](https://nvd.nist.gov/vuln/detail/CVE-2024-24478)']
+wireshark - ['[CVE-2026-15163](https://nvd.nist.gov/vuln/detail/CVE-2026-15163)', '[CVE-2024-24478](https://nvd.nist.gov/vuln/detail/CVE-2024-24478)', '[CVE-2026-15169](https://nvd.nist.gov/vuln/detail/CVE-2026-15169)']
 
 ### Moderate
 
-wireshark - ['[CVE-2026-15170](https://nvd.nist.gov/vuln/detail/CVE-2026-15170)', '[CVE-2026-15167](https://nvd.nist.gov/vuln/detail/CVE-2026-15167)', '[CVE-2025-13945](https://nvd.nist.gov/vuln/detail/CVE-2025-13945)', '[CVE-2026-15171](https://nvd.nist.gov/vuln/detail/CVE-2026-15171)', '[CVE-2026-0962](https://nvd.nist.gov/vuln/detail/CVE-2026-0962)', '[CVE-2026-15166](https://nvd.nist.gov/vuln/detail/CVE-2026-15166)', '[CVE-2026-15165](https://nvd.nist.gov/vuln/detail/CVE-2026-15165)', '[CVE-2026-15172](https://nvd.nist.gov/vuln/detail/CVE-2026-15172)', '[CVE-2025-11626](https://nvd.nist.gov/vuln/detail/CVE-2025-11626)', '[CVE-2026-15173](https://nvd.nist.gov/vuln/detail/CVE-2026-15173)', '[CVE-2026-15174](https://nvd.nist.gov/vuln/detail/CVE-2026-15174)', '[CVE-2026-15164](https://nvd.nist.gov/vuln/detail/CVE-2026-15164)']
+wireshark - ['[CVE-2026-15165](https://nvd.nist.gov/vuln/detail/CVE-2026-15165)', '[CVE-2025-11626](https://nvd.nist.gov/vuln/detail/CVE-2025-11626)', '[CVE-2026-15173](https://nvd.nist.gov/vuln/detail/CVE-2026-15173)', '[CVE-2026-15166](https://nvd.nist.gov/vuln/detail/CVE-2026-15166)', '[CVE-2026-15164](https://nvd.nist.gov/vuln/detail/CVE-2026-15164)', '[CVE-2026-15171](https://nvd.nist.gov/vuln/detail/CVE-2026-15171)', '[CVE-2026-15174](https://nvd.nist.gov/vuln/detail/CVE-2026-15174)', '[CVE-2026-15167](https://nvd.nist.gov/vuln/detail/CVE-2026-15167)', '[CVE-2025-13945](https://nvd.nist.gov/vuln/detail/CVE-2025-13945)', '[CVE-2026-0962](https://nvd.nist.gov/vuln/detail/CVE-2026-0962)', '[CVE-2026-15170](https://nvd.nist.gov/vuln/detail/CVE-2026-15170)', '[CVE-2026-15172](https://nvd.nist.gov/vuln/detail/CVE-2026-15172)']
 
 ### Low
 

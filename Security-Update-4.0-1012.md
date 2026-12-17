@@ -23,7 +23,7 @@ Updates of ['vim', 'etcd'] packages of Photon OS have been released.
 
 ### Important
 
-vim - ['[CVE-2026-34714](https://nvd.nist.gov/vuln/detail/CVE-2026-34714)', '[CVE-2026-34982](https://nvd.nist.gov/vuln/detail/CVE-2026-34982)', '[CVE-2026-35177](https://nvd.nist.gov/vuln/detail/CVE-2026-35177)', '[CVE-2026-33412](https://nvd.nist.gov/vuln/detail/CVE-2026-33412)']
+vim - ['[CVE-2026-33412](https://nvd.nist.gov/vuln/detail/CVE-2026-33412)', '[CVE-2026-35177](https://nvd.nist.gov/vuln/detail/CVE-2026-35177)', '[CVE-2026-34714](https://nvd.nist.gov/vuln/detail/CVE-2026-34714)', '[CVE-2026-34982](https://nvd.nist.gov/vuln/detail/CVE-2026-34982)']
 
 etcd - ['[CVE-2026-33413](https://nvd.nist.gov/vuln/detail/CVE-2026-33413)']
 

@@ -23,7 +23,7 @@ Updates of ['openssl'] packages of Photon OS have been released.
 
 ### Important
 
-openssl - ['[CVE-2026-121482](https://nvd.nist.gov/vuln/detail/CVE-2026-121482)', '[CVE-2026-95692](https://nvd.nist.gov/vuln/detail/CVE-2026-95692)', '[CVE-2026-84786](https://nvd.nist.gov/vuln/detail/CVE-2026-84786)', '[CVE-2026-124709](https://nvd.nist.gov/vuln/detail/CVE-2026-124709)', '[CVE-2026-107494](https://nvd.nist.gov/vuln/detail/CVE-2026-107494)', '[CVE-2026-88823](https://nvd.nist.gov/vuln/detail/CVE-2026-88823)', '[CVE-2026-107493](https://nvd.nist.gov/vuln/detail/CVE-2026-107493)', '[CVE-2026-107496](https://nvd.nist.gov/vuln/detail/CVE-2026-107496)']
+openssl - ['[CVE-2026-84786](https://nvd.nist.gov/vuln/detail/CVE-2026-84786)', '[CVE-2026-124709](https://nvd.nist.gov/vuln/detail/CVE-2026-124709)', '[CVE-2026-88823](https://nvd.nist.gov/vuln/detail/CVE-2026-88823)', '[CVE-2026-107493](https://nvd.nist.gov/vuln/detail/CVE-2026-107493)', '[CVE-2026-95692](https://nvd.nist.gov/vuln/detail/CVE-2026-95692)', '[CVE-2026-107494](https://nvd.nist.gov/vuln/detail/CVE-2026-107494)', '[CVE-2026-107496](https://nvd.nist.gov/vuln/detail/CVE-2026-107496)', '[CVE-2026-121482](https://nvd.nist.gov/vuln/detail/CVE-2026-121482)']
 
 ## Solution
 

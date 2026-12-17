@@ -18,58 +18,34 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['postgresql17', 'postgresql15', 'postgresql18', 'postgresql16'] packages of Photon OS have been released.
+Updates of ['postgresql15', 'postgresql18', 'postgresql17', 'postgresql16'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-postgresql17 - ['[CVE-2026-6476](https://nvd.nist.gov/vuln/detail/CVE-2026-6476)']
-
-postgresql15 - ['[CVE-2026-6637](https://nvd.nist.gov/vuln/detail/CVE-2026-6637)', '[CVE-2026-6479](https://nvd.nist.gov/vuln/detail/CVE-2026-6479)', '[CVE-2026-6478](https://nvd.nist.gov/vuln/detail/CVE-2026-6478)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)', '[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)', '[CVE-2024-0985](https://nvd.nist.gov/vuln/detail/CVE-2024-0985)', '[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)', '[CVE-2026-6477](https://nvd.nist.gov/vuln/detail/CVE-2026-6477)', '[CVE-2026-6475](https://nvd.nist.gov/vuln/detail/CVE-2026-6475)', '[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)', '[CVE-2024-7348](https://nvd.nist.gov/vuln/detail/CVE-2024-7348)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[CVE-2026-6473](https://nvd.nist.gov/vuln/detail/CVE-2026-6473)', '[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)']
+postgresql15 - ['[CVE-2024-0985](https://nvd.nist.gov/vuln/detail/CVE-2024-0985)', '[CVE-2026-6478](https://nvd.nist.gov/vuln/detail/CVE-2026-6478)', '[CVE-2024-7348](https://nvd.nist.gov/vuln/detail/CVE-2024-7348)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[CVE-2026-6637](https://nvd.nist.gov/vuln/detail/CVE-2026-6637)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[CVE-2026-6479](https://nvd.nist.gov/vuln/detail/CVE-2026-6479)', '[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)', '[CVE-2024-10979](https://nvd.nist.gov/vuln/detail/CVE-2024-10979)', '[CVE-2026-6473](https://nvd.nist.gov/vuln/detail/CVE-2026-6473)', '[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)', '[CVE-2025-1094](https://nvd.nist.gov/vuln/detail/CVE-2025-1094)', '[CVE-2025-8715](https://nvd.nist.gov/vuln/detail/CVE-2025-8715)', '[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2025-8714](https://nvd.nist.gov/vuln/detail/CVE-2025-8714)', '[CVE-2026-6477](https://nvd.nist.gov/vuln/detail/CVE-2026-6477)', '[CVE-2026-6475](https://nvd.nist.gov/vuln/detail/CVE-2026-6475)']
 
 postgresql18 - ['[CVE-2026-6476](https://nvd.nist.gov/vuln/detail/CVE-2026-6476)']
 
-postgresql16 - ['[CVE-2026-6475](https://nvd.nist.gov/vuln/detail/CVE-2026-6475)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[CVE-2026-6637](https://nvd.nist.gov/vuln/detail/CVE-2026-6637)', '[CVE-2026-6479](https://nvd.nist.gov/vuln/detail/CVE-2026-6479)', '[CVE-2026-6478](https://nvd.nist.gov/vuln/detail/CVE-2026-6478)', '[CVE-2026-6638](https://nvd.nist.gov/vuln/detail/CVE-2026-6638)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[CVE-2026-6473](https://nvd.nist.gov/vuln/detail/CVE-2026-6473)', '[CVE-2026-6477](https://nvd.nist.gov/vuln/detail/CVE-2026-6477)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)']
+postgresql17 - ['[CVE-2026-6476](https://nvd.nist.gov/vuln/detail/CVE-2026-6476)']
+
+postgresql16 - ['[CVE-2026-6637](https://nvd.nist.gov/vuln/detail/CVE-2026-6637)', '[CVE-2026-6473](https://nvd.nist.gov/vuln/detail/CVE-2026-6473)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-6479](https://nvd.nist.gov/vuln/detail/CVE-2026-6479)', '[CVE-2026-6478](https://nvd.nist.gov/vuln/detail/CVE-2026-6478)', '[CVE-2026-6638](https://nvd.nist.gov/vuln/detail/CVE-2026-6638)', '[CVE-2026-6477](https://nvd.nist.gov/vuln/detail/CVE-2026-6477)', '[CVE-2026-6475](https://nvd.nist.gov/vuln/detail/CVE-2026-6475)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)']
 
 ### Moderate
 
-postgresql15 - ['[CVE-2026-6474](https://nvd.nist.gov/vuln/detail/CVE-2026-6474)', '[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)', '[CVE-2026-6472](https://nvd.nist.gov/vuln/detail/CVE-2026-6472)', '[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)', '[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)', '[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)', '[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)', '[CVE-2024-4317](https://nvd.nist.gov/vuln/detail/CVE-2024-4317)', '[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[CVE-2025-4207](https://nvd.nist.gov/vuln/detail/CVE-2025-4207)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)']
+postgresql15 - ['[CVE-2025-4207](https://nvd.nist.gov/vuln/detail/CVE-2025-4207)', '[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)', '[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)', '[CVE-2024-10978](https://nvd.nist.gov/vuln/detail/CVE-2024-10978)', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)', '[CVE-2026-6474](https://nvd.nist.gov/vuln/detail/CVE-2026-6474)', '[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)', '[CVE-2024-10976](https://nvd.nist.gov/vuln/detail/CVE-2024-10976)', '[CVE-2026-6472](https://nvd.nist.gov/vuln/detail/CVE-2026-6472)', '[CVE-2024-4317](https://nvd.nist.gov/vuln/detail/CVE-2024-4317)', '[CVE-2025-12818](https://nvd.nist.gov/vuln/detail/CVE-2025-12818)', '[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)']
 
-postgresql16 - ['[CVE-2026-6474](https://nvd.nist.gov/vuln/detail/CVE-2026-6474)', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)', '[CVE-2026-6472](https://nvd.nist.gov/vuln/detail/CVE-2026-6472)']
+postgresql16 - ['[CVE-2026-6472](https://nvd.nist.gov/vuln/detail/CVE-2026-6472)', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)', '[CVE-2026-6474](https://nvd.nist.gov/vuln/detail/CVE-2026-6474)']
 
 ### Low
 
-postgresql15 - ['[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)', '[CVE-2025-8713](https://nvd.nist.gov/vuln/detail/CVE-2025-8713)', '[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)']
+postgresql15 - ['[CVE-2024-10977](https://nvd.nist.gov/vuln/detail/CVE-2024-10977)', '[CVE-2025-8713](https://nvd.nist.gov/vuln/detail/CVE-2025-8713)', '[CVE-2025-12817](https://nvd.nist.gov/vuln/detail/CVE-2025-12817)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-postgresql17-17.11-1.ph5.x86_64.rpm | size : 12K , sha256 : 614fa314481bba3024a906e29d46fc68483c8051fa429ad0eadcd6fb05e84781 , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-client-17.11-1.ph5.x86_64.rpm | size : 1.1M , sha256 : f3f3d812cdc7a229fdda0831c34404b10720951203706795ab63c2142cdb5834 , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-contrib-17.11-1.ph5.x86_64.rpm | size : 720K , sha256 : 6c9cf232aeeaebdbb0a1e5f6ef7312a21c5787922545993d77a67901e83ff615 , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-devel-17.11-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 46a551e5c28a96dd05fcaea93738de4fa0877c63f3cb8f3a0b7c98a59428d9e7 , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-docs-17.11-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 67eba3e1c850700a63e95424c9f35bd0a7bf9804ddbcd42107aaa8ef405bfde9 , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-i18n-17.11-1.ph5.x86_64.rpm | size : 3.3M , sha256 : 3f458cce9313fea362bbe1e1e518e4a4a47f6218227f9caa09109b313bbd7eec , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-libs-17.11-1.ph5.x86_64.rpm | size : 232K , sha256 : 75d8ae74f8f388fab592f5119120fdcf20591bda8d3097451b5140b25d84d2ae , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-llvmjit-17.11-1.ph5.x86_64.rpm | size : 9.5M , sha256 : fdc748aabe39043d1f740bf4ecc237b06004465815dac4b691f2d3c4c25aefcd , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-plperl-17.11-1.ph5.x86_64.rpm | size : 60K , sha256 : 911c01554ed7f2e0bcd739327873a751c4dbf0c05d33aaa146388fd54499e140 , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-plpython3-17.11-1.ph5.x86_64.rpm | size : 68K , sha256 : da1aa481b00182e4e4356191f265da772609864aee383bfbb885d445460c34fd , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-pltcl-17.11-1.ph5.x86_64.rpm | size : 36K , sha256 : dd87acc5eb60cd5a69212f3e6490845366fd9e995cbdac0ba825b8a3824b099e , build time : Sat, 15 Aug 2026 18:02:45 UTC
-
-postgresql17-server-17.11-1.ph5.x86_64.rpm | size : 4.9M , sha256 : e3abde97f7a03397cc70873dd0bbbec12385a252a0349c98e91d2dce3ec51535 , build time : Sat, 15 Aug 2026 18:02:45 UTC
 
 postgresql15-15.19-1.ph5.x86_64.rpm | size : 12K , sha256 : eab65ceaaaf03aba7a1e51e3931b94a9b03c17f47fed7ebb3f4fcdcb91118047 , build time : Sat, 15 Aug 2026 18:03:17 UTC
 
@@ -118,6 +94,30 @@ postgresql18-plpython3-18.6-1.ph5.x86_64.rpm | size : 68K , sha256 : f478a71ec22
 postgresql18-pltcl-18.6-1.ph5.x86_64.rpm | size : 36K , sha256 : 0431f0a2c387d015dc44dcdf648c75a1e7a5497fb2e3647a0d8ea8ad53054b2d , build time : Sat, 15 Aug 2026 18:03:01 UTC
 
 postgresql18-server-18.6-1.ph5.x86_64.rpm | size : 5.0M , sha256 : 82ed49cd04e1fbac7ea284fdb6ee99eaa1b05caec282832e43deedf86151f001 , build time : Sat, 15 Aug 2026 18:03:01 UTC
+
+postgresql17-17.11-1.ph5.x86_64.rpm | size : 12K , sha256 : 614fa314481bba3024a906e29d46fc68483c8051fa429ad0eadcd6fb05e84781 , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-client-17.11-1.ph5.x86_64.rpm | size : 1.1M , sha256 : f3f3d812cdc7a229fdda0831c34404b10720951203706795ab63c2142cdb5834 , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-contrib-17.11-1.ph5.x86_64.rpm | size : 720K , sha256 : 6c9cf232aeeaebdbb0a1e5f6ef7312a21c5787922545993d77a67901e83ff615 , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-devel-17.11-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 46a551e5c28a96dd05fcaea93738de4fa0877c63f3cb8f3a0b7c98a59428d9e7 , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-docs-17.11-1.ph5.x86_64.rpm | size : 2.2M , sha256 : 67eba3e1c850700a63e95424c9f35bd0a7bf9804ddbcd42107aaa8ef405bfde9 , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-i18n-17.11-1.ph5.x86_64.rpm | size : 3.3M , sha256 : 3f458cce9313fea362bbe1e1e518e4a4a47f6218227f9caa09109b313bbd7eec , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-libs-17.11-1.ph5.x86_64.rpm | size : 232K , sha256 : 75d8ae74f8f388fab592f5119120fdcf20591bda8d3097451b5140b25d84d2ae , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-llvmjit-17.11-1.ph5.x86_64.rpm | size : 9.5M , sha256 : fdc748aabe39043d1f740bf4ecc237b06004465815dac4b691f2d3c4c25aefcd , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-plperl-17.11-1.ph5.x86_64.rpm | size : 60K , sha256 : 911c01554ed7f2e0bcd739327873a751c4dbf0c05d33aaa146388fd54499e140 , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-plpython3-17.11-1.ph5.x86_64.rpm | size : 68K , sha256 : da1aa481b00182e4e4356191f265da772609864aee383bfbb885d445460c34fd , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-pltcl-17.11-1.ph5.x86_64.rpm | size : 36K , sha256 : dd87acc5eb60cd5a69212f3e6490845366fd9e995cbdac0ba825b8a3824b099e , build time : Sat, 15 Aug 2026 18:02:45 UTC
+
+postgresql17-server-17.11-1.ph5.x86_64.rpm | size : 4.9M , sha256 : e3abde97f7a03397cc70873dd0bbbec12385a252a0349c98e91d2dce3ec51535 , build time : Sat, 15 Aug 2026 18:02:45 UTC
 
 postgresql16-16.15-1.ph5.x86_64.rpm | size : 12K , sha256 : 82a11d4dac0ddde44f044762fc8ff1af821c63ff024b4a20d383b684704db137 , build time : Sat, 15 Aug 2026 18:03:36 UTC
 

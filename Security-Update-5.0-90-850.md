@@ -25,7 +25,7 @@ Updates of ['chromium', 'python3'] packages of Photon OS have been released.
 
 chromium - ['[CVE-2026-5281](https://nvd.nist.gov/vuln/detail/CVE-2026-5281)']
 
-python3 - ['[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)']
+python3 - ['[CVE-2026-3644](https://nvd.nist.gov/vuln/detail/CVE-2026-3644)', '[CVE-2026-4224](https://nvd.nist.gov/vuln/detail/CVE-2026-4224)', '[CVE-2026-4786](https://nvd.nist.gov/vuln/detail/CVE-2026-4786)']
 
 ## Solution
 

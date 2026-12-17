@@ -18,7 +18,7 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['python3-pyOpenSSL', 'strongswan', 'sqlite', 'python3'] packages of Photon OS have been released.
+Updates of ['sqlite', 'python3', 'strongswan', 'python3-pyOpenSSL'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,23 +27,17 @@ python3-pyOpenSSL - ['[CVE-2026-27459](https://nvd.nist.gov/vuln/detail/CVE-2026
 
 ### Important
 
-strongswan - ['[CVE-2026-25075](https://nvd.nist.gov/vuln/detail/CVE-2026-25075)']
-
 sqlite - ['[CVE-2025-70873](https://nvd.nist.gov/vuln/detail/CVE-2025-70873)']
 
 python3 - ['[CVE-2026-3479](https://nvd.nist.gov/vuln/detail/CVE-2026-3479)']
+
+strongswan - ['[CVE-2026-25075](https://nvd.nist.gov/vuln/detail/CVE-2026-25075)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-python3-pyOpenSSL-23.3.0-2.2.ph5.noarch.rpm | size : 120K , sha256 : ad2da1306445d3d28b6d9c05b30ab388ec2cda644e7bdc738b488d2f1fdc7016 , build time : Sat, 04 Apr 2026 01:21:36 UTC
-
-python3-pyOpenSSL-23.3.0-4.ph5.noarch.rpm | size : 128K , sha256 : dd8d0152e416e3639c3e1dee69580023ad0a301e78ed10029c083e8f877ebf62 , build time : Sat, 04 Apr 2026 03:17:48 UTC
-
-strongswan-5.9.8-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 6d82ea0bcb3b5d23e626e8bc9ec4f77dd889566fb04fcefa5aacfc6c169dac7c , build time : Sat, 04 Apr 2026 01:25:49 UTC
 
 sqlite-3.43.2-6.ph5.x86_64.rpm | size : 740K , sha256 : d8f777fb356796eb020a3def733fc7df0eb1135b9dd4c5fd9f38c263f74e3a05 , build time : Sat, 04 Apr 2026 00:54:48 UTC
 
@@ -76,3 +70,9 @@ python3-test-3.11.13-6.3.ph5.x86_64.rpm | size : 3.5M , sha256 : 7a32d98a18b30b9
 python3-tools-3.11.13-6.3.ph5.x86_64.rpm | size : 152K , sha256 : 98af80859bf6a677d2ad0cde384d1bd6ce7180df0dcba9ab36a58b7e6c38ffc4 , build time : Sat, 04 Apr 2026 01:02:10 UTC
 
 python3-xml-3.11.13-6.3.ph5.x86_64.rpm | size : 100K , sha256 : 7cd850d6b526facf44e94dcd573ca21cff25bb5c4104649a1842a1f828723727 , build time : Sat, 04 Apr 2026 01:02:10 UTC
+
+strongswan-5.9.8-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 6d82ea0bcb3b5d23e626e8bc9ec4f77dd889566fb04fcefa5aacfc6c169dac7c , build time : Sat, 04 Apr 2026 01:25:49 UTC
+
+python3-pyOpenSSL-23.3.0-2.2.ph5.noarch.rpm | size : 120K , sha256 : ad2da1306445d3d28b6d9c05b30ab388ec2cda644e7bdc738b488d2f1fdc7016 , build time : Sat, 04 Apr 2026 01:21:36 UTC
+
+python3-pyOpenSSL-23.3.0-4.ph5.noarch.rpm | size : 128K , sha256 : dd8d0152e416e3639c3e1dee69580023ad0a301e78ed10029c083e8f877ebf62 , build time : Sat, 04 Apr 2026 03:17:48 UTC

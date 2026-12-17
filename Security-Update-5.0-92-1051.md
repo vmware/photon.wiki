@@ -18,47 +18,27 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-linux-esx - ['[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)']
+linux - ['[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)']
 
-linux - ['[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)', '[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)']
+linux-esx - ['[CVE-2026-89637](https://nvd.nist.gov/vuln/detail/CVE-2026-89637)', '[CVE-2026-89654](https://nvd.nist.gov/vuln/detail/CVE-2026-89654)', '[CVE-2026-72355](https://nvd.nist.gov/vuln/detail/CVE-2026-72355)']
 
 ### Important
 
-linux-esx - ['[BDSA-2026-36333](https://nvd.nist.gov/vuln/detail/BDSA-2026-36333)', '[BDSA-2026-36517](https://nvd.nist.gov/vuln/detail/BDSA-2026-36517)', '[BDSA-2026-36485](https://nvd.nist.gov/vuln/detail/BDSA-2026-36485)']
-
 linux - ['[BDSA-2026-36517](https://nvd.nist.gov/vuln/detail/BDSA-2026-36517)', '[BDSA-2026-36485](https://nvd.nist.gov/vuln/detail/BDSA-2026-36485)']
+
+linux-esx - ['[BDSA-2026-36333](https://nvd.nist.gov/vuln/detail/BDSA-2026-36333)', '[BDSA-2026-36517](https://nvd.nist.gov/vuln/detail/BDSA-2026-36517)', '[BDSA-2026-36485](https://nvd.nist.gov/vuln/detail/BDSA-2026-36485)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.12.113-5.ph5.x86_64.rpm | size : 19M , sha256 : 2561afde39b642352f03739220ee59f767e3e958b71f4310b785da67df9b9920 , build time : Fri, 23 Oct 2026 17:49:24 UTC
-
-linux-esx-devel-6.12.113-5.ph5.x86_64.rpm | size : 13M , sha256 : a5eb33e148d58384e425bd73ca185234d1179b1a2f998c229cf8b08a52a400c4 , build time : Fri, 23 Oct 2026 17:49:24 UTC
-
-linux-esx-docs-6.12.113-5.ph5.x86_64.rpm | size : 11M , sha256 : 4fdbca62bfa3229aec357b8516a9291c3f510bd9e6eedc0b75bd2055c4a2f7f4 , build time : Fri, 23 Oct 2026 17:49:24 UTC
-
-linux-esx-drivers-bcm-bnxt_en-238.1.138.5-1.0612113005.ph5.x86_64.rpm | size : 552K , sha256 : 0eee63cd9e144af2e8be327ace9f075b9ba07a0a036a4db243d30f09f7274ddb , build time : Fri, 23 Oct 2026 18:21:53 UTC
-
-linux-esx-drivers-intel-i40e-2.30.18-2.0612113005.ph5.x86_64.rpm | size : 228K , sha256 : 47be584549177abfdec0ccbeaee84e194c9972b9098e3743afb2f69881d1cad1 , build time : Fri, 23 Oct 2026 18:22:01 UTC
-
-linux-esx-drivers-intel-i40e-docs-2.30.18-2.0612113005.ph5.x86_64.rpm | size : 40K , sha256 : 3ecb2ee0b69b8c3440b9c0f2b5f921ee2963fd48d332a1c195bc8bf169cf2e9b , build time : Fri, 23 Oct 2026 18:22:01 UTC
-
-linux-esx-drivers-intel-iavf-4.13.16-2.0612113005.ph5.x86_64.rpm | size : 100K , sha256 : e83ce01814c12413c24b0db6e3f2912f59fe4d3a6f36bf7b78938ade7478397d , build time : Fri, 23 Oct 2026 18:21:41 UTC
-
-linux-esx-drivers-intel-iavf-docs-4.13.16-2.0612113005.ph5.x86_64.rpm | size : 20K , sha256 : 414425bf68ba18252185405263270c243f0932fb4d34e1f12ab36ad11d9578d4 , build time : Fri, 23 Oct 2026 18:21:41 UTC
-
-linux-esx-drivers-intel-ice-2.3.10-2.0612113005.ph5.x86_64.rpm | size : 472K , sha256 : 3e56e7d601c4f4fc31070250b419527c29a0c6e4d095f17569a37453b5ca4284 , build time : Fri, 23 Oct 2026 18:22:10 UTC
-
-linux-esx-drivers-intel-ice-docs-2.3.10-2.0612113005.ph5.x86_64.rpm | size : 52K , sha256 : d7accb16a6cd79210ef5e8350b45f68fd2ece178eda976f2cfab00074b813e29 , build time : Fri, 23 Oct 2026 18:22:10 UTC
 
 linux-6.12.113-5.ph5.x86_64.rpm | size : 52M , sha256 : 2987a19840476e522f2d19431b60b5e146b3a03fab17287ec211f1cf7e6e8bd4 , build time : Fri, 23 Oct 2026 17:49:23 UTC
 
@@ -105,3 +85,23 @@ linux-esx-drivers-intel-ice-docs-2.3.10-2.0612113005.ph5.x86_64.rpm | size : 52K
 linux-python3-perf-6.12.113-5.ph5.x86_64.rpm | size : 1.7M , sha256 : 5e965c7b88be19a5c18f46307115c0d384510173a85318cfac4d966578d7d761 , build time : Fri, 23 Oct 2026 17:49:23 UTC
 
 linux-tools-6.12.113-5.ph5.x86_64.rpm | size : 2.4M , sha256 : 8737298c084cb44adf205d0b36d485b10382206d9908f898723f2b21e3d344b8 , build time : Fri, 23 Oct 2026 17:49:23 UTC
+
+linux-esx-6.12.113-5.ph5.x86_64.rpm | size : 19M , sha256 : 2561afde39b642352f03739220ee59f767e3e958b71f4310b785da67df9b9920 , build time : Fri, 23 Oct 2026 17:49:24 UTC
+
+linux-esx-devel-6.12.113-5.ph5.x86_64.rpm | size : 13M , sha256 : a5eb33e148d58384e425bd73ca185234d1179b1a2f998c229cf8b08a52a400c4 , build time : Fri, 23 Oct 2026 17:49:24 UTC
+
+linux-esx-docs-6.12.113-5.ph5.x86_64.rpm | size : 11M , sha256 : 4fdbca62bfa3229aec357b8516a9291c3f510bd9e6eedc0b75bd2055c4a2f7f4 , build time : Fri, 23 Oct 2026 17:49:24 UTC
+
+linux-esx-drivers-bcm-bnxt_en-238.1.138.5-1.0612113005.ph5.x86_64.rpm | size : 552K , sha256 : 0eee63cd9e144af2e8be327ace9f075b9ba07a0a036a4db243d30f09f7274ddb , build time : Fri, 23 Oct 2026 18:21:53 UTC
+
+linux-esx-drivers-intel-i40e-2.30.18-2.0612113005.ph5.x86_64.rpm | size : 228K , sha256 : 47be584549177abfdec0ccbeaee84e194c9972b9098e3743afb2f69881d1cad1 , build time : Fri, 23 Oct 2026 18:22:01 UTC
+
+linux-esx-drivers-intel-i40e-docs-2.30.18-2.0612113005.ph5.x86_64.rpm | size : 40K , sha256 : 3ecb2ee0b69b8c3440b9c0f2b5f921ee2963fd48d332a1c195bc8bf169cf2e9b , build time : Fri, 23 Oct 2026 18:22:01 UTC
+
+linux-esx-drivers-intel-iavf-4.13.16-2.0612113005.ph5.x86_64.rpm | size : 100K , sha256 : e83ce01814c12413c24b0db6e3f2912f59fe4d3a6f36bf7b78938ade7478397d , build time : Fri, 23 Oct 2026 18:21:41 UTC
+
+linux-esx-drivers-intel-iavf-docs-4.13.16-2.0612113005.ph5.x86_64.rpm | size : 20K , sha256 : 414425bf68ba18252185405263270c243f0932fb4d34e1f12ab36ad11d9578d4 , build time : Fri, 23 Oct 2026 18:21:41 UTC
+
+linux-esx-drivers-intel-ice-2.3.10-2.0612113005.ph5.x86_64.rpm | size : 472K , sha256 : 3e56e7d601c4f4fc31070250b419527c29a0c6e4d095f17569a37453b5ca4284 , build time : Fri, 23 Oct 2026 18:22:10 UTC
+
+linux-esx-drivers-intel-ice-docs-2.3.10-2.0612113005.ph5.x86_64.rpm | size : 52K , sha256 : d7accb16a6cd79210ef5e8350b45f68fd2ece178eda976f2cfab00074b813e29 , build time : Fri, 23 Oct 2026 18:22:10 UTC

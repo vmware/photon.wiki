@@ -23,7 +23,7 @@ Updates of ['pcre2'] packages of Photon OS have been released.
 
 ### Important
 
-pcre2 - ['[CVE-2026-89161](https://nvd.nist.gov/vuln/detail/CVE-2026-89161)', '[CVE-2026-89157](https://nvd.nist.gov/vuln/detail/CVE-2026-89157)']
+pcre2 - ['[CVE-2026-89157](https://nvd.nist.gov/vuln/detail/CVE-2026-89157)', '[CVE-2026-89161](https://nvd.nist.gov/vuln/detail/CVE-2026-89161)']
 
 ## Solution
 

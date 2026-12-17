@@ -18,22 +18,20 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3-urllib3', 'sssd'] packages of Photon OS have been released.
+Updates of ['sssd', 'python3-urllib3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-python3-urllib3 - ['[CVE-2025-66418](https://nvd.nist.gov/vuln/detail/CVE-2025-66418)']
-
 sssd - ['[CVE-2025-11561](https://nvd.nist.gov/vuln/detail/CVE-2025-11561)']
+
+python3-urllib3 - ['[CVE-2025-66418](https://nvd.nist.gov/vuln/detail/CVE-2025-66418)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-python3-urllib3-1.26.19-4.ph5.noarch.rpm | size : 264K , sha256 : 58da8b909639b0fd25012be81afd592ed4930ba6f0b8c525a1404993160d8d65 , build time : Mon, 05 Jan 2026 07:52:40 UTC
 
 sssd-2.8.2-16.ph5.x86_64.rpm | size : 24K , sha256 : 54bc8a6cd23628359a22abb464cc5b3945da701c1e216b41f0f0e006fb8298e6 , build time : Mon, 05 Jan 2026 07:52:50 UTC
 
@@ -70,3 +68,5 @@ sssd-proxy-2.8.2-16.ph5.x86_64.rpm | size : 64K , sha256 : 3e56b8f172d9fb9513a97
 sssd-tools-2.8.2-16.ph5.x86_64.rpm | size : 156K , sha256 : 5b4f801859728a6e6c84ab5ff4730d284775dbf8366f1ac1dfb6a63e0e8901b8 , build time : Mon, 05 Jan 2026 07:52:50 UTC
 
 sssd-winbind_idmap-2.8.2-16.ph5.x86_64.rpm | size : 24K , sha256 : a7c46ad089205b8f0f3e570de7be95de928845599736e679d5be41b5c0edd16f , build time : Mon, 05 Jan 2026 07:52:50 UTC
+
+python3-urllib3-1.26.19-4.ph5.noarch.rpm | size : 264K , sha256 : 58da8b909639b0fd25012be81afd592ed4930ba6f0b8c525a1404993160d8d65 , build time : Mon, 05 Jan 2026 07:52:40 UTC

@@ -23,7 +23,7 @@ Updates of ['libxslt'] packages of Photon OS have been released.
 
 ### Important
 
-libxslt - ['[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)', '[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)']
+libxslt - ['[CVE-2025-7424](https://nvd.nist.gov/vuln/detail/CVE-2025-7424)', '[CVE-2025-7425](https://nvd.nist.gov/vuln/detail/CVE-2025-7425)']
 
 ## Solution
 

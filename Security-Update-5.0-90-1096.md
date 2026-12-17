@@ -18,7 +18,7 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['sqlite', 'krb5', 'podman', 'gpsd', 'rubygem-fluentd'] packages of Photon OS have been released.
+Updates of ['sqlite', 'podman', 'krb5', 'gpsd', 'rubygem-fluentd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -33,7 +33,7 @@ rubygem-fluentd - ['[CVE-2026-44024](https://nvd.nist.gov/vuln/detail/CVE-2026-4
 
 sqlite - ['[CVE-2026-119373](https://nvd.nist.gov/vuln/detail/CVE-2026-119373)', '[CVE-2026-119379](https://nvd.nist.gov/vuln/detail/CVE-2026-119379)', '[CVE-2026-119374](https://nvd.nist.gov/vuln/detail/CVE-2026-119374)']
 
-rubygem-fluentd - ['[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)', '[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)', '[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)']
+rubygem-fluentd - ['[CVE-2026-44025](https://nvd.nist.gov/vuln/detail/CVE-2026-44025)', '[CVE-2026-44160](https://nvd.nist.gov/vuln/detail/CVE-2026-44160)', '[CVE-2026-44161](https://nvd.nist.gov/vuln/detail/CVE-2026-44161)']
 
 ### Moderate
 
@@ -53,14 +53,6 @@ sqlite-devel-3.54.1-1.ph5.x86_64.rpm | size : 160K , sha256 : ca7184a671140ebac1
 
 sqlite-libs-3.54.1-1.ph5.x86_64.rpm | size : 612K , sha256 : 4dd98a6acdf0cce2a74814fd367881cd48c4cf6dc6e8c7607e4c7d35be6b245f , build time : Thu, 26 Nov 2026 12:46:17 UTC
 
-krb5-1.20.2-16.ph5.x86_64.rpm | size : 1.1M , sha256 : 2189e8c4e262a5271a3c9f90da11dde0826285eb9f7f81522f15a655f99c09dc , build time : Thu, 26 Nov 2026 12:46:16 UTC
-
-krb5-devel-1.20.2-16.ph5.x86_64.rpm | size : 140K , sha256 : c4f94dc4e13d63063294cb45ddd09eae6dc4c7b9656684b0ac14f8363d47ab72 , build time : Thu, 26 Nov 2026 12:46:16 UTC
-
-krb5-doc-1.20.2-16.ph5.x86_64.rpm | size : 96K , sha256 : ffd371b3b7a1c8bfcf9dc4fb2b94c072be072f9f7ef73cec696e41fa14c4a20d , build time : Thu, 26 Nov 2026 12:46:16 UTC
-
-krb5-lang-1.20.2-16.ph5.x86_64.rpm | size : 64K , sha256 : d822cb1987cd7054bfdd1d8a97c17b90b969ec36263f356d2bd8a6eab60013e8 , build time : Thu, 26 Nov 2026 12:46:16 UTC
-
 podman-4.5.1-13.1.3.ph5.x86_64.rpm | size : 15M , sha256 : 7dc9e6104e95865a4c7e0c90935ed1e49da7b73f49754f8f4b1bf8a8639bb49e , build time : Thu, 26 Nov 2026 13:04:57 UTC
 
 podman-gvproxy-4.5.1-13.1.3.ph5.x86_64.rpm | size : 3.7M , sha256 : e9290d902344315b929dd1ca7c743c735dba17fb821d6719e592ea70243f8140 , build time : Thu, 26 Nov 2026 13:04:57 UTC
@@ -70,6 +62,14 @@ podman-plugins-4.5.1-13.1.3.ph5.x86_64.rpm | size : 1.4M , sha256 : 779bd22efabe
 podman-remote-4.5.1-13.1.3.ph5.x86_64.rpm | size : 9.7M , sha256 : 851cffda5a60e5f6aa2fd5c9e785d4d0f9fe8e6ce6b5713958ca1ed74966ada8 , build time : Thu, 26 Nov 2026 13:04:57 UTC
 
 podman-tests-4.5.1-13.1.3.ph5.x86_64.rpm | size : 156K , sha256 : 49b25482a577004b269f95f9f1c8f6d04ae515ea9fde83c51920ea0fd45a1844 , build time : Thu, 26 Nov 2026 13:04:57 UTC
+
+krb5-1.20.2-16.ph5.x86_64.rpm | size : 1.1M , sha256 : 2189e8c4e262a5271a3c9f90da11dde0826285eb9f7f81522f15a655f99c09dc , build time : Thu, 26 Nov 2026 12:46:16 UTC
+
+krb5-devel-1.20.2-16.ph5.x86_64.rpm | size : 140K , sha256 : c4f94dc4e13d63063294cb45ddd09eae6dc4c7b9656684b0ac14f8363d47ab72 , build time : Thu, 26 Nov 2026 12:46:16 UTC
+
+krb5-doc-1.20.2-16.ph5.x86_64.rpm | size : 96K , sha256 : ffd371b3b7a1c8bfcf9dc4fb2b94c072be072f9f7ef73cec696e41fa14c4a20d , build time : Thu, 26 Nov 2026 12:46:16 UTC
+
+krb5-lang-1.20.2-16.ph5.x86_64.rpm | size : 64K , sha256 : d822cb1987cd7054bfdd1d8a97c17b90b969ec36263f356d2bd8a6eab60013e8 , build time : Thu, 26 Nov 2026 12:46:16 UTC
 
 gpsd-3.25-7.1.2.ph5.x86_64.rpm | size : 488K , sha256 : a183d365eafdf7825b805ea385abd35bdd9b02d8294deae1f5a5dc6b282deb81 , build time : Thu, 26 Nov 2026 13:07:32 UTC
 

@@ -23,13 +23,13 @@ Updates of ['openssh', 'python3-paramiko', 'python3-cryptography'] packages of P
 
 ### Moderate
 
-openssh - ['[CVE-2026-106552](https://nvd.nist.gov/vuln/detail/CVE-2026-106552)', '[CVE-2026-106586](https://nvd.nist.gov/vuln/detail/CVE-2026-106586)', '[CVE-2026-106585](https://nvd.nist.gov/vuln/detail/CVE-2026-106585)']
+openssh - ['[CVE-2026-106585](https://nvd.nist.gov/vuln/detail/CVE-2026-106585)', '[CVE-2026-106552](https://nvd.nist.gov/vuln/detail/CVE-2026-106552)', '[CVE-2026-106586](https://nvd.nist.gov/vuln/detail/CVE-2026-106586)']
 
-python3-cryptography - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)', '[CVE-2026-69247](https://nvd.nist.gov/vuln/detail/CVE-2026-69247)']
+python3-cryptography - ['[CVE-2026-69247](https://nvd.nist.gov/vuln/detail/CVE-2026-69247)', '[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-2024-0727)']
 
 ### Low
 
-openssh - ['[CVE-2026-106582](https://nvd.nist.gov/vuln/detail/CVE-2026-106582)', '[CVE-2026-106584](https://nvd.nist.gov/vuln/detail/CVE-2026-106584)']
+openssh - ['[CVE-2026-106584](https://nvd.nist.gov/vuln/detail/CVE-2026-106584)', '[CVE-2026-106582](https://nvd.nist.gov/vuln/detail/CVE-2026-106582)']
 
 python3-paramiko - ['[CVE-2026-44405](https://nvd.nist.gov/vuln/detail/CVE-2026-44405)']
 

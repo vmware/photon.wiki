@@ -25,7 +25,7 @@ Updates of ['openssh', 'expat'] packages of Photon OS have been released.
 
 openssh - ['[CVE-2026-106555](https://nvd.nist.gov/vuln/detail/CVE-2026-106555)', '[CVE-2026-106553](https://nvd.nist.gov/vuln/detail/CVE-2026-106553)']
 
-expat - ['[CVE-2026-66046](https://nvd.nist.gov/vuln/detail/CVE-2026-66046)', '[BDSA-2026-36539](https://nvd.nist.gov/vuln/detail/BDSA-2026-36539)', '[CVE-2026-25210](https://nvd.nist.gov/vuln/detail/CVE-2026-25210)', '[CVE-2026-115506](https://nvd.nist.gov/vuln/detail/CVE-2026-115506)', '[CVE-2026-118370](https://nvd.nist.gov/vuln/detail/CVE-2026-118370)', '[CVE-2026-76957](https://nvd.nist.gov/vuln/detail/CVE-2026-76957)', '[CVE-2026-117610](https://nvd.nist.gov/vuln/detail/CVE-2026-117610)', '[CVE-2026-93990](https://nvd.nist.gov/vuln/detail/CVE-2026-93990)', '[CVE-2026-113351](https://nvd.nist.gov/vuln/detail/CVE-2026-113351)']
+expat - ['[CVE-2026-117610](https://nvd.nist.gov/vuln/detail/CVE-2026-117610)', '[CVE-2026-25210](https://nvd.nist.gov/vuln/detail/CVE-2026-25210)', '[CVE-2026-115506](https://nvd.nist.gov/vuln/detail/CVE-2026-115506)', '[CVE-2026-93990](https://nvd.nist.gov/vuln/detail/CVE-2026-93990)', '[CVE-2026-118370](https://nvd.nist.gov/vuln/detail/CVE-2026-118370)', '[CVE-2026-66046](https://nvd.nist.gov/vuln/detail/CVE-2026-66046)', '[CVE-2026-113351](https://nvd.nist.gov/vuln/detail/CVE-2026-113351)', '[CVE-2026-76957](https://nvd.nist.gov/vuln/detail/CVE-2026-76957)', '[BDSA-2026-36539](https://nvd.nist.gov/vuln/detail/BDSA-2026-36539)']
 
 ### Moderate
 

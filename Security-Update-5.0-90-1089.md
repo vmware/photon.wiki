@@ -23,11 +23,11 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Important
 
-nodejs - ['[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)']
+nodejs - ['[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)', '[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)']
 
 ### Moderate
 
-nodejs - ['[CVE-2026-123828](https://nvd.nist.gov/vuln/detail/CVE-2026-123828)', '[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)']
+nodejs - ['[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)', '[CVE-2026-123828](https://nvd.nist.gov/vuln/detail/CVE-2026-123828)']
 
 ## Solution
 

@@ -23,7 +23,7 @@ Updates of ['python3-werkzeug'] packages of Photon OS have been released.
 
 ### Important
 
-python3-werkzeug - ['[CVE-2024-49767](https://nvd.nist.gov/vuln/detail/CVE-2024-49767)', '[CVE-2023-46136](https://nvd.nist.gov/vuln/detail/CVE-2023-46136)', '[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)']
+python3-werkzeug - ['[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)', '[CVE-2023-46136](https://nvd.nist.gov/vuln/detail/CVE-2023-46136)', '[CVE-2024-49767](https://nvd.nist.gov/vuln/detail/CVE-2024-49767)']
 
 ### Low
 

@@ -18,14 +18,14 @@ Affected Release: 4.0
 
 ## Details
 
-Updates of ['libtiff', 'python3'] packages of Photon OS have been released.
+Updates of ['python3', 'libtiff'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-libtiff - ['[CVE-2024-7006](https://nvd.nist.gov/vuln/detail/CVE-2024-7006)']
-
 python3 - ['[CVE-2023-6597](https://nvd.nist.gov/vuln/detail/CVE-2023-6597)']
+
+libtiff - ['[CVE-2024-7006](https://nvd.nist.gov/vuln/detail/CVE-2024-7006)']
 
 ### Moderate
 
@@ -36,10 +36,6 @@ python3 - ['[CVE-2024-6923](https://nvd.nist.gov/vuln/detail/CVE-2024-6923)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-libtiff-4.5.1-4.ph4.x86_64.rpm | size : 380K , sha256 : d5e9ca0bb3dc1b7c3333a703a35ea93fa6e5d6139b096bac6edcd41254ab44c7 , build time : Fri, 23 Aug 2024 19:48:05 UTC
-
-libtiff-devel-4.5.1-4.ph4.x86_64.rpm | size : 152K , sha256 : 48ea3ce335be14b35653d228f8c7ffdb2592264d98a6eecf8c5f7b797276d37f , build time : Fri, 23 Aug 2024 19:48:05 UTC
 
 python3-3.10.11-10.ph4.x86_64.rpm | size : 1.4M , sha256 : 89f87cc72cf5b6fdee81994da47fba50f745cfc99a6b1398fa474bda1d13a3c7 , build time : Fri, 23 Aug 2024 19:48:05 UTC
 
@@ -56,3 +52,7 @@ python3-test-3.10.11-10.ph4.x86_64.rpm | size : 3.2M , sha256 : b1fdc44657078d02
 python3-tools-3.10.11-10.ph4.x86_64.rpm | size : 148K , sha256 : ce5eaad03a7501740469444419e503260a51e717807b6ff4b5125c5605b4dcf9 , build time : Fri, 23 Aug 2024 19:48:05 UTC
 
 python3-xml-3.10.11-10.ph4.x86_64.rpm | size : 100K , sha256 : 510ef0417e172a46f6b234ddf24786f26fc3bc0a35e9dc43d9558fc21d96f8a3 , build time : Fri, 23 Aug 2024 19:48:05 UTC
+
+libtiff-4.5.1-4.ph4.x86_64.rpm | size : 380K , sha256 : d5e9ca0bb3dc1b7c3333a703a35ea93fa6e5d6139b096bac6edcd41254ab44c7 , build time : Fri, 23 Aug 2024 19:48:05 UTC
+
+libtiff-devel-4.5.1-4.ph4.x86_64.rpm | size : 152K , sha256 : 48ea3ce335be14b35653d228f8c7ffdb2592264d98a6eecf8c5f7b797276d37f , build time : Fri, 23 Aug 2024 19:48:05 UTC

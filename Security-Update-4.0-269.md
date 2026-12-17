@@ -23,7 +23,7 @@ Updates of ['device-mapper-multipath'] packages of Photon OS have been released.
 
 ### Important
 
-device-mapper-multipath - ['[CVE-2022-41974](https://nvd.nist.gov/vuln/detail/CVE-2022-41974)', '[CVE-2022-41973](https://nvd.nist.gov/vuln/detail/CVE-2022-41973)']
+device-mapper-multipath - ['[CVE-2022-41973](https://nvd.nist.gov/vuln/detail/CVE-2022-41973)', '[CVE-2022-41974](https://nvd.nist.gov/vuln/detail/CVE-2022-41974)']
 
 ## Solution
 

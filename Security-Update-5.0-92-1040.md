@@ -27,7 +27,7 @@ python3-PyJWT - ['[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-10
 
 ### Important
 
-python3-PyJWT - ['[CVE-2026-102271](https://nvd.nist.gov/vuln/detail/CVE-2026-102271)', '[CVE-2026-101917](https://nvd.nist.gov/vuln/detail/CVE-2026-101917)', '[CVE-2026-101918](https://nvd.nist.gov/vuln/detail/CVE-2026-101918)', '[CVE-2026-102275](https://nvd.nist.gov/vuln/detail/CVE-2026-102275)']
+python3-PyJWT - ['[CVE-2026-102275](https://nvd.nist.gov/vuln/detail/CVE-2026-102275)', '[CVE-2026-102271](https://nvd.nist.gov/vuln/detail/CVE-2026-102271)', '[CVE-2026-101917](https://nvd.nist.gov/vuln/detail/CVE-2026-101917)', '[CVE-2026-101918](https://nvd.nist.gov/vuln/detail/CVE-2026-101918)']
 
 ### Moderate
 

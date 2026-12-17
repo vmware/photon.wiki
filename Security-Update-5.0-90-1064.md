@@ -23,7 +23,7 @@ Updates of ['iperf', 'gawk'] packages of Photon OS have been released.
 
 ### Critical
 
-iperf - ['[CVE-2026-101276](https://nvd.nist.gov/vuln/detail/CVE-2026-101276)', '[CVE-2026-101283](https://nvd.nist.gov/vuln/detail/CVE-2026-101283)']
+iperf - ['[CVE-2026-101283](https://nvd.nist.gov/vuln/detail/CVE-2026-101283)', '[CVE-2026-101276](https://nvd.nist.gov/vuln/detail/CVE-2026-101276)']
 
 ### Important
 

@@ -23,7 +23,7 @@ Updates of ['linux'] packages of Photon OS have been released.
 
 ### Critical
 
-linux - ['[CVE-2026-72398](https://nvd.nist.gov/vuln/detail/CVE-2026-72398)', '[CVE-2026-89537](https://nvd.nist.gov/vuln/detail/CVE-2026-89537)', '[CVE-2026-89631](https://nvd.nist.gov/vuln/detail/CVE-2026-89631)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)', '[CVE-2026-99676](https://nvd.nist.gov/vuln/detail/CVE-2026-99676)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)']
+linux - ['[CVE-2026-89537](https://nvd.nist.gov/vuln/detail/CVE-2026-89537)', '[CVE-2026-99676](https://nvd.nist.gov/vuln/detail/CVE-2026-99676)', '[CVE-2026-53246](https://nvd.nist.gov/vuln/detail/CVE-2026-53246)', '[CVE-2026-72398](https://nvd.nist.gov/vuln/detail/CVE-2026-72398)', '[CVE-2026-89631](https://nvd.nist.gov/vuln/detail/CVE-2026-89631)', '[CVE-2026-53224](https://nvd.nist.gov/vuln/detail/CVE-2026-53224)']
 
 ## Solution
 

@@ -23,7 +23,7 @@ Updates of ['suricata'] packages of Photon OS have been released.
 
 ### Important
 
-suricata - ['[CVE-2024-32664](https://nvd.nist.gov/vuln/detail/CVE-2024-32664)', '[CVE-2024-32663](https://nvd.nist.gov/vuln/detail/CVE-2024-32663)']
+suricata - ['[CVE-2024-32663](https://nvd.nist.gov/vuln/detail/CVE-2024-32663)', '[CVE-2024-32664](https://nvd.nist.gov/vuln/detail/CVE-2024-32664)']
 
 ### Moderate
 

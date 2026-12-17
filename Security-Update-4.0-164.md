@@ -23,11 +23,11 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Important
 
-nodejs - ['[CVE-2022-21824](https://nvd.nist.gov/vuln/detail/CVE-2022-21824)', '[CVE-2021-44531](https://nvd.nist.gov/vuln/detail/CVE-2021-44531)']
+nodejs - ['[CVE-2021-44531](https://nvd.nist.gov/vuln/detail/CVE-2021-44531)', '[CVE-2022-21824](https://nvd.nist.gov/vuln/detail/CVE-2022-21824)']
 
 ### Moderate
 
-nodejs - ['[CVE-2021-44532](https://nvd.nist.gov/vuln/detail/CVE-2021-44532)', '[CVE-2021-44533](https://nvd.nist.gov/vuln/detail/CVE-2021-44533)']
+nodejs - ['[CVE-2021-44533](https://nvd.nist.gov/vuln/detail/CVE-2021-44533)', '[CVE-2021-44532](https://nvd.nist.gov/vuln/detail/CVE-2021-44532)']
 
 ## Solution
 

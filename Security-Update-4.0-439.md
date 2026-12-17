@@ -18,20 +18,26 @@ Affected Release: 4.0
 
 ## Details
 
-Updates of ['grub2', 'pcre2'] packages of Photon OS have been released.
+Updates of ['pcre2', 'grub2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-grub2 - ['[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)']
-
 pcre2 - ['[CVE-2022-41409](https://nvd.nist.gov/vuln/detail/CVE-2022-41409)']
+
+grub2 - ['[CVE-2021-3697](https://nvd.nist.gov/vuln/detail/CVE-2021-3697)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+pcre2-10.40-3.ph4.x86_64.rpm | size : 36K , sha256 : 4b4ea85aea214925f0ab52c71be3600f966f3a39035aba8295fff74777f81967 , build time : Thu, 27 Jul 2023 21:31:52 UTC
+
+pcre2-devel-10.40-3.ph4.x86_64.rpm | size : 692K , sha256 : 9f7aae2704fabf269ea7648e49b8f49589bfc9890e95d90d4fd1e1da6d20d426 , build time : Thu, 27 Jul 2023 21:31:52 UTC
+
+pcre2-libs-10.40-3.ph4.x86_64.rpm | size : 284K , sha256 : 20df129bcd13b09989640a47ba9e9c979e480faeb450b9d4754143e44d8ea836 , build time : Thu, 27 Jul 2023 21:31:52 UTC
 
 grub2-2.06-8.ph4.x86_64.rpm | size : 1.7M , sha256 : 76bd092cb9869d38a2b9c0d7a13c07602cfa43d979a8f8d7fc587fea1c45e3a6 , build time : Thu, 27 Jul 2023 21:31:58 UTC
 
@@ -42,9 +48,3 @@ grub2-efi-image-2.06-8.ph4.x86_64.rpm | size : 308K , sha256 : dc2368b7d947a0b12
 grub2-lang-2.06-8.ph4.x86_64.rpm | size : 764K , sha256 : aedf6f0465e5ab2ad40925abda4d5bb5110dd93dac4ae91c1043c561fc2a880d , build time : Thu, 27 Jul 2023 21:31:58 UTC
 
 grub2-pc-2.06-8.ph4.x86_64.rpm | size : 872K , sha256 : 03d0d185eb2a0d7ab08fbc9647a0216b730b7fd867a23c58d556352a7ccb7cbc , build time : Thu, 27 Jul 2023 21:31:58 UTC
-
-pcre2-10.40-3.ph4.x86_64.rpm | size : 36K , sha256 : 4b4ea85aea214925f0ab52c71be3600f966f3a39035aba8295fff74777f81967 , build time : Thu, 27 Jul 2023 21:31:52 UTC
-
-pcre2-devel-10.40-3.ph4.x86_64.rpm | size : 692K , sha256 : 9f7aae2704fabf269ea7648e49b8f49589bfc9890e95d90d4fd1e1da6d20d426 , build time : Thu, 27 Jul 2023 21:31:52 UTC
-
-pcre2-libs-10.40-3.ph4.x86_64.rpm | size : 284K , sha256 : 20df129bcd13b09989640a47ba9e9c979e480faeb450b9d4754143e44d8ea836 , build time : Thu, 27 Jul 2023 21:31:52 UTC

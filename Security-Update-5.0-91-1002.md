@@ -23,7 +23,7 @@ Updates of ['libxml2'] packages of Photon OS have been released.
 
 ### Important
 
-libxml2 - ['[CVE-2026-86140](https://nvd.nist.gov/vuln/detail/CVE-2026-86140)', '[CVE-2026-86144](https://nvd.nist.gov/vuln/detail/CVE-2026-86144)', '[CVE-2026-86139](https://nvd.nist.gov/vuln/detail/CVE-2026-86139)', '[CVE-2026-86138](https://nvd.nist.gov/vuln/detail/CVE-2026-86138)', '[CVE-2026-86143](https://nvd.nist.gov/vuln/detail/CVE-2026-86143)', '[CVE-2026-86142](https://nvd.nist.gov/vuln/detail/CVE-2026-86142)']
+libxml2 - ['[CVE-2026-86139](https://nvd.nist.gov/vuln/detail/CVE-2026-86139)', '[CVE-2026-86143](https://nvd.nist.gov/vuln/detail/CVE-2026-86143)', '[CVE-2026-86138](https://nvd.nist.gov/vuln/detail/CVE-2026-86138)', '[CVE-2026-86142](https://nvd.nist.gov/vuln/detail/CVE-2026-86142)', '[CVE-2026-86140](https://nvd.nist.gov/vuln/detail/CVE-2026-86140)', '[CVE-2026-86144](https://nvd.nist.gov/vuln/detail/CVE-2026-86144)']
 
 ### Moderate
 

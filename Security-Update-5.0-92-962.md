@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3-pip', 'python3'] packages of Photon OS have been released.
+Updates of ['python3', 'python3-pip'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,23 +27,19 @@ python3 - ['[CVE-2026-15308](https://nvd.nist.gov/vuln/detail/CVE-2026-15308)']
 
 ### Moderate
 
-python3-pip - ['[CVE-2026-13346](https://nvd.nist.gov/vuln/detail/CVE-2026-13346)', '[CVE-2026-8643](https://nvd.nist.gov/vuln/detail/CVE-2026-8643)']
+python3 - ['[CVE-2026-12003](https://nvd.nist.gov/vuln/detail/CVE-2026-12003)', '[CVE-2026-13346](https://nvd.nist.gov/vuln/detail/CVE-2026-13346)', '[CVE-2026-4360](https://nvd.nist.gov/vuln/detail/CVE-2026-4360)', '[CVE-2026-0864](https://nvd.nist.gov/vuln/detail/CVE-2026-0864)', '[CVE-2026-3276](https://nvd.nist.gov/vuln/detail/CVE-2026-3276)', '[CVE-2026-8643](https://nvd.nist.gov/vuln/detail/CVE-2026-8643)', '[CVE-2026-8328](https://nvd.nist.gov/vuln/detail/CVE-2026-8328)', '[CVE-2026-9669](https://nvd.nist.gov/vuln/detail/CVE-2026-9669)', '[CVE-2026-7774](https://nvd.nist.gov/vuln/detail/CVE-2026-7774)']
 
-python3 - ['[CVE-2026-7774](https://nvd.nist.gov/vuln/detail/CVE-2026-7774)', '[CVE-2026-8643](https://nvd.nist.gov/vuln/detail/CVE-2026-8643)', '[CVE-2026-0864](https://nvd.nist.gov/vuln/detail/CVE-2026-0864)', '[CVE-2026-4360](https://nvd.nist.gov/vuln/detail/CVE-2026-4360)', '[CVE-2026-12003](https://nvd.nist.gov/vuln/detail/CVE-2026-12003)', '[CVE-2026-3276](https://nvd.nist.gov/vuln/detail/CVE-2026-3276)', '[CVE-2026-13346](https://nvd.nist.gov/vuln/detail/CVE-2026-13346)', '[CVE-2026-9669](https://nvd.nist.gov/vuln/detail/CVE-2026-9669)', '[CVE-2026-8328](https://nvd.nist.gov/vuln/detail/CVE-2026-8328)']
+python3-pip - ['[CVE-2026-8643](https://nvd.nist.gov/vuln/detail/CVE-2026-8643)', '[CVE-2026-13346](https://nvd.nist.gov/vuln/detail/CVE-2026-13346)']
 
 ### Low
 
-python3 - ['[CVE-2026-6879](https://nvd.nist.gov/vuln/detail/CVE-2026-6879)', '[CVE-2026-18503](https://nvd.nist.gov/vuln/detail/CVE-2026-18503)', '[CVE-2026-3219](https://nvd.nist.gov/vuln/detail/CVE-2026-3219)']
+python3 - ['[CVE-2026-3219](https://nvd.nist.gov/vuln/detail/CVE-2026-3219)', '[CVE-2026-18503](https://nvd.nist.gov/vuln/detail/CVE-2026-18503)', '[CVE-2026-6879](https://nvd.nist.gov/vuln/detail/CVE-2026-6879)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-python3-pip-26.2.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : 758f649ebad0db9c591278ee7d4a0f69ca8e0c368388c314f1f9adde447df039 , build time : Tue, 18 Aug 2026 01:32:50 UTC
-
-python3-pip-wheel-26.2.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 2860eecec9d2ce7d32ca0302148d258d3ba733cb08850378eb938457bc3db030 , build time : Tue, 18 Aug 2026 01:32:50 UTC
 
 python3-3.14.7-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 0868ab8b1a23ae41534482714f305e5d84be732ab9de12e83314243492964a4b , build time : Tue, 18 Aug 2026 01:24:01 UTC
 
@@ -62,3 +58,7 @@ python3-pip-wheel-26.2.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 2860eecec9d2c
 python3-test-3.14.7-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 8c7120358a8da81a0bcacf6c7bf94651bac1cb3d394c0e1a8b0473396bab845a , build time : Tue, 18 Aug 2026 01:24:01 UTC
 
 python3-xml-3.14.7-1.ph5.x86_64.rpm | size : 108K , sha256 : 86ac958484fea7b2aa8dd967a20f8fc9a6dd592a780616ad7b8e978f590ed039 , build time : Tue, 18 Aug 2026 01:24:01 UTC
+
+python3-pip-26.2.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : 758f649ebad0db9c591278ee7d4a0f69ca8e0c368388c314f1f9adde447df039 , build time : Tue, 18 Aug 2026 01:32:50 UTC
+
+python3-pip-wheel-26.2.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 2860eecec9d2ce7d32ca0302148d258d3ba733cb08850378eb938457bc3db030 , build time : Tue, 18 Aug 2026 01:32:50 UTC

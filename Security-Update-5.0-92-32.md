@@ -23,7 +23,7 @@ Updates of ['sysstat'] packages of Photon OS have been released.
 
 ### Important
 
-sysstat - ['[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)', '[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)']
+sysstat - ['[CVE-2023-33204](https://nvd.nist.gov/vuln/detail/CVE-2023-33204)', '[CVE-2022-39377](https://nvd.nist.gov/vuln/detail/CVE-2022-39377)']
 
 ## Solution
 

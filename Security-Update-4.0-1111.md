@@ -23,19 +23,19 @@ Updates of ['curl', 'nodejs', 'rubygem-activesupport'] packages of Photon OS hav
 
 ### Critical
 
-curl - ['[BDSA-2026-37247](https://nvd.nist.gov/vuln/detail/BDSA-2026-37247)', '[BDSA-2026-37245](https://nvd.nist.gov/vuln/detail/BDSA-2026-37245)', '[BDSA-2026-37211](https://nvd.nist.gov/vuln/detail/BDSA-2026-37211)', '[BDSA-2026-37215](https://nvd.nist.gov/vuln/detail/BDSA-2026-37215)']
+curl - ['[BDSA-2026-37215](https://nvd.nist.gov/vuln/detail/BDSA-2026-37215)', '[BDSA-2026-37247](https://nvd.nist.gov/vuln/detail/BDSA-2026-37247)', '[BDSA-2026-37211](https://nvd.nist.gov/vuln/detail/BDSA-2026-37211)', '[BDSA-2026-37245](https://nvd.nist.gov/vuln/detail/BDSA-2026-37245)']
 
 ### Important
 
-curl - ['[BDSA-2026-37222](https://nvd.nist.gov/vuln/detail/BDSA-2026-37222)', '[BDSA-2026-37183](https://nvd.nist.gov/vuln/detail/BDSA-2026-37183)', '[BDSA-2026-37251](https://nvd.nist.gov/vuln/detail/BDSA-2026-37251)', '[BDSA-2026-37255](https://nvd.nist.gov/vuln/detail/BDSA-2026-37255)']
+curl - ['[BDSA-2026-37251](https://nvd.nist.gov/vuln/detail/BDSA-2026-37251)', '[BDSA-2026-37255](https://nvd.nist.gov/vuln/detail/BDSA-2026-37255)', '[BDSA-2026-37222](https://nvd.nist.gov/vuln/detail/BDSA-2026-37222)', '[BDSA-2026-37183](https://nvd.nist.gov/vuln/detail/BDSA-2026-37183)']
 
-nodejs - ['[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[BDSA-2026-38072](https://nvd.nist.gov/vuln/detail/BDSA-2026-38072)', '[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)', '[CVE-2026-56846](https://nvd.nist.gov/vuln/detail/CVE-2026-56846)', '[CVE-2026-56848](https://nvd.nist.gov/vuln/detail/CVE-2026-56848)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)']
+nodejs - ['[CVE-2026-56848](https://nvd.nist.gov/vuln/detail/CVE-2026-56848)', '[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)', '[CVE-2026-56846](https://nvd.nist.gov/vuln/detail/CVE-2026-56846)', '[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)', '[BDSA-2026-38072](https://nvd.nist.gov/vuln/detail/BDSA-2026-38072)', '[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)']
 
 rubygem-activesupport - ['[CVE-2026-126080](https://nvd.nist.gov/vuln/detail/CVE-2026-126080)']
 
 ### Moderate
 
-nodejs - ['[CVE-2026-123828](https://nvd.nist.gov/vuln/detail/CVE-2026-123828)', '[BDSA-2026-38069](https://nvd.nist.gov/vuln/detail/BDSA-2026-38069)', '[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)', '[CVE-2026-58042](https://nvd.nist.gov/vuln/detail/CVE-2026-58042)']
+nodejs - ['[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)', '[BDSA-2026-38069](https://nvd.nist.gov/vuln/detail/BDSA-2026-38069)', '[CVE-2026-58042](https://nvd.nist.gov/vuln/detail/CVE-2026-58042)', '[CVE-2026-123828](https://nvd.nist.gov/vuln/detail/CVE-2026-123828)']
 
 ### Low
 

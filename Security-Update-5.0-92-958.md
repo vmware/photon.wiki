@@ -25,7 +25,7 @@ Updates of ['cassandra', 'erlang'] packages of Photon OS have been released.
 
 cassandra - ['[CVE-2025-23015](https://nvd.nist.gov/vuln/detail/CVE-2025-23015)']
 
-erlang - ['[CVE-2026-42792](https://nvd.nist.gov/vuln/detail/CVE-2026-42792)', '[CVE-2026-55737](https://nvd.nist.gov/vuln/detail/CVE-2026-55737)', '[CVE-2026-59251](https://nvd.nist.gov/vuln/detail/CVE-2026-59251)', '[CVE-2026-54890](https://nvd.nist.gov/vuln/detail/CVE-2026-54890)', '[CVE-2026-59250](https://nvd.nist.gov/vuln/detail/CVE-2026-59250)', '[CVE-2026-55953](https://nvd.nist.gov/vuln/detail/CVE-2026-55953)', '[CVE-2026-58227](https://nvd.nist.gov/vuln/detail/CVE-2026-58227)']
+erlang - ['[CVE-2026-42792](https://nvd.nist.gov/vuln/detail/CVE-2026-42792)', '[CVE-2026-55953](https://nvd.nist.gov/vuln/detail/CVE-2026-55953)', '[CVE-2026-54890](https://nvd.nist.gov/vuln/detail/CVE-2026-54890)', '[CVE-2026-58227](https://nvd.nist.gov/vuln/detail/CVE-2026-58227)', '[CVE-2026-59250](https://nvd.nist.gov/vuln/detail/CVE-2026-59250)', '[CVE-2026-59251](https://nvd.nist.gov/vuln/detail/CVE-2026-59251)', '[CVE-2026-55737](https://nvd.nist.gov/vuln/detail/CVE-2026-55737)']
 
 ### Moderate
 
