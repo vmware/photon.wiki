@@ -18,31 +18,25 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-linux-esx - ['[CVE-2025-21863](https://nvd.nist.gov/vuln/detail/CVE-2025-21863)']
-
 linux - ['[CVE-2022-48872](https://nvd.nist.gov/vuln/detail/CVE-2022-48872)', '[CVE-2025-21863](https://nvd.nist.gov/vuln/detail/CVE-2025-21863)']
+
+linux-esx - ['[CVE-2025-21863](https://nvd.nist.gov/vuln/detail/CVE-2025-21863)']
 
 ### Moderate
 
-linux - ['[CVE-2022-2785](https://nvd.nist.gov/vuln/detail/CVE-2022-2785)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)', '[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)', '[CVE-2022-3533](https://nvd.nist.gov/vuln/detail/CVE-2022-3533)', '[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)', '[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)']
+linux - ['[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)', '[CVE-2022-2785](https://nvd.nist.gov/vuln/detail/CVE-2022-2785)', '[CVE-2022-3533](https://nvd.nist.gov/vuln/detail/CVE-2022-3533)', '[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)', '[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)', '[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)', '[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.130-3.ph5.x86_64.rpm | size : 16M , sha256 : 7457b51480d19e2afae058d769be415495848fe6f6ddd103c73dc82a439213cc , build time : Sat, 29 Mar 2025 19:28:56 UTC
-
-linux-esx-devel-6.1.130-3.ph5.x86_64.rpm | size : 12M , sha256 : e26bd61865fbcf2d07b82b204748b56b4caa7e8777e3adc44094996bea631acf , build time : Sat, 29 Mar 2025 19:28:56 UTC
-
-linux-esx-docs-6.1.130-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 9e3a5fb76ebee0e0e926123c5cf088ffd024469e1422b5c10e5792c62ae3bffc , build time : Sat, 29 Mar 2025 19:28:56 UTC
 
 linux-6.1.130-4.ph5.x86_64.rpm | size : 47M , sha256 : 936c76d9d2a323851421504327452c3a47d57f9500ef6d9211f324283ced101d , build time : Sat, 29 Mar 2025 19:28:56 UTC
 
@@ -57,3 +51,9 @@ linux-drivers-sound-6.1.130-4.ph5.x86_64.rpm | size : 1004K , sha256 : 33a09d6b8
 linux-python3-perf-6.1.130-4.ph5.x86_64.rpm | size : 212K , sha256 : 5d74770dfec75389f4954e7203ab3753d30e76bfc66103b60e9640fe35d58d26 , build time : Sat, 29 Mar 2025 19:28:56 UTC
 
 linux-tools-6.1.130-4.ph5.x86_64.rpm | size : 2.1M , sha256 : c8be7fad1899b6c685b95ed6753b055e70ec822e6fb24efd74f8fdd7fb780093 , build time : Sat, 29 Mar 2025 19:28:56 UTC
+
+linux-esx-6.1.130-3.ph5.x86_64.rpm | size : 16M , sha256 : 7457b51480d19e2afae058d769be415495848fe6f6ddd103c73dc82a439213cc , build time : Sat, 29 Mar 2025 19:28:56 UTC
+
+linux-esx-devel-6.1.130-3.ph5.x86_64.rpm | size : 12M , sha256 : e26bd61865fbcf2d07b82b204748b56b4caa7e8777e3adc44094996bea631acf , build time : Sat, 29 Mar 2025 19:28:56 UTC
+
+linux-esx-docs-6.1.130-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 9e3a5fb76ebee0e0e926123c5cf088ffd024469e1422b5c10e5792c62ae3bffc , build time : Sat, 29 Mar 2025 19:28:56 UTC

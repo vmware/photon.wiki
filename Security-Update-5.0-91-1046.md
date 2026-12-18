@@ -23,7 +23,7 @@ Updates of ['python3'] packages of Photon OS have been released.
 
 ### Important
 
-python3 - ['[CVE-2026-19553](https://nvd.nist.gov/vuln/detail/CVE-2026-19553)', '[CVE-2026-19445](https://nvd.nist.gov/vuln/detail/CVE-2026-19445)']
+python3 - ['[CVE-2026-19445](https://nvd.nist.gov/vuln/detail/CVE-2026-19445)', '[CVE-2026-19553](https://nvd.nist.gov/vuln/detail/CVE-2026-19553)']
 
 ### Moderate
 

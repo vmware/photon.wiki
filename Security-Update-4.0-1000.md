@@ -29,7 +29,7 @@ python3-pyOpenSSL - ['[CVE-2026-27459](https://nvd.nist.gov/vuln/detail/CVE-2026
 
 python3-pyasn1 - ['[CVE-2026-23490](https://nvd.nist.gov/vuln/detail/CVE-2026-23490)']
 
-python3-ujson - ['[CVE-2026-32875](https://nvd.nist.gov/vuln/detail/CVE-2026-32875)', '[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-32874)']
+python3-ujson - ['[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-32874)', '[CVE-2026-32875](https://nvd.nist.gov/vuln/detail/CVE-2026-32875)']
 
 jq - ['[CVE-2026-40164](https://nvd.nist.gov/vuln/detail/CVE-2026-40164)', '[CVE-2026-32316](https://nvd.nist.gov/vuln/detail/CVE-2026-32316)']
 

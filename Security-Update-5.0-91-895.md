@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['nodejs', 'linux', 'mariadb', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['nodejs', 'mariadb', 'linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,23 +29,23 @@ mariadb - ['[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)']
 
 ### Important
 
-nodejs - ['[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)']
-
-linux - ['[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-43303](https://nvd.nist.gov/vuln/detail/CVE-2026-43303)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)']
+nodejs - ['[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[BDSA-2026-15673](https://nvd.nist.gov/vuln/detail/BDSA-2026-15673)', '[BDSA-2026-15677](https://nvd.nist.gov/vuln/detail/BDSA-2026-15677)', '[BDSA-2026-15682](https://nvd.nist.gov/vuln/detail/BDSA-2026-15682)', '[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)']
 
 mariadb - ['[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)', '[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)']
 
-linux-esx - ['[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)']
+linux - ['[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-43303](https://nvd.nist.gov/vuln/detail/CVE-2026-43303)']
+
+linux-esx - ['[CVE-2026-31663](https://nvd.nist.gov/vuln/detail/CVE-2026-31663)', '[CVE-2026-53232](https://nvd.nist.gov/vuln/detail/CVE-2026-53232)', '[CVE-2026-46320](https://nvd.nist.gov/vuln/detail/CVE-2026-46320)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)']
 
 ### Moderate
 
 nodejs - ['[BDSA-2026-15670](https://nvd.nist.gov/vuln/detail/BDSA-2026-15670)', '[BDSA-2026-15671](https://nvd.nist.gov/vuln/detail/BDSA-2026-15671)', '[BDSA-2026-15683](https://nvd.nist.gov/vuln/detail/BDSA-2026-15683)']
 
-linux - ['[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)']
-
 mariadb - ['[CVE-2026-44169](https://nvd.nist.gov/vuln/detail/CVE-2026-44169)']
 
-linux-esx - ['[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)']
+linux - ['[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)']
+
+linux-esx - ['[CVE-2026-45930](https://nvd.nist.gov/vuln/detail/CVE-2026-45930)', '[CVE-2025-68768](https://nvd.nist.gov/vuln/detail/CVE-2025-68768)', '[CVE-2026-23247](https://nvd.nist.gov/vuln/detail/CVE-2026-23247)', '[CVE-2026-23346](https://nvd.nist.gov/vuln/detail/CVE-2026-23346)']
 
 ### Low
 
@@ -61,6 +61,16 @@ Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required f
 nodejs-24.17.0-1.ph5.x86_64.rpm | size : 22M , sha256 : d91e4f77b85dcb162a11876c8f1884b301621a9fc46578003af5a3c7c17eea6b , build time : Wed, 24 Jun 2026 19:03:18 UTC
 
 nodejs-devel-24.17.0-1.ph5.x86_64.rpm | size : 268K , sha256 : 8b2122dda960077e59dfee10706c120b7caa1e11857244cc7cf88a3813d5a4d3 , build time : Wed, 24 Jun 2026 19:03:18 UTC
+
+mariadb-11.8.8-1.ph5.x86_64.rpm | size : 36M , sha256 : ad505f6dc2e04d5c6af31d1ef1ad60df7780ae30e6b8a38be4adf72165aa4c40 , build time : Wed, 24 Jun 2026 20:24:08 UTC
+
+mariadb-devel-11.8.8-1.ph5.x86_64.rpm | size : 1.3M , sha256 : b688c70cc0764c8915e8e744a257c51e76eeb4ba1d58204e9206ed74bf68daec , build time : Wed, 24 Jun 2026 20:24:08 UTC
+
+mariadb-errmsg-11.8.8-1.ph5.x86_64.rpm | size : 220K , sha256 : 61eb9d66bae1e9c0a15e6a606606f404d7c7f74a5898b89d2938f4eb37b69bda , build time : Wed, 24 Jun 2026 20:24:08 UTC
+
+mariadb-server-11.8.8-1.ph5.x86_64.rpm | size : 21M , sha256 : 174050af81e54014a1517db570c4dee66dc160ea7010a94e1f8ffd8d2c90b232 , build time : Wed, 24 Jun 2026 20:24:08 UTC
+
+mariadb-server-galera-11.8.8-1.ph5.x86_64.rpm | size : 20K , sha256 : 97fc80fb07d05dfe46499ebaad5f9f978ea0ec89bbb7095765672fa143a2614f , build time : Wed, 24 Jun 2026 20:24:08 UTC
 
 linux-6.1.175-11.ph5.x86_64.rpm | size : 46M , sha256 : 6570524c84f9cdd0ec50d924ff3b164467a887b96d27ed33e6555ec3866e5a7d , build time : Wed, 24 Jun 2026 17:49:24 UTC
 
@@ -91,16 +101,6 @@ linux-esx-docs-6.12.94-1.ph5.x86_64.rpm | size : 11M , sha256 : 9c0b622a24b410b7
 linux-python3-perf-6.12.94-1.ph5.x86_64.rpm | size : 1.7M , sha256 : 35ba5593a84fcb7f47eb6c8e5b928b4764a15e79dcfa8f6822c0775d481c4504 , build time : Wed, 24 Jun 2026 20:57:23 UTC
 
 linux-tools-6.12.94-1.ph5.x86_64.rpm | size : 2.4M , sha256 : a607d581f8d8e9238f2f2a0cffe2066e13b21e92a877a0c08626dd3bc6464385 , build time : Wed, 24 Jun 2026 20:57:23 UTC
-
-mariadb-11.8.8-1.ph5.x86_64.rpm | size : 36M , sha256 : ad505f6dc2e04d5c6af31d1ef1ad60df7780ae30e6b8a38be4adf72165aa4c40 , build time : Wed, 24 Jun 2026 20:24:08 UTC
-
-mariadb-devel-11.8.8-1.ph5.x86_64.rpm | size : 1.3M , sha256 : b688c70cc0764c8915e8e744a257c51e76eeb4ba1d58204e9206ed74bf68daec , build time : Wed, 24 Jun 2026 20:24:08 UTC
-
-mariadb-errmsg-11.8.8-1.ph5.x86_64.rpm | size : 220K , sha256 : 61eb9d66bae1e9c0a15e6a606606f404d7c7f74a5898b89d2938f4eb37b69bda , build time : Wed, 24 Jun 2026 20:24:08 UTC
-
-mariadb-server-11.8.8-1.ph5.x86_64.rpm | size : 21M , sha256 : 174050af81e54014a1517db570c4dee66dc160ea7010a94e1f8ffd8d2c90b232 , build time : Wed, 24 Jun 2026 20:24:08 UTC
-
-mariadb-server-galera-11.8.8-1.ph5.x86_64.rpm | size : 20K , sha256 : 97fc80fb07d05dfe46499ebaad5f9f978ea0ec89bbb7095765672fa143a2614f , build time : Wed, 24 Jun 2026 20:24:08 UTC
 
 linux-esx-6.1.175-12.ph5.x86_64.rpm | size : 17M , sha256 : 03a21799f06c41ec3f5be856e3cfedd6f8db4d3a0a6363dac2e52ee3771eb8fb , build time : Wed, 24 Jun 2026 17:49:24 UTC
 

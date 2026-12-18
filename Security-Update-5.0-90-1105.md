@@ -23,11 +23,11 @@ Updates of ['krb5'] packages of Photon OS have been released.
 
 ### Important
 
-krb5 - ['[CVE-2026-112323](https://nvd.nist.gov/vuln/detail/CVE-2026-112323)', '[CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079)', '[CVE-2026-112321](https://nvd.nist.gov/vuln/detail/CVE-2026-112321)', '[CVE-2026-112320](https://nvd.nist.gov/vuln/detail/CVE-2026-112320)', '[CVE-2026-112314](https://nvd.nist.gov/vuln/detail/CVE-2026-112314)', '[CVE-2026-112322](https://nvd.nist.gov/vuln/detail/CVE-2026-112322)']
+krb5 - ['[CVE-2026-112322](https://nvd.nist.gov/vuln/detail/CVE-2026-112322)', '[CVE-2026-112321](https://nvd.nist.gov/vuln/detail/CVE-2026-112321)', '[CVE-2026-112323](https://nvd.nist.gov/vuln/detail/CVE-2026-112323)', '[CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079)', '[CVE-2026-112314](https://nvd.nist.gov/vuln/detail/CVE-2026-112314)', '[CVE-2026-112320](https://nvd.nist.gov/vuln/detail/CVE-2026-112320)']
 
 ### Moderate
 
-krb5 - ['[CVE-2026-112315](https://nvd.nist.gov/vuln/detail/CVE-2026-112315)', '[CVE-2026-112317](https://nvd.nist.gov/vuln/detail/CVE-2026-112317)']
+krb5 - ['[CVE-2026-112317](https://nvd.nist.gov/vuln/detail/CVE-2026-112317)', '[CVE-2026-112315](https://nvd.nist.gov/vuln/detail/CVE-2026-112315)']
 
 ## Solution
 

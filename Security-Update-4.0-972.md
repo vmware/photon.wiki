@@ -27,7 +27,7 @@ linux - ['[CVE-2026-23221](https://nvd.nist.gov/vuln/detail/CVE-2026-23221)']
 
 ### Moderate
 
-linux - ['[CVE-2026-23069](https://nvd.nist.gov/vuln/detail/CVE-2026-23069)', '[CVE-2026-23086](https://nvd.nist.gov/vuln/detail/CVE-2026-23086)']
+linux - ['[CVE-2026-23086](https://nvd.nist.gov/vuln/detail/CVE-2026-23086)', '[CVE-2026-23069](https://nvd.nist.gov/vuln/detail/CVE-2026-23069)']
 
 ## Solution
 

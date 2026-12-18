@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['erlang', 'go', 'nginx', 'wireshark', 'freetype2', 'strongswan'] packages of Photon OS have been released.
+Updates of ['go', 'strongswan', 'nginx', 'wireshark', 'erlang', 'freetype2'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,29 +27,29 @@ go - ['[CVE-2026-97040](https://nvd.nist.gov/vuln/detail/CVE-2026-97040)']
 
 ### Important
 
-erlang - ['[CVE-2026-66357](https://nvd.nist.gov/vuln/detail/CVE-2026-66357)', '[CVE-2026-71380](https://nvd.nist.gov/vuln/detail/CVE-2026-71380)', '[CVE-2026-74835](https://nvd.nist.gov/vuln/detail/CVE-2026-74835)', '[CVE-2026-70399](https://nvd.nist.gov/vuln/detail/CVE-2026-70399)', '[CVE-2026-69664](https://nvd.nist.gov/vuln/detail/CVE-2026-69664)']
+go - ['[CVE-2026-97041](https://nvd.nist.gov/vuln/detail/CVE-2026-97041)', '[CVE-2026-97036](https://nvd.nist.gov/vuln/detail/CVE-2026-97036)', '[CVE-2026-97034](https://nvd.nist.gov/vuln/detail/CVE-2026-97034)', '[BDSA-2026-36214](https://nvd.nist.gov/vuln/detail/BDSA-2026-36214)', '[CVE-2026-97037](https://nvd.nist.gov/vuln/detail/CVE-2026-97037)', '[CVE-2026-97042](https://nvd.nist.gov/vuln/detail/CVE-2026-97042)', '[CVE-2026-97039](https://nvd.nist.gov/vuln/detail/CVE-2026-97039)', '[CVE-2026-97038](https://nvd.nist.gov/vuln/detail/CVE-2026-97038)', '[CVE-2026-97043](https://nvd.nist.gov/vuln/detail/CVE-2026-97043)', '[CVE-2026-97035](https://nvd.nist.gov/vuln/detail/CVE-2026-97035)', '[CVE-2026-97033](https://nvd.nist.gov/vuln/detail/CVE-2026-97033)', '[BDSA-2026-36215](https://nvd.nist.gov/vuln/detail/BDSA-2026-36215)']
 
-go - ['[CVE-2026-97033](https://nvd.nist.gov/vuln/detail/CVE-2026-97033)', '[CVE-2026-97037](https://nvd.nist.gov/vuln/detail/CVE-2026-97037)', '[BDSA-2026-36215](https://nvd.nist.gov/vuln/detail/BDSA-2026-36215)', '[BDSA-2026-36214](https://nvd.nist.gov/vuln/detail/BDSA-2026-36214)', '[CVE-2026-97035](https://nvd.nist.gov/vuln/detail/CVE-2026-97035)', '[CVE-2026-97034](https://nvd.nist.gov/vuln/detail/CVE-2026-97034)', '[CVE-2026-97038](https://nvd.nist.gov/vuln/detail/CVE-2026-97038)', '[CVE-2026-97042](https://nvd.nist.gov/vuln/detail/CVE-2026-97042)', '[CVE-2026-97039](https://nvd.nist.gov/vuln/detail/CVE-2026-97039)', '[CVE-2026-97043](https://nvd.nist.gov/vuln/detail/CVE-2026-97043)', '[CVE-2026-97041](https://nvd.nist.gov/vuln/detail/CVE-2026-97041)', '[CVE-2026-97036](https://nvd.nist.gov/vuln/detail/CVE-2026-97036)']
+strongswan - ['[CVE-2026-78134](https://nvd.nist.gov/vuln/detail/CVE-2026-78134)', '[CVE-2026-78135](https://nvd.nist.gov/vuln/detail/CVE-2026-78135)', '[CVE-2026-78133](https://nvd.nist.gov/vuln/detail/CVE-2026-78133)', '[CVE-2026-78130](https://nvd.nist.gov/vuln/detail/CVE-2026-78130)', '[CVE-2026-78132](https://nvd.nist.gov/vuln/detail/CVE-2026-78132)']
 
-wireshark - ['[CVE-2026-96423](https://nvd.nist.gov/vuln/detail/CVE-2026-96423)', '[CVE-2026-96419](https://nvd.nist.gov/vuln/detail/CVE-2026-96419)', '[CVE-2026-95389](https://nvd.nist.gov/vuln/detail/CVE-2026-95389)', '[CVE-2026-95387](https://nvd.nist.gov/vuln/detail/CVE-2026-95387)']
+wireshark - ['[CVE-2026-95387](https://nvd.nist.gov/vuln/detail/CVE-2026-95387)', '[CVE-2026-95389](https://nvd.nist.gov/vuln/detail/CVE-2026-95389)', '[CVE-2026-96419](https://nvd.nist.gov/vuln/detail/CVE-2026-96419)', '[CVE-2026-96423](https://nvd.nist.gov/vuln/detail/CVE-2026-96423)']
 
-strongswan - ['[CVE-2026-78135](https://nvd.nist.gov/vuln/detail/CVE-2026-78135)', '[CVE-2026-78133](https://nvd.nist.gov/vuln/detail/CVE-2026-78133)', '[CVE-2026-78130](https://nvd.nist.gov/vuln/detail/CVE-2026-78130)', '[CVE-2026-78132](https://nvd.nist.gov/vuln/detail/CVE-2026-78132)', '[CVE-2026-78134](https://nvd.nist.gov/vuln/detail/CVE-2026-78134)']
+erlang - ['[CVE-2026-74835](https://nvd.nist.gov/vuln/detail/CVE-2026-74835)', '[CVE-2026-71380](https://nvd.nist.gov/vuln/detail/CVE-2026-71380)', '[CVE-2026-70399](https://nvd.nist.gov/vuln/detail/CVE-2026-70399)', '[CVE-2026-66357](https://nvd.nist.gov/vuln/detail/CVE-2026-66357)', '[CVE-2026-69664](https://nvd.nist.gov/vuln/detail/CVE-2026-69664)']
 
 ### Moderate
 
-erlang - ['[CVE-2026-73812](https://nvd.nist.gov/vuln/detail/CVE-2026-73812)', '[CVE-2026-55951](https://nvd.nist.gov/vuln/detail/CVE-2026-55951)', '[CVE-2026-75538](https://nvd.nist.gov/vuln/detail/CVE-2026-75538)', '[CVE-2026-66835](https://nvd.nist.gov/vuln/detail/CVE-2026-66835)', '[CVE-2026-105236](https://nvd.nist.gov/vuln/detail/CVE-2026-105236)', '[CVE-2026-73270](https://nvd.nist.gov/vuln/detail/CVE-2026-73270)', '[CVE-2026-59696](https://nvd.nist.gov/vuln/detail/CVE-2026-59696)', '[CVE-2026-73276](https://nvd.nist.gov/vuln/detail/CVE-2026-73276)', '[CVE-2026-74994](https://nvd.nist.gov/vuln/detail/CVE-2026-74994)']
-
-go - ['[BDSA-2026-36001](https://nvd.nist.gov/vuln/detail/BDSA-2026-36001)', '[CVE-2026-97054](https://nvd.nist.gov/vuln/detail/CVE-2026-97054)']
+go - ['[CVE-2026-97054](https://nvd.nist.gov/vuln/detail/CVE-2026-97054)', '[BDSA-2026-36001](https://nvd.nist.gov/vuln/detail/BDSA-2026-36001)']
 
 nginx - ['[CVE-2026-90439](https://nvd.nist.gov/vuln/detail/CVE-2026-90439)']
 
-wireshark - ['[CVE-2026-95390](https://nvd.nist.gov/vuln/detail/CVE-2026-95390)', '[CVE-2026-95394](https://nvd.nist.gov/vuln/detail/CVE-2026-95394)', '[CVE-2026-95386](https://nvd.nist.gov/vuln/detail/CVE-2026-95386)', '[CVE-2026-95391](https://nvd.nist.gov/vuln/detail/CVE-2026-95391)', '[CVE-2026-96418](https://nvd.nist.gov/vuln/detail/CVE-2026-96418)', '[CVE-2026-95392](https://nvd.nist.gov/vuln/detail/CVE-2026-95392)', '[CVE-2026-96422](https://nvd.nist.gov/vuln/detail/CVE-2026-96422)', '[CVE-2026-96420](https://nvd.nist.gov/vuln/detail/CVE-2026-96420)', '[CVE-2026-96415](https://nvd.nist.gov/vuln/detail/CVE-2026-96415)', '[CVE-2026-96416](https://nvd.nist.gov/vuln/detail/CVE-2026-96416)', '[CVE-2026-95395](https://nvd.nist.gov/vuln/detail/CVE-2026-95395)', '[CVE-2026-95393](https://nvd.nist.gov/vuln/detail/CVE-2026-95393)', '[CVE-2026-96421](https://nvd.nist.gov/vuln/detail/CVE-2026-96421)', '[CVE-2026-95388](https://nvd.nist.gov/vuln/detail/CVE-2026-95388)', '[CVE-2026-96417](https://nvd.nist.gov/vuln/detail/CVE-2026-96417)']
+wireshark - ['[CVE-2026-95394](https://nvd.nist.gov/vuln/detail/CVE-2026-95394)', '[CVE-2026-95388](https://nvd.nist.gov/vuln/detail/CVE-2026-95388)', '[CVE-2026-96415](https://nvd.nist.gov/vuln/detail/CVE-2026-96415)', '[CVE-2026-96422](https://nvd.nist.gov/vuln/detail/CVE-2026-96422)', '[CVE-2026-95393](https://nvd.nist.gov/vuln/detail/CVE-2026-95393)', '[CVE-2026-96416](https://nvd.nist.gov/vuln/detail/CVE-2026-96416)', '[CVE-2026-96420](https://nvd.nist.gov/vuln/detail/CVE-2026-96420)', '[CVE-2026-95390](https://nvd.nist.gov/vuln/detail/CVE-2026-95390)', '[CVE-2026-96417](https://nvd.nist.gov/vuln/detail/CVE-2026-96417)', '[CVE-2026-95392](https://nvd.nist.gov/vuln/detail/CVE-2026-95392)', '[CVE-2026-95386](https://nvd.nist.gov/vuln/detail/CVE-2026-95386)', '[CVE-2026-96421](https://nvd.nist.gov/vuln/detail/CVE-2026-96421)', '[CVE-2026-95395](https://nvd.nist.gov/vuln/detail/CVE-2026-95395)', '[CVE-2026-95391](https://nvd.nist.gov/vuln/detail/CVE-2026-95391)', '[CVE-2026-96418](https://nvd.nist.gov/vuln/detail/CVE-2026-96418)']
+
+erlang - ['[CVE-2026-74994](https://nvd.nist.gov/vuln/detail/CVE-2026-74994)', '[CVE-2026-75538](https://nvd.nist.gov/vuln/detail/CVE-2026-75538)', '[CVE-2026-105236](https://nvd.nist.gov/vuln/detail/CVE-2026-105236)', '[CVE-2026-73270](https://nvd.nist.gov/vuln/detail/CVE-2026-73270)', '[CVE-2026-59696](https://nvd.nist.gov/vuln/detail/CVE-2026-59696)', '[CVE-2026-55951](https://nvd.nist.gov/vuln/detail/CVE-2026-55951)', '[CVE-2026-66835](https://nvd.nist.gov/vuln/detail/CVE-2026-66835)', '[CVE-2026-73276](https://nvd.nist.gov/vuln/detail/CVE-2026-73276)', '[CVE-2026-73812](https://nvd.nist.gov/vuln/detail/CVE-2026-73812)']
 
 freetype2 - ['[CVE-2026-95512](https://nvd.nist.gov/vuln/detail/CVE-2026-95512)']
 
 ### Low
 
-erlang - ['[CVE-2026-71562](https://nvd.nist.gov/vuln/detail/CVE-2026-71562)', '[CVE-2026-70409](https://nvd.nist.gov/vuln/detail/CVE-2026-70409)', '[CVE-2026-70405](https://nvd.nist.gov/vuln/detail/CVE-2026-70405)']
+erlang - ['[CVE-2026-70405](https://nvd.nist.gov/vuln/detail/CVE-2026-70405)', '[CVE-2026-70409](https://nvd.nist.gov/vuln/detail/CVE-2026-70409)', '[CVE-2026-71562](https://nvd.nist.gov/vuln/detail/CVE-2026-71562)']
 
 ## Solution
 
@@ -57,9 +57,9 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
 
-erlang-27.3.4.19-1.ph5.x86_64.rpm | size : 43M , sha256 : 56bba15a24cb1d535f68d23d3c228a1717b63f9cec5b5723c5780e1a0e7a23f1 , build time : Thu, 12 Nov 2026 17:47:37 UTC
-
 go-1.26.11-1.ph5.x86_64.rpm | size : 40M , sha256 : cb6ea8e94ff1c110edfa13914701f586af0f0dd707e4d40baf70d09a7ec6a502 , build time : Thu, 12 Nov 2026 17:47:22 UTC
+
+strongswan-6.0.6-3.ph5.x86_64.rpm | size : 980K , sha256 : 07a34011465878b734f67b8912a19875c031d40e94a562026704b7f046849dd9 , build time : Thu, 12 Nov 2026 17:47:31 UTC
 
 nginx-1.30.6-1.ph5.x86_64.rpm | size : 472K , sha256 : 37431c97876f378bf1e2526d561ef343f6e700172090a7c0c72213f48ad4ddfd , build time : Thu, 12 Nov 2026 17:47:38 UTC
 
@@ -79,8 +79,8 @@ wireshark-4.6.9-1.ph5.x86_64.rpm | size : 30M , sha256 : 40ee43005d42e149e732f78
 
 wireshark-devel-4.6.9-1.ph5.x86_64.rpm | size : 124K , sha256 : ffb7652645b79331c8c1312e15b41b2129613067386023f93962f4f2e3379987 , build time : Thu, 12 Nov 2026 17:47:27 UTC
 
+erlang-27.3.4.19-1.ph5.x86_64.rpm | size : 43M , sha256 : 56bba15a24cb1d535f68d23d3c228a1717b63f9cec5b5723c5780e1a0e7a23f1 , build time : Thu, 12 Nov 2026 17:47:37 UTC
+
 freetype2-2.13.3-3.ph5.x86_64.rpm | size : 356K , sha256 : faf50bc9d50b53f2f297b9e4c80d67f511a6204fcc85db3b24885fb34664e476 , build time : Thu, 12 Nov 2026 17:42:03 UTC
 
 freetype2-devel-2.13.3-3.ph5.x86_64.rpm | size : 160K , sha256 : a32bf2f043dff34eb9a9e9628e817d894721252eac7b2e01ba08a3bbb3addba9 , build time : Thu, 12 Nov 2026 17:42:03 UTC
-
-strongswan-6.0.6-3.ph5.x86_64.rpm | size : 980K , sha256 : 07a34011465878b734f67b8912a19875c031d40e94a562026704b7f046849dd9 , build time : Thu, 12 Nov 2026 17:47:31 UTC

@@ -23,7 +23,7 @@ Updates of ['rpm'] packages of Photon OS have been released.
 
 ### Important
 
-rpm - ['[CVE-2026-95519](https://nvd.nist.gov/vuln/detail/CVE-2026-95519)', '[CVE-2026-84233](https://nvd.nist.gov/vuln/detail/CVE-2026-84233)', '[CVE-2026-95520](https://nvd.nist.gov/vuln/detail/CVE-2026-95520)', '[CVE-2026-84837](https://nvd.nist.gov/vuln/detail/CVE-2026-84837)', '[CVE-2026-84838](https://nvd.nist.gov/vuln/detail/CVE-2026-84838)']
+rpm - ['[CVE-2026-95519](https://nvd.nist.gov/vuln/detail/CVE-2026-95519)', '[CVE-2026-95520](https://nvd.nist.gov/vuln/detail/CVE-2026-95520)', '[CVE-2026-84233](https://nvd.nist.gov/vuln/detail/CVE-2026-84233)', '[CVE-2026-84837](https://nvd.nist.gov/vuln/detail/CVE-2026-84837)', '[CVE-2026-84838](https://nvd.nist.gov/vuln/detail/CVE-2026-84838)']
 
 ## Solution
 

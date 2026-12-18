@@ -18,33 +18,27 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-linux-esx - ['[CVE-2025-40257](https://nvd.nist.gov/vuln/detail/CVE-2025-40257)']
-
 linux - ['[CVE-2025-40257](https://nvd.nist.gov/vuln/detail/CVE-2025-40257)']
+
+linux-esx - ['[CVE-2025-40257](https://nvd.nist.gov/vuln/detail/CVE-2025-40257)']
 
 ### Important
 
-linux-esx - ['[CVE-2025-37899](https://nvd.nist.gov/vuln/detail/CVE-2025-37899)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-40248](https://nvd.nist.gov/vuln/detail/CVE-2025-40248)', '[CVE-2025-40254](https://nvd.nist.gov/vuln/detail/CVE-2025-40254)', '[CVE-2025-38593](https://nvd.nist.gov/vuln/detail/CVE-2025-38593)']
+linux - ['[CVE-2025-40254](https://nvd.nist.gov/vuln/detail/CVE-2025-40254)', '[CVE-2025-37899](https://nvd.nist.gov/vuln/detail/CVE-2025-37899)', '[CVE-2025-40248](https://nvd.nist.gov/vuln/detail/CVE-2025-40248)', '[CVE-2025-38593](https://nvd.nist.gov/vuln/detail/CVE-2025-38593)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)']
 
-linux - ['[CVE-2025-37899](https://nvd.nist.gov/vuln/detail/CVE-2025-37899)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)', '[CVE-2025-40248](https://nvd.nist.gov/vuln/detail/CVE-2025-40248)', '[CVE-2025-40254](https://nvd.nist.gov/vuln/detail/CVE-2025-40254)', '[CVE-2025-38593](https://nvd.nist.gov/vuln/detail/CVE-2025-38593)']
+linux-esx - ['[CVE-2025-40254](https://nvd.nist.gov/vuln/detail/CVE-2025-40254)', '[CVE-2025-37899](https://nvd.nist.gov/vuln/detail/CVE-2025-37899)', '[CVE-2025-40248](https://nvd.nist.gov/vuln/detail/CVE-2025-40248)', '[CVE-2025-38593](https://nvd.nist.gov/vuln/detail/CVE-2025-38593)', '[CVE-2025-38556](https://nvd.nist.gov/vuln/detail/CVE-2025-38556)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.159-1.ph5.x86_64.rpm | size : 17M , sha256 : 0056ac0b6547ab05c9bf3fb5536b008cc7d46b3ae60673268a821e1eae26199b , build time : Tue, 09 Dec 2025 19:09:37 UTC
-
-linux-esx-devel-6.1.159-1.ph5.x86_64.rpm | size : 12M , sha256 : 82677b3f7b0582841e8a344955b7f2691bbdd6fdae5ca80e848e06be731dc133 , build time : Tue, 09 Dec 2025 19:09:37 UTC
-
-linux-esx-docs-6.1.159-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 02282d92d48c32e9eb6d55a6d060a107e636d4bad60d623c56e954288ce3f0bb , build time : Tue, 09 Dec 2025 19:09:37 UTC
 
 linux-6.1.159-1.ph5.x86_64.rpm | size : 46M , sha256 : 6abfaa79f0fdb19c044d480d7e9d2e01bc0dfbcaab6163309e6f25bf02c6a0cf , build time : Tue, 09 Dec 2025 19:09:53 UTC
 
@@ -73,3 +67,9 @@ linux-rt-docs-6.1.159-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 9a5e3d940412e9df
 linux-rt-stalld-ebpf-plugin-6.1.159-1.ph5.x86_64.rpm | size : 80K , sha256 : 477bf1e70ad16027c7f3619f8c16c3389f861973f4dd89206aa6001892513c2d , build time : Tue, 09 Dec 2025 19:09:50 UTC
 
 linux-tools-6.1.159-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 021cfca9f0cfac4fc2619484e3f9e6fb4da0a19e8b1c836a6c50384e3228e856 , build time : Tue, 09 Dec 2025 19:09:53 UTC
+
+linux-esx-6.1.159-1.ph5.x86_64.rpm | size : 17M , sha256 : 0056ac0b6547ab05c9bf3fb5536b008cc7d46b3ae60673268a821e1eae26199b , build time : Tue, 09 Dec 2025 19:09:37 UTC
+
+linux-esx-devel-6.1.159-1.ph5.x86_64.rpm | size : 12M , sha256 : 82677b3f7b0582841e8a344955b7f2691bbdd6fdae5ca80e848e06be731dc133 , build time : Tue, 09 Dec 2025 19:09:37 UTC
+
+linux-esx-docs-6.1.159-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 02282d92d48c32e9eb6d55a6d060a107e636d4bad60d623c56e954288ce3f0bb , build time : Tue, 09 Dec 2025 19:09:37 UTC

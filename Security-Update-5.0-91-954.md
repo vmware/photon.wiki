@@ -23,7 +23,7 @@ Updates of ['libpcap'] packages of Photon OS have been released.
 
 ### Low
 
-libpcap - ['[CVE-2025-11964](https://nvd.nist.gov/vuln/detail/CVE-2025-11964)', '[CVE-2025-11961](https://nvd.nist.gov/vuln/detail/CVE-2025-11961)']
+libpcap - ['[CVE-2025-11961](https://nvd.nist.gov/vuln/detail/CVE-2025-11961)', '[CVE-2025-11964](https://nvd.nist.gov/vuln/detail/CVE-2025-11964)']
 
 ## Solution
 

@@ -27,7 +27,7 @@ linux - ['[CVE-2026-89676](https://nvd.nist.gov/vuln/detail/CVE-2026-89676)', '[
 
 ### Important
 
-ImageMagick - ['[CVE-2026-119123](https://nvd.nist.gov/vuln/detail/CVE-2026-119123)', '[CVE-2026-116149](https://nvd.nist.gov/vuln/detail/CVE-2026-116149)', '[CVE-2026-108693](https://nvd.nist.gov/vuln/detail/CVE-2026-108693)']
+ImageMagick - ['[CVE-2026-116149](https://nvd.nist.gov/vuln/detail/CVE-2026-116149)', '[CVE-2026-108693](https://nvd.nist.gov/vuln/detail/CVE-2026-108693)', '[CVE-2026-119123](https://nvd.nist.gov/vuln/detail/CVE-2026-119123)']
 
 ## Solution
 

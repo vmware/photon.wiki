@@ -27,7 +27,7 @@ openssl - ['[CVE-2026-75803](https://nvd.nist.gov/vuln/detail/CVE-2026-75803)']
 
 ### Important
 
-openssl - ['[CVE-2026-54874](https://nvd.nist.gov/vuln/detail/CVE-2026-54874)', '[CVE-2026-63076](https://nvd.nist.gov/vuln/detail/CVE-2026-63076)']
+openssl - ['[CVE-2026-63076](https://nvd.nist.gov/vuln/detail/CVE-2026-63076)', '[CVE-2026-54874](https://nvd.nist.gov/vuln/detail/CVE-2026-54874)']
 
 ### Moderate
 

@@ -18,27 +18,21 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-linux-esx - ['[CVE-2024-49950](https://nvd.nist.gov/vuln/detail/CVE-2024-49950)', '[CVE-2024-50126](https://nvd.nist.gov/vuln/detail/CVE-2024-50126)']
+linux - ['[CVE-2024-50126](https://nvd.nist.gov/vuln/detail/CVE-2024-50126)', '[CVE-2024-49950](https://nvd.nist.gov/vuln/detail/CVE-2024-49950)']
 
-linux - ['[CVE-2024-49950](https://nvd.nist.gov/vuln/detail/CVE-2024-49950)', '[CVE-2024-50126](https://nvd.nist.gov/vuln/detail/CVE-2024-50126)']
+linux-esx - ['[CVE-2024-50126](https://nvd.nist.gov/vuln/detail/CVE-2024-50126)', '[CVE-2024-49950](https://nvd.nist.gov/vuln/detail/CVE-2024-49950)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.118-1.ph5.x86_64.rpm | size : 16M , sha256 : c9b1d042d64dbc043cd24cb4b7beb969e03e44210d26cc37002d19608904115a , build time : Thu, 21 Nov 2024 13:59:50 UTC
-
-linux-esx-devel-6.1.118-1.ph5.x86_64.rpm | size : 12M , sha256 : b6c184ccf51f6e1bdcc01c043282af6a34ce5439a25882f0a33c2cb650826bac , build time : Thu, 21 Nov 2024 12:39:11 UTC
-
-linux-esx-docs-6.1.118-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 39de5150ff109ff828e001a1ab14a63857c0010163496718e2d5d906b8d4eb41 , build time : Thu, 21 Nov 2024 12:39:11 UTC
 
 linux-6.1.118-1.ph5.x86_64.rpm | size : 47M , sha256 : d6794d99161f2ae42fa91ea0544c606e7b13c28330b1d4102de113ed8b263bd4 , build time : Thu, 21 Nov 2024 14:01:26 UTC
 
@@ -67,3 +61,9 @@ linux-rt-docs-6.1.118-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 4ba0abe1cf651eeb
 linux-rt-stalld-ebpf-plugin-6.1.118-1.ph5.x86_64.rpm | size : 96K , sha256 : 61fbacb68029a1778764ff24c9e7d110ff1d1af46b2e171f88fef318b053ee84 , build time : Thu, 21 Nov 2024 12:39:47 UTC
 
 linux-tools-6.1.118-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 5e721560f4491129a6ed8b4557ccedb66f8034282a6eb52178515993a6bcf599 , build time : Thu, 21 Nov 2024 12:39:22 UTC
+
+linux-esx-6.1.118-1.ph5.x86_64.rpm | size : 16M , sha256 : c9b1d042d64dbc043cd24cb4b7beb969e03e44210d26cc37002d19608904115a , build time : Thu, 21 Nov 2024 13:59:50 UTC
+
+linux-esx-devel-6.1.118-1.ph5.x86_64.rpm | size : 12M , sha256 : b6c184ccf51f6e1bdcc01c043282af6a34ce5439a25882f0a33c2cb650826bac , build time : Thu, 21 Nov 2024 12:39:11 UTC
+
+linux-esx-docs-6.1.118-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 39de5150ff109ff828e001a1ab14a63857c0010163496718e2d5d906b8d4eb41 , build time : Thu, 21 Nov 2024 12:39:11 UTC

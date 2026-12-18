@@ -27,7 +27,7 @@ openssl - ['[CVE-2025-15467](https://nvd.nist.gov/vuln/detail/CVE-2025-15467)']
 
 ### Important
 
-openssl - ['[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)', '[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)']
+openssl - ['[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)', '[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)']
 
 ## Solution
 

@@ -23,7 +23,7 @@ Updates of ['iperf'] packages of Photon OS have been released.
 
 ### Critical
 
-iperf - ['[CVE-2025-54349](https://nvd.nist.gov/vuln/detail/CVE-2025-54349)', '[CVE-2025-54351](https://nvd.nist.gov/vuln/detail/CVE-2025-54351)']
+iperf - ['[CVE-2025-54351](https://nvd.nist.gov/vuln/detail/CVE-2025-54351)', '[CVE-2025-54349](https://nvd.nist.gov/vuln/detail/CVE-2025-54349)']
 
 ### Moderate
 

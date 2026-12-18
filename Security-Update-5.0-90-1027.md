@@ -23,17 +23,17 @@ Updates of ['mariadb', 'dotnet-runtime'] packages of Photon OS have been release
 
 ### Critical
 
-mariadb - ['[CVE-2023-26785](https://nvd.nist.gov/vuln/detail/CVE-2023-26785)', '[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)']
+mariadb - ['[CVE-2026-49261](https://nvd.nist.gov/vuln/detail/CVE-2026-49261)', '[CVE-2023-26785](https://nvd.nist.gov/vuln/detail/CVE-2023-26785)']
 
 ### Important
 
-mariadb - ['[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)', '[CVE-2026-44168](https://nvd.nist.gov/vuln/detail/CVE-2026-44168)', '[CVE-2026-44171](https://nvd.nist.gov/vuln/detail/CVE-2026-44171)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)']
+mariadb - ['[CVE-2026-44168](https://nvd.nist.gov/vuln/detail/CVE-2026-44168)', '[CVE-2026-44171](https://nvd.nist.gov/vuln/detail/CVE-2026-44171)', '[CVE-2026-48165](https://nvd.nist.gov/vuln/detail/CVE-2026-48165)', '[CVE-2026-48163](https://nvd.nist.gov/vuln/detail/CVE-2026-48163)']
 
-dotnet-runtime - ['[CVE-2026-42899](https://nvd.nist.gov/vuln/detail/CVE-2026-42899)', '[CVE-2026-32177](https://nvd.nist.gov/vuln/detail/CVE-2026-32177)', '[CVE-2026-35433](https://nvd.nist.gov/vuln/detail/CVE-2026-35433)']
+dotnet-runtime - ['[CVE-2026-42899](https://nvd.nist.gov/vuln/detail/CVE-2026-42899)', '[CVE-2026-35433](https://nvd.nist.gov/vuln/detail/CVE-2026-35433)', '[CVE-2026-32177](https://nvd.nist.gov/vuln/detail/CVE-2026-32177)']
 
 ### Moderate
 
-mariadb - ['[CVE-2023-39593](https://nvd.nist.gov/vuln/detail/CVE-2023-39593)', '[CVE-2026-44173](https://nvd.nist.gov/vuln/detail/CVE-2026-44173)']
+mariadb - ['[CVE-2026-44173](https://nvd.nist.gov/vuln/detail/CVE-2026-44173)', '[CVE-2023-39593](https://nvd.nist.gov/vuln/detail/CVE-2023-39593)']
 
 dotnet-runtime - ['[CVE-2026-32175](https://nvd.nist.gov/vuln/detail/CVE-2026-32175)']
 

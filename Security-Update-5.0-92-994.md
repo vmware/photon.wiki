@@ -23,7 +23,7 @@ Updates of ['python3-ujson'] packages of Photon OS have been released.
 
 ### Important
 
-python3-ujson - ['[CVE-2026-32875](https://nvd.nist.gov/vuln/detail/CVE-2026-32875)', '[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-32874)']
+python3-ujson - ['[CVE-2026-32874](https://nvd.nist.gov/vuln/detail/CVE-2026-32874)', '[CVE-2026-32875](https://nvd.nist.gov/vuln/detail/CVE-2026-32875)']
 
 ## Solution
 

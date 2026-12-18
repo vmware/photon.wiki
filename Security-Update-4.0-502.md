@@ -23,7 +23,7 @@ Updates of ['httpd'] packages of Photon OS have been released.
 
 ### Important
 
-httpd - ['[CVE-2023-43622](https://nvd.nist.gov/vuln/detail/CVE-2023-43622)', '[CVE-2023-31122](https://nvd.nist.gov/vuln/detail/CVE-2023-31122)']
+httpd - ['[CVE-2023-31122](https://nvd.nist.gov/vuln/detail/CVE-2023-31122)', '[CVE-2023-43622](https://nvd.nist.gov/vuln/detail/CVE-2023-43622)']
 
 ### Moderate
 

@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['dbus', 'python3'] packages of Photon OS have been released.
+Updates of ['python3', 'dbus'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,14 +35,6 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
 
-dbus-1.16.2-4.ph5.x86_64.rpm | size : 164K , sha256 : b4888899d03b1185a28403bba977fec7c2f30fc6237c88c8bed808d69f963b3e , build time : Thu, 12 Nov 2026 07:57:58 UTC
-
-dbus-devel-1.16.2-4.ph5.x86_64.rpm | size : 124K , sha256 : c0792c9ba8436689bb2e56f5279aeb15813259d75c0df5f0c06ab00b19b6ed70 , build time : Thu, 12 Nov 2026 07:57:58 UTC
-
-dbus-libs-1.16.2-4.ph5.x86_64.rpm | size : 156K , sha256 : 6412c22cfca858b842edb167ac7efdce9d37ca0542e9b03671ac44f958f57c79 , build time : Thu, 12 Nov 2026 07:57:58 UTC
-
-dbus-user-session-1.16.2-4.ph5.x86_64.rpm | size : 12K , sha256 : 33b678e3cf60959009aca82bf56b6aa54d0dafffbc766ac11aed713bcfb1dc4c , build time : Thu, 12 Nov 2026 07:57:58 UTC
-
 python3-3.14.10-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 80795bcdfa38fbf06a9627b838b5e15de399c95e4640c9bb52f5e097e824c30e , build time : Thu, 12 Nov 2026 07:48:46 UTC
 
 python3-curses-3.14.10-1.ph5.x86_64.rpm | size : 72K , sha256 : 730549369513e136e559268e975797b1a710951be051d401a6a10b353765d26b , build time : Thu, 12 Nov 2026 07:48:46 UTC
@@ -56,3 +48,11 @@ python3-macros-3.14.10-1.ph5.noarch.rpm | size : 24K , sha256 : cf659f04d8ed6c27
 python3-test-3.14.10-1.ph5.x86_64.rpm | size : 4.6M , sha256 : 3e77aafd4440dd0da0330a8f253938fc2326e39e298ea2231d19ff5c22025560 , build time : Thu, 12 Nov 2026 07:48:46 UTC
 
 python3-xml-3.14.10-1.ph5.x86_64.rpm | size : 108K , sha256 : 6f7cfb9a45d1db46c70d5669bd1b007467d0769d8f31c1deb7c24de05276f57b , build time : Thu, 12 Nov 2026 07:48:46 UTC
+
+dbus-1.16.2-4.ph5.x86_64.rpm | size : 164K , sha256 : b4888899d03b1185a28403bba977fec7c2f30fc6237c88c8bed808d69f963b3e , build time : Thu, 12 Nov 2026 07:57:58 UTC
+
+dbus-devel-1.16.2-4.ph5.x86_64.rpm | size : 124K , sha256 : c0792c9ba8436689bb2e56f5279aeb15813259d75c0df5f0c06ab00b19b6ed70 , build time : Thu, 12 Nov 2026 07:57:58 UTC
+
+dbus-libs-1.16.2-4.ph5.x86_64.rpm | size : 156K , sha256 : 6412c22cfca858b842edb167ac7efdce9d37ca0542e9b03671ac44f958f57c79 , build time : Thu, 12 Nov 2026 07:57:58 UTC
+
+dbus-user-session-1.16.2-4.ph5.x86_64.rpm | size : 12K , sha256 : 33b678e3cf60959009aca82bf56b6aa54d0dafffbc766ac11aed713bcfb1dc4c , build time : Thu, 12 Nov 2026 07:57:58 UTC

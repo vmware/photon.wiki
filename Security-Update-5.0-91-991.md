@@ -18,32 +18,32 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['rsync', 'python3-tornado', 'go', 'openssh', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['go', 'python3-tornado', 'linux', 'linux-esx', 'openssh', 'rsync'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
+linux - ['[CVE-2026-72493](https://nvd.nist.gov/vuln/detail/CVE-2026-72493)', '[CVE-2026-74268](https://nvd.nist.gov/vuln/detail/CVE-2026-74268)', '[CVE-2026-72366](https://nvd.nist.gov/vuln/detail/CVE-2026-72366)', '[CVE-2026-72463](https://nvd.nist.gov/vuln/detail/CVE-2026-72463)', '[CVE-2026-74269](https://nvd.nist.gov/vuln/detail/CVE-2026-74269)']
+
+linux-esx - ['[CVE-2026-72493](https://nvd.nist.gov/vuln/detail/CVE-2026-72493)', '[CVE-2026-74268](https://nvd.nist.gov/vuln/detail/CVE-2026-74268)', '[CVE-2026-72366](https://nvd.nist.gov/vuln/detail/CVE-2026-72366)', '[CVE-2026-72463](https://nvd.nist.gov/vuln/detail/CVE-2026-72463)', '[CVE-2026-74269](https://nvd.nist.gov/vuln/detail/CVE-2026-74269)']
+
 rsync - ['[CVE-2026-53791](https://nvd.nist.gov/vuln/detail/CVE-2026-53791)']
-
-linux-esx - ['[CVE-2026-74268](https://nvd.nist.gov/vuln/detail/CVE-2026-74268)', '[CVE-2026-74269](https://nvd.nist.gov/vuln/detail/CVE-2026-74269)', '[CVE-2026-72493](https://nvd.nist.gov/vuln/detail/CVE-2026-72493)', '[CVE-2026-72366](https://nvd.nist.gov/vuln/detail/CVE-2026-72366)', '[CVE-2026-72463](https://nvd.nist.gov/vuln/detail/CVE-2026-72463)']
-
-linux - ['[CVE-2026-74268](https://nvd.nist.gov/vuln/detail/CVE-2026-74268)', '[CVE-2026-74269](https://nvd.nist.gov/vuln/detail/CVE-2026-74269)', '[CVE-2026-72493](https://nvd.nist.gov/vuln/detail/CVE-2026-72493)', '[CVE-2026-72366](https://nvd.nist.gov/vuln/detail/CVE-2026-72366)', '[CVE-2026-72463](https://nvd.nist.gov/vuln/detail/CVE-2026-72463)']
 
 ### Important
 
-rsync - ['[CVE-2026-70460](https://nvd.nist.gov/vuln/detail/CVE-2026-70460)', '[CVE-2026-70457](https://nvd.nist.gov/vuln/detail/CVE-2026-70457)', '[CVE-2026-70455](https://nvd.nist.gov/vuln/detail/CVE-2026-70455)', '[CVE-2026-53789](https://nvd.nist.gov/vuln/detail/CVE-2026-53789)', '[CVE-2026-70458](https://nvd.nist.gov/vuln/detail/CVE-2026-70458)', '[CVE-2026-70461](https://nvd.nist.gov/vuln/detail/CVE-2026-70461)', '[CVE-2026-70456](https://nvd.nist.gov/vuln/detail/CVE-2026-70456)', '[CVE-2026-53785](https://nvd.nist.gov/vuln/detail/CVE-2026-53785)', '[CVE-2026-70463](https://nvd.nist.gov/vuln/detail/CVE-2026-70463)', '[CVE-2026-53790](https://nvd.nist.gov/vuln/detail/CVE-2026-53790)', '[CVE-2026-53795](https://nvd.nist.gov/vuln/detail/CVE-2026-53795)', '[CVE-2026-70452](https://nvd.nist.gov/vuln/detail/CVE-2026-70452)', '[CVE-2026-53803](https://nvd.nist.gov/vuln/detail/CVE-2026-53803)', '[CVE-2026-70453](https://nvd.nist.gov/vuln/detail/CVE-2026-70453)', '[CVE-2026-53802](https://nvd.nist.gov/vuln/detail/CVE-2026-53802)', '[CVE-2026-53784](https://nvd.nist.gov/vuln/detail/CVE-2026-53784)', '[CVE-2026-53793](https://nvd.nist.gov/vuln/detail/CVE-2026-53793)']
+go - ['[CVE-2026-33818](https://nvd.nist.gov/vuln/detail/CVE-2026-33818)', '[CVE-2026-56859](https://nvd.nist.gov/vuln/detail/CVE-2026-56859)', '[CVE-2026-56862](https://nvd.nist.gov/vuln/detail/CVE-2026-56862)', '[CVE-2026-56864](https://nvd.nist.gov/vuln/detail/CVE-2026-56864)', '[CVE-2026-56853](https://nvd.nist.gov/vuln/detail/CVE-2026-56853)', '[CVE-2026-56865](https://nvd.nist.gov/vuln/detail/CVE-2026-56865)']
 
 python3-tornado - ['[CVE-2026-82397](https://nvd.nist.gov/vuln/detail/CVE-2026-82397)']
 
-go - ['[CVE-2026-56853](https://nvd.nist.gov/vuln/detail/CVE-2026-56853)', '[CVE-2026-56862](https://nvd.nist.gov/vuln/detail/CVE-2026-56862)', '[CVE-2026-56864](https://nvd.nist.gov/vuln/detail/CVE-2026-56864)', '[CVE-2026-33818](https://nvd.nist.gov/vuln/detail/CVE-2026-33818)', '[CVE-2026-56859](https://nvd.nist.gov/vuln/detail/CVE-2026-56859)', '[CVE-2026-56865](https://nvd.nist.gov/vuln/detail/CVE-2026-56865)']
+rsync - ['[CVE-2026-53789](https://nvd.nist.gov/vuln/detail/CVE-2026-53789)', '[CVE-2026-70453](https://nvd.nist.gov/vuln/detail/CVE-2026-70453)', '[CVE-2026-53790](https://nvd.nist.gov/vuln/detail/CVE-2026-53790)', '[CVE-2026-53795](https://nvd.nist.gov/vuln/detail/CVE-2026-53795)', '[CVE-2026-70456](https://nvd.nist.gov/vuln/detail/CVE-2026-70456)', '[CVE-2026-70452](https://nvd.nist.gov/vuln/detail/CVE-2026-70452)', '[CVE-2026-53802](https://nvd.nist.gov/vuln/detail/CVE-2026-53802)', '[CVE-2026-70460](https://nvd.nist.gov/vuln/detail/CVE-2026-70460)', '[CVE-2026-70458](https://nvd.nist.gov/vuln/detail/CVE-2026-70458)', '[CVE-2026-70455](https://nvd.nist.gov/vuln/detail/CVE-2026-70455)', '[CVE-2026-70461](https://nvd.nist.gov/vuln/detail/CVE-2026-70461)', '[CVE-2026-53803](https://nvd.nist.gov/vuln/detail/CVE-2026-53803)', '[CVE-2026-53785](https://nvd.nist.gov/vuln/detail/CVE-2026-53785)', '[CVE-2026-53784](https://nvd.nist.gov/vuln/detail/CVE-2026-53784)', '[CVE-2026-70457](https://nvd.nist.gov/vuln/detail/CVE-2026-70457)', '[CVE-2026-53793](https://nvd.nist.gov/vuln/detail/CVE-2026-53793)', '[CVE-2026-70463](https://nvd.nist.gov/vuln/detail/CVE-2026-70463)']
 
 ### Moderate
 
-rsync - ['[CVE-2026-53794](https://nvd.nist.gov/vuln/detail/CVE-2026-53794)', '[CVE-2026-53799](https://nvd.nist.gov/vuln/detail/CVE-2026-53799)', '[CVE-2026-53800](https://nvd.nist.gov/vuln/detail/CVE-2026-53800)', '[CVE-2026-53788](https://nvd.nist.gov/vuln/detail/CVE-2026-53788)', '[CVE-2026-53796](https://nvd.nist.gov/vuln/detail/CVE-2026-53796)', '[CVE-2026-53798](https://nvd.nist.gov/vuln/detail/CVE-2026-53798)', '[CVE-2026-70459](https://nvd.nist.gov/vuln/detail/CVE-2026-70459)', '[CVE-2026-53801](https://nvd.nist.gov/vuln/detail/CVE-2026-53801)', '[CVE-2026-53786](https://nvd.nist.gov/vuln/detail/CVE-2026-53786)', '[CVE-2026-53792](https://nvd.nist.gov/vuln/detail/CVE-2026-53792)', '[CVE-2026-53797](https://nvd.nist.gov/vuln/detail/CVE-2026-53797)']
-
-go - ['[CVE-2026-56858](https://nvd.nist.gov/vuln/detail/CVE-2026-56858)', '[CVE-2026-56860](https://nvd.nist.gov/vuln/detail/CVE-2026-56860)']
+go - ['[CVE-2026-56860](https://nvd.nist.gov/vuln/detail/CVE-2026-56860)', '[CVE-2026-56858](https://nvd.nist.gov/vuln/detail/CVE-2026-56858)']
 
 openssh - ['[CVE-2026-73282](https://nvd.nist.gov/vuln/detail/CVE-2026-73282)']
+
+rsync - ['[CVE-2026-53794](https://nvd.nist.gov/vuln/detail/CVE-2026-53794)', '[CVE-2026-53796](https://nvd.nist.gov/vuln/detail/CVE-2026-53796)', '[CVE-2026-53788](https://nvd.nist.gov/vuln/detail/CVE-2026-53788)', '[CVE-2026-53798](https://nvd.nist.gov/vuln/detail/CVE-2026-53798)', '[CVE-2026-53801](https://nvd.nist.gov/vuln/detail/CVE-2026-53801)', '[CVE-2026-53797](https://nvd.nist.gov/vuln/detail/CVE-2026-53797)', '[CVE-2026-53800](https://nvd.nist.gov/vuln/detail/CVE-2026-53800)', '[CVE-2026-70459](https://nvd.nist.gov/vuln/detail/CVE-2026-70459)', '[CVE-2026-53786](https://nvd.nist.gov/vuln/detail/CVE-2026-53786)', '[CVE-2026-53799](https://nvd.nist.gov/vuln/detail/CVE-2026-53799)', '[CVE-2026-53792](https://nvd.nist.gov/vuln/detail/CVE-2026-53792)']
 
 ### Low
 
@@ -53,28 +53,12 @@ openssh - ['[CVE-2026-73281](https://nvd.nist.gov/vuln/detail/CVE-2026-73281)', 
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-rsync-3.5.0-1.ph5.x86_64.rpm | size : 380K , sha256 : 68af7109ad9b2d4cf165a3e6ddbc8bce52ca9bf81a514ad0e856e373ed04303c , build time : Tue, 08 Sep 2026 12:41:45 UTC
-
-python3-tornado-6.5.8-1.ph5.x86_64.rpm | size : 348K , sha256 : 08615b68e1e998a77c7d4031712e247d299edc825f64e4466c1011cb8c389b74 , build time : Tue, 08 Sep 2026 12:47:27 UTC
 
 go-1.26.8-1.ph5.x86_64.rpm | size : 40M , sha256 : 1a4aeb4f17455c181d5686249e9ee0e09d70226c8f34d3e4f5253de8c30fb1a1 , build time : Tue, 08 Sep 2026 12:47:26 UTC
 
-openssh-10.5p1-1.ph5.x86_64.rpm | size : 16K , sha256 : bfe6bac5c8570b541da2a49a38bcae730fc267a98f4d88b8619c232637fb739e , build time : Tue, 08 Sep 2026 12:47:32 UTC
-
-openssh-clients-10.5p1-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 18494ad81efc33101929c7bbd22254099c9fb6ba78e247a54c88526fa2ec0549 , build time : Tue, 08 Sep 2026 12:47:32 UTC
-
-openssh-server-10.5p1-1.ph5.x86_64.rpm | size : 748K , sha256 : 21d77b1204bf674b117f59f941b909829364526c19cbf35a668d05f18e13bd0f , build time : Tue, 08 Sep 2026 12:47:32 UTC
-
-openssh-socket-10.5p1-1.ph5.x86_64.rpm | size : 20K , sha256 : 41abd50ae807bbc71f874e0ad0d8b17dfed57becc56e4344180d4eb9b60f290a , build time : Tue, 08 Sep 2026 12:47:32 UTC
-
-linux-esx-6.12.107-6.ph5.x86_64.rpm | size : 19M , sha256 : c4a7866731afefa7de3fd3a245257f9d733e2979c7cd7cdc471282d5dff0fb66 , build time : Tue, 08 Sep 2026 12:48:11 UTC
-
-linux-esx-devel-6.12.107-6.ph5.x86_64.rpm | size : 13M , sha256 : 560bf088d954fb2674cd7ccffe26fcca0680bc67e0530f684a4ecdab2c98c4cd , build time : Tue, 08 Sep 2026 12:48:11 UTC
-
-linux-esx-docs-6.12.107-6.ph5.x86_64.rpm | size : 11M , sha256 : 0553d062f6abbdac90cdb7e673bb8839c17a09e0ef1bc6b2d21a311db60ad183 , build time : Tue, 08 Sep 2026 12:48:11 UTC
+python3-tornado-6.5.8-1.ph5.x86_64.rpm | size : 348K , sha256 : 08615b68e1e998a77c7d4031712e247d299edc825f64e4466c1011cb8c389b74 , build time : Tue, 08 Sep 2026 12:47:27 UTC
 
 linux-6.12.107-6.ph5.x86_64.rpm | size : 52M , sha256 : 3731a6be5d593e6664c20818472d18d0b02fe458fe221e27500486232db4f689 , build time : Tue, 08 Sep 2026 12:48:12 UTC
 
@@ -95,3 +79,19 @@ linux-esx-docs-6.12.107-6.ph5.x86_64.rpm | size : 11M , sha256 : 0553d062f6abbda
 linux-python3-perf-6.12.107-6.ph5.x86_64.rpm | size : 1.7M , sha256 : c6262f2aac43135fbde679f3baf36f01bc328191191c5c42992592410a8f852d , build time : Tue, 08 Sep 2026 12:48:12 UTC
 
 linux-tools-6.12.107-6.ph5.x86_64.rpm | size : 2.4M , sha256 : f6437dcf5b5de03a184538bca7a837d20cb252a604518513d2b0884e5ec89058 , build time : Tue, 08 Sep 2026 12:48:12 UTC
+
+linux-esx-6.12.107-6.ph5.x86_64.rpm | size : 19M , sha256 : c4a7866731afefa7de3fd3a245257f9d733e2979c7cd7cdc471282d5dff0fb66 , build time : Tue, 08 Sep 2026 12:48:11 UTC
+
+linux-esx-devel-6.12.107-6.ph5.x86_64.rpm | size : 13M , sha256 : 560bf088d954fb2674cd7ccffe26fcca0680bc67e0530f684a4ecdab2c98c4cd , build time : Tue, 08 Sep 2026 12:48:11 UTC
+
+linux-esx-docs-6.12.107-6.ph5.x86_64.rpm | size : 11M , sha256 : 0553d062f6abbdac90cdb7e673bb8839c17a09e0ef1bc6b2d21a311db60ad183 , build time : Tue, 08 Sep 2026 12:48:11 UTC
+
+openssh-10.5p1-1.ph5.x86_64.rpm | size : 16K , sha256 : bfe6bac5c8570b541da2a49a38bcae730fc267a98f4d88b8619c232637fb739e , build time : Tue, 08 Sep 2026 12:47:32 UTC
+
+openssh-clients-10.5p1-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 18494ad81efc33101929c7bbd22254099c9fb6ba78e247a54c88526fa2ec0549 , build time : Tue, 08 Sep 2026 12:47:32 UTC
+
+openssh-server-10.5p1-1.ph5.x86_64.rpm | size : 748K , sha256 : 21d77b1204bf674b117f59f941b909829364526c19cbf35a668d05f18e13bd0f , build time : Tue, 08 Sep 2026 12:47:32 UTC
+
+openssh-socket-10.5p1-1.ph5.x86_64.rpm | size : 20K , sha256 : 41abd50ae807bbc71f874e0ad0d8b17dfed57becc56e4344180d4eb9b60f290a , build time : Tue, 08 Sep 2026 12:47:32 UTC
+
+rsync-3.5.0-1.ph5.x86_64.rpm | size : 380K , sha256 : 68af7109ad9b2d4cf165a3e6ddbc8bce52ca9bf81a514ad0e856e373ed04303c , build time : Tue, 08 Sep 2026 12:41:45 UTC

@@ -18,39 +18,33 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-linux-esx - ['[CVE-2025-68359](https://nvd.nist.gov/vuln/detail/CVE-2025-68359)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)']
+linux - ['[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2025-68359](https://nvd.nist.gov/vuln/detail/CVE-2025-68359)']
 
-linux - ['[CVE-2025-68359](https://nvd.nist.gov/vuln/detail/CVE-2025-68359)', '[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)']
+linux-esx - ['[CVE-2026-43414](https://nvd.nist.gov/vuln/detail/CVE-2026-43414)', '[CVE-2025-68359](https://nvd.nist.gov/vuln/detail/CVE-2025-68359)']
 
 ### Important
 
-linux-esx - ['[CVE-2026-43494](https://nvd.nist.gov/vuln/detail/CVE-2026-43494)', '[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)', '[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-31486](https://nvd.nist.gov/vuln/detail/CVE-2026-31486)', '[CVE-2026-43500](https://nvd.nist.gov/vuln/detail/CVE-2026-43500)']
+linux - ['[CVE-2026-43500](https://nvd.nist.gov/vuln/detail/CVE-2026-43500)', '[CVE-2026-43494](https://nvd.nist.gov/vuln/detail/CVE-2026-43494)', '[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)', '[CVE-2026-31486](https://nvd.nist.gov/vuln/detail/CVE-2026-31486)', '[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)']
 
-linux - ['[CVE-2026-43494](https://nvd.nist.gov/vuln/detail/CVE-2026-43494)', '[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)', '[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)', '[CVE-2026-31486](https://nvd.nist.gov/vuln/detail/CVE-2026-31486)', '[CVE-2026-31613](https://nvd.nist.gov/vuln/detail/CVE-2026-31613)', '[CVE-2026-43500](https://nvd.nist.gov/vuln/detail/CVE-2026-43500)']
+linux-esx - ['[CVE-2026-43500](https://nvd.nist.gov/vuln/detail/CVE-2026-43500)', '[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-43494](https://nvd.nist.gov/vuln/detail/CVE-2026-43494)', '[CVE-2026-23171](https://nvd.nist.gov/vuln/detail/CVE-2026-23171)', '[CVE-2026-31486](https://nvd.nist.gov/vuln/detail/CVE-2026-31486)', '[BDSA-2026-9774](https://nvd.nist.gov/vuln/detail/BDSA-2026-9774)']
 
 ### Moderate
 
-linux-esx - ['[CVE-2026-31560](https://nvd.nist.gov/vuln/detail/CVE-2026-31560)', '[CVE-2026-31420](https://nvd.nist.gov/vuln/detail/CVE-2026-31420)', '[CVE-2025-68251](https://nvd.nist.gov/vuln/detail/CVE-2025-68251)', '[CVE-2026-23394](https://nvd.nist.gov/vuln/detail/CVE-2026-23394)', '[CVE-2026-46170](https://nvd.nist.gov/vuln/detail/CVE-2026-46170)', '[CVE-2026-46158](https://nvd.nist.gov/vuln/detail/CVE-2026-46158)']
+linux - ['[CVE-2026-31420](https://nvd.nist.gov/vuln/detail/CVE-2026-31420)', '[CVE-2026-46158](https://nvd.nist.gov/vuln/detail/CVE-2026-46158)', '[CVE-2026-23394](https://nvd.nist.gov/vuln/detail/CVE-2026-23394)', '[CVE-2026-31560](https://nvd.nist.gov/vuln/detail/CVE-2026-31560)', '[CVE-2025-68251](https://nvd.nist.gov/vuln/detail/CVE-2025-68251)', '[CVE-2026-46170](https://nvd.nist.gov/vuln/detail/CVE-2026-46170)']
 
-linux - ['[CVE-2026-31560](https://nvd.nist.gov/vuln/detail/CVE-2026-31560)', '[CVE-2026-31420](https://nvd.nist.gov/vuln/detail/CVE-2026-31420)', '[CVE-2025-68251](https://nvd.nist.gov/vuln/detail/CVE-2025-68251)', '[CVE-2026-23394](https://nvd.nist.gov/vuln/detail/CVE-2026-23394)', '[CVE-2026-46170](https://nvd.nist.gov/vuln/detail/CVE-2026-46170)', '[CVE-2026-46158](https://nvd.nist.gov/vuln/detail/CVE-2026-46158)']
+linux-esx - ['[CVE-2026-46158](https://nvd.nist.gov/vuln/detail/CVE-2026-46158)', '[CVE-2026-31420](https://nvd.nist.gov/vuln/detail/CVE-2026-31420)', '[CVE-2026-23394](https://nvd.nist.gov/vuln/detail/CVE-2026-23394)', '[CVE-2026-31560](https://nvd.nist.gov/vuln/detail/CVE-2026-31560)', '[CVE-2025-68251](https://nvd.nist.gov/vuln/detail/CVE-2025-68251)', '[CVE-2026-46170](https://nvd.nist.gov/vuln/detail/CVE-2026-46170)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.175-2.ph5.x86_64.rpm | size : 17M , sha256 : cfb2a27ff02fc5bc87f77e707f29885182bde4f59bdc96c7af235775f6310dbb , build time : Thu, 04 Jun 2026 07:50:17 UTC
-
-linux-esx-devel-6.1.175-2.ph5.x86_64.rpm | size : 12M , sha256 : 37f0fc43e5c8cead79bc6abf7b8632a1aa1afe3f9acb808d451bde559ced84c6 , build time : Thu, 04 Jun 2026 07:50:17 UTC
-
-linux-esx-docs-6.1.175-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 7030a93aa040235728c669004c607ebed5df7dff650c41a82e7692fb9e698010 , build time : Thu, 04 Jun 2026 07:50:17 UTC
 
 linux-6.12.92-1.ph5.x86_64.rpm | size : 52M , sha256 : 66710e79f0f9dd44fa7a1c9582e831961ab5411618a1fb97036e5c7ec675abd8 , build time : Thu, 04 Jun 2026 09:48:09 UTC
 
@@ -95,3 +89,9 @@ linux-rt-devel-6.1.175-2.ph5.x86_64.rpm | size : 12M , sha256 : 4f8408f42b734bbb
 linux-rt-docs-6.1.175-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 2c0f53c1e8701e992b3c67f8824f86c25b15bef60a0dbc0e4d723ff687463e1a , build time : Thu, 04 Jun 2026 07:50:25 UTC
 
 linux-rt-stalld-ebpf-plugin-6.1.175-2.ph5.x86_64.rpm | size : 84K , sha256 : b85c53837896327e4f37c7918833b4ea31324e383d8439ad0af2deadd09d434b , build time : Thu, 04 Jun 2026 07:50:25 UTC
+
+linux-esx-6.1.175-2.ph5.x86_64.rpm | size : 17M , sha256 : cfb2a27ff02fc5bc87f77e707f29885182bde4f59bdc96c7af235775f6310dbb , build time : Thu, 04 Jun 2026 07:50:17 UTC
+
+linux-esx-devel-6.1.175-2.ph5.x86_64.rpm | size : 12M , sha256 : 37f0fc43e5c8cead79bc6abf7b8632a1aa1afe3f9acb808d451bde559ced84c6 , build time : Thu, 04 Jun 2026 07:50:17 UTC
+
+linux-esx-docs-6.1.175-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 7030a93aa040235728c669004c607ebed5df7dff650c41a82e7692fb9e698010 , build time : Thu, 04 Jun 2026 07:50:17 UTC

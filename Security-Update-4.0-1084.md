@@ -23,11 +23,11 @@ Updates of ['httpd', 'pcre2'] packages of Photon OS have been released.
 
 ### Critical
 
-httpd - ['[CVE-2026-56154](https://nvd.nist.gov/vuln/detail/CVE-2026-56154)', '[CVE-2026-57941](https://nvd.nist.gov/vuln/detail/CVE-2026-57941)', '[CVE-2026-59797](https://nvd.nist.gov/vuln/detail/CVE-2026-59797)']
+httpd - ['[CVE-2026-56154](https://nvd.nist.gov/vuln/detail/CVE-2026-56154)', '[CVE-2026-59797](https://nvd.nist.gov/vuln/detail/CVE-2026-59797)', '[CVE-2026-57941](https://nvd.nist.gov/vuln/detail/CVE-2026-57941)']
 
 ### Important
 
-httpd - ['[CVE-2026-63292](https://nvd.nist.gov/vuln/detail/CVE-2026-63292)', '[CVE-2026-59685](https://nvd.nist.gov/vuln/detail/CVE-2026-59685)', '[CVE-2026-47360](https://nvd.nist.gov/vuln/detail/CVE-2026-47360)', '[CVE-2026-73637](https://nvd.nist.gov/vuln/detail/CVE-2026-73637)', '[CVE-2026-63686](https://nvd.nist.gov/vuln/detail/CVE-2026-63686)', '[CVE-2026-48005](https://nvd.nist.gov/vuln/detail/CVE-2026-48005)', '[CVE-2026-63045](https://nvd.nist.gov/vuln/detail/CVE-2026-63045)', '[CVE-2026-63718](https://nvd.nist.gov/vuln/detail/CVE-2026-63718)', '[CVE-2026-56153](https://nvd.nist.gov/vuln/detail/CVE-2026-56153)', '[CVE-2026-46729](https://nvd.nist.gov/vuln/detail/CVE-2026-46729)']
+httpd - ['[CVE-2026-63292](https://nvd.nist.gov/vuln/detail/CVE-2026-63292)', '[CVE-2026-47360](https://nvd.nist.gov/vuln/detail/CVE-2026-47360)', '[CVE-2026-48005](https://nvd.nist.gov/vuln/detail/CVE-2026-48005)', '[CVE-2026-46729](https://nvd.nist.gov/vuln/detail/CVE-2026-46729)', '[CVE-2026-63686](https://nvd.nist.gov/vuln/detail/CVE-2026-63686)', '[CVE-2026-73637](https://nvd.nist.gov/vuln/detail/CVE-2026-73637)', '[CVE-2026-56153](https://nvd.nist.gov/vuln/detail/CVE-2026-56153)', '[CVE-2026-63718](https://nvd.nist.gov/vuln/detail/CVE-2026-63718)', '[CVE-2026-63045](https://nvd.nist.gov/vuln/detail/CVE-2026-63045)', '[CVE-2026-59685](https://nvd.nist.gov/vuln/detail/CVE-2026-59685)']
 
 pcre2 - ['[CVE-2026-89161](https://nvd.nist.gov/vuln/detail/CVE-2026-89161)', '[CVE-2026-89157](https://nvd.nist.gov/vuln/detail/CVE-2026-89157)']
 

@@ -23,7 +23,7 @@ Updates of ['mysql'] packages of Photon OS have been released.
 
 ### Important
 
-mysql - ['[CVE-2026-60163](https://nvd.nist.gov/vuln/detail/CVE-2026-60163)', '[CVE-2026-60315](https://nvd.nist.gov/vuln/detail/CVE-2026-60315)', '[CVE-2026-60316](https://nvd.nist.gov/vuln/detail/CVE-2026-60316)', '[CVE-2026-61094](https://nvd.nist.gov/vuln/detail/CVE-2026-61094)']
+mysql - ['[CVE-2026-60316](https://nvd.nist.gov/vuln/detail/CVE-2026-60316)', '[CVE-2026-60163](https://nvd.nist.gov/vuln/detail/CVE-2026-60163)', '[CVE-2026-60315](https://nvd.nist.gov/vuln/detail/CVE-2026-60315)', '[CVE-2026-61094](https://nvd.nist.gov/vuln/detail/CVE-2026-61094)']
 
 ## Solution
 

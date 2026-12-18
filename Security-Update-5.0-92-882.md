@@ -18,18 +18,18 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3-mistune', 'python3-mako', 'python3', 'linux', 'python3-ujson'] packages of Photon OS have been released.
+Updates of ['python3', 'linux', 'python3-mistune', 'python3-mako', 'python3-ujson'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
-
-python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
-
 python3 - ['[CVE-2026-7210](https://nvd.nist.gov/vuln/detail/CVE-2026-7210)']
 
 linux - ['[CVE-2026-31709](https://nvd.nist.gov/vuln/detail/CVE-2026-31709)']
+
+python3-mistune - ['[CVE-2026-33079](https://nvd.nist.gov/vuln/detail/CVE-2026-33079)']
+
+python3-mako - ['[CVE-2026-41205](https://nvd.nist.gov/vuln/detail/CVE-2026-41205)']
 
 python3-ujson - ['[CVE-2026-44660](https://nvd.nist.gov/vuln/detail/CVE-2026-44660)']
 
@@ -39,10 +39,6 @@ Update the affected packages (tdnf update package)
 
 Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
-
-python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
 
 python3-3.14.5-2.ph5.x86_64.rpm | size : 1.9M , sha256 : 10e5592449175cd608c211f038273c82088678030fb83127e1d4b33b16772c6e , build time : Tue, 16 Jun 2026 14:14:53 UTC
 
@@ -81,5 +77,9 @@ linux-rt-devel-6.1.175-7.ph5.x86_64.rpm | size : 12M , sha256 : e4e31c1c431b73e7
 linux-rt-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : c532182bdcc438caa1c7af54795b19c145d9ece13780fe98e0af098b02ccd999 , build time : Tue, 16 Jun 2026 12:50:26 UTC
 
 linux-rt-stalld-ebpf-plugin-6.1.175-7.ph5.x86_64.rpm | size : 84K , sha256 : a98a70b6d07033200382bc4864fed8312f18cbb202872efafa03193a5459f3f1 , build time : Tue, 16 Jun 2026 12:50:26 UTC
+
+python3-mistune-3.2.0-3.ph5.noarch.rpm | size : 136K , sha256 : 4a63509c402178f6f09f573ad1ae591296264dd03117377ef6f70c34bdfe05dd , build time : Tue, 16 Jun 2026 14:25:05 UTC
+
+python3-mako-1.2.4-4.ph5.noarch.rpm | size : 192K , sha256 : 441b4ebb1e488dd80089cc8e754d75b41a8e876f9d547e1d545db1851570dfd2 , build time : Tue, 16 Jun 2026 14:25:19 UTC
 
 python3-ujson-5.4.0-6.ph5.x86_64.rpm | size : 52K , sha256 : f6e8fc325bf47a4a740d8ccab64b45237d2ac0f2de58bac39ec0939224796507 , build time : Tue, 16 Jun 2026 14:25:09 UTC

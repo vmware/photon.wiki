@@ -18,22 +18,22 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['gstreamer', 'rubygem-activesupport', 'podman', 'rubygem-msgpack', 'ruby'] packages of Photon OS have been released.
+Updates of ['ruby', 'gstreamer', 'podman', 'rubygem-msgpack', 'rubygem-activesupport'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-podman - ['[CVE-2026-94603](https://nvd.nist.gov/vuln/detail/CVE-2026-94603)']
-
 ruby - ['[CVE-2026-97229](https://nvd.nist.gov/vuln/detail/CVE-2026-97229)']
+
+podman - ['[CVE-2026-94603](https://nvd.nist.gov/vuln/detail/CVE-2026-94603)']
 
 ### Important
 
 gstreamer - ['[CVE-2025-3887](https://nvd.nist.gov/vuln/detail/CVE-2025-3887)']
 
-rubygem-activesupport - ['[CVE-2026-126080](https://nvd.nist.gov/vuln/detail/CVE-2026-126080)']
-
 rubygem-msgpack - ['[CVE-2026-126366](https://nvd.nist.gov/vuln/detail/CVE-2026-126366)']
+
+rubygem-activesupport - ['[CVE-2026-126080](https://nvd.nist.gov/vuln/detail/CVE-2026-126080)']
 
 ### Moderate
 
@@ -45,6 +45,10 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
 
+ruby-4.0.9-1.ph5.x86_64.rpm | size : 15M , sha256 : 72d36a1a7c9b8bdb3f5d3157fe4383ba60fc14abea56e12d5ec46331e25bf175 , build time : Thu, 19 Nov 2026 13:13:28 UTC
+
+ruby-devel-4.0.9-1.ph5.x86_64.rpm | size : 284K , sha256 : 1b4a575c4ff1ad565907b1e473267deb1ead535335cc258c78e707824fbe98d9 , build time : Thu, 19 Nov 2026 13:13:28 UTC
+
 gstreamer-1.28.9-1.ph5.x86_64.rpm | size : 1.1M , sha256 : 9b1458007afffc4dc29cfc4aeb0528858fe871817f9ff561c91754cfb6e8bf97 , build time : Thu, 19 Nov 2026 13:05:14 UTC
 
 gstreamer-devel-1.28.9-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 71ee60a2b4f341e932c4eea7c537be2ee016d19ab1e241a122fe6bf942f75e2e , build time : Thu, 19 Nov 2026 13:05:14 UTC
@@ -52,8 +56,6 @@ gstreamer-devel-1.28.9-1.ph5.x86_64.rpm | size : 1.2M , sha256 : 71ee60a2b4f341e
 gstreamer-plugins-base-1.28.9-1.ph5.x86_64.rpm | size : 1.6M , sha256 : e61b2544e37a00dcaa948627ae99ba264c4c4d52ea90f2bfab890f4a502f3993 , build time : Thu, 19 Nov 2026 13:06:11 UTC
 
 gstreamer-plugins-base-devel-1.28.9-1.ph5.x86_64.rpm | size : 1.4M , sha256 : 9d1aa725849d7755ef730d3c6ddb79ac49730637ae46e05f749d3c8069177d2f , build time : Thu, 19 Nov 2026 13:06:11 UTC
-
-rubygem-activesupport-8.1.4.1-1.ph5.x86_64.rpm | size : 980K , sha256 : e0d58d46a0e4e190c40001e41e1d8a3f5485b6e8d149641b1fe03e3c7d8cf1e0 , build time : Thu, 19 Nov 2026 13:18:10 UTC
 
 podman-5.8.10-1.ph5.x86_64.rpm | size : 17M , sha256 : f8aec8a80d78f6787628aa72798dccbfaea93b9f674ce13f39f7363be4eb62b9 , build time : Thu, 19 Nov 2026 13:13:35 UTC
 
@@ -67,6 +69,4 @@ podman-tests-5.8.10-1.ph5.x86_64.rpm | size : 228K , sha256 : d58fda64d73ad63045
 
 rubygem-msgpack-1.8.7-1.ph5.x86_64.rpm | size : 200K , sha256 : 0193cb830069d0e27456dd362a5839b9f5401b8d187ad112e290fbd66570591e , build time : Thu, 19 Nov 2026 13:18:15 UTC
 
-ruby-4.0.9-1.ph5.x86_64.rpm | size : 15M , sha256 : 72d36a1a7c9b8bdb3f5d3157fe4383ba60fc14abea56e12d5ec46331e25bf175 , build time : Thu, 19 Nov 2026 13:13:28 UTC
-
-ruby-devel-4.0.9-1.ph5.x86_64.rpm | size : 284K , sha256 : 1b4a575c4ff1ad565907b1e473267deb1ead535335cc258c78e707824fbe98d9 , build time : Thu, 19 Nov 2026 13:13:28 UTC
+rubygem-activesupport-8.1.4.1-1.ph5.x86_64.rpm | size : 980K , sha256 : e0d58d46a0e4e190c40001e41e1d8a3f5485b6e8d149641b1fe03e3c7d8cf1e0 , build time : Thu, 19 Nov 2026 13:18:10 UTC

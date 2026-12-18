@@ -23,7 +23,7 @@ Updates of ['dhcp'] packages of Photon OS have been released.
 
 ### Moderate
 
-dhcp - ['[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)', '[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)']
+dhcp - ['[CVE-2022-2928](https://nvd.nist.gov/vuln/detail/CVE-2022-2928)', '[CVE-2022-2929](https://nvd.nist.gov/vuln/detail/CVE-2022-2929)']
 
 ## Solution
 

@@ -23,11 +23,11 @@ Updates of ['nodejs', 'iniparser', 'rubygem-msgpack'] packages of Photon OS have
 
 ### Important
 
-nodejs - ['[BDSA-2026-24486](https://nvd.nist.gov/vuln/detail/BDSA-2026-24486)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)', '[BDSA-2026-24567](https://nvd.nist.gov/vuln/detail/BDSA-2026-24567)']
+nodejs - ['[BDSA-2026-24486](https://nvd.nist.gov/vuln/detail/BDSA-2026-24486)', '[BDSA-2026-24567](https://nvd.nist.gov/vuln/detail/BDSA-2026-24567)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)']
 
 ### Moderate
 
-nodejs - ['[CVE-2026-58040](https://nvd.nist.gov/vuln/detail/CVE-2026-58040)', '[CVE-2026-58045](https://nvd.nist.gov/vuln/detail/CVE-2026-58045)', '[BDSA-2026-24572](https://nvd.nist.gov/vuln/detail/BDSA-2026-24572)', '[BDSA-2026-24606](https://nvd.nist.gov/vuln/detail/BDSA-2026-24606)', '[CVE-2026-56850](https://nvd.nist.gov/vuln/detail/CVE-2026-56850)', '[CVE-2026-56847](https://nvd.nist.gov/vuln/detail/CVE-2026-56847)']
+nodejs - ['[CVE-2026-58040](https://nvd.nist.gov/vuln/detail/CVE-2026-58040)', '[BDSA-2026-24572](https://nvd.nist.gov/vuln/detail/BDSA-2026-24572)', '[CVE-2026-56850](https://nvd.nist.gov/vuln/detail/CVE-2026-56850)', '[CVE-2026-56847](https://nvd.nist.gov/vuln/detail/CVE-2026-56847)', '[CVE-2026-58045](https://nvd.nist.gov/vuln/detail/CVE-2026-58045)', '[BDSA-2026-24606](https://nvd.nist.gov/vuln/detail/BDSA-2026-24606)']
 
 iniparser - ['[CVE-2023-33461](https://nvd.nist.gov/vuln/detail/CVE-2023-33461)']
 

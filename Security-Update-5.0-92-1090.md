@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['rubygem-msgpack', 'ruby', 'rubygem-activesupport', 'podman'] packages of Photon OS have been released.
+Updates of ['ruby', 'rubygem-activesupport', 'podman', 'rubygem-msgpack'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,9 +29,9 @@ podman - ['[CVE-2026-94603](https://nvd.nist.gov/vuln/detail/CVE-2026-94603)']
 
 ### Important
 
-rubygem-msgpack - ['[CVE-2026-126366](https://nvd.nist.gov/vuln/detail/CVE-2026-126366)']
-
 rubygem-activesupport - ['[CVE-2026-126080](https://nvd.nist.gov/vuln/detail/CVE-2026-126080)']
+
+rubygem-msgpack - ['[CVE-2026-126366](https://nvd.nist.gov/vuln/detail/CVE-2026-126366)']
 
 ### Moderate
 
@@ -42,8 +42,6 @@ rubygem-activesupport - ['[CVE-2026-126075](https://nvd.nist.gov/vuln/detail/CVE
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-rubygem-msgpack-1.8.7-1.ph5.x86_64.rpm | size : 200K , sha256 : 0193cb830069d0e27456dd362a5839b9f5401b8d187ad112e290fbd66570591e , build time : Thu, 19 Nov 2026 13:18:15 UTC
 
 ruby-4.0.9-1.ph5.x86_64.rpm | size : 15M , sha256 : 72d36a1a7c9b8bdb3f5d3157fe4383ba60fc14abea56e12d5ec46331e25bf175 , build time : Thu, 19 Nov 2026 13:13:28 UTC
 
@@ -60,3 +58,5 @@ podman-gvproxy-5.8.10-1.ph5.x86_64.rpm | size : 4.0M , sha256 : fbc03c51f77c7f73
 podman-remote-5.8.10-1.ph5.x86_64.rpm | size : 11M , sha256 : ca7c5f3eff51b6a3bda6310cd6fc246be7ab0774f8f66bef32f009a97ebb7da0 , build time : Thu, 19 Nov 2026 13:13:35 UTC
 
 podman-tests-5.8.10-1.ph5.x86_64.rpm | size : 228K , sha256 : d58fda64d73ad63045a64bbe4239ceadcf11f4d4a038a7d1ad0cb6cb6cc89479 , build time : Thu, 19 Nov 2026 13:13:35 UTC
+
+rubygem-msgpack-1.8.7-1.ph5.x86_64.rpm | size : 200K , sha256 : 0193cb830069d0e27456dd362a5839b9f5401b8d187ad112e290fbd66570591e , build time : Thu, 19 Nov 2026 13:18:15 UTC

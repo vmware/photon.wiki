@@ -18,27 +18,21 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-linux-esx - ['[CVE-2026-89659](https://nvd.nist.gov/vuln/detail/CVE-2026-89659)', '[CVE-2026-80668](https://nvd.nist.gov/vuln/detail/CVE-2026-80668)', '[CVE-2026-90037](https://nvd.nist.gov/vuln/detail/CVE-2026-90037)']
+linux - ['[CVE-2026-80668](https://nvd.nist.gov/vuln/detail/CVE-2026-80668)', '[CVE-2026-89659](https://nvd.nist.gov/vuln/detail/CVE-2026-89659)', '[CVE-2026-90037](https://nvd.nist.gov/vuln/detail/CVE-2026-90037)']
 
-linux - ['[CVE-2026-89659](https://nvd.nist.gov/vuln/detail/CVE-2026-89659)', '[CVE-2026-80668](https://nvd.nist.gov/vuln/detail/CVE-2026-80668)', '[CVE-2026-90037](https://nvd.nist.gov/vuln/detail/CVE-2026-90037)']
+linux-esx - ['[CVE-2026-80668](https://nvd.nist.gov/vuln/detail/CVE-2026-80668)', '[CVE-2026-89659](https://nvd.nist.gov/vuln/detail/CVE-2026-89659)', '[CVE-2026-90037](https://nvd.nist.gov/vuln/detail/CVE-2026-90037)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.190-2.ph5.x86_64.rpm | size : 17M , sha256 : 8e15c851ff1a4bebe56d5aef96fb9548d94ddfc4f644fe72537a02eb70d50121 , build time : Thu, 29 Oct 2026 22:41:50 UTC
-
-linux-esx-devel-6.1.190-2.ph5.x86_64.rpm | size : 12M , sha256 : a4729b3708a330119f24107016707b3b0dbbd66eeb565dcaade7ec92f7964a9a , build time : Thu, 29 Oct 2026 22:41:50 UTC
-
-linux-esx-docs-6.1.190-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 6c07c8276eb2eed358a68eff54c219df6f1f3f43f509e0daa75a8b02829d7977 , build time : Thu, 29 Oct 2026 22:41:50 UTC
 
 linux-6.1.190-2.ph5.x86_64.rpm | size : 46M , sha256 : 62bf8d6a154637140bd6c4034e47a298f6d2fdcfaa80869eb49882339878efb5 , build time : Thu, 29 Oct 2026 22:41:50 UTC
 
@@ -67,3 +61,9 @@ linux-rt-docs-6.1.190-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 979e8f5e4304c4b4
 linux-rt-stalld-ebpf-plugin-6.1.190-2.ph5.x86_64.rpm | size : 84K , sha256 : e584a047f26214e5dc6634013e04f54327b2db123db02d3da806037b22267bbf , build time : Thu, 29 Oct 2026 22:41:48 UTC
 
 linux-tools-6.1.190-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 9a8ce84fe209d04005d51d16e1741361033cd9302ae0f216763f69b624062478 , build time : Thu, 29 Oct 2026 22:41:50 UTC
+
+linux-esx-6.1.190-2.ph5.x86_64.rpm | size : 17M , sha256 : 8e15c851ff1a4bebe56d5aef96fb9548d94ddfc4f644fe72537a02eb70d50121 , build time : Thu, 29 Oct 2026 22:41:50 UTC
+
+linux-esx-devel-6.1.190-2.ph5.x86_64.rpm | size : 12M , sha256 : a4729b3708a330119f24107016707b3b0dbbd66eeb565dcaade7ec92f7964a9a , build time : Thu, 29 Oct 2026 22:41:50 UTC
+
+linux-esx-docs-6.1.190-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 6c07c8276eb2eed358a68eff54c219df6f1f3f43f509e0daa75a8b02829d7977 , build time : Thu, 29 Oct 2026 22:41:50 UTC

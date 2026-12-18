@@ -18,18 +18,18 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['python3-tornado', 'xz', 'openssh', 'linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['python3-tornado', 'linux', 'linux-esx', 'openssh', 'xz'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
 python3-tornado - ['[CVE-2026-31958](https://nvd.nist.gov/vuln/detail/CVE-2026-31958)']
 
-openssh - ['[CVE-2026-35414](https://nvd.nist.gov/vuln/detail/CVE-2026-35414)', '[CVE-2026-35385](https://nvd.nist.gov/vuln/detail/CVE-2026-35385)']
+linux - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
 
 linux-esx - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
 
-linux - ['[CVE-2026-23268](https://nvd.nist.gov/vuln/detail/CVE-2026-23268)']
+openssh - ['[CVE-2026-35385](https://nvd.nist.gov/vuln/detail/CVE-2026-35385)', '[CVE-2026-35414](https://nvd.nist.gov/vuln/detail/CVE-2026-35414)']
 
 ### Moderate
 
@@ -39,32 +39,10 @@ xz - ['[CVE-2026-34743](https://nvd.nist.gov/vuln/detail/CVE-2026-34743)']
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
 
 python3-tornado-6.2-7.2.ph5.x86_64.rpm | size : 848K , sha256 : ec3b8a41748bb3598ea1d09de8c1d625d63a18d4158d1212cd5de82f11724612 , build time : Thu, 23 Apr 2026 13:55:27 UTC
-
-xz-5.4.0-6.ph5.x86_64.rpm | size : 92K , sha256 : 4b29c88a93022ebf2b9c6a5dcd3296ebdfda3da4b502429fa5fcf20bdb833a4b , build time : Thu, 23 Apr 2026 13:51:43 UTC
-
-xz-devel-5.4.0-6.ph5.x86_64.rpm | size : 108K , sha256 : c9d5922132017f2662c0adee574465bab8e02eecf1921a37622b5c649ec76d2e , build time : Thu, 23 Apr 2026 13:51:43 UTC
-
-xz-lang-5.4.0-6.ph5.x86_64.rpm | size : 112K , sha256 : e4b26a48fbe187cc15b7e65a02019a1d30cb0a200426756ae957f5aaadb74223 , build time : Thu, 23 Apr 2026 13:51:43 UTC
-
-xz-libs-5.4.0-6.ph5.x86_64.rpm | size : 104K , sha256 : 0aebba170c777cc30ec611f842c630bbf3f0f217c163366ce4d3dd4cd57cf038 , build time : Thu, 23 Apr 2026 13:51:43 UTC
-
-openssh-9.3p2-21.ph5.x86_64.rpm | size : 16K , sha256 : 28196a6933c8e3012211543d68c67ac6a6ecf9427fd523e426b4b1e571189dce , build time : Thu, 23 Apr 2026 13:53:02 UTC
-
-openssh-clients-9.3p2-21.ph5.x86_64.rpm | size : 932K , sha256 : e276a8fa6169aeca8a44358f2ca0e974c03db4dae2ee1977f5606f87642d5c63 , build time : Thu, 23 Apr 2026 13:53:02 UTC
-
-openssh-server-9.3p2-21.ph5.x86_64.rpm | size : 500K , sha256 : 6727432a3a3b6e2fde056efa4d3a23916ac7d2baeb9fbe7c7ebc1b6e5feba043 , build time : Thu, 23 Apr 2026 13:53:02 UTC
-
-openssh-socket-9.3p2-21.ph5.x86_64.rpm | size : 16K , sha256 : bb4bbcbaae22fd5cff385a47502cf87daa8f2a021dc138ba5dc346761cbab50e , build time : Thu, 23 Apr 2026 13:53:02 UTC
-
-linux-esx-6.1.169-1.ph5.x86_64.rpm | size : 17M , sha256 : 4c5459374cc4e692f8b7a38ffbf9a6bc2e3a315852b5a7077c35444f8be62b09 , build time : Thu, 23 Apr 2026 13:53:57 UTC
-
-linux-esx-devel-6.1.169-1.ph5.x86_64.rpm | size : 12M , sha256 : ddaf99497968d05790e967eeb8119da99240b19468616478c8c6162f259926ee , build time : Thu, 23 Apr 2026 13:53:57 UTC
-
-linux-esx-docs-6.1.169-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 93343880039b89d3f724e5a39a10dda5ff6df04d625d3663e3bc598a0fffba2e , build time : Thu, 23 Apr 2026 13:53:57 UTC
 
 linux-6.1.169-1.ph5.x86_64.rpm | size : 46M , sha256 : 15daf76b688ab20f70d97d8db776e60fa4174084069a92f21bca8c3358e1c271 , build time : Thu, 23 Apr 2026 13:53:40 UTC
 
@@ -93,3 +71,25 @@ linux-rt-docs-6.1.169-1.ph5.x86_64.rpm | size : 9.3M , sha256 : d29b6a5e99f2c86b
 linux-rt-stalld-ebpf-plugin-6.1.169-1.ph5.x86_64.rpm | size : 84K , sha256 : 03d2cc76ca603e1d1b5de3d48937d60f2bc1b5fc6d9cb208a19d4ec4d5edc32f , build time : Thu, 23 Apr 2026 13:53:57 UTC
 
 linux-tools-6.1.169-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 186bab28662e13bbdc0e0d971ad59701f46d96447a2b6d37422fd621707a8a16 , build time : Thu, 23 Apr 2026 13:53:40 UTC
+
+linux-esx-6.1.169-1.ph5.x86_64.rpm | size : 17M , sha256 : 4c5459374cc4e692f8b7a38ffbf9a6bc2e3a315852b5a7077c35444f8be62b09 , build time : Thu, 23 Apr 2026 13:53:57 UTC
+
+linux-esx-devel-6.1.169-1.ph5.x86_64.rpm | size : 12M , sha256 : ddaf99497968d05790e967eeb8119da99240b19468616478c8c6162f259926ee , build time : Thu, 23 Apr 2026 13:53:57 UTC
+
+linux-esx-docs-6.1.169-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 93343880039b89d3f724e5a39a10dda5ff6df04d625d3663e3bc598a0fffba2e , build time : Thu, 23 Apr 2026 13:53:57 UTC
+
+openssh-9.3p2-21.ph5.x86_64.rpm | size : 16K , sha256 : 28196a6933c8e3012211543d68c67ac6a6ecf9427fd523e426b4b1e571189dce , build time : Thu, 23 Apr 2026 13:53:02 UTC
+
+openssh-clients-9.3p2-21.ph5.x86_64.rpm | size : 932K , sha256 : e276a8fa6169aeca8a44358f2ca0e974c03db4dae2ee1977f5606f87642d5c63 , build time : Thu, 23 Apr 2026 13:53:02 UTC
+
+openssh-server-9.3p2-21.ph5.x86_64.rpm | size : 500K , sha256 : 6727432a3a3b6e2fde056efa4d3a23916ac7d2baeb9fbe7c7ebc1b6e5feba043 , build time : Thu, 23 Apr 2026 13:53:02 UTC
+
+openssh-socket-9.3p2-21.ph5.x86_64.rpm | size : 16K , sha256 : bb4bbcbaae22fd5cff385a47502cf87daa8f2a021dc138ba5dc346761cbab50e , build time : Thu, 23 Apr 2026 13:53:02 UTC
+
+xz-5.4.0-6.ph5.x86_64.rpm | size : 92K , sha256 : 4b29c88a93022ebf2b9c6a5dcd3296ebdfda3da4b502429fa5fcf20bdb833a4b , build time : Thu, 23 Apr 2026 13:51:43 UTC
+
+xz-devel-5.4.0-6.ph5.x86_64.rpm | size : 108K , sha256 : c9d5922132017f2662c0adee574465bab8e02eecf1921a37622b5c649ec76d2e , build time : Thu, 23 Apr 2026 13:51:43 UTC
+
+xz-lang-5.4.0-6.ph5.x86_64.rpm | size : 112K , sha256 : e4b26a48fbe187cc15b7e65a02019a1d30cb0a200426756ae957f5aaadb74223 , build time : Thu, 23 Apr 2026 13:51:43 UTC
+
+xz-libs-5.4.0-6.ph5.x86_64.rpm | size : 104K , sha256 : 0aebba170c777cc30ec611f842c630bbf3f0f217c163366ce4d3dd4cd57cf038 , build time : Thu, 23 Apr 2026 13:51:43 UTC

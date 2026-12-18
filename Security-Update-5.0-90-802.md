@@ -18,7 +18,7 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['sqlite', 'python3', 'python3-pyOpenSSL', 'strongswan'] packages of Photon OS have been released.
+Updates of ['python3-pyOpenSSL', 'python3', 'strongswan', 'sqlite'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,11 +27,11 @@ python3-pyOpenSSL - ['[CVE-2026-27459](https://nvd.nist.gov/vuln/detail/CVE-2026
 
 ### Important
 
-sqlite - ['[CVE-2025-70873](https://nvd.nist.gov/vuln/detail/CVE-2025-70873)']
-
 python3 - ['[CVE-2026-3479](https://nvd.nist.gov/vuln/detail/CVE-2026-3479)']
 
 strongswan - ['[CVE-2026-25075](https://nvd.nist.gov/vuln/detail/CVE-2026-25075)']
+
+sqlite - ['[CVE-2025-70873](https://nvd.nist.gov/vuln/detail/CVE-2025-70873)']
 
 ## Solution
 
@@ -39,11 +39,7 @@ Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
 
-sqlite-3.43.2-6.ph5.x86_64.rpm | size : 740K , sha256 : d8f777fb356796eb020a3def733fc7df0eb1135b9dd4c5fd9f38c263f74e3a05 , build time : Sat, 04 Apr 2026 00:54:48 UTC
-
-sqlite-devel-3.43.2-6.ph5.x86_64.rpm | size : 148K , sha256 : 0d4c54eb312410e3924dbeabbf3f294d8cf9b0eea694ad20ae891f7124f1b7e8 , build time : Sat, 04 Apr 2026 00:54:48 UTC
-
-sqlite-libs-3.43.2-6.ph5.x86_64.rpm | size : 568K , sha256 : c10f581f1fa20ce6a5b5e636ca2d5bc01e9ca672247891775d2728275954857c , build time : Sat, 04 Apr 2026 00:54:48 UTC
+python3-pyOpenSSL-23.3.0-2.2.ph5.noarch.rpm | size : 120K , sha256 : ad2da1306445d3d28b6d9c05b30ab388ec2cda644e7bdc738b488d2f1fdc7016 , build time : Sat, 04 Apr 2026 01:21:36 UTC
 
 python3-3.11.13-6.3.ph5.x86_64.rpm | size : 1.6M , sha256 : 483362acc2d4a54add2094576ec9d6c86671d510c0cd8090cc609cfd72ff1385 , build time : Sat, 04 Apr 2026 01:02:10 UTC
 
@@ -61,6 +57,10 @@ python3-tools-3.11.13-6.3.ph5.x86_64.rpm | size : 152K , sha256 : 98af80859bf6a6
 
 python3-xml-3.11.13-6.3.ph5.x86_64.rpm | size : 100K , sha256 : 7cd850d6b526facf44e94dcd573ca21cff25bb5c4104649a1842a1f828723727 , build time : Sat, 04 Apr 2026 01:02:10 UTC
 
-python3-pyOpenSSL-23.3.0-2.2.ph5.noarch.rpm | size : 120K , sha256 : ad2da1306445d3d28b6d9c05b30ab388ec2cda644e7bdc738b488d2f1fdc7016 , build time : Sat, 04 Apr 2026 01:21:36 UTC
-
 strongswan-5.9.8-7.ph5.x86_64.rpm | size : 1.2M , sha256 : 6d82ea0bcb3b5d23e626e8bc9ec4f77dd889566fb04fcefa5aacfc6c169dac7c , build time : Sat, 04 Apr 2026 01:25:49 UTC
+
+sqlite-3.43.2-6.ph5.x86_64.rpm | size : 740K , sha256 : d8f777fb356796eb020a3def733fc7df0eb1135b9dd4c5fd9f38c263f74e3a05 , build time : Sat, 04 Apr 2026 00:54:48 UTC
+
+sqlite-devel-3.43.2-6.ph5.x86_64.rpm | size : 148K , sha256 : 0d4c54eb312410e3924dbeabbf3f294d8cf9b0eea694ad20ae891f7124f1b7e8 , build time : Sat, 04 Apr 2026 00:54:48 UTC
+
+sqlite-libs-3.43.2-6.ph5.x86_64.rpm | size : 568K , sha256 : c10f581f1fa20ce6a5b5e636ca2d5bc01e9ca672247891775d2728275954857c , build time : Sat, 04 Apr 2026 00:54:48 UTC

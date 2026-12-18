@@ -25,19 +25,19 @@ Updates of ['nodejs', 'kafka'] packages of Photon OS have been released.
 
 nodejs - ['[CVE-2026-109383](https://nvd.nist.gov/vuln/detail/CVE-2026-109383)']
 
-kafka - ['[CVE-2026-111115](https://nvd.nist.gov/vuln/detail/CVE-2026-111115)', '[CVE-2026-111496](https://nvd.nist.gov/vuln/detail/CVE-2026-111496)', '[CVE-2026-111108](https://nvd.nist.gov/vuln/detail/CVE-2026-111108)']
+kafka - ['[CVE-2026-111115](https://nvd.nist.gov/vuln/detail/CVE-2026-111115)', '[CVE-2026-111108](https://nvd.nist.gov/vuln/detail/CVE-2026-111108)', '[CVE-2026-111496](https://nvd.nist.gov/vuln/detail/CVE-2026-111496)']
 
 ### Important
 
-nodejs - ['[CVE-2026-87018](https://nvd.nist.gov/vuln/detail/CVE-2026-87018)', '[CVE-2026-59873](https://nvd.nist.gov/vuln/detail/CVE-2026-59873)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)', '[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-59874](https://nvd.nist.gov/vuln/detail/CVE-2026-59874)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)', '[CVE-2026-59871](https://nvd.nist.gov/vuln/detail/CVE-2026-59871)', '[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123865](https://nvd.nist.gov/vuln/detail/CVE-2026-123865)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-109924](https://nvd.nist.gov/vuln/detail/CVE-2026-109924)', '[CVE-2026-109869](https://nvd.nist.gov/vuln/detail/CVE-2026-109869)', '[CVE-2026-109932](https://nvd.nist.gov/vuln/detail/CVE-2026-109932)', '[CVE-2026-19534](https://nvd.nist.gov/vuln/detail/CVE-2026-19534)', '[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)']
+nodejs - ['[CVE-2026-123863](https://nvd.nist.gov/vuln/detail/CVE-2026-123863)', '[CVE-2026-123874](https://nvd.nist.gov/vuln/detail/CVE-2026-123874)', '[CVE-2026-59873](https://nvd.nist.gov/vuln/detail/CVE-2026-59873)', '[CVE-2026-109924](https://nvd.nist.gov/vuln/detail/CVE-2026-109924)', '[CVE-2026-109932](https://nvd.nist.gov/vuln/detail/CVE-2026-109932)', '[CVE-2026-109869](https://nvd.nist.gov/vuln/detail/CVE-2026-109869)', '[CVE-2026-59871](https://nvd.nist.gov/vuln/detail/CVE-2026-59871)', '[CVE-2026-123864](https://nvd.nist.gov/vuln/detail/CVE-2026-123864)', '[CVE-2026-123866](https://nvd.nist.gov/vuln/detail/CVE-2026-123866)', '[CVE-2026-123865](https://nvd.nist.gov/vuln/detail/CVE-2026-123865)', '[CVE-2026-19534](https://nvd.nist.gov/vuln/detail/CVE-2026-19534)', '[CVE-2026-126051](https://nvd.nist.gov/vuln/detail/CVE-2026-126051)', '[CVE-2026-59874](https://nvd.nist.gov/vuln/detail/CVE-2026-59874)', '[CVE-2026-123872](https://nvd.nist.gov/vuln/detail/CVE-2026-123872)', '[CVE-2026-87018](https://nvd.nist.gov/vuln/detail/CVE-2026-87018)']
 
 ### Moderate
 
-nodejs - ['[CVE-2026-123828](https://nvd.nist.gov/vuln/detail/CVE-2026-123828)', '[CVE-2026-123877](https://nvd.nist.gov/vuln/detail/CVE-2026-123877)', '[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)', '[CVE-2026-123867](https://nvd.nist.gov/vuln/detail/CVE-2026-123867)', '[CVE-2026-123871](https://nvd.nist.gov/vuln/detail/CVE-2026-123871)', '[CVE-2026-123875](https://nvd.nist.gov/vuln/detail/CVE-2026-123875)']
+nodejs - ['[CVE-2026-123871](https://nvd.nist.gov/vuln/detail/CVE-2026-123871)', '[CVE-2026-123828](https://nvd.nist.gov/vuln/detail/CVE-2026-123828)', '[CVE-2026-123867](https://nvd.nist.gov/vuln/detail/CVE-2026-123867)', '[CVE-2026-123868](https://nvd.nist.gov/vuln/detail/CVE-2026-123868)', '[CVE-2026-123875](https://nvd.nist.gov/vuln/detail/CVE-2026-123875)', '[CVE-2026-123877](https://nvd.nist.gov/vuln/detail/CVE-2026-123877)']
 
 ### Low
 
-nodejs - ['[CVE-2026-123829](https://nvd.nist.gov/vuln/detail/CVE-2026-123829)', '[CVE-2026-123862](https://nvd.nist.gov/vuln/detail/CVE-2026-123862)']
+nodejs - ['[CVE-2026-123862](https://nvd.nist.gov/vuln/detail/CVE-2026-123862)', '[CVE-2026-123829](https://nvd.nist.gov/vuln/detail/CVE-2026-123829)']
 
 ## Solution
 

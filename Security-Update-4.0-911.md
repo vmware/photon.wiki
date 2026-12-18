@@ -23,7 +23,7 @@ Updates of ['openssh'] packages of Photon OS have been released.
 
 ### Low
 
-openssh - ['[CVE-2025-61984](https://nvd.nist.gov/vuln/detail/CVE-2025-61984)', '[CVE-2025-61985](https://nvd.nist.gov/vuln/detail/CVE-2025-61985)']
+openssh - ['[CVE-2025-61985](https://nvd.nist.gov/vuln/detail/CVE-2025-61985)', '[CVE-2025-61984](https://nvd.nist.gov/vuln/detail/CVE-2025-61984)']
 
 ## Solution
 

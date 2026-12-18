@@ -29,7 +29,7 @@ redis - ['[CVE-2024-31449](https://nvd.nist.gov/vuln/detail/CVE-2024-31449)']
 
 vim - ['[CVE-2024-47814](https://nvd.nist.gov/vuln/detail/CVE-2024-47814)']
 
-redis - ['[CVE-2024-31228](https://nvd.nist.gov/vuln/detail/CVE-2024-31228)', '[CVE-2024-31227](https://nvd.nist.gov/vuln/detail/CVE-2024-31227)']
+redis - ['[CVE-2024-31227](https://nvd.nist.gov/vuln/detail/CVE-2024-31227)', '[CVE-2024-31228](https://nvd.nist.gov/vuln/detail/CVE-2024-31228)']
 
 ## Solution
 

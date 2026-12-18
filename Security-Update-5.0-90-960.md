@@ -27,15 +27,15 @@ linux-esx - ['[CVE-2025-68341](https://nvd.nist.gov/vuln/detail/CVE-2025-68341)'
 
 ### Important
 
-linux-esx - ['[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-40362](https://nvd.nist.gov/vuln/detail/CVE-2025-40362)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2025-68352](https://nvd.nist.gov/vuln/detail/CVE-2025-68352)', '[CVE-2025-68748](https://nvd.nist.gov/vuln/detail/CVE-2025-68748)']
+linux-esx - ['[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)', '[CVE-2025-68748](https://nvd.nist.gov/vuln/detail/CVE-2025-68748)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)', '[CVE-2025-40362](https://nvd.nist.gov/vuln/detail/CVE-2025-40362)', '[CVE-2025-68352](https://nvd.nist.gov/vuln/detail/CVE-2025-68352)']
 
 ### Moderate
 
-linux-esx - ['[CVE-2025-71153](https://nvd.nist.gov/vuln/detail/CVE-2025-71153)', '[CVE-2025-68356](https://nvd.nist.gov/vuln/detail/CVE-2025-68356)', '[CVE-2025-68338](https://nvd.nist.gov/vuln/detail/CVE-2025-68338)', '[CVE-2025-68361](https://nvd.nist.gov/vuln/detail/CVE-2025-68361)', '[CVE-2026-23000](https://nvd.nist.gov/vuln/detail/CVE-2026-23000)', '[CVE-2025-68744](https://nvd.nist.gov/vuln/detail/CVE-2025-68744)', '[CVE-2026-22996](https://nvd.nist.gov/vuln/detail/CVE-2026-22996)', '[CVE-2025-71151](https://nvd.nist.gov/vuln/detail/CVE-2025-71151)', '[CVE-2025-68348](https://nvd.nist.gov/vuln/detail/CVE-2025-68348)', '[CVE-2026-22989](https://nvd.nist.gov/vuln/detail/CVE-2026-22989)']
+linux-esx - ['[CVE-2025-68361](https://nvd.nist.gov/vuln/detail/CVE-2025-68361)', '[CVE-2025-71153](https://nvd.nist.gov/vuln/detail/CVE-2025-71153)', '[CVE-2025-68744](https://nvd.nist.gov/vuln/detail/CVE-2025-68744)', '[CVE-2025-71151](https://nvd.nist.gov/vuln/detail/CVE-2025-71151)', '[CVE-2025-68356](https://nvd.nist.gov/vuln/detail/CVE-2025-68356)', '[CVE-2025-68348](https://nvd.nist.gov/vuln/detail/CVE-2025-68348)', '[CVE-2026-22996](https://nvd.nist.gov/vuln/detail/CVE-2026-22996)', '[CVE-2025-68338](https://nvd.nist.gov/vuln/detail/CVE-2025-68338)', '[CVE-2026-22989](https://nvd.nist.gov/vuln/detail/CVE-2026-22989)', '[CVE-2026-23000](https://nvd.nist.gov/vuln/detail/CVE-2026-23000)']
 
 ### Low
 
-linux-esx - ['[CVE-2025-68329](https://nvd.nist.gov/vuln/detail/CVE-2025-68329)', '[CVE-2025-71148](https://nvd.nist.gov/vuln/detail/CVE-2025-71148)']
+linux-esx - ['[CVE-2025-71148](https://nvd.nist.gov/vuln/detail/CVE-2025-71148)', '[CVE-2025-68329](https://nvd.nist.gov/vuln/detail/CVE-2025-68329)']
 
 ## Solution
 

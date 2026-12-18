@@ -27,7 +27,7 @@ nodejs - ['[CVE-2026-48930](https://nvd.nist.gov/vuln/detail/CVE-2026-48930)']
 
 ### Important
 
-nodejs - ['[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)', '[CVE-2026-48933](https://nvd.nist.gov/vuln/detail/CVE-2026-48933)', '[CVE-2026-56848](https://nvd.nist.gov/vuln/detail/CVE-2026-56848)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)', '[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[CVE-2026-56846](https://nvd.nist.gov/vuln/detail/CVE-2026-56846)', '[CVE-2026-48615](https://nvd.nist.gov/vuln/detail/CVE-2026-48615)', '[CVE-2026-48619](https://nvd.nist.gov/vuln/detail/CVE-2026-48619)']
+nodejs - ['[CVE-2026-48937](https://nvd.nist.gov/vuln/detail/CVE-2026-48937)', '[CVE-2026-48615](https://nvd.nist.gov/vuln/detail/CVE-2026-48615)', '[CVE-2026-48617](https://nvd.nist.gov/vuln/detail/CVE-2026-48617)', '[CVE-2026-48933](https://nvd.nist.gov/vuln/detail/CVE-2026-48933)', '[CVE-2026-56846](https://nvd.nist.gov/vuln/detail/CVE-2026-56846)', '[CVE-2026-56848](https://nvd.nist.gov/vuln/detail/CVE-2026-56848)', '[CVE-2026-48619](https://nvd.nist.gov/vuln/detail/CVE-2026-48619)', '[CVE-2026-58043](https://nvd.nist.gov/vuln/detail/CVE-2026-58043)']
 
 ### Moderate
 

@@ -18,27 +18,21 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-linux-esx - ['[CVE-2025-21702](https://nvd.nist.gov/vuln/detail/CVE-2025-21702)', '[CVE-2024-26982](https://nvd.nist.gov/vuln/detail/CVE-2024-26982)', '[CVE-2024-53166](https://nvd.nist.gov/vuln/detail/CVE-2024-53166)', '[CVE-2025-21700](https://nvd.nist.gov/vuln/detail/CVE-2025-21700)', '[CVE-2024-58002](https://nvd.nist.gov/vuln/detail/CVE-2024-58002)']
+linux - ['[CVE-2024-53166](https://nvd.nist.gov/vuln/detail/CVE-2024-53166)', '[CVE-2025-21700](https://nvd.nist.gov/vuln/detail/CVE-2025-21700)', '[CVE-2024-58002](https://nvd.nist.gov/vuln/detail/CVE-2024-58002)', '[CVE-2024-26982](https://nvd.nist.gov/vuln/detail/CVE-2024-26982)', '[CVE-2025-21702](https://nvd.nist.gov/vuln/detail/CVE-2025-21702)']
 
-linux - ['[CVE-2025-21702](https://nvd.nist.gov/vuln/detail/CVE-2025-21702)', '[CVE-2024-26982](https://nvd.nist.gov/vuln/detail/CVE-2024-26982)', '[CVE-2024-53166](https://nvd.nist.gov/vuln/detail/CVE-2024-53166)', '[CVE-2025-21700](https://nvd.nist.gov/vuln/detail/CVE-2025-21700)', '[CVE-2024-58002](https://nvd.nist.gov/vuln/detail/CVE-2024-58002)']
+linux-esx - ['[CVE-2024-53166](https://nvd.nist.gov/vuln/detail/CVE-2024-53166)', '[CVE-2025-21700](https://nvd.nist.gov/vuln/detail/CVE-2025-21700)', '[CVE-2024-58002](https://nvd.nist.gov/vuln/detail/CVE-2024-58002)', '[CVE-2024-26982](https://nvd.nist.gov/vuln/detail/CVE-2024-26982)', '[CVE-2025-21702](https://nvd.nist.gov/vuln/detail/CVE-2025-21702)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.130-1.ph5.x86_64.rpm | size : 16M , sha256 : 971fe26153c9d5e7979ff6cea7f2347ebac15b982380bd7863c288b4ee401fad , build time : Wed, 12 Mar 2025 18:33:24 UTC
-
-linux-esx-devel-6.1.130-1.ph5.x86_64.rpm | size : 12M , sha256 : 7416e7dceec33c03cd06edbc04fe82e1205dbe80ecab4fbe4db17368ce94e618 , build time : Wed, 12 Mar 2025 18:33:24 UTC
-
-linux-esx-docs-6.1.130-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 78309732588eef311e8379c087770cdeb1aa37324141177b0fc59ce8f346a0aa , build time : Wed, 12 Mar 2025 18:33:24 UTC
 
 linux-6.1.130-1.ph5.x86_64.rpm | size : 47M , sha256 : d28967f5d32c5d8a03515ddd8efa4c1881124b4b83eb761de91abe4a5dde66f8 , build time : Wed, 12 Mar 2025 18:33:23 UTC
 
@@ -67,3 +61,9 @@ linux-rt-docs-6.1.130-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 6841a6fd7758f4aa
 linux-rt-stalld-ebpf-plugin-6.1.130-1.ph5.x86_64.rpm | size : 104K , sha256 : 6257b7d851d766c1da49644bb8272cde5bfe14e2d1881be05dba679f84a6f19f , build time : Wed, 12 Mar 2025 18:34:20 UTC
 
 linux-tools-6.1.130-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 647f9be71d947b827f9572bd30f832e9bdbe715e26db2da1f0e0483c7dda615c , build time : Wed, 12 Mar 2025 18:33:23 UTC
+
+linux-esx-6.1.130-1.ph5.x86_64.rpm | size : 16M , sha256 : 971fe26153c9d5e7979ff6cea7f2347ebac15b982380bd7863c288b4ee401fad , build time : Wed, 12 Mar 2025 18:33:24 UTC
+
+linux-esx-devel-6.1.130-1.ph5.x86_64.rpm | size : 12M , sha256 : 7416e7dceec33c03cd06edbc04fe82e1205dbe80ecab4fbe4db17368ce94e618 , build time : Wed, 12 Mar 2025 18:33:24 UTC
+
+linux-esx-docs-6.1.130-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 78309732588eef311e8379c087770cdeb1aa37324141177b0fc59ce8f346a0aa , build time : Wed, 12 Mar 2025 18:33:24 UTC

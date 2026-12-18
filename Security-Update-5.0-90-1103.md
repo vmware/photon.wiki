@@ -18,26 +18,30 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['mysql', 'nginx', 'ruby'] packages of Photon OS have been released.
+Updates of ['ruby', 'mysql', 'nginx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
+ruby - ['[CVE-2026-132825](https://nvd.nist.gov/vuln/detail/CVE-2026-132825)']
+
 mysql - ['[CVE-2026-114950](https://nvd.nist.gov/vuln/detail/CVE-2026-114950)', '[CVE-2026-114951](https://nvd.nist.gov/vuln/detail/CVE-2026-114951)', '[CVE-2026-127428](https://nvd.nist.gov/vuln/detail/CVE-2026-127428)']
 
-nginx - ['[CVE-2026-113425](https://nvd.nist.gov/vuln/detail/CVE-2026-113425)', '[CVE-2026-123634](https://nvd.nist.gov/vuln/detail/CVE-2026-123634)', '[CVE-2026-118899](https://nvd.nist.gov/vuln/detail/CVE-2026-118899)', '[CVE-2026-42533](https://nvd.nist.gov/vuln/detail/CVE-2026-42533)', '[CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007)', '[CVE-2026-121810](https://nvd.nist.gov/vuln/detail/CVE-2026-121810)', '[CVE-2026-123633](https://nvd.nist.gov/vuln/detail/CVE-2026-123633)', '[CVE-2026-60005](https://nvd.nist.gov/vuln/detail/CVE-2026-60005)']
-
-ruby - ['[CVE-2026-132825](https://nvd.nist.gov/vuln/detail/CVE-2026-132825)']
+nginx - ['[CVE-2026-121810](https://nvd.nist.gov/vuln/detail/CVE-2026-121810)', '[CVE-2026-60005](https://nvd.nist.gov/vuln/detail/CVE-2026-60005)', '[CVE-2026-123633](https://nvd.nist.gov/vuln/detail/CVE-2026-123633)', '[CVE-2026-42533](https://nvd.nist.gov/vuln/detail/CVE-2026-42533)', '[CVE-2026-113425](https://nvd.nist.gov/vuln/detail/CVE-2026-113425)', '[CVE-2026-123634](https://nvd.nist.gov/vuln/detail/CVE-2026-123634)', '[CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007)', '[CVE-2026-118899](https://nvd.nist.gov/vuln/detail/CVE-2026-118899)']
 
 ### Moderate
 
-nginx - ['[CVE-2026-48142](https://nvd.nist.gov/vuln/detail/CVE-2026-48142)', '[CVE-2026-40701](https://nvd.nist.gov/vuln/detail/CVE-2026-40701)']
+nginx - ['[CVE-2026-40701](https://nvd.nist.gov/vuln/detail/CVE-2026-40701)', '[CVE-2026-48142](https://nvd.nist.gov/vuln/detail/CVE-2026-48142)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+ruby-3.4.12-0.0.2.ph5.x86_64.rpm | size : 14M , sha256 : 96a91f7a72b0db789697e3c306f6141ea63c3a881ad348e3a836a36ad487acae , build time : Tue, 01 Dec 2026 20:54:13 UTC
+
+ruby-devel-3.4.12-0.0.2.ph5.x86_64.rpm | size : 16K , sha256 : 95c894e13d526bce300363cf5a2db64fabedc3d289ae1d3590de7fded95749fa , build time : Tue, 01 Dec 2026 20:54:13 UTC
 
 mysql-8.4.13.1-1.ph5.x86_64.rpm | size : 29M , sha256 : 87aa016ca00239048d88e7e0b9478722d559fea4f02f6b4ccef2145d8029b7c4 , build time : Tue, 01 Dec 2026 21:31:38 UTC
 
@@ -58,7 +62,3 @@ nginx-mod-njs-1.30.7-0.0.1.ph5.x86_64.rpm | size : 500K , sha256 : 491bd6b854e45
 nginx-mod-stream-1.30.7-0.0.1.ph5.x86_64.rpm | size : 88K , sha256 : f5b3c23b114974e6074579ff848d0ff8c2f1e50d830096ad260f5e9d99489fa8 , build time : Tue, 01 Dec 2026 20:54:17 UTC
 
 nginx-mod-stream-ssl-preread-1.30.7-0.0.1.ph5.x86_64.rpm | size : 20K , sha256 : 70506f50c3bea054498a9ff06137076cea9645a2c832e89715f1030e90fc66ee , build time : Tue, 01 Dec 2026 20:54:17 UTC
-
-ruby-3.4.12-0.0.2.ph5.x86_64.rpm | size : 14M , sha256 : 96a91f7a72b0db789697e3c306f6141ea63c3a881ad348e3a836a36ad487acae , build time : Tue, 01 Dec 2026 20:54:13 UTC
-
-ruby-devel-3.4.12-0.0.2.ph5.x86_64.rpm | size : 16K , sha256 : 95c894e13d526bce300363cf5a2db64fabedc3d289ae1d3590de7fded95749fa , build time : Tue, 01 Dec 2026 20:54:13 UTC

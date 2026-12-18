@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['coreutils', 'glib', 'rpm'] packages of Photon OS have been released.
+Updates of ['glib', 'rpm', 'coreutils'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,9 +27,9 @@ rpm - ['[CVE-2026-44604](https://nvd.nist.gov/vuln/detail/CVE-2026-44604)']
 
 ### Moderate
 
-coreutils - ['[CVE-2026-56392](https://nvd.nist.gov/vuln/detail/CVE-2026-56392)']
-
 rpm - ['[BDSA-2026-22478](https://nvd.nist.gov/vuln/detail/BDSA-2026-22478)']
+
+coreutils - ['[CVE-2026-56392](https://nvd.nist.gov/vuln/detail/CVE-2026-56392)']
 
 ### Low
 
@@ -40,12 +40,6 @@ glib - ['[CVE-2025-3360](https://nvd.nist.gov/vuln/detail/CVE-2025-3360)']
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
-
-coreutils-9.1-10.ph5.x86_64.rpm | size : 1.3M , sha256 : 27fe50352fa0edf4eb18ba3a49fe32b9be77ef3a0f31805feca3de7506d21da0 , build time : Tue, 11 Aug 2026 12:54:13 UTC
-
-coreutils-lang-9.1-10.ph5.x86_64.rpm | size : 1.6M , sha256 : 0d23ad1e14f7622887a255d1ba733ce8c538c40d601bc4eb789f47de8aed8783 , build time : Tue, 11 Aug 2026 12:54:13 UTC
-
-coreutils-minimal-9.1-10.ph5.x86_64.rpm | size : 32K , sha256 : e58d24b3168bc31f9404423315f0be1927c9567fc4c24d2ebd503fb36e2e8c0b , build time : Tue, 11 Aug 2026 12:54:13 UTC
 
 glib-2.89.2-1.ph5.x86_64.rpm | size : 1.6M , sha256 : 03398373823abeaed09e1a22979f0a90c6e18216850e7780f2f5d49bc8e36814 , build time : Tue, 11 Aug 2026 12:56:44 UTC
 
@@ -70,3 +64,9 @@ rpm-plugin-selinux-6.0.1-5.ph5.x86_64.rpm | size : 24K , sha256 : 4776e3c7f2d686
 rpm-plugin-systemd-inhibit-6.0.1-5.ph5.x86_64.rpm | size : 24K , sha256 : eb553634d4128b051d6d0e5cbb29cf768f43d56673c406543774f3a15d62a050 , build time : Tue, 11 Aug 2026 12:59:33 UTC
 
 rpm-sign-libs-6.0.1-5.ph5.x86_64.rpm | size : 28K , sha256 : e07d010566e5d69371e9a0e6a35dab6d0b113d3c6c7ec9a271f4c854c85e3ec6 , build time : Tue, 11 Aug 2026 12:59:33 UTC
+
+coreutils-9.1-10.ph5.x86_64.rpm | size : 1.3M , sha256 : 27fe50352fa0edf4eb18ba3a49fe32b9be77ef3a0f31805feca3de7506d21da0 , build time : Tue, 11 Aug 2026 12:54:13 UTC
+
+coreutils-lang-9.1-10.ph5.x86_64.rpm | size : 1.6M , sha256 : 0d23ad1e14f7622887a255d1ba733ce8c538c40d601bc4eb789f47de8aed8783 , build time : Tue, 11 Aug 2026 12:54:13 UTC
+
+coreutils-minimal-9.1-10.ph5.x86_64.rpm | size : 32K , sha256 : e58d24b3168bc31f9404423315f0be1927c9567fc4c24d2ebd503fb36e2e8c0b , build time : Tue, 11 Aug 2026 12:54:13 UTC

@@ -27,7 +27,7 @@ suricata - ['[CVE-2024-28870](https://nvd.nist.gov/vuln/detail/CVE-2024-28870)']
 
 ### Moderate
 
-libvirt - ['[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)', '[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)']
+libvirt - ['[CVE-2024-2494](https://nvd.nist.gov/vuln/detail/CVE-2024-2494)', '[CVE-2024-2496](https://nvd.nist.gov/vuln/detail/CVE-2024-2496)']
 
 ## Solution
 

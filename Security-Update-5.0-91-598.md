@@ -18,27 +18,21 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-linux-esx - ['[CVE-2024-57982](https://nvd.nist.gov/vuln/detail/CVE-2024-57982)']
-
 linux - ['[CVE-2024-57982](https://nvd.nist.gov/vuln/detail/CVE-2024-57982)']
+
+linux-esx - ['[CVE-2024-57982](https://nvd.nist.gov/vuln/detail/CVE-2024-57982)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.147-3.ph5.x86_64.rpm | size : 17M , sha256 : 53b1248ce2e35801019cb7dbf471d17caa577ab209aa4cd57aea56c8b8b3eef0 , build time : Thu, 21 Aug 2025 05:13:01 UTC
-
-linux-esx-devel-6.1.147-3.ph5.x86_64.rpm | size : 12M , sha256 : 7743ff71ca8547cf01ad0b63d1b9555f204ec8a10e287f927ffc028c9d677337 , build time : Thu, 21 Aug 2025 05:13:01 UTC
-
-linux-esx-docs-6.1.147-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8f706d8b43a7685129d508f8223cf8b2a458910f63763c1319b287d8dbfce89b , build time : Thu, 21 Aug 2025 05:13:01 UTC
 
 linux-6.1.147-5.ph5.x86_64.rpm | size : 46M , sha256 : 129d069dca19fc2c9ba2396b015cbc914b924895f809f6b139144ef4978830f3 , build time : Thu, 21 Aug 2025 05:13:01 UTC
 
@@ -53,3 +47,9 @@ linux-drivers-sound-6.1.147-5.ph5.x86_64.rpm | size : 1008K , sha256 : 724b481a3
 linux-python3-perf-6.1.147-5.ph5.x86_64.rpm | size : 216K , sha256 : 1b61e0be41fb816a1c496920b64d744475d8ab81677cc7e98a6937674dfb8396 , build time : Thu, 21 Aug 2025 05:13:01 UTC
 
 linux-tools-6.1.147-5.ph5.x86_64.rpm | size : 2.1M , sha256 : a7c7574868b1e6f9cb019af4b47c63c7ec2c861dcf0b9ab2e008e0a8670b3cbb , build time : Thu, 21 Aug 2025 05:13:01 UTC
+
+linux-esx-6.1.147-3.ph5.x86_64.rpm | size : 17M , sha256 : 53b1248ce2e35801019cb7dbf471d17caa577ab209aa4cd57aea56c8b8b3eef0 , build time : Thu, 21 Aug 2025 05:13:01 UTC
+
+linux-esx-devel-6.1.147-3.ph5.x86_64.rpm | size : 12M , sha256 : 7743ff71ca8547cf01ad0b63d1b9555f204ec8a10e287f927ffc028c9d677337 , build time : Thu, 21 Aug 2025 05:13:01 UTC
+
+linux-esx-docs-6.1.147-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 8f706d8b43a7685129d508f8223cf8b2a458910f63763c1319b287d8dbfce89b , build time : Thu, 21 Aug 2025 05:13:01 UTC

@@ -27,7 +27,7 @@ linux - ['[CVE-2024-35865](https://nvd.nist.gov/vuln/detail/CVE-2024-35865)']
 
 ### Important
 
-linux - ['[CVE-2024-35864](https://nvd.nist.gov/vuln/detail/CVE-2024-35864)', '[CVE-2024-35868](https://nvd.nist.gov/vuln/detail/CVE-2024-35868)', '[CVE-2024-35863](https://nvd.nist.gov/vuln/detail/CVE-2024-35863)', '[CVE-2024-26928](https://nvd.nist.gov/vuln/detail/CVE-2024-26928)', '[CVE-2024-35867](https://nvd.nist.gov/vuln/detail/CVE-2024-35867)']
+linux - ['[CVE-2024-35868](https://nvd.nist.gov/vuln/detail/CVE-2024-35868)', '[CVE-2024-35864](https://nvd.nist.gov/vuln/detail/CVE-2024-35864)', '[CVE-2024-35867](https://nvd.nist.gov/vuln/detail/CVE-2024-35867)', '[CVE-2024-35863](https://nvd.nist.gov/vuln/detail/CVE-2024-35863)', '[CVE-2024-26928](https://nvd.nist.gov/vuln/detail/CVE-2024-26928)']
 
 ### Moderate
 

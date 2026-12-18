@@ -18,33 +18,27 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['linux-esx', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-linux-esx - ['[CVE-2024-35870](https://nvd.nist.gov/vuln/detail/CVE-2024-35870)']
-
 linux - ['[CVE-2024-35870](https://nvd.nist.gov/vuln/detail/CVE-2024-35870)']
+
+linux-esx - ['[CVE-2024-35870](https://nvd.nist.gov/vuln/detail/CVE-2024-35870)']
 
 ### Important
 
-linux-esx - ['[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)', '[CVE-2024-44949](https://nvd.nist.gov/vuln/detail/CVE-2024-44949)', '[CVE-2024-26952](https://nvd.nist.gov/vuln/detail/CVE-2024-26952)', '[CVE-2024-35964](https://nvd.nist.gov/vuln/detail/CVE-2024-35964)', '[CVE-2024-53142](https://nvd.nist.gov/vuln/detail/CVE-2024-53142)', '[CVE-2024-50242](https://nvd.nist.gov/vuln/detail/CVE-2024-50242)', '[CVE-2024-49861](https://nvd.nist.gov/vuln/detail/CVE-2024-49861)', '[CVE-2024-53099](https://nvd.nist.gov/vuln/detail/CVE-2024-53099)', '[CVE-2024-49996](https://nvd.nist.gov/vuln/detail/CVE-2024-49996)', '[CVE-2024-56759](https://nvd.nist.gov/vuln/detail/CVE-2024-56759)', '[CVE-2024-53141](https://nvd.nist.gov/vuln/detail/CVE-2024-53141)']
+linux - ['[CVE-2024-53141](https://nvd.nist.gov/vuln/detail/CVE-2024-53141)', '[CVE-2024-49861](https://nvd.nist.gov/vuln/detail/CVE-2024-49861)', '[CVE-2024-50242](https://nvd.nist.gov/vuln/detail/CVE-2024-50242)', '[CVE-2024-53099](https://nvd.nist.gov/vuln/detail/CVE-2024-53099)', '[CVE-2024-49996](https://nvd.nist.gov/vuln/detail/CVE-2024-49996)', '[CVE-2024-44949](https://nvd.nist.gov/vuln/detail/CVE-2024-44949)', '[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)', '[CVE-2024-35964](https://nvd.nist.gov/vuln/detail/CVE-2024-35964)', '[CVE-2024-26952](https://nvd.nist.gov/vuln/detail/CVE-2024-26952)', '[CVE-2024-53142](https://nvd.nist.gov/vuln/detail/CVE-2024-53142)', '[CVE-2024-56759](https://nvd.nist.gov/vuln/detail/CVE-2024-56759)']
 
-linux - ['[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)', '[CVE-2024-44949](https://nvd.nist.gov/vuln/detail/CVE-2024-44949)', '[CVE-2024-26952](https://nvd.nist.gov/vuln/detail/CVE-2024-26952)', '[CVE-2024-35964](https://nvd.nist.gov/vuln/detail/CVE-2024-35964)', '[CVE-2024-53142](https://nvd.nist.gov/vuln/detail/CVE-2024-53142)', '[CVE-2024-50242](https://nvd.nist.gov/vuln/detail/CVE-2024-50242)', '[CVE-2024-49861](https://nvd.nist.gov/vuln/detail/CVE-2024-49861)', '[CVE-2024-53099](https://nvd.nist.gov/vuln/detail/CVE-2024-53099)', '[CVE-2024-49996](https://nvd.nist.gov/vuln/detail/CVE-2024-49996)', '[CVE-2024-56759](https://nvd.nist.gov/vuln/detail/CVE-2024-56759)', '[CVE-2024-53141](https://nvd.nist.gov/vuln/detail/CVE-2024-53141)']
+linux-esx - ['[CVE-2024-53141](https://nvd.nist.gov/vuln/detail/CVE-2024-53141)', '[CVE-2024-49861](https://nvd.nist.gov/vuln/detail/CVE-2024-49861)', '[CVE-2024-50242](https://nvd.nist.gov/vuln/detail/CVE-2024-50242)', '[CVE-2024-53099](https://nvd.nist.gov/vuln/detail/CVE-2024-53099)', '[CVE-2024-49996](https://nvd.nist.gov/vuln/detail/CVE-2024-49996)', '[CVE-2024-44949](https://nvd.nist.gov/vuln/detail/CVE-2024-44949)', '[CVE-2024-47745](https://nvd.nist.gov/vuln/detail/CVE-2024-47745)', '[CVE-2024-35964](https://nvd.nist.gov/vuln/detail/CVE-2024-35964)', '[CVE-2024-26952](https://nvd.nist.gov/vuln/detail/CVE-2024-26952)', '[CVE-2024-53142](https://nvd.nist.gov/vuln/detail/CVE-2024-53142)', '[CVE-2024-56759](https://nvd.nist.gov/vuln/detail/CVE-2024-56759)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-esx-6.1.124-1.ph5.x86_64.rpm | size : 16M , sha256 : 52d743d27c600b0db7c88661bfb3e6e4cf5c12634674c27a0a297aa2e7798221 , build time : Thu, 16 Jan 2025 14:04:58 UTC
-
-linux-esx-devel-6.1.124-1.ph5.x86_64.rpm | size : 12M , sha256 : d5353f4cd6dad7e42bb080d631fa1224e08d3980392ddf8ae54f40b9b945a38e , build time : Thu, 16 Jan 2025 12:42:06 UTC
-
-linux-esx-docs-6.1.124-1.ph5.x86_64.rpm | size : 9.3M , sha256 : a0cdc836f4b4aa31f3ac16474cdad6b1b31791122284f54ea98e8aad6259e7c9 , build time : Thu, 16 Jan 2025 12:42:06 UTC
 
 linux-6.1.124-1.ph5.x86_64.rpm | size : 46M , sha256 : 920e6c523bfe0543ca0583282f9f48e8ac0a553f5605556d8a7482cdb8be0980 , build time : Thu, 16 Jan 2025 14:04:21 UTC
 
@@ -73,3 +67,9 @@ linux-rt-docs-6.1.124-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 744027724560f1c3
 linux-rt-stalld-ebpf-plugin-6.1.124-1.ph5.x86_64.rpm | size : 100K , sha256 : 4fd5c3023a1f21358ec9c335f21c3200caa457a408efcc6ca41797a9b8b07bee , build time : Thu, 16 Jan 2025 12:42:37 UTC
 
 linux-tools-6.1.124-1.ph5.x86_64.rpm | size : 2.1M , sha256 : d2e044ab9e5a0410b71bf4d392b460dc2a88c4ccad3dfeb23104115982e42249 , build time : Thu, 16 Jan 2025 12:42:12 UTC
+
+linux-esx-6.1.124-1.ph5.x86_64.rpm | size : 16M , sha256 : 52d743d27c600b0db7c88661bfb3e6e4cf5c12634674c27a0a297aa2e7798221 , build time : Thu, 16 Jan 2025 14:04:58 UTC
+
+linux-esx-devel-6.1.124-1.ph5.x86_64.rpm | size : 12M , sha256 : d5353f4cd6dad7e42bb080d631fa1224e08d3980392ddf8ae54f40b9b945a38e , build time : Thu, 16 Jan 2025 12:42:06 UTC
+
+linux-esx-docs-6.1.124-1.ph5.x86_64.rpm | size : 9.3M , sha256 : a0cdc836f4b4aa31f3ac16474cdad6b1b31791122284f54ea98e8aad6259e7c9 , build time : Thu, 16 Jan 2025 12:42:06 UTC

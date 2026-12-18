@@ -27,7 +27,7 @@ linux - ['[CVE-2026-64160](https://nvd.nist.gov/vuln/detail/CVE-2026-64160)']
 
 ### Important
 
-linux - ['[CVE-2026-63853](https://nvd.nist.gov/vuln/detail/CVE-2026-63853)', '[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)', '[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)', '[CVE-2026-63879](https://nvd.nist.gov/vuln/detail/CVE-2026-63879)']
+linux - ['[CVE-2026-63853](https://nvd.nist.gov/vuln/detail/CVE-2026-63853)', '[CVE-2026-64036](https://nvd.nist.gov/vuln/detail/CVE-2026-64036)', '[CVE-2026-64078](https://nvd.nist.gov/vuln/detail/CVE-2026-64078)', '[CVE-2026-63879](https://nvd.nist.gov/vuln/detail/CVE-2026-63879)']
 
 glibc - ['[CVE-2026-4437](https://nvd.nist.gov/vuln/detail/CVE-2026-4437)']
 

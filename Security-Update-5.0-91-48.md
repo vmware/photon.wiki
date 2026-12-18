@@ -23,7 +23,7 @@ Updates of ['emacs', 'tar'] packages of Photon OS have been released.
 
 ### Important
 
-emacs - ['[CVE-2023-27986](https://nvd.nist.gov/vuln/detail/CVE-2023-27986)', '[CVE-2023-27985](https://nvd.nist.gov/vuln/detail/CVE-2023-27985)']
+emacs - ['[CVE-2023-27985](https://nvd.nist.gov/vuln/detail/CVE-2023-27985)', '[CVE-2023-27986](https://nvd.nist.gov/vuln/detail/CVE-2023-27986)']
 
 ### Moderate
 

@@ -29,7 +29,7 @@ python3-wheel - ['[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-408
 
 ### Moderate
 
-openjdk21 - ['[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)', '[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)']
+openjdk21 - ['[CVE-2026-21933](https://nvd.nist.gov/vuln/detail/CVE-2026-21933)', '[CVE-2026-21925](https://nvd.nist.gov/vuln/detail/CVE-2026-21925)']
 
 ## Solution
 

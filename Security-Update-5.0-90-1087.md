@@ -23,7 +23,7 @@ Updates of ['gstreamer'] packages of Photon OS have been released.
 
 ### Important
 
-gstreamer - ['[CVE-2026-59691](https://nvd.nist.gov/vuln/detail/CVE-2026-59691)', '[CVE-2026-85150](https://nvd.nist.gov/vuln/detail/CVE-2026-85150)', '[CVE-2026-52720](https://nvd.nist.gov/vuln/detail/CVE-2026-52720)', '[CVE-2026-125704](https://nvd.nist.gov/vuln/detail/CVE-2026-125704)', '[CVE-2026-2921](https://nvd.nist.gov/vuln/detail/CVE-2026-2921)', '[CVE-2026-59692](https://nvd.nist.gov/vuln/detail/CVE-2026-59692)']
+gstreamer - ['[CVE-2026-85150](https://nvd.nist.gov/vuln/detail/CVE-2026-85150)', '[CVE-2026-125704](https://nvd.nist.gov/vuln/detail/CVE-2026-125704)', '[CVE-2026-59692](https://nvd.nist.gov/vuln/detail/CVE-2026-59692)', '[CVE-2026-52720](https://nvd.nist.gov/vuln/detail/CVE-2026-52720)', '[CVE-2026-59691](https://nvd.nist.gov/vuln/detail/CVE-2026-59691)', '[CVE-2026-2921](https://nvd.nist.gov/vuln/detail/CVE-2026-2921)']
 
 ### Moderate
 
