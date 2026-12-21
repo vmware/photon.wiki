@@ -23,15 +23,15 @@ Updates of ['postgresql14', 'postgresql15', 'rubygem-faraday'] packages of Photo
 
 ### Important
 
-postgresql14 - ['[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)']
+postgresql14 - ['BDSA-2026-1776', 'BDSA-2026-1777', 'BDSA-2026-1825', '[CVE-2026-2004](https://nvd.nist.gov/vuln/detail/CVE-2026-2004)', '[CVE-2026-2005](https://nvd.nist.gov/vuln/detail/CVE-2026-2005)', '[CVE-2026-2006](https://nvd.nist.gov/vuln/detail/CVE-2026-2006)']
 
-postgresql15 - ['[BDSA-2026-1776](https://nvd.nist.gov/vuln/detail/BDSA-2026-1776)', '[BDSA-2026-1777](https://nvd.nist.gov/vuln/detail/BDSA-2026-1777)', '[BDSA-2026-1825](https://nvd.nist.gov/vuln/detail/BDSA-2026-1825)']
+postgresql15 - ['BDSA-2026-1776', 'BDSA-2026-1777', 'BDSA-2026-1825']
 
 ### Moderate
 
-postgresql14 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
+postgresql14 - ['BDSA-2026-1823', '[CVE-2026-2003](https://nvd.nist.gov/vuln/detail/CVE-2026-2003)']
 
-postgresql15 - ['[BDSA-2026-1823](https://nvd.nist.gov/vuln/detail/BDSA-2026-1823)']
+postgresql15 - ['BDSA-2026-1823']
 
 rubygem-faraday - ['[CVE-2026-25765](https://nvd.nist.gov/vuln/detail/CVE-2026-25765)']
 

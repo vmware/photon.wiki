@@ -68,10 +68,4 @@ linux-rt-stalld-ebpf-plugin-6.1.158-5.ph5.x86_64.rpm | size : 80K , sha256 : dec
 
 linux-tools-6.1.158-5.ph5.x86_64.rpm | size : 2.1M , sha256 : 0508b56be232c3ffa5fdd7fdf556a113e16328ac065bcb25ff3436ef47d1342b , build time : Tue, 25 Nov 2025 06:09:16 UTC
 
-linux-esx-6.1.158-5.ph5.x86_64.rpm | size : 17M , sha256 : 79853e9b54b63ed64e0d1bdad5c459c9aab1701144846c2fbe4bd7c4d4b4d76d , build time : Tue, 25 Nov 2025 06:09:15 UTC
-
-linux-esx-devel-6.1.158-5.ph5.x86_64.rpm | size : 12M , sha256 : eb09f2a7dd4742af06c0cb5ddfce4c7cf24d68007da1f749225ac811fc49feba , build time : Tue, 25 Nov 2025 06:09:15 UTC
-
-linux-esx-docs-6.1.158-5.ph5.x86_64.rpm | size : 9.3M , sha256 : 0c07cdea1c3b43676e32c503cd13a078be298f86d02e2a77b3f19366f7422636 , build time : Tue, 25 Nov 2025 06:09:15 UTC
-
 squid-6.12-5.ph5.x86_64.rpm | size : 3.1M , sha256 : 1d3df8bc2c3d6cc66c1770f0795886ef501d1f8310bccbca02adbfd5ec9acdd4 , build time : Tue, 25 Nov 2025 06:08:45 UTC

@@ -31,7 +31,7 @@ httpd - ['[CVE-2024-40898](https://nvd.nist.gov/vuln/detail/CVE-2024-40898)']
 
 ### Moderate
 
-httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)', '[CVE-2024-24795](https://nvd.nist.gov/vuln/detail/CVE-2024-24795)']
+httpd - ['[CVE-2024-24795](https://nvd.nist.gov/vuln/detail/CVE-2024-24795)', '[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)']
 
 ## Solution
 

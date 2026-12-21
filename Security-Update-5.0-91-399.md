@@ -23,9 +23,9 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
 
-linux - ['[CVE-2024-50047](https://nvd.nist.gov/vuln/detail/CVE-2024-50047)', '[CVE-2024-50029](https://nvd.nist.gov/vuln/detail/CVE-2024-50029)']
+linux - ['[CVE-2024-50029](https://nvd.nist.gov/vuln/detail/CVE-2024-50029)', '[CVE-2024-50047](https://nvd.nist.gov/vuln/detail/CVE-2024-50047)']
 
-linux-esx - ['[CVE-2024-50047](https://nvd.nist.gov/vuln/detail/CVE-2024-50047)', '[CVE-2024-50029](https://nvd.nist.gov/vuln/detail/CVE-2024-50029)']
+linux-esx - ['[CVE-2024-50029](https://nvd.nist.gov/vuln/detail/CVE-2024-50029)', '[CVE-2024-50047](https://nvd.nist.gov/vuln/detail/CVE-2024-50047)']
 
 ## Solution
 
@@ -61,9 +61,3 @@ linux-rt-docs-6.1.114-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 913aa4955eeaeec4
 linux-rt-stalld-ebpf-plugin-6.1.114-2.ph5.x86_64.rpm | size : 96K , sha256 : 635b6caad75f44f153f5871cafb90b5a1a1279b71438cc1a0a823aba3f7e2869 , build time : Tue, 12 Nov 2024 17:38:50 UTC
 
 linux-tools-6.1.114-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 7eb427e0bceaa480ff4a6cd337cbe29069fb2402102504169a516f434cd4ddcc , build time : Tue, 12 Nov 2024 17:38:28 UTC
-
-linux-esx-6.1.114-2.ph5.x86_64.rpm | size : 16M , sha256 : e2b0e55a3c6ffd19e5c750a0a4a003609365bb47c9cbf6bd9e744507e4aed4c2 , build time : Tue, 12 Nov 2024 19:10:52 UTC
-
-linux-esx-devel-6.1.114-2.ph5.x86_64.rpm | size : 12M , sha256 : 3c434ba53f95d9bda1145e55f561d75133b9fc14a944a4ca28c907ab6a377846 , build time : Tue, 12 Nov 2024 17:38:19 UTC
-
-linux-esx-docs-6.1.114-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 9c640cf3200506c587a47ba6d92d82275df31b4ba604ebd92d27d8fcbf8725c0 , build time : Tue, 12 Nov 2024 17:38:19 UTC

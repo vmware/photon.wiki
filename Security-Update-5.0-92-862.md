@@ -18,38 +18,32 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3', 'linux', 'unbound', 'linux-esx', 'wireshark', 'python3-pip'] packages of Photon OS have been released.
+Updates of ['expat', 'python3', 'python3-pip', 'unbound', 'wireshark'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-linux - ['[CVE-2026-46119](https://nvd.nist.gov/vuln/detail/CVE-2026-46119)']
-
-unbound - ['[CVE-2026-42960](https://nvd.nist.gov/vuln/detail/CVE-2026-42960)', '[CVE-2026-33278](https://nvd.nist.gov/vuln/detail/CVE-2026-33278)']
-
-linux-esx - ['[CVE-2026-43114](https://nvd.nist.gov/vuln/detail/CVE-2026-43114)', '[CVE-2026-31705](https://nvd.nist.gov/vuln/detail/CVE-2026-31705)', '[CVE-2026-43071](https://nvd.nist.gov/vuln/detail/CVE-2026-43071)', '[CVE-2026-43117](https://nvd.nist.gov/vuln/detail/CVE-2026-43117)']
+unbound - ['[CVE-2026-33278](https://nvd.nist.gov/vuln/detail/CVE-2026-33278)', '[CVE-2026-42960](https://nvd.nist.gov/vuln/detail/CVE-2026-42960)']
 
 ### Important
 
-python3 - ['[CVE-2026-3087](https://nvd.nist.gov/vuln/detail/CVE-2026-3087)']
+expat - ['[CVE-2026-45186](https://nvd.nist.gov/vuln/detail/CVE-2026-45186)']
 
-linux - ['[CVE-2026-46123](https://nvd.nist.gov/vuln/detail/CVE-2026-46123)', '[CVE-2026-46133](https://nvd.nist.gov/vuln/detail/CVE-2026-46133)', '[CVE-2026-46113](https://nvd.nist.gov/vuln/detail/CVE-2026-46113)', '[CVE-2026-46024](https://nvd.nist.gov/vuln/detail/CVE-2026-46024)']
+python3 - ['[CVE-2026-3087](https://nvd.nist.gov/vuln/detail/CVE-2026-3087)', '[CVE-2026-6100](https://nvd.nist.gov/vuln/detail/CVE-2026-6100)']
 
-linux-esx - ['[CVE-2026-31697](https://nvd.nist.gov/vuln/detail/CVE-2026-31697)', '[CVE-2026-31716](https://nvd.nist.gov/vuln/detail/CVE-2026-31716)', '[CVE-2026-43111](https://nvd.nist.gov/vuln/detail/CVE-2026-43111)', '[CVE-2026-43113](https://nvd.nist.gov/vuln/detail/CVE-2026-43113)', '[CVE-2026-43099](https://nvd.nist.gov/vuln/detail/CVE-2026-43099)', '[CVE-2026-31702](https://nvd.nist.gov/vuln/detail/CVE-2026-31702)', '[CVE-2026-43075](https://nvd.nist.gov/vuln/detail/CVE-2026-43075)', '[CVE-2026-43112](https://nvd.nist.gov/vuln/detail/CVE-2026-43112)', '[CVE-2026-43110](https://nvd.nist.gov/vuln/detail/CVE-2026-43110)', '[CVE-2026-31698](https://nvd.nist.gov/vuln/detail/CVE-2026-31698)', '[CVE-2026-31699](https://nvd.nist.gov/vuln/detail/CVE-2026-31699)', '[CVE-2026-43076](https://nvd.nist.gov/vuln/detail/CVE-2026-43076)', '[CVE-2026-31708](https://nvd.nist.gov/vuln/detail/CVE-2026-31708)', '[CVE-2026-43052](https://nvd.nist.gov/vuln/detail/CVE-2026-43052)', '[CVE-2026-31694](https://nvd.nist.gov/vuln/detail/CVE-2026-31694)', '[CVE-2026-43093](https://nvd.nist.gov/vuln/detail/CVE-2026-43093)', '[CVE-2026-31711](https://nvd.nist.gov/vuln/detail/CVE-2026-31711)', '[CVE-2026-31696](https://nvd.nist.gov/vuln/detail/CVE-2026-31696)']
-
-wireshark - ['[CVE-2026-5657](https://nvd.nist.gov/vuln/detail/CVE-2026-5657)', '[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)', '[CVE-2026-5654](https://nvd.nist.gov/vuln/detail/CVE-2026-5654)', '[CVE-2026-6868](https://nvd.nist.gov/vuln/detail/CVE-2026-6868)', '[CVE-2026-7375](https://nvd.nist.gov/vuln/detail/CVE-2026-7375)']
+wireshark - ['[CVE-2026-5654](https://nvd.nist.gov/vuln/detail/CVE-2026-5654)', '[CVE-2026-5657](https://nvd.nist.gov/vuln/detail/CVE-2026-5657)', '[CVE-2026-6519](https://nvd.nist.gov/vuln/detail/CVE-2026-6519)', '[CVE-2026-6868](https://nvd.nist.gov/vuln/detail/CVE-2026-6868)', '[CVE-2026-7375](https://nvd.nist.gov/vuln/detail/CVE-2026-7375)']
 
 ### Moderate
 
-python3 - ['[CVE-2026-6357](https://nvd.nist.gov/vuln/detail/CVE-2026-6357)', '[CVE-2026-6019](https://nvd.nist.gov/vuln/detail/CVE-2026-6019)']
-
-linux-esx - ['[CVE-2026-43080](https://nvd.nist.gov/vuln/detail/CVE-2026-43080)']
-
-wireshark - ['[CVE-2026-6524](https://nvd.nist.gov/vuln/detail/CVE-2026-6524)', '[CVE-2026-6533](https://nvd.nist.gov/vuln/detail/CVE-2026-6533)', '[CVE-2026-6530](https://nvd.nist.gov/vuln/detail/CVE-2026-6530)', '[CVE-2026-6521](https://nvd.nist.gov/vuln/detail/CVE-2026-6521)', '[CVE-2026-6522](https://nvd.nist.gov/vuln/detail/CVE-2026-6522)', '[CVE-2026-6870](https://nvd.nist.gov/vuln/detail/CVE-2026-6870)', '[CVE-2026-5401](https://nvd.nist.gov/vuln/detail/CVE-2026-5401)', '[CVE-2026-6526](https://nvd.nist.gov/vuln/detail/CVE-2026-6526)', '[CVE-2026-6523](https://nvd.nist.gov/vuln/detail/CVE-2026-6523)', '[CVE-2026-6867](https://nvd.nist.gov/vuln/detail/CVE-2026-6867)']
+python3 - ['[CVE-2026-2297](https://nvd.nist.gov/vuln/detail/CVE-2026-2297)', '[CVE-2026-6019](https://nvd.nist.gov/vuln/detail/CVE-2026-6019)', '[CVE-2026-6357](https://nvd.nist.gov/vuln/detail/CVE-2026-6357)']
 
 python3-pip - ['[CVE-2026-6357](https://nvd.nist.gov/vuln/detail/CVE-2026-6357)']
 
+wireshark - ['[CVE-2026-5401](https://nvd.nist.gov/vuln/detail/CVE-2026-5401)', '[CVE-2026-6521](https://nvd.nist.gov/vuln/detail/CVE-2026-6521)', '[CVE-2026-6522](https://nvd.nist.gov/vuln/detail/CVE-2026-6522)', '[CVE-2026-6523](https://nvd.nist.gov/vuln/detail/CVE-2026-6523)', '[CVE-2026-6524](https://nvd.nist.gov/vuln/detail/CVE-2026-6524)', '[CVE-2026-6526](https://nvd.nist.gov/vuln/detail/CVE-2026-6526)', '[CVE-2026-6530](https://nvd.nist.gov/vuln/detail/CVE-2026-6530)', '[CVE-2026-6533](https://nvd.nist.gov/vuln/detail/CVE-2026-6533)', '[CVE-2026-6867](https://nvd.nist.gov/vuln/detail/CVE-2026-6867)', '[CVE-2026-6870](https://nvd.nist.gov/vuln/detail/CVE-2026-6870)']
+
 ### Low
+
+python3 - ['[CVE-2025-13462](https://nvd.nist.gov/vuln/detail/CVE-2025-13462)']
 
 python3-pip - ['[CVE-2026-3219](https://nvd.nist.gov/vuln/detail/CVE-2026-3219)']
 
@@ -57,8 +51,15 @@ python3-pip - ['[CVE-2026-3219](https://nvd.nist.gov/vuln/detail/CVE-2026-3219)'
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+
+expat-2.8.1-1.ph5.x86_64.rpm | size : 28K , sha256 : df89d7196d359dcb82eb341e98a756348db7d3937a7f0219923ba739d7bf9602 , build time : Wed, 03 Jun 2026 08:30:46 UTC
+
+expat-devel-2.8.1-1.ph5.x86_64.rpm | size : 32K , sha256 : 1af8cb2d19b5058a1fdbd3ad3f927857d3e1d48368d6d8eb7a48685e77c6de85 , build time : Wed, 03 Jun 2026 08:30:46 UTC
+
+expat-docs-2.8.1-1.ph5.x86_64.rpm | size : 40K , sha256 : e6a9e93400546ed68a0a4b13a37d63209f2c9658fdf6a1feda228917f0ae95fe , build time : Wed, 03 Jun 2026 08:30:46 UTC
+
+expat-libs-2.8.1-1.ph5.x86_64.rpm | size : 80K , sha256 : da2c6a5182ac32d93e7bcfbaa445a0dc3e282e52f423d1aa4d64469b50fc7d48 , build time : Wed, 03 Jun 2026 08:30:46 UTC
 
 python3-3.14.5-1.ph5.x86_64.rpm | size : 1.9M , sha256 : 398d63f236feff0464ab83cc550dc8ab97e9d089ab59fa3381c9b87a3bb598ff , build time : Wed, 03 Jun 2026 10:03:48 UTC
 
@@ -74,33 +75,9 @@ python3-test-3.14.5-1.ph5.x86_64.rpm | size : 4.5M , sha256 : 83ff25783ddfa53d08
 
 python3-xml-3.14.5-1.ph5.x86_64.rpm | size : 108K , sha256 : ca65599bad01a0c8b9d2f2f5fdf3cc9ebe6262003db68a90ef6f94cd11ff9aa5 , build time : Wed, 03 Jun 2026 10:03:48 UTC
 
-linux-6.1.175-1.ph5.x86_64.rpm | size : 46M , sha256 : 7ae2334cc61134706cb3611617561ce40c94f0127584d3bbb4a29203b2694012 , build time : Wed, 03 Jun 2026 08:33:00 UTC
+python3-pip-26.1.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : eef7db5bbd4f9c0c6b19d5c4921ac44126f983a21e06ea2af2e057e424e1b547 , build time : Wed, 03 Jun 2026 10:44:04 UTC
 
-linux-devel-6.1.175-1.ph5.x86_64.rpm | size : 13M , sha256 : ff00c6b1f5f06e7d326826a7d51184de3f7a70588d1b4807014f2a097338cfb6 , build time : Wed, 03 Jun 2026 08:33:00 UTC
-
-linux-docs-6.1.175-1.ph5.x86_64.rpm | size : 9.3M , sha256 : cc3e1d73400819223b28ec80a4ba72c713267a6cedba461271f71ef2cd5dc8dd , build time : Wed, 03 Jun 2026 08:33:00 UTC
-
-linux-drivers-gpu-6.1.175-1.ph5.x86_64.rpm | size : 5.2M , sha256 : 15f418cd979c048c9d7062ddf9be8c17756ceddf3e8694861c91d82eea4838d4 , build time : Wed, 03 Jun 2026 08:33:00 UTC
-
-linux-drivers-sound-6.1.175-1.ph5.x86_64.rpm | size : 1016K , sha256 : bb1e42807f004c5365c99867fe962d20a0210fdf6f0b633c11644c53e7312f5c , build time : Wed, 03 Jun 2026 08:33:00 UTC
-
-linux-esx-6.1.175-1.ph5.x86_64.rpm | size : 17M , sha256 : 8a098f01ccf39e7a361dfd4ca333cb7d87366eb9cf25accd282d27f6ef2a3fbd , build time : Wed, 03 Jun 2026 08:32:53 UTC
-
-linux-esx-devel-6.1.175-1.ph5.x86_64.rpm | size : 12M , sha256 : 93962d6a6399e6369d8da983932e200e74d8b3c94bd77bc58c24ec6c0e1e5061 , build time : Wed, 03 Jun 2026 08:32:53 UTC
-
-linux-esx-docs-6.1.175-1.ph5.x86_64.rpm | size : 9.3M , sha256 : f2fc5e18b91cbacf084033ba0758d6bcd33b153d14ec2375a8c4748177b70a5f , build time : Wed, 03 Jun 2026 08:32:53 UTC
-
-linux-python3-perf-6.1.175-1.ph5.x86_64.rpm | size : 164K , sha256 : 89bab7310d4e09b88c2079cfaec08ae03bca6021f0e4580a4ccd6a3b2beacc31 , build time : Wed, 03 Jun 2026 10:44:03 UTC
-
-linux-tools-6.1.175-1.ph5.x86_64.rpm | size : 2.1M , sha256 : b06a32709e24d76e36a487dad57fdc1bc1999d3aa4bbb3bbaf4561d85b6079a1 , build time : Wed, 03 Jun 2026 10:44:03 UTC
-
-linux-rt-6.1.175-1.ph5.x86_64.rpm | size : 33M , sha256 : 7b93fd65fd8278da1ba214e9ed06665c04c501dfdae706254f753324e2c0e544 , build time : Wed, 03 Jun 2026 08:32:44 UTC
-
-linux-rt-devel-6.1.175-1.ph5.x86_64.rpm | size : 12M , sha256 : d726b071150adea4e31b9adcda224af57c8fa1afbfcf636da52d51b156240941 , build time : Wed, 03 Jun 2026 08:32:44 UTC
-
-linux-rt-docs-6.1.175-1.ph5.x86_64.rpm | size : 9.3M , sha256 : e7a61576ae71546c8a187cccc371c3e4e12282e77c9dce7cb9a380cc15af829e , build time : Wed, 03 Jun 2026 08:32:44 UTC
-
-linux-rt-stalld-ebpf-plugin-6.1.175-1.ph5.x86_64.rpm | size : 84K , sha256 : 62db5a8379eab9c3109d00c816234cffb56453bdb842414e07b1c77edcb811ca , build time : Wed, 03 Jun 2026 08:32:44 UTC
+python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068b7d05f611c233ffd8b0f4546d3473a588150cc55810a5cc4ea0 , build time : Wed, 03 Jun 2026 10:44:04 UTC
 
 unbound-1.25.1-1.ph5.x86_64.rpm | size : 932K , sha256 : 1c798335858f53666844f3bfdd9ef5cd056ad422869ad505ee814f15f8cdf38f , build time : Wed, 03 Jun 2026 08:32:39 UTC
 
@@ -108,16 +85,6 @@ unbound-devel-1.25.1-1.ph5.x86_64.rpm | size : 20K , sha256 : 8c090fb56b626897e7
 
 unbound-docs-1.25.1-1.ph5.x86_64.rpm | size : 92K , sha256 : c09fce2e021a92269e57e58103c0281b319f00f7f7c28adf6b7609b19b0677b2 , build time : Wed, 03 Jun 2026 08:32:39 UTC
 
-linux-esx-6.1.175-1.ph5.x86_64.rpm | size : 17M , sha256 : 8a098f01ccf39e7a361dfd4ca333cb7d87366eb9cf25accd282d27f6ef2a3fbd , build time : Wed, 03 Jun 2026 08:32:53 UTC
-
-linux-esx-devel-6.1.175-1.ph5.x86_64.rpm | size : 12M , sha256 : 93962d6a6399e6369d8da983932e200e74d8b3c94bd77bc58c24ec6c0e1e5061 , build time : Wed, 03 Jun 2026 08:32:53 UTC
-
-linux-esx-docs-6.1.175-1.ph5.x86_64.rpm | size : 9.3M , sha256 : f2fc5e18b91cbacf084033ba0758d6bcd33b153d14ec2375a8c4748177b70a5f , build time : Wed, 03 Jun 2026 08:32:53 UTC
-
 wireshark-4.6.6-1.ph5.x86_64.rpm | size : 30M , sha256 : 8c37d36eb46c89b2f7dbd36ceeea4e96db7164d91cea0a5010f4b81cf55c8cb2 , build time : Wed, 03 Jun 2026 08:32:23 UTC
 
 wireshark-devel-4.6.6-1.ph5.x86_64.rpm | size : 120K , sha256 : 57d3004093b6bebf765fe58ad9ee477eb67dc90ce4e7a2a3f5d52f8c201b6965 , build time : Wed, 03 Jun 2026 08:32:23 UTC
-
-python3-pip-26.1.1-1.ph5.noarch.rpm | size : 2.6M , sha256 : eef7db5bbd4f9c0c6b19d5c4921ac44126f983a21e06ea2af2e057e424e1b547 , build time : Wed, 03 Jun 2026 10:44:04 UTC
-
-python3-pip-wheel-26.1.1-1.ph5.noarch.rpm | size : 1.7M , sha256 : 6466c872d2068b7d05f611c233ffd8b0f4546d3473a588150cc55810a5cc4ea0 , build time : Wed, 03 Jun 2026 10:44:04 UTC

@@ -23,7 +23,7 @@ Updates of ['rubygem-nokogiri'] packages of Photon OS have been released.
 
 ### Important
 
-rubygem-nokogiri - ['[CVE-2026-79770](https://nvd.nist.gov/vuln/detail/CVE-2026-79770)', '[CVE-2026-57435](https://nvd.nist.gov/vuln/detail/CVE-2026-57435)', '[CVE-2026-57236](https://nvd.nist.gov/vuln/detail/CVE-2026-57236)', '[BDSA-2026-15945](https://nvd.nist.gov/vuln/detail/BDSA-2026-15945)', '[CVE-2026-57235](https://nvd.nist.gov/vuln/detail/CVE-2026-57235)', '[CVE-2026-57434](https://nvd.nist.gov/vuln/detail/CVE-2026-57434)']
+rubygem-nokogiri - ['BDSA-2026-15945', '[CVE-2026-57235](https://nvd.nist.gov/vuln/detail/CVE-2026-57235)', '[CVE-2026-57236](https://nvd.nist.gov/vuln/detail/CVE-2026-57236)', '[CVE-2026-57434](https://nvd.nist.gov/vuln/detail/CVE-2026-57434)', '[CVE-2026-57435](https://nvd.nist.gov/vuln/detail/CVE-2026-57435)', '[CVE-2026-79770](https://nvd.nist.gov/vuln/detail/CVE-2026-79770)']
 
 ## Solution
 

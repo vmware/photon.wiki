@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
 
-Updates of ['systemd', 'ruby'] packages of Photon OS have been released.
+Updates of ['ruby', 'systemd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -35,6 +35,10 @@ Update the affected packages (tdnf update package)
 
 Note: For packages ['systemd'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
+
+ruby-2.7.4-18.ph4.x86_64.rpm | size : 9.2M , sha256 : 999e6714db5fdea12c088f6c6a5fc0bb11e857fd87ad0b910f612d427be1c8ac , build time : Wed, 11 Jun 2025 14:51:22 UTC
+
+ruby-devel-2.7.4-18.ph4.x86_64.rpm | size : 12K , sha256 : 831a15fce53e7eac098bbf81be71c8f9eb8ca7cc84707f01d7903ec0801188d0 , build time : Wed, 11 Jun 2025 14:51:22 UTC
 
 systemd-247.13-15.ph4.x86_64.rpm | size : 3.6M , sha256 : 34fa78d487997aad84a3428bef12fcf29d26fdc75d450edf3c678a857d0087ad , build time : Wed, 11 Jun 2025 14:51:29 UTC
 
@@ -55,7 +59,3 @@ systemd-rpm-macros-247.13-15.ph4.noarch.rpm | size : 20K , sha256 : 6525aeea8bb5
 systemd-tests-247.13-15.ph4.x86_64.rpm | size : 4.0M , sha256 : 4a154a314a36510726c23507ce05ceda2b87396ad1e9902a2bbb843f4f8ab7ed , build time : Wed, 11 Jun 2025 14:51:29 UTC
 
 systemd-udev-247.13-15.ph4.x86_64.rpm | size : 1.3M , sha256 : d93357495612a5b572bdc7f0b18434517b9d41ab822e1350a2bbfef18a3df18d , build time : Wed, 11 Jun 2025 14:51:29 UTC
-
-ruby-2.7.4-18.ph4.x86_64.rpm | size : 9.2M , sha256 : 999e6714db5fdea12c088f6c6a5fc0bb11e857fd87ad0b910f612d427be1c8ac , build time : Wed, 11 Jun 2025 14:51:22 UTC
-
-ruby-devel-2.7.4-18.ph4.x86_64.rpm | size : 12K , sha256 : 831a15fce53e7eac098bbf81be71c8f9eb8ca7cc84707f01d7903ec0801188d0 , build time : Wed, 11 Jun 2025 14:51:22 UTC

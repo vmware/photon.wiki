@@ -18,22 +18,28 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['httpd', 'bindutils'] packages of Photon OS have been released.
+Updates of ['bindutils', 'httpd'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
 
-bindutils - ['[CVE-2024-4076](https://nvd.nist.gov/vuln/detail/CVE-2024-4076)', '[CVE-2024-1975](https://nvd.nist.gov/vuln/detail/CVE-2024-1975)', '[CVE-2024-1737](https://nvd.nist.gov/vuln/detail/CVE-2024-1737)', '[CVE-2024-0760](https://nvd.nist.gov/vuln/detail/CVE-2024-0760)']
+bindutils - ['[CVE-2024-0760](https://nvd.nist.gov/vuln/detail/CVE-2024-0760)', '[CVE-2024-1737](https://nvd.nist.gov/vuln/detail/CVE-2024-1737)', '[CVE-2024-1975](https://nvd.nist.gov/vuln/detail/CVE-2024-1975)', '[CVE-2024-4076](https://nvd.nist.gov/vuln/detail/CVE-2024-4076)']
 
 ### Moderate
 
-httpd - ['[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)', '[CVE-2024-24795](https://nvd.nist.gov/vuln/detail/CVE-2024-24795)']
+httpd - ['[CVE-2024-24795](https://nvd.nist.gov/vuln/detail/CVE-2024-24795)', '[CVE-2024-39884](https://nvd.nist.gov/vuln/detail/CVE-2024-39884)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+bindutils-9.20.0-1.ph5.x86_64.rpm | size : 564K , sha256 : 60724f64c1845ba7c71b38771440ecf0912e8e0a8e3300035219391b9e01f7c8 , build time : Wed, 24 Jul 2024 12:38:26 UTC
+
+bindutils-devel-9.20.0-1.ph5.x86_64.rpm | size : 336K , sha256 : 35a7f0861388ec7941c66404b83a8546310500102e09877fff1743ccf8ec95cd , build time : Wed, 24 Jul 2024 12:38:26 UTC
+
+bindutils-libs-9.20.0-1.ph5.x86_64.rpm | size : 1.3M , sha256 : e1c428a6dfe2f854aa898a2c242c794f52a2a59984f029133cf8e15e860d4504 , build time : Wed, 24 Jul 2024 12:38:26 UTC
 
 httpd-2.4.62-1.ph5.x86_64.rpm | size : 1.7M , sha256 : b2979c08aa41ac19727578d0c9cb6c2529d914d6c8723b3a4e66dfacc6669501 , build time : Wed, 24 Jul 2024 12:38:26 UTC
 
@@ -42,9 +48,3 @@ httpd-devel-2.4.62-1.ph5.x86_64.rpm | size : 180K , sha256 : 07216ec9fa52cb3016c
 httpd-docs-2.4.62-1.ph5.x86_64.rpm | size : 3.8M , sha256 : fe315c9d4c171b89eb22f9ddeae73447b5417fde710b3fdfefc89ef50896fbb3 , build time : Wed, 24 Jul 2024 12:38:26 UTC
 
 httpd-tools-2.4.62-1.ph5.x86_64.rpm | size : 24K , sha256 : 66ccf4e65fdb152a55ca675a1366b140c295dcabcd3621329ff16b4984338fc3 , build time : Wed, 24 Jul 2024 12:38:26 UTC
-
-bindutils-9.20.0-1.ph5.x86_64.rpm | size : 564K , sha256 : 60724f64c1845ba7c71b38771440ecf0912e8e0a8e3300035219391b9e01f7c8 , build time : Wed, 24 Jul 2024 12:38:26 UTC
-
-bindutils-devel-9.20.0-1.ph5.x86_64.rpm | size : 336K , sha256 : 35a7f0861388ec7941c66404b83a8546310500102e09877fff1743ccf8ec95cd , build time : Wed, 24 Jul 2024 12:38:26 UTC
-
-bindutils-libs-9.20.0-1.ph5.x86_64.rpm | size : 1.3M , sha256 : e1c428a6dfe2f854aa898a2c242c794f52a2a59984f029133cf8e15e860d4504 , build time : Wed, 24 Jul 2024 12:38:26 UTC

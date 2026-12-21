@@ -29,15 +29,15 @@ linux-esx - ['[CVE-2026-46135](https://nvd.nist.gov/vuln/detail/CVE-2026-46135)'
 
 ### Important
 
-linux - ['[CVE-2026-53361](https://nvd.nist.gov/vuln/detail/CVE-2026-53361)', '[CVE-2026-68188](https://nvd.nist.gov/vuln/detail/CVE-2026-68188)', '[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)', '[CVE-2026-74488](https://nvd.nist.gov/vuln/detail/CVE-2026-74488)', '[CVE-2026-46111](https://nvd.nist.gov/vuln/detail/CVE-2026-46111)', '[CVE-2026-46242](https://nvd.nist.gov/vuln/detail/CVE-2026-46242)', '[CVE-2026-68189](https://nvd.nist.gov/vuln/detail/CVE-2026-68189)', '[CVE-2026-53366](https://nvd.nist.gov/vuln/detail/CVE-2026-53366)', '[CVE-2026-68108](https://nvd.nist.gov/vuln/detail/CVE-2026-68108)', '[CVE-2024-36013](https://nvd.nist.gov/vuln/detail/CVE-2024-36013)', '[CVE-2026-68352](https://nvd.nist.gov/vuln/detail/CVE-2026-68352)', '[CVE-2026-74470](https://nvd.nist.gov/vuln/detail/CVE-2026-74470)', '[CVE-2026-53090](https://nvd.nist.gov/vuln/detail/CVE-2026-53090)', '[CVE-2026-74540](https://nvd.nist.gov/vuln/detail/CVE-2026-74540)']
+linux - ['[CVE-2024-36013](https://nvd.nist.gov/vuln/detail/CVE-2024-36013)', '[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)', '[CVE-2026-46111](https://nvd.nist.gov/vuln/detail/CVE-2026-46111)', '[CVE-2026-46242](https://nvd.nist.gov/vuln/detail/CVE-2026-46242)', '[CVE-2026-53090](https://nvd.nist.gov/vuln/detail/CVE-2026-53090)', '[CVE-2026-53361](https://nvd.nist.gov/vuln/detail/CVE-2026-53361)', '[CVE-2026-53366](https://nvd.nist.gov/vuln/detail/CVE-2026-53366)', '[CVE-2026-68108](https://nvd.nist.gov/vuln/detail/CVE-2026-68108)', '[CVE-2026-68188](https://nvd.nist.gov/vuln/detail/CVE-2026-68188)', '[CVE-2026-68189](https://nvd.nist.gov/vuln/detail/CVE-2026-68189)', '[CVE-2026-68352](https://nvd.nist.gov/vuln/detail/CVE-2026-68352)', '[CVE-2026-74470](https://nvd.nist.gov/vuln/detail/CVE-2026-74470)', '[CVE-2026-74488](https://nvd.nist.gov/vuln/detail/CVE-2026-74488)', '[CVE-2026-74540](https://nvd.nist.gov/vuln/detail/CVE-2026-74540)']
 
-linux-esx - ['[CVE-2026-53361](https://nvd.nist.gov/vuln/detail/CVE-2026-53361)', '[CVE-2026-68188](https://nvd.nist.gov/vuln/detail/CVE-2026-68188)', '[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)', '[CVE-2026-74488](https://nvd.nist.gov/vuln/detail/CVE-2026-74488)', '[CVE-2026-46111](https://nvd.nist.gov/vuln/detail/CVE-2026-46111)', '[CVE-2026-46242](https://nvd.nist.gov/vuln/detail/CVE-2026-46242)', '[CVE-2026-68189](https://nvd.nist.gov/vuln/detail/CVE-2026-68189)', '[CVE-2026-53366](https://nvd.nist.gov/vuln/detail/CVE-2026-53366)', '[CVE-2026-68108](https://nvd.nist.gov/vuln/detail/CVE-2026-68108)', '[CVE-2024-36013](https://nvd.nist.gov/vuln/detail/CVE-2024-36013)', '[CVE-2026-68352](https://nvd.nist.gov/vuln/detail/CVE-2026-68352)', '[CVE-2026-74470](https://nvd.nist.gov/vuln/detail/CVE-2026-74470)', '[CVE-2026-53090](https://nvd.nist.gov/vuln/detail/CVE-2026-53090)', '[CVE-2026-74540](https://nvd.nist.gov/vuln/detail/CVE-2026-74540)']
+linux-esx - ['[CVE-2024-36013](https://nvd.nist.gov/vuln/detail/CVE-2024-36013)', '[CVE-2025-39901](https://nvd.nist.gov/vuln/detail/CVE-2025-39901)', '[CVE-2026-46111](https://nvd.nist.gov/vuln/detail/CVE-2026-46111)', '[CVE-2026-46242](https://nvd.nist.gov/vuln/detail/CVE-2026-46242)', '[CVE-2026-53090](https://nvd.nist.gov/vuln/detail/CVE-2026-53090)', '[CVE-2026-53361](https://nvd.nist.gov/vuln/detail/CVE-2026-53361)', '[CVE-2026-53366](https://nvd.nist.gov/vuln/detail/CVE-2026-53366)', '[CVE-2026-68108](https://nvd.nist.gov/vuln/detail/CVE-2026-68108)', '[CVE-2026-68188](https://nvd.nist.gov/vuln/detail/CVE-2026-68188)', '[CVE-2026-68189](https://nvd.nist.gov/vuln/detail/CVE-2026-68189)', '[CVE-2026-68352](https://nvd.nist.gov/vuln/detail/CVE-2026-68352)', '[CVE-2026-74470](https://nvd.nist.gov/vuln/detail/CVE-2026-74470)', '[CVE-2026-74488](https://nvd.nist.gov/vuln/detail/CVE-2026-74488)', '[CVE-2026-74540](https://nvd.nist.gov/vuln/detail/CVE-2026-74540)']
 
 ### Moderate
 
-linux - ['[CVE-2026-68195](https://nvd.nist.gov/vuln/detail/CVE-2026-68195)', '[CVE-2026-64507](https://nvd.nist.gov/vuln/detail/CVE-2026-64507)', '[CVE-2026-68197](https://nvd.nist.gov/vuln/detail/CVE-2026-68197)']
+linux - ['[CVE-2026-64507](https://nvd.nist.gov/vuln/detail/CVE-2026-64507)', '[CVE-2026-68195](https://nvd.nist.gov/vuln/detail/CVE-2026-68195)', '[CVE-2026-68197](https://nvd.nist.gov/vuln/detail/CVE-2026-68197)']
 
-linux-esx - ['[CVE-2026-68195](https://nvd.nist.gov/vuln/detail/CVE-2026-68195)', '[CVE-2026-64507](https://nvd.nist.gov/vuln/detail/CVE-2026-64507)', '[CVE-2026-68197](https://nvd.nist.gov/vuln/detail/CVE-2026-68197)']
+linux-esx - ['[CVE-2026-64507](https://nvd.nist.gov/vuln/detail/CVE-2026-64507)', '[CVE-2026-68195](https://nvd.nist.gov/vuln/detail/CVE-2026-68195)', '[CVE-2026-68197](https://nvd.nist.gov/vuln/detail/CVE-2026-68197)']
 
 ## Solution
 
@@ -73,9 +73,3 @@ linux-rt-docs-6.1.183-1.ph5.x86_64.rpm | size : 9.3M , sha256 : ef6f076b423cbbc0
 linux-rt-stalld-ebpf-plugin-6.1.183-1.ph5.x86_64.rpm | size : 84K , sha256 : 45934d62f3be5c94d723d30556a96a8e7644e01504052fa6d430beedd4abfebf , build time : Mon, 31 Aug 2026 08:54:43 UTC
 
 linux-tools-6.1.183-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 485b378ea99ceacc0309923c234ad8f27c11d57717bb9051a09a6ebd8563bdd1 , build time : Mon, 31 Aug 2026 08:54:15 UTC
-
-linux-esx-6.1.183-1.ph5.x86_64.rpm | size : 17M , sha256 : 5e3cadf2518e3ccd0dac16b1b34676b78162698906add637c6afe7e46b136c85 , build time : Mon, 31 Aug 2026 08:54:28 UTC
-
-linux-esx-devel-6.1.183-1.ph5.x86_64.rpm | size : 12M , sha256 : 52b1a8b4b9876dea88adab209b7f0c9ac3438100f3dc7b787b2c44eecb57cd61 , build time : Mon, 31 Aug 2026 08:54:28 UTC
-
-linux-esx-docs-6.1.183-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 43c885b1719fd594006784c19f5ea92c9b86281036096ffbf6659884d9637360 , build time : Mon, 31 Aug 2026 08:54:28 UTC

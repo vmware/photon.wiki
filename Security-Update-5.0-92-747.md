@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0747
 
 Type            : Security
 
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Moderate']
 
 Issue date      : 2026-01-29
 
@@ -27,7 +27,11 @@ openssl - ['[CVE-2025-15467](https://nvd.nist.gov/vuln/detail/CVE-2025-15467)']
 
 ### Important
 
-openssl - ['[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)', '[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)']
+openssl - ['[CVE-2025-69419](https://nvd.nist.gov/vuln/detail/CVE-2025-69419)', '[CVE-2025-69420](https://nvd.nist.gov/vuln/detail/CVE-2025-69420)', '[CVE-2025-69421](https://nvd.nist.gov/vuln/detail/CVE-2025-69421)']
+
+### Moderate
+
+openssl - ['[CVE-2025-15468](https://nvd.nist.gov/vuln/detail/CVE-2025-15468)', '[CVE-2025-15469](https://nvd.nist.gov/vuln/detail/CVE-2025-15469)', '[CVE-2025-66199](https://nvd.nist.gov/vuln/detail/CVE-2025-66199)']
 
 ## Solution
 

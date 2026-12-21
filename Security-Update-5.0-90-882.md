@@ -29,7 +29,9 @@ linux-esx - ['[CVE-2026-43125](https://nvd.nist.gov/vuln/detail/CVE-2026-43125)'
 
 ### Important
 
-linux-esx - ['[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)']
+linux - ['BDSA-2026-8894']
+
+linux-esx - ['BDSA-2026-8894', '[CVE-2026-43249](https://nvd.nist.gov/vuln/detail/CVE-2026-43249)']
 
 ## Solution
 
@@ -61,9 +63,3 @@ linux-rt-devel-6.1.175-7.ph5.x86_64.rpm | size : 12M , sha256 : e4e31c1c431b73e7
 linux-rt-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : c532182bdcc438caa1c7af54795b19c145d9ece13780fe98e0af098b02ccd999 , build time : Tue, 16 Jun 2026 12:50:26 UTC
 
 linux-rt-stalld-ebpf-plugin-6.1.175-7.ph5.x86_64.rpm | size : 84K , sha256 : a98a70b6d07033200382bc4864fed8312f18cbb202872efafa03193a5459f3f1 , build time : Tue, 16 Jun 2026 12:50:26 UTC
-
-linux-esx-6.1.175-7.ph5.x86_64.rpm | size : 17M , sha256 : 5364379daab3b7d72a9afd38a44e92036199072f6302634af1125ae51f22a3fb , build time : Tue, 16 Jun 2026 12:50:31 UTC
-
-linux-esx-devel-6.1.175-7.ph5.x86_64.rpm | size : 12M , sha256 : 91180d1de48e5c497f6acce56cab41f1b366363ef193906ed2fe6bf8beacf195 , build time : Tue, 16 Jun 2026 12:50:31 UTC
-
-linux-esx-docs-6.1.175-7.ph5.x86_64.rpm | size : 9.3M , sha256 : 0e194ab696097525d27f2decfbb9d7c4ee82c3eb6ebd6811329ac88cce1ece72 , build time : Tue, 16 Jun 2026 12:50:31 UTC

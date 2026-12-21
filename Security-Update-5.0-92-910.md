@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0910
 
 Type            : Security
 
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Low']
 
 Issue date      : 2026-06-30
 
@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3'] packages of Photon OS have been released.
+Updates of ['gnupg', 'python3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -29,11 +29,17 @@ python3 - ['[CVE-2026-11940](https://nvd.nist.gov/vuln/detail/CVE-2026-11940)']
 
 python3 - ['[CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972)']
 
+### Low
+
+gnupg - ['[CVE-2026-57062](https://nvd.nist.gov/vuln/detail/CVE-2026-57062)']
+
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+gnupg-2.2.41-5.ph5.x86_64.rpm | size : 2.5M , sha256 : 54aff7c21c2c62cbd7a7c07db51b2fd949d08641e76992a7fdefcb026acd27ba , build time : Tue, 30 Jun 2026 07:55:37 UTC
 
 python3-3.14.5-4.ph5.x86_64.rpm | size : 1.9M , sha256 : f48d6ca194a6834ca99f1b388963b52e5c16ee14b2118bc8100a7bd03c518b7c , build time : Tue, 30 Jun 2026 08:05:17 UTC
 

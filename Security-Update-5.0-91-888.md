@@ -27,9 +27,9 @@ linux - ['[CVE-2026-43083](https://nvd.nist.gov/vuln/detail/CVE-2026-43083)']
 
 ### Important
 
-linux - ['[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)']
+linux - ['[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)']
 
-linux-esx - ['[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)']
+linux-esx - ['[CVE-2026-23383](https://nvd.nist.gov/vuln/detail/CVE-2026-23383)', '[CVE-2026-31419](https://nvd.nist.gov/vuln/detail/CVE-2026-31419)', '[CVE-2026-31502](https://nvd.nist.gov/vuln/detail/CVE-2026-31502)', '[CVE-2026-31505](https://nvd.nist.gov/vuln/detail/CVE-2026-31505)', '[CVE-2026-31557](https://nvd.nist.gov/vuln/detail/CVE-2026-31557)']
 
 ## Solution
 
@@ -47,14 +47,6 @@ linux-docs-6.1.175-8.ph5.x86_64.rpm | size : 9.3M , sha256 : f3306abde7eba3cdb70
 linux-drivers-gpu-6.1.175-8.ph5.x86_64.rpm | size : 5.2M , sha256 : c473330db131762d3390f315529d0dcfa8eca4e7264074a73d205dde7564557b , build time : Thu, 18 Jun 2026 22:49:35 UTC
 
 linux-drivers-sound-6.1.175-8.ph5.x86_64.rpm | size : 1016K , sha256 : 5ebf9f6a850d956e660b08d39519ba4cfe73109f7c11822ec3e84fa7db3a4500 , build time : Thu, 18 Jun 2026 22:49:35 UTC
-
-linux-rt-6.1.175-8.ph5.x86_64.rpm | size : 33M , sha256 : aade0582ba3db74dd4a1b304b7a581495f7f5d73e12e810ece579e4e413fb759 , build time : Thu, 18 Jun 2026 22:49:39 UTC
-
-linux-rt-devel-6.1.175-8.ph5.x86_64.rpm | size : 12M , sha256 : cb7dcb5eae299a1cfbde575cf94c8ae1d343c6c3c62ea4f4dd58a607ca877a3b , build time : Thu, 18 Jun 2026 22:49:39 UTC
-
-linux-rt-docs-6.1.175-8.ph5.x86_64.rpm | size : 9.3M , sha256 : 25583ec8875831723f6839dc0df089d4a2d9e7ad0d11c73e288d27ccdeae2df3 , build time : Thu, 18 Jun 2026 22:49:39 UTC
-
-linux-rt-stalld-ebpf-plugin-6.1.175-8.ph5.x86_64.rpm | size : 84K , sha256 : dfe9159e56bd47a8093542a153d69e80b8689c85d46ee9d348020e2613f549b4 , build time : Thu, 18 Jun 2026 22:49:39 UTC
 
 linux-esx-6.1.175-9.ph5.x86_64.rpm | size : 17M , sha256 : af68c459fdb80c32e4e8a613302e2921d9122a594e4b2b5123ce1b0208a1e9d7 , build time : Thu, 18 Jun 2026 22:49:28 UTC
 

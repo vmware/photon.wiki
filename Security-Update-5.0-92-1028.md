@@ -23,7 +23,7 @@ Updates of ['p11-kit'] packages of Photon OS have been released.
 
 ### Moderate
 
-p11-kit - ['[CVE-2026-18938](https://nvd.nist.gov/vuln/detail/CVE-2026-18938)', '[CVE-2026-13757](https://nvd.nist.gov/vuln/detail/CVE-2026-13757)']
+p11-kit - ['[CVE-2026-13757](https://nvd.nist.gov/vuln/detail/CVE-2026-13757)', '[CVE-2026-18938](https://nvd.nist.gov/vuln/detail/CVE-2026-18938)']
 
 ## Solution
 

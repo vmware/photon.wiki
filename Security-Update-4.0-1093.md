@@ -23,7 +23,7 @@ Updates of ['util-linux'] packages of Photon OS have been released.
 
 ### Important
 
-util-linux - ['[BDSA-2026-28059](https://nvd.nist.gov/vuln/detail/BDSA-2026-28059)']
+util-linux - ['BDSA-2026-28059']
 
 ## Solution
 

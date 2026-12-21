@@ -23,7 +23,7 @@ Updates of ['nodejs'] packages of Photon OS have been released.
 
 ### Critical
 
-nodejs - ['[BDSA-2026-38070](https://nvd.nist.gov/vuln/detail/BDSA-2026-38070)']
+nodejs - ['BDSA-2026-38070']
 
 ## Solution
 

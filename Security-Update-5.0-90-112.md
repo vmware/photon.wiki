@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-90-0112
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2023-10-11
 
@@ -24,6 +24,10 @@ Updates of ['libX11'] packages of Photon OS have been released.
 ### Important
 
 libX11 - ['[CVE-2023-43787](https://nvd.nist.gov/vuln/detail/CVE-2023-43787)']
+
+### Moderate
+
+libX11 - ['[CVE-2023-43785](https://nvd.nist.gov/vuln/detail/CVE-2023-43785)', '[CVE-2023-43786](https://nvd.nist.gov/vuln/detail/CVE-2023-43786)']
 
 ## Solution
 

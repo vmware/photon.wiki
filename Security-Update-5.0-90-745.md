@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0745
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate', 'Low']
 
 Issue date      : 2026-01-25
 
@@ -23,9 +23,21 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
 
-linux - ['[CVE-2025-22121](https://nvd.nist.gov/vuln/detail/CVE-2025-22121)']
+linux - ['[CVE-2025-22121](https://nvd.nist.gov/vuln/detail/CVE-2025-22121)', '[CVE-2026-22980](https://nvd.nist.gov/vuln/detail/CVE-2026-22980)', '[CVE-2026-22984](https://nvd.nist.gov/vuln/detail/CVE-2026-22984)']
 
-linux-esx - ['[CVE-2025-22121](https://nvd.nist.gov/vuln/detail/CVE-2025-22121)']
+linux-esx - ['[CVE-2025-22121](https://nvd.nist.gov/vuln/detail/CVE-2025-22121)', '[CVE-2026-22980](https://nvd.nist.gov/vuln/detail/CVE-2026-22980)', '[CVE-2026-22984](https://nvd.nist.gov/vuln/detail/CVE-2026-22984)']
+
+### Moderate
+
+linux - ['[CVE-2025-68211](https://nvd.nist.gov/vuln/detail/CVE-2025-68211)', '[CVE-2026-22976](https://nvd.nist.gov/vuln/detail/CVE-2026-22976)', '[CVE-2026-22977](https://nvd.nist.gov/vuln/detail/CVE-2026-22977)', '[CVE-2026-22979](https://nvd.nist.gov/vuln/detail/CVE-2026-22979)', '[CVE-2026-22982](https://nvd.nist.gov/vuln/detail/CVE-2026-22982)', '[CVE-2026-22988](https://nvd.nist.gov/vuln/detail/CVE-2026-22988)', '[CVE-2026-22990](https://nvd.nist.gov/vuln/detail/CVE-2026-22990)', '[CVE-2026-22991](https://nvd.nist.gov/vuln/detail/CVE-2026-22991)', '[CVE-2026-22992](https://nvd.nist.gov/vuln/detail/CVE-2026-22992)', '[CVE-2026-22994](https://nvd.nist.gov/vuln/detail/CVE-2026-22994)']
+
+linux-esx - ['[CVE-2025-68211](https://nvd.nist.gov/vuln/detail/CVE-2025-68211)', '[CVE-2026-22976](https://nvd.nist.gov/vuln/detail/CVE-2026-22976)', '[CVE-2026-22977](https://nvd.nist.gov/vuln/detail/CVE-2026-22977)', '[CVE-2026-22979](https://nvd.nist.gov/vuln/detail/CVE-2026-22979)', '[CVE-2026-22982](https://nvd.nist.gov/vuln/detail/CVE-2026-22982)', '[CVE-2026-22988](https://nvd.nist.gov/vuln/detail/CVE-2026-22988)', '[CVE-2026-22990](https://nvd.nist.gov/vuln/detail/CVE-2026-22990)', '[CVE-2026-22991](https://nvd.nist.gov/vuln/detail/CVE-2026-22991)', '[CVE-2026-22992](https://nvd.nist.gov/vuln/detail/CVE-2026-22992)', '[CVE-2026-22994](https://nvd.nist.gov/vuln/detail/CVE-2026-22994)']
+
+### Low
+
+linux - ['[CVE-2026-22978](https://nvd.nist.gov/vuln/detail/CVE-2026-22978)']
+
+linux-esx - ['[CVE-2026-22978](https://nvd.nist.gov/vuln/detail/CVE-2026-22978)']
 
 ## Solution
 
@@ -61,9 +73,3 @@ linux-rt-docs-6.1.161-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 27170d24e97e3e17
 linux-rt-stalld-ebpf-plugin-6.1.161-1.ph5.x86_64.rpm | size : 80K , sha256 : 18e0b9ed0c834fad7ecc9ecccab7a64d58082c49e0aa9b0ef7ece61950a2949b , build time : Sat, 24 Jan 2026 22:18:38 UTC
 
 linux-tools-6.1.161-1.ph5.x86_64.rpm | size : 2.1M , sha256 : c98fe9dbb679f10bcdf004a4142880348a2939e083aa30eeda40d9190052001c , build time : Sat, 24 Jan 2026 22:18:36 UTC
-
-linux-esx-6.1.161-1.ph5.x86_64.rpm | size : 17M , sha256 : 590b3cc5dd5bda84bc9e6741f030fd03e63a6ab08e55e99f0381b7e7f3a200db , build time : Sat, 24 Jan 2026 22:18:34 UTC
-
-linux-esx-devel-6.1.161-1.ph5.x86_64.rpm | size : 12M , sha256 : fa7c19877b220d64b2e6339a31d599f10e7b9d91cfc6d6902bc0c72eff8b6606 , build time : Sat, 24 Jan 2026 22:18:34 UTC
-
-linux-esx-docs-6.1.161-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 42fe8f37f4200915cddbf6c613a017b83354e8b7efd1b39e7642a725e8ccec56 , build time : Sat, 24 Jan 2026 22:18:34 UTC

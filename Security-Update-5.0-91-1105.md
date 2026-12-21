@@ -23,13 +23,13 @@ Updates of ['krb5', 'ruby'] packages of Photon OS have been released.
 
 ### Important
 
-krb5 - ['[CVE-2026-112322](https://nvd.nist.gov/vuln/detail/CVE-2026-112322)', '[CVE-2026-112321](https://nvd.nist.gov/vuln/detail/CVE-2026-112321)', '[CVE-2026-112323](https://nvd.nist.gov/vuln/detail/CVE-2026-112323)', '[CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079)', '[CVE-2026-112314](https://nvd.nist.gov/vuln/detail/CVE-2026-112314)', '[CVE-2026-112320](https://nvd.nist.gov/vuln/detail/CVE-2026-112320)']
+krb5 - ['[CVE-2026-112314](https://nvd.nist.gov/vuln/detail/CVE-2026-112314)', '[CVE-2026-112320](https://nvd.nist.gov/vuln/detail/CVE-2026-112320)', '[CVE-2026-112321](https://nvd.nist.gov/vuln/detail/CVE-2026-112321)', '[CVE-2026-112322](https://nvd.nist.gov/vuln/detail/CVE-2026-112322)', '[CVE-2026-112323](https://nvd.nist.gov/vuln/detail/CVE-2026-112323)', '[CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079)']
 
 ruby - ['[CVE-2026-132825](https://nvd.nist.gov/vuln/detail/CVE-2026-132825)']
 
 ### Moderate
 
-krb5 - ['[CVE-2026-112317](https://nvd.nist.gov/vuln/detail/CVE-2026-112317)', '[CVE-2026-107708](https://nvd.nist.gov/vuln/detail/CVE-2026-107708)', '[CVE-2026-107778](https://nvd.nist.gov/vuln/detail/CVE-2026-107778)', '[CVE-2026-112318](https://nvd.nist.gov/vuln/detail/CVE-2026-112318)', '[CVE-2026-112315](https://nvd.nist.gov/vuln/detail/CVE-2026-112315)', '[CVE-2026-112316](https://nvd.nist.gov/vuln/detail/CVE-2026-112316)', '[CVE-2026-112319](https://nvd.nist.gov/vuln/detail/CVE-2026-112319)']
+krb5 - ['[CVE-2025-3576](https://nvd.nist.gov/vuln/detail/CVE-2025-3576)', '[CVE-2026-107708](https://nvd.nist.gov/vuln/detail/CVE-2026-107708)', '[CVE-2026-107778](https://nvd.nist.gov/vuln/detail/CVE-2026-107778)', '[CVE-2026-112315](https://nvd.nist.gov/vuln/detail/CVE-2026-112315)', '[CVE-2026-112316](https://nvd.nist.gov/vuln/detail/CVE-2026-112316)', '[CVE-2026-112317](https://nvd.nist.gov/vuln/detail/CVE-2026-112317)', '[CVE-2026-112318](https://nvd.nist.gov/vuln/detail/CVE-2026-112318)', '[CVE-2026-112319](https://nvd.nist.gov/vuln/detail/CVE-2026-112319)']
 
 ## Solution
 

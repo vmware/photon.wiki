@@ -27,7 +27,7 @@ gnutls - ['[CVE-2026-42009](https://nvd.nist.gov/vuln/detail/CVE-2026-42009)']
 
 ### Moderate
 
-gnutls - ['[BDSA-2026-8696](https://nvd.nist.gov/vuln/detail/BDSA-2026-8696)']
+gnutls - ['BDSA-2026-8696']
 
 ## Solution
 

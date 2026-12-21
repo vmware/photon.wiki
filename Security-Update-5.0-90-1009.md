@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-1009
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-09-21
 
@@ -23,7 +23,11 @@ Updates of ['wget'] packages of Photon OS have been released.
 
 ### Important
 
-wget - ['[CVE-2026-58471](https://nvd.nist.gov/vuln/detail/CVE-2026-58471)', '[CVE-2026-58472](https://nvd.nist.gov/vuln/detail/CVE-2026-58472)', '[CVE-2026-58469](https://nvd.nist.gov/vuln/detail/CVE-2026-58469)']
+wget - ['[CVE-2026-58469](https://nvd.nist.gov/vuln/detail/CVE-2026-58469)', '[CVE-2026-58471](https://nvd.nist.gov/vuln/detail/CVE-2026-58471)', '[CVE-2026-58472](https://nvd.nist.gov/vuln/detail/CVE-2026-58472)']
+
+### Moderate
+
+wget - ['[CVE-2024-10524](https://nvd.nist.gov/vuln/detail/CVE-2024-10524)', '[CVE-2026-15146](https://nvd.nist.gov/vuln/detail/CVE-2026-15146)', '[CVE-2026-58470](https://nvd.nist.gov/vuln/detail/CVE-2026-58470)']
 
 ## Solution
 

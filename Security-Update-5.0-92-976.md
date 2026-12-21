@@ -27,7 +27,7 @@ python3-PyJWT - ['[CVE-2025-45768](https://nvd.nist.gov/vuln/detail/CVE-2025-457
 
 ### Moderate
 
-python3-PyJWT - ['[CVE-2026-48525](https://nvd.nist.gov/vuln/detail/CVE-2026-48525)', '[CVE-2026-48522](https://nvd.nist.gov/vuln/detail/CVE-2026-48522)']
+python3-PyJWT - ['[CVE-2026-48522](https://nvd.nist.gov/vuln/detail/CVE-2026-48522)', '[CVE-2026-48525](https://nvd.nist.gov/vuln/detail/CVE-2026-48525)']
 
 ### Low
 

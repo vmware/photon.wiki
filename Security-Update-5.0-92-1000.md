@@ -29,9 +29,9 @@ linux-esx - ['[CVE-2026-74611](https://nvd.nist.gov/vuln/detail/CVE-2026-74611)'
 
 ### Important
 
-c-ares - ['[BDSA-2026-22154](https://nvd.nist.gov/vuln/detail/BDSA-2026-22154)']
+c-ares - ['BDSA-2026-22154']
 
-libssh - ['[CVE-2026-15370](https://nvd.nist.gov/vuln/detail/CVE-2026-15370)', '[CVE-2026-59850](https://nvd.nist.gov/vuln/detail/CVE-2026-59850)', '[CVE-2026-59847](https://nvd.nist.gov/vuln/detail/CVE-2026-59847)', '[CVE-2026-59849](https://nvd.nist.gov/vuln/detail/CVE-2026-59849)']
+libssh - ['[CVE-2026-15370](https://nvd.nist.gov/vuln/detail/CVE-2026-15370)', '[CVE-2026-59847](https://nvd.nist.gov/vuln/detail/CVE-2026-59847)', '[CVE-2026-59849](https://nvd.nist.gov/vuln/detail/CVE-2026-59849)', '[CVE-2026-59850](https://nvd.nist.gov/vuln/detail/CVE-2026-59850)']
 
 linux - ['[CVE-2026-74605](https://nvd.nist.gov/vuln/detail/CVE-2026-74605)']
 
@@ -39,7 +39,7 @@ linux-esx - ['[CVE-2026-74605](https://nvd.nist.gov/vuln/detail/CVE-2026-74605)'
 
 ### Moderate
 
-libssh - ['[CVE-2026-59843](https://nvd.nist.gov/vuln/detail/CVE-2026-59843)', '[CVE-2026-59842](https://nvd.nist.gov/vuln/detail/CVE-2026-59842)', '[CVE-2026-59845](https://nvd.nist.gov/vuln/detail/CVE-2026-59845)', '[CVE-2026-59844](https://nvd.nist.gov/vuln/detail/CVE-2026-59844)', '[CVE-2026-59848](https://nvd.nist.gov/vuln/detail/CVE-2026-59848)']
+libssh - ['[CVE-2026-59842](https://nvd.nist.gov/vuln/detail/CVE-2026-59842)', '[CVE-2026-59843](https://nvd.nist.gov/vuln/detail/CVE-2026-59843)', '[CVE-2026-59844](https://nvd.nist.gov/vuln/detail/CVE-2026-59844)', '[CVE-2026-59845](https://nvd.nist.gov/vuln/detail/CVE-2026-59845)', '[CVE-2026-59848](https://nvd.nist.gov/vuln/detail/CVE-2026-59848)']
 
 ### Low
 
@@ -83,9 +83,3 @@ linux-esx-docs-6.12.109-2.ph5.x86_64.rpm | size : 11M , sha256 : 1fc95eae5dba257
 linux-python3-perf-6.12.109-2.ph5.x86_64.rpm | size : 1.7M , sha256 : 48d28bc8498075f381ac6d0371cf5b8ec2a93f7e599cf254aba0ade4ef578673 , build time : Tue, 15 Sep 2026 12:47:17 UTC
 
 linux-tools-6.12.109-2.ph5.x86_64.rpm | size : 2.4M , sha256 : 5f40a5bd8d754a1ddad94962737cddb647d43926c268291122cc3bf27368b923 , build time : Tue, 15 Sep 2026 12:47:17 UTC
-
-linux-esx-6.12.109-2.ph5.x86_64.rpm | size : 19M , sha256 : 5a90b10884b91f2a2b0ba769c4c224ca192e31c525c1c82da9f3e1f2ae6d019a , build time : Tue, 15 Sep 2026 12:47:11 UTC
-
-linux-esx-devel-6.12.109-2.ph5.x86_64.rpm | size : 13M , sha256 : 5a253af4882c3b23102265ed0f49e287c9caa2da4b0b2e375aa8931f976a8160 , build time : Tue, 15 Sep 2026 12:47:11 UTC
-
-linux-esx-docs-6.12.109-2.ph5.x86_64.rpm | size : 11M , sha256 : 1fc95eae5dba257f035ad3cce02ee25238524d71a71684ecba54c3f890c50667 , build time : Tue, 15 Sep 2026 12:47:11 UTC

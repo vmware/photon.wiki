@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
 
-Updates of ['rust', 'linux', 'linux-secure', 'linux-rt', 'binutils'] packages of Photon OS have been released.
+Updates of ['binutils', 'linux', 'linux-rt', 'linux-secure', 'rust'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,30 +27,46 @@ rust - ['[CVE-2021-28879](https://nvd.nist.gov/vuln/detail/CVE-2021-28879)']
 
 ### Important
 
-rust - ['[CVE-2021-28878](https://nvd.nist.gov/vuln/detail/CVE-2021-28878)']
-
 linux - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
-
-linux-secure - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
 
 linux-rt - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
 
+linux-secure - ['[CVE-2021-20268](https://nvd.nist.gov/vuln/detail/CVE-2021-20268)']
+
+rust - ['[CVE-2021-28878](https://nvd.nist.gov/vuln/detail/CVE-2021-28878)']
+
 ### Moderate
 
-rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
+binutils - ['[CVE-2020-16590](https://nvd.nist.gov/vuln/detail/CVE-2020-16590)', '[CVE-2020-16591](https://nvd.nist.gov/vuln/detail/CVE-2020-16591)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)', '[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)']
 
-binutils - ['[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)', '[CVE-2020-16591](https://nvd.nist.gov/vuln/detail/CVE-2020-16591)', '[CVE-2020-16590](https://nvd.nist.gov/vuln/detail/CVE-2020-16590)', '[CVE-2020-16599](https://nvd.nist.gov/vuln/detail/CVE-2020-16599)']
+rust - ['[CVE-2021-28876](https://nvd.nist.gov/vuln/detail/CVE-2021-28876)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux', 'linux-secure', 'linux-rt'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-rt', 'linux-secure'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
 
-rust-1.51.0-2.ph4.x86_64.rpm | size : 105M , sha256 : a183f1499e61f6da91b5e5e11c3a43c2b1e41abc574ffd94b8748a93ec053563 , build time : Mon, 03 May 2021 21:21:04 UTC
+binutils-2.35-2.ph4.x86_64.rpm | size : 4.3M , sha256 : 4e74a37f6faf43408bec4b6ec528df01c34cb13b69938d337a779fa59ec9ab91 , build time : Mon, 03 May 2021 21:16:18 UTC
+
+binutils-devel-2.35-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 6c46d5f496b0b80788ad737038ee25983f4b4d4ca742e15484fc791c92e792dd , build time : Mon, 03 May 2021 21:16:18 UTC
+
+binutils-libs-2.35-2.ph4.x86_64.rpm | size : 884K , sha256 : 78e517b33d298b8474422f1257ed830208ac9c39372914d72aace519e1d148c4 , build time : Mon, 03 May 2021 21:16:18 UTC
 
 linux-5.10.25-5.ph4.x86_64.rpm | size : 29M , sha256 : fac2c59bb1f7bd6b5b25e385cabbb0f797c32dff93d25efbae6077ee25efcec3 , build time : Mon, 03 May 2021 23:16:57 UTC
+
+linux-aws-5.10.25-5.ph4.x86_64.rpm | size : 23M , sha256 : 9fbb91bc466299bdc322468e9c3afb916542251e239b61f913fee33cbbfaf474 , build time : Tue, 11 May 2021 18:50:27 UTC
+
+linux-aws-devel-5.10.25-5.ph4.x86_64.rpm | size : 12M , sha256 : 4a0c924f9b19fe5ed36df1143c63e41acbaa967839a44f71d49d1e58458b63e1 , build time : Tue, 11 May 2021 18:50:27 UTC
+
+linux-aws-docs-5.10.25-5.ph4.x86_64.rpm | size : 7.8M , sha256 : d7f682ff2e56f9f7977c2bca7e8622f4f73030723401b5fdad3dd5219074becd , build time : Tue, 11 May 2021 18:50:27 UTC
+
+linux-aws-drivers-gpu-5.10.25-5.ph4.x86_64.rpm | size : 2.2M , sha256 : d05973440276627654d96df0d3a2ed3a5cf463cc0bde396573c0ca660264f069 , build time : Tue, 11 May 2021 18:50:27 UTC
+
+linux-aws-oprofile-5.10.25-5.ph4.x86_64.rpm | size : 40K , sha256 : 8173c0f85e08dd5b2efa5c38781a15cc1c217dd14cfc5f35182a19d1ba3e73e5 , build time : Tue, 11 May 2021 18:50:27 UTC
+
+linux-aws-sound-5.10.25-5.ph4.x86_64.rpm | size : 252K , sha256 : 1d7f1a5541123cee2c5918b551882e857b3cdc2991ad4d04238ad66ec81d560f , build time : Tue, 11 May 2021 18:50:27 UTC
 
 linux-devel-5.10.25-5.ph4.x86_64.rpm | size : 12M , sha256 : d41aeca36b48c9eb3c146b8b6e8375bed3f2503ccbf923551fdeccbc01631ebf , build time : Mon, 03 May 2021 21:19:01 UTC
 
@@ -86,20 +102,4 @@ linux-secure-docs-5.10.25-5.ph4.x86_64.rpm | size : 7.8M , sha256 : bc3a3cbadf29
 
 linux-tools-5.10.25-5.ph4.x86_64.rpm | size : 1.7M , sha256 : 435d3d4f3a3cff3c09c2e3b108aa71ed14f501a598d34b2776886ad45070f715 , build time : Mon, 03 May 2021 21:19:01 UTC
 
-linux-secure-5.10.25-5.ph4.x86_64.rpm | size : 26M , sha256 : 6726f222031dfd8b409b990d981c6b2d115c3bf21b58af3b0a3d12459ad98034 , build time : Mon, 03 May 2021 23:18:06 UTC
-
-linux-secure-devel-5.10.25-5.ph4.x86_64.rpm | size : 12M , sha256 : eaa3d56511be8ee19d806d5f031c59ad9094d1383d7666d6b70dbe01142cc773 , build time : Mon, 03 May 2021 21:18:55 UTC
-
-linux-secure-docs-5.10.25-5.ph4.x86_64.rpm | size : 7.8M , sha256 : bc3a3cbadf29117c3306a2cdab375097f7e3de4d8581325983c9bfef69c2f336 , build time : Mon, 03 May 2021 21:18:55 UTC
-
-linux-rt-5.10.25-5.ph4.x86_64.rpm | size : 28M , sha256 : 9eb19a5134efef2199d00e2cbc33643d35398270d32fdecc2a7aab138c3de489 , build time : Mon, 03 May 2021 23:16:08 UTC
-
-linux-rt-devel-5.10.25-5.ph4.x86_64.rpm | size : 12M , sha256 : 075af99a5265af558f401d1c040672046a4ff3e51c0e95137bbd33ddfb25277a , build time : Mon, 03 May 2021 21:19:08 UTC
-
-linux-rt-docs-5.10.25-5.ph4.x86_64.rpm | size : 7.8M , sha256 : 16a2645e3448177c63b0a63c0c6d2f7b99fed1bf7f9f938fb31604f54e359203 , build time : Mon, 03 May 2021 21:19:08 UTC
-
-binutils-2.35-2.ph4.x86_64.rpm | size : 4.3M , sha256 : 4e74a37f6faf43408bec4b6ec528df01c34cb13b69938d337a779fa59ec9ab91 , build time : Mon, 03 May 2021 21:16:18 UTC
-
-binutils-devel-2.35-2.ph4.x86_64.rpm | size : 1.1M , sha256 : 6c46d5f496b0b80788ad737038ee25983f4b4d4ca742e15484fc791c92e792dd , build time : Mon, 03 May 2021 21:16:18 UTC
-
-binutils-libs-2.35-2.ph4.x86_64.rpm | size : 884K , sha256 : 78e517b33d298b8474422f1257ed830208ac9c39372914d72aace519e1d148c4 , build time : Mon, 03 May 2021 21:16:18 UTC
+rust-1.51.0-2.ph4.x86_64.rpm | size : 105M , sha256 : a183f1499e61f6da91b5e5e11c3a43c2b1e41abc574ffd94b8748a93ec053563 , build time : Mon, 03 May 2021 21:21:04 UTC

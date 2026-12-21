@@ -27,11 +27,11 @@ nasm - ['[CVE-2026-6068](https://nvd.nist.gov/vuln/detail/CVE-2026-6068)']
 
 ### Important
 
-nasm - ['[CVE-2023-31722](https://nvd.nist.gov/vuln/detail/CVE-2023-31722)', '[CVE-2025-8846](https://nvd.nist.gov/vuln/detail/CVE-2025-8846)', '[CVE-2025-8845](https://nvd.nist.gov/vuln/detail/CVE-2025-8845)', '[CVE-2025-8842](https://nvd.nist.gov/vuln/detail/CVE-2025-8842)']
+nasm - ['[CVE-2023-31722](https://nvd.nist.gov/vuln/detail/CVE-2023-31722)', '[CVE-2025-8842](https://nvd.nist.gov/vuln/detail/CVE-2025-8842)', '[CVE-2025-8845](https://nvd.nist.gov/vuln/detail/CVE-2025-8845)', '[CVE-2025-8846](https://nvd.nist.gov/vuln/detail/CVE-2025-8846)']
 
 ### Moderate
 
-nasm - ['[CVE-2025-8844](https://nvd.nist.gov/vuln/detail/CVE-2025-8844)', '[CVE-2022-44369](https://nvd.nist.gov/vuln/detail/CVE-2022-44369)', '[CVE-2022-46456](https://nvd.nist.gov/vuln/detail/CVE-2022-46456)']
+nasm - ['[CVE-2022-44369](https://nvd.nist.gov/vuln/detail/CVE-2022-44369)', '[CVE-2022-46456](https://nvd.nist.gov/vuln/detail/CVE-2022-46456)', '[CVE-2025-8844](https://nvd.nist.gov/vuln/detail/CVE-2025-8844)']
 
 ## Solution
 

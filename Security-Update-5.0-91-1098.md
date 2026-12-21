@@ -23,7 +23,7 @@ Updates of ['util-linux', 'zlib'] packages of Photon OS have been released.
 
 ### Important
 
-util-linux - ['[CVE-2026-78410](https://nvd.nist.gov/vuln/detail/CVE-2026-78410)', '[CVE-2026-78408](https://nvd.nist.gov/vuln/detail/CVE-2026-78408)']
+util-linux - ['[CVE-2026-78408](https://nvd.nist.gov/vuln/detail/CVE-2026-78408)', '[CVE-2026-78410](https://nvd.nist.gov/vuln/detail/CVE-2026-78410)']
 
 zlib - ['[CVE-2026-85091](https://nvd.nist.gov/vuln/detail/CVE-2026-85091)']
 

@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
 
-Updates of ['linux-aws', 'linux'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-aws'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
@@ -27,28 +27,16 @@ linux - ['[CVE-2024-57798](https://nvd.nist.gov/vuln/detail/CVE-2024-57798)']
 
 ### Moderate
 
-linux-aws - ['[CVE-2024-38608](https://nvd.nist.gov/vuln/detail/CVE-2024-38608)']
-
 linux - ['[CVE-2024-38608](https://nvd.nist.gov/vuln/detail/CVE-2024-38608)', '[CVE-2024-42321](https://nvd.nist.gov/vuln/detail/CVE-2024-42321)']
+
+linux-aws - ['[CVE-2024-38608](https://nvd.nist.gov/vuln/detail/CVE-2024-38608)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-aws', 'linux'] after updating, a reboot is required for taking effect.
+Note: For packages ['linux', 'linux-aws'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-linux-aws-5.10.244-2.ph4.x86_64.rpm | size : 25M , sha256 : 67a771ab56f232799f31567c4a136170a1c3105013576926054d66ae7d065fb1 , build time : Fri, 03 Oct 2025 18:41:29 UTC
-
-linux-aws-devel-5.10.244-2.ph4.x86_64.rpm | size : 12M , sha256 : 60563444b37a6028bbde919e1e1a70cdac724c60340a9c279b49578b79ee43cf , build time : Fri, 03 Oct 2025 18:41:29 UTC
-
-linux-aws-docs-5.10.244-2.ph4.x86_64.rpm | size : 7.8M , sha256 : 8aeb59651e479970db1dd7fe0d43f0bd3b2b38f7ab7bb2390dff612e61caa818 , build time : Fri, 03 Oct 2025 18:41:29 UTC
-
-linux-aws-drivers-gpu-5.10.244-2.ph4.x86_64.rpm | size : 2.3M , sha256 : 692685eb340e7cc6a58dd5fa25eb1582c1a907c19948c95baee2c9060a37620c , build time : Fri, 03 Oct 2025 18:41:29 UTC
-
-linux-aws-oprofile-5.10.244-2.ph4.x86_64.rpm | size : 56K , sha256 : 03ad801cea39a3041c3fc9cbf3511c9af62bf4ac83b62dafd78e61c1da96abc0 , build time : Fri, 03 Oct 2025 18:41:29 UTC
-
-linux-aws-sound-5.10.244-2.ph4.x86_64.rpm | size : 280K , sha256 : a877751fe6a55e4a28384b790a6ed773ce4b93a509eec117d4eaf12464f2a72a , build time : Fri, 03 Oct 2025 18:41:29 UTC
 
 linux-5.10.244-2.ph4.x86_64.rpm | size : 32M , sha256 : d6c28557ad64cc5776a268d0e88563808d780939ccbda71672e05361dd9c4df8 , build time : Fri, 03 Oct 2025 19:43:46 UTC
 

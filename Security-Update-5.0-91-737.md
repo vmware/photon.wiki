@@ -18,22 +18,28 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['gpsd', 'libtasn1', 'gnupg'] packages of Photon OS have been released.
+Updates of ['gnupg', 'gpsd', 'libtasn1', 'python3-tornado'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Important
+
+gnupg - ['[CVE-2025-68973](https://nvd.nist.gov/vuln/detail/CVE-2025-68973)']
 
 gpsd - ['[CVE-2025-67269](https://nvd.nist.gov/vuln/detail/CVE-2025-67269)']
 
 libtasn1 - ['[CVE-2025-13151](https://nvd.nist.gov/vuln/detail/CVE-2025-13151)']
 
-gnupg - ['[CVE-2025-68973](https://nvd.nist.gov/vuln/detail/CVE-2025-68973)']
+python3-tornado - ['[CVE-2025-67725](https://nvd.nist.gov/vuln/detail/CVE-2025-67725)', '[CVE-2025-67726](https://nvd.nist.gov/vuln/detail/CVE-2025-67726)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+gnupg-2.2.41-4.ph5.x86_64.rpm | size : 2.5M , sha256 : dda38e39106c595ac905192d09da7b4127fad64db55fdbfc07c55a614533a477 , build time : Tue, 13 Jan 2026 12:50:57 UTC
+
+gnupg-debuginfo-2.2.41-4.ph5.x86_64.rpm | size : 5.4M , sha256 : 27dabde60e22b72a078d8111e176d7ef9a80c17cc0056bc889680fa3ad7fa0a2 , build time : Tue, 13 Jan 2026 12:50:57 UTC
 
 gpsd-3.25-6.ph5.x86_64.rpm | size : 484K , sha256 : 8d3ae39508044a201e6a548d63fa645d0e541035a996c0bdb94bd41863bb81b9 , build time : Tue, 13 Jan 2026 12:52:13 UTC
 
@@ -51,6 +57,4 @@ libtasn1-debuginfo-4.19.0-5.ph5.x86_64.rpm | size : 212K , sha256 : e1760e87635a
 
 libtasn1-devel-4.19.0-5.ph5.x86_64.rpm | size : 100K , sha256 : 8c2994b28310ca5227ef6b297fcb512c101582d6f325b3162d3b277e172da86b , build time : Tue, 13 Jan 2026 12:50:45 UTC
 
-gnupg-2.2.41-4.ph5.x86_64.rpm | size : 2.5M , sha256 : dda38e39106c595ac905192d09da7b4127fad64db55fdbfc07c55a614533a477 , build time : Tue, 13 Jan 2026 12:50:57 UTC
-
-gnupg-debuginfo-2.2.41-4.ph5.x86_64.rpm | size : 5.4M , sha256 : 27dabde60e22b72a078d8111e176d7ef9a80c17cc0056bc889680fa3ad7fa0a2 , build time : Tue, 13 Jan 2026 12:50:57 UTC
+python3-tornado-6.2-7.ph5.x86_64.rpm | size : 844K , sha256 : 46cd1283280297f7eab364f3efc9c1986aa45ea48852aad4307085e7eb893442 , build time : Tue, 13 Jan 2026 12:50:57 UTC

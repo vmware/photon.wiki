@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0886
 
 Type            : Security
 
-Severity        : ['Critical']
+Severity        : ['Critical', 'Moderate']
 
 Issue date      : 2026-06-18
 
@@ -18,18 +18,26 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['samba-client'] packages of Photon OS have been released.
+Updates of ['nano', 'samba-client'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
 samba-client - ['[CVE-2026-4408](https://nvd.nist.gov/vuln/detail/CVE-2026-4408)', '[CVE-2026-4480](https://nvd.nist.gov/vuln/detail/CVE-2026-4480)']
 
+### Moderate
+
+nano - ['[CVE-2026-6843](https://nvd.nist.gov/vuln/detail/CVE-2026-6843)']
+
 ## Solution
 
 Update the affected packages (tdnf update package)
 
 ## Updated Packages Information
+
+nano-8.2-4.ph5.x86_64.rpm | size : 252K , sha256 : 6bb68b879efc04f29d1c656481300cc7f8e2248724796186f954a8f65516e9ce , build time : Thu, 18 Jun 2026 12:48:27 UTC
+
+nano-lang-8.2-4.ph5.x86_64.rpm | size : 396K , sha256 : 81975d7b93c57c0dc5dce08733468adb13e58a468bf034441acd94d67a6944fb , build time : Thu, 18 Jun 2026 12:48:27 UTC
 
 samba-client-4.19.3-20.ph5.x86_64.rpm | size : 1.3M , sha256 : 030667ebaca5481616d446c03db5da6208dd157d8cc32d62f0e1e49d85d1ed29 , build time : Thu, 18 Jun 2026 12:57:51 UTC
 

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0975
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-08-29
 
@@ -24,6 +24,10 @@ Updates of ['gzip'] packages of Photon OS have been released.
 ### Important
 
 gzip - ['[CVE-2026-41992](https://nvd.nist.gov/vuln/detail/CVE-2026-41992)']
+
+### Moderate
+
+gzip - ['[CVE-2026-41991](https://nvd.nist.gov/vuln/detail/CVE-2026-41991)']
 
 ## Solution
 

@@ -23,7 +23,7 @@ Updates of ['sudo'] packages of Photon OS have been released.
 
 ### Important
 
-sudo - ['[CVE-2025-32463](https://nvd.nist.gov/vuln/detail/CVE-2025-32463)', '[CVE-2025-32462](https://nvd.nist.gov/vuln/detail/CVE-2025-32462)']
+sudo - ['[CVE-2025-32462](https://nvd.nist.gov/vuln/detail/CVE-2025-32462)', '[CVE-2025-32463](https://nvd.nist.gov/vuln/detail/CVE-2025-32463)']
 
 ## Solution
 

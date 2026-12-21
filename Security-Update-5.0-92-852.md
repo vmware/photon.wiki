@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0852
 
 Type            : Security
 
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Moderate', 'Low']
 
 Issue date      : 2026-05-17
 
@@ -23,11 +23,19 @@ Updates of ['gnutls'] packages of Photon OS have been released.
 
 ### Critical
 
-gnutls - ['[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)']
+gnutls - ['BDSA-2026-8632', 'BDSA-2026-8687', '[CVE-2026-33845](https://nvd.nist.gov/vuln/detail/CVE-2026-33845)', '[CVE-2026-42010](https://nvd.nist.gov/vuln/detail/CVE-2026-42010)']
 
 ### Important
 
-gnutls - ['[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)', '[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)']
+gnutls - ['BDSA-2026-8634', 'BDSA-2026-8636', 'BDSA-2026-8649', 'BDSA-2026-8691', 'BDSA-2026-8694', '[CVE-2026-33846](https://nvd.nist.gov/vuln/detail/CVE-2026-33846)', '[CVE-2026-3833](https://nvd.nist.gov/vuln/detail/CVE-2026-3833)', '[CVE-2026-42011](https://nvd.nist.gov/vuln/detail/CVE-2026-42011)']
+
+### Moderate
+
+gnutls - ['BDSA-2026-8696']
+
+### Low
+
+gnutls - ['BDSA-2026-8695']
 
 ## Solution
 

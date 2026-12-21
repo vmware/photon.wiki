@@ -23,7 +23,7 @@ Updates of ['rabbitmq-server'] packages of Photon OS have been released.
 
 ### Important
 
-rabbitmq-server - ['[CVE-2026-57215](https://nvd.nist.gov/vuln/detail/CVE-2026-57215)', '[CVE-2026-57219](https://nvd.nist.gov/vuln/detail/CVE-2026-57219)', '[CVE-2026-57212](https://nvd.nist.gov/vuln/detail/CVE-2026-57212)', '[CVE-2026-57220](https://nvd.nist.gov/vuln/detail/CVE-2026-57220)']
+rabbitmq-server - ['[CVE-2026-57212](https://nvd.nist.gov/vuln/detail/CVE-2026-57212)', '[CVE-2026-57215](https://nvd.nist.gov/vuln/detail/CVE-2026-57215)', '[CVE-2026-57219](https://nvd.nist.gov/vuln/detail/CVE-2026-57219)', '[CVE-2026-57220](https://nvd.nist.gov/vuln/detail/CVE-2026-57220)']
 
 ## Solution
 

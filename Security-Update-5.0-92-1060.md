@@ -29,7 +29,7 @@ python3-cryptography - ['[CVE-2024-0727](https://nvd.nist.gov/vuln/detail/CVE-20
 
 ### Low
 
-openssh - ['[CVE-2026-106584](https://nvd.nist.gov/vuln/detail/CVE-2026-106584)', '[CVE-2026-106582](https://nvd.nist.gov/vuln/detail/CVE-2026-106582)']
+openssh - ['[CVE-2026-106582](https://nvd.nist.gov/vuln/detail/CVE-2026-106582)', '[CVE-2026-106584](https://nvd.nist.gov/vuln/detail/CVE-2026-106584)']
 
 python3-paramiko - ['[CVE-2026-44405](https://nvd.nist.gov/vuln/detail/CVE-2026-44405)']
 

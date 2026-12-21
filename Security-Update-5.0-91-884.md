@@ -31,7 +31,7 @@ dotnet-runtime - ['[CVE-2026-45491](https://nvd.nist.gov/vuln/detail/CVE-2026-45
 
 freetype2 - ['[CVE-2026-23865](https://nvd.nist.gov/vuln/detail/CVE-2026-23865)']
 
-frr - ['[CVE-2026-5107](https://nvd.nist.gov/vuln/detail/CVE-2026-5107)', '[CVE-2026-28532](https://nvd.nist.gov/vuln/detail/CVE-2026-28532)', '[CVE-2026-37458](https://nvd.nist.gov/vuln/detail/CVE-2026-37458)']
+frr - ['[CVE-2026-28532](https://nvd.nist.gov/vuln/detail/CVE-2026-28532)', '[CVE-2026-37458](https://nvd.nist.gov/vuln/detail/CVE-2026-37458)', '[CVE-2026-5107](https://nvd.nist.gov/vuln/detail/CVE-2026-5107)']
 
 ## Solution
 

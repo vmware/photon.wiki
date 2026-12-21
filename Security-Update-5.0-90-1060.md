@@ -61,9 +61,3 @@ linux-rt-docs-6.1.190-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 979e8f5e4304c4b4
 linux-rt-stalld-ebpf-plugin-6.1.190-2.ph5.x86_64.rpm | size : 84K , sha256 : e584a047f26214e5dc6634013e04f54327b2db123db02d3da806037b22267bbf , build time : Thu, 29 Oct 2026 22:41:48 UTC
 
 linux-tools-6.1.190-2.ph5.x86_64.rpm | size : 2.1M , sha256 : 9a8ce84fe209d04005d51d16e1741361033cd9302ae0f216763f69b624062478 , build time : Thu, 29 Oct 2026 22:41:50 UTC
-
-linux-esx-6.1.190-2.ph5.x86_64.rpm | size : 17M , sha256 : 8e15c851ff1a4bebe56d5aef96fb9548d94ddfc4f644fe72537a02eb70d50121 , build time : Thu, 29 Oct 2026 22:41:50 UTC
-
-linux-esx-devel-6.1.190-2.ph5.x86_64.rpm | size : 12M , sha256 : a4729b3708a330119f24107016707b3b0dbbd66eeb565dcaade7ec92f7964a9a , build time : Thu, 29 Oct 2026 22:41:50 UTC
-
-linux-esx-docs-6.1.190-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 6c07c8276eb2eed358a68eff54c219df6f1f3f43f509e0daa75a8b02829d7977 , build time : Thu, 29 Oct 2026 22:41:50 UTC

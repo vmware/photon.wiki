@@ -23,9 +23,9 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
 
-linux - ['[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)']
+linux - ['[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)']
 
-linux-esx - ['[CVE-2026-52909](https://nvd.nist.gov/vuln/detail/CVE-2026-52909)', '[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-53157](https://nvd.nist.gov/vuln/detail/CVE-2026-53157)']
+linux-esx - ['[CVE-2026-23272](https://nvd.nist.gov/vuln/detail/CVE-2026-23272)', '[CVE-2026-23278](https://nvd.nist.gov/vuln/detail/CVE-2026-23278)', '[CVE-2026-46331](https://nvd.nist.gov/vuln/detail/CVE-2026-46331)', '[CVE-2026-52909](https://nvd.nist.gov/vuln/detail/CVE-2026-52909)', '[CVE-2026-53157](https://nvd.nist.gov/vuln/detail/CVE-2026-53157)']
 
 ## Solution
 
@@ -57,9 +57,3 @@ linux-rt-devel-6.1.177-3.ph5.x86_64.rpm | size : 12M , sha256 : 4befaa1bf1e455c7
 linux-rt-docs-6.1.177-3.ph5.x86_64.rpm | size : 9.3M , sha256 : d6d6de1b847c5d076a398c0963f43e694a0226e53c5df4f86693fd50d72439fc , build time : Thu, 20 Aug 2026 06:48:54 UTC
 
 linux-rt-stalld-ebpf-plugin-6.1.177-3.ph5.x86_64.rpm | size : 84K , sha256 : 2cc034c471f406137f7c121db6983dcacbe4e3d539af2a989359de8d386d02e6 , build time : Thu, 20 Aug 2026 06:48:54 UTC
-
-linux-esx-6.1.177-3.ph5.x86_64.rpm | size : 17M , sha256 : fcda745a49c318cfd6d68ce11718fd1452dd946dba4d70d2d28691601bf27563 , build time : Thu, 20 Aug 2026 06:48:54 UTC
-
-linux-esx-devel-6.1.177-3.ph5.x86_64.rpm | size : 12M , sha256 : 7285eaefa8d708dafdc4433248165a5e1888eea8ba189b1cb7028d29a9ce89b7 , build time : Thu, 20 Aug 2026 06:48:54 UTC
-
-linux-esx-docs-6.1.177-3.ph5.x86_64.rpm | size : 9.3M , sha256 : fc18d9bf55fe657b439b032e55a8e8c26e2be7a779889b3162159b63783578bc , build time : Thu, 20 Aug 2026 06:48:54 UTC

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2025-5.0-92-0579
 
 Type            : Security
 
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Moderate']
 
 Issue date      : 2025-08-08
 
@@ -27,7 +27,11 @@ iperf - ['[CVE-2025-54349](https://nvd.nist.gov/vuln/detail/CVE-2025-54349)']
 
 ### Important
 
-libtiff - ['[CVE-2025-8177](https://nvd.nist.gov/vuln/detail/CVE-2025-8177)', '[CVE-2025-8176](https://nvd.nist.gov/vuln/detail/CVE-2025-8176)']
+libtiff - ['[CVE-2025-8176](https://nvd.nist.gov/vuln/detail/CVE-2025-8176)', '[CVE-2025-8177](https://nvd.nist.gov/vuln/detail/CVE-2025-8177)']
+
+### Moderate
+
+iperf - ['[CVE-2025-54350](https://nvd.nist.gov/vuln/detail/CVE-2025-54350)']
 
 ## Solution
 

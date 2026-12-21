@@ -18,7 +18,7 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['python3', 'ruby', 'python3-webob'] packages of Photon OS have been released.
+Updates of ['python3', 'python3-webob', 'ruby'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,13 +27,13 @@ ruby - ['[CVE-2026-33210](https://nvd.nist.gov/vuln/detail/CVE-2026-33210)', '[C
 
 ### Important
 
-ruby - ['[CVE-2026-42246](https://nvd.nist.gov/vuln/detail/CVE-2026-42246)', '[CVE-2026-42245](https://nvd.nist.gov/vuln/detail/CVE-2026-42245)']
+ruby - ['[CVE-2026-42245](https://nvd.nist.gov/vuln/detail/CVE-2026-42245)', '[CVE-2026-42246](https://nvd.nist.gov/vuln/detail/CVE-2026-42246)']
 
 ### Moderate
 
 python3 - ['[CVE-2026-19672](https://nvd.nist.gov/vuln/detail/CVE-2026-19672)']
 
-python3-webob - ['[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)', '[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)']
+python3-webob - ['[CVE-2026-44889](https://nvd.nist.gov/vuln/detail/CVE-2026-44889)', '[CVE-2026-54770](https://nvd.nist.gov/vuln/detail/CVE-2026-54770)']
 
 ## Solution
 
@@ -55,8 +55,8 @@ python3-test-3.14.7-2.ph5.x86_64.rpm | size : 4.5M , sha256 : bfc9d85ed8a1333735
 
 python3-xml-3.14.7-2.ph5.x86_64.rpm | size : 108K , sha256 : bf52e3742c545ab3a1e2889a4c3cbedc3f1ef06bfc0994adbac75a934b57a10a , build time : Fri, 11 Sep 2026 12:49:01 UTC
 
+python3-webob-1.8.11-1.ph5.noarch.rpm | size : 236K , sha256 : 72222863fdf017f7bf3c9f2e49d56d9544af06f0cf087abde86763da447b1735 , build time : Fri, 11 Sep 2026 12:58:52 UTC
+
 ruby-4.0.6-1.ph5.x86_64.rpm | size : 15M , sha256 : b7e908fe15cf3911d48c840e956a845003159d7352789fe75e0087dc1ce8ca85 , build time : Fri, 11 Sep 2026 12:48:51 UTC
 
 ruby-devel-4.0.6-1.ph5.x86_64.rpm | size : 284K , sha256 : 2f8b3e2c87a746e919e94ef0b1bdf5b20fe5d9e9eab20eae46695bded339e3a7 , build time : Fri, 11 Sep 2026 12:48:51 UTC
-
-python3-webob-1.8.11-1.ph5.noarch.rpm | size : 236K , sha256 : 72222863fdf017f7bf3c9f2e49d56d9544af06f0cf087abde86763da447b1735 , build time : Fri, 11 Sep 2026 12:58:52 UTC

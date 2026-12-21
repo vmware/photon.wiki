@@ -23,7 +23,7 @@ Updates of ['podman'] packages of Photon OS have been released.
 
 ### Important
 
-podman - ['[CVE-2025-9566](https://nvd.nist.gov/vuln/detail/CVE-2025-9566)', '[CVE-2024-1753](https://nvd.nist.gov/vuln/detail/CVE-2024-1753)']
+podman - ['[CVE-2024-1753](https://nvd.nist.gov/vuln/detail/CVE-2024-1753)', '[CVE-2025-9566](https://nvd.nist.gov/vuln/detail/CVE-2025-9566)']
 
 ## Solution
 

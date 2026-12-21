@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0861
 
 Type            : Security
 
-Severity        : ['Critical']
+Severity        : ['Critical', 'Important']
 
 Issue date      : 2026-06-02
 
@@ -18,17 +18,42 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['procmail'] packages of Photon OS have been released.
+Updates of ['linux', 'procmail', 'rsync'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
 procmail - ['[CVE-2017-16844](https://nvd.nist.gov/vuln/detail/CVE-2017-16844)']
 
+### Important
+
+linux - ['[CVE-2026-31648](https://nvd.nist.gov/vuln/detail/CVE-2026-31648)']
+
+rsync - ['[CVE-2026-41035](https://nvd.nist.gov/vuln/detail/CVE-2026-41035)']
+
 ## Solution
 
 Update the affected packages (tdnf update package)
 
+Note: For packages ['linux'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
 
+linux-6.1.174-2.ph5.x86_64.rpm | size : 46M , sha256 : 15dde40d444f95d0aa9a1adfc197db16db2d689234b594c56552988669a0c7ed , build time : Tue, 02 Jun 2026 07:52:19 UTC
+
+linux-devel-6.1.174-2.ph5.x86_64.rpm | size : 13M , sha256 : 2064ce04b1a7ce9cab18c8789bb7e12f26364e20eadfbf60d9d3d750f54a95f8 , build time : Tue, 02 Jun 2026 07:52:19 UTC
+
+linux-docs-6.1.174-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 1f15146b9db9ea96634e4a5690e0a71ebe61fbb0ce21048315dc21d9a8487c07 , build time : Tue, 02 Jun 2026 07:52:19 UTC
+
+linux-drivers-gpu-6.1.174-2.ph5.x86_64.rpm | size : 5.2M , sha256 : f68c7afbd921d2047f229a8dbbe04a8b2fc9cc1decfbc7ef5b81064b1a0adbfa , build time : Tue, 02 Jun 2026 07:52:19 UTC
+
+linux-drivers-sound-6.1.174-2.ph5.x86_64.rpm | size : 1016K , sha256 : 3693ad55a8d183ed8c28257ecb15a8f49dc42e5f7fe7f5b9f0fb9f3fb3fb4297 , build time : Tue, 02 Jun 2026 07:52:19 UTC
+
+linux-esx-6.1.174-2.ph5.x86_64.rpm | size : 17M , sha256 : 9d16d48a167b2874b69c206366a224cea5f31c2bfc949710ecee77efc639c660 , build time : Tue, 02 Jun 2026 07:52:43 UTC
+
+linux-esx-devel-6.1.174-2.ph5.x86_64.rpm | size : 12M , sha256 : 551e78c15f04d12dfc302d3cb95711b9bd1b84b7b93773ba38e241a060ab1a8a , build time : Tue, 02 Jun 2026 07:52:43 UTC
+
+linux-esx-docs-6.1.174-2.ph5.x86_64.rpm | size : 9.3M , sha256 : f9e8c8a304018b2f4018d794e72cdfea6eb4f245a0bf8a60d7ec1b012c62b860 , build time : Tue, 02 Jun 2026 07:52:43 UTC
+
 procmail-3.22-6.1.ph5.x86_64.rpm | size : 128K , sha256 : 8677526403d1f055bedc2e59ee8aeb04cc7f5670a45ee0137640f2112a3e35e1 , build time : Tue, 02 Jun 2026 07:51:33 UTC
+
+rsync-3.4.1-3.ph5.x86_64.rpm | size : 340K , sha256 : 72230b912a1ab009c6c4f8c73ee967e930feb7a6e120fb26b2ff0ca2e5d655a9 , build time : Tue, 02 Jun 2026 07:52:18 UTC

@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2023-5.0-91-0062
 
 Type            : Security
 
-Severity        : ['Moderate']
+Severity        : ['Moderate', 'Low']
 
 Issue date      : 2023-08-01
 
@@ -23,7 +23,11 @@ Updates of ['krb5'] packages of Photon OS have been released.
 
 ### Moderate
 
-krb5 - ['[CVE-2018-5729](https://nvd.nist.gov/vuln/detail/CVE-2018-5729)', '[CVE-2018-5730](https://nvd.nist.gov/vuln/detail/CVE-2018-5730)', '[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)']
+krb5 - ['[CVE-2018-5729](https://nvd.nist.gov/vuln/detail/CVE-2018-5729)', '[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)']
+
+### Low
+
+krb5 - ['[CVE-2018-5730](https://nvd.nist.gov/vuln/detail/CVE-2018-5730)']
 
 ## Solution
 

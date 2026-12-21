@@ -23,7 +23,7 @@ Updates of ['rubygem-nokogiri'] packages of Photon OS have been released.
 
 ### Moderate
 
-rubygem-nokogiri - ['[BDSA-2026-2412](https://nvd.nist.gov/vuln/detail/BDSA-2026-2412)']
+rubygem-nokogiri - ['BDSA-2026-2412']
 
 ## Solution
 

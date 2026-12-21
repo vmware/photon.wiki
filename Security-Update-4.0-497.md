@@ -27,7 +27,7 @@ zlib - ['[CVE-2023-45853](https://nvd.nist.gov/vuln/detail/CVE-2023-45853)']
 
 ### Moderate
 
-libtiff - ['[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)', '[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)']
+libtiff - ['[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)', '[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)']
 
 ### Low
 

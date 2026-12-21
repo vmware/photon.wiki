@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0756
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Low']
 
 Issue date      : 2026-02-06
 
@@ -24,6 +24,10 @@ Updates of ['expat'] packages of Photon OS have been released.
 ### Important
 
 expat - ['[CVE-2026-25210](https://nvd.nist.gov/vuln/detail/CVE-2026-25210)']
+
+### Low
+
+expat - ['[CVE-2026-24515](https://nvd.nist.gov/vuln/detail/CVE-2026-24515)']
 
 ## Solution
 

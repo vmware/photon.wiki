@@ -23,7 +23,7 @@ Updates of ['libmicrohttpd'] packages of Photon OS have been released.
 
 ### Important
 
-libmicrohttpd - ['[CVE-2025-62689](https://nvd.nist.gov/vuln/detail/CVE-2025-62689)', '[CVE-2025-59777](https://nvd.nist.gov/vuln/detail/CVE-2025-59777)']
+libmicrohttpd - ['[CVE-2025-59777](https://nvd.nist.gov/vuln/detail/CVE-2025-59777)', '[CVE-2025-62689](https://nvd.nist.gov/vuln/detail/CVE-2025-62689)']
 
 ## Solution
 

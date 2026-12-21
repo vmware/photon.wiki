@@ -18,16 +18,16 @@ Affected Release: 5.0-90
 
 ## Details
 
-Updates of ['python3-PyJWT', 'linux', 'linux-esx'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'python3-PyJWT'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
 
-python3-PyJWT - ['[CVE-2026-102268](https://nvd.nist.gov/vuln/detail/CVE-2026-102268)', '[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-102267)']
+linux - ['[CVE-2026-74611](https://nvd.nist.gov/vuln/detail/CVE-2026-74611)', '[CVE-2026-89530](https://nvd.nist.gov/vuln/detail/CVE-2026-89530)', '[CVE-2026-89702](https://nvd.nist.gov/vuln/detail/CVE-2026-89702)']
 
-linux - ['[CVE-2026-89530](https://nvd.nist.gov/vuln/detail/CVE-2026-89530)', '[CVE-2026-74611](https://nvd.nist.gov/vuln/detail/CVE-2026-74611)', '[CVE-2026-89702](https://nvd.nist.gov/vuln/detail/CVE-2026-89702)']
+linux-esx - ['[CVE-2026-74611](https://nvd.nist.gov/vuln/detail/CVE-2026-74611)', '[CVE-2026-89530](https://nvd.nist.gov/vuln/detail/CVE-2026-89530)', '[CVE-2026-89702](https://nvd.nist.gov/vuln/detail/CVE-2026-89702)']
 
-linux-esx - ['[CVE-2026-89530](https://nvd.nist.gov/vuln/detail/CVE-2026-89530)', '[CVE-2026-74611](https://nvd.nist.gov/vuln/detail/CVE-2026-74611)', '[CVE-2026-89702](https://nvd.nist.gov/vuln/detail/CVE-2026-89702)']
+python3-PyJWT - ['[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-102267)', '[CVE-2026-102268](https://nvd.nist.gov/vuln/detail/CVE-2026-102268)']
 
 ## Solution
 
@@ -35,8 +35,6 @@ Update the affected packages (tdnf update package)
 
 Note: For packages ['linux', 'linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
-
-python3-PyJWT-2.8.0-2.2.3.ph5.noarch.rpm | size : 64K , sha256 : 7ac342e0aec35bd599499b94986e070323c450c013e463b483a95131d262ff79 , build time : Mon, 02 Nov 2026 17:42:34 UTC
 
 linux-6.1.190-3.ph5.x86_64.rpm | size : 46M , sha256 : 648912f51d81a929e2636d3083f883db60273f7cfb5b0dd3f21e148a35ade1f5 , build time : Mon, 02 Nov 2026 17:42:58 UTC
 
@@ -66,8 +64,4 @@ linux-rt-stalld-ebpf-plugin-6.1.190-3.ph5.x86_64.rpm | size : 84K , sha256 : d31
 
 linux-tools-6.1.190-3.ph5.x86_64.rpm | size : 2.1M , sha256 : b85d1228b885a68aaec38f074bef73de1b802ccda8b80c0340bee3480754996f , build time : Mon, 02 Nov 2026 17:42:58 UTC
 
-linux-esx-6.1.190-3.ph5.x86_64.rpm | size : 17M , sha256 : b2c6e2ed0030e3d4e0b6465be7ef0d278b196801cad7de2297c404a0be4f4a2c , build time : Mon, 02 Nov 2026 17:42:58 UTC
-
-linux-esx-devel-6.1.190-3.ph5.x86_64.rpm | size : 12M , sha256 : 42c7cb331f896068f4eac245c4c9fcf7b1aa8eb2db518bd0eeb275cb7f143c60 , build time : Mon, 02 Nov 2026 17:42:58 UTC
-
-linux-esx-docs-6.1.190-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 2b64eea66f9c8b00082a61e91ccb12ba03ac75f88ff6c2d42505d4af6dba8155 , build time : Mon, 02 Nov 2026 17:42:58 UTC
+python3-PyJWT-2.8.0-2.2.3.ph5.noarch.rpm | size : 64K , sha256 : 7ac342e0aec35bd599499b94986e070323c450c013e463b483a95131d262ff79 , build time : Mon, 02 Nov 2026 17:42:34 UTC

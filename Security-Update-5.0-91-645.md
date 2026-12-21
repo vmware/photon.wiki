@@ -29,9 +29,9 @@ linux-esx - ['[CVE-2024-57795](https://nvd.nist.gov/vuln/detail/CVE-2024-57795)'
 
 ### Moderate
 
-linux - ['[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)', '[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)']
+linux - ['[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)', '[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)']
 
-linux-esx - ['[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)', '[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)']
+linux-esx - ['[CVE-2025-38705](https://nvd.nist.gov/vuln/detail/CVE-2025-38705)', '[CVE-2025-39705](https://nvd.nist.gov/vuln/detail/CVE-2025-39705)']
 
 ## Solution
 
@@ -67,9 +67,3 @@ linux-rt-docs-6.1.155-4.ph5.x86_64.rpm | size : 9.3M , sha256 : 15096225751ff39a
 linux-rt-stalld-ebpf-plugin-6.1.155-4.ph5.x86_64.rpm | size : 104K , sha256 : 5b673c85712798a26dd13f68805dd6e64daf4b1c34fb1ad2fda087659d91265f , build time : Thu, 16 Oct 2025 12:41:33 UTC
 
 linux-tools-6.1.155-4.ph5.x86_64.rpm | size : 2.1M , sha256 : 995912a128cddc61d2a44cb809a95ab594bbbcb1506eefbf544d6cbea54ab457 , build time : Thu, 16 Oct 2025 12:41:33 UTC
-
-linux-esx-6.1.155-4.ph5.x86_64.rpm | size : 17M , sha256 : a91b670af5080d3a3b4eb179ed61b70b8b840560b13832c3d8602082d43884dc , build time : Thu, 16 Oct 2025 12:41:28 UTC
-
-linux-esx-devel-6.1.155-4.ph5.x86_64.rpm | size : 12M , sha256 : 89f2e5ec35948cc63455f6aca33fe70c4de87749f127ee8ecc7aab5a5e717862 , build time : Thu, 16 Oct 2025 12:41:28 UTC
-
-linux-esx-docs-6.1.155-4.ph5.x86_64.rpm | size : 9.3M , sha256 : d9b0de243ba354096bdb6dcc75dd0382fa241b6e4793c1a0b4e6acb13733637d , build time : Thu, 16 Oct 2025 12:41:28 UTC

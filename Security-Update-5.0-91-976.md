@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-91-0976
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate', 'Low']
 
 Issue date      : 2026-08-31
 
@@ -23,7 +23,15 @@ Updates of ['python3-PyJWT'] packages of Photon OS have been released.
 
 ### Important
 
-python3-PyJWT - ['[CVE-2026-48526](https://nvd.nist.gov/vuln/detail/CVE-2026-48526)']
+python3-PyJWT - ['[CVE-2025-45768](https://nvd.nist.gov/vuln/detail/CVE-2025-45768)', '[CVE-2026-48526](https://nvd.nist.gov/vuln/detail/CVE-2026-48526)']
+
+### Moderate
+
+python3-PyJWT - ['[CVE-2026-48522](https://nvd.nist.gov/vuln/detail/CVE-2026-48522)', '[CVE-2026-48525](https://nvd.nist.gov/vuln/detail/CVE-2026-48525)']
+
+### Low
+
+python3-PyJWT - ['[CVE-2026-48524](https://nvd.nist.gov/vuln/detail/CVE-2026-48524)']
 
 ## Solution
 

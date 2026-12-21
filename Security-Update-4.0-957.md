@@ -23,7 +23,7 @@ Updates of ['dnsmasq'] packages of Photon OS have been released.
 
 ### Moderate
 
-dnsmasq - ['[BDSA-2025-77732](https://nvd.nist.gov/vuln/detail/BDSA-2025-77732)']
+dnsmasq - ['BDSA-2025-77732']
 
 ## Solution
 

@@ -2,7 +2,7 @@
 
 
 
-# Critical Photon OS Security Update
+# Important Photon OS Security Update
 
 ## Summary
 
@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0837
 
 Type            : Security
 
-Severity        : ['Critical', 'Important', 'Moderate']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-04-30
 
@@ -18,30 +18,23 @@ Affected Release: 5.0-92
 
 ## Details
 
-Updates of ['linux-esx'] packages of Photon OS have been released.
+Updates of ['cups'] packages of Photon OS have been released.
 ## Affected Packages
-
-### Critical
-
-linux-esx - ['[CVE-2026-43067](https://nvd.nist.gov/vuln/detail/CVE-2026-43067)']
 
 ### Important
 
-linux-esx - ['[CVE-2026-45956](https://nvd.nist.gov/vuln/detail/CVE-2026-45956)', '[CVE-2026-23073](https://nvd.nist.gov/vuln/detail/CVE-2026-23073)', '[CVE-2026-23001](https://nvd.nist.gov/vuln/detail/CVE-2026-23001)']
+cups - ['[CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980)', '[CVE-2026-34990](https://nvd.nist.gov/vuln/detail/CVE-2026-34990)']
 
 ### Moderate
 
-linux-esx - ['[CVE-2026-45981](https://nvd.nist.gov/vuln/detail/CVE-2026-45981)', '[CVE-2026-23011](https://nvd.nist.gov/vuln/detail/CVE-2026-23011)', '[CVE-2026-31628](https://nvd.nist.gov/vuln/detail/CVE-2026-31628)']
+cups - ['[CVE-2026-27447](https://nvd.nist.gov/vuln/detail/CVE-2026-27447)', '[CVE-2026-34978](https://nvd.nist.gov/vuln/detail/CVE-2026-34978)', '[CVE-2026-34979](https://nvd.nist.gov/vuln/detail/CVE-2026-34979)', '[CVE-2026-39314](https://nvd.nist.gov/vuln/detail/CVE-2026-39314)', '[CVE-2026-39316](https://nvd.nist.gov/vuln/detail/CVE-2026-39316)', '[CVE-2026-41079](https://nvd.nist.gov/vuln/detail/CVE-2026-41079)']
 
 ## Solution
 
 Update the affected packages (tdnf update package)
 
-Note: For packages ['linux-esx'] after updating, a reboot is required for taking effect.
 ## Updated Packages Information
 
-linux-esx-6.1.169-2.ph5.x86_64.rpm | size : 17M , sha256 : 6448d739aeef6029850410fef028dbff30cc370201e2aa10ffc76d37ae7e3a5b , build time : Thu, 30 Apr 2026 02:06:23 UTC
+cups-2.4.18-1.ph5.x86_64.rpm | size : 5.4M , sha256 : 686cb57addf8152745683d8dfe647fc76ba4c0ab826b584a2a32be2d0dfaac1d , build time : Thu, 30 Apr 2026 02:06:04 UTC
 
-linux-esx-devel-6.1.169-2.ph5.x86_64.rpm | size : 12M , sha256 : 0d22aec5b0e6aa975ae18d6a1d28b79396a22428c8acaba42f2d43f6a26dbb12 , build time : Thu, 30 Apr 2026 02:06:23 UTC
-
-linux-esx-docs-6.1.169-2.ph5.x86_64.rpm | size : 9.3M , sha256 : 33fc78786be00f7c6e31520c7740449bd7b061171a00420f52a5fcc49e5b99c7 , build time : Thu, 30 Apr 2026 02:06:23 UTC
+cups-devel-2.4.18-1.ph5.x86_64.rpm | size : 48K , sha256 : 190f451d88a16e436536a163086cc66cf67608ff721fe12cf0662cd87f99886a , build time : Thu, 30 Apr 2026 02:06:04 UTC

@@ -27,11 +27,11 @@ openssl - ['[CVE-2026-75803](https://nvd.nist.gov/vuln/detail/CVE-2026-75803)']
 
 ### Important
 
-openssl - ['[CVE-2026-63076](https://nvd.nist.gov/vuln/detail/CVE-2026-63076)', '[CVE-2026-54874](https://nvd.nist.gov/vuln/detail/CVE-2026-54874)']
+openssl - ['[CVE-2026-54874](https://nvd.nist.gov/vuln/detail/CVE-2026-54874)', '[CVE-2026-63076](https://nvd.nist.gov/vuln/detail/CVE-2026-63076)']
 
 ### Moderate
 
-openssl - ['[BDSA-2026-25244](https://nvd.nist.gov/vuln/detail/BDSA-2026-25244)']
+openssl - ['BDSA-2026-25244']
 
 ## Solution
 

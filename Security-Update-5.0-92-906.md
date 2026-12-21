@@ -23,7 +23,7 @@ Updates of ['glib-networking'] packages of Photon OS have been released.
 
 ### Moderate
 
-glib-networking - ['[BDSA-2026-8471](https://nvd.nist.gov/vuln/detail/BDSA-2026-8471)']
+glib-networking - ['BDSA-2026-8471']
 
 ## Solution
 

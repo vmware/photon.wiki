@@ -23,7 +23,7 @@ Updates of ['python3-PyJWT'] packages of Photon OS have been released.
 
 ### Critical
 
-python3-PyJWT - ['[CVE-2026-102268](https://nvd.nist.gov/vuln/detail/CVE-2026-102268)', '[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-102267)']
+python3-PyJWT - ['[CVE-2026-102267](https://nvd.nist.gov/vuln/detail/CVE-2026-102267)', '[CVE-2026-102268](https://nvd.nist.gov/vuln/detail/CVE-2026-102268)']
 
 ## Solution
 

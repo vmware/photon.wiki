@@ -23,7 +23,7 @@ Updates of ['c-ares', 'libX11'] packages of Photon OS have been released.
 
 ### Important
 
-c-ares - ['[CVE-2026-69184](https://nvd.nist.gov/vuln/detail/CVE-2026-69184)', '[CVE-2026-33630](https://nvd.nist.gov/vuln/detail/CVE-2026-33630)']
+c-ares - ['[CVE-2026-33630](https://nvd.nist.gov/vuln/detail/CVE-2026-33630)', '[CVE-2026-69184](https://nvd.nist.gov/vuln/detail/CVE-2026-69184)']
 
 libX11 - ['[CVE-2026-88806](https://nvd.nist.gov/vuln/detail/CVE-2026-88806)']
 

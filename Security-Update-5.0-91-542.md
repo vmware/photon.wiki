@@ -12,7 +12,7 @@ Type            : Security
 
 Severity        : ['Important']
 
-Issue date      : 2025-06-27
+Issue date      : 2025-07-22
 
 Affected Release: 5.0-91
 

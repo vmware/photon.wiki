@@ -23,15 +23,15 @@ Updates of ['libpng', 'linux', 'linux-esx'] packages of Photon OS have been rele
 
 ### Important
 
-libpng - ['[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)', '[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)']
+libpng - ['[CVE-2025-64720](https://nvd.nist.gov/vuln/detail/CVE-2025-64720)', '[CVE-2025-65018](https://nvd.nist.gov/vuln/detail/CVE-2025-65018)']
 
-linux - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)']
+linux - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)']
 
-linux-esx - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)']
+linux-esx - ['[CVE-2025-38081](https://nvd.nist.gov/vuln/detail/CVE-2025-38081)', '[CVE-2025-38201](https://nvd.nist.gov/vuln/detail/CVE-2025-38201)', '[CVE-2025-38361](https://nvd.nist.gov/vuln/detail/CVE-2025-38361)', '[CVE-2025-38636](https://nvd.nist.gov/vuln/detail/CVE-2025-38636)']
 
 ### Moderate
 
-libpng - ['[CVE-2025-64506](https://nvd.nist.gov/vuln/detail/CVE-2025-64506)', '[CVE-2025-64505](https://nvd.nist.gov/vuln/detail/CVE-2025-64505)']
+libpng - ['[CVE-2025-64505](https://nvd.nist.gov/vuln/detail/CVE-2025-64505)', '[CVE-2025-64506](https://nvd.nist.gov/vuln/detail/CVE-2025-64506)']
 
 ## Solution
 
@@ -71,9 +71,3 @@ linux-rt-docs-6.1.158-8.ph5.x86_64.rpm | size : 9.3M , sha256 : b0da02e9b3066c71
 linux-rt-stalld-ebpf-plugin-6.1.158-8.ph5.x86_64.rpm | size : 80K , sha256 : 5f6163b957325d0d0b2fe4e7176ede09ea21bae7e1fe24107b6e29a8d4775d2f , build time : Fri, 28 Nov 2025 07:40:46 UTC
 
 linux-tools-6.1.158-8.ph5.x86_64.rpm | size : 2.1M , sha256 : eea623edf0361045d13f037e0af50e9de98f470e331f00a81498ab594595143c , build time : Fri, 28 Nov 2025 07:40:44 UTC
-
-linux-esx-6.1.158-8.ph5.x86_64.rpm | size : 17M , sha256 : 0e307b6fdfa494bd960880e971589bb71a363c4488b2cdf16b5d66d18e75d90b , build time : Fri, 28 Nov 2025 07:40:42 UTC
-
-linux-esx-devel-6.1.158-8.ph5.x86_64.rpm | size : 12M , sha256 : e1b918cafd364c4d1533745f56aa15bd42c85f77a7b09283978696236be31f81 , build time : Fri, 28 Nov 2025 07:40:42 UTC
-
-linux-esx-docs-6.1.158-8.ph5.x86_64.rpm | size : 9.3M , sha256 : cd547d3d6d76a63e5be0a51f96d2ebe0bedfc8523a49bdea57fa05581dd83853 , build time : Fri, 28 Nov 2025 07:40:42 UTC

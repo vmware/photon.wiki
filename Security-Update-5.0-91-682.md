@@ -73,9 +73,3 @@ linux-rt-docs-6.1.158-3.ph5.x86_64.rpm | size : 9.3M , sha256 : 37ba6f3c6a774693
 linux-rt-stalld-ebpf-plugin-6.1.158-3.ph5.x86_64.rpm | size : 80K , sha256 : 70345bb6694272b61e3f55b38051c004582fcf061f2a6eb6be6c899538621feb , build time : Tue, 18 Nov 2025 07:41:36 UTC
 
 linux-tools-6.1.158-3.ph5.x86_64.rpm | size : 2.1M , sha256 : 1e0dd1f813175503481a4035d87b8288b714d23d5c2c93dce110c87f0c0f7d08 , build time : Tue, 18 Nov 2025 07:41:34 UTC
-
-linux-esx-6.1.158-3.ph5.x86_64.rpm | size : 17M , sha256 : 9d9e92fb0f31c5b845e5aa686b56e44c7ffed559ca0132b35d49826483d00db6 , build time : Tue, 18 Nov 2025 07:41:33 UTC
-
-linux-esx-devel-6.1.158-3.ph5.x86_64.rpm | size : 12M , sha256 : 17576fd060a1046c66f6050f27dbcffb6a16ccaa737f422120048a1789a2ec82 , build time : Tue, 18 Nov 2025 07:41:33 UTC
-
-linux-esx-docs-6.1.158-3.ph5.x86_64.rpm | size : 9.3M , sha256 : f7cb3e00e1704d577c7abee8158212cc59e2d9f1eab33c4e2f46a386c21314c8 , build time : Tue, 18 Nov 2025 07:41:33 UTC

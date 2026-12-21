@@ -59,9 +59,3 @@ linux-esx-docs-6.12.113-6.ph5.x86_64.rpm | size : 11M , sha256 : 324aa663ab42482
 linux-python3-perf-6.12.113-6.ph5.x86_64.rpm | size : 1.7M , sha256 : 3b3d998772d5424799354bacd3a4cf5105adb94d3ce286cf753779893edfb1cf , build time : Wed, 28 Oct 2026 17:49:15 UTC
 
 linux-tools-6.12.113-6.ph5.x86_64.rpm | size : 2.4M , sha256 : 84829b37dd9fada2a381ea52c28a52c7393486051c0f72e7f394d54497bab3c3 , build time : Wed, 28 Oct 2026 17:49:15 UTC
-
-linux-esx-6.12.113-6.ph5.x86_64.rpm | size : 19M , sha256 : 1d9557e2635218ccf0624f907eae8faabd96afb9ead73c6207133ef57bc72ed7 , build time : Wed, 28 Oct 2026 17:49:17 UTC
-
-linux-esx-devel-6.12.113-6.ph5.x86_64.rpm | size : 13M , sha256 : 61c388f2489f8cb11c77fe255a2c38f638187b2e9ee019908f09bd9e41c2edb6 , build time : Wed, 28 Oct 2026 17:49:17 UTC
-
-linux-esx-docs-6.12.113-6.ph5.x86_64.rpm | size : 11M , sha256 : 324aa663ab424825a941669bb71b21d7f8705043c77200f5c915790af29821e6 , build time : Wed, 28 Oct 2026 17:49:17 UTC

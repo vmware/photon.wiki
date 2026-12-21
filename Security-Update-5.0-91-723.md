@@ -46,6 +46,8 @@ linux-drivers-gpu-6.1.159-7.ph5.x86_64.rpm | size : 5.2M , sha256 : 1706308d0d04
 
 linux-drivers-sound-6.1.159-7.ph5.x86_64.rpm | size : 1012K , sha256 : f27a66d6a1c948d51031f8ca08b93e1684437fba94fb7868ee75ad8c5f2e326a , build time : Wed, 31 Dec 2025 07:51:45 UTC
 
+linux-esx-debuginfo-6.1.159-7.ph5.x86_64.rpm | size : 257M , sha256 : 8c5aebc8123c45a362aec6afc96f4537a3a0e82388d65c2677963625a7e8bd44 , build time : Mon, 12 Jan 2026 12:52:25 UTC
+
 linux-python3-perf-6.1.159-7.ph5.x86_64.rpm | size : 220K , sha256 : 6dab6038fe044701867c686e5d372a157848fcd4cf39d6efad11af5348c2ed64 , build time : Wed, 31 Dec 2025 07:51:45 UTC
 
 linux-rt-6.1.159-7.ph5.x86_64.rpm | size : 33M , sha256 : 68088785097d2e211bad9bb0fff0334f70f5abfed4867c12550e92ceb428272c , build time : Wed, 31 Dec 2025 07:51:46 UTC

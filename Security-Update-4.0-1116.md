@@ -18,7 +18,7 @@ Affected Release: 4.0
 
 ## Details
 
-Updates of ['krb5', 'linux', 'ruby', 'nginx'] packages of Photon OS have been released.
+Updates of ['krb5', 'linux', 'nginx', 'ruby'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -27,17 +27,17 @@ linux - ['[CVE-2026-99362](https://nvd.nist.gov/vuln/detail/CVE-2026-99362)', '[
 
 ### Important
 
-krb5 - ['[CVE-2026-112322](https://nvd.nist.gov/vuln/detail/CVE-2026-112322)', '[CVE-2026-112321](https://nvd.nist.gov/vuln/detail/CVE-2026-112321)', '[CVE-2026-112323](https://nvd.nist.gov/vuln/detail/CVE-2026-112323)', '[CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079)', '[CVE-2026-112314](https://nvd.nist.gov/vuln/detail/CVE-2026-112314)', '[CVE-2026-112320](https://nvd.nist.gov/vuln/detail/CVE-2026-112320)']
+krb5 - ['[CVE-2026-112314](https://nvd.nist.gov/vuln/detail/CVE-2026-112314)', '[CVE-2026-112320](https://nvd.nist.gov/vuln/detail/CVE-2026-112320)', '[CVE-2026-112321](https://nvd.nist.gov/vuln/detail/CVE-2026-112321)', '[CVE-2026-112322](https://nvd.nist.gov/vuln/detail/CVE-2026-112322)', '[CVE-2026-112323](https://nvd.nist.gov/vuln/detail/CVE-2026-112323)', '[CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079)']
 
-linux - ['[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-53375](https://nvd.nist.gov/vuln/detail/CVE-2026-53375)', '[CVE-2026-63846](https://nvd.nist.gov/vuln/detail/CVE-2026-63846)', '[CVE-2026-98707](https://nvd.nist.gov/vuln/detail/CVE-2026-98707)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-31678](https://nvd.nist.gov/vuln/detail/CVE-2026-31678)', '[CVE-2026-53036](https://nvd.nist.gov/vuln/detail/CVE-2026-53036)', '[CVE-2026-53330](https://nvd.nist.gov/vuln/detail/CVE-2026-53330)', '[CVE-2024-26669](https://nvd.nist.gov/vuln/detail/CVE-2024-26669)', '[CVE-2026-63848](https://nvd.nist.gov/vuln/detail/CVE-2026-63848)', '[CVE-2026-63847](https://nvd.nist.gov/vuln/detail/CVE-2026-63847)', '[CVE-2026-23340](https://nvd.nist.gov/vuln/detail/CVE-2026-23340)']
-
-ruby - ['[CVE-2026-132825](https://nvd.nist.gov/vuln/detail/CVE-2026-132825)']
+linux - ['[CVE-2024-26669](https://nvd.nist.gov/vuln/detail/CVE-2024-26669)', '[CVE-2026-23231](https://nvd.nist.gov/vuln/detail/CVE-2026-23231)', '[CVE-2026-23340](https://nvd.nist.gov/vuln/detail/CVE-2026-23340)', '[CVE-2026-31675](https://nvd.nist.gov/vuln/detail/CVE-2026-31675)', '[CVE-2026-31678](https://nvd.nist.gov/vuln/detail/CVE-2026-31678)', '[CVE-2026-53036](https://nvd.nist.gov/vuln/detail/CVE-2026-53036)', '[CVE-2026-53330](https://nvd.nist.gov/vuln/detail/CVE-2026-53330)', '[CVE-2026-53375](https://nvd.nist.gov/vuln/detail/CVE-2026-53375)', '[CVE-2026-63846](https://nvd.nist.gov/vuln/detail/CVE-2026-63846)', '[CVE-2026-63847](https://nvd.nist.gov/vuln/detail/CVE-2026-63847)', '[CVE-2026-63848](https://nvd.nist.gov/vuln/detail/CVE-2026-63848)', '[CVE-2026-98707](https://nvd.nist.gov/vuln/detail/CVE-2026-98707)']
 
 nginx - ['[CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007)']
 
+ruby - ['[CVE-2026-132825](https://nvd.nist.gov/vuln/detail/CVE-2026-132825)']
+
 ### Moderate
 
-krb5 - ['[CVE-2026-112317](https://nvd.nist.gov/vuln/detail/CVE-2026-112317)', '[CVE-2026-112315](https://nvd.nist.gov/vuln/detail/CVE-2026-112315)', '[BDSA-2026-39991](https://nvd.nist.gov/vuln/detail/BDSA-2026-39991)']
+krb5 - ['BDSA-2026-39991', '[CVE-2026-112315](https://nvd.nist.gov/vuln/detail/CVE-2026-112315)', '[CVE-2026-112317](https://nvd.nist.gov/vuln/detail/CVE-2026-112317)']
 
 linux - ['[CVE-2026-63962](https://nvd.nist.gov/vuln/detail/CVE-2026-63962)']
 
@@ -84,8 +84,8 @@ linux-secure-docs-5.10.275-1.ph4.x86_64.rpm | size : 7.9M , sha256 : 8166c5a9c79
 
 linux-tools-5.10.275-1.ph4.x86_64.rpm | size : 1.7M , sha256 : c2a812185358265d556907be4dd1b62e7ac91a0e4cdbf460a9783bff708884a7 , build time : Wed, 02 Dec 2026 04:51:51 UTC
 
+nginx-1.26.3-5.ph4.x86_64.rpm | size : 744K , sha256 : 8c1375bfccce0cf7db08594ab90ecf40a932c25f2092aa6e7bdb0d9b09d58b1f , build time : Wed, 02 Dec 2026 04:51:38 UTC
+
 ruby-2.7.4-21.ph4.x86_64.rpm | size : 9.2M , sha256 : cadd05d64b86b1f8c1c47692701250c71b866e4646caadb02f3033b7a3185fa6 , build time : Wed, 02 Dec 2026 04:48:47 UTC
 
 ruby-devel-2.7.4-21.ph4.x86_64.rpm | size : 12K , sha256 : 7616be18939d54483be400f39cb3b801ba77f6764e35a6ebf8f57835bc82df68 , build time : Wed, 02 Dec 2026 04:48:47 UTC
-
-nginx-1.26.3-5.ph4.x86_64.rpm | size : 744K , sha256 : 8c1375bfccce0cf7db08594ab90ecf40a932c25f2092aa6e7bdb0d9b09d58b1f , build time : Wed, 02 Dec 2026 04:51:38 UTC

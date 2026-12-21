@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-90-0796
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-03-26
 
@@ -24,6 +24,10 @@ Updates of ['binutils'] packages of Photon OS have been released.
 ### Important
 
 binutils - ['[CVE-2025-69649](https://nvd.nist.gov/vuln/detail/CVE-2025-69649)']
+
+### Moderate
+
+binutils - ['[CVE-2025-69652](https://nvd.nist.gov/vuln/detail/CVE-2025-69652)']
 
 ## Solution
 

@@ -23,7 +23,7 @@ Updates of ['rubygem-addressable'] packages of Photon OS have been released.
 
 ### Moderate
 
-rubygem-addressable - ['[CVE-2026-126354](https://nvd.nist.gov/vuln/detail/CVE-2026-126354)', '[CVE-2026-126348](https://nvd.nist.gov/vuln/detail/CVE-2026-126348)', '[CVE-2026-126351](https://nvd.nist.gov/vuln/detail/CVE-2026-126351)', '[CVE-2026-126350](https://nvd.nist.gov/vuln/detail/CVE-2026-126350)', '[CVE-2026-126352](https://nvd.nist.gov/vuln/detail/CVE-2026-126352)', '[CVE-2026-126353](https://nvd.nist.gov/vuln/detail/CVE-2026-126353)']
+rubygem-addressable - ['[CVE-2026-126348](https://nvd.nist.gov/vuln/detail/CVE-2026-126348)', '[CVE-2026-126350](https://nvd.nist.gov/vuln/detail/CVE-2026-126350)', '[CVE-2026-126351](https://nvd.nist.gov/vuln/detail/CVE-2026-126351)', '[CVE-2026-126352](https://nvd.nist.gov/vuln/detail/CVE-2026-126352)', '[CVE-2026-126353](https://nvd.nist.gov/vuln/detail/CVE-2026-126353)', '[CVE-2026-126354](https://nvd.nist.gov/vuln/detail/CVE-2026-126354)']
 
 ### Low
 

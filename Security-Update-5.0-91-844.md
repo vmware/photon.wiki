@@ -23,9 +23,9 @@ Updates of ['linux', 'linux-esx'] packages of Photon OS have been released.
 
 ### Important
 
-linux - ['[BDSA-2026-8703](https://nvd.nist.gov/vuln/detail/BDSA-2026-8703)']
+linux - ['BDSA-2026-8703']
 
-linux-esx - ['[BDSA-2026-8703](https://nvd.nist.gov/vuln/detail/BDSA-2026-8703)']
+linux-esx - ['BDSA-2026-8703']
 
 ### Moderate
 
@@ -67,9 +67,3 @@ linux-rt-docs-6.1.170-1.ph5.x86_64.rpm | size : 9.3M , sha256 : 2d33c3f1b55b35fe
 linux-rt-stalld-ebpf-plugin-6.1.170-1.ph5.x86_64.rpm | size : 84K , sha256 : 64fbb4cfd4c4ee14dd57cdb20e70ef4623d307b15d291ac70395c5f3c6738206 , build time : Sat, 09 May 2026 02:48:19 UTC
 
 linux-tools-6.1.170-1.ph5.x86_64.rpm | size : 2.1M , sha256 : 33b04ac934c51a64b0111f978415103aa23fd77c3b3e60a911ac5b4423a2bc5c , build time : Sat, 09 May 2026 02:48:13 UTC
-
-linux-esx-6.1.170-1.ph5.x86_64.rpm | size : 17M , sha256 : e3c371447357263083daca25ac0777e10145cb3cee8b0611e07a121b5708ef5a , build time : Sat, 09 May 2026 02:48:13 UTC
-
-linux-esx-devel-6.1.170-1.ph5.x86_64.rpm | size : 12M , sha256 : 2fe0bb83cc6f208746b82d47adbb69dec41c3beafeeed1b2b4029c35d73f8552 , build time : Sat, 09 May 2026 02:48:13 UTC
-
-linux-esx-docs-6.1.170-1.ph5.x86_64.rpm | size : 9.3M , sha256 : de3b55c42c94911e587b6ee9e18899351dcad992404bbd2bd21eeeaaf4047eb6 , build time : Sat, 09 May 2026 02:48:13 UTC

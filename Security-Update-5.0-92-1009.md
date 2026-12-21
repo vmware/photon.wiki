@@ -27,7 +27,7 @@ wget - ['[CVE-2026-58469](https://nvd.nist.gov/vuln/detail/CVE-2026-58469)', '[C
 
 ### Moderate
 
-wget - ['[CVE-2026-15146](https://nvd.nist.gov/vuln/detail/CVE-2026-15146)', '[CVE-2024-10524](https://nvd.nist.gov/vuln/detail/CVE-2024-10524)', '[CVE-2026-58470](https://nvd.nist.gov/vuln/detail/CVE-2026-58470)']
+wget - ['[CVE-2024-10524](https://nvd.nist.gov/vuln/detail/CVE-2024-10524)', '[CVE-2026-15146](https://nvd.nist.gov/vuln/detail/CVE-2026-15146)', '[CVE-2026-58470](https://nvd.nist.gov/vuln/detail/CVE-2026-58470)']
 
 ## Solution
 

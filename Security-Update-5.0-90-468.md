@@ -1,0 +1,44 @@
+
+
+
+
+# Moderate Photon OS Security Update
+
+## Summary
+
+Advisory Id     : PHSA-2025-5.0-90-0468
+
+Type            : Security
+
+Severity        : ['Moderate', 'Low']
+
+Issue date      : 2025-02-04
+
+Affected Release: 5.0-90
+
+## Details
+
+Updates of ['openjdk17'] packages of Photon OS have been released.
+## Affected Packages
+
+### Moderate
+
+openjdk17 - ['[CVE-2024-21235](https://nvd.nist.gov/vuln/detail/CVE-2024-21235)']
+
+### Low
+
+openjdk17 - ['[CVE-2024-21208](https://nvd.nist.gov/vuln/detail/CVE-2024-21208)', '[CVE-2024-21210](https://nvd.nist.gov/vuln/detail/CVE-2024-21210)', '[CVE-2024-21217](https://nvd.nist.gov/vuln/detail/CVE-2024-21217)']
+
+## Solution
+
+Update the affected packages (tdnf update package)
+
+## Updated Packages Information
+
+openjdk17-17.0.14-1.ph5.x86_64.rpm | size : 4.6M , sha256 : dd1ed0521ac381fca867c61424652314c14adc8cf792189c621329c6a91529c5 , build time : Tue, 04 Feb 2025 12:39:21 UTC
+
+openjdk17-doc-17.0.14-1.ph5.x86_64.rpm | size : 4.2M , sha256 : 4019f4fee4318f8ccb433f66b8dd45cfd889576be0c99bb60c9723bc178af41c , build time : Tue, 04 Feb 2025 12:39:21 UTC
+
+openjdk17-jre-17.0.14-1.ph5.x86_64.rpm | size : 157M , sha256 : 7e39bc8d005fbdb257fb43a1e23dd849dd8235f69d9c6de850a8faa697feef92 , build time : Tue, 04 Feb 2025 12:39:21 UTC
+
+openjdk17-src-17.0.14-1.ph5.x86_64.rpm | size : 45M , sha256 : 09e3fd231bb9fd4cf6ad32cf1c0efb43d52051379047f9d3c846fa87c66e5bd6 , build time : Tue, 04 Feb 2025 12:39:21 UTC

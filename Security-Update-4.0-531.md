@@ -27,7 +27,7 @@ go - ['[CVE-2023-45283](https://nvd.nist.gov/vuln/detail/CVE-2023-45283)', '[CVE
 
 ### Moderate
 
-go - ['[CVE-2023-45284](https://nvd.nist.gov/vuln/detail/CVE-2023-45284)', '[CVE-2023-39326](https://nvd.nist.gov/vuln/detail/CVE-2023-39326)']
+go - ['[CVE-2023-39326](https://nvd.nist.gov/vuln/detail/CVE-2023-39326)', '[CVE-2023-45284](https://nvd.nist.gov/vuln/detail/CVE-2023-45284)']
 
 vim - ['[CVE-2023-48706](https://nvd.nist.gov/vuln/detail/CVE-2023-48706)']
 
