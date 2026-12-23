@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0876
 
 Type            : Security
 
-Severity        : ['Critical', 'Important']
+Severity        : ['Critical', 'Important', 'Moderate']
 
 Issue date      : 2026-06-11
 
@@ -28,6 +28,10 @@ bindutils - ['[CVE-2026-3593](https://nvd.nist.gov/vuln/detail/CVE-2026-3593)']
 ### Important
 
 bindutils - ['[CVE-2026-3039](https://nvd.nist.gov/vuln/detail/CVE-2026-3039)', '[CVE-2026-5946](https://nvd.nist.gov/vuln/detail/CVE-2026-5946)']
+
+### Moderate
+
+bindutils - ['[CVE-2026-3592](https://nvd.nist.gov/vuln/detail/CVE-2026-3592)', '[CVE-2026-5947](https://nvd.nist.gov/vuln/detail/CVE-2026-5947)', '[CVE-2026-5950](https://nvd.nist.gov/vuln/detail/CVE-2026-5950)']
 
 ## Solution
 

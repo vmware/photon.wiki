@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['linux', 'linux-esx', 'mysql', 'nasm', 'openssh', 'p11-kit', 'podman', 'python3', 'python3-PyJWT', 'python3-click', 'python3-cryptography', 'python3-tornado', 'python3-urllib3'] packages of Photon OS have been released.
+Updates of ['linux', 'linux-esx', 'mysql', 'nasm', 'openssh', 'p11-kit', 'pcre2', 'podman', 'python3', 'python3-PyJWT', 'python3-click', 'python3-cryptography', 'python3-tornado', 'python3-urllib3'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -34,6 +34,8 @@ linux-esx - ['BDSA-2026-36337', '[CVE-2026-23227](https://nvd.nist.gov/vuln/deta
 mysql - ['[CVE-2026-60592](https://nvd.nist.gov/vuln/detail/CVE-2026-60592)', '[CVE-2026-70724](https://nvd.nist.gov/vuln/detail/CVE-2026-70724)']
 
 openssh - ['BDSA-2026-36583']
+
+pcre2 - ['[CVE-2026-89157](https://nvd.nist.gov/vuln/detail/CVE-2026-89157)', '[CVE-2026-89161](https://nvd.nist.gov/vuln/detail/CVE-2026-89161)']
 
 podman - ['[CVE-2026-57231](https://nvd.nist.gov/vuln/detail/CVE-2026-57231)']
 
@@ -103,6 +105,12 @@ openssh-clients-10.6p1-1.1.ph5.x86_64.rpm | size : 1.1M , sha256 : ad496f47b5cb1
 openssh-server-10.6p1-1.1.ph5.x86_64.rpm | size : 772K , sha256 : e60ec079d37455307a3dd3b308f771ce2d48326840275cdade33e0ad7d6569d3 , build time : Tue, 10 Nov 2026 19:53:18 UTC
 
 openssh-socket-10.6p1-1.1.ph5.x86_64.rpm | size : 16K , sha256 : afe1962aff3f94bae59fd025c124273a61eb37955f49b72d7acac48383492eb1 , build time : Tue, 10 Nov 2026 19:53:18 UTC
+
+pcre2-10.40-12.ph5.x86_64.rpm | size : 32K , sha256 : 5dd60fb27b0a53f6a3727b51c00086bdb691ed76fd910802fa1bbcb8a20a9d64 , build time : Tue, 10 Nov 2026 19:29:36 UTC
+
+pcre2-devel-10.40-12.ph5.x86_64.rpm | size : 1.2M , sha256 : 02ef9c2b90dc9ec2291cbfec1aee6578019688ffcbb27427b8c96255ebd39226 , build time : Tue, 10 Nov 2026 19:29:36 UTC
+
+pcre2-libs-10.40-12.ph5.x86_64.rpm | size : 476K , sha256 : 30ad8e061500b8987051fa60c33066aff50a0a83f3c2e89b35457a6824f8e81e , build time : Tue, 10 Nov 2026 19:29:36 UTC
 
 podman-5.8.5-3.ph5.x86_64.rpm | size : 17M , sha256 : 9486b65239e523a3201f567927cf4590aac241f60625aebfd42535cd34aeff17 , build time : Tue, 10 Nov 2026 20:08:29 UTC
 

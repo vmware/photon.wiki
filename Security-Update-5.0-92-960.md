@@ -45,7 +45,7 @@ acl - ['[CVE-2026-54370](https://nvd.nist.gov/vuln/detail/CVE-2026-54370)']
 
 erlang - ['[CVE-2025-4748](https://nvd.nist.gov/vuln/detail/CVE-2025-4748)']
 
-glib - ['[CVE-2026-15588](https://nvd.nist.gov/vuln/detail/CVE-2026-15588)']
+glib - ['BDSA-2018-4997', 'BDSA-2018-4998', 'BDSA-2018-4999', 'BDSA-2018-5000', 'BDSA-2018-5001', 'BDSA-2018-5002', 'BDSA-2019-0685', 'BDSA-2019-1331', 'BDSA-2026-1151', '[CVE-2021-28153](https://nvd.nist.gov/vuln/detail/CVE-2021-28153)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2024-34397](https://nvd.nist.gov/vuln/detail/CVE-2024-34397)', '[CVE-2025-14512](https://nvd.nist.gov/vuln/detail/CVE-2025-14512)', '[CVE-2026-15588](https://nvd.nist.gov/vuln/detail/CVE-2026-15588)']
 
 go - ['BDSA-2026-9540']
 
@@ -58,6 +58,8 @@ python3-mako - ['BDSA-2026-7424']
 ### Low
 
 erlang - ['[CVE-2025-46712](https://nvd.nist.gov/vuln/detail/CVE-2025-46712)']
+
+glib - ['BDSA-2018-3783', 'BDSA-2018-3787', 'BDSA-2018-3790', 'BDSA-2018-3793', 'BDSA-2018-3795', 'BDSA-2025-123932', 'BDSA-2025-9623', 'BDSA-2026-0847']
 
 linux - ['[CVE-2025-68329](https://nvd.nist.gov/vuln/detail/CVE-2025-68329)', '[CVE-2025-71148](https://nvd.nist.gov/vuln/detail/CVE-2025-71148)']
 

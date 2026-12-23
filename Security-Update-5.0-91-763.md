@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['glib', 'go', 'linux', 'linux-esx', 'openjdk21', 'python-wheel', 'python3-wheel'] packages of Photon OS have been released.
+Updates of ['glib', 'go', 'linux', 'linux-esx', 'openjdk11', 'openjdk21', 'python-wheel', 'python3-wheel'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -32,6 +32,8 @@ go - ['[CVE-2025-47907](https://nvd.nist.gov/vuln/detail/CVE-2025-47907)', '[CVE
 linux - ['[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)', '[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)']
 
 linux-esx - ['[CVE-2024-25743](https://nvd.nist.gov/vuln/detail/CVE-2024-25743)', '[CVE-2025-68190](https://nvd.nist.gov/vuln/detail/CVE-2025-68190)']
+
+openjdk11 - ['[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)', '[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)']
 
 openjdk21 - ['[CVE-2026-21932](https://nvd.nist.gov/vuln/detail/CVE-2026-21932)', '[CVE-2026-21945](https://nvd.nist.gov/vuln/detail/CVE-2026-21945)']
 
@@ -85,6 +87,14 @@ linux-esx-6.1.161-7.ph5.x86_64.rpm | size : 17M , sha256 : 99a909dbbba5657daa28f
 linux-esx-devel-6.1.161-7.ph5.x86_64.rpm | size : 12M , sha256 : 932d5fcdd170d144fd4c25600bf24dbc91ca6f9ecf874b99b40bfc3fb0cc31e3 , build time : Mon, 16 Feb 2026 11:26:15 UTC
 
 linux-esx-docs-6.1.161-7.ph5.x86_64.rpm | size : 9.3M , sha256 : d97527a1eafcc41a3c13f39c563065dd384ae263a823079684a5c6eff900b5d2 , build time : Mon, 16 Feb 2026 11:26:15 UTC
+
+openjdk11-11.0.30-1.ph5.x86_64.rpm | size : 3.2M , sha256 : 9c09165a03fee0d40794bbbdc213b80c7c1e7a41f1f2332bd4ed3dfcf9072f77 , build time : Mon, 16 Feb 2026 11:31:14 UTC
+
+openjdk11-doc-11.0.30-1.ph5.x86_64.rpm | size : 4.3M , sha256 : 6bea6c758d73d83a4e967b27f92a8826d09ee6111ef771f08c6c56511aa31d62 , build time : Mon, 16 Feb 2026 11:31:14 UTC
+
+openjdk11-jre-11.0.30-1.ph5.x86_64.rpm | size : 159M , sha256 : 4f4e0f82daed7fb37022f2599d11dd07be8009e8020576716f3dace53e40019d , build time : Mon, 16 Feb 2026 11:31:14 UTC
+
+openjdk11-src-11.0.30-1.ph5.x86_64.rpm | size : 50M , sha256 : 6c41bb20cb4066228e6ae27d0dcb199cfba31f815e0a53940d0aefcdb82f43a8 , build time : Mon, 16 Feb 2026 11:31:14 UTC
 
 openjdk21-21.0.10-1.ph5.x86_64.rpm | size : 4.9M , sha256 : 2bbb69d175b708ed4a398bee411b031c9f377b4f019182cb3a9070e0d8509f2d , build time : Mon, 16 Feb 2026 12:07:42 UTC
 

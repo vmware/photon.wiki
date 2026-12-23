@@ -18,7 +18,7 @@ Affected Release: 5.0-91
 
 ## Details
 
-Updates of ['acl', 'alsa-lib', 'cassandra', 'coreutils', 'erlang', 'gawk', 'glib', 'glib-networking', 'gnuplot', 'go', 'libpcap', 'libtiff', 'libxml2', 'linux', 'linux-esx', 'nasm', 'perl', 'rubygem-fluentd', 'vim'] packages of Photon OS have been released.
+Updates of ['acl', 'alsa-lib', 'bindutils', 'cassandra', 'coreutils', 'erlang', 'gawk', 'glib', 'glib-networking', 'gnuplot', 'go', 'libpcap', 'libtiff', 'libxml2', 'linux', 'linux-esx', 'nasm', 'perl', 'rubygem-fluentd', 'vim'] packages of Photon OS have been released.
 ## Affected Packages
 
 ### Critical
@@ -40,6 +40,8 @@ rubygem-fluentd - ['[CVE-2026-44024](https://nvd.nist.gov/vuln/detail/CVE-2026-4
 ### Important
 
 acl - ['[CVE-2026-54369](https://nvd.nist.gov/vuln/detail/CVE-2026-54369)']
+
+bindutils - ['[CVE-2026-11331](https://nvd.nist.gov/vuln/detail/CVE-2026-11331)', '[CVE-2026-11605](https://nvd.nist.gov/vuln/detail/CVE-2026-11605)', '[CVE-2026-11622](https://nvd.nist.gov/vuln/detail/CVE-2026-11622)', '[CVE-2026-11721](https://nvd.nist.gov/vuln/detail/CVE-2026-11721)', '[CVE-2026-12617](https://nvd.nist.gov/vuln/detail/CVE-2026-12617)', '[CVE-2026-13204](https://nvd.nist.gov/vuln/detail/CVE-2026-13204)', '[CVE-2026-13321](https://nvd.nist.gov/vuln/detail/CVE-2026-13321)']
 
 cassandra - ['[CVE-2025-23015](https://nvd.nist.gov/vuln/detail/CVE-2025-23015)']
 
@@ -71,11 +73,13 @@ acl - ['[CVE-2026-54370](https://nvd.nist.gov/vuln/detail/CVE-2026-54370)']
 
 alsa-lib - ['[CVE-2026-56109](https://nvd.nist.gov/vuln/detail/CVE-2026-56109)']
 
+bindutils - ['[CVE-2026-10723](https://nvd.nist.gov/vuln/detail/CVE-2026-10723)']
+
 coreutils - ['[CVE-2026-56392](https://nvd.nist.gov/vuln/detail/CVE-2026-56392)']
 
 erlang - ['[CVE-2025-4748](https://nvd.nist.gov/vuln/detail/CVE-2025-4748)', '[CVE-2026-47078](https://nvd.nist.gov/vuln/detail/CVE-2026-47078)', '[CVE-2026-53422](https://nvd.nist.gov/vuln/detail/CVE-2026-53422)', '[CVE-2026-54886](https://nvd.nist.gov/vuln/detail/CVE-2026-54886)', '[CVE-2026-54887](https://nvd.nist.gov/vuln/detail/CVE-2026-54887)', '[CVE-2026-55950](https://nvd.nist.gov/vuln/detail/CVE-2026-55950)']
 
-glib - ['[CVE-2026-15588](https://nvd.nist.gov/vuln/detail/CVE-2026-15588)']
+glib - ['BDSA-2018-4997', 'BDSA-2018-4998', 'BDSA-2018-4999', 'BDSA-2018-5000', 'BDSA-2018-5001', 'BDSA-2018-5002', 'BDSA-2019-0685', 'BDSA-2019-1331', 'BDSA-2026-1151', '[CVE-2021-28153](https://nvd.nist.gov/vuln/detail/CVE-2021-28153)', '[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)', '[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)', '[CVE-2026-15588](https://nvd.nist.gov/vuln/detail/CVE-2026-15588)']
 
 glib-networking - ['[CVE-2025-60018](https://nvd.nist.gov/vuln/detail/CVE-2025-60018)']
 
@@ -93,7 +97,7 @@ nasm - ['[CVE-2025-8844](https://nvd.nist.gov/vuln/detail/CVE-2025-8844)']
 
 erlang - ['[CVE-2025-46712](https://nvd.nist.gov/vuln/detail/CVE-2025-46712)', '[CVE-2026-54891](https://nvd.nist.gov/vuln/detail/CVE-2026-54891)']
 
-glib - ['[CVE-2025-3360](https://nvd.nist.gov/vuln/detail/CVE-2025-3360)']
+glib - ['BDSA-2018-3783', 'BDSA-2018-3787', 'BDSA-2018-3790', 'BDSA-2018-3793', 'BDSA-2018-3795', 'BDSA-2025-123932', 'BDSA-2025-9623', 'BDSA-2026-0847', '[CVE-2025-3360](https://nvd.nist.gov/vuln/detail/CVE-2025-3360)']
 
 glib-networking - ['[CVE-2025-60019](https://nvd.nist.gov/vuln/detail/CVE-2025-60019)']
 
@@ -115,6 +119,12 @@ acl-2.4.0-2.ph5.x86_64.rpm | size : 68K , sha256 : ec601de3bf665d10f308833dd1ae9
 alsa-lib-1.2.8-7.ph5.x86_64.rpm | size : 512K , sha256 : 9cba1821565a07825ec0f262fde9064d7ba3c4ae31ad525372d893246f1e2db4 , build time : Mon, 17 Aug 2026 06:19:34 UTC
 
 alsa-lib-devel-1.2.8-7.ph5.x86_64.rpm | size : 88K , sha256 : 07abe796f2143d08b8905d7a965bfb029491ef2f7473a147570fdbd9d61f5490 , build time : Mon, 17 Aug 2026 06:19:34 UTC
+
+bindutils-9.20.26-2.ph5.x86_64.rpm | size : 580K , sha256 : 72cfd98e818f3f07794f898df9240d035d20d2fd907834a461da3ef5e744b2e3 , build time : Mon, 17 Aug 2026 06:36:20 UTC
+
+bindutils-devel-9.20.26-2.ph5.x86_64.rpm | size : 348K , sha256 : 22b984d8d21e4794aee37e1c61fd7a5eff3989dd6d82b8fa0c3fc3ee987c332d , build time : Mon, 17 Aug 2026 06:36:20 UTC
+
+bindutils-libs-9.20.26-2.ph5.x86_64.rpm | size : 1.4M , sha256 : 39da615d2f45dcea5894511a8646e1b91395fc1addf3c86eee120032f55a847c , build time : Mon, 17 Aug 2026 06:36:20 UTC
 
 coreutils-9.1-11.ph5.x86_64.rpm | size : 1.3M , sha256 : 134e4f931a174c321c950159b437fff1f8b316c09798544af2d995357f074dc0 , build time : Mon, 17 Aug 2026 06:12:40 UTC
 

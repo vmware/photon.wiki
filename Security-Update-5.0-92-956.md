@@ -10,7 +10,7 @@ Advisory Id     : PHSA-2026-5.0-92-0956
 
 Type            : Security
 
-Severity        : ['Important']
+Severity        : ['Important', 'Moderate']
 
 Issue date      : 2026-08-13
 
@@ -24,6 +24,10 @@ Updates of ['bindutils'] packages of Photon OS have been released.
 ### Important
 
 bindutils - ['[CVE-2026-11331](https://nvd.nist.gov/vuln/detail/CVE-2026-11331)', '[CVE-2026-11605](https://nvd.nist.gov/vuln/detail/CVE-2026-11605)', '[CVE-2026-11622](https://nvd.nist.gov/vuln/detail/CVE-2026-11622)', '[CVE-2026-11721](https://nvd.nist.gov/vuln/detail/CVE-2026-11721)', '[CVE-2026-12617](https://nvd.nist.gov/vuln/detail/CVE-2026-12617)', '[CVE-2026-13204](https://nvd.nist.gov/vuln/detail/CVE-2026-13204)', '[CVE-2026-13321](https://nvd.nist.gov/vuln/detail/CVE-2026-13321)']
+
+### Moderate
+
+bindutils - ['[CVE-2026-10723](https://nvd.nist.gov/vuln/detail/CVE-2026-10723)']
 
 ## Solution
 

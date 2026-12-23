@@ -29,7 +29,7 @@ linux-esx - ['[CVE-2026-63979](https://nvd.nist.gov/vuln/detail/CVE-2026-63979)'
 
 ### Important
 
-podman - ['[CVE-2024-1753](https://nvd.nist.gov/vuln/detail/CVE-2024-1753)', '[CVE-2025-4953](https://nvd.nist.gov/vuln/detail/CVE-2025-4953)', '[CVE-2025-9566](https://nvd.nist.gov/vuln/detail/CVE-2025-9566)', '[CVE-2026-57231](https://nvd.nist.gov/vuln/detail/CVE-2026-57231)']
+podman - ['[CVE-2024-1753](https://nvd.nist.gov/vuln/detail/CVE-2024-1753)', '[CVE-2024-3056](https://nvd.nist.gov/vuln/detail/CVE-2024-3056)', '[CVE-2025-4953](https://nvd.nist.gov/vuln/detail/CVE-2025-4953)', '[CVE-2025-9566](https://nvd.nist.gov/vuln/detail/CVE-2025-9566)', '[CVE-2026-57231](https://nvd.nist.gov/vuln/detail/CVE-2026-57231)']
 
 python3-cryptography - ['[CVE-2026-34180](https://nvd.nist.gov/vuln/detail/CVE-2026-34180)']
 
